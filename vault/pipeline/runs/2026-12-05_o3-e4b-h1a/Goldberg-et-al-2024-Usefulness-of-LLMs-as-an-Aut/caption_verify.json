@@ -1,0 +1,22 @@
+[
+ {
+  "label": "Figure 2",
+  "page": 8,
+  "caption": "Summary of author checklist completion and LLM feedback.",
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Goldberg-et-al-2024-Usefulness-of-LLMs-as-an-Aut/caption_crops/figure2.png",
+  "embedding_votes": 1,
+  "verdict": "does not match",
+  "best_label": "Figure 3",
+  "reason": "The image is a single histogram of the proportion of participants by number of \"needs improvement\" scores. That fits Figure 3 (distribution of 'Needs improvement' scores), not a summary of checklist completion and LLM feedback."
+ },
+ {
+  "label": "Figure 13",
+  "page": 39,
+  "caption": "Adversarial attack with multiple rounds budgets",
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Goldberg-et-al-2024-Usefulness-of-LLMs-as-an-Aut/caption_crops/figure13.png",
+  "embedding_votes": 1,
+  "verdict": "matches",
+  "best_label": "Figure 13",
+  "reason": "The bar chart compares Unchanged Justification with Adversarial Attack Runs 1, 2 and 3 across the checklist questions. That fits an adversarial attack over multiple rounds."
+ }
+]

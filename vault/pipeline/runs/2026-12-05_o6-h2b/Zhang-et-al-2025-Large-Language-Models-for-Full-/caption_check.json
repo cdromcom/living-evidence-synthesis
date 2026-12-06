@@ -1,0 +1,93 @@
+{
+ "items": [
+  {
+   "label": "Figure 1",
+   "kind": "figure",
+   "num": "1",
+   "caption": "Study workflow for evaluating large language model performance on causal mediation methodological assessment. Article selection and expert labels were drawn from Stuart et al. [7], who reviewed 180 mediation analysis articles from top psychiatry and psychology journals and generated consensus labels on 14 methodological categories. We adopted these final consensus decisions as gold-standard reference labels. Building on this foundation, our study applied text parsing, large language model inference (basic vs. detailed prompts), and both quantitative and qualitative performance evaluation.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Zhang-et-al-2025-Large-Language-Models-for-Full-/caption_crops/figure1.png",
+   "page": 4,
+   "body": "Figure 1. Study workflow for evaluating large language model performance on causal mediation methodological assessment. Article selection and expert labels were drawn from Stuart et al. [7], who reviewed 180 mediation analysis articles from top psychiatry and psychology journals and generated consensus labels on 14 methodological categories. We adopted these final consensus decisions as gold-standard reference labels. Building on this foundation, our study applied text parsing, large language model inference (basic vs. detailed prompts), and both quantitative and qualitative performance evaluation.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Table 1",
+   "kind": "table",
+   "num": "1",
+   "caption": "Mediation Analysis Quality Assessment Criteria. Evaluation criteria adapted from Stuart et al. [7] for assessing adherence to key assumptions and best practices in mediation analysis. The framework encompasses 14 binary assessments across five domains: randomization, temporal ordering, confounder control, interaction and linearity assessments, and methodological rigor. Each criterion evaluates whether studies explicitly addressed fundamental requirements for valid causal inference in mediation analysis.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Zhang-et-al-2025-Large-Language-Models-for-Full-/caption_crops/table1.png",
+   "page": 5,
+   "body": "Cov Exp-Med Were covariates included in the exposure - mediator model? Confounder Control Cov Exp-Out Were covariates included in the exposure - outcome model? Confounder Control Cov Med-Out Were covariates included in the mediator - outcome model? Confounder Control Baseline Mediator Whether the model adjusted for included baseline measures of the mediator? Confounder Control Baseline Outcome Whether the model adjusted for included baseline measures of the outcome? Confounder Control Temporal Exp->Med Was there temporal ordering of exposure before the mediator? Temporal Ordering Temporal Med->Out Was there temporal ordering of mediators before the outcome? Temporal Ordering Assumption Discussion Were mediation assumptions discussed? Methodological Rigor Sensitivity Analysis Was sensitivity analysis to assumptions performed? Methodological Rigor Post-Exp Control Does model control for other post-exposure variables? Confounder Control Table 1: Mediation Analysis Quality Assessment Criteria. Evaluation criteria adapted from Stuart et al. [7] for assessing adherence to key assumptions and best practices in mediation analysis. The framework encompasses 14 binary assessments across five domains: randomization, temporal ordering, confounder control, interaction and linearity assessments, and methodological rigor. Each criterion evaluates whether studies explicitly addressed fundamental requirements for valid causal inference in mediation analysis.",
+   "method": "PyMuPDF table box next to the caption, plus footnote lines",
+   "decision": "not tested (only one table)"
+  },
+  {
+   "label": "Figure 2",
+   "kind": "figure",
+   "num": "2",
+   "caption": "Average human reviewer performance versus advanced reasoning LLMs (GPT-5 and GPT-o3), measured by accuracy (left) and F1 (right). Both panels show a strong Pearson correlation between human and LLM performance.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Zhang-et-al-2025-Large-Language-Models-for-Full-/caption_crops/figure2.png",
+   "page": 7,
+   "body": "Figure 2. Average human reviewer performance versus advanced reasoning LLMs (GPT-5 and GPT-o3), measured by accuracy (left) and F1 (right). Both panels show a strong Pearson correlation between human and LLM performance.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 3",
+   "kind": "figure",
+   "num": "3",
+   "caption": "Model Accuracy Under Basic (Top) and Detailed (Bottom) Prompting Strategies Across 14 Methodological Criteria; colors represent different ChatGPT models and best human reviewer.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Zhang-et-al-2025-Large-Language-Models-for-Full-/caption_crops/figure3.png",
+   "page": 12,
+   "body": "Figure 3. Model Accuracy Under Basic (Top) and Detailed (Bottom) Prompting Strategies Across 14 Methodological Criteria; colors represent different ChatGPT models and best human reviewer.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 4",
+   "kind": "figure",
+   "num": "4",
+   "caption": "Model F1 Score Under Basic (Top) and Detailed (Bottom) Prompting Strategies Across 14 Methodological Criteria; colors represent different ChatGPT models and best human reviewer.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Zhang-et-al-2025-Large-Language-Models-for-Full-/caption_crops/figure4.png",
+   "page": 13,
+   "body": "Figure 4. Model F1 Score Under Basic (Top) and Detailed (Bottom) Prompting Strategies Across 14 Methodological Criteria; colors represent different ChatGPT models and best human reviewer.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  }
+ ],
+ "untestable": [
+  "table"
+ ],
+ "summary": {
+  "items": 5,
+  "tested": 4,
+  "matches": 4,
+  "flagged": [],
+  "no_crop": []
+ }
+}

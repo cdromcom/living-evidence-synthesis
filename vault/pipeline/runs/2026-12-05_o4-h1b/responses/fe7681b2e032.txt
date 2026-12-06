@@ -1,0 +1,72 @@
+> [!success] **Summary**
+> Can large language models (LLMs) tell whether randomized trial protocols and results reports include the specific details that reporting guidelines ask authors to provide?
+>
+> The authors built an expert-labeled benchmark, then tested whether models could answer structured questions about reporting details using passages retrieved from each report.
+>
+> Both models outscored a baseline that chose the most common answer. Expert-selected passages improved scores more than adding a worked example or asking the model to reason step by step.
+>
+> The study tested relatively few reports and used older checklists. The automated system did not inspect tables or figures. The results support further testing as an aid to reviewers, not routine use without human oversight.
+
+### ❓ Questions
+- [[Q-Q2]] How accurately can LLMs check whether research reports follow reporting guidelines?
+- [[Q-Q4]] How accurately can LLMs tell whether randomized trial reports include the individual details their guidelines require?
+
+### 🔬 Methods
+- **Design.** The authors built an expert-labeled benchmark and tested a system that retrieves evidence before answering questions about individual reporting details.
+- **Tools.**
+  - **SPIRIT-CONSORT-ELM.** Expert-labeled benchmark for reporting details drawn from SPIRIT 2013 for trial protocols and CONSORT 2010 for trial results (Construction of SPIRIT-CONSORT-ELM, p. 7).
+  - **PubMedBERT.** The SPIRIT-CONSORT-TM model used to retrieve sentences relevant to each checklist item (Evidence retrieval, p. 11).
+  - **GPT-5.** Proprietary model accessed through an application programming interface (API) (Evaluation of automated approach, p. 12; Table 3, p. 15).
+  - **Qwen-2.5.** Open-weight model run locally for the benchmark (Evaluation of automated approach, p. 12).
+  - **Qwen-8B-Embedding.** Model used to select worked examples with similar evidence passages (In-context examples, p. 12).
+  - **REDCap.** Form software used to record expert answers.
+- **Sample.** The corpus included 200 research reports, comprising 100 protocol and results pairs (Abstract, p. 2). The authors reserved 20 pairs for model testing and used the other 80 pairs to set the baseline answers (Evaluation of automated approach, pp. 12–13).
+- **Procedure.**
+  1. Turn 83 checklist items into 119 questions about specific reporting details (Construction of SPIRIT-CONSORT-ELM, p. 7).
+  2. Give experts previously annotated passages for each checklist item.
+  3. Have two experts independently annotate 50 reports and reconcile disagreements, with one expert annotating the other 150 reports (Abstract, p. 2).
+  4. Retrieve checklist-relevant sentences from each test report with the specialized model.
+  5. Ask each LLM to choose from predefined answers using the passages and question-specific instructions.
+  6. Assign default labels when no relevant passage is available or a follow-up question does not apply.
+  7. Compare model answers with expert labels and with a baseline that always picks the most frequent answer for each question.
+  8. Score answers using F1, which balances precision and recall; accuracy, the share matching expert labels; and Gwet’s AC1, which adjusts agreement for chance (Evaluation of automated approach, p. 13).
+
+**Table 2, p. 14.** Annotation coverage across trial protocols and results reports, selected rows.
+
+| Annotation | Total number of questions | Average number of questions per article |
+| --- | --- | --- |
+| Human answered questions | 9,892 (51%) | 49.46 |
+| No relevant text | 9,608 (49%) | 48.04 |
+
+### 📊 Findings
+- [[E-F1]] **Default GPT-5 pipeline outscored the baseline.** Primary. On 119 reporting questions, GPT-5 with automated retrieval and no worked examples scored 0.822 F1, 0.852 accuracy, and 0.796 Gwet’s AC1 against expert labels (Table 3, pp. 15–16). Its reporting checks took 2.35 minutes and cost $1.45 in API charges per report (Table 3, p. 15).
+- [[E-F2]] **Local Qwen-2.5 scored close to GPT-5.** Primary. Against expert reporting labels, Qwen-2.5 scored 0.803 F1, 0.835 accuracy, and 0.773 Gwet’s AC1, slightly below GPT-5 on all three measures (Table 3, pp. 15–16). The reported confidence intervals overlapped (Table 3, pp. 15–16). Local Qwen-2.5 took 5.33 minutes per report versus 2.35 for GPT-5, with negligible direct API costs (Table 3, pp. 15–16).
+- [[E-F4]] **Expert-selected passages improved all reporting scores.** Primary. With expert-selected passages, GPT-5 scored 0.893 F1, 0.912 accuracy, and 0.877 Gwet’s AC1 against expert reporting labels, all above automated retrieval (Table 5, p. 17). Processing took 1.89 minutes and cost $1.09 per report, versus 2.35 minutes and $1.45 with automated retrieval (Table 5, p. 17).
+- [[E-F3]] **Most frequent answers scored below both models.** Secondary. Against expert reporting labels, the majority-class baseline scored 0.712 F1, 0.780 accuracy, and 0.693 Gwet’s AC1, below both LLMs (Table 3, pp. 15–16). Its processing time was negligible compared with either model (Table 3, pp. 15–16).
+- [[E-F6]] **Experts agreed more with reconciled labels.** Secondary. On reporting judgments for 50 double-annotated reports, the experts agreed on 86.5% of answers, with mean Gwet’s AC1 of 0.782 (Inter-annotator agreement, p. 15). Against labels they reconciled together, their individual reporting agreement rose to 0.893 and 0.891 on Gwet’s AC1 (Inter-annotator agreement, p. 15).
+- [[E-F9]] **Skipping step-by-step prompting saved time and money.** Secondary. Against expert reporting labels, GPT-5 scored 0.812 F1 without step-by-step prompting, compared with 0.822 with it (Table 6, p. 17). Time fell from 2.35 to 0.44 minutes per report, and API charges fell from $1.45 to $0.41 (Table 6, p. 17).
+- [[E-F13]] **A matched example offered a small gain.** Secondary. Against expert reporting labels, GPT-5 scored 0.830 F1 with one Qwen-8B-Embedding-matched example, versus 0.822 without an example (Table 7, p. 18). Time rose from 2.35 to 6.49 minutes per report, and API charges rose from $1.45 to $1.86 (Table 7, p. 18).
+- [[E-F18]] **The open-weight model won some questions.** Secondary. Against expert reporting labels, Qwen-2.5 beat GPT-5 on 23 of 119 questions and tied on 39 (LLMs for element-level assessment, p. 19). It still scored lower overall (Table 3, pp. 15–16).
+- [[E-F20]] **Automated retrieval fell short of expert agreement.** Secondary. Across six reports, GPT-5 with automated passages achieved 80.2% agreement with reconciled expert reporting labels and a Gwet’s AC1 of 0.684 (LLMs for element-level assessment, p. 21). The paper reports agreement of 0.841 between the experts on reporting judgments in the same subset (LLMs for element-level assessment, p. 22).
+- [[E-F21]] **Expert passages narrowed the second-assessor gap.** Secondary. On the same six reports, expert passages raised GPT-5’s agreement with reconciled reporting labels to 85.3% and Gwet’s AC1 to 0.763 (LLMs for element-level assessment, pp. 21–22). Agreement still trailed the experts’ agreement with each other. This finding is not yet confirmed by a human.
+- [[E-F22]] **Direct full-text prompting scored lower.** Secondary. An LLM answering 10 reporting questions from full text across five pairs scored 0.476 F1 against expert labels (Evidence retrieval, p. 22). The authors report that it scored lower and cost more than the specialized retrieval approach (Evidence retrieval, p. 22).
+- [[E-F23]] **Asking the model to find passages helped.** Secondary. In the same pilot, asking the LLM to find passages first raised F1 against expert reporting labels from 0.476 to 0.591 (Evidence retrieval, p. 22). It still scored below specialized retrieval (Evidence retrieval, p. 22).
+
+### 💡 Claim supported
+- [[C-C2a]] LLMs answered questions about individual trial reporting details better than the most-frequent-answer baseline, even without worked examples. A matched example improved the top score only slightly.
+- [[C-C2b]] The smaller open-weight model approached the proprietary model’s performance on the same reporting benchmark. It trailed overall but matched or beat it on some questions.
+- [[C-C3]] The pilot suggests that a specialized retriever can find evidence for trial reporting checks more effectively than a general-purpose LLM.
+- [[C-C4b]] Asking the model to reason step by step improved reporting judgments only slightly while adding time and cost.
+- [[C-C5]] The small second-assessor test suggests that a refined system could support human reviewers. It does not show that the system can replace a second expert.
+- [[C-C6]] The benchmark shows that automated checks of individual trial reporting details are feasible. It does not establish that they are reliable enough for routine use.
+
+### 🚧 Caveats
+- [[V-V1]] **Few distinct reports.** Many judgments came from the same research reports, so the benchmark may miss other reporting patterns. "it is based on a relatively modest number of articles, which may limit the diversity of reporting patterns represented in the dataset." (p. 24)
+- [[V-V2]] **Routine use remains untested.** Agreement with benchmark labels does not establish reliability in everyday editorial screening. "higher performance may be necessary for reliable real-world adoption." (p. 24)
+- [[V-V3]] **Computing demands.** Answering separate questions for each report adds work, and local models still need computing resources. "the computational cost might be substantial in practice" (p. 24)
+- [[V-V4]] **Older checklist versions.** The benchmark does not fully cover the updated guidelines. "a small number of additional questions would need to be incorporated to fully align with the updated guidelines." (p. 25)
+- [[V-V5]] **Snippets sometimes lacked context.** Experts sometimes had to check the full report before answering. "the provided text did not provide sufficient context and the annotators needed to examine the full text to answer the questions." (p. 19)
+- [[V-V6]] **Figures and tables were not assessed.** The automated system can miss trial results reported only in those formats. "might be presented in figures and tables that the current approach does not address." (p. 20)
+- [[V-V7]] **Small gains from extra prompting.** Step-by-step prompting took more time and cost more for only a modest improvement. "In this setting, the practical utility of CoT-style reasoning therefore appears limited." (p. 20)
+- [[V-V8]] **Humans and the model saw different evidence.** The default second-assessor comparison reflects differences in both retrieval and judgment. "the model relies on automatically identified text snippets as input, whereas human annotators used expert-annotated sentences" (p. 21)
+- [[V-V9]] **Direct charges omit infrastructure.** Negligible API charges for local inference do not mean it costs nothing to run. "Reflects direct API costs only; indirect infrastructure costs (e.g., server hosting) are not included." (p. 16)

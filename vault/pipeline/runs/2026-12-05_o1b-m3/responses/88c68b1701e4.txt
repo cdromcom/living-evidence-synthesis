@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F27",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": false,
+      "direction_right": false,
+      "overall": "cannot_verify",
+      "unseen": "Column headers, the full set of comparator rows, the few-shot setting, and the caption defining the significance markers.",
+      "reason": "The three GPT-3 scores match and exceed the corresponding visible T5 scores, but the crop does not establish the overall ranking or show that the double asterisks mean p < 0.05."
+    }
+  ]
+}

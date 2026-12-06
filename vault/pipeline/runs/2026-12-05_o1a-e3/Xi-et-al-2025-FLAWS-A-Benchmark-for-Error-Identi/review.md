@@ -1,0 +1,20 @@
+# Review: Xi-et-al-2025-FLAWS-A-Benchmark-for-Error-Identi
+
+PDF: Xi et al. - 2025 - FLAWS A Benchmark for Error Identification and Localization in Scientific Papers.pdf (36 pages, text layer: True)
+
+## Spot check A (JP): read these first
+
+- **F1** (primary) [agreed by GPT-6.2 Sol] Across all 713 FLAWS paper-error pairs, GPT 5 achieves the highest raw error identification accuracy at k=10 (0.391), followed by DeepSeek Reasoner v3.1 (0.352), Grok 4 (0.234), Claude Sonnet 4.5 (0.215), and Gemini 2.5  (flags: multi_page, span_not_found)
+- **F2** (primary) [adjudicated: A] Using a logistic regression model excluding same-model insertion-identification pairs and aggregating coefficients over k=1 to 10 via 1000 bootstrap resamples, GPT 5 ranks 1st (β_j=2.10, 95% CI [1.93, 2.29]), followed by (flags: multi_page)
+- **F3** (primary) [not flagged] On the 448 Gemini 2.5 Pro-inserted errors at k=10, GPT 5 achieves the highest accuracy (0.440) followed by DeepSeek Reasoner v3.1 (0.393), Grok 4 (0.259), Claude Sonnet 4.5 (0.250), and Gemini 2.5 Pro (0.234); on the 265 (flags: none)
+- **F4** (primary) [not flagged] In the logistic regression at k=1, GPT 5 (β_{j,1}=0.83±0.24) and Grok 4 (0.82±0.21) achieve the highest identification coefficients, whereas at k=10 GPT 5 (2.76±0.14) and DeepSeek Reasoner v3.1 (2.56±0.12) clearly outper (flags: none)
+- **F5** (secondary) [adjudicated: A] Relative to Gemini 2.5 Pro-inserted errors (baseline γ_{i,k}=0.0), GPT 5-inserted errors have negative logistic regression difficulty coefficients across all cutoffs (γ_{i,1}=-0.48±0.19, γ_{i,3}=-0.55±0.14, γ_{i,6}=-0.41 (flags: number_not_in_numbers_list)
+- **F6** (secondary) [adjudicated: A] Although prompted to return up to 10 error candidates, GPT 5 (median 9, mean 8.56 on Gemini-inserted and 8.43 on GPT 5-inserted) and DeepSeek Reasoner v3.1 (median 9, mean 7.77 and 7.65) produce far more candidates than  (flags: multi_page)
+- **F7** (secondary) [not flagged] In human validation of 59 ICML 2025 papers, 53/59 (90%) of Gemini 2.5 Pro-inserted errors and 57/59 (97%) of GPT 5-inserted errors were judged to be valid scientific errors, with no surface-level inconsistencies observed (flags: none)
+- **F8** (secondary) [not flagged] On a randomly selected subset of 29 papers annotated independently by two of three ML graduate researchers, annotators showed 100% agreement on error validity (29/29 Gemini 2.5 Pro and 28/29 GPT 5 valid) and agreed on 25 (flags: none)
+- **F9** (secondary) [adjudicated: A] On the 253 human-agreed error identification instances, the automated evaluation metric (Levenshtein similarity >0.5 or LLM-as-a-judge) achieved Krippendorff's α=0.93 (95% CI [0.89, 0.96]) against human labels, with prec (flags: multi_page)
+- **F10** (secondary) [agreed by GPT-6.2 Sol] On a separate pilot set of 19 peer-reviewed papers (190 verified error instances), Levenshtein similarity and LLM-as-a-judge agreed on 167/190 (88%) cases; against manual inspection, the combined LLM OR Levenshtein metri (flags: multi_page)
+- **F11** (primary) [not flagged] On an extension benchmark of 115 error-paper pairs from 100 non-ML computer science papers (67 Gemini 2.5 Pro-inserted, 48 GPT 5-inserted), GPT 5 ranks highest at k=10 (46.3%), followed by DeepSeek Reasoner v3.1 (27.8%), (flags: none)
+- **F12** (secondary) [not flagged] In the non-ML CS extension (100 papers), 32% (241/742) of Gemini 2.5 Pro-inserted errors and 7% (113/1735) of GPT 5-inserted errors survived to PDF compilation, and two expert human annotators reviewing 24 errors (12 pap (flags: none)
+- **F13** (tertiary) [adjudicated: A] Across the three largest error categories, GPT 5 ranks 1st in all three: Errors in Assumption (n=361, β_j=1.68 [1.19, 2.31]; DeepSeek Reasoner v3.1 2nd at 1.67), Errors in Algorithm/Proof (n=181, β_j=2.17 [1.81, 2.68]; G (flags: multi_page)
+- **F14** (tertiary) [adjudicated: A] From 623 ICML 2025 papers, Gemini 2.5 Pro generated 4025 errors and retained 1287 (32%) across 448 papers (72%) after filtering and PDF compilation, whereas GPT 5 generated 9154 errors and retained only 468 (5%) across 2 (flags: multi_page)

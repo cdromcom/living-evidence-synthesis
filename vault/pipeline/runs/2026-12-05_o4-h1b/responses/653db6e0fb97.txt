@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F26",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The column headers, model identity (PubMedBERT), and training setup are not visible in the crop.",
+      "reason": "The full highlighted Methods row matches the quote and all eight values, showing higher precision and micro-F1, equal recall, and lower macro-F1 in the stated column order."
+    }
+  ]
+}

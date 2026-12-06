@@ -1,0 +1,46 @@
+```json
+{
+  "id": "E-F16",
+  "numbers": [
+    {
+      "number": "70",
+      "found_in": "numbers_list",
+      "where": "Table 3 footnote, number of papers (also in finding statement and P)"
+    },
+    {
+      "number": "25.7",
+      "found_in": "span",
+      "where": "Table 3 GPT-5 row, mean time in minutes (also in numbers_list and screenshot)"
+    },
+    {
+      "number": "0.93",
+      "found_in": "span",
+      "where": "Table 3 GPT-5 row, mean financial cost in USD (also in numbers_list and screenshot)"
+    },
+    {
+      "number": "83",
+      "found_in": "span",
+      "where": "Table 3 GPT-5 row, total financial cost in USD (also in numbers_list and screenshot)"
+    }
+  ],
+  "fidelity_problems": [
+    "Unsupported comparator: material states lowest proprietary API cost, not lower than Gemini-2.5-pro specifically",
+    "Missing scope: 83 USD total is across 89 assessments, not 70 papers"
+  ],
+  "verdict": "corrected",
+  "corrected_statement": "GPT-5 checked 70 medical prediction model research reports for TRIPOD adherence at the lowest proprietary API cost (25.7 minutes and 0.93 USD per assessment on average; 83 USD total across 89 assessments).",
+  "changes": [
+    {
+      "old": "at a lower API cost than Gemini-2.5-pro",
+      "new": "at the lowest proprietary API cost",
+      "reason": "Material states lowest proprietary API cost without a direct comparison to Gemini-2.5-pro"
+    },
+    {
+      "old": "83 USD total",
+      "new": "83 USD total across 89 assessments",
+      "reason": "Total cost of 83 USD was incurred across 89 assessments of the 70 papers"
+    }
+  ],
+  "note": "Replaced the unsupported Gemini-2.5-pro comparator with the finding's wording ('lowest proprietary API cost') and clarified that the 83 USD total covers 89 assessments."
+}
+```

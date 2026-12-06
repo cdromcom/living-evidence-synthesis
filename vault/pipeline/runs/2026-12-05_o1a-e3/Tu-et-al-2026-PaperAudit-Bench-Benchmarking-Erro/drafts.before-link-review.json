@@ -1,0 +1,3589 @@
+{
+ "authors": {
+  "sol": {
+   "r0": {
+    "E-F1": {
+     "id": "E-F1",
+     "type": "EVD",
+     "source_id": "F1",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Gemini-2.5-Pro and GPT-5 led Grok-4 at detecting injected errors in 46 NeurIPS AI research reports in Fast mode (F1 score: 41.4% and 40.6% vs. 36.1%).",
+     "quote": "Gemini-2.5-Pro and GPT-5 obtain the highest Macro-F1 scores (41.4% and 40.6%); GPT-5 reaches the highest EC (51.4%) by reporting more findings, while Gemini-2.5-Pro is more balanced in FP.",
+     "page": 7
+    },
+    "E-F3": {
+     "id": "E-F3",
+     "type": "EVD",
+     "source_id": "F3",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "GPT-5 detected more injected errors in NeurIPS AI research reports in Standard mode than Gemini-2.5-Pro, Claude-Sonnet-4.5, O4-Mini, or Grok-4 (mean error coverage: 0.62 vs. 0.52, 0.47, 0.44, and 0.44; overall: 0.50).",
+     "quote": "Figure 6 shows that detectability also depends on the synthesis model: GPT-5 errors are most detectable on average, while Grok-4 errors are more concealed.",
+     "page": 7
+    },
+    "E-F4": {
+     "id": "E-F4",
+     "type": "EVD",
+     "source_id": "F4",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Claude-Sonnet-4.5, Gemini-2.5-Pro, and GPT-5 found more injected errors in NeurIPS AI research reports in Deep than Standard or Fast mode (error coverage: 57.3% vs. 48.4% vs. 35.1%; 70.3% vs. 60.7% vs. 53.8%; 80.6% vs. 69.6% vs. 67.7%).",
+     "quote": "Across all model combinations, increasing analytical depth consistently improves coverage for most error categories.",
+     "page": 14
+    },
+    "E-F9": {
+     "id": "E-F9",
+     "type": "EVD",
+     "source_id": "F9",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "GPT-5-2025-08-07 zero-shot checked 50 PubPeer research reports and matched more issues in Standard mode than with a global scan or section audit alone (soft issue coverage: 34.21% vs. 24.34% and 21.71%).",
+     "quote": "Standard (global scan + memory-guided section audit) 19 full + 14 partial 34.21 46.00",
+     "page": 7
+    },
+    "E-F10": {
+     "id": "E-F10",
+     "type": "EVD",
+     "source_id": "F10",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Bespoke PaperAudit-Review ranked 50 ICLR AI submissions closer to human reviewers than Baseline or DeepReview did (Spearman correlation: 0.142 vs. 0.119 and 0.075; pairwise accuracy: 0.557 vs. 0.545 and 0.529).",
+     "quote": "PaperAudit 0.148 0.142 0.109 0.557",
+     "page": 9
+    },
+    "E-F11": {
+     "id": "E-F11",
+     "type": "EVD",
+     "source_id": "F11",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Bespoke PaperAudit-Review covered more human-identified strengths and weaknesses on 50 ICLR AI submissions than Baseline or DeepReview did (strength coverage: 0.886 vs. 0.876 and 0.844; weakness coverage: 0.591 vs. 0.568 and 0.482).",
+     "quote": "PaperAudit 0.886 0.591 0.468 0.444",
+     "page": 9
+    },
+    "E-F12": {
+     "id": "E-F12",
+     "type": "EVD",
+     "source_id": "F12",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Gemini-2.5-Pro and GPT-5 used bespoke PaperAudit-Review to score ICML AI research reports lower after GPT-5 or O4-Mini injected errors than before (mean scores out of 10: 6.31 and 6.07 vs. 6.81; 6.45 and 6.28 vs. 6.93).",
+     "quote": "Using 10-point review scores, corrupted papers receive lower ratings than originals, especially in technical quality and clarity (Appendix B.7; Table 9).",
+     "page": 8
+    },
+    "E-F14": {
+     "id": "E-F14",
+     "type": "EVD",
+     "source_id": "F14",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Fine-tuned Qwen3-14B outperformed its base model at finding injected errors in 1,209 held-out ICML research report sections (Detection@1 F1 score: 55.8% vs. 18.5%; Detection@all F1 score: 60.2% vs. 42.0%).",
+     "quote": "Qwen3-8B after SFT+RL becomes comparable to larger general-purpose models, and Qwen3-14B reaches the best Detection@1 F1 (55.8%) under our fixed held-out protocol.",
+     "page": 9
+    }
+   },
+   "r0_writing_rules": {
+    "E-F1": {
+     "chars": 150,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F3": {
+     "chars": 217,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F4": {
+     "chars": 236,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F9": {
+     "chars": 203,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F10": {
+     "chars": 210,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F11": {
+     "chars": 232,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F12": {
+     "chars": 219,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [
+      "ICML"
+     ],
+     "caps_ok": false,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F14": {
+     "chars": 205,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [
+      "ICML"
+     ],
+     "caps_ok": false,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    }
+   },
+   "dropped_links": [
+    {
+     "node": "E-F1",
+     "link": "Q-Q1",
+     "reason": "The extraction gives a question ID but no question wording."
+    },
+    {
+     "node": "E-F1",
+     "link": "Q-Q3",
+     "reason": "The extraction gives a question ID but no question wording."
+    },
+    {
+     "node": "E-F3",
+     "link": "Q-Q1",
+     "reason": "The extraction gives a question ID but no question wording."
+    },
+    {
+     "node": "E-F3",
+     "link": "Q-Q3",
+     "reason": "The extraction gives a question ID but no question wording."
+    },
+    {
+     "node": "E-F4",
+     "link": "Q-Q1",
+     "reason": "The extraction gives a question ID but no question wording."
+    },
+    {
+     "node": "E-F4",
+     "link": "Q-Q3",
+     "reason": "The extraction gives a question ID but no question wording."
+    },
+    {
+     "node": "E-F9",
+     "link": "Q-Q1",
+     "reason": "The extraction gives a question ID but no question wording."
+    },
+    {
+     "node": "E-F9",
+     "link": "Q-Q3",
+     "reason": "The extraction gives a question ID but no question wording."
+    },
+    {
+     "node": "E-F10",
+     "link": "Q-Q2",
+     "reason": "The extraction gives a question ID but no question wording."
+    },
+    {
+     "node": "E-F10",
+     "link": "Q-Q3",
+     "reason": "The extraction gives a question ID but no question wording."
+    },
+    {
+     "node": "E-F11",
+     "link": "Q-Q2",
+     "reason": "The extraction gives a question ID but no question wording."
+    },
+    {
+     "node": "E-F11",
+     "link": "Q-Q3",
+     "reason": "The extraction gives a question ID but no question wording."
+    },
+    {
+     "node": "E-F12",
+     "link": "Q-Q2",
+     "reason": "The extraction gives a question ID but no question wording."
+    },
+    {
+     "node": "E-F12",
+     "link": "Q-Q3",
+     "reason": "The extraction gives a question ID but no question wording."
+    },
+    {
+     "node": "E-F14",
+     "link": "Q-Q1",
+     "reason": "The extraction gives a question ID but no question wording."
+    },
+    {
+     "node": "E-F14",
+     "link": "Q-Q3",
+     "reason": "The extraction gives a question ID but no question wording."
+    }
+   ],
+   "r1": {
+    "E-F1": {
+     "id": "E-F1",
+     "type": "EVD",
+     "source_id": "F1",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Gemini-2.5-Pro and GPT-5 led Grok-4 at detecting injected errors in 46 NeurIPS AI research reports in Fast mode (F1 score: 41.4% and 40.6% vs. 36.1%).",
+     "quote": "Gemini-2.5-Pro and GPT-5 obtain the highest Macro-F1 scores (41.4% and 40.6%); GPT-5 reaches the highest EC (51.4%) by reporting more findings, while Gemini-2.5-Pro is more balanced in FP.",
+     "page": 7
+    },
+    "E-F3": {
+     "id": "E-F3",
+     "type": "EVD",
+     "source_id": "F3",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "GPT-5 detected more injected errors in NeurIPS AI research reports in Standard mode than Gemini-2.5-Pro, Claude-Sonnet-4.5, O4-Mini, or Grok-4 (mean error coverage: 0.62 vs. 0.52, 0.47, 0.44, and 0.44; overall: 0.50).",
+     "quote": "Figure 6 shows that detectability also depends on the synthesis model: GPT-5 errors are most detectable on average, while Grok-4 errors are more concealed.",
+     "page": 7
+    },
+    "E-F4": {
+     "id": "E-F4",
+     "type": "EVD",
+     "source_id": "F4",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Claude-Sonnet-4.5, Gemini-2.5-Pro, and GPT-5 found more injected errors in NeurIPS AI research reports in Deep than Standard or Fast mode (error coverage: 57.3% vs. 48.4% vs. 35.1%; 70.3% vs. 60.7% vs. 53.8%; 80.6% vs. 69.6% vs. 67.7%).",
+     "quote": "Across all model combinations, increasing analytical depth consistently improves coverage for most error categories.",
+     "page": 14
+    },
+    "E-F9": {
+     "id": "E-F9",
+     "type": "EVD",
+     "source_id": "F9",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "GPT-5-2025-08-07 zero-shot checked 50 PubPeer research reports and matched more issues in Standard mode than with a global scan or section audit alone (soft issue coverage: 34.21% vs. 24.34% and 21.71%).",
+     "quote": "Standard (global scan + memory-guided section audit) 19 full + 14 partial 34.21 46.00",
+     "page": 7
+    },
+    "E-F10": {
+     "id": "E-F10",
+     "type": "EVD",
+     "source_id": "F10",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Bespoke PaperAudit-Review ranked 50 ICLR AI submissions closer to human reviewers than Baseline or DeepReview did (Spearman correlation: 0.142 vs. 0.119 and 0.075; pairwise accuracy: 0.557 vs. 0.545 and 0.529).",
+     "quote": "PaperAudit 0.148 0.142 0.109 0.557",
+     "page": 9
+    },
+    "E-F11": {
+     "id": "E-F11",
+     "type": "EVD",
+     "source_id": "F11",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Bespoke PaperAudit-Review covered more human-identified strengths and weaknesses on 50 ICLR AI submissions than Baseline or DeepReview did (strength coverage: 0.886 vs. 0.876 and 0.844; weakness coverage: 0.591 vs. 0.568 and 0.482).",
+     "quote": "PaperAudit 0.886 0.591 0.468 0.444",
+     "page": 9
+    },
+    "E-F12": {
+     "id": "E-F12",
+     "type": "EVD",
+     "source_id": "F12",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Gemini-2.5-Pro and GPT-5 used bespoke PaperAudit-Review to score ICML AI research reports lower after GPT-5 or O4-Mini injected errors than before (mean scores out of 10: 6.31 and 6.07 vs. 6.81; 6.45 and 6.28 vs. 6.93).",
+     "quote": "Using 10-point review scores, corrupted papers receive lower ratings than originals, especially in technical quality and clarity (Appendix B.7; Table 9).",
+     "page": 8
+    },
+    "E-F14": {
+     "id": "E-F14",
+     "type": "EVD",
+     "source_id": "F14",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Fine-tuned Qwen3-14B outperformed its base model at finding injected errors in 1,209 held-out ICML research report sections (Detection@1 F1 score: 55.8% vs. 18.5%; Detection@all F1 score: 60.2% vs. 42.0%).",
+     "quote": "Qwen3-8B after SFT+RL becomes comparable to larger general-purpose models, and Qwen3-14B reaches the best Detection@1 F1 (55.8%) under our fixed held-out protocol.",
+     "page": 9
+    }
+   },
+   "r1_writing_rules": {
+    "E-F1": {
+     "chars": 150,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F3": {
+     "chars": 217,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F4": {
+     "chars": 236,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F9": {
+     "chars": 203,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F10": {
+     "chars": 210,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F11": {
+     "chars": 232,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F12": {
+     "chars": 219,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [
+      "ICML"
+     ],
+     "caps_ok": false,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F14": {
+     "chars": 205,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [
+      "ICML"
+     ],
+     "caps_ok": false,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    }
+   },
+   "critiques": []
+  }
+ },
+ "single": {
+  "author": "sol",
+  "nodes": {
+   "E-F2": {
+    "id": "E-F2",
+    "type": "EVD",
+    "source_id": "F2",
+    "tier": "secondary",
+    "statement": "Fast-mode error checks on 46 NeurIPS research reports and GPT-5.1 adjudication were estimated to cost $250-$400 at undiscounted public prices (3,680 runs and as many judge calls; 100-135 million input and 12-20 million output tokens).",
+    "quote": "At public API prices, excluding provider-specific discounts, the estimated total inference and adjudication cost is USD 250–400; the range reflects provider pricing, image-token accounting, and retry rates.",
+    "page": 7,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1"
+    ],
+    "link_reasons": {
+     "E-F1": "The estimate covers both detector runs and adjudication for the Fast-mode benchmark."
+    }
+   },
+   "E-F5": {
+    "id": "E-F5",
+    "type": "EVD",
+    "source_id": "F5",
+    "tier": "secondary",
+    "statement": "Claude-Sonnet-4.5, Gemini-2.5-Pro, and GPT-5 caught fewer cross-section errors in NeurIPS research reports without shared memory than with it (error coverage: 46.4% vs. 56.5%; 51.4% vs. 58.3%; 61.2% vs. 66.5%, respectively).",
+    "quote": "Notably, removing global memory leads to a consistent drop in coverage, particularly for cross-section consistency errors (CS*), underscoring the role of document-level context in reliable error detection.",
+    "page": 14,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F3",
+     "E-F4"
+    ],
+    "link_reasons": {
+     "E-F3": "The memory ablation isolates the contribution of document-wide context to Standard-mode coverage.",
+     "E-F4": "The memory ablation shows why cross-section errors are a useful test of workflows that use document-wide context."
+    }
+   },
+   "E-F6": {
+    "id": "E-F6",
+    "type": "EVD",
+    "source_id": "F6",
+    "tier": "secondary",
+    "statement": "GPT-5 in Deep mode caught fewer of its own injected claim distortions and instances of rhetoric bias than fabricated references or method logic errors in NeurIPS research reports (error coverage: 62.0% and 63.8% vs. 93.1% and 89.4%).",
+    "quote": "Deep 80.6 62.0 75.8 89.1 78.4 86.0 89.4 93.1 63.8 73.7",
+    "page": 16,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F4"
+    ],
+    "link_reasons": {
+     "E-F4": "The category breakdown shows which injected errors Deep mode found more and less reliably."
+    }
+   },
+   "E-F7": {
+    "id": "E-F7",
+    "type": "EVD",
+    "source_id": "F7",
+    "tier": "secondary",
+    "statement": "Five machine learning and language processing PhD students checked tampered NeurIPS passages in context and identified GPT-5.1's injected errors more often than O4-Mini's (human detection rate: 89.7% vs. 71.4%; overall average: 82.1%).",
+    "quote": "As shown in Table 2, they identify 82.1% of injected errors on average, supporting the logical groundedness and identifiability of the benchmark rather than indistinguishability from natural author errors.",
+    "page": 8,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F3",
+     "E-F4"
+    ],
+    "link_reasons": {
+     "E-F1": "The passage check shows that humans could recognize many of the injected errors used in the Fast-mode benchmark.",
+     "E-F3": "The passage check tests whether humans could recognize the kinds of injected errors used in Standard mode.",
+     "E-F4": "The passage check helps establish that the injected errors used in Deep mode are recognizable from manuscript context."
+    }
+   },
+   "E-F8": {
+    "id": "E-F8",
+    "type": "EVD",
+    "source_id": "F8",
+    "tier": "secondary",
+    "statement": "Gemini-2.5-Pro and GPT-5 led Fast-mode error detection on NeurIPS research reports across judges (average F1 score: 48.6% and 47.5% vs. 41.3% for Grok-4, 41.0% for Claude-Sonnet-4.5, and 39.2% for O4-Mini).",
+    "quote": "Average 48.6 47.5 41.3 41.0 39.2",
+    "page": 14,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1"
+    ],
+    "link_reasons": {
+     "E-F1": "Swapping judges changed absolute scores but preserved the lead of the same two Fast-mode detectors."
+    }
+   },
+   "E-F13": {
+    "id": "E-F13",
+    "type": "EVD",
+    "source_id": "F13",
+    "tier": "secondary",
+    "statement": "GPT-5 with PaperAudit-Review scored reports lower than baseline GPT-5 most strongly in association with method logic errors on synthetic ICML reports and claim distortion on real ICLR submissions (score-drop lift: 1.52 and 1.88, respectively).",
+    "quote": "Claim Distortion 5 0.33 1.88 15",
+    "page": 18,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F10",
+     "E-F12"
+    ],
+    "link_reasons": {
+     "E-F10": "The analysis identifies which detected errors were most closely associated with lower scores on real submissions.",
+     "E-F12": "The analysis identifies which injected errors were most closely associated with lower scores on synthetic reports."
+    }
+   },
+   "E-F15": {
+    "id": "E-F15",
+    "type": "EVD",
+    "source_id": "F15",
+    "tier": "secondary",
+    "statement": "Post-trained Qwen3-1.7B found injected errors in sections of ICML research reports with little variation across three training seeds or reward settings (Detection@all F1 score: 31.70% with a 0.62-point standard deviation; 30.13-31.77% across settings).",
+    "quote": "For Qwen3-1.7B SFT+RL, three seeds yield 30.08±0.55 EC, 33.56±0.65 FP, and 31.70±0.62 F1 under Detection@all.",
+    "page": 21,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F14"
+    ],
+    "link_reasons": {
+     "E-F14": "The smaller-model check shows how much detection performance varied across seeds and reward settings."
+    }
+   },
+   "E-F16": {
+    "id": "E-F16",
+    "type": "EVD",
+    "source_id": "F16",
+    "tier": "secondary",
+    "statement": "Llama3.2-3B, Qwen3-8B, and Qwen3-14B trained to find errors in ICLR and NeurIPS report sections took longer for reinforcement learning than supervised fine-tuning (2, 4, and 7 hours on eight H100s vs. 0.5, 2, and 3 hours on four H100s).",
+    "quote": "SFT was conducted on 4 NVIDIA H100 GPUs (0.5h / 2h / 3h for the 3B / 8B / 14B models), while RL used 8 H100 GPUs (2h / 4h / 7h).",
+    "page": 21,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F14"
+    ],
+    "link_reasons": {
+     "E-F14": "The training times show the compute required to post-train the compact detectors."
+    }
+   },
+   "E-F17": {
+    "id": "E-F17",
+    "type": "EVD",
+    "source_id": "F17",
+    "tier": "tertiary",
+    "statement": "The benchmark used 220 AI research reports from ICLR, ICML, and NeurIPS, and filtering reduced the average from about 15 injected errors to more than 10 retained errors per report (over 2,200 retained across eight categories).",
+    "quote": "Each paper contains approximately 15 injected errors on average, of which over 10 valid errors are retained after filtering and quality control.",
+    "page": 4,
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "link_reasons": {}
+   },
+   "Q-Q1": {
+    "id": "Q-Q1",
+    "type": "QUE",
+    "source_id": "Q1",
+    "title": "How well can LLMs identify errors in research reports?",
+    "original_wording": "We introduce PaperAudit-Bench, a benchmark for evaluating paper-level error detection and error-aware automated review."
+   },
+   "Q-Q2": {
+    "id": "Q-Q2",
+    "type": "QUE",
+    "source_id": "Q2",
+    "title": "Does identifying errors first help LLM reviews agree more closely with human reviews?",
+    "original_wording": "This gap motivates a benchmark for both diagnostic assessment of LLM error-detection capability and systematic study of how detection affects downstream review quality."
+   },
+   "Q-Q3": {
+    "id": "Q-Q3",
+    "type": "QUE",
+    "source_id": "Q3",
+    "title": "How well can LLMs review research reports?",
+    "original_wording": "To address this gap, we introduce PaperAudit-Bench, a benchmark for auditing scientific papers and evaluating the critical assessment behavior of automated peer review systems."
+   },
+   "C-C1a": {
+    "id": "C-C1a",
+    "type": "CLM",
+    "source_id": "C1",
+    "statement": "LLMs struggle to find errors scattered throughout research reports.",
+    "quote": "sparse, distributed errors remain challenging",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q3"
+    ],
+    "supports": [
+     "E-F1",
+     "E-F3",
+     "E-F4"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim identifies a kind of error that LLMs struggle to detect.",
+     "Q-Q3": "Missing scattered errors limits the technical scrutiny an LLM review can provide.",
+     "E-F1": "Fast-mode results show the difficulty of finding injected errors across full reports.",
+     "E-F3": "Standard-mode results show how much of the injected error set remains undetected.",
+     "E-F4": "Deep-mode results show that more intensive checking still misses some errors."
+    }
+   },
+   "C-C1b": {
+    "id": "C-C1b",
+    "type": "CLM",
+    "source_id": "C1",
+    "statement": "Structured error checks help LLMs find scientific errors in research reports.",
+    "quote": "structured detection, global context, and post-trained compact detectors improve evidence-grounded auditing",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q3"
+    ],
+    "supports": [
+     "E-F1",
+     "E-F3",
+     "E-F4"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim describes how structured checking changes error detection.",
+     "Q-Q3": "Finding errors is part of critically assessing a research report.",
+     "E-F1": "Fast mode provides a baseline for comparing more structured error checks.",
+     "E-F3": "Standard mode tests a structured approach to checking reports for errors.",
+     "E-F4": "Deep mode tests a more intensive structured approach to error detection."
+    }
+   },
+   "C-C1c": {
+    "id": "C-C1c",
+    "type": "CLM",
+    "source_id": "C1",
+    "statement": "Document-wide context helps LLMs find inconsistencies across sections of research reports.",
+    "quote": "structured detection, global context, and post-trained compact detectors improve evidence-grounded auditing",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q3"
+    ],
+    "supports": [
+     "E-F5"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim identifies when seeing the full document helps error detection.",
+     "Q-Q3": "Checking whether sections agree is part of critically reviewing a research report.",
+     "E-F5": "Removing shared document memory reduced detection of cross-section inconsistencies."
+    }
+   },
+   "C-C1d": {
+    "id": "C-C1d",
+    "type": "CLM",
+    "source_id": "C1",
+    "statement": "Post-training helps compact LLMs find scientific errors using evidence from research reports.",
+    "quote": "post-trained compact detectors improve evidence-grounded auditing",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q3"
+    ],
+    "supports": [
+     "E-F14"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim identifies post-training as a way to improve compact models' error detection.",
+     "Q-Q3": "Grounding error findings in the report supports critical assessment.",
+     "E-F14": "The held-out evaluation compares compact detectors before and after post-training."
+    }
+   },
+   "C-C2a": {
+    "id": "C-C2a",
+    "type": "CLM",
+    "source_id": "C2",
+    "statement": "LLMs give more conservative review scores when they use evidence of errors from the report.",
+    "quote": "Conditioning review generation on explicit, manuscript-grounded error evidence produces more conservative and discriminative assessments",
+    "answers_QUE": [
+     "Q-Q3"
+    ],
+    "supports": [
+     "E-F12",
+     "E-F13"
+    ],
+    "link_reasons": {
+     "Q-Q3": "The claim describes how manuscript evidence changes the scores LLM reviewers assign.",
+     "E-F12": "The review experiment compares scores with and without explicit error evidence.",
+     "E-F13": "The score-drop analysis links lower scores to specific types of detected error."
+    }
+   },
+   "C-C2b": {
+    "id": "C-C2b",
+    "type": "CLM",
+    "source_id": "C2",
+    "statement": "LLMs distinguish research reports more sharply when their reviews use evidence of errors.",
+    "quote": "Conditioning review generation on explicit, manuscript-grounded error evidence produces more conservative and discriminative assessments",
+    "answers_QUE": [
+     "Q-Q3"
+    ],
+    "supports": [
+     "E-F12",
+     "E-F13"
+    ],
+    "link_reasons": {
+     "Q-Q3": "The claim describes how error evidence helps LLM reviews distinguish between reports.",
+     "E-F12": "The synthetic-error comparison tests whether evidence of errors makes reviews more discriminating.",
+     "E-F13": "Score reductions were associated more strongly with some error categories than with others."
+    }
+   },
+   "C-C2c": {
+    "id": "C-C2c",
+    "type": "CLM",
+    "source_id": "C2",
+    "statement": "LLM reviews grounded in manuscript errors align more closely with human reviews than baseline automated reviews.",
+    "quote": "Conditioning review generation on explicit, manuscript-grounded error evidence produces more conservative and discriminative assessments that align more closely with human judgments than representative automated-review baselines.",
+    "answers_QUE": [
+     "Q-Q2",
+     "Q-Q3"
+    ],
+    "supports": [
+     "E-F10",
+     "E-F11"
+    ],
+    "link_reasons": {
+     "Q-Q2": "The claim directly compares human alignment with and without manuscript-grounded error evidence.",
+     "Q-Q3": "Agreement with human reviewers is one measure of how well LLMs review reports.",
+     "E-F10": "The comparison with human reviewers measures alignment for error-aware reviews.",
+     "E-F11": "The automated-review comparison tests whether the alignment gain holds against other baselines."
+    }
+   },
+   "C-C3": {
+    "id": "C-C3",
+    "type": "CLM",
+    "source_id": "C3",
+    "statement": "Post-training helps compact LLMs match or surpass larger general-purpose models at finding scientific errors.",
+    "quote": "Table 5 shows that SFT and RL consistently improve all three backbones. Qwen3-8B after SFT+RL becomes comparable to larger general-purpose models, and Qwen3-14B reaches the best Detection@1 F1 (55.8%) under our fixed held-out protocol.",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q3"
+    ],
+    "supports": [
+     "E-F14"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim compares the error detection of post-trained compact models with that of larger models.",
+     "Q-Q3": "The comparison shows what compact models can contribute to technical checks during review.",
+     "E-F14": "The held-out comparison tests whether post-trained compact detectors can compete with larger models."
+    }
+   },
+   "C-C4": {
+    "id": "C-C4",
+    "type": "CLM",
+    "source_id": "C4",
+    "statement": "LLM error checks can help authors audit their research reports before submission.",
+    "quote": "Deployment on ScienceOne further demonstrates practical utility for assistive pre-submission self-auditing.",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q3"
+    ],
+    "supports": [
+     "E-F9"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim describes an assistive use for detecting errors in research reports.",
+     "Q-Q3": "The claim limits the practical role to assisting an author's own review.",
+     "E-F9": "Transfer to reports discussed on PubPeer tests detection against naturally occurring issues."
+    }
+   },
+   "V-V1": {
+    "id": "V-V1",
+    "type": "CVT",
+    "source_id": "V1",
+    "limitation": "The benchmark covers only English-language AI and machine learning research reports.",
+    "quote": "PaperAudit-Bench currently focuses on English AI/ML papers. Extending it to other disciplines, languages, and multimodal evidence would broaden its applicability and may require domain-specific error taxonomies and evaluation criteria.",
+    "applies_to": [
+     "E-F1",
+     "E-F3",
+     "E-F4",
+     "E-F10",
+     "E-F11",
+     "E-F12",
+     "E-F14"
+    ],
+    "link_reasons": {
+     "E-F1": "Fast-mode performance may not transfer to reports in other fields or languages.",
+     "E-F3": "Standard-mode performance was tested within a narrow field and language scope.",
+     "E-F4": "Deep-mode performance does not establish accuracy in other fields or languages.",
+     "E-F10": "Alignment with human reviewers may differ in other fields or languages.",
+     "E-F11": "Comparisons with automated review baselines may not transfer beyond this corpus.",
+     "E-F12": "Review responses to errors may differ in other fields or languages.",
+     "E-F14": "The compact detectors were not benchmarked across fields or languages."
+    }
+   },
+   "V-V2": {
+    "id": "V-V2",
+    "type": "CVT",
+    "source_id": "V2",
+    "limitation": "Neither the injected labels nor the PubPeer annotations cover all naturally occurring scientific errors.",
+    "quote": "Synthetic injection provides reproducible labels and systematic coverage, but does not capture every form of naturally occurring scientific error. Our PubPeer transfer study offers a complementary real-error reference point, although these annotations are not exhaustive.",
+    "applies_to": [
+     "E-F1",
+     "E-F3",
+     "E-F4",
+     "E-F9",
+     "E-F14"
+    ],
+    "link_reasons": {
+     "E-F1": "Performance on injected errors does not establish coverage of naturally occurring errors.",
+     "E-F3": "Standard-mode coverage reflects the errors represented in the synthetic labels.",
+     "E-F4": "Deep-mode coverage can miss kinds of real errors absent from the benchmark.",
+     "E-F9": "PubPeer annotations do not list every real issue in the reports.",
+     "E-F14": "Held-out synthetic errors do not test every kind of error a compact detector might encounter."
+    }
+   },
+   "V-V3": {
+    "id": "V-V3",
+    "type": "CVT",
+    "source_id": "V3",
+    "limitation": "The experiments used fixed prompts, model settings, and evaluation protocols.",
+    "quote": "Our experiments use fixed prompts, model settings, and evaluation protocols to ensure comparability. Future work can expand the set of detector and judge models, include larger-scale human evaluation, and examine additional retrieval and calibration strategies.",
+    "applies_to": [
+     "E-F1",
+     "E-F3",
+     "E-F4",
+     "E-F7",
+     "E-F8",
+     "E-F10",
+     "E-F11",
+     "E-F14"
+    ],
+    "link_reasons": {
+     "E-F1": "Fast-mode results may change with different prompts or settings.",
+     "E-F3": "Standard-mode results describe the tested setup rather than every implementation.",
+     "E-F4": "Deep-mode results depend on the evaluation setup used in the benchmark.",
+     "E-F7": "The human detection rate came from the study's specific passage-checking protocol.",
+     "E-F8": "The judge-swap test does not establish stability under different judging protocols.",
+     "E-F10": "Human alignment was measured under a fixed review and evaluation protocol.",
+     "E-F11": "Baseline comparisons may change if the review prompts or settings change.",
+     "E-F14": "The compact-model comparison applies to the fixed held-out evaluation."
+    }
+   },
+   "V-V4": {
+    "id": "V-V4",
+    "type": "CVT",
+    "source_id": "V4",
+    "limitation": "Documents can still inject instructions into the audit workflow despite structured outputs and evidence anchors.",
+    "quote": "Document-level prompt injection, adversarial formatting, and parsing failures remain risks: structured JSON and evidence-anchor constraints mitigate but do not eliminate them.",
+    "applies_to": [
+     "E-F1",
+     "E-F3",
+     "E-F4",
+     "E-F9",
+     "E-F10",
+     "E-F11"
+    ],
+    "link_reasons": {
+     "E-F1": "Fast-mode benchmark performance does not show that reports cannot steer the detector.",
+     "E-F3": "Section-wise checking does not eliminate instructions embedded in documents.",
+     "E-F4": "A more intensive audit workflow can still encounter document-level prompt injection.",
+     "E-F9": "Transfer to real reports does not establish robustness to embedded instructions.",
+     "E-F10": "Embedded instructions could affect the error evidence passed to the reviewer.",
+     "E-F11": "The review comparison does not establish robustness to document-level prompt injection."
+    }
+   },
+   "V-V5": {
+    "id": "V-V5",
+    "type": "CVT",
+    "source_id": "V5",
+    "limitation": "A detector finding that does not match an injected error may still identify a real problem.",
+    "quote": "Unlike standard classification settings, unmatched findings are not necessarily false positives, as even high-quality papers may surface reasonable but non-injected issues whose validity is difficult to conclusively determine.",
+    "applies_to": [
+     "E-F1",
+     "E-F8",
+     "E-F14"
+    ],
+    "link_reasons": {
+     "E-F1": "An unmatched Fast-mode finding is not necessarily a detector mistake.",
+     "E-F8": "Agreement on which detectors lead does not validate the treatment of unmatched findings.",
+     "E-F14": "The held-out labels may omit valid problems flagged by compact detectors."
+    }
+   },
+   "V-V6": {
+    "id": "V-V6",
+    "type": "CVT",
+    "source_id": "V6",
+    "limitation": "Error detectability may depend on whether the same model injected and checked the errors.",
+    "quote": "We also observe mild same-model detection bias, likely from stylistic artifacts. Therefore, all primary results average over eight synthesis models to reduce generator-specific effects.",
+    "applies_to": [
+     "E-F1",
+     "E-F3",
+     "E-F4"
+    ],
+    "link_reasons": {
+     "E-F1": "Fast-mode results may partly reflect the pairing of synthesis and detector models.",
+     "E-F3": "Standard-mode comparisons may depend on which model injected the errors.",
+     "E-F4": "Deep-mode coverage may partly reflect effects of using the same model for injection and detection."
+    }
+   },
+   "V-V7": {
+    "id": "V-V7",
+    "type": "CVT",
+    "source_id": "V7",
+    "limitation": "AI-generated reviews still align only modestly with human reviews of ICLR 2026 submissions.",
+    "quote": "Although absolute alignment remains limited, the gains indicate a structural shift toward evidence-anchored critique rather than merely more verbose reviewing.",
+    "applies_to": [
+     "E-F10",
+     "E-F11"
+    ],
+    "link_reasons": {
+     "E-F10": "Improvement over the baseline does not imply close agreement with human reviewers.",
+     "E-F11": "Relative gains over other automated reviews can coexist with limited human alignment."
+    }
+   },
+   "V-V8": {
+    "id": "V-V8",
+    "type": "CVT",
+    "source_id": "V8",
+    "limitation": "Scholarly retrieval in Deep mode may have indirectly exposed detectors to information from the original reports.",
+    "quote": "At evaluation time, most source candidates were unavailable on arXiv, limiting direct retrieval of the original uncorrupted paper, although indirect leakage cannot be ruled out.",
+    "applies_to": [
+     "E-F4",
+     "E-F6"
+    ],
+    "link_reasons": {
+     "E-F4": "Deep-mode coverage may partly reflect retrieved information about the original reports.",
+     "E-F6": "The category breakdown does not rule out an effect of indirect leakage through retrieval."
+    }
+   }
+  },
+  "dropped_links": [
+   {
+    "node": "C-C3",
+    "link": "E-F15",
+    "reason": "The stability check does not compare the compact detector with larger models or test the effect of post-training."
+   }
+  ],
+  "writing_rules": {
+   "E-F2": {
+    "chars": 234,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-135",
+     "-20"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F5": {
+    "chars": 224,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F6": {
+    "chars": 233,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F7": {
+    "chars": 235,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F8": {
+    "chars": 206,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F13": {
+    "chars": 243,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "ICML"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F15": {
+    "chars": 252,
+    "length_ok": false,
+    "numbers_not_on_card": [
+     "-31.77"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [
+     "ICML"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F16": {
+    "chars": 236,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F17": {
+    "chars": 226,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "ICML"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "Q-Q1": {
+    "chars": 54,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q2": {
+    "chars": 85,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q3": {
+    "chars": 42,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C1a": {
+    "chars": 67,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C1b": {
+    "chars": 77,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C1c": {
+    "chars": 90,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C1d": {
+    "chars": 93,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C2a": {
+    "chars": 91,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C2b": {
+    "chars": 89,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C2c": {
+    "chars": 112,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C3": {
+    "chars": 109,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C4": {
+    "chars": 81,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V1": {
+    "chars": 84,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V2": {
+    "chars": 104,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V3": {
+    "chars": 77,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V4": {
+    "chars": 112,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V5": {
+    "chars": 91,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V6": {
+    "chars": 89,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V7": {
+    "chars": 91,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V8": {
+    "chars": 112,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   }
+  },
+  "failed": false
+ },
+ "votes": {},
+ "finals": {
+  "E-F1": {
+   "node": {
+    "id": "E-F1",
+    "type": "EVD",
+    "source_id": "F1",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "Gemini-2.5-Pro and GPT-5 led Grok-4 at detecting injected errors in 46 NeurIPS AI research reports in Fast mode (F1 score: 41.4% and 40.6% vs. 36.1%).",
+    "quote": "Gemini-2.5-Pro and GPT-5 obtain the highest Macro-F1 scores (41.4% and 40.6%); GPT-5 reaches the highest EC (51.4%) by reporting more findings, while Gemini-2.5-Pro is more balanced in FP.",
+    "page": 7,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 150,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.774,
+     "numbers_in_source": 0.937
+    },
+    "score": 0.774,
+    "spread": 0.216
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F1",
+    "details": [
+     {
+      "detail": "Gemini-2.5-Pro and GPT-5 led Grok-4",
+      "verdict": "supported",
+      "words": "Gemini-2.5-Pro (41.4%) and GPT-5 (40.6%...) achieve the highest Macro-F1, followed by Grok-4 (36.1%)"
+     },
+     {
+      "detail": "detecting injected errors in 46 NeurIPS AI research reports in Fast mode",
+      "verdict": "supported",
+      "words": "In Fast-mode error detection on 46 NeurIPS 2025 papers corrupted by 8 synthesis models"
+     },
+     {
+      "detail": "F1 score: 41.4% and 40.6% vs. 36.1%",
+      "verdict": "partly",
+      "words": "Gemini-2.5-Pro and GPT-5 obtain the highest Macro-F1 scores (41.4% and 40.6%)"
+     }
+    ],
+    "overall": "minor",
+    "fix": "Specify 'Macro-F1 score' rather than 'F1 score'."
+   },
+   "status": "approved by JP"
+  },
+  "E-F3": {
+   "node": {
+    "id": "E-F3",
+    "type": "EVD",
+    "source_id": "F3",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "GPT-5 detected more injected errors in NeurIPS AI research reports in Standard mode than Gemini-2.5-Pro, Claude-Sonnet-4.5, O4-Mini, or Grok-4 (mean error coverage: 0.62 vs. 0.52, 0.47, 0.44, and 0.44; overall: 0.50).",
+    "quote": "Figure 6 shows that detectability also depends on the synthesis model: GPT-5 errors are most detectable on average, while Grok-4 errors are more concealed.",
+    "page": 7,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 217,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.829,
+     "numbers_in_source": 0.944
+    },
+    "score": 0.829,
+    "spread": 0.244
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F3",
+    "details": [
+     {
+      "detail": "GPT-5 detected more injected errors in NeurIPS AI research reports in Standard mode than Gemini-2.5-Pro, Claude-Sonnet-4.5, O4-Mini, or Grok-4",
+      "verdict": "supported",
+      "words": "Under Standard mode on the NeurIPS subset, average Error Coverage across five synthesis models is highest for GPT-5 (0.62), followed by Gemini-2.5-Pro (0.52), Claude-Sonnet-4.5 (0.47), O4-Mini (0.44), and Grok-4 (0.44)"
+     },
+     {
+      "detail": "mean error coverage: 0.62 vs. 0.52, 0.47, 0.44, and 0.44; overall: 0.50",
+      "verdict": "supported",
+      "words": "GPT-5 (0.62), followed by Gemini-2.5-Pro (0.52), Claude-Sonnet-4.5 (0.47), O4-Mini (0.44), and Grok-4 (0.44), with an overall average of 0.50"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F4": {
+   "node": {
+    "id": "E-F4",
+    "type": "EVD",
+    "source_id": "F4",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "Claude-Sonnet-4.5, Gemini-2.5-Pro, and GPT-5 found more injected errors in NeurIPS AI research reports in Deep than Standard or Fast mode (error coverage: 57.3% vs. 48.4% vs. 35.1%; 70.3% vs. 60.7% vs. 53.8%; 80.6% vs. 69.6% vs. 67.7%).",
+    "quote": "Across all model combinations, increasing analytical depth consistently improves coverage for most error categories.",
+    "page": 14,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 236,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.912,
+     "numbers_in_source": 0.976
+    },
+    "score": 0.912,
+    "spread": 0.049
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F4",
+    "details": [
+     {
+      "detail": "Claude-Sonnet-4.5, Gemini-2.5-Pro, and GPT-5 found more injected errors in NeurIPS AI research reports in Deep than Standard or Fast mode",
+      "verdict": "partly",
+      "words": "Increasing detection depth from Fast to Standard to Deep mode consistently raises overall Error Coverage across three tested detector–synthesizer pairs: Claude-Sonnet-4.5 on O4-Mini errors..., Gemini-2.5-Pro on GPT-5 errors..., and GPT-5 on GPT-5 errors"
+     },
+     {
+      "detail": "error coverage: 57.3% vs. 48.4% vs. 35.1%; 70.3% vs. 60.7% vs. 53.8%; 80.6% vs. 69.6% vs. 67.7%",
+      "verdict": "supported",
+      "words": "Claude-Sonnet-4.5 on O4-Mini errors (35.1%, 48.4%, 57.3%), Gemini-2.5-Pro on GPT-5 errors (53.8%, 60.7%, 70.3%), and GPT-5 on GPT-5 errors (67.7%, 69.6%, 80.6%)"
+     }
+    ],
+    "overall": "minor",
+    "fix": "Note that Claude-Sonnet-4.5 was evaluated on O4-Mini-synthesized errors while Gemini-2.5-Pro and GPT-5 were evaluated on GPT-5-synthesized errors."
+   },
+   "status": "approved by JP"
+  },
+  "E-F9": {
+   "node": {
+    "id": "E-F9",
+    "type": "EVD",
+    "source_id": "F9",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "GPT-5-2025-08-07 zero-shot checked 50 PubPeer research reports and matched more issues in Standard mode than with a global scan or section audit alone (soft issue coverage: 34.21% vs. 24.34% and 21.71%).",
+    "quote": "Standard (global scan + memory-guided section audit) 19 full + 14 partial 34.21 46.00",
+    "page": 7,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 203,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.911,
+     "numbers_in_source": 0.965
+    },
+    "score": 0.911,
+    "spread": 0.078
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F9",
+    "details": [
+     {
+      "detail": "GPT-5-2025-08-07 zero-shot checked 50 PubPeer research reports",
+      "verdict": "supported",
+      "words": "On 50 recent PubPeer-discussed papers with 76 silver issue labels using GPT-5-2025-08-07... Zero-shot transfer study"
+     },
+     {
+      "detail": "matched more issues in Standard mode than with a global scan or section audit alone",
+      "verdict": "supported",
+      "words": "the combined Standard setting achieves 34.21% soft issue coverage... outperforming Fast global scan (24.34% coverage...) and Standard without global scan (21.71% coverage...)"
+     },
+     {
+      "detail": "soft issue coverage: 34.21% vs. 24.34% and 21.71%",
+      "verdict": "supported",
+      "words": "Standard (global scan + memory-guided section audit) 19 full + 14 partial 34.21 46.00"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F10": {
+   "node": {
+    "id": "E-F10",
+    "type": "EVD",
+    "source_id": "F10",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "Bespoke PaperAudit-Review ranked 50 ICLR AI submissions closer to human reviewers than Baseline or DeepReview did (Spearman correlation: 0.142 vs. 0.119 and 0.075; pairwise accuracy: 0.557 vs. 0.545 and 0.529).",
+    "quote": "PaperAudit 0.148 0.142 0.109 0.557",
+    "page": 9,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 210,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.842,
+     "numbers_in_source": 0.952
+    },
+    "score": 0.842,
+    "spread": 0.258
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F10",
+    "details": [
+     {
+      "detail": "Bespoke PaperAudit-Review ranked 50 ICLR AI submissions closer to human reviewers than Baseline or DeepReview did",
+      "verdict": "supported",
+      "words": "On 50 randomly sampled ICLR 2026 submissions, PaperAudit-Review outperforms Baseline and DeepReview on all score-based human-alignment metrics"
+     },
+     {
+      "detail": "Spearman correlation: 0.142 vs. 0.119 and 0.075",
+      "verdict": "supported",
+      "words": "PaperAudit 0.148 0.142 0.109 0.557; Baseline 0.152 0.119 0.085 0.545; DeepReview 0.160 0.075 0.057 0.529"
+     },
+     {
+      "detail": "pairwise accuracy: 0.557 vs. 0.545 and 0.529",
+      "verdict": "supported",
+      "words": "Pairwise Accuracy 0.557 (vs. 0.545, 0.529)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F11": {
+   "node": {
+    "id": "E-F11",
+    "type": "EVD",
+    "source_id": "F11",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "Bespoke PaperAudit-Review covered more human-identified strengths and weaknesses on 50 ICLR AI submissions than Baseline or DeepReview did (strength coverage: 0.886 vs. 0.876 and 0.844; weakness coverage: 0.591 vs. 0.568 and 0.482).",
+    "quote": "PaperAudit 0.886 0.591 0.468 0.444",
+    "page": 9,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 232,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.9,
+     "numbers_in_source": 0.973
+    },
+    "score": 0.9,
+    "spread": 0.123
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F11",
+    "details": [
+     {
+      "detail": "Bespoke PaperAudit-Review covered more human-identified strengths and weaknesses on 50 ICLR AI submissions than Baseline or DeepReview did",
+      "verdict": "supported",
+      "words": "On 50 ICLR 2026 submissions, PaperAudit-Review improves coverage-based alignment with human reviews over Baseline and DeepReview"
+     },
+     {
+      "detail": "strength coverage: 0.886 vs. 0.876 and 0.844",
+      "verdict": "supported",
+      "words": "PaperAudit 0.886 0.591 0.468 0.444; Baseline 0.876 0.568 0.495 0.433; DeepReview 0.844 0.482 0.488 0.412"
+     },
+     {
+      "detail": "weakness coverage: 0.591 vs. 0.568 and 0.482",
+      "verdict": "supported",
+      "words": "Weakness Coverage 0.591 (vs. 0.568, 0.482)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F12": {
+   "node": {
+    "id": "E-F12",
+    "type": "EVD",
+    "source_id": "F12",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "Gemini-2.5-Pro and GPT-5 used bespoke PaperAudit-Review to score ICML AI research reports lower after GPT-5 or O4-Mini injected errors than before (mean scores out of 10: 6.31 and 6.07 vs. 6.81; 6.45 and 6.28 vs. 6.93).",
+    "quote": "Using 10-point review scores, corrupted papers receive lower ratings than originals, especially in technical quality and clarity (Appendix B.7; Table 9).",
+    "page": 8,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 219,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "ICML"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.863,
+     "numbers_in_source": 0.974
+    },
+    "score": 0.863,
+    "spread": 0.143
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F12",
+    "details": [
+     {
+      "detail": "Gemini-2.5-Pro and GPT-5 used bespoke PaperAudit-Review to score ICML AI research reports lower after GPT-5 or O4-Mini injected errors than before",
+      "verdict": "supported",
+      "words": "On the ICML branch of PaperAudit-Dataset (10-point scale), corrupted papers receive lower overall scores than originals across all methods"
+     },
+     {
+      "detail": "mean scores out of 10: 6.31 and 6.07 vs. 6.81; 6.45 and 6.28 vs. 6.93",
+      "verdict": "supported",
+      "words": "for Gemini-2.5-Pro, overall scores are 6.81 (Origin), 6.31 (GPT-5 synth), and 6.07 (O4-Mini synth)... for GPT-5, overall scores are 6.93 / 6.45 / 6.28"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F14": {
+   "node": {
+    "id": "E-F14",
+    "type": "EVD",
+    "source_id": "F14",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "Fine-tuned Qwen3-14B outperformed its base model at finding injected errors in 1,209 held-out ICML research report sections (Detection@1 F1 score: 55.8% vs. 18.5%; Detection@all F1 score: 60.2% vs. 42.0%).",
+    "quote": "Qwen3-8B after SFT+RL becomes comparable to larger general-purpose models, and Qwen3-14B reaches the best Detection@1 F1 (55.8%) under our fixed held-out protocol.",
+    "page": 9,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 205,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "ICML"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.843,
+     "numbers_in_source": 0.94
+    },
+    "score": 0.843,
+    "spread": 0.162
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F14",
+    "details": [
+     {
+      "detail": "Fine-tuned Qwen3-14B",
+      "verdict": "partly",
+      "words": "Trained on 5,161 ICLR/NeurIPS instances via SFT+RL... Qwen3-14B+SFT+RL"
+     },
+     {
+      "detail": "outperformed its base model at finding injected errors in 1,209 held-out ICML research report sections",
+      "verdict": "supported",
+      "words": "evaluated on 1,209 held-out ICML corrupted section-level samples, Qwen3-14B+SFT+RL achieves the highest F1"
+     },
+     {
+      "detail": "Detection@1 F1 score: 55.8% vs. 18.5%; Detection@all F1 score: 60.2% vs. 42.0%",
+      "verdict": "supported",
+      "words": "Detection@1 (55.8% F1... up from 18.5% base) and Detection@all (60.2% F1... up from 42.0% base)"
+     }
+    ],
+    "overall": "minor",
+    "fix": "Say 'Post-trained (SFT+RL) Qwen3-14B' instead of 'Fine-tuned Qwen3-14B' to reflect that reinforcement learning was also used."
+   },
+   "status": "approved by JP"
+  },
+  "E-F2": {
+   "node": {
+    "id": "E-F2",
+    "type": "EVD",
+    "source_id": "F2",
+    "tier": "secondary",
+    "statement": "Fast-mode error checks on 46 NeurIPS research reports and GPT-5.1 adjudication were estimated to cost $250-$400 at undiscounted public prices (3,680 runs and as many judge calls; 100-135 million input and 12-20 million output tokens).",
+    "quote": "At public API prices, excluding provider-specific discounts, the estimated total inference and adjudication cost is USD 250–400; the range reflects provider pricing, image-token accounting, and retry rates.",
+    "page": 7,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1"
+    ],
+    "link_reasons": {
+     "E-F1": "The estimate covers both detector runs and adjudication for the Fast-mode benchmark."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "proposed_clm": {
+     "clm": null,
+     "stance": "",
+     "why": "Benchmark run cost is not covered by any claim in this paper."
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 234,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-135",
+     "-20"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.865,
+     "numbers_in_source": 0.938
+    },
+    "score": 0.865,
+    "spread": 0.177
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F2",
+    "details": [
+     {
+      "detail": "Fast-mode error checks on 46 NeurIPS research reports and GPT-5.1 adjudication were estimated to cost $250-$400 at undiscounted public prices",
+      "verdict": "supported",
+      "words": "At public API prices, excluding provider-specific discounts, the estimated total inference and adjudication cost is USD 250–400"
+     },
+     {
+      "detail": "3,680 runs and as many judge calls",
+      "verdict": "supported",
+      "words": "The full evaluation grid contains 10 × 8 × 46 = 3,680 detector runs and 3,680 GPT-5.1 adjudication calls."
+     },
+     {
+      "detail": "100-135 million input and 12-20 million output tokens",
+      "verdict": "supported",
+      "words": "this corresponds to approximately 100–135M input tokens and 12–20M output tokens."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F5": {
+   "node": {
+    "id": "E-F5",
+    "type": "EVD",
+    "source_id": "F5",
+    "tier": "secondary",
+    "statement": "Claude-Sonnet-4.5, Gemini-2.5-Pro, and GPT-5 caught fewer cross-section errors in NeurIPS research reports without shared memory than with it (error coverage: 46.4% vs. 56.5%; 51.4% vs. 58.3%; 61.2% vs. 66.5%, respectively).",
+    "quote": "Notably, removing global memory leads to a consistent drop in coverage, particularly for cross-section consistency errors (CS*), underscoring the role of document-level context in reliable error detection.",
+    "page": 14,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F3",
+     "E-F4"
+    ],
+    "link_reasons": {
+     "E-F3": "The memory ablation isolates the contribution of document-wide context to Standard-mode coverage.",
+     "E-F4": "The memory ablation shows why cross-section errors are a useful test of workflows that use document-wide context."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 224,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.927,
+     "numbers_in_source": 0.971
+    },
+    "score": 0.927,
+    "spread": 0.053
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F5",
+    "details": [
+     {
+      "detail": "Claude-Sonnet-4.5, Gemini-2.5-Pro, and GPT-5 caught fewer cross-section errors in NeurIPS research reports without shared memory than with it",
+      "verdict": "supported",
+      "words": "Notably, removing global memory leads to a consistent drop in coverage, particularly for cross-section consistency errors (CS*)"
+     },
+     {
+      "detail": "error coverage: 46.4% vs. 56.5%; 51.4% vs. 58.3%; 61.2% vs. 66.5%, respectively",
+      "verdict": "supported",
+      "words": "reduces cross-section consistency error (CS*) coverage (56.5% to 46.4%, 58.3% to 51.4%, and 66.5% to 61.2%, respectively)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F6": {
+   "node": {
+    "id": "E-F6",
+    "type": "EVD",
+    "source_id": "F6",
+    "tier": "secondary",
+    "statement": "GPT-5 in Deep mode caught fewer of its own injected claim distortions and instances of rhetoric bias than fabricated references or method logic errors in NeurIPS research reports (error coverage: 62.0% and 63.8% vs. 93.1% and 89.4%).",
+    "quote": "Deep 80.6 62.0 75.8 89.1 78.4 86.0 89.4 93.1 63.8 73.7",
+    "page": 16,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F4"
+    ],
+    "link_reasons": {
+     "E-F4": "The category breakdown shows which injected errors Deep mode found more and less reliably."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "proposed_clm": {
+     "clm": "C-C1a",
+     "stance": "supports",
+     "why": "Some error types like distortions and rhetoric bias are often missed."
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 233,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.868,
+     "numbers_in_source": 0.974
+    },
+    "score": 0.868,
+    "spread": 0.046
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F6",
+    "details": [
+     {
+      "detail": "GPT-5 in Deep mode caught fewer of its own injected claim distortions and instances of rhetoric bias than fabricated references or method logic errors in NeurIPS research reports",
+      "verdict": "supported",
+      "words": "in Deep mode for GPT-5 on GPT-5 errors, Claim Distortion (62.0%) and Rhetoric Bias (63.8%) have the lowest coverage, whereas Reference Fabrication (93.1%), Method Logic (89.4%)... achieve the highest coverage"
+     },
+     {
+      "detail": "error coverage: 62.0% and 63.8% vs. 93.1% and 89.4%",
+      "verdict": "supported",
+      "words": "Deep 80.6 62.0 75.8 89.1 78.4 86.0 89.4 93.1 63.8 73.7"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F7": {
+   "node": {
+    "id": "E-F7",
+    "type": "EVD",
+    "source_id": "F7",
+    "tier": "secondary",
+    "statement": "Five machine learning and language processing PhD students checked tampered NeurIPS passages in context and identified GPT-5.1's injected errors more often than O4-Mini's (human detection rate: 89.7% vs. 71.4%; overall average: 82.1%).",
+    "quote": "As shown in Table 2, they identify 82.1% of injected errors on average, supporting the logical groundedness and identifiability of the benchmark rather than indistinguishability from natural author errors.",
+    "page": 8,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F3",
+     "E-F4"
+    ],
+    "link_reasons": {
+     "E-F1": "The passage check shows that humans could recognize many of the injected errors used in the Fast-mode benchmark.",
+     "E-F3": "The passage check tests whether humans could recognize the kinds of injected errors used in Standard mode.",
+     "E-F4": "The passage check helps establish that the injected errors used in Deep mode are recognizable from manuscript context."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "proposed_clm": {
+     "clm": null,
+     "stance": "",
+     "why": "Human check of benchmark validity; no claim is about benchmark quality."
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 235,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.843,
+     "numbers_in_source": 0.959
+    },
+    "score": 0.843,
+    "spread": 0.193
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F7",
+    "details": [
+     {
+      "detail": "Five machine learning and language processing PhD students checked tampered NeurIPS passages in context",
+      "verdict": "supported",
+      "words": "Five PhD students with ML/NLP research backgrounds judged whether each tampered passage was identifiable as an error from its original paper context, without external knowledge."
+     },
+     {
+      "detail": "identified GPT-5.1's injected errors more often than O4-Mini's",
+      "verdict": "supported",
+      "words": "89.7% (GPT-5.1)... and 71.4% (O4-Mini)"
+     },
+     {
+      "detail": "human detection rate: 89.7% vs. 71.4%; overall average: 82.1%",
+      "verdict": "supported",
+      "words": "Human Detection Rate (%) 89.7 84.5 75.5 89.5 71.4 82.1"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F8": {
+   "node": {
+    "id": "E-F8",
+    "type": "EVD",
+    "source_id": "F8",
+    "tier": "secondary",
+    "statement": "Gemini-2.5-Pro and GPT-5 led Fast-mode error detection on NeurIPS research reports across judges (average F1 score: 48.6% and 47.5% vs. 41.3% for Grok-4, 41.0% for Claude-Sonnet-4.5, and 39.2% for O4-Mini).",
+    "quote": "Average 48.6 47.5 41.3 41.0 39.2",
+    "page": 14,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1"
+    ],
+    "link_reasons": {
+     "E-F1": "Swapping judges changed absolute scores but preserved the lead of the same two Fast-mode detectors."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "proposed_clm": {
+     "clm": "C-C1a",
+     "stance": "supports",
+     "why": "Even top models score under half F1, so detection is hard."
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 206,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.853,
+     "numbers_in_source": 0.955
+    },
+    "score": 0.853,
+    "spread": 0.151
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F8",
+    "details": [
+     {
+      "detail": "Gemini-2.5-Pro and GPT-5 led Fast-mode error detection on NeurIPS research reports across judges",
+      "verdict": "supported",
+      "words": "In a judge-swap experiment on Fast-mode NeurIPS detections across five detectors... Gemini-2.5-Pro and GPT-5 consistently outperforming others."
+     },
+     {
+      "detail": "average F1 score: 48.6% and 47.5% vs. 41.3% for Grok-4, 41.0% for Claude-Sonnet-4.5, and 39.2% for O4-Mini",
+      "verdict": "partly",
+      "words": "Average 48.6 47.5 41.3 41.0 39.2"
+     }
+    ],
+    "overall": "minor",
+    "fix": "Specify 'average Macro-F1 score' rather than 'average F1 score'."
+   },
+   "status": "approved by JP"
+  },
+  "E-F13": {
+   "node": {
+    "id": "E-F13",
+    "type": "EVD",
+    "source_id": "F13",
+    "tier": "secondary",
+    "statement": "GPT-5 with PaperAudit-Review scored reports lower than baseline GPT-5 most strongly in association with method logic errors on synthetic ICML reports and claim distortion on real ICLR submissions (score-drop lift: 1.52 and 1.88, respectively).",
+    "quote": "Claim Distortion 5 0.33 1.88 15",
+    "page": 18,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F10",
+     "E-F12"
+    ],
+    "link_reasons": {
+     "E-F10": "The analysis identifies which detected errors were most closely associated with lower scores on real submissions.",
+     "E-F12": "The analysis identifies which injected errors were most closely associated with lower scores on synthetic reports."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 243,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "ICML"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.848,
+     "numbers_in_source": 0.948
+    },
+    "score": 0.848,
+    "spread": 0.077
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F13",
+    "details": [
+     {
+      "detail": "GPT-5 with PaperAudit-Review scored reports lower than baseline GPT-5 most strongly in association with method logic errors on synthetic ICML reports and claim distortion on real ICLR submissions",
+      "verdict": "supported",
+      "words": "GPT-5 PaperAudit-Review compared against GPT-5 baseline reviews... on ICML 2025 synthetic errors, Method Logic Errors (drop rate 0.26, lift 1.52)... have the highest lift; on real ICLR 2026 submissions, Claim Distortion (drop rate 0.33, lift 1.88)... have the highest lift"
+     },
+     {
+      "detail": "score-drop lift: 1.52 and 1.88, respectively",
+      "verdict": "supported",
+      "words": "Method Logic Errors 9 0.26 1.52 35; Claim Distortion 5 0.33 1.88 15"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F15": {
+   "node": {
+    "id": "E-F15",
+    "type": "EVD",
+    "source_id": "F15",
+    "tier": "secondary",
+    "statement": "Post-trained Qwen3-1.7B found injected errors in sections of ICML research reports with little variation across three training seeds or reward settings (Detection@all F1 score: 31.70% with a 0.62-point standard deviation; 30.13-31.77% across settings).",
+    "quote": "For Qwen3-1.7B SFT+RL, three seeds yield 30.08±0.55 EC, 33.56±0.65 FP, and 31.70±0.62 F1 under Detection@all.",
+    "page": 21,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F14"
+    ],
+    "link_reasons": {
+     "E-F14": "The smaller-model check shows how much detection performance varied across seeds and reward settings."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "proposed_clm": {
+     "clm": "C-C1d",
+     "stance": "supports",
+     "why": "Post-trained small model gives stable detection across seeds and settings."
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 252,
+    "length_ok": false,
+    "numbers_not_on_card": [
+     "-31.77"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [
+     "ICML"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.672,
+     "numbers_in_source": 0.797
+    },
+    "score": 0.672,
+    "spread": 0.545
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F15",
+    "details": [
+     {
+      "detail": "Post-trained Qwen3-1.7B found injected errors in sections of ICML research reports with little variation across three training seeds or reward settings",
+      "verdict": "supported",
+      "words": "In a smaller-backbone stability check across 3 seeds, Qwen3-1.7B SFT+RL achieves... and varying reward weights (wp, wc) yields stable Detection@all F1"
+     },
+     {
+      "detail": "Detection@all F1 score: 31.70% with a 0.62-point standard deviation; 30.13-31.77% across settings",
+      "verdict": "supported",
+      "words": "For Qwen3-1.7B SFT+RL, three seeds yield 30.08±0.55 EC, 33.56±0.65 FP, and 31.70±0.62 F1 under Detection@all... stable Detection@all F1 (30.13%–31.77%)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F16": {
+   "node": {
+    "id": "E-F16",
+    "type": "EVD",
+    "source_id": "F16",
+    "tier": "secondary",
+    "statement": "Llama3.2-3B, Qwen3-8B, and Qwen3-14B trained to find errors in ICLR and NeurIPS report sections took longer for reinforcement learning than supervised fine-tuning (2, 4, and 7 hours on eight H100s vs. 0.5, 2, and 3 hours on four H100s).",
+    "quote": "SFT was conducted on 4 NVIDIA H100 GPUs (0.5h / 2h / 3h for the 3B / 8B / 14B models), while RL used 8 H100 GPUs (2h / 4h / 7h).",
+    "page": 21,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F14"
+    ],
+    "link_reasons": {
+     "E-F14": "The training times show the compute required to post-train the compact detectors."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "proposed_clm": {
+     "clm": null,
+     "stance": "",
+     "why": "Training time cost matches no claim in this paper."
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 236,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.924,
+     "numbers_in_source": 0.965
+    },
+    "score": 0.924,
+    "spread": 0.103
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F16",
+    "details": [
+     {
+      "detail": "Llama3.2-3B, Qwen3-8B, and Qwen3-14B trained to find errors in ICLR and NeurIPS report sections",
+      "verdict": "supported",
+      "words": "5,161 ICLR/NeurIPS synthetic section-level training instances... Llama3.2-3B, Qwen3-8B, and Qwen3-14B trained with LoRA SFT and GRPO RL"
+     },
+     {
+      "detail": "took longer for reinforcement learning than supervised fine-tuning (2, 4, and 7 hours on eight H100s vs. 0.5, 2, and 3 hours on four H100s)",
+      "verdict": "supported",
+      "words": "SFT was conducted on 4 NVIDIA H100 GPUs (0.5h / 2h / 3h for the 3B / 8B / 14B models), while RL used 8 H100 GPUs (2h / 4h / 7h)."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F17": {
+   "node": {
+    "id": "E-F17",
+    "type": "EVD",
+    "source_id": "F17",
+    "tier": "tertiary",
+    "statement": "The benchmark used 220 AI research reports from ICLR, ICML, and NeurIPS, and filtering reduced the average from about 15 injected errors to more than 10 retained errors per report (over 2,200 retained across eight categories).",
+    "quote": "Each paper contains approximately 15 injected errors on average, of which over 10 valid errors are retained after filtering and quality control.",
+    "page": 4,
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "link_reasons": {},
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "proposed_clm": {
+     "clm": null,
+     "stance": "",
+     "why": "Describes benchmark size and filtering; no claim covers it."
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 226,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "ICML"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.744,
+     "numbers_in_source": 0.938
+    },
+    "score": 0.744,
+    "spread": 0.189
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F17",
+    "details": [
+     {
+      "detail": "The benchmark used 220 AI research reports from ICLR, ICML, and NeurIPS",
+      "verdict": "supported",
+      "words": "The dataset comprises 220 papers: 107 from ICLR, 67 from ICML, and 46 from NeurIPS."
+     },
+     {
+      "detail": "filtering reduced the average from about 15 injected errors to more than 10 retained errors per report",
+      "verdict": "supported",
+      "words": "Each paper contains approximately 15 injected errors on average, of which over 10 valid errors are retained after filtering and quality control."
+     },
+     {
+      "detail": "over 2,200 retained across eight categories",
+      "verdict": "supported",
+      "words": "with over 2,200 retained synthetic errors (>10 valid errors per paper from ~15 injected) across 8 categories"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "Q-Q1": {
+   "node": {
+    "id": "Q-Q1",
+    "type": "QUE",
+    "source_id": "Q1",
+    "title": "How well can LLMs identify errors in research reports?",
+    "original_wording": "We introduce PaperAudit-Bench, a benchmark for evaluating paper-level error detection and error-aware automated review.",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 54,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "approved by JP"
+  },
+  "Q-Q2": {
+   "node": {
+    "id": "Q-Q2",
+    "type": "QUE",
+    "source_id": "Q2",
+    "title": "Does identifying errors first help LLM reviews agree more closely with human reviews?",
+    "original_wording": "This gap motivates a benchmark for both diagnostic assessment of LLM error-detection capability and systematic study of how detection affects downstream review quality.",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 85,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "approved by JP"
+  },
+  "Q-Q3": {
+   "node": {
+    "id": "Q-Q3",
+    "type": "QUE",
+    "source_id": "Q3",
+    "title": "How well can LLMs review research reports?",
+    "original_wording": "To address this gap, we introduce PaperAudit-Bench, a benchmark for auditing scientific papers and evaluating the critical assessment behavior of automated peer review systems.",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 42,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "approved by JP"
+  },
+  "C-C1a": {
+   "node": {
+    "id": "C-C1a",
+    "type": "CLM",
+    "source_id": "C1",
+    "statement": "LLMs struggle to find errors scattered throughout research reports.",
+    "quote": "sparse, distributed errors remain challenging",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q3"
+    ],
+    "supports": [
+     "E-F1",
+     "E-F3",
+     "E-F4"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim identifies a kind of error that LLMs struggle to detect.",
+     "Q-Q3": "Missing scattered errors limits the technical scrutiny an LLM review can provide.",
+     "E-F1": "Fast-mode results show the difficulty of finding injected errors across full reports.",
+     "E-F3": "Standard-mode results show how much of the injected error set remains undetected.",
+     "E-F4": "Deep-mode results show that more intensive checking still misses some errors."
+    },
+    "link_checked": true,
+    "link_doubts": {
+     "Q-Q3": "Detecting injected errors is only one part of reviewing a report, so this answers a broader question only loosely."
+    },
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "link_stance": {
+     "Q-Q1": {
+      "stance": "refutes",
+      "why": "Says LLMs struggle with scattered errors, a negative answer on how well they find errors."
+     },
+     "Q-Q3": {
+      "stance": "refutes",
+      "why": "Reports a shortfall in LLM error finding, which lowers how well LLMs can review."
+     },
+     "E-F1": {
+      "stance": "supports",
+      "why": "Best F1 is only about 41%, so many injected errors are still missed."
+     },
+     "E-F3": {
+      "stance": "supports",
+      "why": "Overall coverage is about half, so many scattered errors go unfound."
+     },
+     "E-F4": {
+      "stance": "refutes",
+      "why": "Deeper analysis raises coverage a lot, softening the claim of struggle."
+     }
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 67,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C1a",
+    "details": [
+     {
+      "detail": "LLMs struggle to find errors scattered throughout research reports",
+      "verdict": "supported",
+      "words": "Experiments show that sparse, distributed errors remain challenging"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "C-C1b": {
+   "node": {
+    "id": "C-C1b",
+    "type": "CLM",
+    "source_id": "C1",
+    "statement": "Structured error checks help LLMs find scientific errors in research reports.",
+    "quote": "structured detection, global context, and post-trained compact detectors improve evidence-grounded auditing",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q3"
+    ],
+    "supports": [
+     "E-F1",
+     "E-F3",
+     "E-F4"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim describes how structured checking changes error detection.",
+     "Q-Q3": "Finding errors is part of critically assessing a research report.",
+     "E-F1": "Fast mode provides a baseline for comparing more structured error checks.",
+     "E-F3": "Standard mode tests a structured approach to checking reports for errors.",
+     "E-F4": "Deep mode tests a more intensive structured approach to error detection."
+    },
+    "link_checked": true,
+    "link_doubts": {
+     "Q-Q3": "Error finding is only one part of reviewing a report, so this is a loose match to the broader question.",
+     "E-F1": "E-F1 compares detector models in Fast mode and does not compare structured with unstructured checks, so it only loosely bears on the claim.",
+     "E-F3": "E-F3 compares which synthesis model's errors are most detectable and does not test whether structured checking helps."
+    },
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "link_stance": {
+     "Q-Q1": {
+      "stance": "supports",
+      "why": "Says structured checks help LLMs find errors, a positive answer."
+     },
+     "Q-Q3": {
+      "stance": "supports",
+      "why": "Better error finding with structure suggests LLMs can review reasonably well."
+     },
+     "E-F1": {
+      "stance": "refutes",
+      "why": "Low top scores in this mode qualify how much structured checks help."
+     },
+     "E-F3": {
+      "stance": "refutes",
+      "why": "Only partial coverage and large model gaps qualify the claim of help."
+     },
+     "E-F4": {
+      "stance": "supports",
+      "why": "Deeper structured analysis consistently finds more injected errors."
+     }
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 77,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C1b",
+    "details": [
+     {
+      "detail": "Structured error checks help LLMs find scientific errors in research reports",
+      "verdict": "supported",
+      "words": "while structured detection, global context, and post-trained compact detectors improve evidence-grounded auditing"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "C-C1c": {
+   "node": {
+    "id": "C-C1c",
+    "type": "CLM",
+    "source_id": "C1",
+    "statement": "Document-wide context helps LLMs find inconsistencies across sections of research reports.",
+    "quote": "structured detection, global context, and post-trained compact detectors improve evidence-grounded auditing",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q3"
+    ],
+    "supports": [
+     "E-F5"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim identifies when seeing the full document helps error detection.",
+     "Q-Q3": "Checking whether sections agree is part of critically reviewing a research report.",
+     "E-F5": "Removing shared document memory reduced detection of cross-section inconsistencies."
+    },
+    "link_checked": true,
+    "link_doubts": {
+     "Q-Q3": "Cross-section consistency is a narrow part of reviewing a report, so this is a loose match to the broader question."
+    },
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "link_stance": {
+     "Q-Q1": {
+      "stance": "supports",
+      "why": "Says document-wide context helps LLMs find cross-section inconsistencies."
+     },
+     "Q-Q3": {
+      "stance": "supports",
+      "why": "Context-aided error detection shows a working review capability."
+     },
+     "E-F5": {
+      "stance": "supports",
+      "why": "Removing shared memory cuts cross-section error coverage."
+     }
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 90,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C1c",
+    "details": [
+     {
+      "detail": "Document-wide context helps LLMs find inconsistencies across sections of research reports",
+      "verdict": "supported",
+      "words": "global context... improve evidence-grounded auditing; Notably, removing global memory leads to a consistent drop in coverage, particularly for cross-section consistency errors (CS*)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "C-C1d": {
+   "node": {
+    "id": "C-C1d",
+    "type": "CLM",
+    "source_id": "C1",
+    "statement": "Post-training helps compact LLMs find scientific errors using evidence from research reports.",
+    "quote": "post-trained compact detectors improve evidence-grounded auditing",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q3"
+    ],
+    "supports": [
+     "E-F14"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim identifies post-training as a way to improve compact models' error detection.",
+     "Q-Q3": "Grounding error findings in the report supports critical assessment.",
+     "E-F14": "The held-out evaluation compares compact detectors before and after post-training."
+    },
+    "link_checked": true,
+    "link_doubts": {
+     "Q-Q3": "Post-trained error detection is a narrow slice of reviewing, so it only loosely answers the broader question."
+    },
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "link_stance": {
+     "Q-Q1": {
+      "stance": "supports",
+      "why": "Says post-training helps small LLMs find errors, a positive answer."
+     },
+     "Q-Q3": {
+      "stance": "supports",
+      "why": "Trained detectors that work show LLMs can audit reports well."
+     },
+     "E-F14": {
+      "stance": "supports",
+      "why": "Fine-tuned model clearly beats its base at finding injected errors."
+     }
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 93,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C1d",
+    "details": [
+     {
+      "detail": "Post-training helps compact LLMs find scientific errors using evidence from research reports",
+      "verdict": "supported",
+      "words": "post-trained compact detectors improve evidence-grounded auditing"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "C-C2a": {
+   "node": {
+    "id": "C-C2a",
+    "type": "CLM",
+    "source_id": "C2",
+    "statement": "LLMs give more conservative review scores when they use evidence of errors from the report.",
+    "quote": "Conditioning review generation on explicit, manuscript-grounded error evidence produces more conservative and discriminative assessments",
+    "answers_QUE": [
+     "Q-Q3"
+    ],
+    "supports": [
+     "E-F12",
+     "E-F13"
+    ],
+    "link_reasons": {
+     "Q-Q3": "The claim describes how manuscript evidence changes the scores LLM reviewers assign.",
+     "E-F12": "The review experiment compares scores with and without explicit error evidence.",
+     "E-F13": "The score-drop analysis links lower scores to specific types of detected error."
+    },
+    "link_checked": true,
+    "link_doubts": {
+     "E-F12": "E-F12 compares scores on original and error-injected reports, not reviews with and without explicit error evidence, so the stated reason does not hold.",
+     "E-F13": "E-F13 relates score drops to error categories, which is only an indirect match for the claim that error evidence makes scores more conservative."
+    },
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "link_stance": {
+     "Q-Q3": {
+      "stance": "supports",
+      "why": "Error-grounded reviews give more careful scores, a positive review outcome."
+     },
+     "E-F12": {
+      "stance": "supports",
+      "why": "Scores drop after errors are injected, so reviews grow more conservative."
+     },
+     "E-F13": {
+      "stance": "supports",
+      "why": "Error-aware GPT-5 gives lower scores than baseline, a more conservative view."
+     }
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 91,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C2a",
+    "details": [
+     {
+      "detail": "LLMs give more conservative review scores when they use evidence of errors from the report",
+      "verdict": "supported",
+      "words": "Conditioning review generation on explicit, manuscript-grounded error evidence produces more conservative and discriminative assessments"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "C-C2b": {
+   "node": {
+    "id": "C-C2b",
+    "type": "CLM",
+    "source_id": "C2",
+    "statement": "LLMs distinguish research reports more sharply when their reviews use evidence of errors.",
+    "quote": "Conditioning review generation on explicit, manuscript-grounded error evidence produces more conservative and discriminative assessments",
+    "answers_QUE": [
+     "Q-Q3"
+    ],
+    "supports": [
+     "E-F12",
+     "E-F13"
+    ],
+    "link_reasons": {
+     "Q-Q3": "The claim describes how error evidence helps LLM reviews distinguish between reports.",
+     "E-F12": "The synthetic-error comparison tests whether evidence of errors makes reviews more discriminating.",
+     "E-F13": "Score reductions were associated more strongly with some error categories than with others."
+    },
+    "link_checked": true,
+    "link_doubts": {
+     "E-F13": "Which error categories drive score drops does not directly show that reviews separate reports more sharply, so the match is loose."
+    },
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "link_stance": {
+     "Q-Q3": {
+      "stance": "supports",
+      "why": "Error evidence lets LLM reviews tell reports apart more sharply."
+     },
+     "E-F13": {
+      "stance": "supports",
+      "why": "Score drops depend on the error type, so reviews separate reports more."
+     }
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 89,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C2b",
+    "details": [
+     {
+      "detail": "LLMs distinguish research reports more sharply when their reviews use evidence of errors",
+      "verdict": "supported",
+      "words": "Conditioning review generation on explicit, manuscript-grounded error evidence produces more conservative and discriminative assessments"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "C-C2c": {
+   "node": {
+    "id": "C-C2c",
+    "type": "CLM",
+    "source_id": "C2",
+    "statement": "LLM reviews grounded in manuscript errors align more closely with human reviews than baseline automated reviews.",
+    "quote": "Conditioning review generation on explicit, manuscript-grounded error evidence produces more conservative and discriminative assessments that align more closely with human judgments than representative automated-review baselines.",
+    "answers_QUE": [
+     "Q-Q2",
+     "Q-Q3"
+    ],
+    "supports": [
+     "E-F10",
+     "E-F11"
+    ],
+    "link_reasons": {
+     "Q-Q2": "The claim directly compares human alignment with and without manuscript-grounded error evidence.",
+     "Q-Q3": "Agreement with human reviewers is one measure of how well LLMs review reports.",
+     "E-F10": "The comparison with human reviewers measures alignment for error-aware reviews.",
+     "E-F11": "The automated-review comparison tests whether the alignment gain holds against other baselines."
+    },
+    "link_checked": true,
+    "link_doubts": {
+     "E-F11": "E-F11 measures coverage of human-identified strengths and weaknesses, which is related to alignment but not the same measure, so the match is loose."
+    },
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "link_stance": {
+     "Q-Q2": {
+      "stance": "supports",
+      "why": "Directly says error-grounded reviews agree more with human reviews."
+     },
+     "Q-Q3": {
+      "stance": "supports",
+      "why": "Closer agreement with humans is a positive answer on review quality."
+     },
+     "E-F10": {
+      "stance": "supports",
+      "why": "Error-grounded review ranks papers closer to human reviewers."
+     },
+     "E-F11": {
+      "stance": "supports",
+      "why": "It covers more human-noted strengths and weaknesses than baselines."
+     }
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 112,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C2c",
+    "details": [
+     {
+      "detail": "LLM reviews grounded in manuscript errors align more closely with human reviews than baseline automated reviews",
+      "verdict": "supported",
+      "words": "Conditioning review generation on explicit, manuscript-grounded error evidence produces more conservative and discriminative assessments that align more closely with human judgments than representative automated-review baselines."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "C-C3": {
+   "node": {
+    "id": "C-C3",
+    "type": "CLM",
+    "source_id": "C3",
+    "statement": "Post-training helps compact LLMs match or surpass larger general-purpose models at finding scientific errors.",
+    "quote": "Table 5 shows that SFT and RL consistently improve all three backbones. Qwen3-8B after SFT+RL becomes comparable to larger general-purpose models, and Qwen3-14B reaches the best Detection@1 F1 (55.8%) under our fixed held-out protocol.",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q3"
+    ],
+    "supports": [
+     "E-F14"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim compares the error detection of post-trained compact models with that of larger models.",
+     "Q-Q3": "The comparison shows what compact models can contribute to technical checks during review.",
+     "E-F14": "The held-out comparison tests whether post-trained compact detectors can compete with larger models."
+    },
+    "link_checked": true,
+    "link_doubts": {
+     "Q-Q3": "Compact detectors' error finding is a narrow part of reviewing, so this is a loose match to the broader question.",
+     "E-F14": "E-F14 compares fine-tuned Qwen3-14B only with its own base model, not with larger general-purpose models, so it does not show matching or surpassing them."
+    },
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "link_stance": {
+     "Q-Q1": {
+      "stance": "supports",
+      "why": "Small post-trained models match or beat larger ones at finding errors."
+     },
+     "Q-Q3": {
+      "stance": "supports",
+      "why": "Strong detection by compact models points to capable LLM reviewing."
+     },
+     "E-F14": {
+      "stance": "supports",
+      "why": "Post-trained compact model reaches the best Detection@1 F1 score."
+     }
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 109,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C3",
+    "details": [
+     {
+      "detail": "Post-training helps compact LLMs match or surpass larger general-purpose models at finding scientific errors",
+      "verdict": "partly",
+      "words": "allowing compact models to rival or surpass larger general-purpose LLMs under a balanced coverage-precision trade-off"
+     }
+    ],
+    "overall": "minor",
+    "fix": "Add the qualifier 'on balanced precision-coverage (F1) metrics' since larger models still achieve higher raw error coverage under Detection@all."
+   },
+   "status": "approved by JP"
+  },
+  "C-C4": {
+   "node": {
+    "id": "C-C4",
+    "type": "CLM",
+    "source_id": "C4",
+    "statement": "LLM error checks can help authors audit their research reports before submission.",
+    "quote": "Deployment on ScienceOne further demonstrates practical utility for assistive pre-submission self-auditing.",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q3"
+    ],
+    "supports": [
+     "E-F9"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim describes an assistive use for detecting errors in research reports.",
+     "Q-Q3": "The claim limits the practical role to assisting an author's own review.",
+     "E-F9": "Transfer to reports discussed on PubPeer tests detection against naturally occurring issues."
+    },
+    "link_checked": true,
+    "link_doubts": {
+     "Q-Q3": "The claim is about an assistive pre-submission use, which only loosely answers how well LLMs review reports.",
+     "E-F9": "E-F9 compares detection modes on PubPeer reports and does not test use by authors before submission, so it supports the claim only loosely."
+    },
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "link_stance": {
+     "Q-Q1": {
+      "stance": "supports",
+      "why": "Says error checks are useful for authors, a positive answer."
+     },
+     "Q-Q3": {
+      "stance": "supports",
+      "why": "Practical pre-submission use shows LLMs can review usefully."
+     },
+     "E-F9": {
+      "stance": "supports",
+      "why": "Matched real PubPeer issues, showing use for pre-submission auditing."
+     }
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 81,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C4",
+    "details": [
+     {
+      "detail": "LLM error checks can help authors audit their research reports before submission",
+      "verdict": "supported",
+      "words": "Deployment on ScienceOne further demonstrates practical utility for assistive pre-submission self-auditing."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "V-V1": {
+   "node": {
+    "id": "V-V1",
+    "type": "CVT",
+    "source_id": "V1",
+    "limitation": "The benchmark covers only English-language AI and machine learning research reports.",
+    "quote": "PaperAudit-Bench currently focuses on English AI/ML papers. Extending it to other disciplines, languages, and multimodal evidence would broaden its applicability and may require domain-specific error taxonomies and evaluation criteria.",
+    "applies_to": [
+     "E-F1",
+     "E-F3",
+     "E-F4",
+     "E-F10",
+     "E-F11",
+     "E-F12",
+     "E-F14"
+    ],
+    "link_reasons": {
+     "E-F1": "Fast-mode performance may not transfer to reports in other fields or languages.",
+     "E-F3": "Standard-mode performance was tested within a narrow field and language scope.",
+     "E-F4": "Deep-mode performance does not establish accuracy in other fields or languages.",
+     "E-F10": "Alignment with human reviewers may differ in other fields or languages.",
+     "E-F11": "Comparisons with automated review baselines may not transfer beyond this corpus.",
+     "E-F12": "Review responses to errors may differ in other fields or languages.",
+     "E-F14": "The compact detectors were not benchmarked across fields or languages."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 84,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V1",
+    "details": [
+     {
+      "detail": "The benchmark covers only English-language AI and machine learning research reports",
+      "verdict": "supported",
+      "words": "PaperAudit-Bench currently focuses on English AI/ML papers."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "V-V2": {
+   "node": {
+    "id": "V-V2",
+    "type": "CVT",
+    "source_id": "V2",
+    "limitation": "Neither the injected labels nor the PubPeer annotations cover all naturally occurring scientific errors.",
+    "quote": "Synthetic injection provides reproducible labels and systematic coverage, but does not capture every form of naturally occurring scientific error. Our PubPeer transfer study offers a complementary real-error reference point, although these annotations are not exhaustive.",
+    "applies_to": [
+     "E-F1",
+     "E-F3",
+     "E-F4",
+     "E-F9",
+     "E-F14"
+    ],
+    "link_reasons": {
+     "E-F1": "Performance on injected errors does not establish coverage of naturally occurring errors.",
+     "E-F3": "Standard-mode coverage reflects the errors represented in the synthetic labels.",
+     "E-F4": "Deep-mode coverage can miss kinds of real errors absent from the benchmark.",
+     "E-F9": "PubPeer annotations do not list every real issue in the reports.",
+     "E-F14": "Held-out synthetic errors do not test every kind of error a compact detector might encounter."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 104,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V2",
+    "details": [
+     {
+      "detail": "Neither the injected labels nor the PubPeer annotations cover all naturally occurring scientific errors",
+      "verdict": "supported",
+      "words": "Synthetic injection provides reproducible labels and systematic coverage, but does not capture every form of naturally occurring scientific error. Our PubPeer transfer study offers a complementary real-error reference point, although these annotations are not exhaustive."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "V-V3": {
+   "node": {
+    "id": "V-V3",
+    "type": "CVT",
+    "source_id": "V3",
+    "limitation": "The experiments used fixed prompts, model settings, and evaluation protocols.",
+    "quote": "Our experiments use fixed prompts, model settings, and evaluation protocols to ensure comparability. Future work can expand the set of detector and judge models, include larger-scale human evaluation, and examine additional retrieval and calibration strategies.",
+    "applies_to": [
+     "E-F1",
+     "E-F3",
+     "E-F4",
+     "E-F7",
+     "E-F8",
+     "E-F10",
+     "E-F11",
+     "E-F14"
+    ],
+    "link_reasons": {
+     "E-F1": "Fast-mode results may change with different prompts or settings.",
+     "E-F3": "Standard-mode results describe the tested setup rather than every implementation.",
+     "E-F4": "Deep-mode results depend on the evaluation setup used in the benchmark.",
+     "E-F7": "The human detection rate came from the study's specific passage-checking protocol.",
+     "E-F8": "The judge-swap test does not establish stability under different judging protocols.",
+     "E-F10": "Human alignment was measured under a fixed review and evaluation protocol.",
+     "E-F11": "Baseline comparisons may change if the review prompts or settings change.",
+     "E-F14": "The compact-model comparison applies to the fixed held-out evaluation."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 77,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V3",
+    "details": [
+     {
+      "detail": "The experiments used fixed prompts, model settings, and evaluation protocols",
+      "verdict": "supported",
+      "words": "Our experiments use fixed prompts, model settings, and evaluation protocols to ensure comparability."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "V-V4": {
+   "node": {
+    "id": "V-V4",
+    "type": "CVT",
+    "source_id": "V4",
+    "limitation": "Documents can still inject instructions into the audit workflow despite structured outputs and evidence anchors.",
+    "quote": "Document-level prompt injection, adversarial formatting, and parsing failures remain risks: structured JSON and evidence-anchor constraints mitigate but do not eliminate them.",
+    "applies_to": [
+     "E-F1",
+     "E-F3",
+     "E-F4",
+     "E-F9",
+     "E-F10",
+     "E-F11"
+    ],
+    "link_reasons": {
+     "E-F1": "Fast-mode benchmark performance does not show that reports cannot steer the detector.",
+     "E-F3": "Section-wise checking does not eliminate instructions embedded in documents.",
+     "E-F4": "A more intensive audit workflow can still encounter document-level prompt injection.",
+     "E-F9": "Transfer to real reports does not establish robustness to embedded instructions.",
+     "E-F10": "Embedded instructions could affect the error evidence passed to the reviewer.",
+     "E-F11": "The review comparison does not establish robustness to document-level prompt injection."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 112,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V4",
+    "details": [
+     {
+      "detail": "Documents can still inject instructions into the audit workflow despite structured outputs and evidence anchors",
+      "verdict": "supported",
+      "words": "Document-level prompt injection, adversarial formatting, and parsing failures remain risks: structured JSON and evidence-anchor constraints mitigate but do not eliminate them."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "V-V5": {
+   "node": {
+    "id": "V-V5",
+    "type": "CVT",
+    "source_id": "V5",
+    "limitation": "A detector finding that does not match an injected error may still identify a real problem.",
+    "quote": "Unlike standard classification settings, unmatched findings are not necessarily false positives, as even high-quality papers may surface reasonable but non-injected issues whose validity is difficult to conclusively determine.",
+    "applies_to": [
+     "E-F1",
+     "E-F8",
+     "E-F14"
+    ],
+    "link_reasons": {
+     "E-F1": "An unmatched Fast-mode finding is not necessarily a detector mistake.",
+     "E-F8": "Agreement on which detectors lead does not validate the treatment of unmatched findings.",
+     "E-F14": "The held-out labels may omit valid problems flagged by compact detectors."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 91,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V5",
+    "details": [
+     {
+      "detail": "A detector finding that does not match an injected error may still identify a real problem",
+      "verdict": "supported",
+      "words": "Unlike standard classification settings, unmatched findings are not necessarily false positives, as even high-quality papers may surface reasonable but non-injected issues whose validity is difficult to conclusively determine."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "V-V6": {
+   "node": {
+    "id": "V-V6",
+    "type": "CVT",
+    "source_id": "V6",
+    "limitation": "Error detectability may depend on whether the same model injected and checked the errors.",
+    "quote": "We also observe mild same-model detection bias, likely from stylistic artifacts. Therefore, all primary results average over eight synthesis models to reduce generator-specific effects.",
+    "applies_to": [
+     "E-F1",
+     "E-F3",
+     "E-F4"
+    ],
+    "link_reasons": {
+     "E-F1": "Fast-mode results may partly reflect the pairing of synthesis and detector models.",
+     "E-F3": "Standard-mode comparisons may depend on which model injected the errors.",
+     "E-F4": "Deep-mode coverage may partly reflect effects of using the same model for injection and detection."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 89,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V6",
+    "details": [
+     {
+      "detail": "Error detectability may depend on whether the same model injected and checked the errors",
+      "verdict": "supported",
+      "words": "We also observe mild same-model detection bias, likely from stylistic artifacts."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "V-V7": {
+   "node": {
+    "id": "V-V7",
+    "type": "CVT",
+    "source_id": "V7",
+    "limitation": "AI-generated reviews still align only modestly with human reviews of ICLR 2026 submissions.",
+    "quote": "Although absolute alignment remains limited, the gains indicate a structural shift toward evidence-anchored critique rather than merely more verbose reviewing.",
+    "applies_to": [
+     "E-F10",
+     "E-F11"
+    ],
+    "link_reasons": {
+     "E-F10": "Improvement over the baseline does not imply close agreement with human reviewers.",
+     "E-F11": "Relative gains over other automated reviews can coexist with limited human alignment."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 91,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V7",
+    "details": [
+     {
+      "detail": "AI-generated reviews still align only modestly with human reviews of ICLR 2026 submissions",
+      "verdict": "supported",
+      "words": "Although absolute alignment remains limited, the gains indicate a structural shift toward evidence-anchored critique"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "V-V8": {
+   "node": {
+    "id": "V-V8",
+    "type": "CVT",
+    "source_id": "V8",
+    "limitation": "Scholarly retrieval in Deep mode may have indirectly exposed detectors to information from the original reports.",
+    "quote": "At evaluation time, most source candidates were unavailable on arXiv, limiting direct retrieval of the original uncorrupted paper, although indirect leakage cannot be ruled out.",
+    "applies_to": [
+     "E-F4",
+     "E-F6"
+    ],
+    "link_reasons": {
+     "E-F4": "Deep-mode coverage may partly reflect retrieved information about the original reports.",
+     "E-F6": "The category breakdown does not rule out an effect of indirect leakage through retrieval."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 112,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V8",
+    "details": [
+     {
+      "detail": "Scholarly retrieval in Deep mode may have indirectly exposed detectors to information from the original reports",
+      "verdict": "supported",
+      "words": "At evaluation time, most source candidates were unavailable on arXiv, limiting direct retrieval of the original uncorrupted paper, although indirect leakage cannot be ruled out."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  }
+ }
+}

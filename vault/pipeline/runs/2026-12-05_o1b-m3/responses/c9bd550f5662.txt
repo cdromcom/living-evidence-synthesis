@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F29",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": false,
+      "overall": "fail",
+      "unseen": "The caption with the >50% text-match threshold, the GPT-3 175B and dataset column headers, and an explicit random-chance baseline.",
+      "reason": "The highlighted row matches all three quoted scores, but 50.19% is above the conventional 50% chance benchmark, so 'near chance' is more accurate than 'at or below chance.'"
+    }
+  ]
+}

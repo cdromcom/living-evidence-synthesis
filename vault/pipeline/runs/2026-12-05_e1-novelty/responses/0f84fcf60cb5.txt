@@ -1,0 +1,76 @@
+{
+  "ratings": [
+    {
+      "signal": "reproducibility",
+      "rating": "some-concerns",
+      "page": 9,
+      "quote_start": "Researchers without access can substitute another capable model",
+      "quote_end": "another capable model at some cost in comparability.",
+      "locator": "Limitations, LLM judge dependency",
+      "reason": "The paper links code and data and provides prompts and inference settings, but exact replication depends on access to specific proprietary judges, and substituting a judge changes score comparability."
+    },
+    {
+      "signal": "statistical-power",
+      "rating": "justified",
+      "page": 15,
+      "quote_start": "The 236 released pairs are a deliberately",
+      "quote_end": "set of all novelty-overlap concerns in ICLR.",
+      "locator": "Appendix D.9, Construction Funnel Summary",
+      "reason": "The authors explain the attained ICLR sample size through a practical selection rule: retain high-confidence, human-adjudicated pairs with usable paper content, rather than target a prespecified sample size."
+    },
+    {
+      "signal": "effect-size",
+      "rating": "addressed",
+      "page": 7,
+      "quote_start": "Raw F1 increases for 13 of 18 models,",
+      "quote_end": "16 of 18 models, with a mean loss of 5.0 points.",
+      "locator": "Section 5.2, Granularity Results",
+      "reason": "The paper reports the direction and magnitude of the context-length effects in F1 points and gives raw and verified scores by model and dimension."
+    },
+    {
+      "signal": "spin",
+      "rating": "partial",
+      "page": 8,
+      "quote_start": "Our evaluation of 18 LLMs reveals",
+      "quote_end": "reveals that accuracy is a misleading metric.",
+      "locator": "Section 6, Conclusion",
+      "reason": "The abstract quantifies and qualifies the findings, but the conclusion overstates them: the benchmark shows that label accuracy alone misses evidence failures, not that accuracy itself is misleading."
+    },
+    {
+      "signal": "tripod-5e",
+      "rating": "fully",
+      "page": 20,
+      "quote_start": "Since ICLR contributes positives only, we compare both",
+      "quote_end": "we compare both labels within the survey source.",
+      "locator": "Appendix H, Dimension coverage and accuracy by source",
+      "reason": "The paper reports data exclusions and label counts by dimension and handles the source imbalance by comparing positive and negative accuracy within the survey subset."
+    },
+    {
+      "signal": "tripod-6a",
+      "rating": "fully",
+      "page": 11,
+      "quote_start": "We evaluate 18 LLMs in three groups.",
+      "quote_end": "Qwen3.6-Plus, DeepSeek-V4-Pro, DeepSeek-V4-Flash, and MiniMax-M2.7.",
+      "locator": "Appendix B.1, Model Coverage",
+      "reason": "The model inventory identifies the evaluated systems by versioned model name and distinguishes the two specialised systems excluded from quantitative results."
+    },
+    {
+      "signal": "tripod-6b",
+      "rating": "partial",
+      "page": 22,
+      "quote_start": "Manual inspection of 50 outputs confirmed that",
+      "quote_end": "after task-specific supervised fine-tuning on peer-review generation.",
+      "locator": "Appendix L, Failed Specialised Models",
+      "reason": "The paper describes task-specific fine-tuning for some specialised systems and reports inference settings, but does not explicitly state across the evaluated panel which models were used off the shelf without further adaptation."
+    },
+    {
+      "signal": "tripod-6e",
+      "rating": "fully",
+      "page": 17,
+      "quote_start": "A sentence is admitted as a soft match",
+      "quote_end": "if its 4-gram recall is at least 0.75.",
+      "locator": "Appendix F.2, Character-Level 4-Gram Recall",
+      "reason": "The paper gives the evidence-matching threshold and reports the decision rules for overlap classification and reasoning verification in Appendix P."
+    }
+  ]
+}

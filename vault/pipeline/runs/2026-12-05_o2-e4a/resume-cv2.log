@@ -1,0 +1,22 @@
+run 2026-12-05_o2-e4a: 5 paper(s), mode batch, cap $16.0
+question tiers: every paper of this run has an entry already
+link reasons: every node of this run already has them
+link_stance2: using the saved answers (no new call)
+Alvarez-et-al-2024-Zero-shot-S: 29 supports, 5 refutes; unlinked EVDs proposed: {'E-F3': {'clm': 'C-C3', 'stance': 'refutes', 'why': 'GPT-3.5 does poorly on raw citation sentences, so not all LLMs manage'}, 'E-F4': {'clm': 'C-C3', 'stance': 'refutes', 'why': 'GPT-3.5 stays weak even with examples on unrewritten citation sentences'}, 'E-F8': {'clm': 'C-C1', 'stance': 'supports', 'why': 'GPT-4 with no examples is already fairly close to the fine-tuned model'}, 'E-F9': {'clm': 'C-C4', 'stance': 'supports', 'why': 'GPT-3.5 does about equally with citation and claim examples'}, 'E-F10': {'clm': 'C-C4', 'stance': 'supports', 'why': 'Claim examples barely beat citation examples for GPT-3.5, so comparable'}, 'E-F11': {'clm': 'C-C1', 'stance': 'refutes', 'why': 'GPT-3.5 zero-shot falls far below the fine-tuned model'}, 'E-F18': {'clm': 'C-C2', 'stance': 'supports', 'why': 'Shows LLMs can be prompted to generate negations for citation data'}, 'E-F19': {'clm': None, 'stance': '', 'why': 'dataset size and label counts fit no claim in this paper'}}
+Javaji-et-al-2025-Can-AI-Valid: 17 supports, 17 refutes; unlinked EVDs proposed: {'E-F9': {'clm': None, 'stance': '', 'why': 'Describes dataset building; no claim covers annotation setup'}, 'E-F10': {'clm': None, 'stance': '', 'why': 'Concerns human rater agreement, not LLM behavior; no claim fits'}}
+Ko-et-al-2026-Can-LLMs-Reliabl: 2 supports, 11 refutes; unlinked EVDs proposed: {}
+Koechli-et-al-2026-Large-Langu: 28 supports, 0 refutes; unlinked EVDs proposed: {'E-F14': {'clm': 'C-C1', 'stance': 'supports', 'why': 'Low rater disagreement makes the reference labels, and scores, trustworthy'}, 'E-F15': {'clm': None, 'stance': '', 'why': 'Label split describes the dataset; no claim covers it'}}
+Lal-et-al-2025-MuSciClaims-Mul: 16 supports, 10 refutes; unlinked EVDs proposed: {'E-F5': {'clm': 'C-C1a', 'stance': 'supports', 'why': 'Scores stayed low across fields, lowest in physics'}, 'E-F13': {'clm': None, 'stance': '', 'why': 'Checks label quality of the dataset, no claim covers it'}, 'E-F15': {'clm': 'C-C1a', 'stance': 'refutes', 'why': 'Few examples help, qualifying the no-training struggle claim'}, 'E-F17': {'clm': 'C-C3', 'stance': 'refutes', 'why': 'Better results on multi-panel figures cut against panel-missing'}, 'E-F18': {'clm': None, 'stance': '', 'why': 'Cost and compute details fit no claim'}, 'E-F19': {'clm': None, 'stance': '', 'why': 'Dataset makeup description, no claim covers it'}}
+link_check_opus: using the saved answers (no new call)
+{}
+link_auto: Opus 5.5 removed 0, kept 0, kept as weak 0; stance changed on 0
+link_check_opus_new: using the saved answers (no new call)
+link_check_new: started 10:49:05, ended 10:49:05, 0 s; {'Alvarez-': (7, 1), 'Javaji-e': (0, 2), 'Koechli-': (1, 1), 'Lal-et-a': (3, 3)}
+144 link(s), 0 flagged by the models: /Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/link_review.tsv
+131 node(s) to verify: /Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/content_verification.tsv and /Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/content_verification.html
+stage qs: 20 request(s), batch; worst case $5.68; spent so far $5.92 of $16.00
+stage qs: done, actual $3.346 (worst case $5.68); total spent $9.27 of $16.00
+stage qs_adjudicate: 5 request(s), batch; worst case $0.54; spent so far $9.27 of $16.00
+stage qs_adjudicate: done, actual $0.192 (worst case $0.54); total spent $9.46 of $16.00
+quality signals: {'Alvarez-et-al-2024-Zero-shot-Scientific-Claim-Ve': {'signals': 58, 'disagreed': 7, 'no_majority': 0}, 'Javaji-et-al-2025-Can-AI-Validate-Science-Benchm': {'signals': 58, 'disagreed': 7, 'no_majority': 0}, 'Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-': {'signals': 58, 'disagreed': 7, 'no_majority': 1}, 'Koechli-et-al-2026-Large-Language-Models-for-Sup': {'signals': 58, 'disagreed': 10, 'no_majority': 0}, 'Lal-et-al-2025-MuSciClaims-Multimodal-Scientific': {'signals': 58, 'disagreed': 8, 'no_majority': 0}}
+STOPPED: stage verify_sonnet: spent $9.46 + worst case $17.30 would pass the $16.00 cap; nothing was submitted

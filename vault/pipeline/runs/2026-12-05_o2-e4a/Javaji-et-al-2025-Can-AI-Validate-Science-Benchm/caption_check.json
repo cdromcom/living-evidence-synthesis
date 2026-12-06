@@ -1,0 +1,176 @@
+{
+ "items": [
+  {
+   "label": "Figure 1",
+   "kind": "figure",
+   "num": "1",
+   "caption": "Example CLAIM-BENCH annotation from Vaswani et al. (2017). The highlighted claim (Exper- iments on two machine translation tasks show these models to be superior in quality) is linked to two quanti- tative evidence spans reporting BLEU improvements on WMT’14 En→De and En→Fr. This illustrates the cross- page, long-range claim–evidence linking behaviour that CLAIM-BENCH requires models to reproduce.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Javaji-et-al-2025-Can-AI-Validate-Science-Benchm/caption_crops/figure1.png",
+   "page": 2,
+   "body": "Claim: Page 1 \"Experiments on two machine translation tasks show these models to be superior in quality \" Two Tasks Superior Quality German: +2.0 BLEU French: 41.0 BLEU supports Evidences: Page 8 On the WMT 2014 English-to-German translation task, the big transformer model outperforms the best previously reported models by more than 2.0 BLEU , establishing a new state-of-the-art BLEU score of 28.4. On the WMT 2014 English-to-French translation task, our big model achieves a BLEU score of 41.0 , outperforming all previously published single models, at less than 1/4 the training cost. Figure 1: Example CLAIM-BENCH annotation from Vaswani et al. (2017). The highlighted claim (Exper- iments on two machine translation tasks show these models to be superior in quality) is linked to two quanti- tative evidence spans reporting BLEU improvements on WMT’14 En→De and En→Fr. This illustrates the cross- page, long-range claim–evidence linking behaviour that CLAIM-BENCH requires models to reproduce.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Table 1",
+   "kind": "table",
+   "num": "1",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Figure 2",
+   "kind": "figure",
+   "num": "2",
+   "caption": "Three methods to prompt LLMs to analyze the papers. Single-Pass: Full paper processing with one prompt. Three-Pass: Sequential claim →evidence →conclusion extraction. One-by-One Pass: Individual evidence retrieval per claim.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Javaji-et-al-2025-Can-AI-Validate-Science-Benchm/caption_crops/figure2.png",
+   "page": 4,
+   "body": "Single-Pass @Research Paper Æ LLM \u0014 Claims ✓Evidence ⋆Conclusions single prompt Three-Pass @Research Paper Æ LLM \u0014 Claims Æ LLM ✓Evidence Æ LLM ⋆Conclusions claims prompt evidence prompt conclusion prompt One-by-One Pass @Research Paper Æ LLM \u0014 Claims claims prompt \u0014 Claim 1 Æ LLM ✓Evidence. 1 _ Claim-Evi 1 ... ... ... ... \u0014 Claim n Æ LLM ✓Evidence. n _ Claim-Evi n evidence prompt evidence prompt Æ LLM ⋆Conc. 1 ... ... Æ LLM ⋆Conc. n conclusion prompt conclusion prompt Phase 1: Extract All Claims Phase 2: Extract Evidence & Form C-E Pairs Phase 3: Generate Conclusions Figure 2: Three methods to prompt LLMs to analyze the papers. Single-Pass: Full paper processing with one prompt. Three-Pass: Sequential claim →evidence →conclusion extraction. One-by-One Pass: Individual evidence retrieval per claim.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 3",
+   "kind": "figure",
+   "num": "3",
+   "caption": "Precision vs. Recall for claim (solid markers) and evidence (transparent markers) identification across models and strategies (shapes: Single-Pass •, Three-Pass ▲, One-by-One ■). Models show higher precision for claims, higher recall for evidence, with most results below F1 = 0.7.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Javaji-et-al-2025-Can-AI-Validate-Science-Benchm/caption_crops/figure3.png",
+   "page": 6,
+   "body": "Figure 3: Precision vs. Recall for claim (solid markers) and evidence (transparent markers) identification across models and strategies (shapes: Single-Pass •, Three-Pass ▲, One-by-One ■). Models show higher precision for claims, higher recall for evidence, with most results below F1 = 0.7.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 4",
+   "kind": "figure",
+   "num": "4",
+   "caption": "Sentence distance distribution (box plots) between claims and linked evidence vs. Human baseline (leftmost). LLMs, especially with iterative strategies, link over longer distances than humans, showing capability but potential noise.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Javaji-et-al-2025-Can-AI-Validate-Science-Benchm/caption_crops/figure4.png",
+   "page": 6,
+   "body": "Figure 4: Sentence distance distribution (box plots) between claims and linked evidence vs. Human baseline (leftmost). LLMs, especially with iterative strategies, link over longer distances than humans, showing capability but potential noise.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Table 2",
+   "kind": "table",
+   "num": "2",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 3",
+   "kind": "table",
+   "num": "3",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 4",
+   "kind": "table",
+   "num": "4",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Figure 5",
+   "kind": "figure",
+   "num": "5",
+   "caption": "The custom annotation tool interface used for CLAIM-BENCH dataset creation, enabling direct PDF text selection and structured labeling (e.g., “Add as Claim” button) of claim-evidence pairs.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Javaji-et-al-2025-Can-AI-Validate-Science-Benchm/caption_crops/figure5.png",
+   "page": 20,
+   "body": "Figure 5: The custom annotation tool interface used for CLAIM-BENCH dataset creation, enabling direct PDF text selection and structured labeling (e.g., “Add as Claim” button) of claim-evidence pairs.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 6",
+   "kind": "figure",
+   "num": "6",
+   "error": "no image or drawing found next to the caption",
+   "decision": "no crop: no image or drawing found next to the caption"
+  },
+  {
+   "label": "Table 5",
+   "kind": "table",
+   "num": "5",
+   "caption": "Evidence Categorization: Percentage (and Rank) across Models and Strategies",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Javaji-et-al-2025-Can-AI-Validate-Science-Benchm/caption_crops/table5.png",
+   "page": 23,
+   "body": "Table 5: Evidence Categorization: Percentage (and Rank) across Models and Strategies Model and Strategy Experimental Observational Comparative Statistical Expert Human Annotations 23.7 (2) 16.3 (4) 20.8 (3) 25.3 (1) 13.9 (5) Claude Models Claude Single Pass 20.3 (3) 10.9 (4) 34.2 (1) 32.1 (2) 2.5 (5) Claude 3-Pass 26.8 (2) 13.0 (4) 35.4 (1) 23.6 (3) 1.2 (5) Claude One-by-One Pass 33.9 (1) 11.4 (4) 29.4 (2) 22.3 (3) 3.1 (5) GPT Models GPT 3-Pass 27.5 (2) 21.5 (3) 28.6 (1) 18.1 (4) 4.4 (5) GPT All at Once 23.7 (3) 12.2 (4) 33.2 (1) 27.6 (2) 3.3 (5) GPT One-by-One Pass 39.1 (1) 11.7 (4) 27.7 (2) 17.7 (3) 3.9 (5) Gemini Models Gemini 3-Pass 23.7 (2) 17.3 (4) 31.0 (1) 19.4 (3) 8.6 (5) Gemini One-by-One Pass 28.3 (1) 27.3 (2) 21.9 (3) 16.0 (4) 6.5 (5) Gemini Single Pass 27.1 (2) 14.7 (4) 29.1 (1) 22.2 (3) 7.0 (5) Llama Models Llama 3-Pass 26.3 (2) 16.8 (4) 29.9 (1) 22.3 (3) 4.8 (5) Llama One-by-One Pass 31.3 (1) 16.0 (4) 25.7 (2) 20.7 (3) 6.2 (5) Llama Single Pass 27.7 (2) 12.1 (4) 28.5 (1) 27.4 (3) 4.2 (5) Ministral Models Ministral 3-Pass 22.9 (2) 31.1 (1) 19.7 (3) 14.2 (4) 12.2 (5) Ministral One-by-One Pass 13.8 (3) 13.0 (4) 32.5 (2) 34.4 (1) 6.2 (5) Ministral Single Pass 21.5 (3) 22.9 (2) 21.3 (4) 23.1 (1) 11.3 (5) Phi Models Phi 3-Pass 32.1 (1) 21.7 (3) 23.8 (2) 14.1 (4) 8.2 (5) Phi One-by-One Pass 27.6 (2) 15.8 (4) 30.0 (1) 20.7 (3) 5.9 (5) Phi Single Pass 27.2 (2) 17.8 (4) 30.8 (1) 21.2 (3) 3.0 (5)",
+   "method": "text blocks after the caption (no table box found), plus footnote lines",
+   "decision": "not tested (only one table)"
+  },
+  {
+   "label": "Figure 7",
+   "kind": "figure",
+   "num": "7",
+   "error": "no image or drawing found next to the caption",
+   "decision": "no crop: no image or drawing found next to the caption"
+  },
+  {
+   "label": "Figure 8",
+   "kind": "figure",
+   "num": "8",
+   "caption": "Aggregated statistics of the sentence_gap metric Count, Max, Mean, and Variance (Var)—for each model under the three prompting strategies (Three-Pass, One-pass, and One-by-One). Larger counts and wider gaps (e.g., Claude and LLaMA exceeding 2,200-sentence links in One-by-One) reflect broader retrieval, whereas smaller models such as Ministral keep distances short and variance low. “N/A” indicates the model-strategy combination was not executed.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Javaji-et-al-2025-Can-AI-Validate-Science-Benchm/caption_crops/figure8.png",
+   "page": 25,
+   "body": "Figure 8: Aggregated statistics of the sentence_gap metric Count, Max, Mean, and Variance (Var)—for each model under the three prompting strategies (Three-Pass, One-pass, and One-by-One). Larger counts and wider gaps (e.g., Claude and LLaMA exceeding 2,200-sentence links in One-by-One) reflect broader retrieval, whereas smaller models such as Ministral keep distances short and variance low. “N/A” indicates the model-strategy combination was not executed.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  }
+ ],
+ "untestable": [
+  "table"
+ ],
+ "summary": {
+  "items": 13,
+  "tested": 6,
+  "matches": 6,
+  "flagged": [],
+  "no_crop": [
+   "Table 1",
+   "Table 2",
+   "Table 3",
+   "Table 4",
+   "Figure 6",
+   "Figure 7"
+  ]
+ }
+}

@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F8",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "Table 2 is not shown, so the full model version labels and the model-specific weighted F1 endpoints (−0.028 for GPT-4o and +0.006 for Qwen 3.5 397B) are not visible.",
+      "reason": "The highlighted quote is complete across the two columns and matches the reported false-positive reduction, improvement in non-causal F1, and near-neutral change in weighted F1."
+    }
+  ]
+}

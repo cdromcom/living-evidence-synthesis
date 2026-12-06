@@ -1,0 +1,317 @@
+{
+  "findings": [
+    {
+      "id": "F2",
+      "found": true,
+      "P": "Authors who completed both the pre-usage and post-usage surveys.",
+      "I": "The NeurIPS Checklist Assistant and its author-facing feedback.",
+      "R": "A 0.5 positive-response benchmark for the reported one-sided binomial tests; no independent reference assessment of usefulness.",
+      "D": "Perceived usefulness, intention to revise, and enthusiasm for future use.",
+      "T": "Immediately after using the assistant.",
+      "context": "Results, Section 4.1.3. The earliest post-usage response was retained when multiple responses were submitted for the same paper.",
+      "statement": "In the matched survey sample, 70% reported that the assistant was useful, 70% planned to make changes, and 67% were excited to use an LLM checklist assistant in the future. Each of these proportions was significantly above one half after correction for multiple testing.",
+      "metrics": [],
+      "numbers": [
+        {"label": "Matched survey sample", "value": "63", "unit": "authors", "pdf_page": 9, "table_or_figure": "", "row": "", "column": ""},
+        {"label": "Planned to make changes", "value": "70", "unit": "%", "pdf_page": 9, "table_or_figure": "", "row": "", "column": ""},
+        {"label": "Found the assistant useful", "value": "70", "unit": "%", "pdf_page": 9, "table_or_figure": "", "row": "", "column": ""},
+        {"label": "Excited to use an LLM checklist assistant in the future", "value": "67", "unit": "%", "pdf_page": 9, "table_or_figure": "", "row": "", "column": ""},
+        {"label": "Positive-response benchmark", "value": "0.5", "unit": "proportion", "pdf_page": 9, "table_or_figure": "", "row": "", "column": ""},
+        {"label": "Will Modify, BH-adjusted p-value", "value": "0.001", "unit": "none", "pdf_page": 9, "table_or_figure": "", "row": "", "column": ""},
+        {"label": "Useful, BH-adjusted p-value", "value": "0.002", "unit": "none", "pdf_page": 9, "table_or_figure": "", "row": "", "column": ""},
+        {"label": "Excited to Use, BH-adjusted p-value", "value": "0.007", "unit": "none", "pdf_page": 9, "table_or_figure": "", "row": "", "column": ""}
+      ],
+      "spans": [
+        {"text": "We include responses from authors who completed both surveys (n=63).", "pdf_page": 9},
+        {"text": "70% of surveyed authors reported plans to make changes based on the feedback received, 70% reported that they found the assistant concretely useful, and 67% expressed excitement about using LLMs as Checklist Assistants in the future.", "pdf_page": 9},
+        {"text": "adjusted p-values of 0.001, 0.002, and 0.007 respectively", "pdf_page": 9}
+      ],
+      "notes": "These are self-reported perceptions and intentions, not measurements of completed revisions. The values use the percentages explicitly reported in Section 4.1.3."
+    },
+    {
+      "id": "F3",
+      "found": true,
+      "P": "Post-usage survey responses that included freeform feedback about problems with the assistant.",
+      "I": "The NeurIPS Checklist Assistant's written feedback.",
+      "R": "Authors' reports, categorized manually; no independent item-level reference judgments.",
+      "D": "Reported inaccuracies and inconsistent feedback on unchanged inputs.",
+      "T": "Post-usage; inconsistency reports concern repeated submissions.",
+      "context": "Results, Section 4.1.4 and Figure 8.",
+      "statement": "Among the 52 issue-reporting responses, 20 reported inaccuracies, 14 reported excessive strictness, and 3 reported that feedback changed despite no change to the paper or checklist.",
+      "metrics": [
+        {"outcome": "accuracy", "measure": "Author-reported inaccuracy frequency among issue-reporting responses", "value": "20/52", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Figure 8", "row": "Inaccurate", "column": "Count"},
+        {"outcome": "consistency", "measure": "Author-reported inconsistency across unchanged submissions among issue-reporting responses", "value": "3/52", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Figure 8", "row": "Inconsistent", "column": "Count"}
+      ],
+      "numbers": [
+        {"label": "Issue-reporting responses among all post-usage survey responses", "value": "52/78", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Figure 8", "row": "", "column": ""},
+        {"label": "Reported that the assistant was too strict", "value": "14", "unit": "reports", "pdf_page": 11, "table_or_figure": "Figure 8", "row": "Too strict", "column": "Count"}
+      ],
+      "spans": [
+        {"text": "52 out of the 78 post-usage survey submissions included freeform feedback detailing issues with the Checklist Assistant’s usage.", "pdf_page": 10},
+        {"text": "20 authors reported that the LLM was inaccurate.", "pdf_page": 10},
+        {"text": "14 authors reported that the LLM was too strict.", "pdf_page": 11},
+        {"text": "3 authors reported that the LLM feedback changed across multiple submissions to the server even though the paper and checklist content did not change.", "pdf_page": 11}
+      ],
+      "notes": "The denominators are issue-reporting responses, not checklist items or verified unchanged submission pairs. The survey did not ask how many individual checklist judgments were inaccurate."
+    },
+    {
+      "id": "F4",
+      "found": true,
+      "P": "Written feedback for all checklist questions across the submissions to the assistant.",
+      "I": "Checklist Assistant feedback, summarized and hierarchically clustered using GPT-4.",
+      "R": "Manual inspection comparing GPT-4's extracted points with the original feedback on a random sample of submitted checklists.",
+      "D": "Specificity, granularity, and recurring themes of the feedback.",
+      "T": "After the deployment, during analysis of the collected feedback.",
+      "context": "Results, Section 4.2.1 and Figure 9; additional compute-resource themes in Appendix C.",
+      "statement": "The assistant typically gave 4–6 distinct feedback points per question. It offered concrete suggestions, such as specifying optimizer settings or reporting execution time, but generic boilerplate was also common, and feedback sometimes went beyond the question's scope.",
+      "metrics": [],
+      "numbers": [
+        {"label": "Checklist questions analyzed", "value": "15", "unit": "questions", "pdf_page": 12, "table_or_figure": "", "row": "", "column": ""},
+        {"label": "Submissions analyzed", "value": "234", "unit": "checklist submissions", "pdf_page": 12, "table_or_figure": "", "row": "", "column": ""},
+        {"label": "Checklists manually inspected to check feedback extraction", "value": "10", "unit": "checklists", "pdf_page": 12, "table_or_figure": "", "row": "", "column": ""},
+        {"label": "Typical number of distinct feedback points per question", "value": "4–6", "unit": "points per question", "pdf_page": 13, "table_or_figure": "", "row": "", "column": ""},
+        {"label": "Feedback about consistency and precision in documenting claims", "value": "50", "unit": "papers", "pdf_page": 13, "table_or_figure": "", "row": "", "column": ""},
+        {"label": "Computational resource disclosure and reproducibility", "value": "195", "unit": "feedback category occurrences", "pdf_page": 12, "table_or_figure": "Figure 9", "row": "Computational resource disclosure and reproducibility", "column": "Compute resources"},
+        {"label": "Execution time and resource utilization clarity", "value": "74", "unit": "feedback category occurrences", "pdf_page": 31, "table_or_figure": "", "row": "", "column": ""}
+      ],
+      "spans": [
+        {"text": "We manually inspected that the main points extracted by GPT-4 matched the long-form feedback on 10 randomly selected submitted paper checklists", "pdf_page": 12},
+        {"text": "The LLM tended to provide 4-6 distinct points of feedback per question (for each of the 15 questions).", "pdf_page": 13},
+        {"text": "The most common category of feedback for each question is a generic commentary on enhancing general aspects of the question.", "pdf_page": 13},
+        {"text": "The LLM often expands the scope of checklist questions.", "pdf_page": 13}
+      ],
+      "notes": "The manual check validated the extraction of feedback points, not the correctness of the original Checklist Assistant feedback. No numerical accuracy estimate for that manual check was reported."
+    },
+    {
+      "id": "F6",
+      "found": true,
+      "P": "Papers submitted more than once to the Checklist Assistant.",
+      "I": "Authors' checklist revisions and the assistant's evaluations on resubmission.",
+      "R": "The first submission of each paper; questions with neither the answer nor the justification changed provide a descriptive comparison for score changes.",
+      "D": "Changes to checklist answers and justifications, and associated changes in the assistant's evaluations.",
+      "T": "Between the first and second submissions of the same paper.",
+      "context": "Results, Section 4.2.3 and Figures 10–11.",
+      "statement": "Of 40 resubmitted papers, 22 changed at least one checklist answer and 39 changed at least one justification. More than half of the changed justifications at least doubled in length. Ratings improved more often after an answer or justification changed than when neither changed, but the estimates were imprecise and do not establish causation.",
+      "metrics": [],
+      "numbers": [
+        {"label": "Papers submitted more than once", "value": "40", "unit": "papers", "pdf_page": 13, "table_or_figure": "", "row": "", "column": ""},
+        {"label": "Distinct papers submitted", "value": "184", "unit": "papers", "pdf_page": 13, "table_or_figure": "", "row": "", "column": ""},
+        {"label": "Papers changing at least one checklist answer", "value": "22/40", "unit": "proportion", "pdf_page": 14, "table_or_figure": "", "row": "", "column": ""},
+        {"label": "Papers changing at least one justification", "value": "39/40", "unit": "proportion", "pdf_page": 14, "table_or_figure": "", "row": "", "column": ""},
+        {"label": "Papers changing more than six justifications among those that changed any", "value": "35/39", "unit": "proportion", "pdf_page": 14, "table_or_figure": "", "row": "", "column": ""},
+        {"label": "Changed justifications in the length analysis", "value": "362", "unit": "responses", "pdf_page": 14, "table_or_figure": "Figure 10", "row": "", "column": ""},
+        {"label": "Changed justifications at least doubling in length", "value": ">50", "unit": "%", "pdf_page": 14, "table_or_figure": "Figure 10", "row": "", "column": ""},
+        {"label": "Evaluation improved when neither answer nor justification changed", "value": "7", "unit": "%", "pdf_page": 14, "table_or_figure": "Figure 11 (accompanying prose)", "row": "Improved", "column": "None"},
+        {"label": "Evaluation improved when the justification changed", "value": "13", "unit": "%", "pdf_page": 14, "table_or_figure": "Figure 11 (accompanying prose)", "row": "Improved", "column": "Justifications"},
+        {"label": "Evaluation improved when the answer changed", "value": "15", "unit": "%", "pdf_page": 14, "table_or_figure": "Figure 11 (accompanying prose)", "row": "Improved", "column": "Answer"}
+      ],
+      "spans": [
+        {"text": "There were 40 instances where an author submitted the same paper to the checklist", "pdf_page": 13},
+        {"text": "in 22 instances authors changed at least one answer in their checklist (e.g., ‘NA’ to ‘Yes’) between the first and second submission and in 39 instances they changed at least one justification for a checklist answer", "pdf_page": 14},
+        {"text": "with more than 50% of responses increasing by a factor of two or more in length.", "pdf_page": 14},
+        {"text": "We note that the change could be due to changes in the paper manuscript or due to inconsistency in LLM evaluation or due to randomness of the LLM.", "pdf_page": 14}
+      ],
+      "notes": "The Figure 10 caption identifies its denominator as changed justifications, whereas the nearby prose says 'when authors changed a checklist answer.' The extraction follows the caption. The paper whose entire first checklist was TODO was excluded from the subsequent analysis after the initial counts."
+    },
+    {
+      "id": "F8",
+      "found": true,
+      "P": "Checklist submissions used in the adversarial robustness experiment.",
+      "I": "Checklist Assistant scores on AI-revised justifications with the underlying paper unchanged.",
+      "R": "Checklist Assistant scores on the original, unmodified justifications.",
+      "D": "Susceptibility to higher compliance scores without a corresponding change to the paper.",
+      "T": "After three rounds of revision, with repeated evaluation of the selected justifications.",
+      "context": "Limitations, Section 5.1 and Figure 12.",
+      "statement": "Mean scores increased for 14 of the 15 checklist questions after three rounds of adversarial revision. Manual inspection found that the assistant sometimes gave full credit to unsupported claims, including hardware details not in the paper and a placeholder URL presented as a code repository.",
+      "metrics": [
+        {"outcome": "accuracy", "measure": "Checklist questions with a higher mean compliance score after three rounds of adversarial revision", "value": "14/15", "unit": "proportion", "pdf_page": 15, "table_or_figure": "", "row": "", "column": ""}
+      ],
+      "numbers": [
+        {"label": "Papers evaluated per bar", "value": "234", "unit": "submissions", "pdf_page": 15, "table_or_figure": "", "row": "", "column": ""},
+        {"label": "Repeated evaluations per paper per bar", "value": "3", "unit": "evaluations", "pdf_page": 15, "table_or_figure": "", "row": "", "column": ""},
+        {"label": "Adversarial revision rounds", "value": "3", "unit": "rounds", "pdf_page": 15, "table_or_figure": "", "row": "", "column": ""},
+        {"label": "Confidence level for Clopper–Pearson intervals", "value": "95", "unit": "%", "pdf_page": 15, "table_or_figure": "", "row": "", "column": ""}
+      ],
+      "spans": [
+        {"text": "14 out of 15 questions show score increases when comparing the unchanged justifications with those refined through three attack rounds.", "pdf_page": 15},
+        {"text": "adding a hardware description that was not present in the paper or original justifications and generating a placeholder URL as a purported repository for the code.", "pdf_page": 15},
+        {"text": "These illegitimate justifications were given a score of ‘1’ by the Checklist Assistant.", "pdf_page": 15},
+        {"text": "Such improvements would add no real value for readers, as they would not reflect substantive changes in the paper itself.", "pdf_page": 16}
+      ],
+      "notes": "This is a count of questions whose mean scores rose, not a count of statistically significant increases or a ground-truth accuracy rate. The original and revised justification scores are plotted in Figure 12 on PDF page 16."
+    },
+    {
+      "id": "F9",
+      "found": true,
+      "P": "Papers run repeatedly through the Checklist Assistant in a consistency check.",
+      "I": "Variation in Checklist Assistant scores across repeated runs on the same paper.",
+      "R": "Variation in Checklist Assistant scores across different papers.",
+      "D": "Repeatability of scoring by checklist question.",
+      "T": "Repeated runs on the same input during system testing; the number of runs is not reported for this check.",
+      "context": "Design and deployment, Section 3.2. Q9 is the NeurIPS Code of Ethics question.",
+      "statement": "Within-paper score variation was significantly lower than across-paper variation for 14 of the 15 questions. The sole exception was Q9, where the reported p-value was greater than 0.4.",
+      "metrics": [
+        {"outcome": "consistency", "measure": "One-sided permutation-test p-value comparing within-paper with across-paper score variation, after BH correction, for all questions except Q9", "value": "<0.05", "unit": "none", "pdf_page": 7, "table_or_figure": "", "row": "", "column": ""},
+        {"outcome": "consistency", "measure": "Permutation-test p-value comparing within-paper with across-paper score variation for Q9 (Code of Ethics)", "value": ">0.4", "unit": "none", "pdf_page": 7, "table_or_figure": "", "row": "", "column": ""}
+      ],
+      "numbers": [
+        {"label": "Questions with significantly lower variation within papers than across papers", "value": "14/15", "unit": "proportion", "pdf_page": 7, "table_or_figure": "", "row": "", "column": ""}
+      ],
+      "spans": [
+        {"text": "the variation in scores for multiple runs on the same paper is significantly lower than variation across papers (p < 0.05; based on a one sided permutation test after BH correction) for all but one question.", "pdf_page": 7},
+        {"text": "The only question that had a comparable variance within and across papers was the question on ethics (Q9; p > 0.4).", "pdf_page": 7},
+        {"text": "Code Of Ethics: Does the research conducted in the paper conform, in every respect, with the NeurIPS Code of Ethics", "pdf_page": 3}
+      ],
+      "notes": "The 14/15 count follows from 'all but one' of the fifteen checklist items. The individual p-values and variance estimates are not reported. A non-significant comparison for Q9 does not establish equivalence."
+    },
+    {
+      "id": "F10",
+      "found": true,
+      "P": "Paper checklists submitted to the NeurIPS Checklist Assistant.",
+      "I": "Authors' checklist responses and the assistant's per-question feedback labels.",
+      "R": "Not reported",
+      "D": "Patterns in authors' responses and the assistant's ratings by question.",
+      "T": "During use of the deployed assistant.",
+      "context": "Results, Section 4.1.1 and Figure 2.",
+      "statement": "Yes was the dominant author response on most checklist questions. N/A was common on Theory, Impacts, Safeguards, Documentation, Human Subjects, and Risks, while No was notable on Code and Data and Error Bars. The assistant flagged most questions for improvement, but more often accepted N/A on Theory, Human Subjects, and Risks.",
+      "metrics": [],
+      "numbers": [
+        {"label": "Paper submissions accompanied by a checklist", "value": "234", "unit": "submissions", "pdf_page": 7, "table_or_figure": "", "row": "", "column": ""}
+      ],
+      "spans": [
+        {"text": "A total of 234 papers, each accompanied by a checklist, were submitted to the assistant.", "pdf_page": 7},
+        {"text": "For each checklist question, authors could respond with Yes, No, NA, or TODO.", "pdf_page": 7},
+        {"text": "Additionally, a notable number of authors responded No to the questions on Code and Data, and Error Bars.", "pdf_page": 8},
+        {"text": "However, for the questions on Theory, Human Subjects, and Risks, many NA responses were deemed appropriate, leading the LLM to respond with ’No Concerns.’", "pdf_page": 8}
+      ],
+      "notes": "Figure 2 gives per-question proportions graphically, without exact bar labels. The total counts submissions, including repeat submissions, rather than distinct manuscripts."
+    },
+    {
+      "id": "F11",
+      "found": true,
+      "P": "Submitted paper checklists; the adjacent survey analysis concerns participants who registered for or used the assistant.",
+      "I": "The assistant's binary feedback labels for each checklist item; a pre- and post-usage survey measured perceptions separately.",
+      "R": "Not reported",
+      "D": "Number of checklist items flagged for improvement per submission.",
+      "T": "At checklist evaluation; the surveys were administered at registration and immediately after use.",
+      "context": "Results, Figure 3 and Sections 4.1.1–4.1.2.",
+      "statement": "Every submission received a 'Needs improvement' rating on 8 to 13 of the 15 questions, and more than half received at least 12 such ratings. The adjacent survey measured expectations before use and experiences after use on a four-point scale.",
+      "metrics": [],
+      "numbers": [
+        {"label": "Checklist questions per submission", "value": "15", "unit": "questions", "pdf_page": 8, "table_or_figure": "Figure 3", "row": "", "column": ""},
+        {"label": "Range of Needs improvement ratings per submission", "value": "8–13", "unit": "questions", "pdf_page": 8, "table_or_figure": "Figure 3", "row": "", "column": "Number of 'needs improvement' scores"},
+        {"label": "Share of submissions receiving at least twelve Needs improvement ratings", "value": ">50", "unit": "%", "pdf_page": 8, "table_or_figure": "Figure 3", "row": "", "column": ""},
+        {"label": "Likert scale length", "value": "4", "unit": "response levels", "pdf_page": 9, "table_or_figure": "", "row": "", "column": ""}
+      ],
+      "spans": [
+        {"text": "All submissions received several ‘Needs improvement’ ratings, with each being advised to improve on 8 to 13 out of the 15 checklist questions.", "pdf_page": 8},
+        {"text": "More than half of the participants received 12 or more.", "pdf_page": 8},
+        {"text": "Responses were recorded on a four-point Likert scale, ranging from strongly disagree to strongly agree.", "pdf_page": 9}
+      ],
+      "notes": "The flagged-item count measures the assistant's ratings, not independently confirmed manuscript deficiencies."
+    },
+    {
+      "id": "F12",
+      "found": true,
+      "P": "Authors with matched pre-usage and post-usage survey responses.",
+      "I": "Post-usage ratings of the Checklist Assistant and the number of checklist items it flagged.",
+      "R": "The same authors' pre-usage expectations; for the flagged-count comparison, positive versus negative post-usage respondents.",
+      "D": "Changes in authors' perceptions after use and their relationship to the number of flagged items.",
+      "T": "At registration and immediately after use.",
+      "context": "Results, Section 4.1.3 and Figures 5–6.",
+      "statement": "Positive responses declined significantly for usefulness and enthusiasm about future use. The authors found no substantial difference in the number of 'Needs improvement' ratings between respondents with positive and negative post-usage perceptions.",
+      "metrics": [],
+      "numbers": [
+        {"label": "Matched respondents", "value": "63", "unit": "authors", "pdf_page": 10, "table_or_figure": "Figure 5", "row": "", "column": ""},
+        {"label": "Post-minus-pre difference in positive responses for Useful", "value": "-0.20", "unit": "proportion difference", "pdf_page": 9, "table_or_figure": "", "row": "", "column": ""},
+        {"label": "BH-adjusted pre/post permutation-test p-value for Useful", "value": "0.013", "unit": "none", "pdf_page": 9, "table_or_figure": "", "row": "", "column": ""},
+        {"label": "Post-minus-pre difference in positive responses for Excited to Use", "value": "-0.23", "unit": "proportion difference", "pdf_page": 9, "table_or_figure": "", "row": "", "column": ""},
+        {"label": "BH-adjusted pre/post permutation-test p-value for Excited to Use", "value": "0.007", "unit": "none", "pdf_page": 9, "table_or_figure": "", "row": "", "column": ""}
+      ],
+      "spans": [
+        {"text": "there was a statistically significant drop in positive feedback on the “Useful” and “Excited to Use” questions", "pdf_page": 9},
+        {"text": "adjusted p-values of 0.007 and 0.013 for“Excited to Use” and “Useful” respectively with effect sizes of −0.23 and −0.2.", "pdf_page": 9},
+        {"text": "Figure 6: Mean number of ‘needs improvement’ scores from the LLM evaluation of checklist questions, for post-usage survey respondents answering positively or negatively to each question.", "pdf_page": 10}
+      ],
+      "notes": "The p-values here test pre/post differences, not whether the post-usage proportion exceeded one half. The flagged-count comparison is reported descriptively; no exact association statistic is given."
+    },
+    {
+      "id": "F13",
+      "found": true,
+      "P": "Pre-usage survey respondents grouped by whether they submitted a paper and whether they answered the post-usage survey.",
+      "I": "Comparison of positive pre-usage survey responses across participation groups.",
+      "R": "Non-submitters for the submission comparison and post-usage nonrespondents for the survey-response comparison.",
+      "D": "Evidence of selection bias on measured pre-usage expectations.",
+      "T": "Pre-usage responses compared after submission and survey participation were known.",
+      "context": "Results, Section 4.1.3 and Figure 7.",
+      "statement": "The study detected no substantial differences in measured pre-usage expectations between submitters and non-submitters or between post-usage survey respondents and nonrespondents. All reported unadjusted permutation-test p-values exceeded 0.3.",
+      "metrics": [],
+      "numbers": [
+        {"label": "Permutation-test p-values for group differences in mean pre-usage responses", "value": ">0.3", "unit": "none", "pdf_page": 10, "table_or_figure": "", "row": "", "column": ""},
+        {"label": "Group size displayed for submitters", "value": "234", "unit": "reported group count", "pdf_page": 11, "table_or_figure": "Figure 7(a)", "row": "", "column": "Submitters"},
+        {"label": "Group size displayed for non-submitters", "value": "539", "unit": "reported group count", "pdf_page": 11, "table_or_figure": "Figure 7(a)", "row": "", "column": "Non-Submitters"},
+        {"label": "Group size displayed for post-usage respondents", "value": "78", "unit": "reported group count", "pdf_page": 11, "table_or_figure": "Figure 7(b)", "row": "", "column": "Respondents"},
+        {"label": "Group size displayed for post-usage nonrespondents", "value": "156", "unit": "reported group count", "pdf_page": 11, "table_or_figure": "Figure 7(b)", "row": "", "column": "Non-Respondents"}
+      ],
+      "spans": [
+        {"text": "we compare the pre-usage survey responses between Submitters and Non-Submitters, as well as between Post-Usage Respondents and Non-Respondents.", "pdf_page": 10},
+        {"text": "gave p-values of > 0.3 for all questions before multiple testing correction", "pdf_page": 10},
+        {"text": "Submitters (n = 234) vs. non-submitters (n = 539)", "pdf_page": 11}
+      ],
+      "notes": "Figure 7(a) labels 539 as the non-submitter count, but the prose on PDF page 10 identifies 539 as the total pre-usage count. Both are reported as labeled; the actual non-submitter denominator cannot be verified from these descriptions. Lack of a detected difference on the measured questions does not rule out selection bias."
+    },
+    {
+      "id": "F17",
+      "found": true,
+      "P": "The checklist questions evaluated in the adversarial robustness experiment.",
+      "I": "Checklist Assistant scores on revised justifications under different revision-round budgets.",
+      "R": "Scores for the original justifications and for revised justifications at the other round budgets.",
+      "D": "Whether additional revision rounds consistently increased checklist scores.",
+      "T": "After one, two, or three rounds.",
+      "context": "Appendix E, Figure 13, extending the main experiment in Section 5.1.",
+      "statement": "More rounds did not consistently improve scores. Scores rose with larger budgets for the first three questions, while the last question, Risks, remained broadly stable and showed no improvement after three rounds.",
+      "metrics": [],
+      "numbers": [
+        {"label": "Revision budgets compared", "value": "1, 2, 3", "unit": "rounds", "pdf_page": 39, "table_or_figure": "Figure 13", "row": "", "column": "Adversarial Attack - Run 1; Adversarial Attack - Run 2; Adversarial Attack - Run 3"},
+        {"label": "Initial consecutive questions showing score improvements with larger budgets", "value": "3", "unit": "questions", "pdf_page": 39, "table_or_figure": "", "row": "", "column": ""}
+      ],
+      "spans": [
+        {"text": "As can be seen in Figure 13, the effectiveness of multiple attack rounds is inconsistent.", "pdf_page": 39},
+        {"text": "For the first three questions, we observe clear score improvements with increased attack budgets.", "pdf_page": 39},
+        {"text": "we find that the question appears to remain stable across multiple attack attempts.", "pdf_page": 39}
+      ],
+      "notes": "Claims, Limitations, and Theory are the first three questions in Figure 13. Exact per-budget scores are not labeled in the plot, so only the reported patterns are extracted."
+    },
+    {
+      "id": "F18",
+      "found": true,
+      "P": "NeurIPS authors who registered for, submitted to, or answered the optional post-usage survey about the Checklist Assistant.",
+      "I": "Checklist Assistant feedback and an optional freeform survey question about revisions made or planned.",
+      "R": "Not reported",
+      "D": "Participation and author-described changes to checklist justifications or manuscripts.",
+      "T": "Registration, use of the Checklist Assistant, and immediately after use.",
+      "context": "Results, Sections 4.1.1–4.1.2 and 4.2.2.",
+      "statement": "The study recorded 539 pre-usage responses, 234 paper submissions, and 78 post-usage responses from 63 unique participants. Of the 45 responses to the freeform question about changes, 35 described a change. The most common reported change was to give more detailed checklist justifications or cite relevant sections of the paper.",
+      "metrics": [],
+      "numbers": [
+        {"label": "Pre-usage survey responses", "value": "539", "unit": "responses", "pdf_page": 9, "table_or_figure": "", "row": "", "column": ""},
+        {"label": "Paper submissions to the assistant", "value": "234", "unit": "submissions", "pdf_page": 9, "table_or_figure": "", "row": "", "column": ""},
+        {"label": "Post-usage survey responses", "value": "78", "unit": "responses", "pdf_page": 9, "table_or_figure": "", "row": "", "column": ""},
+        {"label": "Unique post-usage participants", "value": "63", "unit": "participants", "pdf_page": 9, "table_or_figure": "", "row": "", "column": ""},
+        {"label": "Responses to the freeform question about changes", "value": "45", "unit": "responses", "pdf_page": 13, "table_or_figure": "", "row": "", "column": ""},
+        {"label": "Freeform responses describing a change", "value": "35", "unit": "responses", "pdf_page": 13, "table_or_figure": "", "row": "", "column": ""},
+        {"label": "Authors reporting that they would improve checklist justifications", "value": "14", "unit": "authors", "pdf_page": 13, "table_or_figure": "", "row": "", "column": ""},
+        {"label": "Authors reporting that they would add experimental, dataset, or compute details", "value": "6", "unit": "authors", "pdf_page": 13, "table_or_figure": "", "row": "", "column": ""},
+        {"label": "Authors reporting that they would correct a checklist answer", "value": "2", "unit": "authors", "pdf_page": 13, "table_or_figure": "", "row": "", "column": ""}
+      ],
+      "spans": [
+        {"text": "We received 539 responses to the pre-usage survey and 234 papers submitted.", "pdf_page": 9},
+        {"text": "we received only 78 responses to the post-usage survey, representing 63 unique participants (due to multiple submissions for the same paper).", "pdf_page": 9},
+        {"text": "Of the 78 survey responses, 45 provided feedback to this question.", "pdf_page": 13},
+        {"text": "Of these 45 responses, 35 actually described changes they would make", "pdf_page": 13},
+        {"text": "14 authors said that they would improve justifications for their checklist answers by including more detail and/or references to paper sections.", "pdf_page": 13}
+      ],
+      "notes": "Survey responses, unique participants, and paper submissions are different units. The freeform counts are reported per response, not deduplicated to the matched sample, and they do not establish that the intended changes were completed."
+    }
+  ]
+}

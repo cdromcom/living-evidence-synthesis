@@ -1,0 +1,637 @@
+{
+  "nodes": [
+    {
+      "id": "E-F20",
+      "type": "EVD",
+      "source_id": "F20",
+      "tier": "secondary",
+      "statement": "gpt-3.5-turbo-0613 used zero-shot chain-of-thought prompting to classify 100 arXiv research reports per set against authorship labels (accuracy: test 63%; ood-gpt3 2%; ood-real 70%; tecg 3%; test-cc 1%).",
+      "quote": "ChatGPT-CoT (*) - 63% 2% 70% 3% 1%",
+      "page": "26",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F15"],
+      "link_reasons": {"E-F15": "The chain-of-thought results show how ChatGPT's detection accuracy varied by test set under this prompt."}
+    },
+    {
+      "id": "E-F21",
+      "type": "EVD",
+      "source_id": "F21",
+      "tier": "secondary",
+      "statement": "gpt-3.5-turbo-0613 often answered unknown when classifying arXiv research reports with chain-of-thought prompting, unlike the other prompts tested, and the study scored those answers as wrong.",
+      "quote": "When using CoT prompting, there is a large number of instances where ChatGPT refuses to return a definite class label (real or fake) but instead returns unknown. We treat these results as incorrect answers and thus observe low accuracy scores for CoT prompting. We did not observe this behavior for the other prompting styles.",
+      "page": "10",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F15", "E-F20"],
+      "link_reasons": {
+        "E-F15": "Only the chain-of-thought prompt elicited abstentions, which affected the comparison across prompting styles.",
+        "E-F20": "Scoring unknown answers as wrong helps explain the low chain-of-thought accuracy."
+      }
+    },
+    {
+      "id": "E-F22",
+      "type": "EVD",
+      "source_id": "F22",
+      "tier": "secondary",
+      "statement": "gpt-3.5-turbo-0613 used zero-shot indicator prompting to classify 100 arXiv research reports per set against authorship labels (accuracy: test 57%; ood-gpt3 18%; ood-real 92%; tecg 7%; test-cc 5%).",
+      "quote": "ChatGPT-IP (*) - 57% 18% 92% 7% 5%",
+      "page": "26",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F15"],
+      "link_reasons": {"E-F15": "Indicator prompting had the highest ChatGPT accuracy on the generated and co-created sets named tecg and test-cc."}
+    },
+    {
+      "id": "E-F23",
+      "type": "EVD",
+      "source_id": "F23",
+      "tier": "secondary",
+      "statement": "gpt-3.5-turbo-16k-0613 used few-shot prompting to classify 100 arXiv research reports per set against authorship labels (accuracy: test 59%; ood-gpt3 2%; ood-real 100%; tecg 0%; test-cc 0%).",
+      "quote": "ChatGPT-FS (*) TRAIN + GPT3 59% 2% 100% 0% 0%",
+      "page": "26",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F15"],
+      "link_reasons": {"E-F15": "Few-shot prompting correctly labeled every report in the human-only sample but none in the co-created sample."}
+    },
+    {
+      "id": "E-F24",
+      "type": "EVD",
+      "source_id": "F24",
+      "tier": "secondary",
+      "statement": "Logistic regression trained on base-set TF-IDF bigrams classified arXiv research reports against authorship labels (accuracy: test 89.1%; ood-gpt3 0.5%; ood-real 96.5%; tecg 91.3%; test-cc 6.4%).",
+      "quote": "LR-2gram (tf-idf) TRAIN 89.1% 0.5% 96.5% 91.3% 6.4%",
+      "page": "25",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F1"],
+      "link_reasons": {"E-F1": "Using bigrams with the same training set still yielded poor detection on unseen GPT-3 and co-created reports."}
+    },
+    {
+      "id": "E-F25",
+      "type": "EVD",
+      "source_id": "F25",
+      "tier": "secondary",
+      "statement": "Logistic regression trained on GPT-3-augmented TF-IDF bigrams classified arXiv research reports against authorship labels (accuracy: test 90.0%; ood-gpt3 89.7%; ood-real 86.1%; tecg 97.3%; test-cc 15.7%).",
+      "quote": "LR-2gram (tf-idf) TRAIN + GPT3 90.0% 89.7% 86.1% 97.3% 15.7%",
+      "page": "25",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F2"],
+      "link_reasons": {"E-F2": "The augmented bigram model detected GPT-3 reports far more accurately than co-created reports."}
+    },
+    {
+      "id": "E-F26",
+      "type": "EVD",
+      "source_id": "F26",
+      "tier": "secondary",
+      "statement": "Logistic regression trained on TF-IDF bigrams without ChatGPT examples classified arXiv research reports against authorship labels (accuracy: test 73.3%; ood-gpt3 0.0%; ood-real 99.6%; tecg 1.4%; test-cc 0.6%).",
+      "quote": "LR-2gram (tf-idf) TRAIN-CG 73.3% 0.0% 99.6% 1.4% 0.6%",
+      "page": "25",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F3"],
+      "link_reasons": {"E-F3": "Without ChatGPT training examples, bigrams yielded near-perfect human-only accuracy but poor generated-text detection."}
+    },
+    {
+      "id": "E-F27",
+      "type": "EVD",
+      "source_id": "F27",
+      "tier": "secondary",
+      "statement": "Logistic regression trained on base-set TF-IDF unigrams and bigrams classified arXiv research reports against authorship labels (accuracy: test 94.8%; ood-gpt3 0.2%; ood-real 97.8%; tecg 94.6%; test-cc 2.7%).",
+      "quote": "LR-(1,2)gram (tf-idf) TRAIN 94.8% 0.2% 97.8% 94.6% 2.7%",
+      "page": "25",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F1"],
+      "link_reasons": {"E-F1": "Combining unigrams and bigrams preserved high in-domain accuracy but did not generalize to unseen GPT-3 reports."}
+    },
+    {
+      "id": "E-F28",
+      "type": "EVD",
+      "source_id": "F28",
+      "tier": "secondary",
+      "statement": "Logistic regression trained on GPT-3-augmented TF-IDF unigrams and bigrams classified arXiv research reports against authorship labels (accuracy: test 95.1%; ood-gpt3 83.3%; ood-real 92.6%; tecg 97.8%; test-cc 5.9%).",
+      "quote": "LR-(1,2)gram (tf-idf) TRAIN + GPT3 95.1% 83.3% 92.6% 97.8% 5.9%",
+      "page": "25",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F2"],
+      "link_reasons": {"E-F2": "With GPT-3 training examples, the combined features detected GPT-3 reports much more accurately than co-created reports."}
+    },
+    {
+      "id": "E-F29",
+      "type": "EVD",
+      "source_id": "F29",
+      "tier": "secondary",
+      "statement": "Logistic regression trained on TF-IDF unigrams and bigrams without ChatGPT examples classified arXiv research reports against authorship labels (accuracy: test 83.3%; ood-gpt3 0.2%; ood-real 99.3%; tecg 1.7%; test-cc 0.3%).",
+      "quote": "LR-(1,2)gram (tf-idf) TRAIN-CG 83.3% 0.2% 99.3% 1.7% 0.3%",
+      "page": "25",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F3"],
+      "link_reasons": {"E-F3": "The combined features still identified human-written reports far better than generated or co-created reports."}
+    },
+    {
+      "id": "E-F30",
+      "type": "EVD",
+      "source_id": "F30",
+      "tier": "secondary",
+      "statement": "Random forest trained on base-set TF-IDF bigrams classified arXiv research reports against authorship labels (accuracy: test 90.8%; ood-gpt3 12.4%; ood-real 76.8%; tecg 99.3%; test-cc 29.9%).",
+      "quote": "RF-2gram (tf-idf) TRAIN 90.8% 12.4% 76.8% 99.3% 29.9%",
+      "page": "25",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F4"],
+      "link_reasons": {"E-F4": "The bigram random forest performed well in-domain but much worse on unseen GPT-3 and co-created reports."}
+    },
+    {
+      "id": "E-F31",
+      "type": "EVD",
+      "source_id": "F31",
+      "tier": "secondary",
+      "statement": "Random forest trained on GPT-3-augmented TF-IDF bigrams classified arXiv research reports against authorship labels (accuracy: test 87.7%; ood-gpt3 96.8%; ood-real 54.6%; tecg 99.9%; test-cc 44.0%).",
+      "quote": "RF-2gram (tf-idf) TRAIN + GPT3 87.7% 96.8% 54.6% 99.9% 44.0%",
+      "page": "25",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F5"],
+      "link_reasons": {"E-F5": "The augmented bigram model led the bag-of-words variants on GPT-3 and co-created reports but struggled on human reports."}
+    },
+    {
+      "id": "E-F32",
+      "type": "EVD",
+      "source_id": "F32",
+      "tier": "secondary",
+      "statement": "Random forest trained on TF-IDF bigrams without ChatGPT examples classified arXiv research reports against authorship labels (accuracy: test 85.8%; ood-gpt3 3.4%; ood-real 88.8%; tecg 44.1%; test-cc 8.5%).",
+      "quote": "RF-2gram (tf-idf) TRAIN-CG 85.8% 3.4% 88.8% 44.1% 8.5%",
+      "page": "25",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F6"],
+      "link_reasons": {"E-F6": "After excluding ChatGPT training examples, the bigram model fared poorly on generated and co-created reports."}
+    },
+    {
+      "id": "E-F33",
+      "type": "EVD",
+      "source_id": "F33",
+      "tier": "secondary",
+      "statement": "Random forest trained on base-set TF-IDF unigrams and bigrams classified arXiv research reports against authorship labels (accuracy: test 95.4%; ood-gpt3 22.4%; ood-real 87.8%; tecg 93.8%; test-cc 9.1%).",
+      "quote": "RF-(1,2)gram (tf-idf) TRAIN 95.4% 22.4% 87.8% 93.8% 9.1%",
+      "page": "25",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F4"],
+      "link_reasons": {"E-F4": "The combined features gave high in-domain accuracy but low accuracy on unseen GPT-3 and co-created reports."}
+    },
+    {
+      "id": "E-F34",
+      "type": "EVD",
+      "source_id": "F34",
+      "tier": "secondary",
+      "statement": "Random forest trained on GPT-3-augmented TF-IDF unigrams and bigrams classified arXiv research reports against authorship labels (accuracy: test 93.8%; ood-gpt3 96.0%; ood-real 66.6%; tecg 100.0%; test-cc 19.7%).",
+      "quote": "RF-(1,2)gram (tf-idf) TRAIN + GPT3 93.8% 96.0% 66.6% 100.0% 19.7%",
+      "page": "25",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F5"],
+      "link_reasons": {"E-F5": "With GPT-3 training examples, the combined features detected generated reports much better than co-created ones."}
+    },
+    {
+      "id": "E-F35",
+      "type": "EVD",
+      "source_id": "F35",
+      "tier": "secondary",
+      "statement": "Random forest trained on TF-IDF unigrams and bigrams without ChatGPT examples classified arXiv research reports against authorship labels (accuracy: test 87.8%; ood-gpt3 1.9%; ood-real 96.8%; tecg 43.8%; test-cc 1.1%).",
+      "quote": "RF-(1,2)gram (tf-idf) TRAIN-CG 87.8% 1.9% 96.8% 43.8% 1.1%",
+      "page": "25",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F6"],
+      "link_reasons": {"E-F6": "Without ChatGPT examples, the combined features identified human reports far more accurately than co-created reports."}
+    },
+    {
+      "id": "E-F36",
+      "type": "EVD",
+      "source_id": "F36",
+      "tier": "secondary",
+      "statement": "Bespoke LLMFE used 100 pairs of human-written arXiv and generated research reports to find authorship cues, then grouped similar cues (884 candidate features vs. 83 after clustering at cosine distance 0.05).",
+      "quote": "We chose d_thres=0.05 as this resulted in a convenient balance between de-duplication and semantic feature diversity, yielding a final set of 83 features.",
+      "page": "12",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F16", "E-F19"],
+      "link_reasons": {
+        "E-F16": "This describes how the authors built the feature set used by the bespoke detector.",
+        "E-F19": "The clustering step shows how the authors consolidated the cues used to explain authorship differences."
+      }
+    },
+    {
+      "id": "E-F37",
+      "type": "EVD",
+      "source_id": "F37",
+      "tier": "secondary",
+      "statement": "RoBERTa-base trained with GPT-3 examples tended to label arXiv benchmark research reports as machine-generated (accuracy: test-cc 75.0%; ood-gpt3 and tecg 100.0% vs. test 65.7% and ood-real 29.1%).",
+      "quote": "RoBERTa still achieves an accuracy of 75%, which is remarkable given that many examples only contain a relatively low share of machine-generated text. This seems to be due to a high-recall bias of the trained RoBERTa model, which achieves comparatively high accuracy scores on datasets that only contain fake papers (i.e., OOD-GPT3, TECG) but lower scores on the remaining datasets that also contain real papers.",
+      "page": "12",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F10", "E-F11"],
+      "link_reasons": {
+        "E-F10": "The augmented run shows how the same detector can trade human-report accuracy for better generated-report detection.",
+        "E-F11": "Poor accuracy on human-only reports qualifies the augmented model's strong co-created detection result."
+      }
+    },
+    {
+      "id": "E-F38",
+      "type": "EVD",
+      "source_id": "F38",
+      "tier": "tertiary",
+      "statement": "The benchmark contained 33k research reports totaling 28.5M tokens (16k human-written arXiv reports, 16.6M tokens; 13k machine-generated reports, 8.4M tokens; 4k ChatGPT-paraphrased reports, 3.5M tokens).",
+      "quote": "Total 33 k 28.5 M",
+      "page": "4",
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "link_reasons": {}
+    },
+    {
+      "id": "E-F39",
+      "type": "EVD",
+      "source_id": "F39",
+      "tier": "tertiary",
+      "statement": "Flesch–Kincaid Grade Level and Gunning Fog scores for generated research reports resembled those for human-written arXiv reports, with slightly more sophisticated writing from ChatGPT and GPT-3 than from SCIgen and GPT-2.",
+      "quote": "The comparison confirms our observation that our machine-generated papers are representative of real papers with a slight increase in writing sophistication from SCIgen and GPT-2 to ChatGPT and GPT-3 generators, with Galactica being the median.",
+      "page": "14",
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "link_reasons": {}
+    },
+    {
+      "id": "E-F40",
+      "type": "EVD",
+      "source_id": "F40",
+      "tier": "tertiary",
+      "statement": "Machine-generated research report sections averaged fewer tokens than human-written arXiv sections except for GPT-2 abstracts and conclusions, and most generators produced sections with less variation in length.",
+      "quote": "On average, machine-generated sections from all generators are shorter than sections from real papers—the only exception being abstracts and conclusions generated by GPT-2, which are slightly longer than real abstracts and conclusions, on average. For most generators, we also see less length variety compared to real papers.",
+      "page": "15",
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "link_reasons": {}
+    },
+    {
+      "id": "E-F41",
+      "type": "EVD",
+      "source_id": "F41",
+      "tier": "tertiary",
+      "statement": "gpt-3.5-turbo-0613 roughly matched the length of the original abstracts when paraphrasing arXiv research reports but often shortened introductions and conclusions despite prompts to match their length.",
+      "quote": "While paraphrased abstracts have roughly the same length as their originals, paraphrased introductions, and conclusions sections are often significantly shorter, as shown in Figure 8. We conclude that ChatGPT does not reliably follow length constraints when confronted with a paraphrasing task on longer texts.",
+      "page": "15",
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "link_reasons": {}
+    },
+    {
+      "id": "Q-Q1",
+      "type": "QUE",
+      "source_id": "Q1",
+      "title": "How accurately can detectors distinguish human-written from machine-generated research reports?",
+      "original_wording": "We also experiment with several types of classifiers—linguistic-based and transformer-based—for detecting the authorship of scientific text."
+    },
+    {
+      "id": "Q-Q2",
+      "type": "QUE",
+      "source_id": "Q2",
+      "title": "How well do research authorship detectors work on reports unlike those they were trained on?",
+      "original_wording": "A strong focus is put on generalization capabilities and explainability to highlight the strengths and weaknesses of these detectors."
+    },
+    {
+      "id": "Q-Q3",
+      "type": "QUE",
+      "source_id": "Q3",
+      "title": "How do different detectors compare at identifying machine-generated research reports?",
+      "original_wording": "We experiment with several classifiers—bag-of-words-based classifiers, RoBERTa [17], Galactica [16], GPT-3 [1], DetectGPT [18], ChatGPT [8], and a proposed novel classifier learning features using an LLM and Random Forest [19]—assessing their performance in differentiating between human-written and machine-generated content."
+    },
+    {
+      "id": "Q-Q4",
+      "type": "QUE",
+      "source_id": "Q4",
+      "title": "How accurately do authorship detectors classify research reports that differ from their training examples?",
+      "original_wording": "We also assess each classifier’s generalization capabilities on out-of-domain data and human–machine co-created papers to obtain a more accurate estimate of the likely real-world performance of the different classifiers."
+    },
+    {
+      "id": "Q-Q5",
+      "type": "QUE",
+      "source_id": "Q5",
+      "title": "What features help detectors tell human-written and machine-generated research reports apart?",
+      "original_wording": "We explore explainability insights from different classifiers ranging from word-level explanations to more abstract concepts to identify typical differences between human-written and machine-generated scientific papers."
+    },
+    {
+      "id": "C-C1",
+      "type": "CLM",
+      "source_id": "C1",
+      "statement": "Authorship detectors perform well on research reports like those they trained on but lose accuracy on unfamiliar reports.",
+      "quote": "Our simplest models, LR and RF, already achieve accuracy scores greater than 90% on the TEST dataset, suggesting that the classification task of distinguishing real and fake scientific papers is rather easy to learn if trained on comparable scientific papers. However, evaluated against out-of-domain scientific papers, accuracy scores drop significantly.",
+      "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q3", "Q-Q4"],
+      "supports": ["E-F1", "E-F4", "E-F7", "E-F10", "E-F13"],
+      "link_reasons": {
+        "Q-Q1": "The claim identifies when detectors distinguish human-written and generated research reports accurately.",
+        "Q-Q2": "The claim identifies a loss of accuracy when reports differ from the training data.",
+        "Q-Q3": "The contrast between familiar and unfamiliar reports recurs across multiple detector types.",
+        "Q-Q4": "The claim summarizes the accuracy drop on out-of-domain research reports.",
+        "E-F1": "The logistic regression baseline contributes a comparison of familiar and unfamiliar reports.",
+        "E-F4": "The random forest baseline contributes a comparison of familiar and unfamiliar reports.",
+        "E-F7": "The Galactica result tests whether the in-domain advantage extends to a transformer detector.",
+        "E-F10": "The RoBERTa result tests whether the same pattern holds for a fine-tuned detector.",
+        "E-F13": "The fine-tuned GPT-3 result adds another language model to the domain comparison."
+      }
+    },
+    {
+      "id": "C-C2a",
+      "type": "CLM",
+      "source_id": "C2",
+      "statement": "Most authorship detectors struggle to identify research reports that people and language models write together.",
+      "quote": "All models, except RoBERTa, perform poorly when detecting human–machine co-created papers (TEST-CC).",
+      "answers_QUE": ["Q-Q2", "Q-Q4"],
+      "supports": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5", "E-F6", "E-F7", "E-F8", "E-F9", "E-F10", "E-F11", "E-F12", "E-F15", "E-F16", "E-F37"],
+      "link_reasons": {
+        "Q-Q2": "Co-created reports test whether detectors generalize beyond fully generated text.",
+        "Q-Q4": "The claim describes how well detectors identify co-created reports.",
+        "E-F1": "The base logistic regression result shows poor co-created detection.",
+        "E-F2": "The augmented logistic regression result shows that co-created detection remains difficult.",
+        "E-F3": "The logistic regression run without ChatGPT examples shows poor co-created detection.",
+        "E-F4": "The base random forest result adds a bag-of-words comparison on co-created reports.",
+        "E-F5": "The augmented random forest result adds a comparison on co-created reports after adding GPT-3 examples.",
+        "E-F6": "The random forest run without ChatGPT examples shows how poorly a detector can fare on co-created reports.",
+        "E-F7": "The base Galactica result adds a transformer comparison on co-created reports.",
+        "E-F8": "The augmented Galactica result shows how the model fares on co-created reports after adding GPT-3 examples.",
+        "E-F9": "The Galactica run without ChatGPT examples adds a co-created detection result.",
+        "E-F10": "The base RoBERTa run shows how the main exception performs before GPT-3 augmentation.",
+        "E-F11": "The augmented RoBERTa run provides the main exception to weak co-created detection.",
+        "E-F12": "The RoBERTa run without ChatGPT examples qualifies the exception by showing another training condition.",
+        "E-F15": "Direct ChatGPT prompting adds a weak co-created detection result.",
+        "E-F16": "The feature-based ChatGPT detector still struggles with co-created reports.",
+        "E-F37": "RoBERTa's tendency to predict machine authorship qualifies its strong result on co-created reports."
+      }
+    },
+    {
+      "id": "C-C2b",
+      "type": "CLM",
+      "source_id": "C2",
+      "statement": "Training on generated research reports can help detectors identify reports that people and models write together.",
+      "quote": "Seeing papers generated by ChatGPT and GPT-3 during training each noticeably improves the detection accuracy for all models, presumably because these examples are most similar to the ChatGPT-paraphrased papers that are part of the TEST-CC dataset.",
+      "answers_QUE": ["Q-Q2", "Q-Q4"],
+      "supports": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5", "E-F6", "E-F7", "E-F8", "E-F9", "E-F10", "E-F11", "E-F12", "E-F37"],
+      "link_reasons": {
+        "Q-Q2": "The claim identifies a training condition that can improve detection on a different kind of report.",
+        "Q-Q4": "The claim explains how generated training examples affect detection of co-created reports.",
+        "E-F1": "Base logistic regression provides the comparison for adding GPT-3 or removing ChatGPT examples.",
+        "E-F2": "Augmented logistic regression shows the co-created result after adding GPT-3 examples.",
+        "E-F3": "Logistic regression without ChatGPT examples helps isolate what changes when those examples are included.",
+        "E-F4": "The base random forest provides the comparison for changes to generated training examples.",
+        "E-F5": "The augmented random forest shows the co-created result after adding GPT-3 examples.",
+        "E-F6": "The random forest run without ChatGPT examples provides a comparison for including those examples.",
+        "E-F7": "The base Galactica result anchors the comparison across training sets.",
+        "E-F8": "The augmented Galactica result tests whether adding GPT-3 examples helps detect co-created reports.",
+        "E-F9": "The Galactica run without ChatGPT examples provides a comparison for including those examples.",
+        "E-F10": "The base RoBERTa run anchors the comparison with the augmented run.",
+        "E-F11": "The augmented RoBERTa run shows stronger co-created detection after adding GPT-3 examples.",
+        "E-F12": "The RoBERTa run without ChatGPT examples helps compare detection with and without them.",
+        "E-F37": "The augmented model's bias toward predicting machine authorship qualifies its gain on co-created reports."
+      }
+    },
+    {
+      "id": "C-C3a",
+      "type": "CLM",
+      "source_id": "C3",
+      "statement": "Detectors without task-specific fine-tuning identify machine-generated research reports less accurately than fine-tuned detectors.",
+      "quote": "Models that were not fine-tuned to the classification task, DetectGPT and ChatGPT, perform noticeably worse than the fine-tuned models.",
+      "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q3", "Q-Q4"],
+      "supports": ["E-F14", "E-F15"],
+      "link_reasons": {
+        "Q-Q1": "The claim identifies an accuracy gap in machine-authorship detection.",
+        "Q-Q2": "The detector comparison includes test sets that differ from training data.",
+        "Q-Q3": "The claim compares detectors with and without task-specific fine-tuning.",
+        "Q-Q4": "The comparison covers detection on unfamiliar test sets, not only the in-domain set.",
+        "E-F14": "DetectGPT provides one baseline without task-specific fine-tuning.",
+        "E-F15": "Direct ChatGPT prompting provides a second baseline without task-specific fine-tuning."
+      }
+    },
+    {
+      "id": "C-C3b",
+      "type": "CLM",
+      "source_id": "C3",
+      "statement": "LLM-based detectors that extract features can outperform direct prompting, though not on every test set.",
+      "quote": "Our ChatGPT-based LLMFE outperforms ChatGPT on all test datasets except OOD-REAL, indicating that LLM’s detection abilities can be enhanced with a systematic prompting approach and guidance.",
+      "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q3", "Q-Q4"],
+      "supports": ["E-F15", "E-F16"],
+      "link_reasons": {
+        "Q-Q1": "The claim identifies a way to improve machine-authorship detection accuracy.",
+        "Q-Q2": "The feature-based approach improves detection on some unfamiliar sets but not on differently parsed human reports.",
+        "Q-Q3": "The claim compares a feature-based detector with a directly prompted model.",
+        "Q-Q4": "The comparison covers unseen generated reports, co-created reports, and differently parsed human reports.",
+        "E-F15": "Direct ChatGPT prompting provides the baseline for the feature-based comparison.",
+        "E-F16": "The feature-based result shows gains over direct prompting, with an exception on the human-only set."
+      }
+    },
+    {
+      "id": "C-C4",
+      "type": "CLM",
+      "source_id": "C4",
+      "statement": "Strong detection on differently parsed human reports suggests detectors do not depend on quirks of the original parser.",
+      "quote": "The overall good results on OOD-REAL—i.e., real paper processed with a different parser—indicate that our models are not exploiting any spurious artifact introduced during the parsing procedure.",
+      "answers_QUE": ["Q-Q2", "Q-Q4"],
+      "supports": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5", "E-F6", "E-F7", "E-F8", "E-F9", "E-F12", "E-F13", "E-F15", "E-F16"],
+      "link_reasons": {
+        "Q-Q2": "The claim addresses generalization when the text extraction process changes.",
+        "Q-Q4": "The claim interprets detector performance on differently parsed human reports.",
+        "E-F1": "Base logistic regression contributes a result on human reports processed with another parser.",
+        "E-F2": "Augmented logistic regression tests the same parser change after adding generated examples.",
+        "E-F3": "The logistic regression variant without ChatGPT examples adds a result on differently parsed human reports.",
+        "E-F4": "The base random forest adds a comparison on reports extracted with another parser.",
+        "E-F5": "The augmented random forest tests the parser change under a different training mix.",
+        "E-F6": "The random forest without ChatGPT examples adds a result on differently parsed human reports.",
+        "E-F7": "The base Galactica model adds a transformer result on differently parsed human reports.",
+        "E-F8": "The augmented Galactica model tests the parser change after adding GPT-3 examples.",
+        "E-F9": "Galactica without ChatGPT examples adds a result on the alternate-parser set.",
+        "E-F12": "RoBERTa without ChatGPT examples adds a result on differently parsed human reports.",
+        "E-F13": "The fine-tuned GPT-3 result checks detection on human reports extracted with another parser.",
+        "E-F15": "Direct ChatGPT prompting provides a comparison on the alternate-parser human reports.",
+        "E-F16": "The feature-based model tests whether detection transfers to human reports parsed another way."
+      }
+    },
+    {
+      "id": "C-C5",
+      "type": "CLM",
+      "source_id": "C5",
+      "statement": "LLMs can miss length targets when paraphrasing longer sections of research reports.",
+      "quote": "We conclude that ChatGPT does not reliably follow length constraints when confronted with a paraphrasing task on longer texts.",
+      "answers_QUE": [],
+      "supports": ["E-F41"],
+      "link_reasons": {
+        "E-F41": "The paraphrases roughly matched abstract length but often shortened introductions and conclusions."
+      }
+    },
+    {
+      "id": "C-C6",
+      "type": "CLM",
+      "source_id": "C6",
+      "statement": "Authorship detectors can work well on familiar research reports without generalizing well to unfamiliar reports.",
+      "quote": "The results demonstrated varying degrees of success, with some models showing remarkable performance on specific subsets while sometimes struggling with out-of-domain data.",
+      "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q3", "Q-Q4"],
+      "supports": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5", "E-F6", "E-F7", "E-F8", "E-F9", "E-F10", "E-F11", "E-F12", "E-F13", "E-F14", "E-F15", "E-F16"],
+      "link_reasons": {
+        "Q-Q1": "The claim qualifies strong detection accuracy by the kind of report being tested.",
+        "Q-Q2": "The claim distinguishes in-domain performance from generalization to unfamiliar reports.",
+        "Q-Q3": "The comparison shows why a detector's ranking on one test set need not carry over to another.",
+        "Q-Q4": "The claim cautions against using in-domain accuracy to predict performance on unfamiliar reports.",
+        "E-F1": "Base logistic regression shows that high in-domain accuracy need not transfer to unseen generated reports.",
+        "E-F2": "Augmented logistic regression shows that exposure to one generator need not solve co-created detection.",
+        "E-F3": "Removing ChatGPT examples tests how well logistic regression transfers to reports from an unseen generator.",
+        "E-F4": "The base random forest compares a strong in-domain result with weaker out-of-domain results.",
+        "E-F5": "The augmented random forest shows that strong performance on some generated sets does not carry over to all sets.",
+        "E-F6": "The random forest without ChatGPT examples tests transfer to generated reports absent from training.",
+        "E-F7": "The base Galactica model contributes an in-domain and out-of-domain comparison.",
+        "E-F8": "The augmented Galactica a result tests whether training on more generated text improves transfer across sets.",
+        "E-F9": "The Galactica run without ChatGPT examples tests sensitivity to changes in training coverage.",
+        "E-F10": "The base RoBERTa result compares matched reports with reports from unfamiliar sources.",
+        "E-F11": "The augmented RoBERTa model's strong generated-set results coexist with weak human-only accuracy.",
+        "E-F12": "The RoBERTa run without ChatGPT examples adds a comparison under narrower training coverage.",
+        "E-F13": "The fine-tuned GPT-3 model extends the comparison of matched and unfamiliar reports to another detector.",
+        "E-F14": "DetectGPT contributes a zero-shot comparison across test sets.",
+        "E-F15": "Direct ChatGPT detection varies substantially across test sets.",
+        "E-F16": "Feature-based detection improves some test results without making performance uniform across sets."
+      }
+    },
+    {
+      "id": "V-V1",
+      "type": "CVT",
+      "source_id": "V1",
+      "limitation": "Some arXiv reports published by November 2022 may have contained machine-generated text despite being labeled human-written.",
+      "quote": "While it is still possible that some of the remaining papers were machine-generated, we deem this to be highly unlikely and only affect a negligibly small number of papers, if at all, given the lower accessibility and quality of generators before ChatGPT.",
+      "applies_to": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5", "E-F6", "E-F7", "E-F8", "E-F9", "E-F10", "E-F11", "E-F12", "E-F13", "E-F14", "E-F15", "E-F16", "E-F38"],
+      "link_reasons": {
+        "E-F1": "Potentially mislabeled human reports weaken the authorship reference for base logistic regression.",
+        "E-F2": "Potentially mislabeled human reports weaken the authorship reference for augmented logistic regression.",
+        "E-F3": "Excluding ChatGPT examples does not rule out machine-generated text in the human class.",
+        "E-F4": "The base random forest was scored against human labels that may contain errors.",
+        "E-F5": "Adding GPT-3 examples does not address possible label errors in human reports.",
+        "E-F6": "The random forest run without ChatGPT examples still relies on the same human labels.",
+        "E-F7": "The base Galactica evaluation assumes reports labeled human-written were written by people.",
+        "E-F8": "The augmented Galactica evaluation shares the uncertainty in the benchmark's human labels.",
+        "E-F9": "The Galactica run without ChatGPT examples still relies on the human authorship labels.",
+        "E-F10": "The base RoBERTa score depends on the reliability of the human authorship labels.",
+        "E-F11": "The augmented RoBERTa score depends on the reliability of the human authorship labels.",
+        "E-F12": "Removing ChatGPT training examples does not verify the provenance of human-labeled reports.",
+        "E-F13": "The fine-tuned GPT-3 result relies on human authorship labels that may not all be correct.",
+        "E-F14": "Even a zero-shot detector depends on reliable labels when its accuracy is scored.",
+        "E-F15": "The ChatGPT accuracy estimates assume the sampled human-labeled reports were human-written.",
+        "E-F16": "The feature-based detector's evaluation uses human authorship labels that may contain errors.",
+        "E-F38": "The count of human-written reports reflects assigned provenance rather than verified authorship."
+      }
+    },
+    {
+      "id": "V-V2",
+      "type": "CVT",
+      "source_id": "V2",
+      "limitation": "Limited OpenAI API credits prevented the study from fine-tuning GPT-3 on additional training sets.",
+      "quote": "We exclude experiments entailing training GPT-3 on TRAIN + GPT3 and TRAIN-CG due to limited OpenAI API credits.",
+      "applies_to": ["E-F13"],
+      "link_reasons": {
+        "E-F13": "The GPT-3 results cannot show how accuracy changes under the omitted training conditions."
+      }
+    },
+    {
+      "id": "V-V3",
+      "type": "CVT",
+      "source_id": "V3",
+      "limitation": "API limits restricted ChatGPT prompting and its feature-based detector to 100 sampled research reports per test set.",
+      "quote": "Due to API limitations, we classify only 100 randomly sampled papers from each test set using each of the four prompting styles.",
+      "applies_to": ["E-F15", "E-F16", "E-F20", "E-F22", "E-F23"],
+      "link_reasons": {
+        "E-F15": "Direct ChatGPT prompting was evaluated on samples rather than the full test sets.",
+        "E-F16": "The feature-based detector's accuracies are sample estimates rather than full test-set scores.",
+        "E-F20": "Chain-of-thought accuracy was measured on only part of each test set.",
+        "E-F22": "Indicator prompting accuracy was measured on only part of each test set.",
+        "E-F23": "The few-shot result on human reports describes the sample, not the entire test set."
+      }
+    },
+    {
+      "id": "V-V4",
+      "type": "CVT",
+      "source_id": "V4",
+      "limitation": "PDF parsing and computing constraints restricted the benchmark to abstracts, introductions, and conclusions rather than full reports.",
+      "quote": "Due to the complexity of parsing PDFs, we are currently limited to specific sections (abstract, introduction, conclusion) instead of complete papers. Moreover, processing entire publications would require substantial computational efforts.",
+      "applies_to": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5", "E-F6", "E-F7", "E-F8", "E-F9", "E-F10", "E-F11", "E-F12", "E-F13", "E-F14", "E-F15", "E-F16", "E-F17", "E-F18", "E-F19", "E-F38"],
+      "link_reasons": {
+        "E-F1": "The base logistic regression result does not measure detection on full research reports.",
+        "E-F2": "The augmented logistic regression result applies to selected sections, not full reports.",
+        "E-F3": "The logistic regression training comparison does not establish performance on complete reports.",
+        "E-F4": "The base random forest score describes classification from selected sections.",
+        "E-F5": "The augmented random forest was not tested with the rest of each report available.",
+        "E-F6": "The random forest run without ChatGPT examples was evaluated on selected sections only.",
+        "E-F7": "The base Galactica result does not establish accuracy on full research reports.",
+        "E-F8": "The augmented Galactica evaluation omits sections outside the benchmark's scope.",
+        "E-F9": "The Galactica result without ChatGPT examples applies only to the selected sections.",
+        "E-F10": "RoBERTa combined predictions from selected sections rather than classifying complete reports.",
+        "E-F11": "The augmented RoBERTa result does not establish full-report detection accuracy.",
+        "E-F12": "The RoBERTa training comparison is restricted to the benchmarked sections.",
+        "E-F13": "The GPT-3 classifier was evaluated without access to complete reports.",
+        "E-F14": "The DetectGPT result does not establish zero-shot detection accuracy on full reports.",
+        "E-F15": "The direct ChatGPT prompts classified selected sections rather than full reports.",
+        "E-F16": "The feature-based detector was not evaluated on complete research reports.",
+        "E-F17": "The explanations describe cues in the selected sections, not throughout complete reports.",
+        "E-F18": "The explanation analysis does not show what features matter in untested sections.",
+        "E-F19": "The identified authorship cues come from selected sections rather than complete reports.",
+        "E-F38": "The corpus counts represent documents composed of selected sections, not full texts."
+      }
+    },
+    {
+      "id": "V-V5",
+      "type": "CVT",
+      "source_id": "V5",
+      "limitation": "The study could not test other zero-shot detectors such as GPTZero at benchmark scale.",
+      "quote": "Beyond DetectGPT [18], other zero-shot text detectors such as GPTZero (https://gptzero.me) (accessed on 31 July 2023) present promising solutions worth testing on our benchmark dataset. However, at the time of writing, such solutions are not available for experiments at scale.",
+      "applies_to": ["E-F14"],
+      "link_reasons": {
+        "E-F14": "The DetectGPT result does not show how other zero-shot detectors would perform at the same scale."
+      }
+    },
+    {
+      "id": "V-V6",
+      "type": "CVT",
+      "source_id": "V6",
+      "limitation": "Potential dataset bias limits how far detection results generalize beyond the benchmark.",
+      "quote": "However, potential challenges include adversarial attacks and dataset biases [72,73]. It is essential to develop robust countermeasures and strive for a diverse, representative dataset.",
+      "applies_to": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5", "E-F6", "E-F7", "E-F8", "E-F9", "E-F10", "E-F11", "E-F12", "E-F13", "E-F14", "E-F15", "E-F16", "E-F38"],
+      "link_reasons": {
+        "E-F1": "The base logistic regression score may depend on cues specific to the benchmark corpus.",
+        "E-F2": "The gain from adding GPT-3 examples may depend on the benchmark's mix of generators.",
+        "E-F3": "The effect of removing ChatGPT examples may depend on which generators appear in the test sets.",
+        "E-F4": "The base random forest score may not transfer to reports unlike those in the corpus.",
+        "E-F5": "The augmented random forest result may depend on the benchmark's generator mix.",
+        "E-F6": "The random forest training comparison uses a fixed selection of generators.",
+        "E-F7": "The base Galactica evaluation may not represent detection on a different research corpus.",
+        "E-F8": "The augmented Galactica scores may depend on the benchmark's sources.",
+        "E-F9": "The Galactica run without ChatGPT examples still faces the same limits on corpus coverage.",
+        "E-F10": "The base RoBERTa scores may reflect properties of these test sets rather than authorship in general.",
+        "E-F11": "The augmented RoBERTa result may not transfer to a different mix of human and generated reports.",
+        "E-F12": "The RoBERTa comparison without ChatGPT examples still depends on the benchmark's sources.",
+        "E-F13": "The fine-tuned GPT-3 score does not establish accuracy on a more representative corpus.",
+        "E-F14": "Zero-shot evaluation does not eliminate bias in the test corpus.",
+        "E-F15": "Prompt comparisons can still depend on which kinds of reports the benchmark includes.",
+        "E-F16": "Features learned from the benchmark may reflect its sources as well as authorship.",
+        "E-F38": "A large corpus drawn from selected sources is not necessarily representative of research reports in general."
+      }
+    }
+  ],
+  "dropped_links": [
+    {
+      "node": "C-C2b",
+      "link": "E-F15",
+      "reason": "Direct prompting does not compare detector training with and without generated examples."
+    },
+    {
+      "node": "C-C2b",
+      "link": "E-F16",
+      "reason": "The feature-based result does not isolate the effect of adding generated reports to training."
+    },
+    {
+      "node": "C-C5",
+      "link": "Q-Q5",
+      "reason": "Missing a paraphrase length target does not show that detectors use length to identify authorship."
+    },
+    {
+      "node": "V-V2",
+      "link": "E-F14",
+      "reason": "The quoted limitation concerns omitted GPT-3 training runs, not the DetectGPT evaluation."
+    },
+    {
+      "node": "V-V2",
+      "link": "E-F18",
+      "reason": "The quoted limitation concerns omitted GPT-3 training runs, not the availability of explanations."
+    }
+  ]
+}

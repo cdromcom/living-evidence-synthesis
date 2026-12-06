@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F18",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The total of 12 models, the explicit labels for both evaluations, and the individual ranks of the top four are not shown; Claude Opus 4.7 is described as last rather than explicitly ranked 12th.",
+      "reason": "The full highlighted quote matches and confirms that the same four models occupy the top four positions, GLM-5.1 drops from 5th to 11th, Claude Opus 4.7 falls to last with 2.6% VF1, and both DeepSeek-V4 variants rise four ranks."
+    }
+  ]
+}

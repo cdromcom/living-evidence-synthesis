@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F16",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": false,
+      "direction_right": false,
+      "overall": "fail",
+      "unseen": "The model-name mapping, the post-hoc analysis label, and the group heading for the bottom highlighted Domain 2 row.",
+      "reason": "The Domain 2 row under the visible LLM-2 heading reports accuracy 0.643 and MCC 0.371, not 0.821 and 0.604, so the stated ChatGPT-5 range is not supported."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+```json
+{
+  "id": "E-F14",
+  "numbers": [
+    {
+      "number": "0.2668",
+      "found_in": "span",
+      "where": "Table 7, GPT-4o, Cov., p. 19 (also in numbers_list and screenshot)"
+    },
+    {
+      "number": "0.2233",
+      "found_in": "span",
+      "where": "Table 6, GPT-4o, Cov., p. 20 (also in numbers_list and screenshot)"
+    },
+    {
+      "number": "0.3025",
+      "found_in": "span",
+      "where": "Table 7, SEA-S, Cov., p. 19 (also in numbers_list and screenshot)"
+    },
+    {
+      "number": "0.2445",
+      "found_in": "span",
+      "where": "Table 6, SEA-S, Cov., p. 20 (also in numbers_list and screenshot)"
+    }
+  ],
+  "fidelity_problems": [
+    "all-caps acronym NLP is not a tool, model, or metric and is not stated in the finding"
+  ],
+  "verdict": "corrected",
+  "corrected_statement": "GPT-4o and SEA-S assessed novelty in NovBench research reports and covered more reviewer points on resource than method reports, but only GPT-4o was more correct (coverage 0.2668 vs. 0.2233 and 0.3025 vs. 0.2445, respectively).",
+  "changes": [
+    {
+      "old": "NovBench NLP research reports",
+      "new": "NovBench research reports",
+      "reason": "remove all-caps word not naming a tool, model, or metric"
+    }
+  ],
+  "note": "All coverage numbers and correctness directions match the finding and tables; removed the disallowed all-caps acronym NLP, and the low fidelity score likely reflects missing table headers in the cropped screenshot."
+}
+```

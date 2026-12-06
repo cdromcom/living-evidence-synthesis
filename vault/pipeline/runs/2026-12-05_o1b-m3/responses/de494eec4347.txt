@@ -1,0 +1,55 @@
+```json
+{
+  "id": "E-F11",
+  "numbers": [
+    {
+      "number": "55",
+      "found_in": "numbers_list",
+      "where": "Total raters, Text (Section 4 Q4), p. 957"
+    },
+    {
+      "number": "175B",
+      "found_in": "nowhere",
+      "where": "model size in finding P and I only"
+    },
+    {
+      "number": "1",
+      "found_in": "numbers_list",
+      "where": "Likert scale min, Table 5 Caption, p. 958"
+    },
+    {
+      "number": "5",
+      "found_in": "numbers_list",
+      "where": "Likert scale max, Table 5 Caption, p. 958"
+    },
+    {
+      "number": "3.92",
+      "found_in": "span",
+      "where": "Table 5 GPT-3 Clarity mean; also in numbers_list and screenshot"
+    },
+    {
+      "number": "3.60",
+      "found_in": "span",
+      "where": "Table 5 GPT-3 Fluency mean; also in numbers_list and screenshot"
+    },
+    {
+      "number": "3.72",
+      "found_in": "span",
+      "where": "Table 5 GPT-3 Coherence mean; also in numbers_list and screenshot"
+    }
+  ],
+  "fidelity_problems": [
+    "Claim that GPT-3 paraphrases were less coherent than BERT's is unsupported by the finding, numbers list, span, and screenshot"
+  ],
+  "verdict": "corrected",
+  "corrected_statement": "Fifty-five human raters found few-shot GPT-3 175B Wikipedia paraphrases clearer and more fluent than other machine paraphrases (means on a 1-5 scale: clarity 3.92; fluency 3.60; coherence 3.72).",
+  "changes": [
+    {
+      "old": ", but less coherent than BERT's",
+      "new": "",
+      "reason": "Remove unsupported comparison to BERT on coherence"
+    }
+  ],
+  "note": "Removed the unsupported claim that GPT-3 paraphrases were less coherent than BERT's, as BERT's coherence score is not in the provided material."
+}
+```

@@ -1,0 +1,3141 @@
+{
+ "paper": {
+  "title": "A new peer reviewer? Comparing AI with human performance in randomized controlled trial risk-of-bias assessment",
+  "authors": "Jonathan Lettner, Marko Ostojic, Aleksandra Królikowska, Mahmut Enes Kayaalp, Nikolai Ramadanov, Robert Prill",
+  "year": "2026",
+  "venue": "Advances in Clinical and Experimental Medicine",
+  "doi": "10.17219/acem/216070",
+  "version": "published",
+  "task_type": "Risk-of-bias and critical appraisal"
+ },
+ "questions": [
+  {
+   "id": "Q1",
+   "original_wording": "To compare the performance of AI models and human raters in RoB assessment of randomized controlled trials (RCTs) using the revised JBI critical appraisal tool.",
+   "kind": "aim",
+   "section": "Abstract",
+   "pdf_page": 1,
+   "reframed": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools compared with human raters?"
+  },
+  {
+   "id": "Q2",
+   "original_wording": "A key question is whether an algorithmic assessor can reliably replicate – or at least meaningfully complement – the judgements of experienced human reviewers when evaluating the methodological rigor of RCTs.",
+   "kind": "question",
+   "section": "Introduction",
+   "pdf_page": 2,
+   "reframed": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools compared with experienced human reviewers?"
+  },
+  {
+   "id": "Q3",
+   "original_wording": "This study aimed to compare the performance of AI models and human reviewers in evaluating RoB in RCTs using the revised JBI critical appraisal tool.",
+   "kind": "aim",
+   "section": "Introduction",
+   "pdf_page": 2,
+   "reframed": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools compared with human reviewers?"
+  },
+  {
+   "id": "Q4",
+   "original_wording": "Specifically, we sought to determine the extent of agreement between AI- and human-generated assessments, identify domains in which AI aligns with or diverges from expert judgement, and evaluate the potential role of AI in supporting evidence synthesis workflows while preserving methodological rigor.",
+   "kind": "aim",
+   "section": "Introduction",
+   "pdf_page": 2,
+   "reframed": "To what extent do LLMs agree with or diverge from expert human reviewers across critical appraisal domains?"
+  }
+ ],
+ "findings": [
+  {
+   "id": "F1",
+   "tier": "primary",
+   "tier_reason": "Directly reports domain-level agreement across all four human and AI assessors on the revised JBI checklist.",
+   "answers_QUE": [
+    "Q1",
+    "Q2",
+    "Q3",
+    "Q4"
+   ],
+   "supports": [],
+   "section": "Results",
+   "statement": "Across 13 orthopedic RCTs, exact agreement among all 4 assessors (R1, R2, CGPT, and DS) was 100% (13/13) on Q8 and Q9, 92.30% (12/13) on Q6, 84.60% (11/13) on Q1, Q10, and Q12, 69.20% (9/13) on Q4, Q5, and Q11, 61.50% (8/13) on Q2, 53.80% (7/13) on Q3, 46.15% (6/13) on Q7, and 38.46% (5/13) on Q13.",
+   "P": "13 orthopedic RCTs published January 2023–March 2025 in KSSTA (n=10) and J Exp Orthop (n=3)",
+   "I": "ChatGPT-4.0 (OpenAI GPT-4, April 2025) and DeepSeek-R1 (Standard R1 2025) with full-text PDF upload and single standardized prompt",
+   "R": "Four-way exact concordance among experienced reviewer R1 (>60 reviews), novice reviewer R2 (<20 reviews), ChatGPT-4.0, and DeepSeek-R1",
+   "D": "Risk-of-bias classification (Yes, Unclear/Not applicable, No) across 13 domains of the revised 2023 JBI RCT checklist",
+   "T": "RCTs published Jan 2023–Mar 2025; ChatGPT-4.0 (April 2025 release) and DeepSeek-R1 (2025 version); evaluation dates not reported",
+   "context": "Domain-level identical ratings across all four assessors",
+   "metrics": [
+    {
+     "outcome": "consistency",
+     "measure": "4-rater exact percentage agreement (Q1)",
+     "value": "84.60",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 2",
+     "row": "Q1",
+     "column": "Agreement (%)"
+    },
+    {
+     "outcome": "consistency",
+     "measure": "4-rater exact percentage agreement (Q2)",
+     "value": "61.50",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 2",
+     "row": "Q2",
+     "column": "Agreement (%)"
+    },
+    {
+     "outcome": "consistency",
+     "measure": "4-rater exact percentage agreement (Q3)",
+     "value": "53.80",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 2",
+     "row": "Q3",
+     "column": "Agreement (%)"
+    },
+    {
+     "outcome": "consistency",
+     "measure": "4-rater exact percentage agreement (Q4)",
+     "value": "69.20",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 2",
+     "row": "Q4",
+     "column": "Agreement (%)"
+    },
+    {
+     "outcome": "consistency",
+     "measure": "4-rater exact percentage agreement (Q5)",
+     "value": "69.20",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 2",
+     "row": "Q5",
+     "column": "Agreement (%)"
+    },
+    {
+     "outcome": "consistency",
+     "measure": "4-rater exact percentage agreement (Q6)",
+     "value": "92.30",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 2",
+     "row": "Q6",
+     "column": "Agreement (%)"
+    },
+    {
+     "outcome": "consistency",
+     "measure": "4-rater exact percentage agreement (Q7)",
+     "value": "46.15",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 2",
+     "row": "Q7",
+     "column": "Agreement (%)"
+    },
+    {
+     "outcome": "consistency",
+     "measure": "4-rater exact percentage agreement (Q8)",
+     "value": "100",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 2",
+     "row": "Q8",
+     "column": "Agreement (%)"
+    },
+    {
+     "outcome": "consistency",
+     "measure": "4-rater exact percentage agreement (Q9)",
+     "value": "100",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 2",
+     "row": "Q9",
+     "column": "Agreement (%)"
+    },
+    {
+     "outcome": "consistency",
+     "measure": "4-rater exact percentage agreement (Q10)",
+     "value": "84.60",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 2",
+     "row": "Q10",
+     "column": "Agreement (%)"
+    },
+    {
+     "outcome": "consistency",
+     "measure": "4-rater exact percentage agreement (Q11)",
+     "value": "69.20",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 2",
+     "row": "Q11",
+     "column": "Agreement (%)"
+    },
+    {
+     "outcome": "consistency",
+     "measure": "4-rater exact percentage agreement (Q12)",
+     "value": "84.60",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 2",
+     "row": "Q12",
+     "column": "Agreement (%)"
+    },
+    {
+     "outcome": "consistency",
+     "measure": "4-rater exact percentage agreement (Q13)",
+     "value": "38.46",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 2",
+     "row": "Q13",
+     "column": "Agreement (%)"
+    }
+   ],
+   "numbers": [
+    {
+     "label": "Total RCTs assessed per domain",
+     "value": "13",
+     "unit": "RCTs",
+     "pdf_page": 4,
+     "table_or_figure": "Table 2",
+     "row": "Q1–Q13",
+     "column": "Total assessment"
+    },
+    {
+     "label": "Number of assessors",
+     "value": "4",
+     "unit": "assessors",
+     "pdf_page": 3,
+     "table_or_figure": "text",
+     "row": "Overall inter-rater agreement",
+     "column": "text"
+    },
+    {
+     "label": "Q1 agreed assessments",
+     "value": "11",
+     "unit": "RCTs",
+     "pdf_page": 4,
+     "table_or_figure": "Table 2",
+     "row": "Q1",
+     "column": "Agreed assessment"
+    },
+    {
+     "label": "Q1 agreement",
+     "value": "84.60",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 2",
+     "row": "Q1",
+     "column": "Agreement (%)"
+    },
+    {
+     "label": "Q2 agreed assessments",
+     "value": "8",
+     "unit": "RCTs",
+     "pdf_page": 4,
+     "table_or_figure": "Table 2",
+     "row": "Q2",
+     "column": "Agreed assessment"
+    },
+    {
+     "label": "Q2 agreement",
+     "value": "61.50",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 2",
+     "row": "Q2",
+     "column": "Agreement (%)"
+    },
+    {
+     "label": "Q3 agreed assessments",
+     "value": "7",
+     "unit": "RCTs",
+     "pdf_page": 4,
+     "table_or_figure": "Table 2",
+     "row": "Q3",
+     "column": "Agreed assessment"
+    },
+    {
+     "label": "Q3 agreement",
+     "value": "53.80",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 2",
+     "row": "Q3",
+     "column": "Agreement (%)"
+    },
+    {
+     "label": "Q4 agreed assessments",
+     "value": "9",
+     "unit": "RCTs",
+     "pdf_page": 4,
+     "table_or_figure": "Table 2",
+     "row": "Q4",
+     "column": "Agreed assessment"
+    },
+    {
+     "label": "Q4 agreement",
+     "value": "69.20",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 2",
+     "row": "Q4",
+     "column": "Agreement (%)"
+    },
+    {
+     "label": "Q5 agreed assessments",
+     "value": "9",
+     "unit": "RCTs",
+     "pdf_page": 4,
+     "table_or_figure": "Table 2",
+     "row": "Q5",
+     "column": "Agreed assessment"
+    },
+    {
+     "label": "Q5 agreement",
+     "value": "69.20",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 2",
+     "row": "Q5",
+     "column": "Agreement (%)"
+    },
+    {
+     "label": "Q6 agreed assessments",
+     "value": "12",
+     "unit": "RCTs",
+     "pdf_page": 4,
+     "table_or_figure": "Table 2",
+     "row": "Q6",
+     "column": "Agreed assessment"
+    },
+    {
+     "label": "Q6 agreement",
+     "value": "92.30",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 2",
+     "row": "Q6",
+     "column": "Agreement (%)"
+    },
+    {
+     "label": "Q7 agreed assessments",
+     "value": "6",
+     "unit": "RCTs",
+     "pdf_page": 4,
+     "table_or_figure": "Table 2",
+     "row": "Q7",
+     "column": "Agreed assessment"
+    },
+    {
+     "label": "Q7 agreement",
+     "value": "46.15",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 2",
+     "row": "Q7",
+     "column": "Agreement (%)"
+    },
+    {
+     "label": "Q8 agreed assessments",
+     "value": "13",
+     "unit": "RCTs",
+     "pdf_page": 4,
+     "table_or_figure": "Table 2",
+     "row": "Q8",
+     "column": "Agreed assessment"
+    },
+    {
+     "label": "Q8 agreement",
+     "value": "100",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 2",
+     "row": "Q8",
+     "column": "Agreement (%)"
+    },
+    {
+     "label": "Q9 agreed assessments",
+     "value": "13",
+     "unit": "RCTs",
+     "pdf_page": 4,
+     "table_or_figure": "Table 2",
+     "row": "Q9",
+     "column": "Agreed assessment"
+    },
+    {
+     "label": "Q9 agreement",
+     "value": "100",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 2",
+     "row": "Q9",
+     "column": "Agreement (%)"
+    },
+    {
+     "label": "Q10 agreed assessments",
+     "value": "11",
+     "unit": "RCTs",
+     "pdf_page": 4,
+     "table_or_figure": "Table 2",
+     "row": "Q10",
+     "column": "Agreed assessment"
+    },
+    {
+     "label": "Q10 agreement",
+     "value": "84.60",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 2",
+     "row": "Q10",
+     "column": "Agreement (%)"
+    },
+    {
+     "label": "Q11 agreed assessments",
+     "value": "9",
+     "unit": "RCTs",
+     "pdf_page": 4,
+     "table_or_figure": "Table 2",
+     "row": "Q11",
+     "column": "Agreed assessment"
+    },
+    {
+     "label": "Q11 agreement",
+     "value": "69.20",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 2",
+     "row": "Q11",
+     "column": "Agreement (%)"
+    },
+    {
+     "label": "Q12 agreed assessments",
+     "value": "11",
+     "unit": "RCTs",
+     "pdf_page": 4,
+     "table_or_figure": "Table 2",
+     "row": "Q12",
+     "column": "Agreed assessment"
+    },
+    {
+     "label": "Q12 agreement",
+     "value": "84.60",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 2",
+     "row": "Q12",
+     "column": "Agreement (%)"
+    },
+    {
+     "label": "Q13 agreed assessments",
+     "value": "5",
+     "unit": "RCTs",
+     "pdf_page": 4,
+     "table_or_figure": "Table 2",
+     "row": "Q13",
+     "column": "Agreed assessment"
+    },
+    {
+     "label": "Q13 agreement",
+     "value": "38.46",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 2",
+     "row": "Q13",
+     "column": "Agreement (%)"
+    }
+   ],
+   "spans": [
+    {
+     "text": "Across the 13 RCTs, the 4 assessors (R1, R2, CGPT, and DS) demonstrated variable levels of agreement across the 13 JBI checklist domains.",
+     "pdf_page": 3
+    },
+    {
+     "text": "Perfect agreement (100%) was observed for Q8 (“Were outcomes measured in the same way for treatment groups?”) and Q9 (“Were outcomes measured reliably?”).",
+     "pdf_page": 3
+    },
+    {
+     "text": "In contrast, the lowest levels of agreement were observed for Q13 (trial design adequacy; 38.5%), Q7 (blinding of outcome assessors; 46.2%), and Q3 (baseline comparability; 53.8%).",
+     "pdf_page": 3
+    },
+    {
+     "text": "Q13 5 13 38.46",
+     "pdf_page": 4
+    }
+   ],
+   "multi_page": true,
+   "confidence": "high",
+   "notes": "Prose on p. 3 rounds percentages to one decimal place (Q7: 46.2%; Q13: 38.5%; Q6: 92.3%; Q1/Q10/Q12: 84.6%; Q3: 53.8%), whereas Table 2 reports two decimals; Table 2 values are used. Domain labels for Q6–Q11 in the main text (p. 3) differ in numbering from the JBI key in Supplement (p. 14)."
+  },
+  {
+   "id": "F2",
+   "tier": "primary",
+   "tier_reason": "Directly evaluates ChatGPT-4.0 deviation rates against the expert human reference standard across all 13 JBI domains.",
+   "answers_QUE": [
+    "Q1",
+    "Q2",
+    "Q3",
+    "Q4"
+   ],
+   "supports": [],
+   "section": "Results",
+   "statement": "Across 169 ratings (13 domains across 13 RCTs), ChatGPT-4.0 had a mean deviation rate of 17.77% from expert reviewer R1, ranging from 0.00% (0/13) on Q8, Q9, and Q11 and 7.70% (1/13) on Q6 and Q10 to 15.40% (2/13) on Q1, Q4, Q5, and Q12 and 38.50% (5/13) on Q2, Q3, Q7, and Q13.",
+   "P": "13 orthopedic RCTs published January 2023–March 2025 in KSSTA (n=10) and J Exp Orthop (n=3), totaling 169 JBI item ratings",
+   "I": "ChatGPT-4.0 (OpenAI GPT-4, April 2025) via REST API with full-text PDF upload, Chain-of-Thought enabled, single standardized prompt",
+   "R": "Single experienced human orthopedic peer reviewer (R1, >60 completed peer reviews) using the revised 2023 JBI RCT checklist",
+   "D": "Risk-of-bias classification (Yes, Unclear/Not applicable, No) across 13 domains of the revised 2023 JBI RCT checklist",
+   "T": "RCTs published Jan 2023–Mar 2025; ChatGPT-4.0 (April 2025 release); evaluation dates not reported",
+   "context": "Overall mean and domain-level deviation from expert reference standard R1",
+   "metrics": [
+    {
+     "outcome": "accuracy",
+     "measure": "Mean deviation rate from R1 (CGPT)",
+     "value": "17.77",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Mean",
+     "column": "CGPT [%]"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "Deviation rate from R1 (CGPT, Q1)",
+     "value": "15.40",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q1",
+     "column": "CGPT [%]"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "Deviation rate from R1 (CGPT, Q2)",
+     "value": "38.50",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q2",
+     "column": "CGPT [%]"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "Deviation rate from R1 (CGPT, Q3)",
+     "value": "38.50",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q3",
+     "column": "CGPT [%]"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "Deviation rate from R1 (CGPT, Q4)",
+     "value": "15.40",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q4",
+     "column": "CGPT [%]"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "Deviation rate from R1 (CGPT, Q5)",
+     "value": "15.40",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q5",
+     "column": "CGPT [%]"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "Deviation rate from R1 (CGPT, Q6)",
+     "value": "7.70",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q6",
+     "column": "CGPT [%]"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "Deviation rate from R1 (CGPT, Q7)",
+     "value": "38.50",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q7",
+     "column": "CGPT [%]"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "Deviation rate from R1 (CGPT, Q8)",
+     "value": "0.00",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q8",
+     "column": "CGPT [%]"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "Deviation rate from R1 (CGPT, Q9)",
+     "value": "0.00",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q9",
+     "column": "CGPT [%]"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "Deviation rate from R1 (CGPT, Q10)",
+     "value": "7.70",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q10",
+     "column": "CGPT [%]"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "Deviation rate from R1 (CGPT, Q11)",
+     "value": "0.00",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q11",
+     "column": "CGPT [%]"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "Deviation rate from R1 (CGPT, Q12)",
+     "value": "15.40",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q12",
+     "column": "CGPT [%]"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "Deviation rate from R1 (CGPT, Q13)",
+     "value": "38.50",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q13",
+     "column": "CGPT [%]"
+    }
+   ],
+   "numbers": [
+    {
+     "label": "Total rating observations",
+     "value": "169",
+     "unit": "ratings",
+     "pdf_page": 3,
+     "table_or_figure": "text",
+     "row": "Statistical analyses",
+     "column": "text"
+    },
+    {
+     "label": "Number of JBI domains",
+     "value": "13",
+     "unit": "domains",
+     "pdf_page": 3,
+     "table_or_figure": "text",
+     "row": "Statistical analyses",
+     "column": "text"
+    },
+    {
+     "label": "Cases per domain",
+     "value": "13",
+     "unit": "RCTs",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q1–Q13",
+     "column": "Cases"
+    },
+    {
+     "label": "CGPT mean deviation from R1",
+     "value": "17.77",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Mean",
+     "column": "CGPT [%]"
+    },
+    {
+     "label": "CGPT deviations Q1",
+     "value": "2",
+     "unit": "RCTs",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q1",
+     "column": "CGPT Dev."
+    },
+    {
+     "label": "CGPT deviation rate Q1",
+     "value": "15.40",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q1",
+     "column": "CGPT [%]"
+    },
+    {
+     "label": "CGPT deviations Q2",
+     "value": "5",
+     "unit": "RCTs",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q2",
+     "column": "CGPT Dev."
+    },
+    {
+     "label": "CGPT deviation rate Q2",
+     "value": "38.50",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q2",
+     "column": "CGPT [%]"
+    },
+    {
+     "label": "CGPT deviations Q3",
+     "value": "5",
+     "unit": "RCTs",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q3",
+     "column": "CGPT Dev."
+    },
+    {
+     "label": "CGPT deviation rate Q3",
+     "value": "38.50",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q3",
+     "column": "CGPT [%]"
+    },
+    {
+     "label": "CGPT deviations Q4",
+     "value": "2",
+     "unit": "RCTs",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q4",
+     "column": "CGPT Dev."
+    },
+    {
+     "label": "CGPT deviation rate Q4",
+     "value": "15.40",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q4",
+     "column": "CGPT [%]"
+    },
+    {
+     "label": "CGPT deviations Q5",
+     "value": "2",
+     "unit": "RCTs",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q5",
+     "column": "CGPT Dev."
+    },
+    {
+     "label": "CGPT deviation rate Q5",
+     "value": "15.40",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q5",
+     "column": "CGPT [%]"
+    },
+    {
+     "label": "CGPT deviations Q6",
+     "value": "1",
+     "unit": "RCTs",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q6",
+     "column": "CGPT Dev."
+    },
+    {
+     "label": "CGPT deviation rate Q6",
+     "value": "7.70",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q6",
+     "column": "CGPT [%]"
+    },
+    {
+     "label": "CGPT deviations Q7",
+     "value": "5",
+     "unit": "RCTs",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q7",
+     "column": "CGPT Dev."
+    },
+    {
+     "label": "CGPT deviation rate Q7",
+     "value": "38.50",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q7",
+     "column": "CGPT [%]"
+    },
+    {
+     "label": "CGPT deviations Q8",
+     "value": "0",
+     "unit": "RCTs",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q8",
+     "column": "CGPT Dev."
+    },
+    {
+     "label": "CGPT deviation rate Q8",
+     "value": "0.00",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q8",
+     "column": "CGPT [%]"
+    },
+    {
+     "label": "CGPT deviations Q9",
+     "value": "0",
+     "unit": "RCTs",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q9",
+     "column": "CGPT Dev."
+    },
+    {
+     "label": "CGPT deviation rate Q9",
+     "value": "0.00",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q9",
+     "column": "CGPT [%]"
+    },
+    {
+     "label": "CGPT deviations Q10",
+     "value": "1",
+     "unit": "RCTs",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q10",
+     "column": "CGPT Dev."
+    },
+    {
+     "label": "CGPT deviation rate Q10",
+     "value": "7.70",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q10",
+     "column": "CGPT [%]"
+    },
+    {
+     "label": "CGPT deviations Q11",
+     "value": "0",
+     "unit": "RCTs",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q11",
+     "column": "CGPT Dev."
+    },
+    {
+     "label": "CGPT deviation rate Q11",
+     "value": "0.00",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q11",
+     "column": "CGPT [%]"
+    },
+    {
+     "label": "CGPT deviations Q12",
+     "value": "2",
+     "unit": "RCTs",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q12",
+     "column": "CGPT Dev."
+    },
+    {
+     "label": "CGPT deviation rate Q12",
+     "value": "15.40",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q12",
+     "column": "CGPT [%]"
+    },
+    {
+     "label": "CGPT deviations Q13",
+     "value": "5",
+     "unit": "RCTs",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q13",
+     "column": "CGPT Dev."
+    },
+    {
+     "label": "CGPT deviation rate Q13",
+     "value": "38.50",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q13",
+     "column": "CGPT [%]"
+    }
+   ],
+   "spans": [
+    {
+     "text": "Overall, the mean deviation between CGPT and R1 was 17.8%.",
+     "pdf_page": 4
+    },
+    {
+     "text": "The highest level of agreement between CGPT and R1 was observed for Q8, Q9, and Q11, with no deviations (0%), indicating complete concordance.",
+     "pdf_page": 4
+    },
+    {
+     "text": "Mean 17.77 17.18 10.66",
+     "pdf_page": 4
+    }
+   ],
+   "multi_page": false,
+   "confidence": "high",
+   "notes": "Prose on p. 4 rounds the mean deviation to 17.8% (Table 3: 17.77%). The Abstract (p. 1) reports CGPT vs R1 human–AI agreement as 64%, which matches Pearson's r (0.64 in Table 5) rather than percentage agreement implied by Table 3 (100% − 17.77% = 82.23%)."
+  },
+  {
+   "id": "F3",
+   "tier": "primary",
+   "tier_reason": "Directly evaluates DeepSeek-R1 deviation rates against the expert human reference standard across all 13 JBI domains.",
+   "answers_QUE": [
+    "Q1",
+    "Q2",
+    "Q3",
+    "Q4"
+   ],
+   "supports": [],
+   "section": "Results",
+   "statement": "Across 169 ratings (13 domains across 13 RCTs), DeepSeek-R1 had a mean deviation rate of 17.18% from expert reviewer R1, ranging from 0.00% (0/13) on Q8, Q9, Q11, and Q12 and 7.70% (1/13) on Q6 to 15.40% (2/13) on Q1, Q5, and Q10, 23.10% (3/13) on Q4, 30.80% (4/13) on Q13, and 38.50% (5/13) on Q2, Q3, and Q7.",
+   "P": "13 orthopedic RCTs published January 2023–March 2025 in KSSTA (n=10) and J Exp Orthop (n=3), totaling 169 JBI item ratings",
+   "I": "DeepSeek-R1 (Standard R1 2025) via REST API with full-text PDF upload and single standardized prompt (text states DeepThink enabled; Table 1 states deactivated)",
+   "R": "Single experienced human orthopedic peer reviewer (R1, >60 completed peer reviews) using the revised 2023 JBI RCT checklist",
+   "D": "Risk-of-bias classification (Yes, Unclear/Not applicable, No) across 13 domains of the revised 2023 JBI RCT checklist",
+   "T": "RCTs published Jan 2023–Mar 2025; DeepSeek-R1 (Standard R1 2025 version); evaluation dates not reported",
+   "context": "Overall mean and domain-level deviation from expert reference standard R1",
+   "metrics": [
+    {
+     "outcome": "accuracy",
+     "measure": "Mean deviation rate from R1 (DS)",
+     "value": "17.18",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Mean",
+     "column": "DS [%]"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "Deviation rate from R1 (DS, Q1)",
+     "value": "15.40",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q1",
+     "column": "DS [%]"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "Deviation rate from R1 (DS, Q2)",
+     "value": "38.50",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q2",
+     "column": "DS [%]"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "Deviation rate from R1 (DS, Q3)",
+     "value": "38.50",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q3",
+     "column": "DS [%]"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "Deviation rate from R1 (DS, Q4)",
+     "value": "23.10",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q4",
+     "column": "DS [%]"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "Deviation rate from R1 (DS, Q5)",
+     "value": "15.40",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q5",
+     "column": "DS [%]"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "Deviation rate from R1 (DS, Q6)",
+     "value": "7.70",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q6",
+     "column": "DS [%]"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "Deviation rate from R1 (DS, Q7)",
+     "value": "38.50",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q7",
+     "column": "DS [%]"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "Deviation rate from R1 (DS, Q8)",
+     "value": "0.00",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q8",
+     "column": "DS [%]"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "Deviation rate from R1 (DS, Q9)",
+     "value": "0.00",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q9",
+     "column": "DS [%]"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "Deviation rate from R1 (DS, Q10)",
+     "value": "15.40",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q10",
+     "column": "DS [%]"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "Deviation rate from R1 (DS, Q11)",
+     "value": "0.00",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q11",
+     "column": "DS [%]"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "Deviation rate from R1 (DS, Q12)",
+     "value": "0.00",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q12",
+     "column": "DS [%]"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "Deviation rate from R1 (DS, Q13)",
+     "value": "30.80",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q13",
+     "column": "DS [%]"
+    }
+   ],
+   "numbers": [
+    {
+     "label": "Total rating observations",
+     "value": "169",
+     "unit": "ratings",
+     "pdf_page": 3,
+     "table_or_figure": "text",
+     "row": "Statistical analyses",
+     "column": "text"
+    },
+    {
+     "label": "Number of JBI domains",
+     "value": "13",
+     "unit": "domains",
+     "pdf_page": 3,
+     "table_or_figure": "text",
+     "row": "Statistical analyses",
+     "column": "text"
+    },
+    {
+     "label": "Cases per domain",
+     "value": "13",
+     "unit": "RCTs",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q1–Q13",
+     "column": "Cases"
+    },
+    {
+     "label": "DS mean deviation from R1",
+     "value": "17.18",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Mean",
+     "column": "DS [%]"
+    },
+    {
+     "label": "DS deviations Q1",
+     "value": "2",
+     "unit": "RCTs",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q1",
+     "column": "DS Dev."
+    },
+    {
+     "label": "DS deviation rate Q1",
+     "value": "15.40",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q1",
+     "column": "DS [%]"
+    },
+    {
+     "label": "DS deviations Q2",
+     "value": "5",
+     "unit": "RCTs",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q2",
+     "column": "DS Dev."
+    },
+    {
+     "label": "DS deviation rate Q2",
+     "value": "38.50",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q2",
+     "column": "DS [%]"
+    },
+    {
+     "label": "DS deviations Q3",
+     "value": "5",
+     "unit": "RCTs",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q3",
+     "column": "DS Dev."
+    },
+    {
+     "label": "DS deviation rate Q3",
+     "value": "38.50",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q3",
+     "column": "DS [%]"
+    },
+    {
+     "label": "DS deviations Q4",
+     "value": "3",
+     "unit": "RCTs",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q4",
+     "column": "DS Dev."
+    },
+    {
+     "label": "DS deviation rate Q4",
+     "value": "23.10",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q4",
+     "column": "DS [%]"
+    },
+    {
+     "label": "DS deviations Q5",
+     "value": "2",
+     "unit": "RCTs",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q5",
+     "column": "DS Dev."
+    },
+    {
+     "label": "DS deviation rate Q5",
+     "value": "15.40",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q5",
+     "column": "DS [%]"
+    },
+    {
+     "label": "DS deviations Q6",
+     "value": "1",
+     "unit": "RCTs",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q6",
+     "column": "DS Dev."
+    },
+    {
+     "label": "DS deviation rate Q6",
+     "value": "7.70",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q6",
+     "column": "DS [%]"
+    },
+    {
+     "label": "DS deviations Q7",
+     "value": "5",
+     "unit": "RCTs",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q7",
+     "column": "DS Dev."
+    },
+    {
+     "label": "DS deviation rate Q7",
+     "value": "38.50",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q7",
+     "column": "DS [%]"
+    },
+    {
+     "label": "DS deviations Q8",
+     "value": "0",
+     "unit": "RCTs",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q8",
+     "column": "DS Dev."
+    },
+    {
+     "label": "DS deviation rate Q8",
+     "value": "0.00",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q8",
+     "column": "DS [%]"
+    },
+    {
+     "label": "DS deviations Q9",
+     "value": "0",
+     "unit": "RCTs",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q9",
+     "column": "DS Dev."
+    },
+    {
+     "label": "DS deviation rate Q9",
+     "value": "0.00",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q9",
+     "column": "DS [%]"
+    },
+    {
+     "label": "DS deviations Q10",
+     "value": "2",
+     "unit": "RCTs",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q10",
+     "column": "DS Dev."
+    },
+    {
+     "label": "DS deviation rate Q10",
+     "value": "15.40",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q10",
+     "column": "DS [%]"
+    },
+    {
+     "label": "DS deviations Q11",
+     "value": "0",
+     "unit": "RCTs",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q11",
+     "column": "DS Dev."
+    },
+    {
+     "label": "DS deviation rate Q11",
+     "value": "0.00",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q11",
+     "column": "DS [%]"
+    },
+    {
+     "label": "DS deviations Q12",
+     "value": "0",
+     "unit": "RCTs",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q12",
+     "column": "DS Dev."
+    },
+    {
+     "label": "DS deviation rate Q12",
+     "value": "0.00",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q12",
+     "column": "DS [%]"
+    },
+    {
+     "label": "DS deviations Q13",
+     "value": "4",
+     "unit": "RCTs",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q13",
+     "column": "DS Dev."
+    },
+    {
+     "label": "DS deviation rate Q13",
+     "value": "30.80",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q13",
+     "column": "DS [%]"
+    }
+   ],
+   "spans": [
+    {
+     "text": "The greatest discrepancies relative to R1 were observed in domains Q2, Q3, and Q7 (each 38.5%), as well as in Q13 (30.8%).",
+     "pdf_page": 4
+    },
+    {
+     "text": "The mean deviation between DS and R1 was 17.2%.",
+     "pdf_page": 4
+    },
+    {
+     "text": "Q13 13 5 4 3 38.50 30.80 23.10",
+     "pdf_page": 4
+    }
+   ],
+   "multi_page": false,
+   "confidence": "high",
+   "notes": "Prose on p. 4 rounds the mean deviation to 17.2% (Table 3: 17.18%) and initially states both CGPT and DS had 38.5% deviation on Q13 before reporting 30.8% for DS in the next paragraph (Table 3: 30.80%). The Abstract (p. 1) reports DS vs R1 agreement as 68%, matching Pearson's r (0.68 in Table 5) rather than percentage agreement implied by Table 3 (82.82%)."
+  },
+  {
+   "id": "F4",
+   "tier": "secondary",
+   "tier_reason": "Provides human–human inter-rater agreement and deviation benchmark between novice and expert reviewers to contextualize AI performance.",
+   "answers_QUE": [],
+   "supports": [
+    "F2",
+    "F3",
+    "F5",
+    "F6",
+    "F7",
+    "F8"
+   ],
+   "section": "Results",
+   "statement": "Between the 2 human reviewers across 169 ratings (13 RCTs), novice reviewer R2 agreed with expert reviewer R1 on 89.34% (151/169) of ratings with a mean deviation of 10.66%, achieving 100% agreement (0.00% deviation, 13/13) on Q8, Q9, Q10, and Q12, 92.30% (7.70% deviation, 12/13) on Q4 and Q6, 84.60% (15.40% deviation, 11/13) on Q1, Q3, Q5, Q7, and Q11, and 76.90% (23.10% deviation, 10/13) on Q2 and Q13.",
+   "P": "13 orthopedic RCTs published January 2023–March 2025 in KSSTA (n=10) and J Exp Orthop (n=3), totaling 169 JBI item ratings",
+   "I": "Not applicable (human comparator: novice orthopedic reviewer R2 with fewer than 20 completed peer reviews)",
+   "R": "Single experienced human orthopedic peer reviewer (R1, >60 completed peer reviews) using the revised 2023 JBI RCT checklist",
+   "D": "Risk-of-bias classification (Yes, Unclear/Not applicable, No) across 13 domains of the revised 2023 JBI RCT checklist",
+   "T": "RCTs published Jan 2023–Mar 2025; human evaluation dates not reported",
+   "context": "Human–human reference benchmark (novice R2 vs expert R1)",
+   "metrics": [
+    {
+     "outcome": "consistency",
+     "measure": "Overall pairwise percentage agreement (R2 vs R1)",
+     "value": "89.34",
+     "unit": "%",
+     "pdf_page": 5,
+     "table_or_figure": "Table 4",
+     "row": "Overall",
+     "column": "R2–R1 [%]"
+    },
+    {
+     "outcome": "consistency",
+     "measure": "Mean deviation rate from R1 (R2)",
+     "value": "10.66",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Mean",
+     "column": "R2 [%]"
+    },
+    {
+     "outcome": "consistency",
+     "measure": "Pairwise agreement Q8/Q9/Q10/Q12 (R2 vs R1)",
+     "value": "100",
+     "unit": "%",
+     "pdf_page": 5,
+     "table_or_figure": "Table 4",
+     "row": "Q8, Q9, Q10, Q12",
+     "column": "R2–R1 [%]"
+    },
+    {
+     "outcome": "consistency",
+     "measure": "Pairwise agreement Q2/Q13 (R2 vs R1)",
+     "value": "76.90",
+     "unit": "%",
+     "pdf_page": 5,
+     "table_or_figure": "Table 4",
+     "row": "Q2, Q13",
+     "column": "R2–R1 [%]"
+    }
+   ],
+   "numbers": [
+    {
+     "label": "Number of human reviewers",
+     "value": "2",
+     "unit": "reviewers",
+     "pdf_page": 2,
+     "table_or_figure": "text",
+     "row": "Reviewers",
+     "column": "text"
+    },
+    {
+     "label": "Total rating observations",
+     "value": "169",
+     "unit": "ratings",
+     "pdf_page": 5,
+     "table_or_figure": "Table 4",
+     "row": "Overall",
+     "column": "R2 = R1 (n/13)"
+    },
+    {
+     "label": "Total RCTs per domain",
+     "value": "13",
+     "unit": "RCTs",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q1–Q13",
+     "column": "Cases"
+    },
+    {
+     "label": "R2 = R1 agreed ratings overall",
+     "value": "151",
+     "unit": "ratings",
+     "pdf_page": 5,
+     "table_or_figure": "Table 4",
+     "row": "Overall",
+     "column": "R2 = R1 (n/13)"
+    },
+    {
+     "label": "R2–R1 overall percentage agreement",
+     "value": "89.34",
+     "unit": "%",
+     "pdf_page": 5,
+     "table_or_figure": "Table 4",
+     "row": "Overall",
+     "column": "R2–R1 [%]"
+    },
+    {
+     "label": "R2 mean deviation from R1",
+     "value": "10.66",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Mean",
+     "column": "R2 [%]"
+    },
+    {
+     "label": "R2–R1 agreement Q8/Q9/Q10/Q12",
+     "value": "100",
+     "unit": "%",
+     "pdf_page": 5,
+     "table_or_figure": "Table 4",
+     "row": "Q8, Q9, Q10, Q12",
+     "column": "R2–R1 [%]"
+    },
+    {
+     "label": "R2 deviation Q8/Q9/Q10/Q12",
+     "value": "0.00",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q8, Q9, Q10, Q12",
+     "column": "R2 [%]"
+    },
+    {
+     "label": "R2 = R1 count Q8/Q9/Q10/Q12",
+     "value": "13",
+     "unit": "RCTs",
+     "pdf_page": 5,
+     "table_or_figure": "Table 4",
+     "row": "Q8, Q9, Q10, Q12",
+     "column": "R2 = R1 (n/13)"
+    },
+    {
+     "label": "R2–R1 agreement Q4/Q6",
+     "value": "92.30",
+     "unit": "%",
+     "pdf_page": 5,
+     "table_or_figure": "Table 4",
+     "row": "Q4, Q6",
+     "column": "R2–R1 [%]"
+    },
+    {
+     "label": "R2 deviation Q4/Q6",
+     "value": "7.70",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q4, Q6",
+     "column": "R2 [%]"
+    },
+    {
+     "label": "R2 = R1 count Q4/Q6",
+     "value": "12",
+     "unit": "RCTs",
+     "pdf_page": 5,
+     "table_or_figure": "Table 4",
+     "row": "Q4, Q6",
+     "column": "R2 = R1 (n/13)"
+    },
+    {
+     "label": "R2–R1 agreement Q1/Q3/Q5/Q7/Q11",
+     "value": "84.60",
+     "unit": "%",
+     "pdf_page": 5,
+     "table_or_figure": "Table 4",
+     "row": "Q1, Q3, Q5, Q7, Q11",
+     "column": "R2–R1 [%]"
+    },
+    {
+     "label": "R2 deviation Q1/Q3/Q5/Q7/Q11",
+     "value": "15.40",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q1, Q3, Q5, Q7, Q11",
+     "column": "R2 [%]"
+    },
+    {
+     "label": "R2 = R1 count Q1/Q3/Q5/Q7/Q11",
+     "value": "11",
+     "unit": "RCTs",
+     "pdf_page": 5,
+     "table_or_figure": "Table 4",
+     "row": "Q1, Q3, Q5, Q7, Q11",
+     "column": "R2 = R1 (n/13)"
+    },
+    {
+     "label": "R2–R1 agreement Q2/Q13",
+     "value": "76.90",
+     "unit": "%",
+     "pdf_page": 5,
+     "table_or_figure": "Table 4",
+     "row": "Q2, Q13",
+     "column": "R2–R1 [%]"
+    },
+    {
+     "label": "R2 deviation Q2/Q13",
+     "value": "23.10",
+     "unit": "%",
+     "pdf_page": 4,
+     "table_or_figure": "Table 3",
+     "row": "Q2, Q13",
+     "column": "R2 [%]"
+    },
+    {
+     "label": "R2 = R1 count Q2/Q13",
+     "value": "10",
+     "unit": "RCTs",
+     "pdf_page": 5,
+     "table_or_figure": "Table 4",
+     "row": "Q2, Q13",
+     "column": "R2 = R1 (n/13)"
+    }
+   ],
+   "spans": [
+    {
+     "text": "Overall, the mean deviation between R2 and R1 was 10.7%.",
+     "pdf_page": 4
+    },
+    {
+     "text": "Agreement between the human reviewers (R1 and R2) was also high (89.3%), with perfect concordance observed for Q8–Q10 and Q12 (100%; Table 4).",
+     "pdf_page": 4
+    },
+    {
+     "text": "Overall 151/169 89.34 154/169 91.12",
+     "pdf_page": 5
+    }
+   ],
+   "multi_page": true,
+   "confidence": "high",
+   "notes": "Prose on p. 4 rounds R2–R1 overall agreement to 89.3% (Table 4: 89.34%) and mean deviation to 10.7% (Table 3: 10.66%)."
+  },
+  {
+   "id": "F5",
+   "tier": "primary",
+   "tier_reason": "Directly measures inter-model consistency between the two LLMs across all 13 JBI domains.",
+   "answers_QUE": [
+    "Q1",
+    "Q3",
+    "Q4"
+   ],
+   "supports": [],
+   "section": "Results",
+   "statement": "ChatGPT-4.0 and DeepSeek-R1 agreed on 91.12% (154/169) of ratings overall across 13 RCTs, with 100% (13/13) concordance on 6 domains (Q1, Q3, Q6, Q8, Q9, and Q11), 92.30% (12/13) on Q5 and Q13, 92% (12/13) on Q10, 84.60% (11/13) on Q2 and Q12, 76.90% (10/13) on Q7, and 61.54% (8/13) on Q4.",
+   "P": "13 orthopedic RCTs published January 2023–March 2025 in KSSTA (n=10) and J Exp Orthop (n=3), totaling 169 JBI item ratings",
+   "I": "ChatGPT-4.0 (OpenAI GPT-4, April 2025) via REST API with full-text PDF upload, Chain-of-Thought enabled, single standardized prompt",
+   "R": "DeepSeek-R1 (Standard R1 2025) via REST API with full-text PDF upload and identical standardized prompt",
+   "D": "Risk-of-bias classification (Yes, Unclear/Not applicable, No) across 13 domains of the revised 2023 JBI RCT checklist",
+   "T": "RCTs published Jan 2023–Mar 2025; ChatGPT-4.0 (April 2025 release) and DeepSeek-R1 (2025 version); evaluation dates not reported",
+   "context": "Direct pairwise inter-model agreement between ChatGPT-4.0 and DeepSeek-R1",
+   "metrics": [
+    {
+     "outcome": "consistency",
+     "measure": "Overall inter-model percentage agreement (CGPT vs DS)",
+     "value": "91.12",
+     "unit": "%",
+     "pdf_page": 5,
+     "table_or_figure": "Table 4",
+     "row": "Overall",
+     "column": "CGPT–DS [%]"
+    },
+    {
+     "outcome": "consistency",
+     "measure": "Inter-model agreement Q1/Q3/Q6/Q8/Q9/Q11",
+     "value": "100",
+     "unit": "%",
+     "pdf_page": 5,
+     "table_or_figure": "Table 4",
+     "row": "Q1, Q3, Q6, Q8, Q9, Q11",
+     "column": "CGPT–DS [%]"
+    },
+    {
+     "outcome": "consistency",
+     "measure": "Inter-model agreement Q4",
+     "value": "61.54",
+     "unit": "%",
+     "pdf_page": 5,
+     "table_or_figure": "Table 4",
+     "row": "Q4",
+     "column": "CGPT–DS [%]"
+    },
+    {
+     "outcome": "consistency",
+     "measure": "Inter-model agreement Q7",
+     "value": "76.90",
+     "unit": "%",
+     "pdf_page": 5,
+     "table_or_figure": "Table 4",
+     "row": "Q7",
+     "column": "CGPT–DS [%]"
+    }
+   ],
+   "numbers": [
+    {
+     "label": "CGPT–DS overall agreement",
+     "value": "91.12",
+     "unit": "%",
+     "pdf_page": 5,
+     "table_or_figure": "Table 4",
+     "row": "Overall",
+     "column": "CGPT–DS [%]"
+    },
+    {
+     "label": "CGPT = DS agreed ratings overall",
+     "value": "154",
+     "unit": "ratings",
+     "pdf_page": 5,
+     "table_or_figure": "Table 4",
+     "row": "Overall",
+     "column": "CGPT = DS (n/13)"
+    },
+    {
+     "label": "Total rating observations",
+     "value": "169",
+     "unit": "ratings",
+     "pdf_page": 5,
+     "table_or_figure": "Table 4",
+     "row": "Overall",
+     "column": "CGPT = DS (n/13)"
+    },
+    {
+     "label": "Total RCTs per domain",
+     "value": "13",
+     "unit": "RCTs",
+     "pdf_page": 5,
+     "table_or_figure": "Table 4",
+     "row": "Q1–Q13",
+     "column": "CGPT = DS (n/13)"
+    },
+    {
+     "label": "Number of domains with 100% CGPT–DS concordance",
+     "value": "6",
+     "unit": "domains",
+     "pdf_page": 4,
+     "table_or_figure": "text",
+     "row": "Pairwise agreement comparison",
+     "column": "text"
+    },
+    {
+     "label": "CGPT–DS agreement Q1/Q3/Q6/Q8/Q9/Q11",
+     "value": "100",
+     "unit": "%",
+     "pdf_page": 5,
+     "table_or_figure": "Table 4",
+     "row": "Q1, Q3, Q6, Q8, Q9, Q11",
+     "column": "CGPT–DS [%]"
+    },
+    {
+     "label": "CGPT = DS count Q1/Q3/Q6/Q8/Q9/Q11",
+     "value": "13",
+     "unit": "RCTs",
+     "pdf_page": 5,
+     "table_or_figure": "Table 4",
+     "row": "Q1, Q3, Q6, Q8, Q9, Q11",
+     "column": "CGPT = DS (n/13)"
+    },
+    {
+     "label": "CGPT–DS agreement Q5/Q13",
+     "value": "92.30",
+     "unit": "%",
+     "pdf_page": 5,
+     "table_or_figure": "Table 4",
+     "row": "Q5, Q13",
+     "column": "CGPT–DS [%]"
+    },
+    {
+     "label": "CGPT = DS count Q5/Q13",
+     "value": "12",
+     "unit": "RCTs",
+     "pdf_page": 5,
+     "table_or_figure": "Table 4",
+     "row": "Q5, Q13",
+     "column": "CGPT = DS (n/13)"
+    },
+    {
+     "label": "CGPT–DS agreement Q10",
+     "value": "92",
+     "unit": "%",
+     "pdf_page": 5,
+     "table_or_figure": "Table 4",
+     "row": "Q10",
+     "column": "CGPT–DS [%]"
+    },
+    {
+     "label": "CGPT = DS count Q10",
+     "value": "12",
+     "unit": "RCTs",
+     "pdf_page": 5,
+     "table_or_figure": "Table 4",
+     "row": "Q10",
+     "column": "CGPT = DS (n/13)"
+    },
+    {
+     "label": "CGPT–DS agreement Q2/Q12",
+     "value": "84.60",
+     "unit": "%",
+     "pdf_page": 5,
+     "table_or_figure": "Table 4",
+     "row": "Q2, Q12",
+     "column": "CGPT–DS [%]"
+    },
+    {
+     "label": "CGPT = DS count Q2/Q12",
+     "value": "11",
+     "unit": "RCTs",
+     "pdf_page": 5,
+     "table_or_figure": "Table 4",
+     "row": "Q2, Q12",
+     "column": "CGPT = DS (n/13)"
+    },
+    {
+     "label": "CGPT–DS agreement Q7",
+     "value": "76.90",
+     "unit": "%",
+     "pdf_page": 5,
+     "table_or_figure": "Table 4",
+     "row": "Q7",
+     "column": "CGPT–DS [%]"
+    },
+    {
+     "label": "CGPT = DS count Q7",
+     "value": "10",
+     "unit": "RCTs",
+     "pdf_page": 5,
+     "table_or_figure": "Table 4",
+     "row": "Q7",
+     "column": "CGPT = DS (n/13)"
+    },
+    {
+     "label": "CGPT–DS agreement Q4",
+     "value": "61.54",
+     "unit": "%",
+     "pdf_page": 5,
+     "table_or_figure": "Table 4",
+     "row": "Q4",
+     "column": "CGPT–DS [%]"
+    },
+    {
+     "label": "CGPT = DS count Q4",
+     "value": "8",
+     "unit": "RCTs",
+     "pdf_page": 5,
+     "table_or_figure": "Table 4",
+     "row": "Q4",
+     "column": "CGPT = DS (n/13)"
+    }
+   ],
+   "spans": [
+    {
+     "text": "When comparing the 2 AI systems directly, CGPT and DS agreed on 91.1% of ratings overall.",
+     "pdf_page": 4
+    },
+    {
+     "text": "Perfect concordance (100%) was observed for 6 domains (Q1, Q3, Q6, Q8, Q9, and Q11), whereas the lowest agreement occurred in Q4 (61.5%) and Q7 (76.9%).",
+     "pdf_page": 4
+    },
+    {
+     "text": "Overall 151/169 89.34 154/169 91.12",
+     "pdf_page": 5
+    }
+   ],
+   "multi_page": true,
+   "confidence": "high",
+   "notes": "Prose on p. 4 rounds overall CGPT–DS agreement to 91.1% (Table 4: 91.12%) and Q4 to 61.5% (Table 4: 61.54%). Table 4 prints Q10 (12/13) as 92% instead of 92.30%."
+  },
+  {
+   "id": "F6",
+   "tier": "primary",
+   "tier_reason": "Directly quantifies rank-order concordance (Kendall's tau) across all AI–human, AI–AI, and human–human rater pairs.",
+   "answers_QUE": [
+    "Q1",
+    "Q2",
+    "Q3",
+    "Q4"
+   ],
+   "supports": [],
+   "section": "Results",
+   "statement": "Across 169 numerically coded ratings from 13 RCTs, Kendall's tau correlations ranged from 0.61 to 0.79, with strongest concordance between human reviewers R2 and R1 (τ = 0.792), followed by CGPT and DS (τ = 0.787), DS and R2 (τ = 0.706), DS and R1 (τ = 0.684), CGPT and R2 (τ = 0.627), and CGPT and R1 (τ = 0.612).",
+   "P": "13 orthopedic RCTs published January 2023–March 2025 in KSSTA (n=10) and J Exp Orthop (n=3), totaling 169 JBI item ratings",
+   "I": "ChatGPT-4.0 (OpenAI GPT-4, April 2025) and DeepSeek-R1 (Standard R1 2025) via REST APIs with full-text PDF upload and single standardized prompt",
+   "R": "Pairwise comparisons against expert reviewer R1 (>60 reviews), novice reviewer R2 (<20 reviews), and the other AI model",
+   "D": "Numerically coded JBI RoB ratings (Yes=0, Unclear/Not applicable=1, No=2) across 13 domains",
+   "T": "RCTs published Jan 2023–Mar 2025; ChatGPT-4.0 (April 2025 release) and DeepSeek-R1 (2025 version); evaluation dates not reported",
+   "context": "All 6 pairwise assessor combinations using Kendall's tau",
+   "metrics": [
+    {
+     "outcome": "consistency",
+     "measure": "Kendall's tau (R2–R1)",
+     "value": "0.792",
+     "unit": "none",
+     "pdf_page": 4,
+     "table_or_figure": "text",
+     "row": "Correlation of reviewer pairs",
+     "column": "text"
+    },
+    {
+     "outcome": "consistency",
+     "measure": "Kendall's tau (CGPT–DS)",
+     "value": "0.787",
+     "unit": "none",
+     "pdf_page": 4,
+     "table_or_figure": "text",
+     "row": "Correlation of reviewer pairs",
+     "column": "text"
+    },
+    {
+     "outcome": "consistency",
+     "measure": "Kendall's tau (DS–R2)",
+     "value": "0.706",
+     "unit": "none",
+     "pdf_page": 4,
+     "table_or_figure": "text",
+     "row": "Correlation of reviewer pairs",
+     "column": "text"
+    },
+    {
+     "outcome": "consistency",
+     "measure": "Kendall's tau (DS–R1)",
+     "value": "0.684",
+     "unit": "none",
+     "pdf_page": 4,
+     "table_or_figure": "text",
+     "row": "Correlation of reviewer pairs",
+     "column": "text"
+    },
+    {
+     "outcome": "consistency",
+     "measure": "Kendall's tau (CGPT–R2)",
+     "value": "0.627",
+     "unit": "none",
+     "pdf_page": 4,
+     "table_or_figure": "text",
+     "row": "Correlation of reviewer pairs",
+     "column": "text"
+    },
+    {
+     "outcome": "consistency",
+     "measure": "Kendall's tau (CGPT–R1)",
+     "value": "0.612",
+     "unit": "none",
+     "pdf_page": 4,
+     "table_or_figure": "text",
+     "row": "Correlation of reviewer pairs",
+     "column": "text"
+    }
+   ],
+   "numbers": [
+    {
+     "label": "Total rating observations",
+     "value": "169",
+     "unit": "ratings",
+     "pdf_page": 3,
+     "table_or_figure": "text",
+     "row": "Statistical analyses",
+     "column": "text"
+    },
+    {
+     "label": "Total RCTs",
+     "value": "13",
+     "unit": "RCTs",
+     "pdf_page": 3,
+     "table_or_figure": "text",
+     "row": "Statistical analyses",
+     "column": "text"
+    },
+    {
+     "label": "Kendall's tau minimum (rounded range)",
+     "value": "0.61",
+     "unit": "none",
+     "pdf_page": 4,
+     "table_or_figure": "text",
+     "row": "Correlation of reviewer pairs",
+     "column": "text"
+    },
+    {
+     "label": "Kendall's tau maximum (rounded range)",
+     "value": "0.79",
+     "unit": "none",
+     "pdf_page": 4,
+     "table_or_figure": "text",
+     "row": "Correlation of reviewer pairs",
+     "column": "text"
+    },
+    {
+     "label": "Kendall's tau R2–R1",
+     "value": "0.792",
+     "unit": "none",
+     "pdf_page": 4,
+     "table_or_figure": "text",
+     "row": "Correlation of reviewer pairs",
+     "column": "text"
+    },
+    {
+     "label": "Kendall's tau CGPT–DS",
+     "value": "0.787",
+     "unit": "none",
+     "pdf_page": 4,
+     "table_or_figure": "text",
+     "row": "Correlation of reviewer pairs",
+     "column": "text"
+    },
+    {
+     "label": "Kendall's tau DS–R2",
+     "value": "0.706",
+     "unit": "none",
+     "pdf_page": 4,
+     "table_or_figure": "text",
+     "row": "Correlation of reviewer pairs",
+     "column": "text"
+    },
+    {
+     "label": "Kendall's tau DS–R1",
+     "value": "0.684",
+     "unit": "none",
+     "pdf_page": 4,
+     "table_or_figure": "text",
+     "row": "Correlation of reviewer pairs",
+     "column": "text"
+    },
+    {
+     "label": "Kendall's tau CGPT–R2",
+     "value": "0.627",
+     "unit": "none",
+     "pdf_page": 4,
+     "table_or_figure": "text",
+     "row": "Correlation of reviewer pairs",
+     "column": "text"
+    },
+    {
+     "label": "Kendall's tau CGPT–R1",
+     "value": "0.612",
+     "unit": "none",
+     "pdf_page": 4,
+     "table_or_figure": "text",
+     "row": "Correlation of reviewer pairs",
+     "column": "text"
+    }
+   ],
+   "spans": [
+    {
+     "text": "Kendall’s tau correlations showed positive concordance among all raters, with values ranging from 0.61 to 0.79.",
+     "pdf_page": 4
+    },
+    {
+     "text": "The highest agreement was observed between CGPT and DS (τ = 0.787), followed by DS and R2 (τ = 0.706), DS and R1 (τ = 0.684), CGPT and R2 (τ = 0.627), and CGPT and R1 (τ = 0.612).",
+     "pdf_page": 4
+    },
+    {
+     "text": "The strongest concordance overall was observed between R2 and R1 (τ = 0.792).",
+     "pdf_page": 4
+    }
+   ],
+   "multi_page": false,
+   "confidence": "high",
+   "notes": "No p-values or confidence intervals are reported for Kendall's tau."
+  },
+  {
+   "id": "F7",
+   "tier": "primary",
+   "tier_reason": "Directly quantifies linear inter-rater association (Pearson's r) across all AI–human, AI–AI, and human–human rater pairs.",
+   "answers_QUE": [
+    "Q1",
+    "Q2",
+    "Q3",
+    "Q4"
+   ],
+   "supports": [],
+   "section": "Results",
+   "statement": "Across 169 numerically coded ratings from 13 RCTs, Pearson's correlation coefficients were highest between ChatGPT-4.0 and DeepSeek-R1 (r = 0.91), followed by R2 and R1 (r = 0.89), DS and R2 (r = 0.76), DS and R1 (r = 0.68), CGPT and R2 (r = 0.67), and lowest between CGPT and R1 (r = 0.64).",
+   "P": "13 orthopedic RCTs published January 2023–March 2025 in KSSTA (n=10) and J Exp Orthop (n=3), totaling 169 JBI item ratings",
+   "I": "ChatGPT-4.0 (OpenAI GPT-4, April 2025) and DeepSeek-R1 (Standard R1 2025) via REST APIs with full-text PDF upload and single standardized prompt",
+   "R": "Pairwise comparisons against expert reviewer R1 (>60 reviews), novice reviewer R2 (<20 reviews), and the other AI model",
+   "D": "Numerically coded JBI RoB ratings (Yes=0, Unclear/Not applicable=1, No=2) across 13 domains",
+   "T": "RCTs published Jan 2023–Mar 2025; ChatGPT-4.0 (April 2025 release) and DeepSeek-R1 (2025 version); evaluation dates not reported",
+   "context": "All 6 pairwise assessor combinations using Pearson's r",
+   "metrics": [
+    {
+     "outcome": "consistency",
+     "measure": "Pearson's r (CGPT–DS)",
+     "value": "0.91",
+     "unit": "none",
+     "pdf_page": 5,
+     "table_or_figure": "Table 5",
+     "row": "Pearson's r",
+     "column": "CGPT–DS"
+    },
+    {
+     "outcome": "consistency",
+     "measure": "Pearson's r (R2–R1)",
+     "value": "0.89",
+     "unit": "none",
+     "pdf_page": 5,
+     "table_or_figure": "Table 5",
+     "row": "Pearson's r",
+     "column": "R2-R1"
+    },
+    {
+     "outcome": "consistency",
+     "measure": "Pearson's r (DS–R2)",
+     "value": "0.76",
+     "unit": "none",
+     "pdf_page": 5,
+     "table_or_figure": "Table 5",
+     "row": "Pearson's r",
+     "column": "DS-R2"
+    },
+    {
+     "outcome": "consistency",
+     "measure": "Pearson's r (DS–R1)",
+     "value": "0.68",
+     "unit": "none",
+     "pdf_page": 5,
+     "table_or_figure": "Table 5",
+     "row": "Pearson's r",
+     "column": "DS-R1"
+    },
+    {
+     "outcome": "consistency",
+     "measure": "Pearson's r (CGPT–R2)",
+     "value": "0.67",
+     "unit": "none",
+     "pdf_page": 5,
+     "table_or_figure": "Table 5",
+     "row": "Pearson's r",
+     "column": "CGPT–R2"
+    },
+    {
+     "outcome": "consistency",
+     "measure": "Pearson's r (CGPT–R1)",
+     "value": "0.64",
+     "unit": "none",
+     "pdf_page": 5,
+     "table_or_figure": "Table 5",
+     "row": "Pearson's r",
+     "column": "CGPT–R1"
+    }
+   ],
+   "numbers": [
+    {
+     "label": "Total rating observations",
+     "value": "169",
+     "unit": "ratings",
+     "pdf_page": 3,
+     "table_or_figure": "text",
+     "row": "Statistical analyses",
+     "column": "text"
+    },
+    {
+     "label": "Total RCTs",
+     "value": "13",
+     "unit": "RCTs",
+     "pdf_page": 3,
+     "table_or_figure": "text",
+     "row": "Statistical analyses",
+     "column": "text"
+    },
+    {
+     "label": "Pearson's r CGPT–DS",
+     "value": "0.91",
+     "unit": "none",
+     "pdf_page": 5,
+     "table_or_figure": "Table 5",
+     "row": "Pearson's r",
+     "column": "CGPT–DS"
+    },
+    {
+     "label": "Pearson's r R2–R1",
+     "value": "0.89",
+     "unit": "none",
+     "pdf_page": 5,
+     "table_or_figure": "Table 5",
+     "row": "Pearson's r",
+     "column": "R2-R1"
+    },
+    {
+     "label": "Pearson's r DS–R2",
+     "value": "0.76",
+     "unit": "none",
+     "pdf_page": 5,
+     "table_or_figure": "Table 5",
+     "row": "Pearson's r",
+     "column": "DS-R2"
+    },
+    {
+     "label": "Pearson's r DS–R1",
+     "value": "0.68",
+     "unit": "none",
+     "pdf_page": 5,
+     "table_or_figure": "Table 5",
+     "row": "Pearson's r",
+     "column": "DS-R1"
+    },
+    {
+     "label": "Pearson's r CGPT–R2",
+     "value": "0.67",
+     "unit": "none",
+     "pdf_page": 5,
+     "table_or_figure": "Table 5",
+     "row": "Pearson's r",
+     "column": "CGPT–R2"
+    },
+    {
+     "label": "Pearson's r CGPT–R1",
+     "value": "0.64",
+     "unit": "none",
+     "pdf_page": 5,
+     "table_or_figure": "Table 5",
+     "row": "Pearson's r",
+     "column": "CGPT–R1"
+    }
+   ],
+   "spans": [
+    {
+     "text": "The strongest association was observed between the 2 AI models (r = 0.91), followed by R2 and R1 (r = 0.89) and CGPT vs R2 (r = 0.67).",
+     "pdf_page": 5
+    },
+    {
+     "text": "The lowest correlation was observed between CGPT and R1 (r = 0.64) (Table 5).",
+     "pdf_page": 5
+    },
+    {
+     "text": "0.91 0.67 0.64 0.76 0.68 0.89",
+     "pdf_page": 5
+    }
+   ],
+   "multi_page": true,
+   "confidence": "high",
+   "notes": "Prose on p. 5 states r = 0.91 (CGPT–DS) was followed by r = 0.89 (R2–R1) and r = 0.67 (CGPT–R2), omitting DS–R2 (r = 0.76) and DS–R1 (r = 0.68) shown in Table 5. All six values from Table 5 are reported here."
+  },
+  {
+   "id": "F8",
+   "tier": "primary",
+   "tier_reason": "Directly compares the rate of severe decision reversals ('binary flips') against expert judgements for both AI models versus the novice human reviewer.",
+   "answers_QUE": [
+    "Q1",
+    "Q2",
+    "Q3",
+    "Q4"
+   ],
+   "supports": [],
+   "section": "Results",
+   "statement": "Among 169 rated items across 13 RCTs, complete binary reversals between Yes and No relative to expert reviewer R1 occurred 15 times (8.9%) for ChatGPT-4.0 (10 Yes-to-No and 5 No-to-Yes shifts) and 13 times (7.7%) for DeepSeek-R1 (9 Yes-to-No and 4 No-to-Yes shifts), compared with 4 times (2.4%) for novice reviewer R2 (4 Yes-to-No and 0 No-to-Yes shifts).",
+   "P": "13 orthopedic RCTs published January 2023–March 2025 in KSSTA (n=10) and J Exp Orthop (n=3), totaling 169 JBI item ratings",
+   "I": "ChatGPT-4.0 (OpenAI GPT-4, April 2025) and DeepSeek-R1 (Standard R1 2025) via REST APIs with full-text PDF upload and single standardized prompt",
+   "R": "Single experienced human orthopedic peer reviewer (R1, >60 reviews), benchmarked against novice human reviewer R2 (<20 reviews)",
+   "D": "Extreme risk-of-bias discordance ('binary flips': direct shifts between Yes [0] and No [2] on the revised 2023 JBI RCT checklist)",
+   "T": "RCTs published Jan 2023–Mar 2025; ChatGPT-4.0 (April 2025 release) and DeepSeek-R1 (2025 version); evaluation dates not reported",
+   "context": "Complete judgement reversals (0→2 and 2→0) relative to R1",
+   "metrics": [
+    {
+     "outcome": "accuracy",
+     "measure": "Binary flip rate relative to R1 (CGPT)",
+     "value": "8.9",
+     "unit": "%",
+     "pdf_page": 5,
+     "table_or_figure": "text",
+     "row": "Magnitude of discrepancies (“binary flips”)",
+     "column": "text"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "Binary flip rate relative to R1 (DS)",
+     "value": "7.7",
+     "unit": "%",
+     "pdf_page": 5,
+     "table_or_figure": "text",
+     "row": "Magnitude of discrepancies (“binary flips”)",
+     "column": "text"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "Binary flip rate relative to R1 (R2)",
+     "value": "2.4",
+     "unit": "%",
+     "pdf_page": 5,
+     "table_or_figure": "text",
+     "row": "Magnitude of discrepancies (“binary flips”)",
+     "column": "text"
+    }
+   ],
+   "numbers": [
+    {
+     "label": "Total rated items",
+     "value": "169",
+     "unit": "items",
+     "pdf_page": 5,
+     "table_or_figure": "text",
+     "row": "Magnitude of discrepancies (“binary flips”)",
+     "column": "text"
+    },
+    {
+     "label": "Total RCTs",
+     "value": "13",
+     "unit": "RCTs",
+     "pdf_page": 5,
+     "table_or_figure": "text",
+     "row": "Magnitude of discrepancies (“binary flips”)",
+     "column": "text"
+    },
+    {
+     "label": "CGPT binary flips total",
+     "value": "15",
+     "unit": "items",
+     "pdf_page": 5,
+     "table_or_figure": "text",
+     "row": "Magnitude of discrepancies (“binary flips”)",
+     "column": "text"
+    },
+    {
+     "label": "CGPT binary flip percentage",
+     "value": "8.9",
+     "unit": "%",
+     "pdf_page": 5,
+     "table_or_figure": "text",
+     "row": "Magnitude of discrepancies (“binary flips”)",
+     "column": "text"
+    },
+    {
+     "label": "R1→CGPT 0→2 shifts",
+     "value": "10",
+     "unit": "items",
+     "pdf_page": 5,
+     "table_or_figure": "Table 6",
+     "row": "0 → 2",
+     "column": "Deviation R1 → CGPT N"
+    },
+    {
+     "label": "R1→CGPT 2→0 shifts",
+     "value": "5",
+     "unit": "items",
+     "pdf_page": 5,
+     "table_or_figure": "Table 6",
+     "row": "2 → 0",
+     "column": "Deviation R1 → CGPT N"
+    },
+    {
+     "label": "DS binary flips total",
+     "value": "13",
+     "unit": "items",
+     "pdf_page": 5,
+     "table_or_figure": "text",
+     "row": "Magnitude of discrepancies (“binary flips”)",
+     "column": "text"
+    },
+    {
+     "label": "DS binary flip percentage",
+     "value": "7.7",
+     "unit": "%",
+     "pdf_page": 5,
+     "table_or_figure": "text",
+     "row": "Magnitude of discrepancies (“binary flips”)",
+     "column": "text"
+    },
+    {
+     "label": "R1→DS 0→2 shifts",
+     "value": "9",
+     "unit": "items",
+     "pdf_page": 5,
+     "table_or_figure": "Table 6",
+     "row": "0 → 2",
+     "column": "Deviation R1 → DS N"
+    },
+    {
+     "label": "R1→DS 2→0 shifts",
+     "value": "4",
+     "unit": "items",
+     "pdf_page": 5,
+     "table_or_figure": "Table 6",
+     "row": "2 → 0",
+     "column": "Deviation R1 → DS N"
+    },
+    {
+     "label": "R2 binary flips total",
+     "value": "4",
+     "unit": "items",
+     "pdf_page": 5,
+     "table_or_figure": "text",
+     "row": "Magnitude of discrepancies (“binary flips”)",
+     "column": "text"
+    },
+    {
+     "label": "R2 binary flip percentage",
+     "value": "2.4",
+     "unit": "%",
+     "pdf_page": 5,
+     "table_or_figure": "text",
+     "row": "Magnitude of discrepancies (“binary flips”)",
+     "column": "text"
+    },
+    {
+     "label": "R1→R2 0→2 shifts",
+     "value": "4",
+     "unit": "items",
+     "pdf_page": 5,
+     "table_or_figure": "Table 6",
+     "row": "0 → 2",
+     "column": "Deviation R1 → R2 N"
+    },
+    {
+     "label": "R1→R2 2→0 shifts",
+     "value": "0",
+     "unit": "items",
+     "pdf_page": 5,
+     "table_or_figure": "Table 6",
+     "row": "2 → 0",
+     "column": "Deviation R1 → R2 N"
+    }
+   ],
+   "spans": [
+    {
+     "text": "Among the 169 rated items, such major discrepancies occurred only 4 times (2.4%) between the 2 human reviewers (R1 and R2).",
+     "pdf_page": 5
+    },
+    {
+     "text": "In contrast, CGPT exhibited 15 “binary flips” (8.9%) and DS 13 (7.7%) relative to R1 (Table 6).",
+     "pdf_page": 5
+    },
+    {
+     "text": "0 → 2 4 0 → 2 10 0 → 2 9",
+     "pdf_page": 5
+    },
+    {
+     "text": "2 → 0 0 2 → 0 5 2 → 0 4",
+     "pdf_page": 5
+    }
+   ],
+   "multi_page": false,
+   "confidence": "high",
+   "notes": "Prose on p. 5 defines binary flips unidirectionally (R1 = Yes [0], other rater = No [2]), whereas Methods (p. 3) defines them bidirectionally (shift between 0 and 2) and the reported totals (15 for CGPT, 13 for DS) equal the sum of 0→2 and 2→0 in Table 6."
+  },
+  {
+   "id": "F9",
+   "tier": "secondary",
+   "tier_reason": "Details non-binary directional deviation shifts involving Unclear/Not applicable, qualifying how AI and human disagreements differ from R1.",
+   "answers_QUE": [],
+   "supports": [
+    "F2",
+    "F3",
+    "F8"
+   ],
+   "section": "Results",
+   "statement": "In Table 6, non-binary deviations involving Unclear/Not applicable relative to R1 comprised 6 Yes-to-Unclear, 0 Unclear-to-Yes, 8 Unclear-to-No, and 0 No-to-Unclear shifts for ChatGPT-4.0; 7, 1, 6, and 2 shifts respectively for DeepSeek-R1; and 5, 2, 4, and 4 shifts respectively for novice reviewer R2.",
+   "P": "13 orthopedic RCTs published January 2023–March 2025 in KSSTA (n=10) and J Exp Orthop (n=3), totaling 169 JBI item ratings",
+   "I": "ChatGPT-4.0 (OpenAI GPT-4, April 2025) and DeepSeek-R1 (Standard R1 2025) via REST APIs with full-text PDF upload and single standardized prompt",
+   "R": "Single experienced human orthopedic peer reviewer (R1, >60 reviews), compared alongside novice human reviewer R2 (<20 reviews)",
+   "D": "Directional non-binary JBI RoB rating shifts (0→1, 1→0, 1→2, 2→1) relative to expert reviewer R1",
+   "T": "RCTs published Jan 2023–Mar 2025; ChatGPT-4.0 (April 2025 release) and DeepSeek-R1 (2025 version); evaluation dates not reported",
+   "context": "Breakdown of shifts involving Unclear/Not applicable (code 1) in Table 6",
+   "metrics": [
+    {
+     "outcome": "accuracy",
+     "measure": "R1→CGPT 0→1 shift count",
+     "value": "6",
+     "unit": "items",
+     "pdf_page": 5,
+     "table_or_figure": "Table 6",
+     "row": "0 → 1",
+     "column": "Deviation R1 → CGPT N"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "R1→CGPT 1→0 shift count",
+     "value": "0",
+     "unit": "items",
+     "pdf_page": 5,
+     "table_or_figure": "Table 6",
+     "row": "1 → 0",
+     "column": "Deviation R1 → CGPT N"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "R1→CGPT 1→2 shift count",
+     "value": "8",
+     "unit": "items",
+     "pdf_page": 5,
+     "table_or_figure": "Table 6",
+     "row": "1 → 2",
+     "column": "Deviation R1 → CGPT N"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "R1→CGPT 2→1 shift count",
+     "value": "0",
+     "unit": "items",
+     "pdf_page": 5,
+     "table_or_figure": "Table 6",
+     "row": "2 → 1",
+     "column": "Deviation R1 → CGPT N"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "R1→DS 0→1 shift count",
+     "value": "7",
+     "unit": "items",
+     "pdf_page": 5,
+     "table_or_figure": "Table 6",
+     "row": "0 → 1",
+     "column": "Deviation R1 → DS N"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "R1→DS 1→0 shift count",
+     "value": "1",
+     "unit": "items",
+     "pdf_page": 5,
+     "table_or_figure": "Table 6",
+     "row": "1 → 0",
+     "column": "Deviation R1 → DS N"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "R1→DS 1→2 shift count",
+     "value": "6",
+     "unit": "items",
+     "pdf_page": 5,
+     "table_or_figure": "Table 6",
+     "row": "1 → 2",
+     "column": "Deviation R1 → DS N"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "R1→DS 2→1 shift count",
+     "value": "2",
+     "unit": "items",
+     "pdf_page": 5,
+     "table_or_figure": "Table 6",
+     "row": "2 → 1",
+     "column": "Deviation R1 → DS N"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "R1→R2 0→1 shift count",
+     "value": "5",
+     "unit": "items",
+     "pdf_page": 5,
+     "table_or_figure": "Table 6",
+     "row": "0 → 1",
+     "column": "Deviation R1 → R2 N"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "R1→R2 1→0 shift count",
+     "value": "2",
+     "unit": "items",
+     "pdf_page": 5,
+     "table_or_figure": "Table 6",
+     "row": "1 → 0",
+     "column": "Deviation R1 → R2 N"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "R1→R2 1→2 shift count",
+     "value": "4",
+     "unit": "items",
+     "pdf_page": 5,
+     "table_or_figure": "Table 6",
+     "row": "1 → 2",
+     "column": "Deviation R1 → R2 N"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "R1→R2 2→1 shift count",
+     "value": "4",
+     "unit": "items",
+     "pdf_page": 5,
+     "table_or_figure": "Table 6",
+     "row": "2 → 1",
+     "column": "Deviation R1 → R2 N"
+    }
+   ],
+   "numbers": [
+    {
+     "label": "R1→CGPT 0→1 shifts",
+     "value": "6",
+     "unit": "items",
+     "pdf_page": 5,
+     "table_or_figure": "Table 6",
+     "row": "0 → 1",
+     "column": "Deviation R1 → CGPT N"
+    },
+    {
+     "label": "R1→CGPT 1→0 shifts",
+     "value": "0",
+     "unit": "items",
+     "pdf_page": 5,
+     "table_or_figure": "Table 6",
+     "row": "1 → 0",
+     "column": "Deviation R1 → CGPT N"
+    },
+    {
+     "label": "R1→CGPT 1→2 shifts",
+     "value": "8",
+     "unit": "items",
+     "pdf_page": 5,
+     "table_or_figure": "Table 6",
+     "row": "1 → 2",
+     "column": "Deviation R1 → CGPT N"
+    },
+    {
+     "label": "R1→CGPT 2→1 shifts",
+     "value": "0",
+     "unit": "items",
+     "pdf_page": 5,
+     "table_or_figure": "Table 6",
+     "row": "2 → 1",
+     "column": "Deviation R1 → CGPT N"
+    },
+    {
+     "label": "R1→DS 0→1 shifts",
+     "value": "7",
+     "unit": "items",
+     "pdf_page": 5,
+     "table_or_figure": "Table 6",
+     "row": "0 → 1",
+     "column": "Deviation R1 → DS N"
+    },
+    {
+     "label": "R1→DS 1→0 shifts",
+     "value": "1",
+     "unit": "items",
+     "pdf_page": 5,
+     "table_or_figure": "Table 6",
+     "row": "1 → 0",
+     "column": "Deviation R1 → DS N"
+    },
+    {
+     "label": "R1→DS 1→2 shifts",
+     "value": "6",
+     "unit": "items",
+     "pdf_page": 5,
+     "table_or_figure": "Table 6",
+     "row": "1 → 2",
+     "column": "Deviation R1 → DS N"
+    },
+    {
+     "label": "R1→DS 2→1 shifts",
+     "value": "2",
+     "unit": "items",
+     "pdf_page": 5,
+     "table_or_figure": "Table 6",
+     "row": "2 → 1",
+     "column": "Deviation R1 → DS N"
+    },
+    {
+     "label": "R1→R2 0→1 shifts",
+     "value": "5",
+     "unit": "items",
+     "pdf_page": 5,
+     "table_or_figure": "Table 6",
+     "row": "0 → 1",
+     "column": "Deviation R1 → R2 N"
+    },
+    {
+     "label": "R1→R2 1→0 shifts",
+     "value": "2",
+     "unit": "items",
+     "pdf_page": 5,
+     "table_or_figure": "Table 6",
+     "row": "1 → 0",
+     "column": "Deviation R1 → R2 N"
+    },
+    {
+     "label": "R1→R2 1→2 shifts",
+     "value": "4",
+     "unit": "items",
+     "pdf_page": 5,
+     "table_or_figure": "Table 6",
+     "row": "1 → 2",
+     "column": "Deviation R1 → R2 N"
+    },
+    {
+     "label": "R1→R2 2→1 shifts",
+     "value": "4",
+     "unit": "items",
+     "pdf_page": 5,
+     "table_or_figure": "Table 6",
+     "row": "2 → 1",
+     "column": "Deviation R1 → R2 N"
+    }
+   ],
+   "spans": [
+    {
+     "text": "0 → 1 5 0 → 1 6 0 → 1 7",
+     "pdf_page": 5
+    },
+    {
+     "text": "1→ 0 2 1 → 0 0 1 → 0 1",
+     "pdf_page": 5
+    },
+    {
+     "text": "1 → 2 4 1 → 2 8 1 → 2 6",
+     "pdf_page": 5
+    },
+    {
+     "text": "2 → 1 4 2 → 1 0 2 → 1 2",
+     "pdf_page": 5
+    }
+   ],
+   "multi_page": false,
+   "confidence": "medium",
+   "notes": "Summing all six rows of Table 6 gives 29 total deviations for R1→CGPT (vs 30 summed in Table 3) and 19 for R1→R2 (vs 18 summed in Table 3 and implied by 151/169 in Table 4), while R1→DS sums to 29 (matching Table 3)."
+  },
+  {
+   "id": "F10",
+   "tier": "secondary",
+   "tier_reason": "Qualitative failure analysis explaining why AI models diverged from expert judgements on complex or ambiguously reported domains.",
+   "answers_QUE": [],
+   "supports": [
+    "F1",
+    "F2",
+    "F3",
+    "F8"
+   ],
+   "section": "Discussion",
+   "statement": "Both ChatGPT-4.0 and DeepSeek-R1 failed to consistently apply the outcome-specific multi-level structure of the revised 2023 JBI tool, defaulting to general study-level interpretations and failing to flag vague or indirectly reported methodological details (such as implied blinding) as unknown.",
+   "P": "13 orthopedic RCTs published January 2023–March 2025 in KSSTA (n=10) and J Exp Orthop (n=3)",
+   "I": "ChatGPT-4.0 (OpenAI GPT-4, April 2025) and DeepSeek-R1 (Standard R1 2025) via REST APIs with full-text PDF upload and single standardized prompt",
+   "R": "Single experienced human orthopedic peer reviewer (R1, >60 completed peer reviews) applying the revised 2023 JBI RCT checklist",
+   "D": "Application of outcome-specific RoB appraisal and detection of vague or dispersed methodological reporting",
+   "T": "RCTs published Jan 2023–Mar 2025; ChatGPT-4.0 (April 2025 release) and DeepSeek-R1 (2025 version); evaluation dates not reported",
+   "context": "Qualitative error and behavioral analysis of AI outputs",
+   "metrics": [],
+   "numbers": [],
+   "spans": [
+    {
+     "text": "Instead, they tended to default to a more general, study-level interpretation, failing to capture the level of nuance required by the revised tool.",
+     "pdf_page": 6
+    },
+    {
+     "text": "For instance, where blinding methods were referred to vaguely – i.e., describing an injector as blinded without explicitly asserting the same – AI systems did not typically signal this vagueness.",
+     "pdf_page": 6
+    },
+    {
+     "text": "When reasoning aids like Chain-of-Thought or DeepThink were turned off, both models fell back to a strict pattern-matching style, mapping textual phrases onto fixed checklist bins.",
+     "pdf_page": 6
+    }
+   ],
+   "multi_page": true,
+   "confidence": "medium",
+   "notes": "Reported qualitatively in Discussion (pp. 5–6) without quantitative counts; the comment about turning off Chain-of-Thought or DeepThink has no corresponding experimental arm reported in Methods or Results."
+  },
+  {
+   "id": "F11",
+   "tier": "tertiary",
+   "tier_reason": "Descriptive characteristics of the evaluated RCT corpus and document token lengths providing sample context.",
+   "answers_QUE": [],
+   "supports": [],
+   "section": "Materials and methods",
+   "statement": "The benchmark corpus comprised 13 English-language orthopedic RCTs—10 from Knee Surgery, Sports Traumatology, Arthroscopy and 3 from the Journal of Experimental Orthopaedics—published across 2023 (6 trials), 2024 (4 trials), and 2025 (3 trials), with full-text lengths ranging from 5,000 to 12,000 tokens.",
+   "P": "13 English-language orthopedic RCTs published January 2023–March 2025",
+   "I": "ChatGPT-4.0 (OpenAI GPT-4, April 2025; 128,000-token request limit) and DeepSeek-R1 (Standard R1 2025)",
+   "R": "Not reported",
+   "D": "Corpus publication distribution and input document token length",
+   "T": "RCTs published January 2023–March 2025; model evaluation dates not reported",
+   "context": "Full-text PDF upload without plain-text conversion",
+   "metrics": [],
+   "numbers": [
+    {
+     "label": "Total RCTs included",
+     "value": "13",
+     "unit": "RCTs",
+     "pdf_page": 2,
+     "table_or_figure": "text",
+     "row": "Study design",
+     "column": "text"
+    },
+    {
+     "label": "RCTs from Knee Surgery, Sports Traumatology, Arthroscopy",
+     "value": "10",
+     "unit": "RCTs",
+     "pdf_page": 2,
+     "table_or_figure": "text",
+     "row": "Study design",
+     "column": "text"
+    },
+    {
+     "label": "RCTs from Journal of Experimental Orthopaedics",
+     "value": "3",
+     "unit": "RCTs",
+     "pdf_page": 2,
+     "table_or_figure": "text",
+     "row": "Study design",
+     "column": "text"
+    },
+    {
+     "label": "RCTs published in 2023",
+     "value": "6",
+     "unit": "RCTs",
+     "pdf_page": 2,
+     "table_or_figure": "text",
+     "row": "Study selection",
+     "column": "text"
+    },
+    {
+     "label": "RCTs published in 2024",
+     "value": "4",
+     "unit": "RCTs",
+     "pdf_page": 2,
+     "table_or_figure": "text",
+     "row": "Study selection",
+     "column": "text"
+    },
+    {
+     "label": "RCTs published in 2025",
+     "value": "3",
+     "unit": "RCTs",
+     "pdf_page": 2,
+     "table_or_figure": "text",
+     "row": "Study selection",
+     "column": "text"
+    },
+    {
+     "label": "Minimum article token length",
+     "value": "5,000",
+     "unit": "tokens",
+     "pdf_page": 3,
+     "table_or_figure": "Table 1",
+     "row": "Limits and output",
+     "column": "ChatGPT (OpenAI, GPT-4, April 2025)"
+    },
+    {
+     "label": "Maximum article token length",
+     "value": "12,000",
+     "unit": "tokens",
+     "pdf_page": 3,
+     "table_or_figure": "Table 1",
+     "row": "Limits and output",
+     "column": "ChatGPT (OpenAI, GPT-4, April 2025)"
+    }
+   ],
+   "spans": [
+    {
+     "text": "This retrospective, comparative methodological analysis examined 13 RCTs published in Knee Surgery, Sports Traumatology, Arthroscopy (n = 10)9–18 and the Journal of Experimental Orthopaedics (n = 3).19–21",
+     "pdf_page": 2
+    },
+    {
+     "text": "The included studies were published between January 2023 and March 2025, comprising 6 studies from 2023 (9,11,16–19), 4 from 2024 (10,12,14,21), and 3 from 2025 (13,15,20).",
+     "pdf_page": 2
+    },
+    {
+     "text": "128 000-token limit per request; articles ranged from 5,000 to 12,000 tokens",
+     "pdf_page": 3
+    }
+   ],
+   "multi_page": true,
+   "confidence": "medium",
+   "notes": "Supplementary Data (Supplement, pdf pages 10–13) lists 14 trials per domain (adding Arthur 2024, absent from main-text References 9–21), whereas all main-text tables and statistics use 13 trials (169 observations). Also, Table 1 (p. 3) states DeepSeek used a prompt flag to deactivate all DeepThink modules, contradicting Methods text (pp. 2–3) stating DeepThink was enabled."
+  }
+ ],
+ "caveats": [
+  {
+   "id": "V1",
+   "section": "Limitations of the study",
+   "text": "The small, field-specific sample of 13 orthopedic RCTs may not capture reporting heterogeneity across other medical disciplines.",
+   "applies_to": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7",
+    "F8",
+    "F9",
+    "F11"
+   ],
+   "span": {
+    "text": "First, the relatively small, field-specific sample of 13 RCTs published in orthopedic journals may not fully capture the heterogeneity of reporting practices across medical disciplines.",
+    "pdf_page": 7
+   }
+  },
+  {
+   "id": "V2",
+   "section": "Limitations of the study",
+   "text": "Evaluating models under the study's deep-reasoning configuration may not reflect AI performance under alternative or more advanced configurations.",
+   "applies_to": [
+    "F1",
+    "F2",
+    "F3",
+    "F5",
+    "F6",
+    "F7",
+    "F8"
+   ],
+   "span": {
+    "text": "Second, the use of deep-reasoning approaches (e.g., chain-of-thought prompting) provided an experimental framework for comparing models but may not fully reflect the performance of AI systems under alternative or more advanced configurations.",
+    "pdf_page": 7
+   }
+  },
+  {
+   "id": "V3",
+   "section": "Limitations of the study",
+   "text": "Using a single expert reviewer (R1) as the reference standard without multi-expert consensus or third-party adjudication introduces subjectivity.",
+   "applies_to": [
+    "F2",
+    "F3",
+    "F4",
+    "F6",
+    "F7",
+    "F8",
+    "F9"
+   ],
+   "span": {
+    "text": "Third, the use of a single expert reviewer as the reference standard introduces an element of subjectivity.",
+    "pdf_page": 7
+   }
+  },
+  {
+   "id": "V4",
+   "section": "Limitations of the study",
+   "text": "Practical workflow metrics including appraisal time, resource utilization, and user satisfaction were not evaluated.",
+   "applies_to": [
+    "F1",
+    "F2",
+    "F3",
+    "F5",
+    "F8"
+   ],
+   "span": {
+    "text": "Fourth, the study did not evaluate practical workflow metrics, such as appraisal time, resource utilization, or user satisfaction, which limits its applicability to real-world implementation.",
+    "pdf_page": 7
+   }
+  },
+  {
+   "id": "V5",
+   "section": "Limitations of the study",
+   "text": "Because AI systems and open-source alternatives evolve rapidly, these findings represent a temporal snapshot requiring ongoing reassessment.",
+   "applies_to": [
+    "F1",
+    "F2",
+    "F3",
+    "F5",
+    "F6",
+    "F7",
+    "F8"
+   ],
+   "span": {
+    "text": "Finally, given the rapid evolution of AI systems and the growing landscape of open-source alternatives, these findings represent a temporal snapshot.",
+    "pdf_page": 7
+   }
+  },
+  {
+   "id": "V6",
+   "section": "Limitations of the study",
+   "text": "Only a single standardized prompt was used once per article, so prompt sensitivity and run-to-run output reproducibility were not assessed.",
+   "applies_to": [
+    "F1",
+    "F2",
+    "F3",
+    "F5",
+    "F6",
+    "F7",
+    "F8",
+    "F9"
+   ],
+   "span": {
+    "text": "This study did not assess output reproducibility or reliability, as each model was queried only once per article, and prompts were not repeated to evaluate response consistency across multiple runs.",
+    "pdf_page": 7
+   }
+  },
+  {
+   "id": "V7",
+   "section": "Limitations of the study",
+   "text": "Although both models self-reported using the revised 2023 JBI tool and provided links, apparent self-verification does not ensure accurate methodological application.",
+   "applies_to": [
+    "F2",
+    "F3",
+    "F10"
+   ],
+   "span": {
+    "text": "However, this apparent self-verification does not necessarily ensure that the tool was applied accurately or in accordance with its intended methodological framework.",
+    "pdf_page": 7
+   }
+  },
+  {
+   "id": "V8",
+   "section": "Discussion",
+   "text": "Deep learning decision-making processes remain largely opaque, limiting auditability and trust even when outputs appear accurate.",
+   "applies_to": [
+    "F2",
+    "F3",
+    "F8",
+    "F10"
+   ],
+   "span": {
+    "text": "The decision-making processes of deep learning models remain largely opaque; even when outputs appear accurate, the underlying reasoning is often not accessible.",
+    "pdf_page": 6
+   }
+  },
+  {
+   "id": "V9",
+   "section": "Discussion",
+   "text": "Automation bias—uncritically accepting AI outputs—risks propagating uncorrected errors through evidence synthesis and clinical recommendations, while proprietary LLMs limit reproducibility and low-resource access.",
+   "applies_to": [
+    "F2",
+    "F3",
+    "F8"
+   ],
+   "span": {
+    "text": "A key concern is automation bias – the tendency of users to accept AI-generated outputs uncritically, even when they may conflict with expert judgement.",
+    "pdf_page": 7
+   }
+  },
+  {
+   "id": "V10",
+   "section": "Discussion",
+   "text": "No primary outcome was pre-specified, so all reported outcomes across the included trials were evaluated comprehensively rather than targeting a specific review question.",
+   "applies_to": [
+    "F1",
+    "F2",
+    "F3",
+    "F10"
+   ],
+   "span": {
+    "text": "However, as the present study did not pre-specify a primary outcome, a comprehensive approach – evaluating all reported outcomes across the included trials – was adopted.",
+    "pdf_page": 5
+   }
+  }
+ ],
+ "claims": [
+  {
+   "id": "C1",
+   "section": "Discussion",
+   "text": "AI models can reliably perform structured, checklist-driven, rule-based RoB tasks such as randomization, treatment consistency, and outcome measurement reliability.",
+   "answers_QUE": [
+    "Q1",
+    "Q2",
+    "Q3",
+    "Q4"
+   ],
+   "supports": [
+    "F1",
+    "F2",
+    "F3"
+   ],
+   "span": {
+    "text": "This suggests that AI can reliably perform tasks that are checklist-driven and predictable.",
+    "pdf_page": 6
+   }
+  },
+  {
+   "id": "C2",
+   "section": "Discussion",
+   "text": "Transformer-based AI models are less reliable in appraisal domains requiring interpretive reasoning, contextual judgement, or integration of dispersed manuscript details (such as Q2, Q3, Q7, and Q13).",
+   "answers_QUE": [
+    "Q1",
+    "Q2",
+    "Q3",
+    "Q4"
+   ],
+   "supports": [
+    "F1",
+    "F2",
+    "F3",
+    "F10"
+   ],
+   "span": {
+    "text": "Consequently, transformer-based models appear well suited to checklist-driven evaluations but less reliable in domains requiring deeper methodological judgement.",
+    "pdf_page": 6
+   }
+  },
+  {
+   "id": "C3",
+   "section": "Discussion",
+   "text": "Even moderate methodological training enables human reviewers to outperform current AI systems in complex interpretive appraisal domains.",
+   "answers_QUE": [
+    "Q1",
+    "Q2",
+    "Q3"
+   ],
+   "supports": [
+    "F2",
+    "F3",
+    "F4",
+    "F6",
+    "F7",
+    "F8"
+   ],
+   "span": {
+    "text": "These findings suggest that even moderate methodological training may enable human reviewers to outperform current AI systems in more complex appraisal domains, particularly those requiring interpretive judgement and experience-based pattern recognition.",
+    "pdf_page": 6
+   }
+  },
+  {
+   "id": "C4",
+   "section": "Discussion",
+   "text": "Consistently high inter-model agreement between ChatGPT and DeepSeek—even when diverging from human decisions—implies that prompt structure and reasoning aids may be more influential than training data or architecture differences.",
+   "answers_QUE": [
+    "Q1",
+    "Q4"
+   ],
+   "supports": [
+    "F5",
+    "F6",
+    "F7"
+   ],
+   "span": {
+    "text": "This implies that differences in training data or model architecture might be less critical than structure of prompts or the application of reasoning aids.",
+    "pdf_page": 6
+   }
+  },
+  {
+   "id": "C5",
+   "section": "Discussion",
+   "text": "The frequency of binary decision reversals by ChatGPT (8.9%) and DeepSeek (7.7%) compared with a novice human (2.4%) represents fundamentally different RoB conclusions and raises serious questions about the validity of standalone AI assessments.",
+   "answers_QUE": [
+    "Q1",
+    "Q2",
+    "Q3",
+    "Q4"
+   ],
+   "supports": [
+    "F8",
+    "F9"
+   ],
+   "span": {
+    "text": "These are not small discrepancies – they are fundamentally different conclusions about RoB, and they are occurring with enough frequency to raise serious questions about the validity of AI-based assessments.",
+    "pdf_page": 6
+   }
+  },
+  {
+   "id": "C6",
+   "section": "Conclusions",
+   "text": "A hybrid workflow combining AI-assisted pre-screening of objective criteria with expert human evaluation of interpretive judgements offers a pragmatic way to enhance systematic review efficiency without compromising methodological rigor.",
+   "answers_QUE": [
+    "Q2",
+    "Q4"
+   ],
+   "supports": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F8"
+   ],
+   "span": {
+    "text": "A pragmatic path forward may lie in a hybrid framework, in which AI supports the efficient pre-screening of objective criteria, while more complex, interpretive assessments remain the responsibility of trained human reviewers.",
+    "pdf_page": 7
+   }
+  }
+ ],
+ "not_reported": [
+  "Exact dates when human and AI risk-of-bias assessments were conducted",
+  "Appraisal time or processing duration per manuscript for human raters and AI models",
+  "Monetary API cost or computational resource cost",
+  "Inferential statistics, p-values, and confidence intervals for agreement, deviation, and correlation estimates",
+  "Cohen's kappa or weighted kappa inter-rater reliability statistics",
+  "Model decoding parameters (e.g., temperature, top-p) and full system prompt wording",
+  "Run-to-run output reproducibility across repeated queries",
+  "Explanation for the discrepancy between 13 RCTs analyzed in the main text and 14 trials listed in Supplementary Data (Supplement, pdf pages 10–13, which includes Arthur 2024)",
+  "Reconciliation of the contradiction between Methods text (DeepThink enabled for DeepSeek) and Table 1 (prompt flag to deactivate all DeepThink modules; also listing a 12-billion-parameter backbone)",
+  "Reconciliation of domain numbering differences between the main text (p. 3) and the Supplement JBI item list (p. 14) for Q6–Q11"
+ ]
+}

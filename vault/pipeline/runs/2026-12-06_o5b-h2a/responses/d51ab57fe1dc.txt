@@ -1,0 +1,166 @@
+```json
+{"ratings": [
+  {
+    "signal": "construct-validity",
+    "rating": "some-concerns",
+    "page": 11,
+    "quote_start": "Fourthly, the limited sample size of studies assessed,",
+    "quote_end": "may be contingent upon imperfect reference standards.",
+    "locator": "Discussion, Section 4.3 Limitations",
+    "confidence": "medium"
+  },
+  {
+    "signal": "internal-validity",
+    "rating": "high-risk",
+    "page": 11,
+    "quote_start": "Sixth, since LLMs may incorporate previously published studies",
+    "quote_end": "human assessments, potentially existing a data leakage bias.",
+    "locator": "Discussion, Section 4.3 Limitations",
+    "confidence": "high"
+  },
+  {
+    "signal": "external-validity",
+    "rating": "some-concerns",
+    "page": 11,
+    "quote_start": "Secondly, the scope of evaluated tools is narrow,",
+    "quote_end": "utilizing alternative tools (e.g., ROBINS-I, NOS, GRADE).",
+    "locator": "Discussion, Section 4.3 Limitations",
+    "confidence": "medium"
+  },
+  {
+    "signal": "statistical-rigor",
+    "rating": "some-concerns",
+    "page": 7,
+    "quote_start": "The post-hoc analysis significantly enhanced LLMs performance in",
+    "quote_end": "true negatives (Low-risk domains) (Figure S6 in Appendix 1).",
+    "locator": "Result, Section 3.3 Binary classification model comparison",
+    "confidence": "medium"
+  },
+  {
+    "signal": "reproducibility",
+    "rating": "some-concerns",
+    "page": 12,
+    "quote_start": "The data that support the findings of this",
+    "quote_end": "from the corresponding author upon reasonable request.",
+    "locator": "Data Availability Statement",
+    "confidence": "medium"
+  },
+  {
+    "signal": "baseline-adequacy",
+    "rating": "partial",
+    "page": 2,
+    "quote_start": "We selected two representative LLMs that represent contrasting",
+    "quote_end": "2025.08.08), a leading commercial, closed-source model.",
+    "locator": "Methods",
+    "confidence": "medium"
+  },
+  {
+    "signal": "human-baseline",
+    "rating": "partial",
+    "page": 9,
+    "quote_start": "Two medically trained investigators, WXY and PL (Investigator",
+    "quote_end": "and recorded the time taken for evaluation.",
+    "locator": "Result, Section 3.6 Time efficiency analysis",
+    "confidence": "high"
+  },
+  {
+    "signal": "train-dev-test",
+    "rating": "not-addressed",
+    "page": 5,
+    "quote_start": "To address this, we conducted a post-hoc analysis",
+    "quote_end": "LLM prompt strategy incorporating chain-of-thought reasoning.",
+    "locator": "Result, Section 3.2 Data statistics",
+    "confidence": "high"
+  },
+  {
+    "signal": "ablation-experiments",
+    "rating": "partial",
+    "page": 4,
+    "quote_start": "Following the Cochrane Handbook guidance on sensitivity analyses,",
+    "quote_end": "lead to substantively different evidence-synthesis decisions.",
+    "locator": "Methods, Section 2.9 Meta-reanalysis",
+    "confidence": "medium"
+  },
+  {
+    "signal": "confidence-intervals",
+    "rating": "partial",
+    "page": 5,
+    "quote_start": "After post-hoc analysis, accuracy increased to 86.8% (95%",
+    "quote_end": "for LLM-2 (Figure 3(C) and (D)).",
+    "locator": "Result, Section 3.3 Binary classification model comparison",
+    "confidence": "high"
+  },
+  {
+    "signal": "chance-corrected-metrics",
+    "rating": "addressed",
+    "page": 4,
+    "quote_start": "MCC is particularly suitable for imbalanced datasets due",
+    "quote_end": "more objective measure of overall model performance.",
+    "locator": "Methods, Section 2.6 Model comparison",
+    "confidence": "high"
+  },
+  {
+    "signal": "multiple-comparisons",
+    "rating": "not-addressed",
+    "page": 3,
+    "quote_start": "none",
+    "quote_end": "",
+    "locator": "Methods, Section 2.5 Statistical analysis",
+    "confidence": "high"
+  },
+  {
+    "signal": "data-leakage",
+    "rating": "unresolved",
+    "page": 11,
+    "quote_start": "Sixth, since LLMs may incorporate previously published studies",
+    "quote_end": "human assessments, potentially existing a data leakage bias.",
+    "locator": "Discussion, Section 4.3 Limitations",
+    "confidence": "high"
+  },
+  {
+    "signal": "statistical-power",
+    "rating": "justified",
+    "page": 3,
+    "quote_start": "The sample of 56 RCTs provides sufficient statistical",
+    "quote_end": "comparable to similar validation studies in this domain.",
+    "locator": "Methods, Section 2.2 Selection of original systematic reviews and meta-analyses",
+    "confidence": "high"
+  },
+  {
+    "signal": "effect-size",
+    "rating": "addressed",
+    "page": 8,
+    "quote_start": "Notably, LLM-2 achieved moderately strong consistency: Kappa=0.624 and",
+    "quote_end": "analysis, reflecting acceptable alignment with manual evaluations.",
+    "locator": "Result, Section 3.5 Consistency analysis",
+    "confidence": "high"
+  },
+  {
+    "signal": "exact-p-values",
+    "rating": "partial",
+    "page": 55,
+    "quote_start": "Domain 1 0.517 0.000 Moderate 42 2 6",
+    "quote_end": "0.035 Fair 16 15 6 19",
+    "locator": "Appendix 1, Table S8",
+    "confidence": "medium"
+  },
+  {
+    "signal": "spin",
+    "rating": "partial",
+    "page": 12,
+    "quote_start": "This study demonstrates that LLMs can achieve high",
+    "quote_end": "assessment, performing comparably to trained human evaluators.",
+    "locator": "Section 5 Conclusion",
+    "confidence": "medium"
+  },
+  {
+    "signal": "study-type",
+    "rating": "exploratory",
+    "page": 2,
+    "quote_start": "This diagnostic study aims to evaluate the feasibility",
+    "quote_end": "RCTs within systematic reviews and meta-analyses.",
+    "locator": "Methods",
+    "confidence": "medium"
+  }
+]}
+```

@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F9",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The crop does not show that 100 pairwise novelty evaluations were randomly sampled or that four NLP experts evaluated them.",
+      "reason": "The full highlighted quote matches and reports Fleiss’ κ = 0.72, explicitly describing it as substantial agreement."
+    }
+  ]
+}

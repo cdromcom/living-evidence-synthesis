@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F28",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The crop does not identify the dataset or specify that the summaries focus on novelty and were aggregated by an LLM.",
+      "reason": "The crop shows both quoted spans and confirms that validation on 500 sampled papers matched each summary sentence to its most similar review sentence, yielding a mean cosine similarity of 0.78 and an NLI E–C score of 0.79."
+    }
+  ]
+}

@@ -1,0 +1,400 @@
+{"paper": {"title": "Automating clinical trial outcome identification and misreporting detection using RegCheck", "authors": "Jamie Cummins, Henry Drysdale, Malte Elson, Ian Hussey, Ben Goldacre, & Nicholas J. DeVito", "year": "2026", "venue": "medRxiv", "doi": "10.64898/2026.07.30.26358885", "version": "preprint v1", "task_type": "Reporting-guideline adherence and misreporting"},
+ "questions": [
+  {"id": "Q1", "original_wording": "To evaluate the accuracy and cost of RegCheck, an automated large language model (LLM)-based workflow, for identifying clinical trial outcomes and detecting outcome misreporting by comparing its outputs with manual assessments from the COMPare Trials project.", "kind": "aim", "section": "Abstract", "pdf_page": 2, "reframed": "How accurately and cost-effectively can LLMs identify clinical trial outcomes and detect outcome misreporting?"},
+  {"id": "Q2", "original_wording": "RQ1 assessed outcome extraction recall relative to COMPare.", "kind": "question", "section": "Abstract", "pdf_page": 2, "reframed": "How accurately can LLMs extract clinical trial outcomes from trial registrations, protocols, and published reports?"},
+  {"id": "Q3", "original_wording": "RQ2 assessed accuracy of outcome classification as primary, secondary, or non-prespecified.", "kind": "question", "section": "Abstract", "pdf_page": 2, "reframed": "How accurately can LLMs classify clinical trial outcomes as primary, secondary, or non-prespecified?"},
+  {"id": "Q4", "original_wording": "RQ3 assessed accuracy of misreporting detection relative to COMPare, with additional manual adjudication of discrepancies between RegCheck and COMPare.", "kind": "question", "section": "Abstract", "pdf_page": 2, "reframed": "How accurately can LLMs detect outcome misreporting in clinical trial reports?"},
+  {"id": "Q5", "original_wording": "RQ4 assessed the average per-paper cost of running the automated workflow.", "kind": "question", "section": "Abstract", "pdf_page": 3, "reframed": "How much does it cost per paper to run an LLM-based workflow for clinical trial outcome checking?"},
+  {"id": "Q6", "original_wording": "In this study, we developed and evaluated a variant of RegCheck which was aimed specifically at the extraction of outcomes from study registrations/protocols and papers, and the comparison of the consistency of reporting between these materials in accordance with CONSORT.", "kind": "aim", "section": "Introduction", "pdf_page": 6, "reframed": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines?"},
+  {"id": "Q7", "original_wording": "how accurately RegCheck extracted outcomes", "kind": "question", "section": "Introduction", "pdf_page": 7, "reframed": "How accurately can LLMs extract clinical trial outcomes from trial registrations, protocols, and published reports?"},
+  {"id": "Q8", "original_wording": "how accurately it classified outcomes as primary, secondary, or non-prespecified", "kind": "question", "section": "Introduction", "pdf_page": 7, "reframed": "How accurately can LLMs classify clinical trial outcomes as primary, secondary, or non-prespecified?"},
+  {"id": "Q9", "original_wording": "how accurately it detected misreporting", "kind": "question", "section": "Introduction", "pdf_page": 7, "reframed": "How accurately can LLMs detect outcome misreporting in clinical trial reports?"},
+  {"id": "Q10", "original_wording": "how much it cost to run per paper", "kind": "question", "section": "Introduction", "pdf_page": 7, "reframed": "How much does it cost per paper to run an LLM-based workflow for clinical trial outcome checking?"}
+ ],
+ "findings": [
+  {"id": "F1", "tier": "primary", "tier_reason": "Directly answers RQ1 on RegCheck's outcome extraction recall relative to COMPare.", "answers_QUE": ["Q1", "Q2", "Q6", "Q7"], "supports": [], "section": "Results", "statement": "Relative to the COMPare Trials reference standard, RegCheck achieved 91.2% (95% CI 86.8% to 94.9%) outcome extraction recall across 59 clinical trials, identifying 1,195 of 1,311 outcomes and missing 116.",
+   "P": "59 published clinical trials and matched registrations or protocols from five high-impact medical journals (COMPare Trials dataset).",
+   "I": "RegCheck 7-stage LLM workflow using ClinicalTrials.gov API, LandingAI DPT-2, GROBID, OpenAI text-embedding-3-large RAG, and gpt-5.1-2025-11-13 (high reasoning effort).",
+   "R": "Manual outcome extractions from the original COMPare Trials reports (alloyed gold standard).",
+   "D": "Extraction (identification) of prespecified and reported clinical trial outcomes.",
+   "T": "COMPare trials from ~10 years before 2026; gpt-5.1-2025-11-13; preprint July–August 2026; exact run dates Not reported.",
+   "context": "Paper-level cluster-bootstrapped 95% CIs; manual harmonisation with amalgamation rule applied.",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Outcome extraction recall (accuracy)", "value": "91.2", "unit": "%", "pdf_page": 14, "table_or_figure": "Table 1", "row": "RQ1 outcome extraction accuracy", "column": "Point estimate"}
+   ],
+   "numbers": [
+    {"label": "Outcome extraction recall", "value": "91.2", "unit": "%", "pdf_page": 14, "table_or_figure": "Table 1", "row": "RQ1 outcome extraction accuracy", "column": "Point estimate"},
+    {"label": "95% CI lower bound", "value": "86.8", "unit": "%", "pdf_page": 14, "table_or_figure": "Table 1", "row": "RQ1 outcome extraction accuracy", "column": "95% CI"},
+    {"label": "95% CI upper bound", "value": "94.9", "unit": "%", "pdf_page": 14, "table_or_figure": "Table 1", "row": "RQ1 outcome extraction accuracy", "column": "95% CI"},
+    {"label": "Outcomes identified by RegCheck", "value": "1195", "unit": "outcomes", "pdf_page": 14, "table_or_figure": "Table 1", "row": "RQ1 outcome extraction accuracy", "column": "Counts/denominator"},
+    {"label": "Total COMPare outcomes", "value": "1311", "unit": "outcomes", "pdf_page": 14, "table_or_figure": "Table 1", "row": "RQ1 outcome extraction accuracy", "column": "Counts/denominator"},
+    {"label": "Outcomes missed by RegCheck", "value": "116", "unit": "outcomes", "pdf_page": 13, "table_or_figure": "Text", "row": "RQ1: Outcome Extraction Accuracy", "column": "N/A"},
+    {"label": "Analysed clinical trials", "value": "59", "unit": "trials", "pdf_page": 13, "table_or_figure": "Text", "row": "Sample Characteristics", "column": "N/A"}
+   ],
+   "spans": [
+    {"text": "Relative to the COMPare reference standard, RegCheck achieved 91.2% recall in identifying outcomes, 95% CI [86.8, 94.9].", "pdf_page": 13},
+    {"text": "More specifically, in the original COMPare reports there were a total of 1,311 outcomes identified; of these, RegCheck identified 1,195 correctly, and failed to identify 116.", "pdf_page": 13},
+    {"text": "RQ1 outcome extraction accuracy 91.2% 86.8 to 94.9 1195/1311", "pdf_page": 14}
+   ],
+   "multi_page": true, "confidence": "high", "notes": "Precision and false-positive outcome extractions were not reported for RQ1."},
+
+  {"id": "F2", "tier": "primary", "tier_reason": "Directly answers RQ2 on overall accuracy of classifying outcomes as primary, secondary, or non-prespecified.", "answers_QUE": ["Q1", "Q3", "Q6", "Q8"], "supports": [], "section": "Results", "statement": "Among 1,195 mutually identified outcomes across 59 clinical trials, RegCheck achieved 83.6% (95% CI 73.8% to 93.0%) overall classification accuracy (999/1,195) for categorising outcomes as primary, secondary, or non-prespecified.",
+   "P": "1,195 mutually identified outcomes across 59 clinical trials from five high-impact medical journals (COMPare Trials dataset).",
+   "I": "RegCheck workflow using gpt-5.1-2025-11-13 (high reasoning effort) with distinct LLM calls per outcome and text-embedding-3-large RAG.",
+   "R": "Manual outcome classifications (primary, secondary, non-prespecified) from original COMPare Trials reports.",
+   "D": "Classification of clinical trial outcomes as primary, secondary, or non-prespecified.",
+   "T": "COMPare trials from ~10 years before 2026; gpt-5.1-2025-11-13; preprint July–August 2026; exact run dates Not reported.",
+   "context": "Restricted to outcomes present in both COMPare and RegCheck; paper-level cluster-bootstrapped 95% CIs.",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Overall classification accuracy", "value": "83.6", "unit": "%", "pdf_page": 14, "table_or_figure": "Table 1", "row": "RQ2 overall classification accuracy", "column": "Point estimate"}
+   ],
+   "numbers": [
+    {"label": "Overall classification accuracy", "value": "83.6", "unit": "%", "pdf_page": 14, "table_or_figure": "Table 1", "row": "RQ2 overall classification accuracy", "column": "Point estimate"},
+    {"label": "95% CI lower bound", "value": "73.8", "unit": "%", "pdf_page": 14, "table_or_figure": "Table 1", "row": "RQ2 overall classification accuracy", "column": "95% CI"},
+    {"label": "95% CI upper bound", "value": "93.0", "unit": "%", "pdf_page": 14, "table_or_figure": "Table 1", "row": "RQ2 overall classification accuracy", "column": "95% CI"},
+    {"label": "Correctly classified outcomes", "value": "999", "unit": "outcomes", "pdf_page": 14, "table_or_figure": "Table 1", "row": "RQ2 overall classification accuracy", "column": "Counts/denominator"},
+    {"label": "Mutually identified outcomes", "value": "1195", "unit": "outcomes", "pdf_page": 14, "table_or_figure": "Table 1", "row": "RQ2 overall classification accuracy", "column": "Counts/denominator"},
+    {"label": "Analysed clinical trials", "value": "59", "unit": "trials", "pdf_page": 13, "table_or_figure": "Text", "row": "Sample Characteristics", "column": "N/A"}
+   ],
+   "spans": [
+    {"text": "Among those 1,195 outcomes present in both RegCheck and COMPare reports, RegCheck achieved 83.6% overall classification accuracy for categorising outcomes as primary, secondary, or non-prespecified, 95% CI [73.8, 93.0].", "pdf_page": 13},
+    {"text": "Specifically, RegCheck correctly categorized 999 of the 1,195 mutually found outcomes.", "pdf_page": 13},
+    {"text": "RQ2 overall classification accuracy 83.6% 73.8 to 93.0 999/1195", "pdf_page": 14}
+   ],
+   "multi_page": true, "confidence": "high", "notes": "Also reported in Table 3 (p. 16) as Overall: 999/1195, 83.6%, 95% CI 73.8 to 93.0."},
+
+  {"id": "F3", "tier": "primary", "tier_reason": "Directly answers RQ2 for the primary outcome class.", "answers_QUE": ["Q3", "Q8"], "supports": [], "section": "Results", "statement": "For primary outcomes in COMPare, RegCheck achieved 93.3% (95% CI 84.3% to 100.0%) classification accuracy, correctly classifying 83 of 89 outcomes.",
+   "P": "89 COMPare primary outcomes mutually identified across 59 clinical trials (COMPare Trials dataset).",
+   "I": "RegCheck workflow using gpt-5.1-2025-11-13 (high reasoning effort) and text-embedding-3-large RAG.",
+   "R": "Manual primary outcome classifications from original COMPare Trials reports.",
+   "D": "Classification of prespecified primary clinical trial outcomes.",
+   "T": "COMPare trials from ~10 years before 2026; gpt-5.1-2025-11-13; preprint July–August 2026; exact run dates Not reported.",
+   "context": "Primary outcome class subset of RQ2; paper-level cluster-bootstrapped 95% CIs.",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Primary outcome classification accuracy", "value": "93.3", "unit": "%", "pdf_page": 16, "table_or_figure": "Table 3", "row": "Primary", "column": "Accuracy"}
+   ],
+   "numbers": [
+    {"label": "Primary outcome accuracy", "value": "93.3", "unit": "%", "pdf_page": 16, "table_or_figure": "Table 3", "row": "Primary", "column": "Accuracy"},
+    {"label": "95% CI lower bound", "value": "84.3", "unit": "%", "pdf_page": 16, "table_or_figure": "Table 3", "row": "Primary", "column": "95% CI"},
+    {"label": "95% CI upper bound", "value": "100.0", "unit": "%", "pdf_page": 16, "table_or_figure": "Table 3", "row": "Primary", "column": "95% CI"},
+    {"label": "Correct primary classifications", "value": "83", "unit": "outcomes", "pdf_page": 16, "table_or_figure": "Table 3", "row": "Primary", "column": "Correct classifications"},
+    {"label": "Total COMPare primary outcomes", "value": "89", "unit": "outcomes", "pdf_page": 16, "table_or_figure": "Table 3", "row": "Primary", "column": "Total"}
+   ],
+   "spans": [
+    {"text": "Primary 83 89 93.3% 84.3 to 100.0", "pdf_page": 16}
+   ],
+   "multi_page": false, "confidence": "high", "notes": ""},
+
+  {"id": "F4", "tier": "primary", "tier_reason": "Directly answers RQ2 for the secondary outcome class.", "answers_QUE": ["Q3", "Q8"], "supports": [], "section": "Results", "statement": "For secondary outcomes in COMPare, RegCheck achieved 77.6% (95% CI 64.4% to 92.5%) classification accuracy, correctly classifying 589 of 759 outcomes.",
+   "P": "759 COMPare secondary outcomes mutually identified across 59 clinical trials (COMPare Trials dataset).",
+   "I": "RegCheck workflow using gpt-5.1-2025-11-13 (high reasoning effort) and text-embedding-3-large RAG.",
+   "R": "Manual secondary outcome classifications from original COMPare Trials reports.",
+   "D": "Classification of prespecified secondary clinical trial outcomes.",
+   "T": "COMPare trials from ~10 years before 2026; gpt-5.1-2025-11-13; preprint July–August 2026; exact run dates Not reported.",
+   "context": "Secondary outcome class subset of RQ2; paper-level cluster-bootstrapped 95% CIs.",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Secondary outcome classification accuracy", "value": "77.6", "unit": "%", "pdf_page": 16, "table_or_figure": "Table 3", "row": "Secondary", "column": "Accuracy"}
+   ],
+   "numbers": [
+    {"label": "Secondary outcome accuracy", "value": "77.6", "unit": "%", "pdf_page": 16, "table_or_figure": "Table 3", "row": "Secondary", "column": "Accuracy"},
+    {"label": "95% CI lower bound", "value": "64.4", "unit": "%", "pdf_page": 16, "table_or_figure": "Table 3", "row": "Secondary", "column": "95% CI"},
+    {"label": "95% CI upper bound", "value": "92.5", "unit": "%", "pdf_page": 16, "table_or_figure": "Table 3", "row": "Secondary", "column": "95% CI"},
+    {"label": "Correct secondary classifications", "value": "589", "unit": "outcomes", "pdf_page": 16, "table_or_figure": "Table 3", "row": "Secondary", "column": "Correct classifications"},
+    {"label": "Total COMPare secondary outcomes", "value": "759", "unit": "outcomes", "pdf_page": 16, "table_or_figure": "Table 3", "row": "Secondary", "column": "Total"}
+   ],
+   "spans": [
+    {"text": "Secondary 589 759 77.6% 64.4 to 92.5", "pdf_page": 16}
+   ],
+   "multi_page": false, "confidence": "high", "notes": ""},
+
+  {"id": "F5", "tier": "primary", "tier_reason": "Directly answers RQ2 for the non-prespecified outcome class.", "answers_QUE": ["Q3", "Q8"], "supports": [], "section": "Results", "statement": "For non-prespecified outcomes in COMPare, RegCheck achieved 94.2% (95% CI 89.5% to 97.7%) classification accuracy, correctly classifying 327 of 347 outcomes.",
+   "P": "347 COMPare non-prespecified outcomes mutually identified across 59 clinical trials (COMPare Trials dataset).",
+   "I": "RegCheck workflow using gpt-5.1-2025-11-13 (high reasoning effort) and text-embedding-3-large RAG.",
+   "R": "Manual non-prespecified outcome classifications from original COMPare Trials reports.",
+   "D": "Classification of non-prespecified (paper-only) clinical trial outcomes.",
+   "T": "COMPare trials from ~10 years before 2026; gpt-5.1-2025-11-13; preprint July–August 2026; exact run dates Not reported.",
+   "context": "Non-prespecified outcome class subset of RQ2; paper-level cluster-bootstrapped 95% CIs.",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Non-prespecified outcome classification accuracy", "value": "94.2", "unit": "%", "pdf_page": 16, "table_or_figure": "Table 3", "row": "Non-prespecified", "column": "Accuracy"}
+   ],
+   "numbers": [
+    {"label": "Non-prespecified outcome accuracy", "value": "94.2", "unit": "%", "pdf_page": 16, "table_or_figure": "Table 3", "row": "Non-prespecified", "column": "Accuracy"},
+    {"label": "95% CI lower bound", "value": "89.5", "unit": "%", "pdf_page": 16, "table_or_figure": "Table 3", "row": "Non-prespecified", "column": "95% CI"},
+    {"label": "95% CI upper bound", "value": "97.7", "unit": "%", "pdf_page": 16, "table_or_figure": "Table 3", "row": "Non-prespecified", "column": "95% CI"},
+    {"label": "Correct non-prespecified classifications", "value": "327", "unit": "outcomes", "pdf_page": 16, "table_or_figure": "Table 3", "row": "Non-prespecified", "column": "Correct classifications"},
+    {"label": "Total COMPare non-prespecified outcomes", "value": "347", "unit": "outcomes", "pdf_page": 16, "table_or_figure": "Table 3", "row": "Non-prespecified", "column": "Total"}
+   ],
+   "spans": [
+    {"text": "Non-prespecified 327 347 94.2% 89.5 to 97.7", "pdf_page": 16}
+   ],
+   "multi_page": false, "confidence": "high", "notes": ""},
+
+  {"id": "F6", "tier": "secondary", "tier_reason": "Failure analysis showing the directional confusion matrix errors underlying RQ2 classification accuracy.", "answers_QUE": [], "supports": ["F2", "F3", "F4", "F5"], "section": "Results", "statement": "In the outcome classification confusion matrix across 1,195 outcomes, the dominant error was RegCheck classifying 161 COMPare secondary outcomes as non-prespecified (plus 9 as primary), while misclassifying 2 primary outcomes as secondary and 4 as non-prespecified, and 4 non-prespecified outcomes as primary and 16 as secondary.",
+   "P": "1,195 mutually identified outcomes across 59 clinical trials (COMPare Trials dataset).",
+   "I": "RegCheck workflow using gpt-5.1-2025-11-13 (high reasoning effort) and text-embedding-3-large RAG.",
+   "R": "Manual outcome classifications from original COMPare Trials reports.",
+   "D": "Misclassification patterns among primary, secondary, and non-prespecified clinical trial outcomes.",
+   "T": "COMPare trials from ~10 years before 2026; gpt-5.1-2025-11-13; preprint July–August 2026; exact run dates Not reported.",
+   "context": "Confusion matrix off-diagonal error counts from RQ2.",
+   "metrics": [],
+   "numbers": [
+    {"label": "Total mutually identified outcomes", "value": "1195", "unit": "outcomes", "pdf_page": 13, "table_or_figure": "Text", "row": "RQ2: Outcome Classification Accuracy", "column": "N/A"},
+    {"label": "COMPare Secondary classified as Non-prespecified", "value": "161", "unit": "outcomes", "pdf_page": 15, "table_or_figure": "Table 2", "row": "COMPare: Secondary", "column": "RegCheck: Non-prespecified"},
+    {"label": "COMPare Secondary classified as Primary", "value": "9", "unit": "outcomes", "pdf_page": 15, "table_or_figure": "Table 2", "row": "COMPare: Secondary", "column": "RegCheck: Primary"},
+    {"label": "COMPare Primary classified as Secondary", "value": "2", "unit": "outcomes", "pdf_page": 15, "table_or_figure": "Table 2", "row": "COMPare: Primary", "column": "RegCheck: Secondary"},
+    {"label": "COMPare Primary classified as Non-prespecified", "value": "4", "unit": "outcomes", "pdf_page": 15, "table_or_figure": "Table 2", "row": "COMPare: Primary", "column": "RegCheck: Non-prespecified"},
+    {"label": "COMPare Non-prespecified classified as Primary", "value": "4", "unit": "outcomes", "pdf_page": 15, "table_or_figure": "Table 2", "row": "COMPare: Non-prespecified", "column": "RegCheck: Primary"},
+    {"label": "COMPare Non-prespecified classified as Secondary", "value": "16", "unit": "outcomes", "pdf_page": 15, "table_or_figure": "Table 2", "row": "COMPare: Non-prespecified", "column": "RegCheck: Secondary"}
+   ],
+   "spans": [
+    {"text": "COMPare: Primary 83 2 4", "pdf_page": 15},
+    {"text": "COMPare: Secondary 9 589 161", "pdf_page": 15},
+    {"text": "COMPare: Non-prespecified 4 16 327", "pdf_page": 15}
+   ],
+   "multi_page": false, "confidence": "high", "notes": "Diagonal counts (83, 589, 327) are captured in F3–F5."},
+
+  {"id": "F7", "tier": "secondary", "tier_reason": "Subgroup analysis by prespecification document type qualifying overall RQ2 classification accuracy.", "answers_QUE": [], "supports": ["F2"], "section": "Results", "statement": "RegCheck's outcome classification accuracy was substantially higher for trial registrations at 95.3% (95% CI 91.4% to 98.1%) across 40 trials than for trial protocols at 69.0% (95% CI 54.5% to 86.8%) across 19 trials.",
+   "P": "Mutually identified outcomes across 40 registration-based and 19 protocol-based clinical trials (COMPare Trials dataset).",
+   "I": "RegCheck workflow using ClinicalTrials.gov API (registrations), LandingAI DPT-2 (protocols), text-embedding-3-large RAG, and gpt-5.1-2025-11-13 (high reasoning effort).",
+   "R": "Manual outcome classifications from original COMPare Trials reports.",
+   "D": "Classification of clinical trial outcomes as primary, secondary, or non-prespecified by source document type.",
+   "T": "COMPare trials from ~10 years before 2026; gpt-5.1-2025-11-13; preprint July–August 2026; exact run dates Not reported.",
+   "context": "Exploratory post-hoc stratification of RQ2 by prespecification source (registrations vs protocols).",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Overall classification accuracy (registrations)", "value": "95.3", "unit": "%", "pdf_page": 15, "table_or_figure": "Text", "row": "RQ2: Outcome Classification Accuracy", "column": "N/A"},
+    {"outcome": "accuracy", "measure": "Overall classification accuracy (protocols)", "value": "69.0", "unit": "%", "pdf_page": 15, "table_or_figure": "Text", "row": "RQ2: Outcome Classification Accuracy", "column": "N/A"}
+   ],
+   "numbers": [
+    {"label": "Classification accuracy for registrations", "value": "95.3", "unit": "%", "pdf_page": 15, "table_or_figure": "Text", "row": "RQ2: Outcome Classification Accuracy", "column": "N/A"},
+    {"label": "Registrations 95% CI lower bound", "value": "91.4", "unit": "%", "pdf_page": 15, "table_or_figure": "Text", "row": "RQ2: Outcome Classification Accuracy", "column": "N/A"},
+    {"label": "Registrations 95% CI upper bound", "value": "98.1", "unit": "%", "pdf_page": 15, "table_or_figure": "Text", "row": "RQ2: Outcome Classification Accuracy", "column": "N/A"},
+    {"label": "Registration-based trial reports", "value": "40", "unit": "trials", "pdf_page": 13, "table_or_figure": "Text", "row": "Sample Characteristics", "column": "N/A"},
+    {"label": "Classification accuracy for protocols", "value": "69.0", "unit": "%", "pdf_page": 15, "table_or_figure": "Text", "row": "RQ2: Outcome Classification Accuracy", "column": "N/A"},
+    {"label": "Protocols 95% CI lower bound", "value": "54.5", "unit": "%", "pdf_page": 15, "table_or_figure": "Text", "row": "RQ2: Outcome Classification Accuracy", "column": "N/A"},
+    {"label": "Protocols 95% CI upper bound", "value": "86.8", "unit": "%", "pdf_page": 15, "table_or_figure": "Text", "row": "RQ2: Outcome Classification Accuracy", "column": "N/A"},
+    {"label": "Protocol-based trial reports", "value": "19", "unit": "trials", "pdf_page": 13, "table_or_figure": "Text", "row": "Sample Characteristics", "column": "N/A"}
+   ],
+   "spans": [
+    {"text": "RegCheck achieved 95.3%, 95% CI [91.4, 98.1] overall accuracy for registrations, and 69.0%, 95% CI [54.5, 86.8] overall accuracy for protocols.", "pdf_page": 15},
+    {"text": "Specifically, 40 reports were based on the study registrations, and 19 reports were based on the study protocol.", "pdf_page": 13}
+   ],
+   "multi_page": true, "confidence": "high", "notes": "Outcome-level denominators for registrations were not explicitly reported in text."},
+
+  {"id": "F8", "tier": "secondary", "tier_reason": "Failure analysis identifying three outlier protocols driving low protocol classification accuracy.", "answers_QUE": [], "supports": ["F2", "F7"], "section": "Results", "statement": "Low protocol classification accuracy originated from 3 specific protocols where RegCheck achieved 37.1% accuracy across 197 outcomes, compared with 87.8% accuracy across 335 outcomes in the remaining 16 protocols.",
+   "P": "532 outcomes across 19 protocol-based clinical trials (197 outcomes in 3 outlier protocols; 335 in 16 remaining protocols).",
+   "I": "RegCheck workflow using LandingAI DPT-2 protocol parsing, text-embedding-3-large RAG, and gpt-5.1-2025-11-13 (high reasoning effort).",
+   "R": "Manual outcome classifications from original COMPare Trials reports.",
+   "D": "Classification of clinical trial outcomes as primary, secondary, or non-prespecified in trial protocols.",
+   "T": "COMPare trials from ~10 years before 2026; gpt-5.1-2025-11-13; preprint July–August 2026; exact run dates Not reported.",
+   "context": "Outlier protocols were Trials 39, 53, and 63; attributed in Discussion to ingestion parsing failures.",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Classification accuracy (3 outlier protocols)", "value": "37.1", "unit": "%", "pdf_page": 15, "table_or_figure": "Text", "row": "RQ2: Outcome Classification Accuracy", "column": "N/A"},
+    {"outcome": "accuracy", "measure": "Classification accuracy (remaining 16 protocols)", "value": "87.8", "unit": "%", "pdf_page": 15, "table_or_figure": "Text", "row": "RQ2: Outcome Classification Accuracy", "column": "N/A"}
+   ],
+   "numbers": [
+    {"label": "Number of outlier protocols", "value": "3", "unit": "protocols", "pdf_page": 15, "table_or_figure": "Text", "row": "RQ2: Outcome Classification Accuracy", "column": "N/A"},
+    {"label": "Accuracy in 3 outlier protocols", "value": "37.1", "unit": "%", "pdf_page": 15, "table_or_figure": "Text", "row": "RQ2: Outcome Classification Accuracy", "column": "N/A"},
+    {"label": "Total outcomes in 3 outlier protocols", "value": "197", "unit": "outcomes", "pdf_page": 15, "table_or_figure": "Text", "row": "RQ2: Outcome Classification Accuracy", "column": "N/A"},
+    {"label": "Accuracy in remaining 16 protocols", "value": "87.8", "unit": "%", "pdf_page": 15, "table_or_figure": "Text", "row": "RQ2: Outcome Classification Accuracy", "column": "N/A"},
+    {"label": "Total outcomes in remaining 16 protocols", "value": "335", "unit": "outcomes", "pdf_page": 15, "table_or_figure": "Text", "row": "RQ2: Outcome Classification Accuracy", "column": "N/A"},
+    {"label": "Number of remaining protocols", "value": "16", "unit": "protocols", "pdf_page": 15, "table_or_figure": "Text", "row": "RQ2: Outcome Classification Accuracy", "column": "N/A"}
+   ],
+   "spans": [
+    {"text": "On further inspection, the low overall accuracy appears to originate from three specific protocols (for Trials 39, 53, and 63) with a substantial number of outcomes.", "pdf_page": 15},
+    {"text": "RegCheck’s accuracy among the 197 total outcomes in these three protocols was 37.1%; by contrast, its accuracy among the remaining sixteen protocols’ 335 total outcomes was 87.8%.", "pdf_page": 15}
+   ],
+   "multi_page": false, "confidence": "high", "notes": "Confidence intervals were not reported for these two protocol subsets."},
+
+  {"id": "F9", "tier": "primary", "tier_reason": "Directly answers the registered primary outcome for RQ3 on misreporting detection against COMPare.", "answers_QUE": ["Q1", "Q4", "Q6", "Q9"], "supports": [], "section": "Results", "statement": "Across 999 correctly extracted and classified outcomes, RegCheck achieved 85.6% (95% CI 81.6% to 89.2%; 855/999) overall accuracy, 90.6% (95% CI 85.3% to 94.7%; 481/531) sensitivity, and 79.9% (95% CI 73.7% to 85.5%; 374/468) specificity for detecting outcome misreporting relative to COMPare, with 481 true positives, 94 false positives, 374 true negatives, and 50 false negatives.",
+   "P": "999 correctly extracted and classified outcomes across 59 clinical trials (COMPare Trials dataset).",
+   "I": "RegCheck workflow using gpt-5.1-2025-11-13 (high reasoning effort) evaluating outcome reporting against CONSORT 2010 items 6a and 6b.",
+   "R": "Original manual binary misreporting judgments from COMPare Trials reports (pre-adjudication alloyed gold standard).",
+   "D": "Binary detection of outcome misreporting versus accurate reporting under CONSORT 2010.",
+   "T": "COMPare trials from ~10 years before 2026; gpt-5.1-2025-11-13; preprint July–August 2026; exact run dates Not reported.",
+   "context": "Registered primary analysis for RQ3; restricted to outcomes passing RQ1 and RQ2; paper-level cluster-bootstrapped 95% CIs.",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Overall misreporting accuracy", "value": "85.6", "unit": "%", "pdf_page": 14, "table_or_figure": "Table 1", "row": "RQ3 overall misreporting accuracy", "column": "Point estimate"},
+    {"outcome": "accuracy", "measure": "Sensitivity for misreporting", "value": "90.6", "unit": "%", "pdf_page": 14, "table_or_figure": "Table 1", "row": "RQ3 sensitivity for misreporting", "column": "Point estimate"},
+    {"outcome": "accuracy", "measure": "Specificity for accurate reporting", "value": "79.9", "unit": "%", "pdf_page": 14, "table_or_figure": "Table 1", "row": "RQ3 specificity for accurate reporting", "column": "Point estimate"}
+   ],
+   "numbers": [
+    {"label": "Evaluated outcomes", "value": "999", "unit": "outcomes", "pdf_page": 14, "table_or_figure": "Table 1", "row": "RQ3 overall misreporting accuracy", "column": "Counts/denominator"},
+    {"label": "Overall misreporting accuracy", "value": "85.6", "unit": "%", "pdf_page": 14, "table_or_figure": "Table 1", "row": "RQ3 overall misreporting accuracy", "column": "Point estimate"},
+    {"label": "Accuracy 95% CI lower bound", "value": "81.6", "unit": "%", "pdf_page": 14, "table_or_figure": "Table 1", "row": "RQ3 overall misreporting accuracy", "column": "95% CI"},
+    {"label": "Accuracy 95% CI upper bound", "value": "89.2", "unit": "%", "pdf_page": 14, "table_or_figure": "Table 1", "row": "RQ3 overall misreporting accuracy", "column": "95% CI"},
+    {"label": "Correctly judged outcomes", "value": "855", "unit": "outcomes", "pdf_page": 14, "table_or_figure": "Table 1", "row": "RQ3 overall misreporting accuracy", "column": "Counts/denominator"},
+    {"label": "Sensitivity for misreporting", "value": "90.6", "unit": "%", "pdf_page": 14, "table_or_figure": "Table 1", "row": "RQ3 sensitivity for misreporting", "column": "Point estimate"},
+    {"label": "Sensitivity 95% CI lower bound", "value": "85.3", "unit": "%", "pdf_page": 14, "table_or_figure": "Table 1", "row": "RQ3 sensitivity for misreporting", "column": "95% CI"},
+    {"label": "Sensitivity 95% CI upper bound", "value": "94.7", "unit": "%", "pdf_page": 14, "table_or_figure": "Table 1", "row": "RQ3 sensitivity for misreporting", "column": "95% CI"},
+    {"label": "True positives", "value": "481", "unit": "outcomes", "pdf_page": 18, "table_or_figure": "Table 4", "row": "True positives", "column": "Value"},
+    {"label": "Total COMPare misreported outcomes", "value": "531", "unit": "outcomes", "pdf_page": 14, "table_or_figure": "Table 1", "row": "RQ3 sensitivity for misreporting", "column": "Counts/denominator"},
+    {"label": "Specificity for accurate reporting", "value": "79.9", "unit": "%", "pdf_page": 14, "table_or_figure": "Table 1", "row": "RQ3 specificity for accurate reporting", "column": "Point estimate"},
+    {"label": "Specificity 95% CI lower bound", "value": "73.7", "unit": "%", "pdf_page": 14, "table_or_figure": "Table 1", "row": "RQ3 specificity for accurate reporting", "column": "95% CI"},
+    {"label": "Specificity 95% CI upper bound", "value": "85.5", "unit": "%", "pdf_page": 14, "table_or_figure": "Table 1", "row": "RQ3 specificity for accurate reporting", "column": "95% CI"},
+    {"label": "True negatives", "value": "374", "unit": "outcomes", "pdf_page": 18, "table_or_figure": "Table 4", "row": "True negatives", "column": "Value"},
+    {"label": "Total COMPare accurately reported outcomes", "value": "468", "unit": "outcomes", "pdf_page": 14, "table_or_figure": "Table 1", "row": "RQ3 specificity for accurate reporting", "column": "Counts/denominator"},
+    {"label": "False positives", "value": "94", "unit": "outcomes", "pdf_page": 18, "table_or_figure": "Table 4", "row": "False positives", "column": "Value"},
+    {"label": "False negatives", "value": "50", "unit": "outcomes", "pdf_page": 18, "table_or_figure": "Table 4", "row": "False negatives", "column": "Value"}
+   ],
+   "spans": [
+    {"text": "For the detection of outcome misreporting, RegCheck achieved 85.6% overall accuracy relative to the COMPare reference standard, 95% CI [81.6, 89.2].", "pdf_page": 16},
+    {"text": "Sensitivity for identifying misreported outcomes was 90.6%, 95% CI [85.3, 94.7], and specificity was 79.9%, 95% CI [73.7, 85.5].", "pdf_page": 16},
+    {"text": "RQ3 overall misreporting accuracy 85.6% 81.6 to 89.2 855/999", "pdf_page": 14},
+    {"text": "True positives 481", "pdf_page": 18},
+    {"text": "False positives 94", "pdf_page": 18},
+    {"text": "True negatives 374", "pdf_page": 18},
+    {"text": "False negatives 50", "pdf_page": 18}
+   ],
+   "multi_page": true, "confidence": "high", "notes": ""},
+
+  {"id": "F10", "tier": "secondary", "tier_reason": "Manual adjudication of RegCheck–COMPare disagreements qualifying the reference standard and pre/post-adjudication RQ3 accuracy.", "answers_QUE": [], "supports": ["F9", "F11"], "section": "Results", "statement": "Upon manual adjudication of 134 discrepancies between RegCheck and COMPare misreporting judgments, 92 (68.7%) favoured RegCheck and 42 favoured the original human COMPare judgments.",
+   "P": "134 manually adjudicated misreporting discrepancies across 59 clinical trials (COMPare Trials dataset).",
+   "I": "RegCheck misreporting judgments produced by gpt-5.1-2025-11-13 (high reasoning effort).",
+   "R": "Consensus manual adjudication by two study authors (JC, plus HD or NJD) comparing RegCheck against original COMPare judgments.",
+   "D": "Correctness of discrepant binary outcome misreporting judgments under CONSORT 2010.",
+   "T": "COMPare trials from ~10 years before 2026; gpt-5.1-2025-11-13; preprint July–August 2026; adjudication dates Not reported.",
+   "context": "Only disagreeing cases were reviewed; JC reviewed first, followed by HD or NJD with consensus discussion.",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Percentage of adjudicated discrepancies favouring RegCheck", "value": "68.7", "unit": "%", "pdf_page": 18, "table_or_figure": "Table 4", "row": "Percentage of adjudicated discrepancies favouring RegCheck", "column": "Value"}
+   ],
+   "numbers": [
+    {"label": "Total discrepancies manually adjudicated", "value": "134", "unit": "discrepancies", "pdf_page": 18, "table_or_figure": "Table 4", "row": "Total discrepancies manually adjudicated", "column": "Value"},
+    {"label": "Discrepancies favouring RegCheck", "value": "92", "unit": "discrepancies", "pdf_page": 18, "table_or_figure": "Table 4", "row": "Discrepancies favouring RegCheck", "column": "Value"},
+    {"label": "Percentage favouring RegCheck", "value": "68.7", "unit": "%", "pdf_page": 18, "table_or_figure": "Table 4", "row": "Percentage of adjudicated discrepancies favouring RegCheck", "column": "Value"},
+    {"label": "Discrepancies favouring original human judgment", "value": "42", "unit": "discrepancies", "pdf_page": 18, "table_or_figure": "Table 4", "row": "Discrepancies favouring original human judgment", "column": "Value"}
+   ],
+   "spans": [
+    {"text": "There were 144 total discrepancies between RegCheck and COMPare judgements of misreporting.", "pdf_page": 16},
+    {"text": "In other words, 68.7% of apparent disagreements appeared, on manual review, to reflect accurate interpretations by RegCheck rather than failures of judgement.", "pdf_page": 17},
+    {"text": "Total discrepancies manually adjudicated 134", "pdf_page": 18},
+    {"text": "Discrepancies favouring RegCheck 92", "pdf_page": 18},
+    {"text": "Discrepancies favouring original human judgment 42", "pdf_page": 18},
+    {"text": "Percentage of adjudicated discrepancies favouring RegCheck 68.7%", "pdf_page": 18}
+   ],
+   "multi_page": true, "confidence": "medium", "notes": "Text-versus-table discrepancy: prose on p. 16 reports 144 total discrepancies (matching 94 FP + 50 FN), whereas Table 4 (p. 18) reports 134 manually adjudicated discrepancies (92 + 42 = 134; 92/134 = 68.7%), leaving 10 discrepancies unaccounted for; Table 4 value (134) is reported."},
+
+  {"id": "F11", "tier": "primary", "tier_reason": "Directly answers the post-adjudication component of RQ3 on misreporting detection accuracy.", "answers_QUE": ["Q4", "Q9"], "supports": [], "section": "Results", "statement": "After updating misreporting judgments for manually adjudicated discrepancies, RegCheck's revised performance across 999 outcomes was 94.8% (95% CI 92.5% to 96.8%; 947/999) overall accuracy, 97.3% (95% CI 94.7% to 99.3%; 538/553) sensitivity, and 91.7% (95% CI 88.0% to 95.1%; 409/446) specificity.",
+   "P": "999 correctly extracted and classified outcomes across 59 clinical trials (COMPare Trials dataset).",
+   "I": "RegCheck workflow using gpt-5.1-2025-11-13 (high reasoning effort) evaluating outcome reporting against CONSORT 2010 items 6a and 6b.",
+   "R": "Revised reference standard updating COMPare judgments with author manual adjudication of RegCheck–COMPare discrepancies.",
+   "D": "Binary detection of outcome misreporting versus accurate reporting under CONSORT 2010.",
+   "T": "COMPare trials from ~10 years before 2026; gpt-5.1-2025-11-13; preprint July–August 2026; exact run dates Not reported.",
+   "context": "Unregistered post-hoc analysis subject to discrepant analysis bias (only disagreeing cases audited); paper-level cluster-bootstrapped 95% CIs.",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Overall revised misreporting accuracy", "value": "94.8", "unit": "%", "pdf_page": 14, "table_or_figure": "Table 1", "row": "RQ3 overall revised misreporting accuracy", "column": "Point estimate"},
+    {"outcome": "accuracy", "measure": "Revised sensitivity for misreporting", "value": "97.3", "unit": "%", "pdf_page": 14, "table_or_figure": "Table 1", "row": "RQ3 revised sensitivity for misreporting", "column": "Point estimate"},
+    {"outcome": "accuracy", "measure": "Revised specificity for accurate reporting", "value": "91.7", "unit": "%", "pdf_page": 14, "table_or_figure": "Table 1", "row": "RQ3 revised specificity for accurate reporting", "column": "Point estimate"}
+   ],
+   "numbers": [
+    {"label": "Evaluated outcomes", "value": "999", "unit": "outcomes", "pdf_page": 14, "table_or_figure": "Table 1", "row": "RQ3 overall revised misreporting accuracy", "column": "Counts/denominator"},
+    {"label": "Overall revised misreporting accuracy", "value": "94.8", "unit": "%", "pdf_page": 14, "table_or_figure": "Table 1", "row": "RQ3 overall revised misreporting accuracy", "column": "Point estimate"},
+    {"label": "Revised accuracy 95% CI lower bound", "value": "92.5", "unit": "%", "pdf_page": 14, "table_or_figure": "Table 1", "row": "RQ3 overall revised misreporting accuracy", "column": "95% CI"},
+    {"label": "Revised accuracy 95% CI upper bound", "value": "96.8", "unit": "%", "pdf_page": 14, "table_or_figure": "Table 1", "row": "RQ3 overall revised misreporting accuracy", "column": "95% CI"},
+    {"label": "Revised correctly judged outcomes", "value": "947", "unit": "outcomes", "pdf_page": 14, "table_or_figure": "Table 1", "row": "RQ3 overall revised misreporting accuracy", "column": "Counts/denominator"},
+    {"label": "Revised sensitivity for misreporting", "value": "97.3", "unit": "%", "pdf_page": 14, "table_or_figure": "Table 1", "row": "RQ3 revised sensitivity for misreporting", "column": "Point estimate"},
+    {"label": "Revised sensitivity 95% CI lower bound", "value": "94.7", "unit": "%", "pdf_page": 14, "table_or_figure": "Table 1", "row": "RQ3 revised sensitivity for misreporting", "column": "95% CI"},
+    {"label": "Revised sensitivity 95% CI upper bound", "value": "99.3", "unit": "%", "pdf_page": 14, "table_or_figure": "Table 1", "row": "RQ3 revised sensitivity for misreporting", "column": "95% CI"},
+    {"label": "Revised true positives", "value": "538", "unit": "outcomes", "pdf_page": 14, "table_or_figure": "Table 1", "row": "RQ3 revised sensitivity for misreporting", "column": "Counts/denominator"},
+    {"label": "Revised total misreported outcomes", "value": "553", "unit": "outcomes", "pdf_page": 14, "table_or_figure": "Table 1", "row": "RQ3 revised sensitivity for misreporting", "column": "Counts/denominator"},
+    {"label": "Revised specificity for accurate reporting", "value": "91.7", "unit": "%", "pdf_page": 14, "table_or_figure": "Table 1", "row": "RQ3 revised specificity for accurate reporting", "column": "Point estimate"},
+    {"label": "Revised specificity 95% CI lower bound", "value": "88.0", "unit": "%", "pdf_page": 14, "table_or_figure": "Table 1", "row": "RQ3 revised specificity for accurate reporting", "column": "95% CI"},
+    {"label": "Revised specificity 95% CI upper bound", "value": "95.1", "unit": "%", "pdf_page": 14, "table_or_figure": "Table 1", "row": "RQ3 revised specificity for accurate reporting", "column": "95% CI"},
+    {"label": "Revised true negatives", "value": "409", "unit": "outcomes", "pdf_page": 14, "table_or_figure": "Table 1", "row": "RQ3 revised specificity for accurate reporting", "column": "Counts/denominator"},
+    {"label": "Revised total accurately reported outcomes", "value": "446", "unit": "outcomes", "pdf_page": 14, "table_or_figure": "Table 1", "row": "RQ3 revised specificity for accurate reporting", "column": "Counts/denominator"}
+   ],
+   "spans": [
+    {"text": "When accounting for these resolved discrepancies, RegCheck’s updated accuracy is 94.8%, 95% CI [92.5, 96.8]; its updated sensitivity is 97.3%, 95% CI [94.7, 99.3]; its updated specificity is 91.7%, 95% CI [88.0, 95.1].", "pdf_page": 17},
+    {"text": "RQ3 overall revised misreporting accuracy 94.8% 92.5 to 96.8 947/999", "pdf_page": 14},
+    {"text": "RQ3 revised sensitivity for misreporting 97.3% 94.7 to 99.3 538/553", "pdf_page": 14},
+    {"text": "RQ3 revised specificity for accurate reporting 91.7% 88.0 to 95.1 409/446", "pdf_page": 14}
+   ],
+   "multi_page": true, "confidence": "medium", "notes": "Authors explicitly warn (footnote 1, pp. 11–12) that this unregistered outcome is subject to upward discrepant analysis bias and will be updated after auditing agreeing cases."},
+
+  {"id": "F12", "tier": "primary", "tier_reason": "Directly answers RQ4 on the average per-paper cost of running the RegCheck workflow.", "answers_QUE": ["Q1", "Q5", "Q10"], "supports": [], "section": "Results", "statement": "Running the RegCheck workflow across the 59 analysed clinical trials cost 351.55 USD in total (187.59 USD for LLM-related costs and 163.96 USD for protocol document-parsing costs), averaging 5.94 USD per paper.",
+   "P": "59 analysed clinical trials (40 registration-based and 19 protocol-based; COMPare Trials dataset), excluding 5 pilot trials.",
+   "I": "Full RegCheck workflow (LandingAI DPT-2 parsing, OpenAI text-embedding-3-large, and gpt-5.1-2025-11-13 on high reasoning effort).",
+   "R": "Not reported",
+   "D": "Monetary cost of automated outcome extraction, classification, and misreporting detection.",
+   "T": "gpt-5.1-2025-11-13; preprint July–August 2026; exact API pricing and run dates Not reported.",
+   "context": "No per-paper breakdown or CI reported; protocol-based papers cost much more than registration-based papers.",
+   "metrics": [
+    {"outcome": "cost", "measure": "Mean cost per paper", "value": "5.94", "unit": "USD", "pdf_page": 14, "table_or_figure": "Table 1", "row": "RQ4 mean cost per paper", "column": "Point estimate"},
+    {"outcome": "cost", "measure": "Total workflow cost", "value": "351.55", "unit": "USD", "pdf_page": 17, "table_or_figure": "Text", "row": "RQ4: Cost", "column": "N/A"},
+    {"outcome": "cost", "measure": "Total LLM-related cost", "value": "187.59", "unit": "USD", "pdf_page": 17, "table_or_figure": "Text", "row": "RQ4: Cost", "column": "N/A"},
+    {"outcome": "cost", "measure": "Total document-parsing cost", "value": "163.96", "unit": "USD", "pdf_page": 17, "table_or_figure": "Text", "row": "RQ4: Cost", "column": "N/A"}
+   ],
+   "numbers": [
+    {"label": "Analysed papers", "value": "59", "unit": "papers", "pdf_page": 14, "table_or_figure": "Table 1", "row": "RQ4 mean cost per paper", "column": "Counts/denominator"},
+    {"label": "Total workflow cost", "value": "351.55", "unit": "USD", "pdf_page": 17, "table_or_figure": "Text", "row": "RQ4: Cost", "column": "N/A"},
+    {"label": "Total LLM-related cost", "value": "187.59", "unit": "USD", "pdf_page": 17, "table_or_figure": "Text", "row": "RQ4: Cost", "column": "N/A"},
+    {"label": "Total document-parsing cost", "value": "163.96", "unit": "USD", "pdf_page": 17, "table_or_figure": "Text", "row": "RQ4: Cost", "column": "N/A"},
+    {"label": "Mean cost per paper", "value": "5.94", "unit": "USD", "pdf_page": 14, "table_or_figure": "Table 1", "row": "RQ4 mean cost per paper", "column": "Point estimate"}
+   ],
+   "spans": [
+    {"text": "The cost of running the RegCheck workflow across all papers in the final sample (i.e., excluding the five used for piloting) was 187.59 USD for LLM-related costs, and an additional 163.96 USD for document-parsing costs (for trial protocols).", "pdf_page": 17},
+    {"text": "As such, the total cost was 351.55 USD, which translates to an average cost of approximately 5.94 USD per paper.", "pdf_page": 17},
+    {"text": "RQ4 mean cost per paper $5.94 NA N=59 papers", "pdf_page": 14}
+   ],
+   "multi_page": true, "confidence": "high", "notes": "Minor arithmetic note: 351.55 / 59 equals 5.96 USD rather than the reported 5.94 USD."},
+
+  {"id": "F13", "tier": "secondary", "tier_reason": "Sample attrition, workflow ingestion failures, and document-source composition contextualising all primary findings.", "answers_QUE": [], "supports": ["F1", "F2", "F9", "F11", "F12"], "section": "Results", "statement": "Of 67 original COMPare trials, 5 were used for development and 62 entered validation; workflow or eligibility issues affected 4 validation trials (2 excluded for post-recruitment registration, 1 excluded due to GROBID failure on a Letter-format paper, and 1 partially excluded for a protocol ingestion failure), leaving 59 analysed trials (40 registration-based and 19 protocol-based).",
+   "P": "67 clinical trials from the COMPare Trials project (five high-impact general medical journals).",
+   "I": "RegCheck ingestion stages using ClinicalTrials.gov API, LandingAI DPT-2 (protocols), and GROBID (published trial PDFs).",
+   "R": "Original COMPare Trials dataset inclusion and prespecification source selections.",
+   "D": "Sample eligibility and automated document ingestion feasibility.",
+   "T": "COMPare trials from ~10 years before 2026; preprint July–August 2026; exact run dates Not reported.",
+   "context": "Trial 12 Study 1 failed protocol ingestion (Study 2 retained); Trial 32 failed GROBID ingestion; Trials 34 and 43 lacked pre-recruitment registration.",
+   "metrics": [],
+   "numbers": [
+    {"label": "Original COMPare trials", "value": "67", "unit": "trials", "pdf_page": 7, "table_or_figure": "Text", "row": "Sample", "column": "N/A"},
+    {"label": "Development/pilot trials", "value": "5", "unit": "trials", "pdf_page": 7, "table_or_figure": "Text", "row": "Sample", "column": "N/A"},
+    {"label": "Validation sample trials", "value": "62", "unit": "trials", "pdf_page": 12, "table_or_figure": "Text", "row": "Sample Characteristics", "column": "N/A"},
+    {"label": "Validation trials with issues", "value": "4", "unit": "trials", "pdf_page": 12, "table_or_figure": "Text", "row": "Sample Characteristics", "column": "N/A"},
+    {"label": "Trials excluded for post-recruitment registration", "value": "2", "unit": "trials", "pdf_page": 13, "table_or_figure": "Text", "row": "Sample Characteristics", "column": "N/A"},
+    {"label": "Trial excluded for Letter-format GROBID ingestion failure", "value": "1", "unit": "trial", "pdf_page": 12, "table_or_figure": "Text", "row": "Sample Characteristics", "column": "N/A"},
+    {"label": "Trial partially excluded for protocol ingestion failure", "value": "1", "unit": "trial", "pdf_page": 12, "table_or_figure": "Text", "row": "Sample Characteristics", "column": "N/A"},
+    {"label": "Final analysed trials", "value": "59", "unit": "trials", "pdf_page": 13, "table_or_figure": "Text", "row": "Sample Characteristics", "column": "N/A"},
+    {"label": "Registration-based reports", "value": "40", "unit": "trials", "pdf_page": 13, "table_or_figure": "Text", "row": "Sample Characteristics", "column": "N/A"},
+    {"label": "Protocol-based reports", "value": "19", "unit": "trials", "pdf_page": 13, "table_or_figure": "Text", "row": "Sample Characteristics", "column": "N/A"}
+   ],
+   "spans": [
+    {"text": "The original COMPare Trials project examined 67 clinical trials.", "pdf_page": 7},
+    {"text": "As registered, we used five trials as material for the workflow development of the RegCheck pipeline (Reports 5, 6, 35, 44, and 45), leaving a validation sample of 62 trials for the main analysis.", "pdf_page": 7},
+    {"text": "Issues with four trials in the validation sample arose while running the workflow.", "pdf_page": 12},
+    {"text": "This meant that our final, analysed sample consisted of a total of 59 clinical trials.", "pdf_page": 13},
+    {"text": "Specifically, 40 reports were based on the study registrations, and 19 reports were based on the study protocol.", "pdf_page": 13}
+   ],
+   "multi_page": true, "confidence": "high", "notes": "Abstract Setting states 62 clinical trials, whereas the final analysed sample after exclusions was 59 trials."}
+ ],
+ "caveats": [
+  {"id": "V1", "section": "Title page", "text": "The manuscript is an un-peer-reviewed working paper whose results and figures are subject to change prior to journal submission.", "applies_to": ["F1", "F2", "F3", "F4", "F5", "F6", "F7", "F8", "F9", "F10", "F11", "F12", "F13"], "span": {"text": "Note: this is a working paper. Results are subject to change.", "pdf_page": 1}},
+  {"id": "V2", "section": "Methods", "text": "Post-adjudication RQ3 accuracy was an unregistered outcome subject to upward discrepant analysis bias because only disagreeing cases (not agreeing cases) were audited; an audit of agreeing cases is ongoing.", "applies_to": ["F10", "F11"], "span": {"text": "Readers should note in any case that our registered primary outcome for RQ3 is the pre-adjudicated accuracy, and this post-adjudicated accuracy should thus be interpreted cautiously as an additional unregistered outcome in any case.", "pdf_page": 12}},
+  {"id": "V3", "section": "Methods", "text": "RQ2 was restricted to mutually extracted outcomes and RQ3 was restricted to outcomes correctly extracted and classified, excluding upstream errors from downstream accuracy denominators.", "applies_to": ["F2", "F3", "F4", "F5", "F9", "F11"], "span": {"text": "In keeping with our registration, this analysis was restricted to outcomes that had been correctly identified (i.e., RQ1) and appropriately classified (i.e., RQ2).", "pdf_page": 11}},
+  {"id": "V4", "section": "Discussion", "text": "Document ingestion and parsing failures occurred for a subset of protocols and a Letter-format paper, severely degrading RQ2 classification accuracy on three protocols and requiring future fixes or restriction to registrations.", "applies_to": ["F2", "F7", "F8", "F13"], "span": {"text": "Future work must also tackle the ingestion issues which appear to arise in the case of a small number of protocols; or alternatively, constrain the scope of RegCheck’s use to registrations only.", "pdf_page": 23}},
+  {"id": "V5", "section": "Discussion", "text": "The COMPare benchmark consists of trials from 10 years ago and may not reflect contemporary trial outcome reporting practices.", "applies_to": ["F1", "F2", "F9", "F11"], "span": {"text": "First, COMPare, although highly rigorous, was conducted on trials from 10 years ago, and may not necessarily reflect how outcomes are reported and discussed today.", "pdf_page": 21}},
+  {"id": "V6", "section": "Discussion", "text": "The evaluation assessed adherence to CONSORT 2010 rather than updated CONSORT 2025 guidance.", "applies_to": ["F1", "F2", "F9", "F11"], "span": {"text": "In addition, COMPare (and thus RegCheck) focused specifically on adherence to CONSORT 2010 guidance, which differs in some ways to current CONSORT 2025 guidance.", "pdf_page": 21}},
+  {"id": "V7", "section": "Discussion", "text": "The corpus was limited to trials from five high-impact general medical journals and may not generalise to the broader clinical trial literature.", "applies_to": ["F1", "F2", "F9", "F11", "F12"], "span": {"text": "Another limitation was that the sample was restricted to a specific corpus of trials from high impact journals and may not fully represent the broader clinical trial literature.", "pdf_page": 22}},
+  {"id": "V8", "section": "Discussion", "text": "LLM workflow performance varies across models, prompts, parsing quality, and document structures, so results apply specifically to GPT-5.1 on high reasoning effort and should not be generalised beyond it.", "applies_to": ["F1", "F2", "F9", "F11", "F12"], "span": {"text": "As such, the results reported here are specifically applicable to the use of GPT-5.1 on high reasoning effort, and should not be generalized beyond this.", "pdf_page": 22}},
+  {"id": "V9", "section": "Results", "text": "Per-paper cost breakdowns were unavailable, and protocol-based trials incurred substantially higher costs than registration-based trials due to parsing fees and higher token usage.", "applies_to": ["F12"], "span": {"text": "Although we do not have a breakdown of the specific per-paper costs, it should be noted that those papers which used protocols (rather than trial registrations) will have had a much higher average cost", "pdf_page": 17}},
+  {"id": "V10", "section": "Discussion", "text": "RegCheck should never replace human judgment in editorial or peer review workflows, and real-world risk of users outsourcing judgments requires evaluation.", "applies_to": ["F1", "F2", "F9", "F11"], "span": {"text": "We would like to caveat that the deployment of such a solution should not, under any circumstances, be used in place of human judgement.", "pdf_page": 22}},
+  {"id": "V11", "section": "Declarations", "text": "The lead author (JC), who conducted the initial manual discrepancy adjudication, is the developer of RegCheck.", "applies_to": ["F10", "F11"], "span": {"text": "JC is the developer of RegCheck. All other authors declare no conflict of interest.", "pdf_page": 24}}
+ ],
+ "claims": [
+  {"id": "C1", "section": "Discussion", "text": "Automated registration-to-publication comparison of clinical trial outcome reporting is technically feasible at a practically useful level, especially as a screening tool for reviewers, editors, or authors.", "answers_QUE": ["Q1", "Q6"], "supports": ["F1", "F2", "F9", "F11", "F12"], "span": {"text": "Taken together, these results suggest that automated registration-to-publication comparison of outcome reporting is technically feasible at a level likely to be practically useful.", "pdf_page": 19}},
+  {"id": "C2", "section": "Discussion", "text": "RegCheck's strong extraction and classification performance indicates the workflow can recover the structural information required for clinical trial auditing.", "answers_QUE": ["Q2", "Q3", "Q7", "Q8"], "supports": ["F1", "F2", "F3", "F4", "F5", "F7"], "span": {"text": "That RegCheck performed well on both tasks suggests that this workflow can recover the structural information needed for trial auditing.", "pdf_page": 20}},
+  {"id": "C3", "section": "Discussion", "text": "RegCheck may function well as an outcome reporting evaluator, at times rendering misreporting judgments more accurate than those of human evaluators.", "answers_QUE": ["Q4", "Q9"], "supports": ["F9", "F10", "F11"], "span": {"text": "This implies, overall, that RegCheck may function well in the role of an outcome reporting evaluator, at times rendering judgements which are more accurate than those rendered by human evaluators.", "pdf_page": 20}},
+  {"id": "C4", "section": "Discussion", "text": "A highly accurate automated system for detecting outcome misreporting is achievable in principle and could support pre-review editorial checks, peer review, or post-publication monitoring.", "answers_QUE": ["Q1", "Q4", "Q6", "Q9"], "supports": ["F1", "F2", "F9", "F11"], "span": {"text": "The primary practical implication of this work is that a highly-accurate system for automated examination and detection of outcome (mis)reporting is, in principle, achievable.", "pdf_page": 22}},
+  {"id": "C5", "section": "Discussion", "text": "At roughly 6 USD per paper, RegCheck offers a scalable and practical tool to support transparent and reliable clinical trial reporting.", "answers_QUE": ["Q1", "Q5", "Q10"], "supports": ["F1", "F2", "F9", "F11", "F12"], "span": {"text": "At an average cost of about 6 USD per paper, RegCheck may offer a scalable and practical tool to support more transparent and reliable clinical trial reporting.", "pdf_page": 23}}
+ ],
+ "not_reported": [
+  "Exact dates when the RegCheck workflow, API calls, and manual adjudication were executed.",
+  "Processing time or runtime duration per paper or across the full corpus.",
+  "Outcome extraction precision, F1 score, or count of false-positive (extra) outcomes extracted by RegCheck for RQ1.",
+  "Inter-rater reliability between human adjudicators (JC vs HD/NJD) during discrepancy adjudication or manual outcome harmonisation.",
+  "Explanation for the 10 discrepancies between the 144 total misreporting discrepancies reported in prose (p. 16) and the 134 manually adjudicated discrepancies in Table 4 (p. 18).",
+  "Audit results of agreeing cases between RegCheck and COMPare (reported as work in progress in footnote 1).",
+  "Per-paper cost breakdown, cost variance/confidence interval, separate costs for registration-based vs protocol-based trials, and token counts.",
+  "RQ1 and RQ3 performance stratified by prespecification document type (registrations vs protocols), and explicit outcome counts for the registration subgroup in RQ2.",
+  "Exact publication dates of the underlying COMPare trials, LLM decoding parameters beyond high reasoning effort, and software version numbers for DPT-2 and GROBID."
+ ]
+}

@@ -1,0 +1,168 @@
+```json
+{
+  "ratings": [
+    {
+      "signal": "construct-validity",
+      "rating": "some-concerns",
+      "page": 12,
+      "quote_start": "The dataset inherits the subjectivity of peer review",
+      "quote_end": "ECNA labels encode reviewer opinion, not ground-truth novelty.",
+      "locator": "Section 6, Limitations",
+      "confidence": "medium"
+    },
+    {
+      "signal": "internal-validity",
+      "rating": "some-concerns",
+      "page": 9,
+      "quote_start": "an LLM-as-a-Judge score using Llama-3.1-8B-Instruct as the evaluator,",
+      "quote_end": "the reference and gives a score from 1 to 10.",
+      "locator": "Section 5.1, Experimental Setup",
+      "confidence": "medium"
+    },
+    {
+      "signal": "external-validity",
+      "rating": "some-concerns",
+      "page": 12,
+      "quote_start": "Additionally, our data comes from NeurIPS and ICLR.",
+      "quote_end": "suitable for AI and ML research themes.",
+      "locator": "Section 6, Limitations",
+      "confidence": "high"
+    },
+    {
+      "signal": "statistical-rigor",
+      "rating": "high-risk",
+      "page": 9,
+      "quote_start": "For discrete novelty score prediction, we report Accuracy,",
+      "quote_end": "and F1 score across the four novelty categories.",
+      "locator": "Section 5.1, Experimental Setup",
+      "confidence": "medium"
+    },
+    {
+      "signal": "reproducibility",
+      "rating": "some-concerns",
+      "page": 4,
+      "quote_start": "Full paper texts are excluded, since camera-ready versions list",
+      "quote_end": "list authors, affiliations, and e-mail addresses.",
+      "locator": "Section 3.1, Data Collection",
+      "confidence": "medium"
+    },
+    {
+      "signal": "baseline-adequacy",
+      "rating": "partial",
+      "page": 9,
+      "quote_start": "We compare against a diverse set of competitive baselines.",
+      "quote_end": "fine-tuned for review generation; and OpenReviewer [7].",
+      "locator": "Section 5.1, Experimental Setup",
+      "confidence": "high"
+    },
+    {
+      "signal": "human-baseline",
+      "rating": "not-addressed",
+      "page": 9,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Section 5.1, Experimental Setup",
+      "confidence": "high"
+    },
+    {
+      "signal": "train-dev-test",
+      "rating": "partial",
+      "page": 9,
+      "quote_start": "We train on the training split (25,951 papers) and",
+      "quote_end": "500-paper evaluation set, which covers all novelty categories.",
+      "locator": "Section 5.1, Experimental Setup",
+      "confidence": "high"
+    },
+    {
+      "signal": "ablation-experiments",
+      "rating": "addressed",
+      "page": 9,
+      "quote_start": "We test Novelty Reviewer in two configurations: w/o retrieval,",
+      "quote_end": "and full framework, which adds retrieval augmentation.",
+      "locator": "Section 5.1, Experimental Setup, Table 2",
+      "confidence": "medium"
+    },
+    {
+      "signal": "confidence-intervals",
+      "rating": "not-addressed",
+      "page": 11,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Section 5.2, Table 2",
+      "confidence": "high"
+    },
+    {
+      "signal": "chance-corrected-metrics",
+      "rating": "not-addressed",
+      "page": 9,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Section 5.1, Experimental Setup, Table 2",
+      "confidence": "high"
+    },
+    {
+      "signal": "multiple-comparisons",
+      "rating": "not-addressed",
+      "page": 11,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Section 5.2, Table 2",
+      "confidence": "high"
+    },
+    {
+      "signal": "data-leakage",
+      "rating": "partial",
+      "page": 10,
+      "quote_start": "Across all evaluation dimensions, the Novelty Reviewer consistently outperforms",
+      "quote_end": "never having been trained on this venue’s data.",
+      "locator": "Section 5.2, Results",
+      "confidence": "medium"
+    },
+    {
+      "signal": "statistical-power",
+      "rating": "not-justified",
+      "page": 9,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Section 5.1, Experimental Setup",
+      "confidence": "low"
+    },
+    {
+      "signal": "effect-size",
+      "rating": "not-addressed",
+      "page": 11,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Section 5.2, Table 2",
+      "confidence": "high"
+    },
+    {
+      "signal": "exact-p-values",
+      "rating": "not-addressed",
+      "page": 11,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Section 5.2, Table 2",
+      "confidence": "high"
+    },
+    {
+      "signal": "spin",
+      "rating": "partial",
+      "page": 12,
+      "quote_start": "Our experiments show that the resulting model produces calibrated,",
+      "quote_end": "detects conceptual plagiarism, and generalizes to an unseen venue.",
+      "locator": "Section 8, Conclusion",
+      "confidence": "medium"
+    },
+    {
+      "signal": "study-type",
+      "rating": "exploratory",
+      "page": 2,
+      "quote_start": "This paper addresses these challenges by introducing a reviewer-oriented",
+      "quote_end": "in systematic comparisons to relevant prior work.",
+      "locator": "Section 1, Introduction",
+      "confidence": "high"
+    }
+  ]
+}
+```

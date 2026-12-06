@@ -1,0 +1,51 @@
+```json
+{"adjudications": [
+  {
+    "id": "F17",
+    "verdict": "A",
+    "fields": [
+      {
+        "field": "numbers[0].value",
+        "a": "70 (Gemini AMSTAR 2 overall accuracy; A lists all 8 overall accuracies)",
+        "b": "20 (sample size per appraisal tool; B lists no accuracy values under numbers)",
+        "correct": "70",
+        "pdf_page": 3,
+        "table_or_figure": "Table 2",
+        "row": "Gemini",
+        "column": "Overall",
+        "span": "Gemini 70 40 45 70 70 75 60 70"
+      },
+      {
+        "field": "numbers[1..7] (ROBIS overall: Gemini 58, QWEN 0, ChatGPT 38, DeepSeek 10)",
+        "a": "58 / 0 / 38 / 10",
+        "b": "not listed under numbers (present only in metrics)",
+        "correct": "58 / 0 / 38 / 10",
+        "pdf_page": 2,
+        "table_or_figure": "Table 1",
+        "row": "Gemini / QWEN / ChatGPT / DeepSeek",
+        "column": "Overall",
+        "span": "Gemini 25 55 55 55 58 ChatGPT 15 50 25 25 38 DeepSeek 25 55 10 15 10 QWEN 20 15 25 35 0"
+      }
+    ],
+    "reason": "Both readers give the same eight accuracy values in metrics, and these match Tables 1 and 2 (they also agree with the green cell counts in Figures 1 and 2). A's numbers list captures them, whereas B's numbers entry (20 SRs, page 2) is a valid sample size but not part of this finding. B's statement is also consistent with the PDF."
+  },
+  {
+    "id": "F19",
+    "verdict": "A",
+    "fields": [
+      {
+        "field": "spans[0].text / statement",
+        "a": "Pattern paragraph: some chatbots overestimated overall confidence or gave almost fixed answers (AMSTAR 2, Figure 2)",
+        "b": "Exploration of the chatbots' explanatory text (Tables S2/S3) giving insight into under- or overestimation",
+        "correct": "A's passage on overestimated confidence and almost fixed answers, with the caveat that the QWEN '90% moderate' example refers to ROBIS (Figure 1)",
+        "pdf_page": 2,
+        "table_or_figure": "Results text; Figure 2 (page 4 of the PDF)",
+        "row": "",
+        "column": "",
+        "span": "showed that, in multiple cases, some LLM chatbots overestimate the overall confidence of the results or exhibit an almost fixed answer, such as those for QWEN (moderate, in 90% of the answers for ROBIS)."
+      }
+    ],
+    "reason": "A quotes the PDF verbatim, and the Discussion supports the overestimation claim. B quotes a different, real sentence about the Table S2/S3 text analysis, which has no results in this PDF. The QWEN 90% example is labelled ROBIS in the text and matches Figure 1 (18 of 20 moderate), not Figure 2, so the 'almost fixed answer' wording for AMSTAR 2 is the authors' statement but is not clearly shown in Figure 2."
+  }
+]}
+```

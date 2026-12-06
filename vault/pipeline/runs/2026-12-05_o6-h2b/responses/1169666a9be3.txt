@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "signal": "statistical-power",
+      "rating": "justified",
+      "page": 2,
+      "quote_start": "Twenty-one peer-reviewed qualitative studies were identified through a",
+      "quote_end": "participants, data collection methods, and analytical approaches used.",
+      "locator": "Methods",
+      "reason": "The sample of 21 came from a prior review selected for the diversity of its included studies, which provides a practical justification for the sample size."
+    },
+    {
+      "signal": "tripod-3b",
+      "rating": "fully",
+      "page": 7,
+      "quote_start": "At this stage, the greatest utility of genAI",
+      "quote_end": "timelines might normally allow only 1 human reviewer.",
+      "locator": "Discussion, Recommendation 1",
+      "reason": "The paper identifies rapid qualitative evidence reviews with only one available human reviewer as a setting where AI-assisted appraisal could be useful."
+    },
+    {
+      "signal": "tripod-5e",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "Crude percent agreement, although a less rigorous",
+      "quote_end": "for some checklist items due to homogeneous responses.",
+      "locator": "Methods, interrater reliability analysis",
+      "reason": "The paper identifies homogeneous ratings as a limitation for Cohen’s kappa and explains that it reports crude agreement to retain those items in the analysis."
+    },
+    {
+      "signal": "tripod-6b",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "For the CASP checklist, the following prompt and",
+      "quote_end": "in a new ‘chat’ for each study:",
+      "locator": "Methods, GPT-5 appraisal procedure",
+      "reason": "The paper describes using GPT-5 through the ChatGPT interface with an article and a checklist-specific prompt in a fresh chat, documenting adaptation through prompting rather than fine-tuning."
+    },
+    {
+      "signal": "tripod-7d",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "Next, 2 independent reviewers (HS, MM, and AT)",
+      "quote_end": "a consensus across the 21 studies (Supplemental Files 2 and 3).",
+      "locator": "Methods, human appraisal and consensus",
+      "reason": "The paper explains that two reviewers independently applied the checklists and resolved differences through discussion to produce consensus ratings for comparison with GPT-5."
+    },
+    {
+      "signal": "tripod-18",
+      "rating": "partial",
+      "page": 3,
+      "quote_start": "This pretesting guided the iterative development of prompts",
+      "quote_end": "ChatGPT 4o in June 2025 (Supplemental File 1).",
+      "locator": "Methods, prompt pretesting and final appraisal",
+      "reason": "The paper distinguishes GPT-4o prompt pretesting from GPT-5 final appraisal but does not report whether updates or drift occurred during final appraisal or how they would have been handled."
+    }
+  ]
+}

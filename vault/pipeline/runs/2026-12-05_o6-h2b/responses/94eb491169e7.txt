@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F7",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The full LLM F1 range (0.23–0.37) and accuracy range (0.74–0.93), and the best human reviewer's F1 (0.89) and accuracy (0.99), are figure-based values not shown in this crop.",
+      "reason": "All three quoted spans are visible and match, and the crop confirms the LLM precision range (0.15–0.37), the higher human precision (0.89), and the low PR-AUC range (0.06–0.29)."
+    }
+  ]
+}

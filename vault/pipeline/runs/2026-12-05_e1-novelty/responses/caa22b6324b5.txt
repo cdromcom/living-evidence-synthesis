@@ -1,0 +1,35 @@
+```json
+{
+  "id": "E-F14",
+  "numbers": [
+    {
+      "number": "255",
+      "found_in": "numbers_list",
+      "where": "MIDL 2026 evaluation set size in text on printed page 10"
+    },
+    {
+      "number": "0.0621",
+      "found_in": "span",
+      "where": "Table 2 F1 Score on printed page 11; also in numbers_list and screenshot"
+    },
+    {
+      "number": "0.11",
+      "found_in": "span",
+      "where": "Table 2 Accuracy on printed page 11; also in numbers_list and screenshot"
+    }
+  ],
+  "fidelity_problems": [
+    "unsupported comparison to Novelty Reviewer"
+  ],
+  "verdict": "corrected",
+  "corrected_statement": "Mistral-7B-Instruct-v0.1 rated novelty in 255 MIDL 2026 medical imaging research reports, evaluated against reviewer consensus (F1 score = 0.0621; accuracy = 0.11).",
+  "changes": [
+    {
+      "old": "matching reviewer consensus less closely than Novelty Reviewer",
+      "new": "evaluated against reviewer consensus",
+      "reason": "Novelty Reviewer and the comparison are not in the provided material"
+    }
+  ],
+  "note": "Removed the unsupported comparison to Novelty Reviewer while keeping the verified numbers and reviewer-consensus evaluation."
+}
+```

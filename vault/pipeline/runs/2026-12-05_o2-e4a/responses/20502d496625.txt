@@ -1,0 +1,366 @@
+```json
+{
+  "ratings": [
+    {
+      "signal": "tripod-1",
+      "rating": "partial",
+      "page": 1,
+      "quote_start": "MUSCICLAIMS: Multimodal Scientific Claim Verification",
+      "quote_end": "MUSCICLAIMS: Multimodal Scientific Claim Verification",
+      "locator": "Title",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-3a",
+      "rating": "fully",
+      "page": 1,
+      "quote_start": "While there is a large number of benchmarks on scientific",
+      "quote_end": "usable multimodal benchmarks for scientific claim verification.",
+      "locator": "Section 1 Introduction",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-3b",
+      "rating": "partial",
+      "page": 2,
+      "quote_start": "We present MUSCICLAIMS, an evaluation benchmark for multimodal",
+      "quote_end": "scientific claim verification over information-rich figures.",
+      "locator": "Section 1 Introduction",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-4",
+      "rating": "fully",
+      "page": 1,
+      "quote_start": "We set two desiderata for our benchmark: the dataset needs",
+      "quote_end": "diagnostic in nature to identify specific model weaknesses.",
+      "locator": "Section 1 Introduction",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5a",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "We use open-access, peer-reviewed articles published in Nature Physics,",
+      "quote_end": "claims in physics, chemistry and biology respectively.",
+      "locator": "Section 3 Creating MUSCICLAIMS",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5b",
+      "rating": "fully",
+      "page": 5,
+      "quote_start": "Therefore, MUSCICLAIMS contains 1515 data points balanced equally",
+      "quote_end": "309 from chemistry and 288 from physics.",
+      "locator": "Section 3.4 Dataset Statistics",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5c",
+      "rating": "not-reported",
+      "page": 1,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5d",
+      "rating": "fully",
+      "page": 13,
+      "quote_start": "Candidate sentences are filtered using a series of quality criteria",
+      "quote_end": "with citations, table fragments, or supplementary material.",
+      "locator": "Appendix C.2 Automatic Claim Extraction",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5e",
+      "rating": "partial",
+      "page": 13,
+      "quote_start": "Only high-resolution main-text figures are retained, while supplementary",
+      "quote_end": "supplementary or non-standard assets are excluded.",
+      "locator": "Appendix C.1 Automatic Figure Extraction",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-6a",
+      "rating": "fully",
+      "page": 5,
+      "quote_start": "We conduct the aforementioned evaluation on a set of 12",
+      "quote_end": "Qwen2.5-VL-32B (Qwen2.5) and deepseek-VL2-small (DeepSeek).",
+      "locator": "Section 4.2 Models",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6b",
+      "rating": "fully",
+      "page": 5,
+      "quote_start": "We evaluate models primarily in two zero-shot settings: (i) generating",
+      "quote_end": "reasoning about the claim before judging it (R→D).",
+      "locator": "Section 4.2 Models",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6c",
+      "rating": "partial",
+      "page": 5,
+      "quote_start": "We evaluate models primarily in two zero-shot settings: (i) generating",
+      "quote_end": "reasoning about the claim before judging it (R→D).",
+      "locator": "Section 4.2 Models",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6d",
+      "rating": "partial",
+      "page": 21,
+      "quote_start": "After completing your analysis, output exactly one JSON object with",
+      "quote_end": "object with exactly one key: “decision”.",
+      "locator": "Appendix G, Figure 8",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-6e",
+      "rating": "not-applicable",
+      "page": 5,
+      "quote_start": "Given the figure (and caption) and a claim, models must",
+      "quote_end": "prediction about whether the claim is supported.",
+      "locator": "Section 4.1 Evaluation Tasks",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7a",
+      "rating": "fully",
+      "page": 5,
+      "quote_start": "We evaluate models on this task using standard metrics of",
+      "quote_end": "standard metrics of precision, recall and F1 score.",
+      "locator": "Section 4.1 Evaluation Tasks",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7b",
+      "rating": "partial",
+      "page": 5,
+      "quote_start": "MUSCICLAIMS also supports four diagnostic tasks designed to",
+      "quote_end": "capabilities required to effectively verify claims.",
+      "locator": "Section 4.1 Evaluation Tasks",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-7c",
+      "rating": "fully",
+      "page": 5,
+      "quote_start": "Through the process described above, we obtain 505 claims that",
+      "quote_end": "where there is no connection between them (NEUTRAL).",
+      "locator": "Section 3.4 Dataset Statistics",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7d",
+      "rating": "partial",
+      "page": 17,
+      "quote_start": "In addition to the diagnostics, we perform qualitative error analysis",
+      "quote_end": "categorize the errors into the following categories:",
+      "locator": "Appendix F Qualitative Error Analysis",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-7e",
+      "rating": "fully",
+      "page": 5,
+      "quote_start": "This set represents both open and closed-sourced models of differing",
+      "quote_end": "for a comprehensive evaluation of MUSCICLAIMS.",
+      "locator": "Section 4.2 Models",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-8a",
+      "rating": "fully",
+      "page": 13,
+      "quote_start": "The design and instructions for the different applications through which",
+      "quote_end": "can be found in Figure 4, 5 and 6.",
+      "locator": "Appendix B Human Annotation Details",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-8b",
+      "rating": "partial",
+      "page": 4,
+      "quote_start": "For a subset of data, three annotators were provided a",
+      "quote_end": "of the corresponding supported claims (100% agreement).",
+      "locator": "Section 3.2 Systematic Claim Perturbation",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-8c",
+      "rating": "fully",
+      "page": 13,
+      "quote_start": "Our annotators are graduate students who are experts at reading",
+      "quote_end": "reading figures but have limited domain knowledge.",
+      "locator": "Appendix B Human Annotation Details",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-9a",
+      "rating": "partial",
+      "page": 17,
+      "quote_start": "We present the exact prompts used for different experiments with",
+      "quote_end": "in Figure 11, Figure 12 and Figure 13.",
+      "locator": "Appendix G Prompts Used",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-9b",
+      "rating": "partial",
+      "page": 14,
+      "quote_start": "These papers are not part of the MUSCICLAIMS",
+      "quote_end": "not part of the MUSCICLAIMS evaluation set.",
+      "locator": "Appendix E.2 Few-Shot Experiments, Footnote 7",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-10",
+      "rating": "not-applicable",
+      "page": 5,
+      "quote_start": "MUSCICLAIMS is designed as a CLAIMVERIFICATION task.",
+      "quote_end": "MUSCICLAIMS is designed as a CLAIMVERIFICATION task.",
+      "locator": "Section 4.1 Evaluation Tasks",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-11",
+      "rating": "not-applicable",
+      "page": 9,
+      "quote_start": "Due to the difficulty of creating data that VLMs have",
+      "quote_end": "are unable to train models for this task.",
+      "locator": "Limitations",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-12",
+      "rating": "fully",
+      "page": 14,
+      "quote_start": "The total cost for OpenAI was ∼ 400 USD and",
+      "quote_end": "hours for all the experiments was ∼40.",
+      "locator": "Appendix D Model Setup",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-13",
+      "rating": "not-reported",
+      "page": 1,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14a",
+      "rating": "fully",
+      "page": 9,
+      "quote_start": "This material is based on research that is in part",
+      "quote_end": "SciFy program under agreement number HR00112520301.",
+      "locator": "Acknowledgments",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14b",
+      "rating": "not-reported",
+      "page": 1,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14c",
+      "rating": "not-reported",
+      "page": 1,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14d",
+      "rating": "not-reported",
+      "page": 1,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14e",
+      "rating": "fully",
+      "page": 1,
+      "quote_start": "Data is available at https://huggingface.co/datasets/StonyBrookNLP/MuSciClaims/",
+      "quote_end": "Data is available at https://huggingface.co/datasets/StonyBrookNLP/MuSciClaims/",
+      "locator": "Section 1 Introduction, Footnote 1",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14f",
+      "rating": "partial",
+      "page": 17,
+      "quote_start": "We present the exact prompts used for different experiments with",
+      "quote_end": "in Figure 11, Figure 12 and Figure 13.",
+      "locator": "Appendix G Prompts Used",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-15",
+      "rating": "not-applicable",
+      "page": 1,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-16a",
+      "rating": "partial",
+      "page": 5,
+      "quote_start": "Through the process described above, we obtain 505 claims that",
+      "quote_end": "in contradiction to a given figure (CONTRADICT).",
+      "locator": "Section 3.4 Dataset Statistics",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-16b",
+      "rating": "partial",
+      "page": 5,
+      "quote_start": "Therefore, MUSCICLAIMS contains 1515 data points balanced equally",
+      "quote_end": "309 from chemistry and 288 from physics.",
+      "locator": "Section 3.4 Dataset Statistics",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-16c",
+      "rating": "not-applicable",
+      "page": 9,
+      "quote_start": "Due to the difficulty of creating data that VLMs have",
+      "quote_end": "are unable to train models for this task.",
+      "locator": "Limitations",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-16d",
+      "rating": "partial",
+      "page": 7,
+      "quote_start": "These experiments are performed over a randomly sampled subset (n=101)",
+      "quote_end": "subset (n=101) of class-balanced data points.",
+      "locator": "Section 6 Diagnostics Results",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-18",
+      "rating": "not-reported",
+      "page": 1,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    }
+  ]
+}
+```

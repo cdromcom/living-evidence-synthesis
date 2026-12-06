@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F14",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The initial 623 papers, the generated-error totals (4,025 and 9,154), GPT 5's 19% retention after the easy-error prompt, and which stage removed the most errors for each model.",
+      "reason": "Both quoted spans are fully visible and match, and the visible figures show lower retention for GPT 5 than for Gemini 2.5 Pro after both internal identification and PDF compilation."
+    }
+  ]
+}

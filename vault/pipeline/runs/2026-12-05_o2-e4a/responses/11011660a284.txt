@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F8",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": false,
+      "direction_right": false,
+      "overall": "cannot_verify",
+      "unseen": "The InternVL3 row in Table 3, including precision 0.46, recall 0.68, and F1 0.55.",
+      "reason": "The quoted spans and all three visible rows match, but Table 3 is cut off before the InternVL3 row, so its scores and the full four-model ranking cannot be verified."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F16",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": false,
+      "overall": "cannot_verify",
+      "unseen": "The other model and setting rows, the table headers, the full NONSUPPORT precision and recall ranges, and the three-class macro F1 scores.",
+      "reason": "The highlighted quote and Sonnet R→D row match, including the visible 0.71, but the quote compares class-level precision and recall and does not establish that two-class macro F1 remains close to three-class macro F1."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F4",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": false,
+      "direction_right": false,
+      "overall": "cannot_verify",
+      "unseen": "Test-set size (20 articles), zero-shot/no-retrieval settings, model column headers, and the Micro F1 row.",
+      "reason": "The full quote is visible and matches, and the visible accuracy and macro metrics support the stated comparisons, but the crop ends before the Micro F1 row, so the 90.090% versus 92.1% comparison cannot be verified."
+    }
+  ]
+}

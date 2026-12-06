@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F9",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The model names and the use of chain-of-thought optimization are not shown.",
+      "reason": "The highlighted sentence and both Overall rows match the quoted spans and reported values, showing pooled kappa rising from 0.547 (moderate) to 0.601 (substantial)."
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+ "items": [
+  {
+   "label": "Table 1",
+   "kind": "table",
+   "num": "1",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 2",
+   "kind": "table",
+   "num": "2",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 3",
+   "kind": "table",
+   "num": "3",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Figure 1",
+   "kind": "figure",
+   "num": "1",
+   "caption": "Distribution of GPT-2 perplexity scores asso- ciated with citances and automatically generated nega- tions. The distributions overlap.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Alvarez-et-al-2024-Zero-shot-Scientific-Claim-Ve/caption_crops/figure1.png",
+   "page": 6,
+   "body": "Figure 1: Distribution of GPT-2 perplexity scores asso- ciated with citances and automatically generated nega- tions. The distributions overlap.",
+   "method": "images and drawings next to the caption",
+   "decision": "not tested (only one figure)"
+  },
+  {
+   "label": "Table 4",
+   "kind": "table",
+   "num": "4",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 5",
+   "kind": "table",
+   "num": "5",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  }
+ ],
+ "untestable": [
+  "figure"
+ ],
+ "summary": {
+  "items": 6,
+  "tested": 0,
+  "matches": 0,
+  "flagged": [],
+  "no_crop": [
+   "Table 1",
+   "Table 2",
+   "Table 3",
+   "Table 4",
+   "Table 5"
+  ]
+ }
+}

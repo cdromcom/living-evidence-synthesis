@@ -1,0 +1,1118 @@
+[
+ {
+  "ck": "Wadden-et-al-2020-Fact-or-Fiction-Verifying-Scie",
+  "id": "F1",
+  "tier": "primary",
+  "statement": "On the SCIFACT dev set (300 claims) given gold abstracts, RoBERTa-large RATIONALESELECTION trained on SCIFACT alone achieved the highest F1 of 72.1 (P=73.7, R=70.5), outperforming FEVER + SCIFACT (F1=69.7, P=72.4, R=67.2), UKP Snopes (F1=50.5, P=42.5, R=62.3), and FEVER alone (F1=48.4, P=41.5, R=57.9).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9814478015420053,
+    "fidelity": 0.9146094415697894,
+    "numbers_in_source": 0.9873495372496669,
+    "table_cell_matches": 0.9709291690040651,
+    "_tokens": 1422
+   },
+   "liquid": {
+    "relevancy": 0.8956789152485337,
+    "fidelity": 0.9479200511294898,
+    "numbers_in_source": 0.9791511543168845,
+    "table_cell_matches": 0.9278885276010448,
+    "_tokens": 1328
+   },
+   "baseten": {
+    "relevancy": 0.9770226300899744,
+    "fidelity": 0.9465966702001757,
+    "numbers_in_source": 0.9465966702001757,
+    "table_cell_matches": 0.9046505351008906,
+    "_tokens": 1589
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.951,
+    "fidelity": 0.936,
+    "numbers_in_source": 0.971,
+    "table_cell_matches": 0.934
+   },
+   "score": 0.934,
+   "spread": 0.086
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Wadden-et-al-2020-Fact-or-Fiction-Verifying-Scie/crops/F1.png",
+  "sol": {
+   "id": "F1",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The SCIFACT dev-set designation and size (300 claims), the use of gold abstracts, and the RoBERTa-large model configuration.",
+   "reason": "All four quoted rows are visible and match, and SCIFACT alone has the highest F1 in the reported F1 column (72.1)."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Wadden-et-al-2020-Fact-or-Fiction-Verifying-Scie",
+  "id": "F2",
+  "tier": "primary",
+  "statement": "On the SCIFACT dev set (300 claims) given gold rationales from cited abstracts, RoBERTa-large LABELPREDICTION pretrained on FEVER and fine-tuned on SCIFACT achieved the highest three-way label accuracy of 81.9, compared with 75.7 for SCIFACT alone, 71.3 for UKP Snopes, and 67.6 for FEVER alone.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9856342625986516,
+    "fidelity": 0.9556090812607484,
+    "numbers_in_source": 0.9936355126698866,
+    "table_cell_matches": 0.9835510447606032,
+    "_tokens": 955
+   },
+   "liquid": {
+    "relevancy": 0.8640748869618362,
+    "fidelity": 0.861336635412339,
+    "numbers_in_source": 0.9665564068411081,
+    "table_cell_matches": 0.9089089111584988,
+    "_tokens": 876
+   },
+   "baseten": {
+    "relevancy": 0.9875683491468141,
+    "fidelity": 0.8670357598021706,
+    "numbers_in_source": 0.9579122720843811,
+    "table_cell_matches": 0.9149009549929797,
+    "_tokens": 1142
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.946,
+    "fidelity": 0.895,
+    "numbers_in_source": 0.973,
+    "table_cell_matches": 0.936
+   },
+   "score": 0.895,
+   "spread": 0.123
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Wadden-et-al-2020-Fact-or-Fiction-Verifying-Scie/crops/F2.png",
+  "sol": {
+   "id": "F2",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The column header, the SCIFACT dev-set context and its 300 claims, the use of gold rationales from cited abstracts, the RoBERTa-large model, the three-way label setup, and the pretraining and fine-tuning order.",
+   "reason": "All four quoted rows are visible and match, and the FEVER + SCIFACT value of 81.9 is higher than the other three values in the rightmost column."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Wadden-et-al-2020-Fact-or-Fiction-Verifying-Scie",
+  "id": "F3",
+  "tier": "primary",
+  "statement": "Trained on SCIFACT and evaluated on the dev set (300 claims), SCIBERT achieved the highest RATIONALESELECTION F1 of 74.4 (P=74.5, R=74.3), followed by BioMedRoBERTa (F1=72.5, P=75.3, R=69.9), RoBERTa-large (F1=72.1, P=73.7, R=70.5), and RoBERTa-base (F1=70.8, P=76.1, R=66.1).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9806764680808265,
+    "fidelity": 0.973029568441454,
+    "numbers_in_source": 0.9956133171239581,
+    "table_cell_matches": 0.9747176999539462,
+    "_tokens": 1389
+   },
+   "liquid": {
+    "relevancy": 0.8162589598300347,
+    "fidelity": 0.9393264018497585,
+    "numbers_in_source": 0.978186022048692,
+    "table_cell_matches": 0.8945938113455386,
+    "_tokens": 1302
+   },
+   "baseten": {
+    "relevancy": 0.9465966702001757,
+    "fidelity": 0.9579122720843811,
+    "numbers_in_source": 0.9465966702001757,
+    "table_cell_matches": 0.9046505351008906,
+    "_tokens": 1587
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.915,
+    "fidelity": 0.957,
+    "numbers_in_source": 0.973,
+    "table_cell_matches": 0.925
+   },
+   "score": 0.915,
+   "spread": 0.164
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Wadden-et-al-2020-Fact-or-Fiction-Verifying-Scie/crops/F3.png",
+  "sol": {
+   "id": "F3",
+   "whole_quote": false,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "cannot_verify",
+   "unseen": "SCIFACT training, evaluation on the development set, and the development set size of 300 claims.",
+   "reason": "The crop clips the top of the SciBERT row, so the full quote is not visible, although the readable text and scores match and support the reported F1 ranking."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Wadden-et-al-2020-Fact-or-Fiction-Verifying-Scie",
+  "id": "F4",
+  "tier": "primary",
+  "statement": "Trained on SCIFACT and evaluated on the dev set (300 claims) given gold rationales, RoBERTa-large achieved the highest LABELPREDICTION accuracy of 75.7, outperforming BioMedRoBERTa (71.7), SCIBERT (69.2), and RoBERTa-base (62.9).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9851198569350322,
+    "fidelity": 0.970944669843632,
+    "numbers_in_source": 0.997073405896866,
+    "table_cell_matches": 0.9780128463896157,
+    "_tokens": 912
+   },
+   "liquid": {
+    "relevancy": 0.7888169148605259,
+    "fidelity": 0.9621930613958001,
+    "numbers_in_source": 0.9880595860449021,
+    "table_cell_matches": 0.9278885276010448,
+    "_tokens": 831
+   },
+   "baseten": {
+    "relevancy": 0.9770226300899744,
+    "fidelity": 0.9740426428022031,
+    "numbers_in_source": 0.9706877692486436,
+    "table_cell_matches": 0.9046505351008906,
+    "_tokens": 1111
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.917,
+    "fidelity": 0.969,
+    "numbers_in_source": 0.985,
+    "table_cell_matches": 0.937
+   },
+   "score": 0.917,
+   "spread": 0.196
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Wadden-et-al-2020-Fact-or-Fiction-Verifying-Scie/crops/F4.png",
+  "sol": {
+   "id": "F4",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The column header, SciFact training and dev-set evaluation setup, dev-set size of 300 claims, and use of gold rationales.",
+   "reason": "All four quoted rows and their values are visible, and RoBERTa-large's final-column score of 75.7 exceeds 71.7, 69.2, and 62.9."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Wadden-et-al-2020-Fact-or-Fiction-Verifying-Scie",
+  "id": "F5",
+  "tier": "primary",
+  "statement": "On the SCIFACT test set (300 claims) with gold evidence abstracts provided, VERISCI achieved Abstract Label-Only F1 of 74.7 (SD 2.8; P=87.3, R=65.3) and Abstract Label+Rationale F1 of 72.7 (SD 2.9; P=84.9, R=63.5), outperforming Zero-shot FEVER (Label-Only F1=66.3, SD 3.1, P=86.9, R=53.6; Label+Rationale F1=51.8, SD 3.4, P=67.9, R=41.9) while trailing Oracle rationale (Label-Only and Label+Rationale F1=83.3, SD 2.4, P=90.1, R=77.5).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9714038648271853,
+    "fidelity": 0.8297607882751759,
+    "numbers_in_source": 0.8947097118911578,
+    "table_cell_matches": 0.9193186606651099,
+    "_tokens": 2192
+   },
+   "liquid": {
+    "relevancy": 0.8247696725245804,
+    "fidelity": 0.9278885276010448,
+    "numbers_in_source": 0.9528232399335145,
+    "table_cell_matches": 0.8890180693963124,
+    "_tokens": 2035
+   },
+   "baseten": {
+    "relevancy": 0.9940889311437562,
+    "fidelity": 0.9669140216112958,
+    "numbers_in_source": 0.9465966702001757,
+    "table_cell_matches": 0.8933094060543487,
+    "_tokens": 2389
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.93,
+    "fidelity": 0.908,
+    "numbers_in_source": 0.931,
+    "table_cell_matches": 0.901
+   },
+   "score": 0.901,
+   "spread": 0.169
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Wadden-et-al-2020-Fact-or-Fiction-Verifying-Scie/crops/F5.png",
+  "sol": {
+   "id": "F5",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The SCIFACT test-set designation, the 300-claim count, and the FEVER qualifier for the Zero-shot baseline.",
+   "reason": "All three quoted rows are visible, the reported precision, recall, F1, and SD values match, and VERISCI ranks above Zero-shot and below Oracle rationale on both abstract-level F1 measures."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Wadden-et-al-2020-Fact-or-Fiction-Verifying-Scie",
+  "id": "F6",
+  "tier": "primary",
+  "statement": "On the SCIFACT test set (300 claims) with gold evidence abstracts provided, VERISCI achieved Sentence Selection-Only F1 of 69.4 (SD 2.6; P=76.1, R=63.8) and Sentence Selection+Label F1 of 60.6 (SD 3.1; P=66.5, R=55.7), outperforming Zero-shot FEVER (Selection-Only F1=43.8, SD 2.0, P=42.5, R=45.1; Selection+Label F1=37.2, SD 2.3, P=36.1, R=38.4) while trailing Oracle rationale (Selection-Only F1=89.2, SD 2.1, P=100.0, R=80.5; Selection+Label F1=79.9, SD 3.0, P=89.6, R=72.2).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9718114519939506,
+    "fidelity": 0.9588982589699182,
+    "numbers_in_source": 0.9805146937750969,
+    "table_cell_matches": 0.9531245656607072,
+    "_tokens": 2336
+   },
+   "liquid": {
+    "relevancy": 0.7945360234631077,
+    "fidelity": 0.9239242508150916,
+    "numbers_in_source": 0.8956789152485339,
+    "table_cell_matches": 0.7089105361540773,
+    "_tokens": 2204
+   },
+   "baseten": {
+    "relevancy": 0.9859363729567544,
+    "fidelity": 0.9770226300899744,
+    "numbers_in_source": 0.9465966702001757,
+    "table_cell_matches": 0.9046505351008906,
+    "_tokens": 2566
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.917,
+    "fidelity": 0.953,
+    "numbers_in_source": 0.941,
+    "table_cell_matches": 0.856
+   },
+   "score": 0.856,
+   "spread": 0.244
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Wadden-et-al-2020-Fact-or-Fiction-Verifying-Scie/crops/F6.png",
+  "sol": {
+   "id": "F6",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The SCIFACT test-set identity and size (300 claims), the FEVER designation for Zero-shot, and the metric column headers are not shown.",
+   "reason": "All three quoted rows are fully visible, the reported precision, recall, F1, and SD values match, and VERISCI ranks above Zero-shot and below Oracle rationale on both F1 measures."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Wadden-et-al-2020-Fact-or-Fiction-Verifying-Scie",
+  "id": "F7",
+  "tier": "primary",
+  "statement": "On the SCIFACT test set (300 claims) in the open retrieval setting (top k=3 abstracts from 5,183 abstracts), VERISCI achieved Abstract Label+Rationale F1 of 46.5 (SD 3.1; P=46.6, R=46.4)—a 28% relative gain over Zero-shot FEVER (F1=36.4, SD 3.3; P=42.3, R=32.0)—whereas on Abstract Label-Only F1 Zero-shot FEVER scored 48.2 (SD 3.3; P=56.0, R=42.3) versus 47.4 (SD 3.1; P=47.5, R=47.3) for VERISCI, and Oracle rationale scored 67.2 (SD 3.2; P=88.9, R=54.1) on both metrics.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9746897298642939,
+    "fidelity": 0.8115427448921024,
+    "numbers_in_source": 0.8922687002647998,
+    "table_cell_matches": 0.9214944681665159,
+    "_tokens": 2336
+   },
+   "liquid": {
+    "relevancy": 0.8945938446106848,
+    "fidelity": 0.9626113493465944,
+    "numbers_in_source": 0.971087872743281,
+    "table_cell_matches": 0.935947445061867,
+    "_tokens": 2178
+   },
+   "baseten": {
+    "relevancy": 0.9840936082881853,
+    "fidelity": 0.9706877692486436,
+    "numbers_in_source": 0.8519528019683106,
+    "table_cell_matches": 0.8933094060543487,
+    "_tokens": 2532
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.951,
+    "fidelity": 0.915,
+    "numbers_in_source": 0.905,
+    "table_cell_matches": 0.917
+   },
+   "score": 0.905,
+   "spread": 0.159
+  },
+  "why_vision": [
+   "flagged: multi_page,number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Wadden-et-al-2020-Fact-or-Fiction-Verifying-Scie/crops/F7.png",
+  "sol": {
+   "id": "F7",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The 300 test claims, the top-k setting of 3 abstracts, and the corpus size of 5,183 abstracts.",
+   "reason": "The highlighted rows match the reported scores, and the text confirms VERISCI’s 28% relative gain on Abstract Label+Rationale, while the Label-Only scores slightly favor Zero-shot FEVER."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Wadden-et-al-2020-Fact-or-Fiction-Verifying-Scie",
+  "id": "F8",
+  "tier": "primary",
+  "statement": "On the SCIFACT test set (300 claims) in the open retrieval setting (top k=3 abstracts), VERISCI achieved Sentence Selection-Only F1 of 46.1 (SD 3.0; P=45.0, R=47.3) and Sentence Selection+Label F1 of 39.5 (SD 3.0; P=38.6, R=40.5)—a 47% relative gain over Zero-shot FEVER (Selection-Only F1=32.5, SD 2.3, P=28.7, R=37.6; Selection+Label F1=26.9, SD 2.3, P=23.7, R=31.1)—while Oracle rationale achieved Selection-Only F1 of 72.2 (SD 3.3; P=100.0, R=56.5) and Selection+Label F1 of 63.2 (SD 3.7; P=87.6, R=49.5).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9801727759465472,
+    "fidelity": 0.9105369304440899,
+    "numbers_in_source": 0.9212754183403222,
+    "table_cell_matches": 0.9458981792534267,
+    "_tokens": 2470
+   },
+   "liquid": {
+    "relevancy": 0.7829819158596778,
+    "fidelity": 0.952823224075894,
+    "numbers_in_source": 0.9723581887958076,
+    "table_cell_matches": 0.9345473896976751,
+    "_tokens": 2333
+   },
+   "baseten": {
+    "relevancy": 0.9859363729567544,
+    "fidelity": 0.9740426428022031,
+    "numbers_in_source": 0.9046505351008906,
+    "table_cell_matches": 0.8519528019683106,
+    "_tokens": 2700
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.916,
+    "fidelity": 0.946,
+    "numbers_in_source": 0.933,
+    "table_cell_matches": 0.911
+   },
+   "score": 0.911,
+   "spread": 0.203
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Wadden-et-al-2020-Fact-or-Fiction-Verifying-Scie/crops/F8.png",
+  "sol": {
+   "id": "F8",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The test-set size (300 claims), the retrieval cutoff (top 3 abstracts), and the table column headers are not shown.",
+   "reason": "The quoted rows match the reported scores, and the highlighted prose confirms that the 47% relative gain over Zero-shot FEVER applies to Sentence Selection+Label F1."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Wadden-et-al-2020-Fact-or-Fiction-Verifying-Scie",
+  "id": "F9",
+  "tier": "primary",
+  "statement": "When applied to 36 COVID-19 claims written by a medical student against the CORD-19 corpus, VERISCI produced evidence responses judged plausible by the annotator for 23 of 36 claims.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9841666879525766,
+    "fidelity": 0.9624863792070597,
+    "numbers_in_source": 0.9951482516998449,
+    "_tokens": 630
+   },
+   "liquid": {
+    "relevancy": 0.9345474328551134,
+    "fidelity": 0.8956788822858925,
+    "numbers_in_source": 0.975852047628136,
+    "_tokens": 565
+   },
+   "baseten": {
+    "relevancy": 0.9840936082881853,
+    "fidelity": 0.7549149868676283,
+    "numbers_in_source": 0.8933094060543487,
+    "_tokens": 797
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.968,
+    "fidelity": 0.871,
+    "numbers_in_source": 0.955
+   },
+   "score": 0.871,
+   "spread": 0.208
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Wadden-et-al-2020-Fact-or-Fiction-Verifying-Scie/crops/F9.png",
+  "sol": {
+   "id": "F9",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not name the CORD-19 corpus.",
+   "reason": "Both highlighted spans are fully visible and confirm that the annotator judged VERISCI's responses plausible for 23 of the 36 COVID-19 claims written by a medical student."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Wadden-et-al-2020-Fact-or-Fiction-Verifying-Scie",
+  "id": "F10",
+  "tier": "secondary",
+  "statement": "Across 232 independently re-annotated claim-abstract pairs in SCIFACT, inter-annotator agreement was 0.75 Cohen's kappa for veracity labels and 0.71 Cohen's kappa for sentence-level rationale classification.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.7115356401880171,
+    "fidelity": 0.9648053502205454,
+    "numbers_in_source": 0.9920559241072672,
+    "_tokens": 688
+   },
+   "liquid": {
+    "relevancy": 0.5997900298386877,
+    "fidelity": 0.9586813465078765,
+    "numbers_in_source": 0.9723581982775945,
+    "_tokens": 620
+   },
+   "baseten": {
+    "relevancy": 0.32082130082460697,
+    "fidelity": 0.9740426428022031,
+    "numbers_in_source": 0.9579122720843811,
+    "_tokens": 846
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.544,
+    "fidelity": 0.966,
+    "numbers_in_source": 0.974
+   },
+   "score": 0.544,
+   "spread": 0.391
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Wadden-et-al-2020-Fact-or-Fiction-Verifying-Scie/crops/F10.png",
+  "sol": {
+   "id": "F10",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not name SCIFACT or explicitly call the labels veracity labels.",
+   "reason": "The full highlighted quote matches and reports 232 independently re-annotated pairs, Cohen’s κ of 0.75 for label agreement, and Cohen’s κ of 0.71 for sentence-level rationale agreement."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F10",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "That the dataset is SCIFACT is not visible in the crop. The crop shows 'label agreement', which the statement calls 'veracity labels'.",
+   "reason": "All three highlighted spans are fully shown and match, and 232 pairs, κ 0.75 for label agreement and κ 0.71 for sentence-level rationale agreement all appear as stated."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Wadden-et-al-2020-Fact-or-Fiction-Verifying-Scie",
+  "id": "F11",
+  "tier": "secondary",
+  "statement": "On the SCIFACT dev set (300 claims), a SCIFACT-trained RoBERTa-large claim-only model achieved 44.5 label prediction accuracy, and an abstract-only model achieved 60.5 rationale selection F1 (P=60.1, R=60.9) and 53.3 label prediction accuracy.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.5018839746961103,
+    "fidelity": 0.9698129817106101,
+    "numbers_in_source": 0.9938202901325726,
+    "table_cell_matches": 0.9668440840777388,
+    "_tokens": 871
+   },
+   "liquid": {
+    "relevancy": 0.48266736311034325,
+    "fidelity": 0.9717299575804363,
+    "numbers_in_source": 0.9919087267622975,
+    "table_cell_matches": 0.953340150825719,
+    "_tokens": 797
+   },
+   "baseten": {
+    "relevancy": 0.34864513533394575,
+    "fidelity": 0.9770226300899744,
+    "numbers_in_source": 0.9740426428022031,
+    "table_cell_matches": 0.9324533088603709,
+    "_tokens": 1078
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.444,
+    "fidelity": 0.973,
+    "numbers_in_source": 0.987,
+    "table_cell_matches": 0.951
+   },
+   "score": 0.444,
+   "spread": 0.153
+  },
+  "why_vision": [
+   "low check score",
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Wadden-et-al-2020-Fact-or-Fiction-Verifying-Scie/crops/F11.png",
+  "sol": {
+   "id": "F11",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The SCIFACT dev-set context and its size (300 claims), the SCIFACT training and RoBERTa-large architecture, and the table's metric headers.",
+   "reason": "Both highlighted rows are fully visible and match the quoted values in order, including the higher label accuracy for the abstract-only model (53.3 versus 44.5)."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F11",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Column headers (P, R, F1, label accuracy) are not in the crop. The dev set size of 300 claims, the RoBERTa-large model and the SCIFACT training are also not shown. The column mapping is consistent with the values: the claim-only row has dashes for the rationale columns, and 60.5 is the harmonic mean of 60.1 and 60.9.",
+   "reason": "Both rows are fully visible and show Claim-only - - - 44.5 and Abstract-only 60.1 60.9 60.5 53.3, matching the quote and the statement's numbers, and abstract-only is higher on label accuracy (53.3 vs 44.5)."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Wadden-et-al-2020-Fact-or-Fiction-Verifying-Scie",
+  "id": "F12",
+  "tier": "secondary",
+  "statement": "Among 44 dev set claim-evidence pairs where the FEVER + SCIFACT label predictor succeeded while the SCIFACT-only model failed, the SCIFACT-only model predicted NOINFO in 36 of 44 cases.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.4482802620709797,
+    "fidelity": 0.9217333960171441,
+    "numbers_in_source": 0.9908013965440658,
+    "_tokens": 568
+   },
+   "liquid": {
+    "relevancy": 0.5,
+    "fidelity": 0.913582502580406,
+    "numbers_in_source": 0.9720457872095132,
+    "_tokens": 508
+   },
+   "baseten": {
+    "relevancy": 0.29421497216298875,
+    "fidelity": 0.9525741268224334,
+    "numbers_in_source": 0.9465966702001757,
+    "_tokens": 712
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.414,
+    "fidelity": 0.929,
+    "numbers_in_source": 0.97
+   },
+   "score": 0.414,
+   "spread": 0.206
+  },
+  "why_vision": [
+   "low check score"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Wadden-et-al-2020-Fact-or-Fiction-Verifying-Scie/crops/F12.png",
+  "sol": {
+   "id": "F12",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not show that the 44 cases were dev-set claim-evidence pairs where the FEVER + SCIFACT predictor was correct and the SCIFACT-only predictor was wrong.",
+   "reason": "The full highlighted quote matches and states that the SCIFACT-trained model predicted NOINFO in 36 of 44 cases."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F12",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not show how the 44 cases are defined: dev set claim-evidence pairs where the FEVER + SCIFACT predictor succeeded and the SCIFACT-only model failed. It only begins with 'did not.' Also not shown is that 'SCIFACT-trained' means the SCIFACT-only model.",
+   "reason": "The highlighted sentence 'In 36 / 44 of these cases, the SCIFACT-trained model predicts NOINFO.' is fully visible and matches the quote, and 36 and 44 appear with the stated meaning."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Wadden-et-al-2020-Fact-or-Fiction-Verifying-Scie",
+  "id": "F13",
+  "tier": "secondary",
+  "statement": "The authors' FEVER-trained RATIONALESELECTION module achieved 79.9 sentence-level F1 on the FEVER test set, closely matching the 79.6 reported by DeYoung et al. (2020a).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.34370820599205637,
+    "fidelity": 0.9467529423437085,
+    "numbers_in_source": 0.994959131873434,
+    "_tokens": 621
+   },
+   "liquid": {
+    "relevancy": 0.29588324921805725,
+    "fidelity": 0.9507007028077077,
+    "numbers_in_source": 0.983571003573371,
+    "_tokens": 557
+   },
+   "baseten": {
+    "relevancy": 0.24508501313237172,
+    "fidelity": 0.9820137900379085,
+    "numbers_in_source": 0.9706877692486436,
+    "_tokens": 780
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.295,
+    "fidelity": 0.96,
+    "numbers_in_source": 0.983
+   },
+   "score": 0.295,
+   "spread": 0.099
+  },
+  "why_vision": [
+   "low check score"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Wadden-et-al-2020-Fact-or-Fiction-Verifying-Scie/crops/F13.png",
+  "sol": {
+   "id": "F13",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "",
+   "reason": "Footnote 6 shows the full quote and reports a sentence-level F1 of 79.9 on the FEVER test set, describing it as virtually identical to the 79.6 reported by DeYoung et al. (2020a)."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F13",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "",
+   "reason": "Footnote 6 is fully visible and highlighted, and it gives 79.9 sentence-level F1 on the FEVER test set, 'virtually identical' to the 79.6 reported by DeYoung et al. (2020a), which supports the statement's 'closely matching'."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Wadden-et-al-2020-Fact-or-Fiction-Verifying-Scie",
+  "id": "F14",
+  "tier": "secondary",
+  "statement": "A label prediction model encoding entire abstracts with Longformer via the document-level CLS token was not competitive with the VERISCI rationale-then-label pipeline.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.49398475105732526,
+    "fidelity": 0.9659536552850021,
+    "numbers_in_source": 0.9446094645814471,
+    "_tokens": 510
+   },
+   "liquid": {
+    "relevancy": 0.5288671696114515,
+    "fidelity": 0.9206097711538345,
+    "numbers_in_source": 0.932393922058789,
+    "_tokens": 454
+   },
+   "baseten": {
+    "relevancy": 0.4378234991142019,
+    "fidelity": 0.9525741268224334,
+    "numbers_in_source": 0.8354835371034369,
+    "_tokens": 659
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.487,
+    "fidelity": 0.946,
+    "numbers_in_source": 0.904
+   },
+   "score": 0.487,
+   "spread": 0.109
+  },
+  "why_vision": [
+   "low check score"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Wadden-et-al-2020-Fact-or-Fiction-Verifying-Scie/crops/F14.png",
+  "sol": {
+   "id": "F14",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": "not applicable",
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not identify the pipeline by name (VERISCI) or describe its rationale-then-label structure.",
+   "reason": "The full highlighted quote describes the Longformer model using the document-level CLS token and states that it was not competitive with the authors’ pipeline."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F14",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": "not applicable",
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not name the pipeline as VERISCI or describe it as rationale-then-label. It only says 'our pipeline setup'.",
+   "reason": "The highlighted text matches both quoted spans in full and says the Longformer CLS-token label predictor was not competitive with the authors' pipeline, which supports the finding."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Wadden-et-al-2020-Fact-or-Fiction-Verifying-Scie",
+  "id": "F15",
+  "tier": "secondary",
+  "statement": "Over 10,000 bootstrap resamples of the 300-claim test set, VERISCI achieved mean F1 scores of 60.6 (SD 3.1) for Oracle abstract Sentence Selection+Label, 72.6 (SD 2.9) for Oracle abstract Abstract Label+Rationale, 39.5 (SD 3.0) for Open Sentence Selection+Label, and 46.4 (SD 3.1) for Open Abstract Label+Rationale; over 10,000 bootstrap resamples of the 300-claim dev set, VERISCI achieved 60.8 (SD 3.3), 72.5 (SD 3.1), 42.6 (SD 3.2), and 48.5 (SD 3.3), respectively.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.7936162599559566,
+    "fidelity": 0.9388430054550045,
+    "numbers_in_source": 0.96393356737143,
+    "table_cell_matches": 0.8866693296638234,
+    "_tokens": 2117
+   },
+   "liquid": {
+    "relevancy": 0.5173326368896569,
+    "fidelity": 0.9543578391706785,
+    "numbers_in_source": 0.9621930613958001,
+    "table_cell_matches": 0.821403215346071,
+    "_tokens": 1898
+   },
+   "baseten": {
+    "relevancy": 0.5,
+    "fidelity": 0.9399133498259924,
+    "numbers_in_source": 0.9149009549929797,
+    "table_cell_matches": 0.8519528019683106,
+    "_tokens": 2285
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.604,
+    "fidelity": 0.944,
+    "numbers_in_source": 0.947,
+    "table_cell_matches": 0.853
+   },
+   "score": 0.604,
+   "spread": 0.294
+  },
+  "why_vision": [
+   "flagged: multi_page,number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Wadden-et-al-2020-Fact-or-Fiction-Verifying-Scie/crops/F15.png",
+  "sol": {
+   "id": "F15",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The 300-claim size of each split and the caption identifying the lower tables as dev-set results based on 10,000 bootstrap resamples.",
+   "reason": "All eight quoted VERISCI rows are readable, and the F1 means and subscript standard deviations match the stated retrieval settings and evaluation columns."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Wadden-et-al-2020-Fact-or-Fiction-Verifying-Scie",
+  "id": "F16",
+  "tier": "secondary",
+  "statement": "Manual error analysis of VERISCI test set predictions where an evidence abstract was correctly retrieved but rationale selection or labeling failed identified five missing reasoning capabilities: science background, directionality, numerical reasoning, cause and effect, and coreference.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.4591234924602683,
+    "fidelity": 0.7221098307154123,
+    "numbers_in_source": 0.5550002425189166,
+    "_tokens": 530
+   },
+   "liquid": {
+    "relevancy": 0.41416055708913213,
+    "fidelity": 0.7790277980940957,
+    "numbers_in_source": 0.5231029835728721,
+    "_tokens": 478
+   },
+   "baseten": {
+    "relevancy": 0.46879062662624377,
+    "fidelity": 0.9399133498259924,
+    "numbers_in_source": 0.6513548646660542,
+    "_tokens": 681
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.447,
+    "fidelity": 0.814,
+    "numbers_in_source": 0.576
+   },
+   "score": 0.447,
+   "spread": 0.218
+  },
+  "why_vision": [
+   "low check score"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Wadden-et-al-2020-Fact-or-Fiction-Verifying-Scie/crops/F16.png",
+  "sol": {
+   "id": "F16",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": "not applicable",
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The count and names of the five reasoning categories: science background, directionality, numerical reasoning, cause and effect, and coreference.",
+   "reason": "Both quoted spans are fully visible and confirm that the manual analysis examined test-set predictions with a correctly retrieved evidence abstract but a rationale selection or labeling error."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F16",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": "not applicable",
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The five reasoning types (science background, directionality, numerical reasoning, cause and effect, coreference) and their count are not in this crop. They would be in Table 5 or the following error-analysis text.",
+   "reason": "Both highlighted spans are complete and match the quotes, and the second one supports the described analysis of correctly retrieved abstracts with rationale or label errors."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Wadden-et-al-2020-Fact-or-Fiction-Verifying-Scie",
+  "id": "F17",
+  "tier": "secondary",
+  "statement": "For RATIONALESELECTION, the default decision threshold of 0.5 worked well for models trained on SCIFACT, whereas out-of-domain models required dev-set tuning to 0.025 for FEVER and 0.75 for UKP Snopes.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.25043055885795035,
+    "fidelity": 0.7244432744570248,
+    "numbers_in_source": 0.9555865827277611,
+    "_tokens": 598
+   },
+   "liquid": {
+    "relevancy": 0.23939997158729215,
+    "fidelity": 0.7689178480653933,
+    "numbers_in_source": 0.931661574450847,
+    "_tokens": 532
+   },
+   "baseten": {
+    "relevancy": 0.1645164628965632,
+    "fidelity": 0.8933094060543487,
+    "numbers_in_source": 0.9149009549929797,
+    "_tokens": 750
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.218,
+    "fidelity": 0.796,
+    "numbers_in_source": 0.934
+   },
+   "score": 0.218,
+   "spread": 0.169
+  },
+  "why_vision": [
+   "low check score"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Wadden-et-al-2020-Fact-or-Fiction-Verifying-Scie/crops/F17.png",
+  "sol": {
+   "id": "F17",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The RATIONALESELECTION context, how well the default 0.5 threshold worked for SCIFACT-trained models, and the use of the development set for tuning.",
+   "reason": "The full highlighted quote matches and identifies 0.025 as the best threshold for FEVER and 0.75 as the best threshold for UKP Snopes."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F17",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The claim that the default threshold of 0.5 worked well for SCIFACT models is not in the crop. Neither is the claim that out-of-domain models 'required' dev-set tuning; the crop only gives the best thresholds.",
+   "reason": "The highlighted sentence is fully visible and matches the quote, and it gives t = 0.025 for FEVER and t = 0.75 for UKP Snopes, the same values as the finding."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Wadden-et-al-2020-Fact-or-Fiction-Verifying-Scie",
+  "id": "F18",
+  "tier": "secondary",
+  "statement": "On a single Nvidia P100 GPU (Google Colaboratory Pro), training RATIONALESELECTION took about 150 minutes on SCIFACT (20 epochs), 120 minutes on UKP Snopes (5 epochs), and 700 minutes on FEVER (3 epochs), while training LABELPREDICTION took about 130 minutes on SCIFACT (20 epochs), 160 minutes on UKP Snopes (5 epochs), and 640 minutes on FEVER (3 epochs).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.4677424864428987,
+    "fidelity": 0.9844010788155934,
+    "numbers_in_source": 0.9925335988499329,
+    "_tokens": 1211
+   },
+   "liquid": {
+    "relevancy": 0.31550615796359693,
+    "fidelity": 0.9786739393515951,
+    "numbers_in_source": 0.9908216601360884,
+    "_tokens": 1149
+   },
+   "baseten": {
+    "relevancy": 0.32082130082460697,
+    "fidelity": 0.9770226300899744,
+    "numbers_in_source": 0.9669140216112958,
+    "_tokens": 1325
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.368,
+    "fidelity": 0.98,
+    "numbers_in_source": 0.983
+   },
+   "score": 0.368,
+   "spread": 0.152
+  },
+  "why_vision": [
+   "low check score"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Wadden-et-al-2020-Fact-or-Fiction-Verifying-Scie/crops/F18.png",
+  "sol": {
+   "id": "F18",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "",
+   "reason": "The complete highlighted passage confirms the single Nvidia P100 setup and all six training-time and epoch pairings for the two modules."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F18",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "",
+   "reason": "The highlighted passage runs from 'All models are trained...' to '640 minutes on FEVER for 3 epochs' with nothing cut off. It matches the quoted spans, including the paper's 'Colabortoary' typo and the footnote marker. All six time/epoch pairings match: RationaleSelection 150/20, 120/5, 700/3 and LabelPrediction 130/20, 160/5, 640/3. The finding only reports these figures and makes no comparison, so direction is not at issue."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Wadden-et-al-2020-Fact-or-Fiction-Verifying-Scie",
+  "id": "F19",
+  "tier": "tertiary",
+  "statement": "SCIFACT contains 1,409 claims (556 SUPPORTS, 516 NOINFO, 337 REFUTES; split into 809 train, 300 dev, and 300 test claims) verified against a corpus of 5,183 abstracts (741 cited abstracts—601 seed and 140 co-cited—plus 4,259 distractor abstracts), with annotators finding evidence in 63% of cited abstracts and 28 rationales containing non-contiguous sentences.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.3021800883913256,
+    "fidelity": 0.8800132472681838,
+    "numbers_in_source": 0.9694501373011885,
+    "table_cell_matches": 0.6612009462295231,
+    "_tokens": 1013
+   },
+   "liquid": {
+    "relevancy": 0.32052024404595053,
+    "fidelity": 0.9577557784368994,
+    "numbers_in_source": 0.9771772455069776,
+    "table_cell_matches": 0.8571425216729663,
+    "_tokens": 904
+   },
+   "baseten": {
+    "relevancy": 0.20181322226037882,
+    "fidelity": 0.9706877692486436,
+    "numbers_in_source": 0.9399133498259924,
+    "table_cell_matches": 0.8807970779778823,
+    "_tokens": 1185
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.275,
+    "fidelity": 0.936,
+    "numbers_in_source": 0.962,
+    "table_cell_matches": 0.8
+   },
+   "score": 0.275,
+   "spread": 0.22
+  },
+  "why_vision": [
+   "low check score",
+   "flagged: multi_page,number_not_in_numbers_list",
+   "Opus unsure"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Wadden-et-al-2020-Fact-or-Fiction-Verifying-Scie/crops/F19.png",
+  "sol": {
+   "id": "F19",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": true,
+   "overall": "cannot_verify",
+   "unseen": "The train/dev/test split, the overall corpus size, and the seed, co-cited, and distractor counts.",
+   "reason": "The highlighted quotes and numeric values match, but the crop omits the table headers needed to verify which claim label goes with each count and what the total of 741 counts."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ }
+]

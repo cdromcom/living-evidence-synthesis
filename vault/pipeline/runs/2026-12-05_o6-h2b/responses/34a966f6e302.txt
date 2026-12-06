@@ -1,0 +1,90 @@
+> [!success] **Summary**
+> The pilot asks how closely ChatGPT matches human reviewers when appraising qualitative research and which judgments show the most agreement.
+>
+> The authors gave ChatGPT the same research reports that reviewers assessed, then compared the model’s ratings with the reviewers’ consensus ratings on both checklists.
+>
+> ChatGPT often matched reviewers on clearly reported features, such as study aims and participant voices, but diverged on research design and researcher influence. The authors recommend using it only with human oversight.
+>
+> The sample came from a review of artificial intelligence in healthcare. The pilot measured agreement, not whether the ratings were correct. It did not test other models in the main evaluation or check the model’s written reasons.
+
+### ❓ Questions
+- [[Q-Q1]] How well can a large language model (LLM) judge the quality of qualitative research reports?
+- [[Q-Q2]] Which parts of qualitative research appraisal can the model handle reliably?
+- [[Q-Q4]] How closely do the model’s ratings match the human reviewers’ ratings?
+
+### 🔬 Methods
+- **Design.** The pilot compared model ratings with human consensus ratings on the same qualitative research reports.
+- **Tools.**
+  - **ChatGPT 4o.** The model used to refine the appraisal prompts (Methods, p. 3).
+  - **ChatGPT (GPT-5).** The model used for the main comparison (Methods, p. 3).
+  - **CASP.** The Critical Appraisal Skills Programme checklist covers study validity, findings and relevance.
+  - **JBI.** The Joanna Briggs Institute checklist covers how study methods fit together, researcher influence, participant voices and ethics.
+  - **`irr` in RStudio.** The statistical package and software used to assess agreement.
+- **Sample.** The source review identified 21 peer-reviewed reports on stakeholder views about artificial intelligence in healthcare, including 19 open-access and 2 restricted-access reports (Methods, p. 2). The pilot appraised all 21 (Methods, pp. 2–3).
+- **Procedure.**
+  1. Refine the prompts using a pretest in which a human reviewer and ChatGPT appraised 3 reports (Methods, p. 3).
+  2. Have 2 reviewers independently appraise each report with both checklists (Methods, p. 3).
+  3. Resolve differences through discussion to produce the human consensus ratings.
+  4. Give ChatGPT the full report and the relevant checklist prompt in a fresh chat for each appraisal.
+  5. Ask for a rating, a brief reason based on the report and the location of the evidence.
+  6. Compare model ratings with human consensus using crude agreement, the share of exact matches, and Cohen’s kappa, which adjusts for expected chance agreement.
+
+**Table 1, p. 4.** Publication years, analysis methods and data collection tools in the appraisal sample (selected rows).
+
+| Characteristic | n | % |
+| --- | --- | --- |
+| Publication year | | |
+| 2020 | 4 | 19.0 |
+| 2021 | 13 | 61.9 |
+| 2022 | 4 | 19.0 |
+| Data analysis method | | |
+| Thematic analysis | 9 | 42.9 |
+| Content analysis | 4 | 19.0 |
+| Grounded theory analysis | 3 | 14.3 |
+| Nominal group technique | 2 | 9.5 |
+| Data collection tool | | |
+| Semi-structured interviews | 11 | 52.4 |
+| Survey (open-ended questions included) | 5 | 23.8 |
+| Focus groups | 6 | 28.6 |
+
+### 📊 Findings
+- [[E-F1]] **CASP agreement varied widely across items.** Primary result. Against human consensus, ChatGPT’s CASP item kappas ranged from below 0.00 to 0.46, and crude agreement ranged from 23.8% to 100% (Table 4, p. 5).
+- [[E-F2]] **JBI agreement also varied across items.** Primary result. Against human consensus, ChatGPT’s JBI item kappas ranged from below 0.00 to 0.83, and crude agreement ranged from 4.8% to 95.2% (Table 4, p. 5).
+- [[E-F3]] **High agreement on aims reflected uniform ratings.** Primary result. On CASP study aims, ChatGPT matched human consensus on 95.2% of reports, but kappa was .00 (Table 4, p. 5). The model marked every report “Yes” (Table 2, p. 5).
+- [[E-F5]] **Research design had the lowest CASP match.** Primary result. On CASP design appropriateness, ChatGPT matched human consensus on 23.8% of reports, with kappa .03 (Table 4, p. 5). This finding is not yet confirmed by a human.
+- [[E-F8]] **Researcher and participant relationships showed low agreement.** Primary result. On the CASP researcher–participant relationship item, ChatGPT matched human consensus on 28.6% of reports, with kappa .06 (Table 4, p. 5).
+- [[E-F9]] **CASP ethics ratings showed moderate adjusted agreement.** Primary result. On CASP ethics, ChatGPT matched human consensus on 81.0% of reports, with kappa .43 (Table 4, p. 5).
+- [[E-F12]] **Both sides agreed on research value.** Primary result. On CASP research value, crude agreement with human consensus was 100%, and kappa was undefined because neither set of ratings varied (Table 4, p. 5). This finding is not yet confirmed by a human.
+- [[E-F13]] **Worldview and methodology fit rarely matched.** Primary result. On JBI worldview–methodology fit, ChatGPT matched human consensus on 4.8% of reports, the lowest crude agreement on JBI, with kappa .00 (Table 4, p. 5). This finding is not yet confirmed by a human.
+- [[E-F15]] **Design and data collection fit matched closely.** Primary result. On JBI design and data collection fit, crude agreement with human consensus was 95.2%, and kappa was .83, the highest across both checklists (Table 4, p. 5). This finding is not yet confirmed by a human.
+- [[E-F16]] **Design and analysis fit showed limited agreement.** Primary result. On JBI design and analysis fit, ChatGPT matched human consensus on 61.9% of reports, with kappa .24 (Table 4, p. 5).
+- [[E-F19]] **Judgments about researcher influence rarely matched.** Primary result. On the JBI researcher influence item, ChatGPT matched human consensus on 28.6% of reports, with kappa .10 (Table 4, p. 5).
+- [[E-F20]] **Participant voice ratings showed close agreement.** Primary result. On JBI representation of participant voices, ChatGPT matched human consensus on 95.2% of reports, with kappa .81 (Table 4, p. 5).
+- [[E-F21]] **Ethical approval matched more often than kappa suggests.** Primary result. On JBI ethical approval, ChatGPT matched human consensus on 85.7% of reports, but kappa was only .20 (Table 4, p. 5).
+- [[E-F24]] **ChatGPT marked every study aim clear.** Secondary result. On CASP study aims, the model gave 21 “Yes” ratings compared with 20 from human reviewers (Table 2, p. 5). Reviewers gave 1 “No” compared with none from ChatGPT (Table 2, p. 5).
+- [[E-F26]] **ChatGPT more often endorsed the study design.** Secondary result. On CASP design appropriateness, ChatGPT gave 17 “Yes” ratings compared with 1 from human reviewers (Table 2, p. 5). Reviewers used “Unclear” 19 times compared with 4 for ChatGPT (Table 2, p. 5).
+- [[E-F29]] **Relationship ratings differed in how they expressed doubt.** Secondary result. On CASP researcher–participant relationships, ChatGPT gave 5 “No” ratings compared with 18 from human reviewers (Table 2, p. 5). The model gave 15 “Unclear” ratings compared with 1 from reviewers (Table 2, p. 5).
+- [[E-F30]] **Equal ethics totals hid differences in ratings.** Secondary result. On CASP ethics, ChatGPT and human reviewers each gave 17 “Yes” ratings (Table 2, p. 5). Reviewers gave 3 “No” ratings while ChatGPT gave none (Table 2, p. 5).
+- [[E-F33]] **Both sides marked every report valuable.** Secondary result. On CASP research value, both ChatGPT and human reviewers gave 21 “Yes” ratings (Table 2, p. 5).
+- [[E-F34]] **Reviewers and ChatGPT used different worldview ratings.** Secondary result. On JBI worldview–methodology fit, reviewers gave 21 “No” ratings compared with 1 from ChatGPT (Table 3, p. 5). The model gave 9 “Yes” and 11 “Unclear” ratings, while reviewers used neither category (Table 3, p. 5).
+- [[E-F37]] **ChatGPT more often endorsed design and analysis fit.** Secondary result. On JBI design and analysis fit, ChatGPT gave 19 “Yes” ratings compared with 11 from human reviewers (Table 3, p. 5). Reviewers gave 5 “No” ratings, while ChatGPT gave none (Table 3, p. 5).
+- [[E-F40]] **ChatGPT more often marked researcher influence unclear.** Secondary result. On JBI researcher influence, ChatGPT gave 11 “Unclear” ratings, while reviewers gave none (Table 3, p. 5). Reviewers gave 18 “No” ratings compared with 4 from ChatGPT (Table 3, p. 5).
+- [[E-F41]] **Participant voice ratings had equal positive totals.** Secondary result. On JBI participant voices, ChatGPT and human reviewers each gave 18 “Yes” ratings (Table 3, p. 5). ChatGPT gave 2 “No” ratings compared with 3 from reviewers (Table 3, p. 5).
+- [[E-F42]] **ChatGPT more often marked ethical approval present.** Secondary result. On JBI ethical approval, ChatGPT gave 20 “Yes” ratings compared with 18 from human reviewers (Table 3, p. 5). The model gave 1 “No” compared with 2 from reviewers (Table 3, p. 5).
+- [[E-F43]] **Conclusion ratings nearly matched without adjusted agreement.** Secondary result. On JBI fit between conclusions and analysis, ChatGPT gave 20 “Yes” ratings compared with 21 from human reviewers (Table 3, p. 5). Crude agreement with human consensus was 95.2%, but kappa was 0 (Table 4, p. 5).
+- [[E-F44]] **Full checklist notes changed ratings little.** Secondary observation. The authors report that ChatGPT still disagreed with reviewers after it received the full explanatory notes. They did not quantify the change (Discussion, p. 6).
+
+### 💡 Claim supported
+- [[C-C1]] ChatGPT often matched human reviewers on clearly reported features. Participant voices showed close agreement even after chance adjustment, while study aims showed high crude agreement but no agreement beyond chance.
+- [[C-C2a]] ChatGPT diverged sharply from human reviewers on some judgments that require interpretation, especially design appropriateness, worldview–methodology fit and researcher influence.
+- [[C-C2b]] The authors observed little change after adding full checklist notes. That observation does not establish whether other prompts would improve agreement.
+- [[C-C3]] Agreement varied by checklist item. The authors suggest that what each checklist emphasizes may help explain the pattern, but the pilot did not isolate that effect.
+- [[C-C4]] The pilot does not support replacing human reviewers with ChatGPT for qualitative appraisal. In practice, use it to locate evidence for a reviewer to verify, not to make the final judgment.
+
+### 🚧 Caveats
+- [[V-V1]] **Agreement is not accuracy.** Crude agreement can be high when raters mostly use the same category. Human consensus gives a comparison point, but it does not establish the correct rating. "but does not account for agreement due to chance." (p. 3)
+- [[V-V2]] **Only one model in the main benchmark.** The agreement results may not transfer to other models or establish whether the same model would give the same ratings on another run. "Future research should compare ChatGPT with other large language models to assess performance patterns." (p. 6)
+- [[V-V3]] **Reasons were not checked.** Matching a reviewer’s rating does not show that the model cited the right passage or interpreted it correctly. "We did not analyze the AI-generated justifications, which may provide further insights into model reasoning and limitations in nuanced judgment." (p. 6)
+- [[V-V4]] **The sample came from one review topic.** The research reports varied in methods and setting, but all addressed artificial intelligence in healthcare. "Additional testing and evaluation are needed to examine how such tools perform across a wider variety of review topics and contexts." (p. 7)
+- [[V-V5]] **Fixed response options can hide nuance.** A disagreement between “No” and “Unclear” can reflect different thresholds for treating missing detail as evidence that a criterion was not met. "Current quality appraisal frameworks were not designed to accommodate the application of genAI." (p. 7)
+- **Some archived outputs use the wrong checklist.** Some outputs in the JBI supplement answer CASP questions instead (Supplement, pp. 102–106 and 114–118). The main Methods do not explain how the authors handled those outputs before calculating agreement (Methods, p. 3).

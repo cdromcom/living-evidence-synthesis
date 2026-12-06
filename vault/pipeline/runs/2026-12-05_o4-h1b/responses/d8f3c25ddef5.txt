@@ -1,0 +1,538 @@
+{
+  "findings": [
+    {
+      "id": "F1",
+      "found": true,
+      "P": "RCT publications in CONSORT-TM",
+      "I": "Baseline fine-tuned PubMedBERT using only the target sentence text",
+      "R": "CONSORT-TM sentence-level annotations",
+      "D": "CONSORT checklist items reported in the target sentence",
+      "T": "Not reported",
+      "context": "Sentence-level multi-label classification with article-grouped cross-validation.",
+      "statement": "The sentence-only baseline achieved a micro-F1 of 0.65 in the model comparison.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Micro-precision","value":"0.66","unit":"proportion","pdf_page":13,"table_or_figure":"Table 2","row":"Baseline PubMedBERT [A]","column":"Precision"},
+        {"outcome":"accuracy","measure":"Micro-recall","value":"0.64","unit":"proportion","pdf_page":13,"table_or_figure":"Table 2","row":"Baseline PubMedBERT [A]","column":"Recall"},
+        {"outcome":"accuracy","measure":"Micro-F1","value":"0.65","unit":"proportion","pdf_page":13,"table_or_figure":"Table 2","row":"Baseline PubMedBERT [A]","column":"F1"},
+        {"outcome":"accuracy","measure":"Macro-F1","value":"0.59","unit":"proportion","pdf_page":13,"table_or_figure":"Table 2","row":"Baseline PubMedBERT [A]","column":"Macro-F1"},
+        {"outcome":"accuracy","measure":"ROC AUC","value":"0.94","unit":"proportion","pdf_page":13,"table_or_figure":"Table 2","row":"Baseline PubMedBERT [A]","column":"AUC"}
+      ],
+      "numbers": [],
+      "spans": [{"text":"Baseline PubMedBERT [A]","pdf_page":13},{"text":"0.65 (0.03)","pdf_page":13}],
+      "notes": "This is the baseline in Table 2, not the Original row of the separate augmentation experiment in Table 3."
+    },
+    {
+      "id": "F2",
+      "found": true,
+      "P": "RCT publications in CONSORT-TM",
+      "I": "Fine-tuned PubMedBERT with the innermost section header prepended to the target sentence",
+      "R": "CONSORT-TM sentence-level annotations",
+      "D": "CONSORT checklist items reported in the target sentence",
+      "T": "Not reported",
+      "context": "Sentence-level multi-label classification with article-grouped cross-validation.",
+      "statement": "Prepending the innermost section header improved micro-F1 over the sentence-only baseline.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Micro-precision","value":"0.69","unit":"proportion","pdf_page":13,"table_or_figure":"Table 2","row":"(A) + innermost section headers prepended","column":"Precision"},
+        {"outcome":"accuracy","measure":"Micro-recall","value":"0.66","unit":"proportion","pdf_page":13,"table_or_figure":"Table 2","row":"(A) + innermost section headers prepended","column":"Recall"},
+        {"outcome":"accuracy","measure":"Micro-F1","value":"0.68","unit":"proportion","pdf_page":13,"table_or_figure":"Table 2","row":"(A) + innermost section headers prepended","column":"F1"},
+        {"outcome":"accuracy","measure":"Macro-F1","value":"0.60","unit":"proportion","pdf_page":13,"table_or_figure":"Table 2","row":"(A) + innermost section headers prepended","column":"Macro-F1"},
+        {"outcome":"accuracy","measure":"ROC AUC","value":"0.95","unit":"proportion","pdf_page":13,"table_or_figure":"Table 2","row":"(A) + innermost section headers prepended","column":"AUC"}
+      ],
+      "numbers": [],
+      "spans": [{"text":"(A) + innermost section headers prepended","pdf_page":13}],
+      "notes": ""
+    },
+    {
+      "id": "F3",
+      "found": true,
+      "P": "RCT publications in CONSORT-TM",
+      "I": "Fine-tuned PubMedBERT with the outermost section header prepended to the target sentence",
+      "R": "CONSORT-TM sentence-level annotations",
+      "D": "CONSORT checklist items reported in the target sentence",
+      "T": "Not reported",
+      "context": "Sentence-level multi-label classification with article-grouped cross-validation.",
+      "statement": "The outermost-header variant had higher micro-F1 and macro-F1 than the innermost-header variant.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Micro-precision","value":"0.70","unit":"proportion","pdf_page":13,"table_or_figure":"Table 2","row":"(A) + outermost section headers prepended","column":"Precision"},
+        {"outcome":"accuracy","measure":"Micro-recall","value":"0.67","unit":"proportion","pdf_page":13,"table_or_figure":"Table 2","row":"(A) + outermost section headers prepended","column":"Recall"},
+        {"outcome":"accuracy","measure":"Micro-F1","value":"0.69","unit":"proportion","pdf_page":13,"table_or_figure":"Table 2","row":"(A) + outermost section headers prepended","column":"F1"},
+        {"outcome":"accuracy","measure":"Macro-F1","value":"0.62","unit":"proportion","pdf_page":13,"table_or_figure":"Table 2","row":"(A) + outermost section headers prepended","column":"Macro-F1"},
+        {"outcome":"accuracy","measure":"ROC AUC","value":"0.95","unit":"proportion","pdf_page":13,"table_or_figure":"Table 2","row":"(A) + outermost section headers prepended","column":"AUC"}
+      ],
+      "numbers": [],
+      "spans": [{"text":"(A) + outermost section headers prepended","pdf_page":13}],
+      "notes": ""
+    },
+    {
+      "id": "F4",
+      "found": true,
+      "P": "RCT publications in CONSORT-TM",
+      "I": "Fine-tuned PubMedBERT with all relevant nested section headers prepended to the target sentence",
+      "R": "CONSORT-TM sentence-level annotations",
+      "D": "CONSORT checklist items reported in the target sentence",
+      "T": "Not reported",
+      "context": "Sentence-level multi-label classification with article-grouped cross-validation; this is model B.",
+      "statement": "Prepending all relevant section headers gave higher micro-F1 and macro-F1 than prepending only the innermost or outermost header.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Micro-precision","value":"0.71","unit":"proportion","pdf_page":13,"table_or_figure":"Table 2","row":"(A) + all section headers prepended [B]","column":"Precision"},
+        {"outcome":"accuracy","measure":"Micro-recall","value":"0.69","unit":"proportion","pdf_page":13,"table_or_figure":"Table 2","row":"(A) + all section headers prepended [B]","column":"Recall"},
+        {"outcome":"accuracy","measure":"Micro-F1","value":"0.70","unit":"proportion","pdf_page":13,"table_or_figure":"Table 2","row":"(A) + all section headers prepended [B]","column":"F1"},
+        {"outcome":"accuracy","measure":"Macro-F1","value":"0.63","unit":"proportion","pdf_page":13,"table_or_figure":"Table 2","row":"(A) + all section headers prepended [B]","column":"Macro-F1"},
+        {"outcome":"accuracy","measure":"ROC AUC","value":"0.96","unit":"proportion","pdf_page":13,"table_or_figure":"Table 2","row":"(A) + all section headers prepended [B]","column":"AUC"}
+      ],
+      "numbers": [],
+      "spans": [{"text":"(A) + all section headers prepended [B]","pdf_page":13},{"text":"Prepending all relevant section headers outperforms prepending only the innermost or outermost section header.","pdf_page":12}],
+      "notes": ""
+    },
+    {
+      "id": "F5",
+      "found": true,
+      "P": "RCT publications in CONSORT-TM",
+      "I": "Fine-tuned PubMedBERT with all relevant section headers and an absolute sentence-position feature",
+      "R": "CONSORT-TM sentence-level annotations",
+      "D": "CONSORT checklist items reported in the target sentence",
+      "T": "Not reported",
+      "context": "Sentence-level multi-label classification with article-grouped cross-validation.",
+      "statement": "Adding absolute position to the all-headers model slightly raised the tabulated micro-F1 but lowered macro-F1 and AUC.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Micro-precision","value":"0.72","unit":"proportion","pdf_page":13,"table_or_figure":"Table 2","row":"(B) + absolute sentence position","column":"Precision"},
+        {"outcome":"accuracy","measure":"Micro-recall","value":"0.69","unit":"proportion","pdf_page":13,"table_or_figure":"Table 2","row":"(B) + absolute sentence position","column":"Recall"},
+        {"outcome":"accuracy","measure":"Micro-F1","value":"0.71","unit":"proportion","pdf_page":13,"table_or_figure":"Table 2","row":"(B) + absolute sentence position","column":"F1"},
+        {"outcome":"accuracy","measure":"Macro-F1","value":"0.62","unit":"proportion","pdf_page":13,"table_or_figure":"Table 2","row":"(B) + absolute sentence position","column":"Macro-F1"},
+        {"outcome":"accuracy","measure":"ROC AUC","value":"0.95","unit":"proportion","pdf_page":13,"table_or_figure":"Table 2","row":"(B) + absolute sentence position","column":"AUC"}
+      ],
+      "numbers": [],
+      "spans": [{"text":"(B) + absolute sentence position","pdf_page":13},{"text":"Incorporating positional information does not improve results.","pdf_page":12}],
+      "notes": "The prose summarizes position features as not improving results overall. The table shows mixed changes; its significance marker refers to comparison with baseline A, not with model B."
+    },
+    {
+      "id": "F6",
+      "found": true,
+      "P": "RCT publications in CONSORT-TM",
+      "I": "Fine-tuned PubMedBERT with all relevant section headers and a binned relative sentence-position feature",
+      "R": "CONSORT-TM sentence-level annotations",
+      "D": "CONSORT checklist items reported in the target sentence",
+      "T": "Not reported",
+      "context": "Sentence-level multi-label classification with article-grouped cross-validation.",
+      "statement": "Adding relative position did not improve the reported precision, recall, micro-F1, or macro-F1 of the all-headers model.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Micro-precision","value":"0.71","unit":"proportion","pdf_page":13,"table_or_figure":"Table 2","row":"(B) + relative sentence position","column":"Precision"},
+        {"outcome":"accuracy","measure":"Micro-recall","value":"0.69","unit":"proportion","pdf_page":13,"table_or_figure":"Table 2","row":"(B) + relative sentence position","column":"Recall"},
+        {"outcome":"accuracy","measure":"Micro-F1","value":"0.70","unit":"proportion","pdf_page":13,"table_or_figure":"Table 2","row":"(B) + relative sentence position","column":"F1"},
+        {"outcome":"accuracy","measure":"Macro-F1","value":"0.63","unit":"proportion","pdf_page":13,"table_or_figure":"Table 2","row":"(B) + relative sentence position","column":"Macro-F1"},
+        {"outcome":"accuracy","measure":"ROC AUC","value":"0.95","unit":"proportion","pdf_page":13,"table_or_figure":"Table 2","row":"(B) + relative sentence position","column":"AUC"}
+      ],
+      "numbers": [],
+      "spans": [{"text":"(B) + relative sentence position","pdf_page":13}],
+      "notes": "The recall cell is missing an opening parenthesis before the standard deviation; the mean is readable."
+    },
+    {
+      "id": "F7",
+      "found": true,
+      "P": "RCT publications in CONSORT-TM",
+      "I": "Fine-tuned PubMedBERT using the preceding, target, and following sentences, each with its section headers",
+      "R": "CONSORT-TM sentence-level annotations",
+      "D": "CONSORT checklist items reported in the target sentence",
+      "T": "Not reported",
+      "context": "Main sentence-level model, using the [CLS] representation and article-grouped cross-validation.",
+      "statement": "The contextual model had the highest recall and macro-F1 and tied for the highest micro-F1 in the model comparison.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Micro-precision","value":"0.72","unit":"proportion","pdf_page":13,"table_or_figure":"Table 2","row":"(B) + contextual information","column":"Precision"},
+        {"outcome":"accuracy","measure":"Micro-recall","value":"0.71","unit":"proportion","pdf_page":13,"table_or_figure":"Table 2","row":"(B) + contextual information","column":"Recall"},
+        {"outcome":"accuracy","measure":"Micro-F1","value":"0.71","unit":"proportion","pdf_page":13,"table_or_figure":"Table 2","row":"(B) + contextual information","column":"F1"},
+        {"outcome":"accuracy","measure":"Macro-F1","value":"0.64","unit":"proportion","pdf_page":13,"table_or_figure":"Table 2","row":"(B) + contextual information","column":"Macro-F1"},
+        {"outcome":"accuracy","measure":"ROC AUC","value":"0.96","unit":"proportion","pdf_page":13,"table_or_figure":"Table 2","row":"(B) + contextual information","column":"AUC"}
+      ],
+      "numbers": [],
+      "spans": [{"text":"(B) + contextual information","pdf_page":13},{"text":"On the other hand, incorporating context from surrounding sentences yields the best performance, specifically by improving recall.","pdf_page":12}],
+      "notes": ""
+    },
+    {
+      "id": "F8",
+      "found": true,
+      "P": "RCT publications in CONSORT-TM",
+      "I": "Fine-tuned BioGPT completing a label-generation prompt from the target sentence and section-header information",
+      "R": "CONSORT-TM sentence-level annotations",
+      "D": "CONSORT checklist items reported in the target sentence",
+      "T": "Not reported",
+      "context": "Sentence-level classification formulated as text generation and evaluated with article-grouped cross-validation.",
+      "statement": "BioGPT exceeded the sentence-only PubMedBERT baseline on micro-F1 but not on macro-F1; PubMedBERT with all section headers and surrounding context outperformed BioGPT on both.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Micro-precision","value":"0.68","unit":"proportion","pdf_page":13,"table_or_figure":"Table 2","row":"BioGPT","column":"Precision"},
+        {"outcome":"accuracy","measure":"Micro-recall","value":"0.68","unit":"proportion","pdf_page":13,"table_or_figure":"Table 2","row":"BioGPT","column":"Recall"},
+        {"outcome":"accuracy","measure":"Micro-F1","value":"0.68","unit":"proportion","pdf_page":13,"table_or_figure":"Table 2","row":"BioGPT","column":"F1"},
+        {"outcome":"accuracy","measure":"Macro-F1","value":"0.55","unit":"proportion","pdf_page":13,"table_or_figure":"Table 2","row":"BioGPT","column":"Macro-F1"}
+      ],
+      "numbers": [],
+      "spans": [{"text":"BioGPT fine-tuning yields modest improvement over the baseline PubMedBERT model; however, it is outperformed by PubMedBERT models which use richer input representations.","pdf_page":12}],
+      "notes": "AUC was not calculated because predicted probabilities were unavailable."
+    },
+    {
+      "id": "F9",
+      "found": true,
+      "P": "Randomly sampled CONSORT-TM RCT publications",
+      "I": "Zero-shot GPT-4 direct inference using checklist descriptions and the full article, with no labeled examples",
+      "R": "CONSORT-TM sentence-level annotations for the sampled articles",
+      "D": "CONSORT checklist items reported in each sentence",
+      "T": "Not reported",
+      "context": "Direct prompting on a sampled test set rather than article-grouped cross-validation.",
+      "statement": "Zero-shot prompting gave the highest micro-F1 among the tested GPT-4 prompting settings.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Micro-precision","value":"0.48","unit":"proportion","pdf_page":13,"table_or_figure":"Table 2","row":"GPT-4 (zero-shot)","column":"Precision"},
+        {"outcome":"accuracy","measure":"Micro-recall","value":"0.54","unit":"proportion","pdf_page":13,"table_or_figure":"Table 2","row":"GPT-4 (zero-shot)","column":"Recall"},
+        {"outcome":"accuracy","measure":"Micro-F1","value":"0.51","unit":"proportion","pdf_page":13,"table_or_figure":"Table 2","row":"GPT-4 (zero-shot)","column":"F1"},
+        {"outcome":"accuracy","measure":"Macro-F1","value":"0.49","unit":"proportion","pdf_page":13,"table_or_figure":"Table 2","row":"GPT-4 (zero-shot)","column":"Macro-F1"}
+      ],
+      "numbers": [{"label":"GPT-4 test set size","value":"10","unit":"articles","pdf_page":11,"table_or_figure":"","row":"","column":""}],
+      "spans": [{"text":"GPT-4 (zero-shot)","pdf_page":13},{"text":"To evaluate in-context learning with GPT-4, we randomly sampled 10 articles as the test set,","pdf_page":11}],
+      "notes": "The Table 2 heading refers to cross-validation, but the Evaluation section specifies a sampled test set for GPT-4. AUC was not calculated."
+    },
+    {
+      "id": "F10",
+      "found": true,
+      "P": "Randomly sampled CONSORT-TM RCT publications",
+      "I": "One-shot GPT-4 direct inference with a sampled example for each label",
+      "R": "CONSORT-TM sentence-level annotations for the sampled articles",
+      "D": "CONSORT checklist items reported in each sentence",
+      "T": "Not reported",
+      "context": "Direct prompting with checklist descriptions, labeled examples, and the full article.",
+      "statement": "One-shot prompting increased precision relative to zero-shot prompting, but recall and micro-F1 decreased.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Micro-precision","value":"0.50","unit":"proportion","pdf_page":13,"table_or_figure":"Table 2","row":"GPT-4 (one-shot)","column":"Precision"},
+        {"outcome":"accuracy","measure":"Micro-recall","value":"0.45","unit":"proportion","pdf_page":13,"table_or_figure":"Table 2","row":"GPT-4 (one-shot)","column":"Recall"},
+        {"outcome":"accuracy","measure":"Micro-F1","value":"0.48","unit":"proportion","pdf_page":13,"table_or_figure":"Table 2","row":"GPT-4 (one-shot)","column":"F1"},
+        {"outcome":"accuracy","measure":"Macro-F1","value":"0.48","unit":"proportion","pdf_page":13,"table_or_figure":"Table 2","row":"GPT-4 (one-shot)","column":"Macro-F1"}
+      ],
+      "numbers": [{"label":"GPT-4 test set size","value":"10","unit":"articles","pdf_page":11,"table_or_figure":"","row":"","column":""}],
+      "spans": [{"text":"GPT-4 (one-shot)","pdf_page":13},{"text":"In one-shot setting, we pick one sentence randomly from the samples in CONSORT-TM for each label.","pdf_page":32}],
+      "notes": "AUC was not calculated."
+    },
+    {
+      "id": "F11",
+      "found": true,
+      "P": "Randomly sampled CONSORT-TM RCT publications",
+      "I": "Five-shot GPT-4 direct inference with randomly selected examples",
+      "R": "CONSORT-TM sentence-level annotations for the sampled articles",
+      "D": "CONSORT checklist items reported in each sentence",
+      "T": "Not reported",
+      "context": "Direct prompting with checklist descriptions, labeled examples, and the full article.",
+      "statement": "Five-shot prompting had the lowest recall, micro-F1, and macro-F1 of the tested GPT-4 settings.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Micro-precision","value":"0.50","unit":"proportion","pdf_page":13,"table_or_figure":"Table 2","row":"GPT-4 (five-shot)","column":"Precision"},
+        {"outcome":"accuracy","measure":"Micro-recall","value":"0.42","unit":"proportion","pdf_page":13,"table_or_figure":"Table 2","row":"GPT-4 (five-shot)","column":"Recall"},
+        {"outcome":"accuracy","measure":"Micro-F1","value":"0.46","unit":"proportion","pdf_page":13,"table_or_figure":"Table 2","row":"GPT-4 (five-shot)","column":"F1"},
+        {"outcome":"accuracy","measure":"Macro-F1","value":"0.47","unit":"proportion","pdf_page":13,"table_or_figure":"Table 2","row":"GPT-4 (five-shot)","column":"Macro-F1"}
+      ],
+      "numbers": [{"label":"GPT-4 test set size","value":"10","unit":"articles","pdf_page":11,"table_or_figure":"","row":"","column":""}],
+      "spans": [{"text":"GPT-4 (five-shot)","pdf_page":13},{"text":"In five-shot setting, we randomly select five examples.","pdf_page":32}],
+      "notes": "AUC was not calculated."
+    },
+    {
+      "id": "F12",
+      "found": true,
+      "P": "RCT publications in CONSORT-TM",
+      "I": "Best-performing contextual PubMedBERT model",
+      "R": "CONSORT-TM sentence-level annotations",
+      "D": "Reporting of changes to trial design (3b) or changes to outcomes (6b)",
+      "T": "Not reported",
+      "context": "Item-level results for infrequently reported checklist items.",
+      "statement": "Neither changes to trial design nor changes to outcomes was successfully recognized at the sentence level.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Sentence-level F1 (3b)","value":"0.00","unit":"proportion","pdf_page":33,"table_or_figure":"Table S2","row":"Changes to Trial Design (3b)","column":"Sentence-Level / F1"},
+        {"outcome":"accuracy","measure":"Sentence-level F1 (6b)","value":"0.00","unit":"proportion","pdf_page":33,"table_or_figure":"Table S2","row":"Changes to Outcomes (6b)","column":"Sentence-Level / F1"}
+      ],
+      "numbers": [],
+      "spans": [{"text":"The model performance remains relatively low in classifying infrequently reported items.","pdf_page":14},{"text":"Changes to Trial Design (3b)","pdf_page":33},{"text":"Changes to Outcomes (6b)","pdf_page":33},{"text":"0.00 (0.00)","pdf_page":33}],
+      "notes": ""
+    },
+    {
+      "id": "F13",
+      "found": true,
+      "P": "RCT publications in CONSORT-TM",
+      "I": "Best-performing contextual PubMedBERT model",
+      "R": "CONSORT-TM sentence-level annotations",
+      "D": "CONSORT checklist items grouped by expected article section, plus items not tied to a specific section",
+      "T": "Not reported",
+      "context": "Sentence-level performance of the full-article model, not of the separately trained section-specific models.",
+      "statement": "The Introduction item, Objectives, had the highest score among the reported section groupings; Results items had the lowest. Of the items not tied to a section, Registration and Protocol Access exceeded 0.80, but Funding did not.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Sentence-level F1 (Introduction / 2b)","value":"0.89","unit":"proportion","pdf_page":14,"table_or_figure":"","row":"","column":""},
+        {"outcome":"accuracy","measure":"Sentence-level F1 (Methods items)","value":"0.75","unit":"proportion","pdf_page":14,"table_or_figure":"","row":"","column":""},
+        {"outcome":"accuracy","measure":"Sentence-level F1 (Results items)","value":"0.62","unit":"proportion","pdf_page":14,"table_or_figure":"","row":"","column":""},
+        {"outcome":"accuracy","measure":"Sentence-level F1 (Registration, 23)","value":"0.88","unit":"proportion","pdf_page":34,"table_or_figure":"Table S2","row":"Registration (23)","column":"Sentence-Level / F1"},
+        {"outcome":"accuracy","measure":"Sentence-level F1 (Protocol Access, 24)","value":"0.83","unit":"proportion","pdf_page":34,"table_or_figure":"Table S2","row":"Protocol Access (24)","column":"Sentence-Level / F1"},
+        {"outcome":"accuracy","measure":"Sentence-level F1 (Funding, 25)","value":"0.79","unit":"proportion","pdf_page":34,"table_or_figure":"Table S2","row":"Funding (25)","column":"Sentence-Level / F1"}
+      ],
+      "numbers": [],
+      "spans": [{"text":"The performance is highest for items related to Introduction (0.89 F1 for 2b (Objectives)), followed by Methods sections (0.75 F1). It is lowest for Results-related items (0.62 F1).","pdf_page":14},{"text":"The performance on items not associated with specific sections (items 23-25) is over 0.8 F1.","pdf_page":14},{"text":"0.79 (0.08)","pdf_page":34}],
+      "notes": "The prose on PDF page 14 says performance on items 23–25 is over 0.8 F1. The individual table values are retained: Funding is 0.79 on PDF page 34. The prose does not give a separate pooled score for those items."
+    },
+    {
+      "id": "F14",
+      "found": true,
+      "P": "RCT publications in CONSORT-TM",
+      "I": "Contextual PubMedBERT sentence predictions aggregated to the article level, plus rules for the title and abstract items",
+      "R": "CONSORT-TM article-level item status derived from the reference annotations",
+      "D": "Whether the article reports each assessed CONSORT item",
+      "T": "Not reported",
+      "context": "An article is positive for a sentence-level item when at least one sentence is classified as relevant to that item.",
+      "statement": "Article-level performance was higher under micro-averaging than under macro-averaging.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Article-level micro-F1","value":"0.95","unit":"proportion","pdf_page":34,"table_or_figure":"Table S2","row":"MICRO","column":"Article-Level / F1"},
+        {"outcome":"accuracy","measure":"Article-level macro-F1","value":"0.79","unit":"proportion","pdf_page":34,"table_or_figure":"Table S2","row":"MACRO","column":"Article-Level / F1"}
+      ],
+      "numbers": [
+        {"label":"Items with article-level F1 of 0.8 or higher","value":"26","unit":"items","pdf_page":14,"table_or_figure":"","row":"","column":""},
+        {"label":"Items assessed at article level","value":"36","unit":"items","pdf_page":14,"table_or_figure":"","row":"","column":""}
+      ],
+      "spans": [{"text":"reaching high micro-F1 score of 0.95","pdf_page":14},{"text":"26 out of 36 items are recognized with F1 score of 0.8 or higher","pdf_page":14},{"text":"0.95 (0.01)","pdf_page":34},{"text":"0.79 (0.03)","pdf_page":34}],
+      "notes": "The article-level scores combine the model and the title/abstract rules; they are not sentence-level scores."
+    },
+    {
+      "id": "F15",
+      "found": true,
+      "P": "RCT publications in CONSORT-TM",
+      "I": "Document-level rules checking title stems for randomization and the opening abstract header for a structured abstract",
+      "R": "CONSORT-TM reference labels for the title and abstract items",
+      "D": "Randomized study indicated in the title (1a) and structured abstract present (1b)",
+      "T": "Not reported",
+      "context": "These two article-level items were excluded from the sentence classifier and assessed separately with rules.",
+      "statement": "Both rule-based items achieved an article-level F1 of 1.00.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Article-level F1 (1a)","value":"1.00","unit":"proportion","pdf_page":33,"table_or_figure":"Table S2","row":"Title Randomized (1a)","column":"Article-Level / F1"},
+        {"outcome":"accuracy","measure":"Article-level F1 (1b)","value":"1.00","unit":"proportion","pdf_page":33,"table_or_figure":"Table S2","row":"Structured Abstract (1b)","column":"Article-Level / F1"}
+      ],
+      "numbers": [],
+      "spans": [{"text":"Both items 1a and 1b are recognized accurately, showing that the simple rules are sufficient for these items.","pdf_page":14},{"text":"Title Randomized (1a)","pdf_page":33},{"text":"Structured Abstract (1b)","pdf_page":33}],
+      "notes": "Table S2 leaves the sentence-level cells blank for these items."
+    },
+    {
+      "id": "F16",
+      "found": true,
+      "P": "RCT publications in CONSORT-TM",
+      "I": "Fine-tuned BioGPT",
+      "R": "CONSORT-TM sentence-level annotations",
+      "D": "CONSORT checklist item reporting, including Data Collection Setting (4b)",
+      "T": "Not reported",
+      "context": "Supplementary sentence-level results, reported by item and as macro-averages.",
+      "statement": "BioGPT recognized Data Collection Setting well, but its macro-F1 was lower and several individual items had zero F1.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Macro-precision","value":"0.59","unit":"proportion","pdf_page":35,"table_or_figure":"Table S3","row":"MACRO","column":"Precision"},
+        {"outcome":"accuracy","measure":"Macro-recall","value":"0.55","unit":"proportion","pdf_page":35,"table_or_figure":"Table S3","row":"MACRO","column":"Recall"},
+        {"outcome":"accuracy","measure":"Macro-F1","value":"0.55","unit":"proportion","pdf_page":35,"table_or_figure":"Table S3","row":"MACRO","column":"F1"},
+        {"outcome":"accuracy","measure":"Sentence-level F1 (4b)","value":"0.95","unit":"proportion","pdf_page":34,"table_or_figure":"Table S3","row":"Data Collection Setting (4b)","column":"F1"},
+        {"outcome":"accuracy","measure":"Sentence-level F1 (23)","value":"0.91","unit":"proportion","pdf_page":35,"table_or_figure":"Table S3","row":"Registration (23)","column":"F1"},
+        {"outcome":"accuracy","measure":"Sentence-level F1 (3b)","value":"0.00","unit":"proportion","pdf_page":34,"table_or_figure":"Table S3","row":"Changes to Trial Design (3b)","column":"F1"},
+        {"outcome":"accuracy","measure":"Sentence-level F1 (6b)","value":"0.00","unit":"proportion","pdf_page":34,"table_or_figure":"Table S3","row":"Changes to Outcomes (6b)","column":"F1"},
+        {"outcome":"accuracy","measure":"Sentence-level F1 (7b)","value":"0.00","unit":"proportion","pdf_page":34,"table_or_figure":"Table S3","row":"Interim Analyses/ Stopping Guidelines (7b)","column":"F1"},
+        {"outcome":"accuracy","measure":"Sentence-level F1 (11b)","value":"0.00","unit":"proportion","pdf_page":34,"table_or_figure":"Table S3","row":"Similarity of Interventions (11b)","column":"F1"},
+        {"outcome":"accuracy","measure":"Sentence-level F1 (14b)","value":"0.00","unit":"proportion","pdf_page":34,"table_or_figure":"Table S3","row":"Trial Stopping (14b)","column":"F1"},
+        {"outcome":"accuracy","measure":"Sentence-level F1 (24)","value":"0.00","unit":"proportion","pdf_page":35,"table_or_figure":"Table S3","row":"Protocol Access (24)","column":"F1"}
+      ],
+      "numbers": [],
+      "spans": [{"text":"Table S3: Item-level results for the fine-tuned BioGPT model.","pdf_page":34},{"text":"Data Collection Setting (4b)","pdf_page":34},{"text":"MACRO","pdf_page":35}],
+      "notes": "The item rows begin on PDF page 34; the aggregate rows are on the continuation on PDF page 35."
+    },
+    {
+      "id": "F17",
+      "found": true,
+      "P": "Randomly sampled CONSORT-TM RCT publications",
+      "I": "Zero-shot GPT-4 direct inference",
+      "R": "CONSORT-TM sentence-level annotations for the sampled articles",
+      "D": "Reporting of individual CONSORT checklist items, including rare and common items",
+      "T": "Not reported",
+      "context": "Sentence-level direct inference on the sampled articles; Table S4 continues onto the next PDF page.",
+      "statement": "Zero-shot GPT-4 performed well on Interim Analyses/Stopping Guidelines and Allocation Concealment in its sampled evaluation, despite lower aggregate performance.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Macro-precision","value":"0.47","unit":"proportion","pdf_page":36,"table_or_figure":"Table S4","row":"MACRO","column":"Precision"},
+        {"outcome":"accuracy","measure":"Macro-recall","value":"0.58","unit":"proportion","pdf_page":36,"table_or_figure":"Table S4","row":"MACRO","column":"Recall"},
+        {"outcome":"accuracy","measure":"Macro-F1","value":"0.49","unit":"proportion","pdf_page":36,"table_or_figure":"Table S4","row":"MACRO","column":"F1"},
+        {"outcome":"accuracy","measure":"Sentence-level F1 (7b)","value":"1.00","unit":"proportion","pdf_page":35,"table_or_figure":"Table S4","row":"Interim Analyses/ Stopping Guidelines (7b)","column":"F1"},
+        {"outcome":"accuracy","measure":"Sentence-level F1 (9)","value":"0.74","unit":"proportion","pdf_page":35,"table_or_figure":"Table S4","row":"Allocation Concealment (9)","column":"F1"},
+        {"outcome":"accuracy","measure":"Sentence-level F1 (11b)","value":"0.50","unit":"proportion","pdf_page":35,"table_or_figure":"Table S4","row":"Similarity of Interventions (11b)","column":"F1"},
+        {"outcome":"accuracy","measure":"Sentence-level F1 (6a)","value":"0.58","unit":"proportion","pdf_page":35,"table_or_figure":"Table S4","row":"Outcomes (6a)","column":"F1"},
+        {"outcome":"accuracy","measure":"Sentence-level F1 (12a)","value":"0.61","unit":"proportion","pdf_page":35,"table_or_figure":"Table S4","row":"Statistical Methods for Outcomes (12a)","column":"F1"}
+      ],
+      "numbers": [{"label":"Zero-shot GPT-4 test set size","value":"10","unit":"articles","pdf_page":35,"table_or_figure":"Table S4","row":"","column":""}],
+      "spans": [{"text":"Note that these results are obtained on 10 articles.","pdf_page":35},{"text":"Interim Analyses/ Stopping Guidelines (7b)","pdf_page":35},{"text":"MACRO","pdf_page":36}],
+      "notes": "The prose on PDF page 12 lists 11b among items with improved recognition, but the tabulated GPT-4 F1 for 11b is 0.50 (Table S4, PDF page 35), versus 0.51 for the main PubMedBERT model (Table S2, PDF page 33). The models were evaluated on different article sets."
+    },
+    {
+      "id": "F18",
+      "found": true,
+      "P": "RCT publications in CONSORT-TM",
+      "I": "Sentence-only baseline PubMedBERT trained with GPT-4 generative augmentation for rare labels",
+      "R": "Original CONSORT-TM sentence-level annotations in the evaluation folds",
+      "D": "CONSORT checklist items reported in the target sentence",
+      "T": "Not reported",
+      "context": "GPT-4 generated new training examples from checklist item descriptions.",
+      "statement": "Generative augmentation did not change the baseline model's reported micro-F1 or macro-F1.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Micro-precision","value":"0.65","unit":"proportion","pdf_page":15,"table_or_figure":"Table 3","row":"+ GPT-4 generative","column":"Baseline PubMedBERT / Prec."},
+        {"outcome":"accuracy","measure":"Micro-recall","value":"0.63","unit":"proportion","pdf_page":15,"table_or_figure":"Table 3","row":"+ GPT-4 generative","column":"Baseline PubMedBERT / Recall"},
+        {"outcome":"accuracy","measure":"Micro-F1","value":"0.64","unit":"proportion","pdf_page":15,"table_or_figure":"Table 3","row":"+ GPT-4 generative","column":"Baseline PubMedBERT / F1"},
+        {"outcome":"accuracy","measure":"Macro-F1","value":"0.59","unit":"proportion","pdf_page":15,"table_or_figure":"Table 3","row":"+ GPT-4 generative","column":"Baseline PubMedBERT / Macro-F1"}
+      ],
+      "numbers": [],
+      "spans": [{"text":"+ GPT-4 generative","pdf_page":15},{"text":"For generative instances, we applied the label of the criterion description used within the prompt.","pdf_page":9}],
+      "notes": "Table 3 reports no statistically significant differences between augmented and original models."
+    },
+    {
+      "id": "F19",
+      "found": true,
+      "P": "RCT publications in CONSORT-TM",
+      "I": "Sentence-only baseline PubMedBERT trained with GPT-4 rephrasing augmentation for rare labels",
+      "R": "Original CONSORT-TM sentence-level annotations in the evaluation folds",
+      "D": "CONSORT checklist items reported in the target sentence",
+      "T": "Not reported",
+      "context": "GPT-4 paraphrased existing labeled training sentences, with the original label retained.",
+      "statement": "GPT-4 rephrasing slightly increased the baseline model's reported micro-F1 while leaving macro-F1 unchanged.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Micro-precision","value":"0.66","unit":"proportion","pdf_page":15,"table_or_figure":"Table 3","row":"+ GPT-4 rephrasing","column":"Baseline PubMedBERT / Prec."},
+        {"outcome":"accuracy","measure":"Micro-recall","value":"0.64","unit":"proportion","pdf_page":15,"table_or_figure":"Table 3","row":"+ GPT-4 rephrasing","column":"Baseline PubMedBERT / Recall"},
+        {"outcome":"accuracy","measure":"Micro-F1","value":"0.65","unit":"proportion","pdf_page":15,"table_or_figure":"Table 3","row":"+ GPT-4 rephrasing","column":"Baseline PubMedBERT / F1"},
+        {"outcome":"accuracy","measure":"Macro-F1","value":"0.59","unit":"proportion","pdf_page":15,"table_or_figure":"Table 3","row":"+ GPT-4 rephrasing","column":"Baseline PubMedBERT / Macro-F1"}
+      ],
+      "numbers": [],
+      "spans": [{"text":"+ GPT-4 rephrasing","pdf_page":15},{"text":"For rephrased instances, we used the labels of the original instance.","pdf_page":9}],
+      "notes": "Table 3 reports no statistically significant differences between augmented and original models."
+    },
+    {
+      "id": "F20",
+      "found": true,
+      "P": "RCT publications in CONSORT-TM",
+      "I": "Sentence-only baseline PubMedBERT trained with rule-based easy data augmentation (EDA)",
+      "R": "Original CONSORT-TM sentence-level annotations in the evaluation folds",
+      "D": "CONSORT checklist items reported in the target sentence",
+      "T": "Not reported",
+      "context": "EDA modifies existing samples through word deletion, insertion, swapping, or WordNet synonym replacement.",
+      "statement": "EDA matched GPT-4 rephrasing on all four reported baseline-model metrics.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Micro-precision","value":"0.66","unit":"proportion","pdf_page":15,"table_or_figure":"Table 3","row":"+ EDA","column":"Baseline PubMedBERT / Prec."},
+        {"outcome":"accuracy","measure":"Micro-recall","value":"0.64","unit":"proportion","pdf_page":15,"table_or_figure":"Table 3","row":"+ EDA","column":"Baseline PubMedBERT / Recall"},
+        {"outcome":"accuracy","measure":"Micro-F1","value":"0.65","unit":"proportion","pdf_page":15,"table_or_figure":"Table 3","row":"+ EDA","column":"Baseline PubMedBERT / F1"},
+        {"outcome":"accuracy","measure":"Macro-F1","value":"0.59","unit":"proportion","pdf_page":15,"table_or_figure":"Table 3","row":"+ EDA","column":"Baseline PubMedBERT / Macro-F1"}
+      ],
+      "numbers": [],
+      "spans": [{"text":"+ EDA","pdf_page":15},{"text":"random deletion, random insertion, random swap, and synonym replacement based on WordNet.","pdf_page":10}],
+      "notes": "Table 3 reports no statistically significant differences between augmented and original models."
+    },
+    {
+      "id": "F21",
+      "found": true,
+      "P": "RCT publications in CONSORT-TM",
+      "I": "Sentence-only baseline PubMedBERT trained with UMLS-EDA augmentation",
+      "R": "Original CONSORT-TM sentence-level annotations in the evaluation folds",
+      "D": "CONSORT checklist items reported in the target sentence",
+      "T": "Not reported",
+      "context": "UMLS-EDA adds UMLS-based synonym replacement to EDA.",
+      "statement": "UMLS-EDA had the highest reported micro-F1 and macro-F1 among the baseline augmentation variants.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Micro-precision","value":"0.67","unit":"proportion","pdf_page":15,"table_or_figure":"Table 3","row":"+ UMLS-EDA","column":"Baseline PubMedBERT / Prec."},
+        {"outcome":"accuracy","measure":"Micro-recall","value":"0.65","unit":"proportion","pdf_page":15,"table_or_figure":"Table 3","row":"+ UMLS-EDA","column":"Baseline PubMedBERT / Recall"},
+        {"outcome":"accuracy","measure":"Micro-F1","value":"0.66","unit":"proportion","pdf_page":15,"table_or_figure":"Table 3","row":"+ UMLS-EDA","column":"Baseline PubMedBERT / F1"},
+        {"outcome":"accuracy","measure":"Macro-F1","value":"0.60","unit":"proportion","pdf_page":15,"table_or_figure":"Table 3","row":"+ UMLS-EDA","column":"Baseline PubMedBERT / Macro-F1"}
+      ],
+      "numbers": [],
+      "spans": [{"text":"+ UMLS-EDA","pdf_page":15},{"text":"For the baseline model (sentence text only), UMLS-EDA improves the results most (2 percentage points).","pdf_page":15}],
+      "notes": "The comparison is with the Original baseline row in Table 3. The difference was not statistically significant."
+    },
+    {
+      "id": "F25",
+      "found": true,
+      "P": "RCT publications in CONSORT-TM",
+      "I": "Best-performing contextual PubMedBERT model trained with UMLS-EDA augmentation",
+      "R": "Original CONSORT-TM sentence-level annotations in the evaluation folds",
+      "D": "CONSORT checklist items reported in the target sentence",
+      "T": "Not reported",
+      "context": "The model uses the target sentence, neighboring sentences, and section headers.",
+      "statement": "UMLS-EDA increased the contextual model's reported macro-F1, while its micro-precision, micro-recall, and micro-F1 were unchanged.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Micro-precision","value":"0.72","unit":"proportion","pdf_page":15,"table_or_figure":"Table 3","row":"+ UMLS-EDA","column":"Best-performing model / Prec."},
+        {"outcome":"accuracy","measure":"Micro-recall","value":"0.71","unit":"proportion","pdf_page":15,"table_or_figure":"Table 3","row":"+ UMLS-EDA","column":"Best-performing model / Recall"},
+        {"outcome":"accuracy","measure":"Micro-F1","value":"0.71","unit":"proportion","pdf_page":15,"table_or_figure":"Table 3","row":"+ UMLS-EDA","column":"Best-performing model / F1"},
+        {"outcome":"accuracy","measure":"Macro-F1","value":"0.66","unit":"proportion","pdf_page":15,"table_or_figure":"Table 3","row":"+ UMLS-EDA","column":"Best-performing model / Macro-F1"}
+      ],
+      "numbers": [],
+      "spans": [{"text":"+ UMLS-EDA","pdf_page":15},{"text":"The performance differences between the data augmentation method and the original models are not statistically significant.","pdf_page":15}],
+      "notes": "The prose says augmentation did not improve the best model overall. The table shows a numerical macro-F1 increase but no micro-F1 improvement and no statistically significant difference."
+    },
+    {
+      "id": "F29",
+      "found": true,
+      "P": "RCT publications in the CONSORT-TM corpus",
+      "I": "Not reported",
+      "R": "CONSORT-TM sentence-level checklist annotations",
+      "D": "Reported CONSORT checklist items",
+      "T": "Not reported",
+      "context": "Methods description of the multi-label corpus and the checklist items selected for the study.",
+      "statement": "The corpus contains both annotated and unannotated sentences, and annotated sentences may carry more than one label. Background was excluded from the analysis because it was broad and virtually always reported.",
+      "metrics": [],
+      "numbers": [
+        {"label":"RCT publications","value":"50","unit":"articles","pdf_page":6,"table_or_figure":"","row":"","column":""},
+        {"label":"Checklist items annotated in the corpus","value":"37","unit":"items","pdf_page":6,"table_or_figure":"","row":"","column":""},
+        {"label":"Total sentences","value":"10709","unit":"sentences","pdf_page":6,"table_or_figure":"","row":"","column":""},
+        {"label":"Annotated sentences","value":"4845","unit":"sentences","pdf_page":6,"table_or_figure":"","row":"","column":""},
+        {"label":"Annotated share of sentences","value":"45","unit":"%","pdf_page":6,"table_or_figure":"","row":"","column":""},
+        {"label":"Assigned labels","value":"5246","unit":"labels","pdf_page":6,"table_or_figure":"","row":"","column":""},
+        {"label":"Mean fine-grained checklist items per article","value":"27.5","unit":"items per article","pdf_page":6,"table_or_figure":"","row":"","column":""},
+        {"label":"Checklist items assessed in this study","value":"36","unit":"items","pdf_page":6,"table_or_figure":"","row":"","column":""}
+      ],
+      "spans": [{"text":"It contains a total of 10,709 sentences, 4,845 (45%) of which are annotated with 5,246 labels (i.e., a multi-label corpus).","pdf_page":6},{"text":"Each article contains an average of 27.5 out of 37 fine-grained checklist items.","pdf_page":6},{"text":"Background (2a)","pdf_page":6},{"text":"and focus on 36 items.","pdf_page":6}],
+      "notes": "Performance metrics: Not reported for this corpus-description finding."
+    },
+    {
+      "id": "F30",
+      "found": true,
+      "P": "CONSORT-TM training examples for rare checklist items and synthetic examples derived from item descriptions",
+      "I": "GPT-4 generative augmentation, GPT-4 rephrasing, EDA, and UMLS-EDA",
+      "R": "Original source sentence or checklist item description; no formal semantic-quality reference test reported",
+      "D": "Coherence and preservation of meaning in augmented sentences",
+      "T": "Not reported",
+      "context": "Qualitative comparison in Results, with an Allocation Concealment Mechanism example in the supplement.",
+      "statement": "The authors judged the GPT-4 generations coherent and the GPT-4 paraphrases generally faithful to the source. The EDA and UMLS-EDA examples illustrate edits that do not preserve meaning.",
+      "metrics": [],
+      "numbers": [],
+      "spans": [{"text":"GPT-4 is able to generate to coherent sentences in “generative” setting from the item descriptions.","pdf_page":14},{"text":"Using GPT-4 for rephrasing also seem to largely preserve the semantic content of the sentence.","pdf_page":14},{"text":"On the other hand, EDA and UMLS-EDA methods do not preserve meaning.","pdf_page":14},{"text":"EDA augmentation randomly inserts a token “randomisation” into the sentence. UMLS-EDA introduces “[mental process]” into the sample.","pdf_page":36}],
+      "notes": "Quantitative metrics for coherence or semantic preservation: Not reported. Table S5 on PDF page 36 provides illustrative examples, not scores."
+    },
+    {
+      "id": "F31",
+      "found": true,
+      "P": "Sentence-level errors made on CONSORT-TM by the best-performing PubMedBERT model",
+      "I": "Best-performing contextual PubMedBERT model",
+      "R": "Original CONSORT-TM sentence labels, including sentences with no checklist label",
+      "D": "Types of mismatch between predicted and reference CONSORT labels",
+      "T": "Not reported",
+      "context": "Supplementary error analysis; the denominator is all errors, not all sentences.",
+      "statement": "Errors included mismatched checklist labels, predictions on sentences with no reference label, and labeled sentences receiving no prediction. Some mismatches retained at least one correct label.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Wrong CONSORT label share of errors","value":"37.2","unit":"%","pdf_page":36,"table_or_figure":"","row":"","column":""},
+        {"outcome":"accuracy","measure":"Additional-label overlap share of errors","value":"8.3","unit":"%","pdf_page":36,"table_or_figure":"","row":"","column":""},
+        {"outcome":"accuracy","measure":"Missed-label overlap share of errors","value":"6.3","unit":"%","pdf_page":36,"table_or_figure":"","row":"","column":""},
+        {"outcome":"accuracy","measure":"Overlap with both missed and incorrect labels, share of errors","value":"1.1","unit":"%","pdf_page":36,"table_or_figure":"","row":"","column":""},
+        {"outcome":"accuracy","measure":"Any partial label overlap, share of errors","value":"15.7","unit":"%","pdf_page":37,"table_or_figure":"","row":"","column":""},
+        {"outcome":"accuracy","measure":"No reference label but a predicted label, share of errors","value":"29.3","unit":"%","pdf_page":37,"table_or_figure":"","row":"","column":""},
+        {"outcome":"accuracy","measure":"Reference label present but no predicted label, share of errors","value":"33.5","unit":"%","pdf_page":37,"table_or_figure":"","row":"","column":""}
+      ],
+      "numbers": [],
+      "spans": [{"text":"Most error cases involved sentences predicted to report a CONSORT item different from the original label (37.2% of errors).","pdf_page":36},{"text":"For some of these cases, the true label was among the predictions, but additional labels were predicted (8.3%). Similarly, for 6.3% of the errors, at least one true label was correctly predicted, but some other labels were missed.","pdf_page":36},{"text":"In 1.1% of the cases, there was at least one label overlap, while some labels were missed and others were incorrectly predicted.","pdf_page":36},{"text":"overlaps, accounting for 15.7% of the total number of errors could be considered less fatal.","pdf_page":37},{"text":"About 29.3% of the errors involved negative sentences that were predicted to report a CONSORT item, and the rest (33.5%) were those labeled with a CONSORT item but for which no CONSORT label was predicted.","pdf_page":37}],
+      "notes": "The partial-overlap figures describe subtypes of label mismatch; they are not additional top-level shares to add to the overall mismatch percentage."
+    },
+    {
+      "id": "F32",
+      "found": true,
+      "P": "CONSORT-TM sentences evaluated by the best-performing PubMedBERT model",
+      "I": "Best-performing contextual PubMedBERT model",
+      "R": "Original CONSORT-TM sentence-level annotations",
+      "D": "Checklist items that the model commonly confused, missed, or mislabeled",
+      "T": "Not reported",
+      "context": "Supplementary qualitative interpretation of the confusion matrix.",
+      "statement": "The most frequent confusions involved Outcome Results, Binary Outcome Results, and Ancillary Analyses, followed by the two Statistical Methods items. The authors reported lower annotator agreement for these labels and identified Interpretation as the label most often completely missed or incorrectly predicted.",
+      "metrics": [],
+      "numbers": [],
+      "spans": [{"text":"The most confusion occurred between Outcome Results (17a) and related items Binary Outcome Results (17b) and Ancillary Analyses (18). This was followed by Statistical Methods for Outcomes (12a) and Statistical Methods for Other Analyses (12b).","pdf_page":37},{"text":"We note that inter-annotator agreement for these labels was lower, as annotators often confused them as well","pdf_page":37},{"text":"The label that was most often completely missed or incorrectly predicted was Interpretation (22)","pdf_page":37},{"text":"Figure S1: Confusion matrix for the best-performing model.","pdf_page":38}],
+      "notes": "Numerical inter-annotator agreement and a summary confusion metric: Not reported in this passage. Figure S1 provides the underlying confusion matrix on PDF page 38."
+    }
+  ]
+}

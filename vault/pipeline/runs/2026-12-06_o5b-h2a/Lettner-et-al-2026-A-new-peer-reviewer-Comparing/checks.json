@@ -1,0 +1,701 @@
+[
+ {
+  "ck": "Lettner-et-al-2026-A-new-peer-reviewer-Comparing",
+  "id": "F1",
+  "tier": "primary",
+  "statement": "Across 13 RCTs, all four raters (R1, R2, CGPT, and DS) achieved 100% agreement (13/13) on JBI domains Q8 and Q9, 92.30% (12/13) on Q6, and 84.60% (11/13) on Q1, Q10, and Q12.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9785550152930793,
+    "fidelity": 0.9450018495967335,
+    "numbers_in_source": 0.9668736951398869,
+    "table_cell_matches": 0.8787761354391534,
+    "_tokens": 1377
+   },
+   "liquid": {
+    "relevancy": 0.9030013126019737,
+    "fidelity": 0.9144907845780351,
+    "numbers_in_source": 0.9126654941503798,
+    "table_cell_matches": 0.9153904042941989,
+    "_tokens": 1225
+   },
+   "baseten": {
+    "relevancy": 0.9875683491468141,
+    "fidelity": 0.9324533088603709,
+    "numbers_in_source": 0.9626731126558706,
+    "table_cell_matches": 0.8933094060543487,
+    "_tokens": 1533
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.956,
+    "fidelity": 0.931,
+    "numbers_in_source": 0.947,
+    "table_cell_matches": 0.896
+   },
+   "score": 0.896,
+   "spread": 0.085
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Lettner-et-al-2026-A-new-peer-reviewer-Comparing/crops/F1.png",
+  "sol": {
+   "id": "F1",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": true,
+   "overall": "cannot_verify",
+   "unseen": "Table 2 counts for Q1, Q8, Q9, Q10, and Q12; individual rater labels.",
+   "reason": "The crop confirms all reported percentages and the Q6 count (12/13), but it does not show the other Table 2 counts for direct verification."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Lettner-et-al-2026-A-new-peer-reviewer-Comparing",
+  "id": "F2",
+  "tier": "primary",
+  "statement": "Across 13 RCTs, four-rater agreement was lowest in interpretive JBI domains Q13 (38.46%, 5/13), Q7 (46.15%, 6/13), and Q3 (53.80%, 7/13), and moderate in Q2 (61.50%, 8/13) and Q4, Q5, and Q11 (each 69.20%, 9/13).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9809449206516561,
+    "fidelity": 0.8309644264214076,
+    "numbers_in_source": 0.9674685650335746,
+    "table_cell_matches": 0.8286225433519686,
+    "_tokens": 1467
+   },
+   "liquid": {
+    "relevancy": 0.9040091525055919,
+    "fidelity": 0.9019840383519525,
+    "numbers_in_source": 0.9501560634598604,
+    "table_cell_matches": 0.9548587322240967,
+    "_tokens": 1308
+   },
+   "baseten": {
+    "relevancy": 0.9890130573694068,
+    "fidelity": 0.9241418199787566,
+    "numbers_in_source": 0.9579122720843811,
+    "table_cell_matches": 0.8807970779778823,
+    "_tokens": 1615
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.958,
+    "fidelity": 0.886,
+    "numbers_in_source": 0.959,
+    "table_cell_matches": 0.888
+   },
+   "score": 0.886,
+   "spread": 0.126
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Lettner-et-al-2026-A-new-peer-reviewer-Comparing/crops/F2.png",
+  "sol": {
+   "id": "F2",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not identify the assessments as four-rater, the trials as randomized, or the domains as JBI items.",
+   "reason": "The highlighted prose identifies Q13, Q7, and Q3 as the lowest-agreement domains, and the visible table rows match all reported counts and percentages."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Lettner-et-al-2026-A-new-peer-reviewer-Comparing",
+  "id": "F3",
+  "tier": "primary",
+  "statement": "Relative to expert reviewer R1 across 13 RCTs, ChatGPT-4 had a mean deviation rate of 17.77%, with 0.00% deviation (0/13) in Q8, Q9, and Q11, 7.70% (1/13) in Q6 and Q10, 15.40% (2/13) in Q1, Q4, Q5, and Q12, and 38.50% (5/13) in Q2, Q3, Q7, and Q13.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9897223751978128,
+    "fidelity": 0.9219647972741362,
+    "numbers_in_source": 0.9660358576611592,
+    "table_cell_matches": 0.8992795625722566,
+    "_tokens": 2065
+   },
+   "liquid": {
+    "relevancy": 0.9301748277794349,
+    "fidelity": 0.913582502580406,
+    "numbers_in_source": 0.9373196027831473,
+    "table_cell_matches": 0.9700981429252943,
+    "_tokens": 1861
+   },
+   "baseten": {
+    "relevancy": 0.998498817743263,
+    "fidelity": 0.9669140216112958,
+    "numbers_in_source": 0.9399133498259924,
+    "table_cell_matches": 0.9046505351008906,
+    "_tokens": 2203
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.973,
+    "fidelity": 0.934,
+    "numbers_in_source": 0.948,
+    "table_cell_matches": 0.925
+   },
+   "score": 0.925,
+   "spread": 0.071
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Lettner-et-al-2026-A-new-peer-reviewer-Comparing/crops/F3.png",
+  "sol": {
+   "id": "F3",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not specify the ChatGPT version, identify R1 as an expert reviewer, or establish that the 13 cases were RCTs.",
+   "reason": "The highlighted text matches the quoted spans, and Table 3 reports 13 cases per domain and confirms every stated ChatGPT deviation count and rate relative to R1, including the 17.77% mean."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Lettner-et-al-2026-A-new-peer-reviewer-Comparing",
+  "id": "F4",
+  "tier": "primary",
+  "statement": "Relative to expert reviewer R1 across 13 RCTs, DeepSeek-R1 had a mean deviation rate of 17.18%, with 0.00% deviation (0/13) in Q8, Q9, Q11, and Q12, 7.70% (1/13) in Q6, 15.40% (2/13) in Q1, Q5, and Q10, 23.10% (3/13) in Q4, 30.80% (4/13) in Q13, and 38.50% (5/13) in Q2, Q3, and Q7.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9939816662177255,
+    "fidelity": 0.9414545238556793,
+    "numbers_in_source": 0.9735372229105199,
+    "table_cell_matches": 0.894839011624759,
+    "_tokens": 2036
+   },
+   "liquid": {
+    "relevancy": 0.9214505697180045,
+    "fidelity": 0.944991690854386,
+    "numbers_in_source": 0.9732751735277575,
+    "table_cell_matches": 0.9600333820725033,
+    "_tokens": 1830
+   },
+   "baseten": {
+    "relevancy": 0.9975273768433653,
+    "fidelity": 0.9465966702001757,
+    "numbers_in_source": 0.9149009549929797,
+    "table_cell_matches": 0.9046505351008906,
+    "_tokens": 2183
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.971,
+    "fidelity": 0.944,
+    "numbers_in_source": 0.954,
+    "table_cell_matches": 0.92
+   },
+   "score": 0.92,
+   "spread": 0.076
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Lettner-et-al-2026-A-new-peer-reviewer-Comparing/crops/F4.png",
+  "sol": {
+   "id": "F4",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop uses DeepSeek and DS without showing the exact model designation DeepSeek-R1, and it does not establish that the 13 cases were randomized controlled trials.",
+   "reason": "The highlighted quotes match, and Table 3 confirms the 17.18% mean deviation and every reported domain-specific count and rate for DS relative to R1."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Lettner-et-al-2026-A-new-peer-reviewer-Comparing",
+  "id": "F5",
+  "tier": "secondary",
+  "statement": "Relative to expert reviewer R1 across 13 RCTs, novice human reviewer R2 had a mean deviation rate of 10.66%, with 0.00% deviation (0/13) in Q8, Q9, Q10, and Q12, 7.70% (1/13) in Q4 and Q6, 15.40% (2/13) in Q1, Q3, Q5, Q7, and Q11, and 23.10% (3/13) in Q2 and Q13.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.5555131761107005,
+    "fidelity": 0.9008235220465444,
+    "numbers_in_source": 0.970758427257074,
+    "table_cell_matches": 0.7755734363349738,
+    "_tokens": 2019
+   },
+   "liquid": {
+    "relevancy": 0.4711328303885482,
+    "fidelity": 0.9050075919643709,
+    "numbers_in_source": 0.9507007028077077,
+    "table_cell_matches": 0.9239242508150917,
+    "_tokens": 1826
+   },
+   "baseten": {
+    "relevancy": 0.7549149868676283,
+    "fidelity": 0.9579122720843811,
+    "numbers_in_source": 0.9241418199787566,
+    "table_cell_matches": 0.9399133498259924,
+    "_tokens": 2170
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.594,
+    "fidelity": 0.921,
+    "numbers_in_source": 0.949,
+    "table_cell_matches": 0.88
+   },
+   "score": 0.594,
+   "spread": 0.284
+  },
+  "why_vision": [
+   "low check score"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Lettner-et-al-2026-A-new-peer-reviewer-Comparing/crops/F5.png",
+  "sol": {
+   "id": "F5",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not establish that the 13 cases were randomized controlled trials.",
+   "reason": "The highlighted passages match the quoted spans, and Table 3 confirms all R2 counts and rates, including the 10.66% mean deviation, which was the lowest relative to R1."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F5",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "That the 13 cases are RCTs is not shown in this crop.",
+   "reason": "Table 3's R2 Dev. and R2 [%] columns match every count and rate in the finding (0.00% in Q8, Q9, Q10 and Q12; 7.70% in Q4 and Q6; 15.40% in Q1, Q3, Q5, Q7 and Q11; 23.10% in Q2 and Q13), the mean of 10.66% is shown, and the highlighted text says R2 had the highest agreement with R1 (mean deviation 10.7%)."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Lettner-et-al-2026-A-new-peer-reviewer-Comparing",
+  "id": "F6",
+  "tier": "primary",
+  "statement": "ChatGPT-4 and DeepSeek-R1 agreed on 91.12% of ratings overall (154/169), reaching 100% agreement (13/13) in Q1, Q3, Q6, Q8, Q9, and Q11, 92.30% (12/13) in Q5 and Q13, 92% (12/13) in Q10, 84.60% (11/13) in Q2 and Q12, 76.90% (10/13) in Q7, and 61.54% (8/13) in Q4.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.784941916561425,
+    "fidelity": 0.9150808395524792,
+    "numbers_in_source": 0.9712891988278791,
+    "table_cell_matches": 0.7794566276717744,
+    "_tokens": 2250
+   },
+   "liquid": {
+    "relevancy": 0.7709654909046909,
+    "fidelity": 0.931661596911407,
+    "numbers_in_source": 0.9710878826478594,
+    "table_cell_matches": 0.8667675513319435,
+    "_tokens": 2040
+   },
+   "baseten": {
+    "relevancy": 0.5621765008857981,
+    "fidelity": 0.9669140216112958,
+    "numbers_in_source": 0.9626731126558706,
+    "table_cell_matches": 0.8807970779778823,
+    "_tokens": 2406
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.706,
+    "fidelity": 0.938,
+    "numbers_in_source": 0.968,
+    "table_cell_matches": 0.842
+   },
+   "score": 0.706,
+   "spread": 0.223
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Lettner-et-al-2026-A-new-peer-reviewer-Comparing/crops/F6.png",
+  "sol": {
+   "id": "F6",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": true,
+   "overall": "cannot_verify",
+   "unseen": "The labeled ChatGPT–DeepSeek agreement columns and the domain-level counts and percentages for Q2, Q5, Q10, Q12, and Q13.",
+   "reason": "The highlighted quote and overall row confirm 154/169 (91.12%), six domains with perfect agreement, and the lowest agreement in Q4 and Q7, but the crop does not show the labeled rows and columns needed to verify the remaining domain-level values."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Lettner-et-al-2026-A-new-peer-reviewer-Comparing",
+  "id": "F7",
+  "tier": "secondary",
+  "statement": "Human reviewers R1 and R2 agreed on 89.34% of ratings overall (151/169), with 100% agreement (13/13) in Q8, Q9, Q10, and Q12, 92.30% (12/13) in Q4 and Q6, 84.60% (11/13) in Q1, Q3, Q5, Q7, and Q11, and 76.90% (10/13) in Q2 and Q13.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.7855454881554381,
+    "fidelity": 0.9041156467496902,
+    "numbers_in_source": 0.9698428970889871,
+    "table_cell_matches": 0.8165912738891687,
+    "_tokens": 2261
+   },
+   "liquid": {
+    "relevancy": 0.5346236671691871,
+    "fidelity": 0.8667674698539626,
+    "numbers_in_source": 0.9538516878205946,
+    "table_cell_matches": 0.7945360810530617,
+    "_tokens": 2056
+   },
+   "baseten": {
+    "relevancy": 0.7981867777396212,
+    "fidelity": 0.9740426428022031,
+    "numbers_in_source": 0.9465966702001757,
+    "table_cell_matches": 0.9525741268224334,
+    "_tokens": 2422
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.706,
+    "fidelity": 0.915,
+    "numbers_in_source": 0.957,
+    "table_cell_matches": 0.855
+   },
+   "score": 0.706,
+   "spread": 0.264
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Lettner-et-al-2026-A-new-peer-reviewer-Comparing/crops/F7.png",
+  "sol": {
+   "id": "F7",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": true,
+   "overall": "cannot_verify",
+   "unseen": "Table 4's question-level rows, including the 13/13 counts for Q8–Q10 and Q12 and the counts and percentages for the other questions.",
+   "reason": "The crop confirms 151/169 (89.34%) overall and identifies Q8–Q10 and Q12 as having 100% agreement, but it does not show the question-level rows needed to verify the remaining numbers."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Lettner-et-al-2026-A-new-peer-reviewer-Comparing",
+  "id": "F8",
+  "tier": "primary",
+  "statement": "Kendall's tau correlations across the 169 coded ratings were highest between the two human raters (R2–R1 τ = 0.792) and between the two AI models (CGPT–DS τ = 0.787), and lower for all AI–human pairs (DS–R2 τ = 0.706, DS–R1 τ = 0.684, CGPT–R2 τ = 0.627, CGPT–R1 τ = 0.612).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9663641201592276,
+    "fidelity": 0.9256195251926659,
+    "numbers_in_source": 0.9852890486468906,
+    "_tokens": 1101
+   },
+   "liquid": {
+    "relevancy": 0.8528433115924097,
+    "fidelity": 0.9609110979082908,
+    "numbers_in_source": 0.9802989648603274,
+    "_tokens": 982
+   },
+   "baseten": {
+    "relevancy": 0.9241418199787566,
+    "fidelity": 0.9669140216112958,
+    "numbers_in_source": 0.8933094060543487,
+    "_tokens": 1247
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.914,
+    "fidelity": 0.951,
+    "numbers_in_source": 0.953
+   },
+   "score": 0.914,
+   "spread": 0.114
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Lettner-et-al-2026-A-new-peer-reviewer-Comparing/crops/F8.png",
+  "sol": {
+   "id": "F8",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The total of 169 coded ratings.",
+   "reason": "The full highlighted quote matches the supplied text, and all six τ values confirm that the human–human and AI–AI pairs rank above every AI–human pair."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Lettner-et-al-2026-A-new-peer-reviewer-Comparing",
+  "id": "F9",
+  "tier": "primary",
+  "statement": "Pearson's correlation coefficients across the 169 coded ratings were highest between the two AI models (CGPT–DS r = 0.91) and the two human raters (R2–R1 r = 0.89), followed by DS–R2 (r = 0.76), DS–R1 (r = 0.68), CGPT–R2 (r = 0.67), and CGPT–R1 (r = 0.64).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9743131633899421,
+    "fidelity": 0.9213274163311364,
+    "numbers_in_source": 0.9864146362411559,
+    "table_cell_matches": 0.9094589016939937,
+    "_tokens": 1145
+   },
+   "liquid": {
+    "relevancy": 0.790736101482614,
+    "fidelity": 0.8542882099030751,
+    "numbers_in_source": 0.9126654941503798,
+    "table_cell_matches": 0.6379381848753835,
+    "_tokens": 1042
+   },
+   "baseten": {
+    "relevancy": 0.9149009549929797,
+    "fidelity": 0.9149009549929797,
+    "numbers_in_source": 0.9465966702001757,
+    "table_cell_matches": 0.7057850278370112,
+    "_tokens": 1336
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.893,
+    "fidelity": 0.897,
+    "numbers_in_source": 0.949,
+    "table_cell_matches": 0.751
+   },
+   "score": 0.751,
+   "spread": 0.272
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Lettner-et-al-2026-A-new-peer-reviewer-Comparing/crops/F9.png",
+  "sol": {
+   "id": "F9",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop mentions 169 rated items but does not explicitly state that all 169 were used to calculate the correlations.",
+   "reason": "The quoted passages are fully visible, and Table 5 confirms all six Pearson correlations for the stated rater pairs and supports their descending order."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Lettner-et-al-2026-A-new-peer-reviewer-Comparing",
+  "id": "F10",
+  "tier": "primary",
+  "statement": "Across 169 rated items, complete decision reversals ('binary flips' between Yes and No relative to R1) were more frequent for ChatGPT-4 (15/169, 8.9%: 10 Yes-to-No and 5 No-to-Yes) and DeepSeek-R1 (13/169, 7.7%: 9 Yes-to-No and 4 No-to-Yes) than for novice reviewer R2 (4/169, 2.4%: 4 Yes-to-No and 0 No-to-Yes).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9783952732753564,
+    "fidelity": 0.9239283406227573,
+    "numbers_in_source": 0.9452859603146683,
+    "table_cell_matches": 0.9316743790506415,
+    "_tokens": 1257
+   },
+   "liquid": {
+    "relevancy": 0.837736313367815,
+    "fidelity": 0.8807794852980975,
+    "numbers_in_source": 0.9710878826478594,
+    "table_cell_matches": 0.8571425648699541,
+    "_tokens": 1184
+   },
+   "baseten": {
+    "relevancy": 0.9875683491468141,
+    "fidelity": 0.9465966702001757,
+    "numbers_in_source": 0.9241418199787566,
+    "table_cell_matches": 0.9046505351008906,
+    "_tokens": 1430
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.935,
+    "fidelity": 0.917,
+    "numbers_in_source": 0.947,
+    "table_cell_matches": 0.898
+   },
+   "score": 0.898,
+   "spread": 0.15
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Lettner-et-al-2026-A-new-peer-reviewer-Comparing/crops/F10.png",
+  "sol": {
+   "id": "F10",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The exact model versions (ChatGPT-4 and DeepSeek-R1) are not shown; the crop identifies them as CGPT (ChatGPT) and DS (DeepSeek).",
+   "reason": "The highlighted text gives all three totals and rates, and Table 6 confirms both reversal directions and that each AI model had more reversals than R2."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Lettner-et-al-2026-A-new-peer-reviewer-Comparing",
+  "id": "F11",
+  "tier": "secondary",
+  "statement": "For non-binary deviations involving Unclear/Not applicable relative to R1 in Table 6, ChatGPT-4 had 6 shifts from Yes to Unclear/NA, 0 from Unclear/NA to Yes, 8 from Unclear/NA to No, and 0 from No to Unclear/NA; DeepSeek-R1 had 7, 1, 6, and 2, respectively; and novice reviewer R2 had 5, 2, 4, and 4, respectively.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.8646438533823193,
+    "fidelity": 0.8137861719994107,
+    "numbers_in_source": 0.7645374469815028,
+    "table_cell_matches": 0.8004739744172027,
+    "_tokens": 1201
+   },
+   "liquid": {
+    "relevancy": 0.7499178209473625,
+    "fidelity": 0.9676594464131933,
+    "numbers_in_source": 0.9850004185170329,
+    "table_cell_matches": 0.86271152245847,
+    "_tokens": 1147
+   },
+   "baseten": {
+    "relevancy": 0.8807970779778823,
+    "fidelity": 0.6224593312018546,
+    "numbers_in_source": 0.679178699175393,
+    "table_cell_matches": 0.5,
+    "_tokens": 1377
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.832,
+    "fidelity": 0.801,
+    "numbers_in_source": 0.81,
+    "table_cell_matches": 0.721
+   },
+   "score": 0.721,
+   "spread": 0.363
+  },
+  "why_vision": [
+   "checks disagree"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Lettner-et-al-2026-A-new-peer-reviewer-Comparing/crops/F11.png",
+  "sol": {
+   "id": "F11",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The column headers identifying the R1 comparisons and the legend defining codes 0, 1, and 2 are not visible.",
+   "reason": "All four highlighted transition rows are fully visible, and the counts match the finding in the stated directions."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F11",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop has no column headers or code legend. It does not show which column group belongs to R2, ChatGPT-4 or DeepSeek-R1, that codes 0/1/2 mean Yes/Unclear-NA/No, or that R1 is the reference. The finding's mapping is consistent with the layout, where the 0↔2 (Yes↔No) rows are correctly left out.",
+   "reason": "The four highlighted rows are fully visible and their values (5/6/7, 2/0/1, 4/8/6, 4/0/2) match the finding's counts, so the numbers and the transition directions agree."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Lettner-et-al-2026-A-new-peer-reviewer-Comparing",
+  "id": "F12",
+  "tier": "tertiary",
+  "statement": "The evaluation corpus comprised 13 English-language orthopedic RCTs published between January 2023 and March 2025—10 from Knee Surgery, Sports Traumatology, Arthroscopy and 3 from the Journal of Experimental Orthopaedics (6 from 2023, 4 from 2024, and 3 from 2025)—with full-text lengths ranging from 5,000 to 12,000 tokens.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.5813757407530097,
+    "fidelity": 0.9388073489713845,
+    "numbers_in_source": 0.8866668380155153,
+    "table_cell_matches": 0.42730942981545283,
+    "_tokens": 1005
+   },
+   "liquid": {
+    "relevancy": 0.3230430847858857,
+    "fidelity": 0.7647844600332225,
+    "numbers_in_source": 0.8654269475643757,
+    "table_cell_matches": 0.6794797559540494,
+    "_tokens": 868
+   },
+   "baseten": {
+    "relevancy": 0.5,
+    "fidelity": 0.9706877692486436,
+    "numbers_in_source": 0.8519528019683106,
+    "table_cell_matches": 0.6513548646660542,
+    "_tokens": 1164
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.468,
+    "fidelity": 0.891,
+    "numbers_in_source": 0.868,
+    "table_cell_matches": 0.586
+   },
+   "score": 0.468,
+   "spread": 0.258
+  },
+  "why_vision": [
+   "low check score",
+   "flagged: multi_page,number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Lettner-et-al-2026-A-new-peer-reviewer-Comparing/crops/F12.png",
+  "sol": {
+   "id": "F12",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The English-language and orthopedic eligibility criteria, the table header, and the printed page numbers are not shown.",
+   "reason": "The highlighted passages show the 13-trial total, the journal and year breakdowns, the January 2023–March 2025 publication window, and the 5,000–12,000-token range."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F12",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The 'English-language' inclusion criterion is not shown, because the inclusion-criteria text is cut off below the crop. The crop also does not show that the RCTs are orthopedic beyond the journal names.",
+   "reason": "All three highlighted spans are fully visible and match, and the numbers agree with the finding: 13 RCTs, 10 from KSSTA and 3 from JEO, 6/4/3 by year (reference lists also count to 6/4/3), January 2023 to March 2025, and 5,000 to 12,000 tokens."
+  },
+  "final": "pass"
+ }
+]

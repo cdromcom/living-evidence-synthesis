@@ -1,0 +1,161 @@
+{
+ "checked_findings": 70,
+ "flagged": [
+  {
+   "paper": "Wu-et-al-2026-NovBench-Evaluating-Large-Language",
+   "id": "F15",
+   "pages": [
+    20
+   ],
+   "numbers": [
+    "3",
+    "10",
+    "0.6537",
+    "0.6964",
+    "0.6108",
+    "0.6535",
+    "0.0141",
+    "0.0429"
+   ],
+   "not_on_cited_pages": [
+    "10"
+   ],
+   "old_flag": false,
+   "old_gaps": [],
+   "statement": "On NovBench samples with substantial reviewer disagreement (confidence gap ≥ 3), all 10 evaluated model–prompt configurations showed higher semantic similarity to high-confidence reviews (0.6537 to 0.",
+   "tokens": [
+    "10"
+   ],
+   "found": [
+    0.2150602083531819
+   ],
+   "control": [
+    0.04131866746603541
+   ],
+   "images": [
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Wu-et-al-2026-NovBench-Evaluating-Large-Language/crops/F15.png",
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Wu-et-al-2026-NovBench-Evaluating-Large-Language/highlights/F15_s1_p20.png",
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Wu-et-al-2026-NovBench-Evaluating-Large-Language/highlights/F15_s2_p20.png"
+   ],
+   "result": [
+    "not found: JP check"
+   ]
+  },
+  {
+   "paper": "Wu-et-al-2026-NovBench-Evaluating-Large-Language",
+   "id": "F17",
+   "pages": [
+    6,
+    14,
+    15
+   ],
+   "numbers": [
+    "993",
+    "493",
+    "2025",
+    "500",
+    "0.93",
+    "0.93"
+   ],
+   "not_on_cited_pages": [
+    "993"
+   ],
+   "old_flag": false,
+   "old_gaps": [],
+   "statement": "On 993 peer review comments (493 novelty-related evaluations from Lu et al., 2025 plus 500 random non-novelty evaluations), zero-shot GPT-4o-mini and GPT-5 achieved the highest Accuracy (0.93) and Mac",
+   "tokens": [
+    "993"
+   ],
+   "found": [
+    0.016059554122863057
+   ],
+   "control": [
+    0.013007761568036917
+   ],
+   "images": [
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Wu-et-al-2026-NovBench-Evaluating-Large-Language/crops/F17.png",
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Wu-et-al-2026-NovBench-Evaluating-Large-Language/highlights/F17_merged_p14-15.png"
+   ],
+   "result": [
+    "not found: JP check"
+   ]
+  },
+  {
+   "paper": "Wu-et-al-2026-NovBench-Evaluating-Large-Language",
+   "id": "F18",
+   "pages": [
+    17
+   ],
+   "numbers": [
+    "5",
+    "70",
+    "1",
+    "2",
+    "2"
+   ],
+   "not_on_cited_pages": [
+    "1"
+   ],
+   "old_flag": false,
+   "old_gaps": [],
+   "statement": "Total local inference time per open-source LLM on NovBench ranged from 5 to 70 hours depending on parameter size, executed across 1 A100 80GB GPU (7B–32B models), 2 A100 80GB GPUs (70B models and Deep",
+   "tokens": [
+    "1"
+   ],
+   "found": [
+    0.21311524743086097
+   ],
+   "control": [
+    0.30072256564535776
+   ],
+   "images": [
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Wu-et-al-2026-NovBench-Evaluating-Large-Language/crops/F18.png",
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Wu-et-al-2026-NovBench-Evaluating-Large-Language/highlights/F18_s1_p17.png"
+   ],
+   "result": [
+    "too short to check by image"
+   ]
+  },
+  {
+   "paper": "Wu-et-al-2026-NovBench-Evaluating-Large-Language",
+   "id": "F19",
+   "pages": [
+    4
+   ],
+   "numbers": [
+    "1,684",
+    "2023",
+    "5.3",
+    "7.7",
+    "2020",
+    "87",
+    "6.1"
+   ],
+   "not_on_cited_pages": [
+    "2023"
+   ],
+   "old_flag": true,
+   "old_gaps": [
+    "1,684"
+   ],
+   "statement": "NovBench comprises 1,684 EMNLP 2023 papers with an average of 5.3 novelty description sentences and 7.7 novelty evaluations per paper, while the manually annotated COLING 2020 subset comprises 87 pape",
+   "tokens": [
+    "2023"
+   ],
+   "found": [
+    0.012427290807292542
+   ],
+   "control": [
+    0.01293375595075826
+   ],
+   "images": [
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Wu-et-al-2026-NovBench-Evaluating-Large-Language/crops/F19.png",
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Wu-et-al-2026-NovBench-Evaluating-Large-Language/highlights/F19_s1_p4.png",
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Wu-et-al-2026-NovBench-Evaluating-Large-Language/highlights/F19_s2_p4.png"
+   ],
+   "result": [
+    "not found: JP check"
+   ]
+  }
+ ]
+}

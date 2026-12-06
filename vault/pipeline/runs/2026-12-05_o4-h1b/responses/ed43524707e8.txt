@@ -1,0 +1,11 @@
+{
+  "slots": {
+    "P": "yes",
+    "I": "yes",
+    "R": "no",
+    "D": "unsure",
+    "O": "unsure",
+    "T": "unsure"
+  },
+  "reason": "R incorrectly includes baseline PubMedBERT as a reference test rather than a comparator; D is supported for 34 sentence-level items but the CONSORT 2010 version is not specified; O matches all five values but the table labels 0.69 as F without specifying micro-averaging; and T confirms the preprint date but not the two 2021 dates."
+}

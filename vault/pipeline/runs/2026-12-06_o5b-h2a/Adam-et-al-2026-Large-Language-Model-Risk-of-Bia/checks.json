@@ -1,0 +1,1575 @@
+[
+ {
+  "ck": "Adam-et-al-2026-Large-Language-Model-Risk-of-Bia",
+  "id": "F1",
+  "tier": "primary",
+  "statement": "For exact matches across 1,003 paper-domain pairs, GPT-5-mini achieved 64.5% (647/1,003; 95% CI 61.5-67.5) concordance with human consensus, with Gwet AC2 of 0.882 (95% CI 0.863-0.902), quadratic-weighted Cohen κ of 0.199 (95% CI 0.136-0.262), and macro F1-score of 0.311 (95% CI 0.269-0.347).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.995662727801034,
+    "fidelity": 0.9773219615407187,
+    "numbers_in_source": 0.9942158090119918,
+    "table_cell_matches": 0.9390516245458956,
+    "_tokens": 1237
+   },
+   "liquid": {
+    "relevancy": 0.9563301688810888,
+    "fidelity": 0.9738699805647778,
+    "numbers_in_source": 0.9888507653052354,
+    "table_cell_matches": 0.9309219040676728,
+    "_tokens": 1094
+   },
+   "baseten": {
+    "relevancy": 0.9980732653366725,
+    "fidelity": 0.9740426428022031,
+    "numbers_in_source": 0.9465966702001757,
+    "table_cell_matches": 0.7549149868676283,
+    "_tokens": 1425
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.983,
+    "fidelity": 0.975,
+    "numbers_in_source": 0.977,
+    "table_cell_matches": 0.875
+   },
+   "score": 0.875,
+   "spread": 0.184
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Adam-et-al-2026-Large-Language-Model-Risk-of-Bia/crops/F1.png",
+  "sol": {
+   "id": "F1",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "",
+   "reason": "Both quoted spans are fully visible, and the Results text and GPT-5-mini row in Table 2 support the exact-match comparison with human consensus and all reported values and confidence intervals."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Adam-et-al-2026-Large-Language-Model-Risk-of-Bia",
+  "id": "F2",
+  "tier": "primary",
+  "statement": "For exact matches across 1,007 paper-domain pairs, Gemini-3 achieved 50.7% (95% CI 47.7-53.8) concordance with human consensus, with Gwet AC2 of 0.891 (95% CI 0.880-0.903), quadratic-weighted Cohen κ of 0.164 (95% CI 0.102-0.226), and macro F1-score of 0.250 (95% CI 0.212-0.297).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9959130541645076,
+    "fidelity": 0.9823571234153841,
+    "numbers_in_source": 0.9959135257622489,
+    "table_cell_matches": 0.9401264422401109,
+    "_tokens": 1136
+   },
+   "liquid": {
+    "relevancy": 0.9239242508150917,
+    "fidelity": 0.9352509821717508,
+    "numbers_in_source": 0.9858308592177344,
+    "table_cell_matches": 0.9040091525055919,
+    "_tokens": 1003
+   },
+   "baseten": {
+    "relevancy": 0.9971990730328789,
+    "fidelity": 0.9626731126558706,
+    "numbers_in_source": 0.9706877692486436,
+    "table_cell_matches": 0.8670357598021706,
+    "_tokens": 1324
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.972,
+    "fidelity": 0.96,
+    "numbers_in_source": 0.984,
+    "table_cell_matches": 0.904
+   },
+   "score": 0.904,
+   "spread": 0.073
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Adam-et-al-2026-Large-Language-Model-Risk-of-Bia/crops/F2.png",
+  "sol": {
+   "id": "F2",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The column headers, the exact-match definition, the human-consensus comparator, and the weighting and averaging methods are not shown.",
+   "reason": "The full highlighted Gemini-3 row matches the quote, including the count, all four estimates, and their confidence intervals, and the finding makes no directional claim beyond those values."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Adam-et-al-2026-Large-Language-Model-Risk-of-Bia",
+  "id": "F3",
+  "tier": "primary",
+  "statement": "For partial matches (agreement in direction) across 1,003 paper-domain pairs, GPT-5-mini achieved 91.9% (95% CI 90.1-93.5) concordance with human consensus, with Gwet AC2 of 0.910 (95% CI 0.889-0.930), Cohen κ of 0.241 (95% CI 0.133-0.349), and macro F1-score of 0.614 (95% CI 0.557-0.669).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9949989992795739,
+    "fidelity": 0.9765524914460291,
+    "numbers_in_source": 0.9953893140540715,
+    "table_cell_matches": 0.9324497047900375,
+    "_tokens": 1182
+   },
+   "liquid": {
+    "relevancy": 0.9323938775841122,
+    "fidelity": 0.9345474112763977,
+    "numbers_in_source": 0.9846549800904782,
+    "table_cell_matches": 0.9323938998214539,
+    "_tokens": 1044
+   },
+   "baseten": {
+    "relevancy": 0.9989677689632452,
+    "fidelity": 0.9241418199787566,
+    "numbers_in_source": 0.9706877692486436,
+    "table_cell_matches": 0.8354835371034369,
+    "_tokens": 1368
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.975,
+    "fidelity": 0.945,
+    "numbers_in_source": 0.984,
+    "table_cell_matches": 0.9
+   },
+   "score": 0.9,
+   "spread": 0.097
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Adam-et-al-2026-Large-Language-Model-Risk-of-Bia/crops/F3.png",
+  "sol": {
+   "id": "F3",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The table headers, the definition of partial matches as agreement in direction, the identification of human consensus as the comparator, and the description of the 1,003 observations as paper-domain pairs are not visible.",
+   "reason": "The complete highlighted GPT-5-mini row matches the quote, count, and all reported estimates and confidence intervals, and the finding makes no higher-or-lower comparison."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Adam-et-al-2026-Large-Language-Model-Risk-of-Bia",
+  "id": "F4",
+  "tier": "primary",
+  "statement": "For partial matches across 1,007 paper-domain pairs, Gemini-3 achieved 95.6% (95% CI 94.2-96.8) concordance with human consensus, with Gwet AC2 of 0.954 (95% CI 0.939-0.968), Cohen κ of 0.269 (95% CI 0.118-0.419), and macro F1-score of 0.634 (95% CI 0.553-0.704).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9954951988994802,
+    "fidelity": 0.9738960970504881,
+    "numbers_in_source": 0.9932068517084776,
+    "table_cell_matches": 0.9040671058115886,
+    "_tokens": 1133
+   },
+   "liquid": {
+    "relevancy": 0.9069765896220852,
+    "fidelity": 0.9050075616367265,
+    "numbers_in_source": 0.9877837260819045,
+    "table_cell_matches": 0.953851656763251,
+    "_tokens": 997
+   },
+   "baseten": {
+    "relevancy": 0.9975273768433653,
+    "fidelity": 0.9324533088603709,
+    "numbers_in_source": 0.9669140216112958,
+    "table_cell_matches": 0.8175744761936437,
+    "_tokens": 1319
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.967,
+    "fidelity": 0.937,
+    "numbers_in_source": 0.983,
+    "table_cell_matches": 0.892
+   },
+   "score": 0.892,
+   "spread": 0.136
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Adam-et-al-2026-Large-Language-Model-Risk-of-Bia/crops/F4.png",
+  "sol": {
+   "id": "F4",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The table headers and surrounding context identifying the partial-match analysis, the human-consensus comparator, and the unit of analysis as paper-domain pairs.",
+   "reason": "The complete highlighted Gemini-3 row matches the quote, the count, and all four estimates and confidence intervals, with no directional comparison asserted."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Adam-et-al-2026-Large-Language-Model-Risk-of-Bia",
+  "id": "F5",
+  "tier": "primary",
+  "statement": "GPT-5-mini exact-match concordance with human consensus varied widely across the 8 NavGuide domains, lowest in domain 1 (selection bias: 28.3%, n=36 in Figure 1; 28.1%, 36/128 in text) and highest in domain 4 (outcome assessment: 90.5%, 114/126) and domain 8 (conflict of interest: 90.3%, n=112). In the other domains, exact-match concordance was 81.7% (n=103) in domain 2, 68.5% (n=87) in domain 3, 53.2% (n=67) in domain 7, 51.2% (n=63) in domain 6, and 50.8% (n=65) in domain 5.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9918864849983005,
+    "fidelity": 0.8656009698900737,
+    "numbers_in_source": 0.9060310753822115,
+    "table_cell_matches": 0.8221917795172575,
+    "_tokens": 1613
+   },
+   "liquid": {
+    "relevancy": 0.9455895111151161,
+    "fidelity": 0.9309219040676728,
+    "numbers_in_source": 0.9828068817689368,
+    "table_cell_matches": 0.79828460332889,
+    "_tokens": 1510
+   },
+   "baseten": {
+    "relevancy": 0.9989677689632452,
+    "fidelity": 0.9465966702001757,
+    "numbers_in_source": 0.8933094060543487,
+    "table_cell_matches": 0.7310585786300049,
+    "_tokens": 1776
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.979,
+    "fidelity": 0.914,
+    "numbers_in_source": 0.927,
+    "table_cell_matches": 0.784
+   },
+   "score": 0.784,
+   "spread": 0.091
+  },
+  "why_vision": [
+   "flagged: multi_page,number_not_in_pdf_text"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Adam-et-al-2026-Large-Language-Model-Risk-of-Bia/crops/F5.png",
+  "sol": {
+   "id": "F5",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Figure 1 values: domain 1's 28.3%, the rates and counts for domains 2, 3, 5, 6, 7, and 8, and domain 8's near-tie with domain 4; the identification of human consensus as the comparator.",
+   "reason": "The full highlighted quote matches and reports that exact-match concordance across the eight domains ranged from 28.1% (36/128) in domain 1 to 90.5% (114/126) in domain 4."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Adam-et-al-2026-Large-Language-Model-Risk-of-Bia",
+  "id": "F6",
+  "tier": "primary",
+  "statement": "Across the 8 NavGuide domains, GPT-5-mini partial-match concordance with human consensus ranged from 75.6% in domain 1 (selection bias) to 99.2% in domain 3 (exposure assessment), with several domains exceeding 95%.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9915923670032162,
+    "fidelity": 0.8848839233932699,
+    "numbers_in_source": 0.9774869385989123,
+    "_tokens": 693
+   },
+   "liquid": {
+    "relevancy": 0.9214505441843696,
+    "fidelity": 0.9642403727711325,
+    "numbers_in_source": 0.9848286620243764,
+    "_tokens": 623
+   },
+   "baseten": {
+    "relevancy": 0.9989677689632452,
+    "fidelity": 0.9626731126558706,
+    "numbers_in_source": 0.9046505351008906,
+    "_tokens": 837
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.971,
+    "fidelity": 0.937,
+    "numbers_in_source": 0.956
+   },
+   "score": 0.937,
+   "spread": 0.08
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Adam-et-al-2026-Large-Language-Model-Risk-of-Bia/crops/F6.png",
+  "sol": {
+   "id": "F6",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The total of 8 NavGuide domains, the GPT-5-mini model attribution, the human consensus comparator, and the names of domains 1 and 3.",
+   "reason": "The full highlighted quote matches and confirms that partial-match concordance ranged from 75.6% in domain 1 to 99.2% in domain 3, with several domains above 95%."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Adam-et-al-2026-Large-Language-Model-Risk-of-Bia",
+  "id": "F7",
+  "tier": "secondary",
+  "statement": "LLMs assessed 124 to 128 citations per domain across 8 NavGuide domains (1,007 paper-domain pairs total), excluding 12 citations for at least one domain due to missing or misformatted passages; human consensus ratings were 924 low, 58 probably low, 25 probably high, and 0 high RoB.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.7418663667477075,
+    "fidelity": 0.5500296280009198,
+    "numbers_in_source": 0.9177261114820714,
+    "_tokens": 849
+   },
+   "liquid": {
+    "relevancy": 0.6794797559540496,
+    "fidelity": 0.7668575607527579,
+    "numbers_in_source": 0.9286581894219048,
+    "_tokens": 758
+   },
+   "baseten": {
+    "relevancy": 0.679178699175393,
+    "fidelity": 0.9669140216112958,
+    "numbers_in_source": 0.9465966702001757,
+    "_tokens": 1008
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.7,
+    "fidelity": 0.761,
+    "numbers_in_source": 0.931
+   },
+   "score": 0.7,
+   "spread": 0.417
+  },
+  "why_vision": [
+   "checks disagree"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Adam-et-al-2026-Large-Language-Model-Risk-of-Bia/crops/F7.png",
+  "sol": {
+   "id": "F7",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "",
+   "reason": "Both quoted spans are visible and match, and the crop confirms the assessment counts, the reasons 12 citations could not be assessed in at least one domain, and the human consensus ratings, including zero high-risk pairs."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F7",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "",
+   "reason": "Both highlighted spans are complete and match the quotes, and the crop shows 124-128, 8 domains, 1007 pairs, 12 citations, and 924/58/25/0 for low/probably low/probably high/high. The 12-citation sentence and the 1007 total sit just outside the highlight but are legible in the crop."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Adam-et-al-2026-Large-Language-Model-Risk-of-Bia",
+  "id": "F8",
+  "tier": "secondary",
+  "statement": "For exact matches across 1,007 paper-domain pairs, Human 1 achieved 87.5% (n=881; 95% CI 85.4-89.5) concordance with final human consensus, with Gwet AC2 of 0.975 (95% CI 0.969-0.981), Cohen κ of 0.399 (95% CI 0.286-0.513), and macro F1-score of 0.449 (95% CI 0.394-0.650).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.6730884367514455,
+    "fidelity": 0.8908102109703762,
+    "numbers_in_source": 0.9709229502680993,
+    "table_cell_matches": 0.8619284124029281,
+    "_tokens": 1175
+   },
+   "liquid": {
+    "relevancy": 0.6053265624250739,
+    "fidelity": 0.9331189188244435,
+    "numbers_in_source": 0.9850004185170329,
+    "table_cell_matches": 0.9263261869667495,
+    "_tokens": 1031
+   },
+   "baseten": {
+    "relevancy": 0.679178699175393,
+    "fidelity": 0.9324533088603709,
+    "numbers_in_source": 0.8933094060543487,
+    "table_cell_matches": 0.8175744761936437,
+    "_tokens": 1362
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.653,
+    "fidelity": 0.919,
+    "numbers_in_source": 0.95,
+    "table_cell_matches": 0.869
+   },
+   "score": 0.653,
+   "spread": 0.109
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Adam-et-al-2026-Large-Language-Model-Risk-of-Bia/crops/F8.png",
+  "sol": {
+   "id": "F8",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The exact-match count (881), the paper-domain pair description, and the final human consensus comparator are not shown in the crop.",
+   "reason": "The full highlighted Human 1 row matches the quote and reports 1,007, 87.5% concordance, and all three agreement metrics with their stated confidence intervals."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Adam-et-al-2026-Large-Language-Model-Risk-of-Bia",
+  "id": "F9",
+  "tier": "secondary",
+  "statement": "For exact matches across 1,006 paper-domain pairs, Human 2 achieved 91.4% (n=919; 95% CI 89.6-93.1) concordance with final human consensus, with Gwet AC2 of 0.984 (95% CI 0.980-0.989), Cohen κ of 0.597 (95% CI 0.497-0.696), and macro F1-score of 0.527 (95% CI 0.475-0.754).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.6477638385639944,
+    "fidelity": 0.9154572901563828,
+    "numbers_in_source": 0.9709175650388258,
+    "table_cell_matches": 0.8194663754115964,
+    "_tokens": 1181
+   },
+   "liquid": {
+    "relevancy": 0.5886412999748188,
+    "fidelity": 0.901984069540352,
+    "numbers_in_source": 0.9798474677826143,
+    "table_cell_matches": 0.8945938446106848,
+    "_tokens": 1038
+   },
+   "baseten": {
+    "relevancy": 0.7310585786300049,
+    "fidelity": 0.9149009549929797,
+    "numbers_in_source": 0.9324533088603709,
+    "table_cell_matches": 0.8175744761936437,
+    "_tokens": 1368
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.656,
+    "fidelity": 0.911,
+    "numbers_in_source": 0.961,
+    "table_cell_matches": 0.844
+   },
+   "score": 0.656,
+   "spread": 0.142
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Adam-et-al-2026-Large-Language-Model-Risk-of-Bia/crops/F9.png",
+  "sol": {
+   "id": "F9",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The exact-match count (919), the final human consensus comparator, and the description of the 1,006 observations as paper-domain pairs are not shown.",
+   "reason": "The highlighted Human 2 row shows the full quote and matches the denominator, concordance percentage, agreement scores, and all four confidence intervals."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Adam-et-al-2026-Large-Language-Model-Risk-of-Bia",
+  "id": "F10",
+  "tier": "secondary",
+  "statement": "Between the two human reviewers across 1,006 paper-domain pairs, exact-match concordance was 81.2% (n=817; 95% CI 78.8-83.6), with Gwet AC2 of 0.964 (95% CI 0.957-0.971), Cohen κ of 0.138 (95% CI 0.044-0.232), and macro F1-score of 0.322 (95% CI 0.269-0.457).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.7975586556160803,
+    "fidelity": 0.8753175139459609,
+    "numbers_in_source": 0.9531455671190386,
+    "table_cell_matches": 0.9289655469968403,
+    "_tokens": 1207
+   },
+   "liquid": {
+    "relevancy": 0.6352639659524878,
+    "fidelity": 0.918037903591038,
+    "numbers_in_source": 0.975852047628136,
+    "table_cell_matches": 0.9352509821717508,
+    "_tokens": 1065
+   },
+   "baseten": {
+    "relevancy": 0.7057850278370112,
+    "fidelity": 0.9149009549929797,
+    "numbers_in_source": 0.9324533088603709,
+    "table_cell_matches": 0.8175744761936437,
+    "_tokens": 1397
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.713,
+    "fidelity": 0.903,
+    "numbers_in_source": 0.954,
+    "table_cell_matches": 0.894
+   },
+   "score": 0.713,
+   "spread": 0.162
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Adam-et-al-2026-Large-Language-Model-Risk-of-Bia/crops/F10.png",
+  "sol": {
+   "id": "F10",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The exact-match count (n=817) is reported in the Results text, which is outside the crop.",
+   "reason": "The complete highlighted Human 1–Human 2 row matches the quote and shows the stated total, concordance, agreement metrics, and confidence intervals."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Adam-et-al-2026-Large-Language-Model-Risk-of-Bia",
+  "id": "F11",
+  "tier": "secondary",
+  "statement": "For partial matches across 1,007 paper-domain pairs, Human 1 achieved 97.9% (n=986; 95% CI 96.8-98.7) concordance with final human consensus, with Gwet AC2 of 0.978 (95% CI 0.969-0.988), Cohen κ of 0.478 (95% CI 0.287-0.668), and macro F1-score of 0.739 (95% CI 0.632-0.830).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.5728385262430065,
+    "fidelity": 0.8839745457504097,
+    "numbers_in_source": 0.9692150619461728,
+    "table_cell_matches": 0.8090449140182933,
+    "_tokens": 1171
+   },
+   "liquid": {
+    "relevancy": 0.44531098585385875,
+    "fidelity": 0.9206098227206126,
+    "numbers_in_source": 0.9830011260998982,
+    "table_cell_matches": 0.9079473065198395,
+    "_tokens": 1023
+   },
+   "baseten": {
+    "relevancy": 0.5926665999540697,
+    "fidelity": 0.9046505351008906,
+    "numbers_in_source": 0.8933094060543487,
+    "table_cell_matches": 0.8175744761936437,
+    "_tokens": 1356
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.537,
+    "fidelity": 0.903,
+    "numbers_in_source": 0.949,
+    "table_cell_matches": 0.845
+   },
+   "score": 0.537,
+   "spread": 0.147
+  },
+  "why_vision": [
+   "low check score"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Adam-et-al-2026-Large-Language-Model-Risk-of-Bia/crops/F11.png",
+  "sol": {
+   "id": "F11",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The count of 986 matches is reported in the Results text; the crop also does not show the paper-domain unit, the partial-match context, or the final human consensus comparator.",
+   "reason": "The complete highlighted Human 1 row matches the quote and shows all values and confidence intervals attributed to that row."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F11",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Column headers are not in the crop, so the mapping of the values to concordance, Gwet AC2, Cohen κ and macro F1 is not visible. The n=986 figure is also not shown, though it is consistent with 97.9% of 1007. The 'partial matches' subset and 'final human consensus' comparator are not shown either.",
+   "reason": "The full Human 1 row is visible and matches the quote, with 1007, 97.9 (96.8-98.7), 0.978 (0.969-0.988), 0.478 (0.287-0.668) and 0.739 (0.632-0.830) all present at the stated values, and the finding makes no directional claim that the row contradicts."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Adam-et-al-2026-Large-Language-Model-Risk-of-Bia",
+  "id": "F12",
+  "tier": "secondary",
+  "statement": "For partial matches across 1,006 paper-domain pairs, Human 2 achieved 98.6% (n=992; 95% CI 97.7-99.2) concordance with final human consensus, with Gwet AC2 of 0.986 (95% CI 0.978-0.993), Cohen κ of 0.643 (95% CI 0.469-0.817), and macro F1-score of 0.821 (95% CI 0.724-0.898).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.6008031099630724,
+    "fidelity": 0.855630286078744,
+    "numbers_in_source": 0.9549474740585203,
+    "table_cell_matches": 0.7906125836155296,
+    "_tokens": 1177
+   },
+   "liquid": {
+    "relevancy": 0.42542235197607536,
+    "fidelity": 0.9352509821717508,
+    "numbers_in_source": 0.9866159479107569,
+    "table_cell_matches": 0.8999210573191072,
+    "_tokens": 1030
+   },
+   "baseten": {
+    "relevancy": 0.7057850278370112,
+    "fidelity": 0.9241418199787566,
+    "numbers_in_source": 0.9046505351008906,
+    "table_cell_matches": 0.8670357598021706,
+    "_tokens": 1362
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.577,
+    "fidelity": 0.905,
+    "numbers_in_source": 0.949,
+    "table_cell_matches": 0.853
+   },
+   "score": 0.577,
+   "spread": 0.28
+  },
+  "why_vision": [
+   "low check score",
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Adam-et-al-2026-Large-Language-Model-Risk-of-Bia/crops/F12.png",
+  "sol": {
+   "id": "F12",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not show the partial-match count (n=992), the table headings identifying the metrics and unit of analysis, or the context identifying final human consensus as the comparator.",
+   "reason": "The complete highlighted Human 2 row matches the quote and all values and confidence intervals attributed to that row, with no contradictory comparison."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F12",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop shows no column headers or caption. It does not show that the metrics are concordance, Gwet AC2, Cohen κ and macro F1, nor that this table covers partial matches. It also does not show n=992 (which is consistent with 98.6% of 1,006) or that the comparator is the final human consensus.",
+   "reason": "The highlighted Human 2 row is fully visible and gives 1006, 98.6 (97.7-99.2), 0.986 (0.978-0.993), 0.643 (0.469-0.817) and 0.821 (0.724-0.898), all matching the finding, and nothing in the crop contradicts it."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Adam-et-al-2026-Large-Language-Model-Risk-of-Bia",
+  "id": "F13",
+  "tier": "secondary",
+  "statement": "Between the two human reviewers across 1,006 paper-domain pairs, partial-match concordance was 97.5% (n=981; 95% CI 96.6-98.5), with Gwet AC2 of 0.974 (95% CI 0.964-0.985), Cohen κ of 0.181 (95% CI -0.008-0.370), and macro F1-score of 0.590 (95% CI 0.494-0.683).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.7882014947371889,
+    "fidelity": 0.9140534453801608,
+    "numbers_in_source": 0.977762408821849,
+    "table_cell_matches": 0.9077234720546584,
+    "_tokens": 1204
+   },
+   "liquid": {
+    "relevancy": 0.6641901297056614,
+    "fidelity": 0.9135824747290064,
+    "numbers_in_source": 0.9774336319307262,
+    "table_cell_matches": 0.9479200511294898,
+    "_tokens": 1057
+   },
+   "baseten": {
+    "relevancy": 0.679178699175393,
+    "fidelity": 0.9465966702001757,
+    "numbers_in_source": 0.9324533088603709,
+    "table_cell_matches": 0.8670357598021706,
+    "_tokens": 1391
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.711,
+    "fidelity": 0.925,
+    "numbers_in_source": 0.963,
+    "table_cell_matches": 0.908
+   },
+   "score": 0.711,
+   "spread": 0.124
+  },
+  "why_vision": [
+   "flagged: multi_page,number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Adam-et-al-2026-Large-Language-Model-Risk-of-Bia/crops/F13.png",
+  "sol": {
+   "id": "F13",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The partial-match count (n=981) is reported separately in the Results text.",
+   "reason": "The complete highlighted Human 1–Human 2 row matches the quote and shows the reported total, concordance, agreement metrics, and confidence intervals."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Adam-et-al-2026-Large-Language-Model-Risk-of-Bia",
+  "id": "F14",
+  "tier": "secondary",
+  "statement": "GPT-5-mini was systematically more stringent than human reviewers, assigning a higher RoB rating in 32.6% (327/1,003) of assessments, the same rating in 64.5% (647/1,003), and a less stringent rating in only 2.9% (29/1,003).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9696208638381262,
+    "fidelity": 0.930135943631068,
+    "numbers_in_source": 0.9851919452013737,
+    "_tokens": 854
+   },
+   "liquid": {
+    "relevancy": 0.8978195100129135,
+    "fidelity": 0.8585521653752871,
+    "numbers_in_source": 0.9841220848225284,
+    "_tokens": 760
+   },
+   "baseten": {
+    "relevancy": 0.9465966702001757,
+    "fidelity": 0.9626731126558706,
+    "numbers_in_source": 0.9669140216112958,
+    "_tokens": 1008
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.938,
+    "fidelity": 0.917,
+    "numbers_in_source": 0.979
+   },
+   "score": 0.917,
+   "spread": 0.104
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Adam-et-al-2026-Large-Language-Model-Risk-of-Bia/crops/F14.png",
+  "sol": {
+   "id": "F14",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "",
+   "reason": "The full highlighted quote confirms that GPT-5-mini rated risk of bias more stringently in 32.6% (327/1,003) of assessments, identically in 64.5% (647/1,003), and less stringently in 2.9% (29/1,003)."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Adam-et-al-2026-Large-Language-Model-Risk-of-Bia",
+  "id": "F15",
+  "tier": "secondary",
+  "statement": "When human consensus was rated 'low' RoB (n=924), GPT-5-mini achieved 66.2% (612/924) exact-match concordance, 93.6% (865/924) partial-match concordance, and 6.4% (59/924) directional disagreement.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9738355380793198,
+    "fidelity": 0.8827019571654211,
+    "numbers_in_source": 0.9802771845957912,
+    "table_cell_matches": 0.7565531121565883,
+    "_tokens": 885
+   },
+   "liquid": {
+    "relevancy": 0.8867164275257219,
+    "fidelity": 0.8680967548287383,
+    "numbers_in_source": 0.9642403849351132,
+    "table_cell_matches": 0.6943934713380893,
+    "_tokens": 791
+   },
+   "baseten": {
+    "relevancy": 0.9579122720843811,
+    "fidelity": 0.9579122720843811,
+    "numbers_in_source": 0.9579122720843811,
+    "table_cell_matches": 0.7057850278370112,
+    "_tokens": 1062
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.939,
+    "fidelity": 0.903,
+    "numbers_in_source": 0.967,
+    "table_cell_matches": 0.719
+   },
+   "score": 0.719,
+   "spread": 0.09
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Adam-et-al-2026-Large-Language-Model-Risk-of-Bia/crops/F15.png",
+  "sol": {
+   "id": "F15",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Figure 1's directional disagreement count and percentage (59/924, 6.4%).",
+   "reason": "The complete highlighted quote confirms that exact-match concordance was highest for the low-RoB group and reports the stated exact- and partial-match values."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Adam-et-al-2026-Large-Language-Model-Risk-of-Bia",
+  "id": "F16",
+  "tier": "secondary",
+  "statement": "When human consensus was rated 'probably low' RoB (n=58), GPT-5-mini achieved 39.7% (23/58) exact-match concordance, 72.4% (42/58) partial-match concordance, and 27.6% (16/58) directional disagreement.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9723577798940396,
+    "fidelity": 0.9252420955304624,
+    "numbers_in_source": 0.9784259738313539,
+    "table_cell_matches": 0.8152209970347747,
+    "_tokens": 894
+   },
+   "liquid": {
+    "relevancy": 0.9040090912803838,
+    "fidelity": 0.8745753728572261,
+    "numbers_in_source": 0.9642403727711325,
+    "table_cell_matches": 0.7065193655222187,
+    "_tokens": 804
+   },
+   "baseten": {
+    "relevancy": 0.9669140216112958,
+    "fidelity": 0.9324533088603709,
+    "numbers_in_source": 0.9399133498259924,
+    "table_cell_matches": 0.6513548646660542,
+    "_tokens": 1072
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.948,
+    "fidelity": 0.911,
+    "numbers_in_source": 0.961,
+    "table_cell_matches": 0.724
+   },
+   "score": 0.724,
+   "spread": 0.164
+  },
+  "why_vision": [
+   "flagged: number_not_in_pdf_text"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Adam-et-al-2026-Large-Language-Model-Risk-of-Bia/crops/F16.png",
+  "sol": {
+   "id": "F16",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Figure 1's directional disagreement result (16/58, 27.6%) is not shown in this crop.",
+   "reason": "The full highlighted quote matches and confirms that partial-match concordance (42/58, 72.4%) was higher than exact-match concordance (23/58, 39.7%) for the “probably low” subgroup."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Adam-et-al-2026-Large-Language-Model-Risk-of-Bia",
+  "id": "F17",
+  "tier": "secondary",
+  "statement": "When human consensus was rated 'probably high' RoB (n=25), GPT-5-mini achieved 48% (12/25) exact-match concordance, 60% (15/25) partial-match concordance, and 40% (10/25) directional disagreement.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9691213641384483,
+    "fidelity": 0.90183915284068,
+    "numbers_in_source": 0.975484713291011,
+    "table_cell_matches": 0.7704828325443471,
+    "_tokens": 876
+   },
+   "liquid": {
+    "relevancy": 0.9040091218929922,
+    "fidelity": 0.9162814528697952,
+    "numbers_in_source": 0.974162537801194,
+    "table_cell_matches": 0.7366861636192578,
+    "_tokens": 786
+   },
+   "baseten": {
+    "relevancy": 0.9324533088603709,
+    "fidelity": 0.9046505351008906,
+    "numbers_in_source": 0.9324533088603709,
+    "table_cell_matches": 0.6513548646660542,
+    "_tokens": 1054
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.935,
+    "fidelity": 0.908,
+    "numbers_in_source": 0.961,
+    "table_cell_matches": 0.72
+   },
+   "score": 0.72,
+   "spread": 0.119
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Adam-et-al-2026-Large-Language-Model-Risk-of-Bia/crops/F17.png",
+  "sol": {
+   "id": "F17",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Figure 1’s directional disagreement result (10/25, 40%) is not shown.",
+   "reason": "The full highlighted quote matches and confirms that exact-match concordance (12/25, 48%) was lower than partial-match concordance (15/25, 60%) for “probably high” ratings."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Adam-et-al-2026-Large-Language-Model-Risk-of-Bia",
+  "id": "F18",
+  "tier": "secondary",
+  "statement": "Across 5 independent runs on 1,019 paper-domain pairs, GPT-5-mini produced identical ratings in 62% (632/1,019) and consistent direction in 90% (917/1,019), while 4% yielded three or more distinct labels. Domain exact-match consistency ranged from 32% (41/127, domain 1) to 90% (113/126, domain 8), and partial-match consistency ranged from 71% (90/127, domain 1) to 98% (124/127, domain 2).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9602243226719562,
+    "fidelity": 0.878836875305844,
+    "numbers_in_source": 0.9272530448505582,
+    "table_cell_matches": 0.7084947042451369,
+    "_tokens": 1532
+   },
+   "liquid": {
+    "relevancy": 0.762698565804884,
+    "fidelity": 0.9379953310776923,
+    "numbers_in_source": 0.982007864115636,
+    "table_cell_matches": 0.879560243269102,
+    "_tokens": 1420
+   },
+   "baseten": {
+    "relevancy": 0.9626731126558706,
+    "fidelity": 0.7549149868676283,
+    "numbers_in_source": 0.9046505351008906,
+    "table_cell_matches": 0.9046505351008906,
+    "_tokens": 1739
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.895,
+    "fidelity": 0.857,
+    "numbers_in_source": 0.938,
+    "table_cell_matches": 0.831
+   },
+   "score": 0.831,
+   "spread": 0.2
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Adam-et-al-2026-Large-Language-Model-Risk-of-Bia/crops/F18.png",
+  "sol": {
+   "id": "F18",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": true,
+   "overall": "cannot_verify",
+   "unseen": "The domain rows of Table 4, including domain 1's partial-match rate of 71% (90/127) and confirmation that domain 1 is the 32% (41/127) exact-match endpoint.",
+   "reason": "The highlighted quote and overall figures match, and the visible comparisons agree with the finding, but the crop ends after the Overall row, so the domain-level ranges cannot be fully verified."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Adam-et-al-2026-Large-Language-Model-Risk-of-Bia",
+  "id": "F19",
+  "tier": "secondary",
+  "statement": "Across 5 independent runs on 1,021 paper-domain pairs, Gemini-3 produced identical ratings in 59% (602/1,021) and consistent direction in 95% (971/1,021). Domain exact-match consistency ranged from 42% (53/127, domain 1) to 96% (122/127, domain 8), and partial-match consistency ranged from 86% (109/127, domain 1) to 100% (128/128 in domains 2, 4, and 7).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9526498107339301,
+    "fidelity": 0.7499426894743921,
+    "numbers_in_source": 0.8795075283537832,
+    "table_cell_matches": 0.7136093970306103,
+    "_tokens": 1536
+   },
+   "liquid": {
+    "relevancy": 0.7868847525691391,
+    "fidelity": 0.8923937739382226,
+    "numbers_in_source": 0.9680192655977977,
+    "table_cell_matches": 0.8978194776494809,
+    "_tokens": 1404
+   },
+   "baseten": {
+    "relevancy": 0.9399133498259924,
+    "fidelity": 0.7772998611746911,
+    "numbers_in_source": 0.9149009549929797,
+    "table_cell_matches": 0.9324533088603709,
+    "_tokens": 1735
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.893,
+    "fidelity": 0.807,
+    "numbers_in_source": 0.921,
+    "table_cell_matches": 0.848
+   },
+   "score": 0.807,
+   "spread": 0.219
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Adam-et-al-2026-Large-Language-Model-Risk-of-Bia/crops/F19.png",
+  "sol": {
+   "id": "F19",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The statement that there were five independent runs and the column headers identifying Gemini-3 and defining exact and partial agreement are outside the crop.",
+   "reason": "Both highlighted rows match the quote, and the visible table entries support the reported overall values and domain-level ranges."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Adam-et-al-2026-Large-Language-Model-Risk-of-Bia",
+  "id": "F20",
+  "tier": "secondary",
+  "statement": "Across 5 GPT-5-mini runs (n=1,019), at least one run matched human consensus in 78% (795/1,019) for exact match and 94% (958/1,019) for partial match, while majority voting yielded 64% (652/1,019) exact match and 89% (907/1,019) partial match, showing little impact versus a single run.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.952021296162213,
+    "fidelity": 0.6974970504797271,
+    "numbers_in_source": 0.9255819597593513,
+    "table_cell_matches": 0.8983208668309854,
+    "_tokens": 1252
+   },
+   "liquid": {
+    "relevancy": 0.8694147753882666,
+    "fidelity": 0.7089106089513957,
+    "numbers_in_source": 0.9479200685451397,
+    "table_cell_matches": 0.7907361598571351,
+    "_tokens": 1129
+   },
+   "baseten": {
+    "relevancy": 0.9399133498259924,
+    "fidelity": 0.7310585786300049,
+    "numbers_in_source": 0.8933094060543487,
+    "table_cell_matches": 0.7549149868676283,
+    "_tokens": 1450
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.92,
+    "fidelity": 0.712,
+    "numbers_in_source": 0.922,
+    "table_cell_matches": 0.815
+   },
+   "score": 0.712,
+   "spread": 0.143
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Adam-et-al-2026-Large-Language-Model-Risk-of-Bia/crops/F20.png",
+  "sol": {
+   "id": "F20",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The five-run count, the GPT-5-mini and match-type column headers, and the single-run baseline needed to assess the claim of little impact.",
+   "reason": "Both quoted rows are fully visible and show the stated counts and percentages, with any-run agreement higher than majority-vote agreement for both match types."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Adam-et-al-2026-Large-Language-Model-Risk-of-Bia",
+  "id": "F21",
+  "tier": "secondary",
+  "statement": "Across 5 Gemini-3 runs (n=1,021), at least one run matched human consensus in 75% (767/1,021) for exact match and 97% (991/1,021) for partial match, while majority voting yielded 54% (552/1,021) exact match and 96% (981/1,021) partial match.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.964391370474909,
+    "fidelity": 0.872253996859688,
+    "numbers_in_source": 0.917612268661099,
+    "table_cell_matches": 0.8474724852037625,
+    "_tokens": 1216
+   },
+   "liquid": {
+    "relevancy": 0.8720173250786872,
+    "fidelity": 0.9098614678986585,
+    "numbers_in_source": 0.9568104110251615,
+    "table_cell_matches": 0.7750223364051672,
+    "_tokens": 1096
+   },
+   "baseten": {
+    "relevancy": 0.9324533088603709,
+    "fidelity": 0.9324533088603709,
+    "numbers_in_source": 0.9579122720843811,
+    "table_cell_matches": 0.7310585786300049,
+    "_tokens": 1414
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.923,
+    "fidelity": 0.905,
+    "numbers_in_source": 0.944,
+    "table_cell_matches": 0.785
+   },
+   "score": 0.785,
+   "spread": 0.116
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Adam-et-al-2026-Large-Language-Model-Risk-of-Bia/crops/F21.png",
+  "sol": {
+   "id": "F21",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The five-run count and the column headers identifying Gemini-3 and the exact- and partial-match metrics are not shown.",
+   "reason": "Both quoted rows are fully visible, and the reported values agree with the crop: at-least-one-run agreement is higher than majority-vote agreement for both exact match (75% vs. 54%) and partial match (97% vs. 96%)."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Adam-et-al-2026-Large-Language-Model-Risk-of-Bia",
+  "id": "F22",
+  "tier": "secondary",
+  "statement": "In the full-text passage retrieval analysis (excluding 341 assessments where humans or the LLM selected no passage), GPT-5-mini achieved a median best-match embedding cosine similarity of 0.92 with human-selected passages (domain-level medians 0.87 to 0.97).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9248253211281862,
+    "fidelity": 0.986617416972194,
+    "numbers_in_source": 0.9935886286793889,
+    "_tokens": 726
+   },
+   "liquid": {
+    "relevancy": 0.7411462613828107,
+    "fidelity": 0.9523008890745357,
+    "numbers_in_source": 0.9917683661009711,
+    "_tokens": 655
+   },
+   "baseten": {
+    "relevancy": 0.8519528019683106,
+    "fidelity": 0.9579122720843811,
+    "numbers_in_source": 0.9465966702001757,
+    "_tokens": 892
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.839,
+    "fidelity": 0.966,
+    "numbers_in_source": 0.977
+   },
+   "score": 0.839,
+   "spread": 0.184
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Adam-et-al-2026-Large-Language-Model-Risk-of-Bia/crops/F22.png",
+  "sol": {
+   "id": "F22",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not explicitly identify the analysis as full-text passage retrieval or the similarity metric as embedding cosine similarity.",
+   "reason": "The highlighted text shows the complete quote and confirms the 341 exclusions, GPT-5-mini’s overall median of 0.92, and the domain-level median range of 0.87 to 0.97."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Adam-et-al-2026-Large-Language-Model-Risk-of-Bia",
+  "id": "F23",
+  "tier": "secondary",
+  "statement": "When GPT-5-mini assessed RoB using passages it retrieved itself from full-text PDFs (n=1,006), exact-match concordance with human consensus was 74.4% (748/1,006), with Cohen κ of 0.204, Gwet AC2 of 0.917, and F1-score of 0.497.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9783322075575575,
+    "fidelity": 0.9242169988892185,
+    "numbers_in_source": 0.9696556501021976,
+    "_tokens": 937
+   },
+   "liquid": {
+    "relevancy": 0.9231077211580132,
+    "fidelity": 0.9255334326620509,
+    "numbers_in_source": 0.9741625466804935,
+    "_tokens": 831
+   },
+   "baseten": {
+    "relevancy": 0.9669140216112958,
+    "fidelity": 0.9324533088603709,
+    "numbers_in_source": 0.9465966702001757,
+    "_tokens": 1095
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.956,
+    "fidelity": 0.927,
+    "numbers_in_source": 0.963
+   },
+   "score": 0.927,
+   "spread": 0.055
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Adam-et-al-2026-Large-Language-Model-Risk-of-Bia/crops/F23.png",
+  "sol": {
+   "id": "F23",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "",
+   "reason": "The complete highlighted quote spans both columns and confirms that GPT-5-mini achieved 74.4% exact-match concordance (748/1,006), with κ=0.204, Gwet AC2=0.917, and an F1-score of 0.497."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Adam-et-al-2026-Large-Language-Model-Risk-of-Bia",
+  "id": "F24",
+  "tier": "secondary",
+  "statement": "When GPT-5-mini assessed RoB using passages it retrieved itself from full-text PDFs (n=1,006), partial-match concordance with human consensus was 92.4% (930/1,006), with Cohen κ of 0.083, Gwet AC2 of 0.918, and F1-score of 0.961.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9802899397683985,
+    "fidelity": 0.9496840431695149,
+    "numbers_in_source": 0.956807276908585,
+    "_tokens": 924
+   },
+   "liquid": {
+    "relevancy": 0.9050075919643709,
+    "fidelity": 0.9496057598575991,
+    "numbers_in_source": 0.9723581793140174,
+    "_tokens": 813
+   },
+   "baseten": {
+    "relevancy": 0.9525741268224334,
+    "fidelity": 0.9324533088603709,
+    "numbers_in_source": 0.9465966702001757,
+    "_tokens": 1080
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.946,
+    "fidelity": 0.944,
+    "numbers_in_source": 0.959
+   },
+   "score": 0.944,
+   "spread": 0.075
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Adam-et-al-2026-Large-Language-Model-Risk-of-Bia/crops/F24.png",
+  "sol": {
+   "id": "F24",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "",
+   "reason": "The full highlighted quote is visible and reports GPT-5-mini’s partial-match concordance as 92.4% (930/1,006), with κ=0.083, Gwet AC2=0.918, and F1-score=0.961."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Adam-et-al-2026-Large-Language-Model-Risk-of-Bia",
+  "id": "F25",
+  "tier": "secondary",
+  "statement": "Directional disagreements between GPT-5-mini and human consensus occurred in 8.4% (85/1,007) of records (ranging from 0.8%, 1/127 in domain 3 to 24.4%, 31/127 in domain 1). Upon subject-expert re-adjudication, exact agreement favored humans in 47.0% (40/85), GPT-5-mini in 30.6% (26/85), and between the two in 22.4% (19/85), with directional agreement favoring humans in 55.3% (47/85) and GPT-5-mini in 44.7% (38/85), prompting rating changes in about 4% (43/1,007 reported in text).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9532539676139034,
+    "fidelity": 0.7255075394680026,
+    "numbers_in_source": 0.8129939285638442,
+    "table_cell_matches": 0.7991580688583189,
+    "_tokens": 1704
+   },
+   "liquid": {
+    "relevancy": 0.901984069540352,
+    "fidelity": 0.9501560634598604,
+    "numbers_in_source": 0.9791511687200881,
+    "table_cell_matches": 0.8439240262488692,
+    "_tokens": 1608
+   },
+   "baseten": {
+    "relevancy": 0.9324533088603709,
+    "fidelity": 0.9324533088603709,
+    "numbers_in_source": 0.9149009549929797,
+    "table_cell_matches": 0.9241418199787566,
+    "_tokens": 1897
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.929,
+    "fidelity": 0.869,
+    "numbers_in_source": 0.902,
+    "table_cell_matches": 0.856
+   },
+   "score": 0.856,
+   "spread": 0.225
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Adam-et-al-2026-Large-Language-Model-Risk-of-Bia/crops/F25.png",
+  "sol": {
+   "id": "F25",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The domain-specific disagreement rates for domain 3 (1/127, 0.8%) and domain 1 (31/127, 24.4%) are outside the crop.",
+   "reason": "The highlighted Overall row and paragraph match the quoted spans and reported values, including the directional split favoring humans (55.3% vs. 44.7%) and the rating changes reported for about 4% (43/1,007)."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Adam-et-al-2026-Large-Language-Model-Risk-of-Bia",
+  "id": "F26",
+  "tier": "secondary",
+  "statement": "Approximately 27% (272/1,007) of assessments were acceptable agreement, ranging from 8% (10/127) in domain 4 to 48% (61/127) in domain 1, with 52 of 54 domain 7 downgrades caused by lack of an explicit prespecified protocol. Across domains, an average of 40% of conflicts resulted from LLMs downgrading RoB for missing information.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9528048656720153,
+    "fidelity": 0.9369890310890968,
+    "numbers_in_source": 0.9781738361150298,
+    "_tokens": 986
+   },
+   "liquid": {
+    "relevancy": 0.7730002840433254,
+    "fidelity": 0.9079473065198395,
+    "numbers_in_source": 0.9690756218464437,
+    "_tokens": 881
+   },
+   "baseten": {
+    "relevancy": 0.8354835371034369,
+    "fidelity": 0.9399133498259924,
+    "numbers_in_source": 0.9324533088603709,
+    "_tokens": 1140
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.854,
+    "fidelity": 0.928,
+    "numbers_in_source": 0.96
+   },
+   "score": 0.854,
+   "spread": 0.18
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Adam-et-al-2026-Large-Language-Model-Risk-of-Bia/crops/F26.png",
+  "sol": {
+   "id": "F26",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": true,
+   "overall": "fail",
+   "unseen": "",
+   "reason": "The crop supports the percentages and the direction of the comparisons, but 54 is the number of domain 7 citations tagged as acceptable agreement, not the number of downgrades; 52 of those citations were downgraded for lacking an explicit prespecified protocol."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F26",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": true,
+   "overall": "fail",
+   "unseen": "",
+   "reason": "The crop shows 54 as the number of domain 7 citations tagged as acceptable agreement, of which GPT-5-mini downgraded 52 for lacking an explicit prespecified protocol, so 'of 54 domain 7 downgrades' mislabels the denominator; the other figures (27%, 272/1007, 8% to 48%, 40%) match."
+  },
+  "final": "fail"
+ },
+ {
+  "ck": "Adam-et-al-2026-Large-Language-Model-Risk-of-Bia",
+  "id": "F27",
+  "tier": "secondary",
+  "statement": "Each RoB assessment used approximately 15,000 input tokens and 1,000 output tokens (including reasoning), yielding an estimated cost of approximately US $0.25 per paper for GPT-5-mini.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9540006784430262,
+    "fidelity": 0.9879629035901446,
+    "numbers_in_source": 0.9956163378791042,
+    "_tokens": 713
+   },
+   "liquid": {
+    "relevancy": 0.8454406296754108,
+    "fidelity": 0.9638396373080724,
+    "numbers_in_source": 0.9796179270887528,
+    "_tokens": 628
+   },
+   "baseten": {
+    "relevancy": 0.9465966702001757,
+    "fidelity": 0.9669140216112958,
+    "numbers_in_source": 0.9706877692486436,
+    "_tokens": 869
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.915,
+    "fidelity": 0.973,
+    "numbers_in_source": 0.982
+   },
+   "score": 0.915,
+   "spread": 0.109
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Adam-et-al-2026-Large-Language-Model-Risk-of-Bia/crops/F27.png",
+  "sol": {
+   "id": "F27",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "",
+   "reason": "The full highlighted quote spans both columns and confirms approximately 15,000 input tokens and 1,000 output tokens per assessment, including reasoning in the output count, and an estimated GPT-5-mini cost of US $0.25 per paper."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Adam-et-al-2026-Large-Language-Model-Risk-of-Bia",
+  "id": "F28",
+  "tier": "secondary",
+  "statement": "Assuming approximately 15,000 input tokens and 1,000 output tokens per assessment, the estimated cost was approximately US $0.011 per paper using Gemini-3 Flash.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9392401514402033,
+    "fidelity": 0.9376881910739527,
+    "numbers_in_source": 0.9504493473557534,
+    "_tokens": 645
+   },
+   "liquid": {
+    "relevancy": 0.7868848117284498,
+    "fidelity": 0.8542881659897162,
+    "numbers_in_source": 0.9222831900660841,
+    "_tokens": 565
+   },
+   "baseten": {
+    "relevancy": 0.9669140216112958,
+    "fidelity": 0.9840936082881853,
+    "numbers_in_source": 0.9706877692486436,
+    "_tokens": 797
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.898,
+    "fidelity": 0.925,
+    "numbers_in_source": 0.948
+   },
+   "score": 0.898,
+   "spread": 0.18
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Adam-et-al-2026-Large-Language-Model-Risk-of-Bia/crops/F28.png",
+  "sol": {
+   "id": "F28",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The assumption of approximately 15,000 input tokens per assessment.",
+   "reason": "The crop shows the full quoted sentence and confirms approximately 1,000 output tokens and an estimated Gemini-3 Flash cost of US $0.011 per paper."
+  },
+  "dispute": false,
+  "final": "pass"
+ }
+]

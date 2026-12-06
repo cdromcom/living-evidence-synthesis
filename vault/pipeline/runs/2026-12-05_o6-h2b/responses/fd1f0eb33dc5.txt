@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F11",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The assumption-discussion F1 and accuracy ranges and human benchmarks, and the sensitivity-analysis F1 range and human benchmark, are not shown in this crop.",
+      "reason": "Both highlighted spans are complete and match the supplied quotes, showing minimal gains from detailed prompting and lower model precision (0.04–0.33) than the best human reviewer (0.80)."
+    }
+  ]
+}

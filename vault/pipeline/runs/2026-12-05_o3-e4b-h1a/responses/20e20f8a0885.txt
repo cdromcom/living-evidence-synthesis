@@ -1,0 +1,366 @@
+```json
+{
+  "ratings": [
+    {
+      "signal": "tripod-1",
+      "rating": "partial",
+      "page": 1,
+      "quote_start": "Fact or Fiction: Verifying Scientific Claims",
+      "quote_end": "Fact or Fiction: Verifying Scientific Claims",
+      "locator": "Title",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-3a",
+      "rating": "fully",
+      "page": 1,
+      "quote_start": "Due to rapid growth in the scientific literature,",
+      "quote_end": "in evaluating the veracity of scientific claims.",
+      "locator": "1 Introduction",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-3b",
+      "rating": "fully",
+      "page": 1,
+      "quote_start": "As a result, there is a need for",
+      "quote_end": "in evaluating the veracity of scientific claims.",
+      "locator": "1 Introduction",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-4",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "In summary, our contributions include: (1) We introduce",
+      "quote_end": "claims about COVID-19 against the research literature.",
+      "locator": "1 Introduction",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5a",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "To construct SCIFACT, we use S2ORC (Lo et",
+      "quote_end": "a publicly-available corpus of millions of scientific articles.",
+      "locator": "3.1 Data source and corpus construction",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5b",
+      "rating": "fully",
+      "page": 5,
+      "quote_start": "Table 2: Statistics on claim labels, and the",
+      "quote_end": "evidence abstracts and rationales per claim.",
+      "locator": "Table 2",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5c",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5d",
+      "rating": "fully",
+      "page": 15,
+      "quote_start": "As a final check, all submitted claims were",
+      "quote_end": "deemed especially high-quality by the expert annotators.",
+      "locator": "C.3 Annotators and quality control",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5e",
+      "rating": "partial",
+      "page": 6,
+      "quote_start": "These abstracts have no gold rationale sentences; as",
+      "quote_end": "as input (more details in Appendix A).",
+      "locator": "6.1 Pipeline components",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-6a",
+      "rating": "partial",
+      "page": 6,
+      "quote_start": "We fine-tune SCIBERT (Beltagy et al., 2019), BioMedRoBERTa",
+      "quote_end": "et al., 2020), RoBERTa-base, and RoBERTa-large.",
+      "locator": "6.1 Pipeline components",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-6b",
+      "rating": "fully",
+      "page": 12,
+      "quote_start": "For models trained on SCIFACT, we use an",
+      "quote_end": "best performing model on the dev set.",
+      "locator": "A.2 Training the RATIONALESELECTION module",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6c",
+      "rating": "fully",
+      "page": 12,
+      "quote_start": "For the ABSTRACTRETRIEVAL module, VERISCI retrieves the top",
+      "quote_end": "parameters are tuned on the SCIFACT development set.",
+      "locator": "A.1 Parameters for the final VERISCI system",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6d",
+      "rating": "fully",
+      "page": 6,
+      "quote_start": "For prediction, we use the predicted rationale sentences",
+      "quote_end": "NOINFO is predicted for abstracts with no rationale sentences.",
+      "locator": "5 VERISCI: Baseline model",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6e",
+      "rating": "fully",
+      "page": 12,
+      "quote_start": "When making predictions using the RATIONALESELECTION module described",
+      "quote_end": "and t = 0.75 when training on UKP Snopes.",
+      "locator": "A.1 Parameters for the final VERISCI system",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7a",
+      "rating": "fully",
+      "page": 5,
+      "quote_start": "Overall performance is measured by the micro-F1 of",
+      "quote_end": "AbstractLabel-Only and AbstractLabel+Rationale, respectively.",
+      "locator": "4 The SCIFACT task",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7b",
+      "rating": "partial",
+      "page": 5,
+      "quote_start": "For abstract-level evaluation, we assess the model’s ability",
+      "quote_end": "sentences sufficient to justify the abstract-level predictions.",
+      "locator": "4 The SCIFACT task",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-7c",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "A rationale is a minimal collection of sentences",
+      "quote_end": "by a domain expert as implying the claim.",
+      "locator": "2 Background and task definition",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7d",
+      "rating": "partial",
+      "page": 8,
+      "quote_start": "For 23 / 36 claims, the response of",
+      "quote_end": "retrieve and classify evidence in many cases.",
+      "locator": "6.3 Verifying claims about COVID-19",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-7e",
+      "rating": "fully",
+      "page": 7,
+      "quote_start": "We report performance of three model variants. For",
+      "quote_end": "VERISCI reports the performance of our best system.",
+      "locator": "6.2 Full task",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-8a",
+      "rating": "fully",
+      "page": 15,
+      "quote_start": "We show a screenshot of the claim writing",
+      "quote_end": "verification is available at the following URL:",
+      "locator": "D Annotation interfaces and guidelines",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-8b",
+      "rating": "fully",
+      "page": 4,
+      "quote_start": "We assign 232 claim-abstract pairs for independent re-annotation.",
+      "quote_end": "reported in Hanselowski et al. (2019).",
+      "locator": "3.3 Claim verification",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-8c",
+      "rating": "fully",
+      "page": 4,
+      "quote_start": "The verifiers included three NLP experts, five life",
+      "quote_end": "and five graduate students studying life sciences.",
+      "locator": "3.3 Claim verification",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-9a",
+      "rating": "not-applicable",
+      "page": 5,
+      "quote_start": "Following the “BERT-to-BERT” model presented in DeYoung et",
+      "quote_end": "VERISCI is a pipeline of three components:",
+      "locator": "5 VERISCI: Baseline model",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-9b",
+      "rating": "not-applicable",
+      "page": 5,
+      "quote_start": "Following the “BERT-to-BERT” model presented in DeYoung et",
+      "quote_end": "VERISCI is a pipeline of three components:",
+      "locator": "5 VERISCI: Baseline model",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-10",
+      "rating": "not-applicable",
+      "page": 2,
+      "quote_start": "As illustrated in Figure 1, scientific claim verification",
+      "quote_end": "SUPPORTS or REFUTES a given scientific claim.",
+      "locator": "2 Background and task definition",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-11",
+      "rating": "not-applicable",
+      "page": 6,
+      "quote_start": "We fine-tune SCIBERT (Beltagy et al., 2019), BioMedRoBERTa",
+      "quote_end": "SCIFACT is used as training data.",
+      "locator": "6.1 Pipeline components",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-12",
+      "rating": "fully",
+      "page": 12,
+      "quote_start": "All models are trained using a single Nvidia",
+      "quote_end": "and 700 minutes on FEVER for 3 epochs.",
+      "locator": "A.4 Additional training details",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-13",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14a",
+      "rating": "fully",
+      "page": 9,
+      "quote_start": "This research was supported by the ONR MURI",
+      "quote_end": "Investigator Award, and the Sloan fellowship.",
+      "locator": "Acknowledgments",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14b",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14c",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14d",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14e",
+      "rating": "fully",
+      "page": 1,
+      "quote_start": "Data and code for this new task are",
+      "quote_end": "available at https://github.com/allenai/scifact.",
+      "locator": "Abstract",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14f",
+      "rating": "fully",
+      "page": 1,
+      "quote_start": "Data and code for this new task are",
+      "quote_end": "available at https://github.com/allenai/scifact.",
+      "locator": "Abstract",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-15",
+      "rating": "not-applicable",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-16a",
+      "rating": "partial",
+      "page": 3,
+      "quote_start": "The SCIFACT dataset consists of 1,409 scientific claims",
+      "quote_end": "verified against a corpus of 5,183 abstracts.",
+      "locator": "3 The SCIFACT dataset, Figure 2",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-16b",
+      "rating": "fully",
+      "page": 4,
+      "quote_start": "Figure 3: Most frequently occurring Medical Subject Headings",
+      "quote_end": "to molecular biology (“Cell Line”, “RNA”).",
+      "locator": "3.1 Data source and corpus construction, Figure 3",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-16c",
+      "rating": "fully",
+      "page": 5,
+      "quote_start": "Table 2: Statistics on claim labels, and the",
+      "quote_end": "evidence abstracts and rationales per claim.",
+      "locator": "Table 2a",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-16d",
+      "rating": "fully",
+      "page": 12,
+      "quote_start": "Given our test set with ntest = 300",
+      "quote_end": "ntest claims from the test set.",
+      "locator": "B Statistical analysis",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-18",
+      "rating": "not-applicable",
+      "page": 12,
+      "quote_start": "All models are implemented using the Huggingface Transformers",
+      "quote_end": "Huggingface Transformers package (Wolf et al., 2019).",
+      "locator": "A Model implementation details",
+      "confidence": "medium"
+    }
+  ]
+}
+```

@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F5",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The 1,000 bootstrap resamples, the Basic prompting setting, and the 95% confidence level are not shown in the crop.",
+      "reason": "The highlighted spans match the quotes, and the visible rows show the reported overlap among the weighted F1 intervals and no overlap between the Gemini 3.1 Pro and GPT-5 false-positive rate intervals."
+    }
+  ]
+}

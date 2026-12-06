@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F2",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "",
+      "reason": "Both quoted spans are fully visible and confirm the 500 PPDB pairs, the even split between GPT-3 (175B) and T5 (11B), and the BERTScore ordering: human vs. machine paraphrases (81%), machine paraphrases vs. originals (79%), and human paraphrases vs. originals (76%)."
+    }
+  ]
+}

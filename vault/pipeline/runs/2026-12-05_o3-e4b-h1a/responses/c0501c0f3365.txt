@@ -1,0 +1,40 @@
+{
+  "ratings": [
+    {
+      "signal": "construct-validity",
+      "rating": "low-risk",
+      "page": 3,
+      "quote_start": "In this work we focus on the simpler",
+      "quote_end": "SUPPORTS or REFUTES relations to individual claim-abstract pairs.",
+      "locator": "§2, Supporting and refuting evidence",
+      "reason": "The gold labels and rationales directly measure the stated task of identifying what individual abstracts support or refute, not whether a claim is globally true."
+    },
+    {
+      "signal": "human-baseline",
+      "rating": "not-addressed",
+      "page": 4,
+      "quote_start": "We assign 232 claim-abstract pairs for independent re-annotation.",
+      "quote_end": "We assign 232 claim-abstract pairs for independent re-annotation.",
+      "locator": "§3.3, Claim verification, Quality",
+      "reason": "The paper reports inter-annotator agreement on a subset, but it does not report human performance on the benchmark as a baseline comparable to the model results."
+    },
+    {
+      "signal": "effect-size",
+      "rating": "addressed",
+      "page": 8,
+      "quote_start": "Replacing RATIONALE SELECTION with an oracle leads to",
+      "quote_end": "in SentenceSelection+Label F1 (Row 6 vs. Row 4).",
+      "locator": "§6.2, Full task, Results",
+      "reason": "The paper quantifies both absolute changes from oracle comparisons and relative F1 improvements of 47% and 28% over the FEVER-only baseline on two open-setting metrics."
+    },
+    {
+      "signal": "tripod-6a",
+      "rating": "partial",
+      "page": 6,
+      "quote_start": "We fine-tune SCIBERT (Beltagy et al., 2019), BioMedRoBERTa",
+      "quote_end": "(Gururangan et al., 2020), RoBERTa-base, and RoBERTa-large.",
+      "locator": "§6.1, Pipeline components, Sentence encoder",
+      "reason": "The paper names the encoders and some architecture variants, but does not identify an exact version, checkpoint snapshot, or release date for each model used."
+    }
+  ]
+}

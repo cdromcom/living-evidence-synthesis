@@ -1,0 +1,177 @@
+{
+  "findings": [
+    {
+      "id": "F1",
+      "found": true,
+      "P": "SCitance test-set citation sentence (citance)–abstract pairs, including SUPPORT, REFUTE, and NEI cases.",
+      "I": "Zero-shot GPT-4 given the citance and its gold evidence abstract.",
+      "R": "Gold SCitance labels for the citance–abstract pairs.",
+      "D": "Whether the abstract supports, refutes, or provides insufficient information about the citance.",
+      "T": "Not reported",
+      "context": "Three-class abstract-level verification with the gold abstract supplied and no retrieval step.",
+      "statement": "Zero-shot GPT-4 achieved 80.1 Micro-F1 and 79.1 Macro-F1, the highest scores in Table 2 among settings that included NEI.",
+      "metrics": [
+        {"outcome": "accuracy", "measure": "Micro-F1", "value": "80.1", "unit": "points (0-100)", "pdf_page": 3, "table_or_figure": "Table 2", "row": "Includes NEI: Yes; Citance-abstract pairs; Zero-shot GPT-4", "column": "Micro-F1"},
+        {"outcome": "accuracy", "measure": "Macro-F1", "value": "79.1", "unit": "points (0-100)", "pdf_page": 3, "table_or_figure": "Table 2", "row": "Includes NEI: Yes; Citance-abstract pairs; Zero-shot GPT-4", "column": "Macro-F1"}
+      ],
+      "numbers": [
+        {"label": "SCitance test-set size", "value": "91", "unit": "instances", "pdf_page": 2, "table_or_figure": "Table 1", "row": "Test", "column": "All"}
+      ],
+      "spans": [
+        {"text": "Zero-shot GPT-4        80.1       79.1", "pdf_page": 3},
+        {"text": "All experiments are conducted in the abstract-provided setting (where the\ngold abstract is provided as input), except for citance-only (in which no evidence abstracts are provided).", "pdf_page": 3}
+      ],
+      "notes": ""
+    },
+    {
+      "id": "F2",
+      "found": true,
+      "P": "SCitance test-set citance–abstract pairs, including SUPPORT, REFUTE, and NEI cases.",
+      "I": "Few-shot GPT-4 given the citance, its gold evidence abstract, and a randomly selected SCitance training example for each label.",
+      "R": "Gold SCitance labels for the citance–abstract pairs.",
+      "D": "Whether the abstract supports, refutes, or provides insufficient information about the citance.",
+      "T": "Not reported",
+      "context": "Three-class abstract-level verification with in-context examples and no retrieval step.",
+      "statement": "Few-shot GPT-4 achieved 75.4 Micro-F1 and 73.3 Macro-F1 on SCitance with NEI included.",
+      "metrics": [
+        {"outcome": "accuracy", "measure": "Micro-F1", "value": "75.4", "unit": "points (0-100)", "pdf_page": 3, "table_or_figure": "Table 2", "row": "Includes NEI: Yes; Citance-abstract pairs; Few-shot GPT-4", "column": "Micro-F1"},
+        {"outcome": "accuracy", "measure": "Macro-F1", "value": "73.3", "unit": "points (0-100)", "pdf_page": 3, "table_or_figure": "Table 2", "row": "Includes NEI: Yes; Citance-abstract pairs; Few-shot GPT-4", "column": "Macro-F1"}
+      ],
+      "numbers": [
+        {"label": "SCitance test-set size", "value": "91", "unit": "instances", "pdf_page": 2, "table_or_figure": "Table 1", "row": "Test", "column": "All"}
+      ],
+      "spans": [
+        {"text": "Few-shot GPT-4         75.4       73.3", "pdf_page": 3},
+        {"text": "We randomly select an\nexample corresponding to each label (SUPPORT,\nREFUTE, NEI) to include before providing the test\nsample.", "pdf_page": 3}
+      ],
+      "notes": ""
+    },
+    {
+      "id": "F3",
+      "found": true,
+      "P": "SCitance test-set citance–abstract pairs, including SUPPORT, REFUTE, and NEI cases.",
+      "I": "Zero-shot GPT-3.5 given the citance and its gold evidence abstract.",
+      "R": "Gold SCitance labels for the citance–abstract pairs.",
+      "D": "Whether the abstract supports, refutes, or provides insufficient information about the citance.",
+      "T": "Not reported",
+      "context": "Three-class abstract-level verification with the gold abstract supplied and no retrieval step.",
+      "statement": "Zero-shot GPT-3.5 achieved 44.2 Micro-F1 and 34.5 Macro-F1 on SCitance with NEI included.",
+      "metrics": [
+        {"outcome": "accuracy", "measure": "Micro-F1", "value": "44.2", "unit": "points (0-100)", "pdf_page": 3, "table_or_figure": "Table 2", "row": "Includes NEI: Yes; Citance-abstract pairs; Zero-shot GPT-3.5", "column": "Micro-F1"},
+        {"outcome": "accuracy", "measure": "Macro-F1", "value": "34.5", "unit": "points (0-100)", "pdf_page": 3, "table_or_figure": "Table 2", "row": "Includes NEI: Yes; Citance-abstract pairs; Zero-shot GPT-3.5", "column": "Macro-F1"}
+      ],
+      "numbers": [
+        {"label": "SCitance test-set size", "value": "91", "unit": "instances", "pdf_page": 2, "table_or_figure": "Table 1", "row": "Test", "column": "All"}
+      ],
+      "spans": [
+        {"text": "Zero-shot GPT-3.5      44.2       34.5", "pdf_page": 3},
+        {"text": "All experiments are conducted in the abstract-provided setting (where the\ngold abstract is provided as input), except for citance-only (in which no evidence abstracts are provided).", "pdf_page": 3}
+      ],
+      "notes": ""
+    },
+    {
+      "id": "F4",
+      "found": true,
+      "P": "SCitance test-set citance–abstract pairs, including SUPPORT, REFUTE, and NEI cases.",
+      "I": "Few-shot GPT-3.5 given the citance, its gold evidence abstract, and a randomly selected SCitance training example for each label.",
+      "R": "Gold SCitance labels for the citance–abstract pairs.",
+      "D": "Whether the abstract supports, refutes, or provides insufficient information about the citance.",
+      "T": "Not reported",
+      "context": "Three-class abstract-level verification with in-context examples and no retrieval step.",
+      "statement": "Few-shot GPT-3.5 achieved 43.7 Micro-F1 and 36.5 Macro-F1 on SCitance with NEI included.",
+      "metrics": [
+        {"outcome": "accuracy", "measure": "Micro-F1", "value": "43.7", "unit": "points (0-100)", "pdf_page": 3, "table_or_figure": "Table 2", "row": "Includes NEI: Yes; Citance-abstract pairs; Few-shot GPT-3.5", "column": "Micro-F1"},
+        {"outcome": "accuracy", "measure": "Macro-F1", "value": "36.5", "unit": "points (0-100)", "pdf_page": 3, "table_or_figure": "Table 2", "row": "Includes NEI: Yes; Citance-abstract pairs; Few-shot GPT-3.5", "column": "Macro-F1"}
+      ],
+      "numbers": [
+        {"label": "SCitance test-set size", "value": "91", "unit": "instances", "pdf_page": 2, "table_or_figure": "Table 1", "row": "Test", "column": "All"}
+      ],
+      "spans": [
+        {"text": "Few-shot GPT-3.5       43.7       36.5", "pdf_page": 3},
+        {"text": "We randomly select an\nexample corresponding to each label (SUPPORT,\nREFUTE, NEI) to include before providing the test\nsample.", "pdf_page": 3}
+      ],
+      "notes": ""
+    },
+    {
+      "id": "F5",
+      "found": true,
+      "P": "SCitance test-set citance–abstract pairs, including SUPPORT, REFUTE, and NEI cases.",
+      "I": "Supervised MultiVerS, trained on claim–abstract pairs and evaluated here on citance–abstract pairs.",
+      "R": "Gold SCitance labels for the citance–abstract pairs.",
+      "D": "Whether the abstract supports, refutes, or provides insufficient information about the citance.",
+      "T": "Not reported",
+      "context": "Three-class abstract-level verification with gold abstracts supplied. The evaluated model was trained on FEVER and weak-supervision datasets, then fine-tuned on SciFact.",
+      "statement": "MultiVerS achieved 73.8 Micro-F1 and 73.6 Macro-F1 on SCitance with NEI included.",
+      "metrics": [
+        {"outcome": "accuracy", "measure": "Micro-F1", "value": "73.8", "unit": "points (0-100)", "pdf_page": 3, "table_or_figure": "Table 2", "row": "Includes NEI: Yes; Citance-abstract pairs; MultiVerS", "column": "Micro-F1"},
+        {"outcome": "accuracy", "measure": "Macro-F1", "value": "73.6", "unit": "points (0-100)", "pdf_page": 3, "table_or_figure": "Table 2", "row": "Includes NEI: Yes; Citance-abstract pairs; MultiVerS", "column": "Macro-F1"}
+      ],
+      "numbers": [
+        {"label": "SCitance test-set size", "value": "91", "unit": "instances", "pdf_page": 2, "table_or_figure": "Table 1", "row": "Test", "column": "All"}
+      ],
+      "spans": [
+        {"text": "MultiVerS              73.8       73.6", "pdf_page": 3},
+        {"text": "MultiVerS\nwas trained on claim-abstract pairs.", "pdf_page": 3}
+      ],
+      "notes": ""
+    },
+    {
+      "id": "F15",
+      "found": true,
+      "P": "SCitance test-set citances labeled SUPPORT or REFUTE; NEI cases were excluded.",
+      "I": "Zero-shot GPT-4 given only the test citance, with no evidence abstract.",
+      "R": "Gold SUPPORT and REFUTE labels from SCitance.",
+      "D": "Binary classification of a citance as supported or contradicted.",
+      "T": "Not reported",
+      "context": "Citance-only ablation designed to assess whether artifacts from negation generation could be used to predict the labels without evidence.",
+      "statement": "In the zero-shot citance-only ablation, GPT-4 achieved 69.7 Micro-F1 and 68.4 Macro-F1.",
+      "metrics": [
+        {"outcome": "accuracy", "measure": "Micro-F1", "value": "69.7", "unit": "points (0-100)", "pdf_page": 3, "table_or_figure": "Table 2", "row": "Includes NEI: No; Citance-only; Zero-shot GPT-4", "column": "Micro-F1"},
+        {"outcome": "accuracy", "measure": "Macro-F1", "value": "68.4", "unit": "points (0-100)", "pdf_page": 3, "table_or_figure": "Table 2", "row": "Includes NEI: No; Citance-only; Zero-shot GPT-4", "column": "Macro-F1"}
+      ],
+      "numbers": [
+        {"label": "SCitance test SUPPORT instances", "value": "35", "unit": "instances", "pdf_page": 2, "table_or_figure": "Table 1", "row": "Test", "column": "Support"},
+        {"label": "SCitance test REFUTE instances", "value": "39", "unit": "instances", "pdf_page": 2, "table_or_figure": "Table 1", "row": "Test", "column": "Refute"}
+      ],
+      "spans": [
+        {"text": "Zero-shot GPT-4        69.7       68.4", "pdf_page": 3},
+        {"text": "We retain only citances with\nsupport or refute labels and prompt GPT-4 for the\nveracity of each citance.", "pdf_page": 4}
+      ],
+      "notes": "This is the citance-only row, not the zero-shot GPT-4 row that excludes NEI but supplies the abstract."
+    },
+    {
+      "id": "F18",
+      "found": true,
+      "P": "Citation sentences from biomedical papers and their paired evidence abstracts, derived from SciFact.",
+      "I": "Map SciFact claims back to the original citances. Generate minimal-edit negations with GPT-3.5, filter them by token length, and ask GPT-4 whether each original and generated citance are proper negations of one another.",
+      "R": "Trained annotators' SciFact claim–evidence judgments underlie the inherited labels. An independent human reference check for the final generated negations was not reported.",
+      "D": "Construction of SUPPORT, REFUTE, and NEI citance–abstract pairs for scientific claim verification.",
+      "T": "Not reported",
+      "context": "SCitance retains SUPPORT and NEI relationships from SciFact and uses generated negations to create REFUTE examples. The prompt evaluation favored negating only the main claim while preserving the other clauses and avoiding simple insertion of a negation word.",
+      "statement": "The resulting SCitance dataset contained 656 instances: 251 SUPPORT, 225 REFUTE, and 180 NEI. No performance metric was reported for this dataset-construction finding.",
+      "metrics": [],
+      "numbers": [
+        {"label": "Total SCitance instances", "value": "656", "unit": "instances", "pdf_page": 2, "table_or_figure": "Table 1", "row": "All", "column": "All"},
+        {"label": "Total SUPPORT instances", "value": "251", "unit": "instances", "pdf_page": 2, "table_or_figure": "Table 1", "row": "All", "column": "Support"},
+        {"label": "Total REFUTE instances", "value": "225", "unit": "instances", "pdf_page": 2, "table_or_figure": "Table 1", "row": "All", "column": "Refute"},
+        {"label": "Total NEI instances", "value": "180", "unit": "instances", "pdf_page": 2, "table_or_figure": "Table 1", "row": "All", "column": "NEI"},
+        {"label": "Train split size", "value": "467", "unit": "instances", "pdf_page": 2, "table_or_figure": "Table 1", "row": "Train", "column": "All"},
+        {"label": "Development split size", "value": "98", "unit": "instances", "pdf_page": 2, "table_or_figure": "Table 1", "row": "Dev", "column": "All"},
+        {"label": "Test split size", "value": "91", "unit": "instances", "pdf_page": 2, "table_or_figure": "Table 1", "row": "Test", "column": "All"},
+        {"label": "Negation length tolerance relative to the original citance", "value": "±10", "unit": "percent of original token length", "pdf_page": 3, "table_or_figure": "Not applicable (Dataset prose)", "row": "Not applicable", "column": "Not applicable"},
+        {"label": "Citances used for qualitative negation-prompt comparison", "value": "20", "unit": "citances", "pdf_page": 6, "table_or_figure": "Not applicable (Appendix B prose)", "row": "Not applicable", "column": "Not applicable"},
+        {"label": "Negation prompts tested", "value": "6", "unit": "prompts", "pdf_page": 6, "table_or_figure": "Not applicable (Appendix B prose)", "row": "Not applicable", "column": "Not applicable"}
+      ],
+      "spans": [
+        {"text": "Table 1: Distribution of labels in SCitance", "pdf_page": 2},
+        {"text": "We keep all citance-evidence pairs from the train\nand dev set with SUPPORT and NEI labels, yield-\ning 251 supporting and 180 NEI entries.", "pdf_page": 2},
+        {"text": "The final 251 SUP-\nPORT, 225 REFUTE, and 180 NEI instances in\nSCitance are split into train, dev, and test sets.", "pdf_page": 3},
+        {"text": "First, we only keep negations\nwithin ±10% of the original citance token length.", "pdf_page": 3},
+        {"text": "Second, we verify successful negation by feeding\nthe original and negated citance into GPT-4 and\nasking the model to determine whether they are\nproper negations of one another.", "pdf_page": 3},
+        {"text": "We test six prompts on twenty citances using both\nGPT-3.5 and GPT-4, and compare the resulting\nnegations to determine the optimal setting for nega-\ntion generation.", "pdf_page": 6},
+        {"text": "Please negate this sentence by changing\nas few words as possible in the original sentence", "pdf_page": 6}
+      ],
+      "notes": "The numbers describe dataset composition and construction, not verification performance. The inherited labels rely on SciFact's manual curation."
+    }
+  ]
+}

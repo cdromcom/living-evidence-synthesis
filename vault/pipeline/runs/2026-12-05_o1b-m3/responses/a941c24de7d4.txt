@@ -1,0 +1,134 @@
+{
+  "findings": [
+    {
+      "id": "F14",
+      "found": true,
+      "P": "Scientific-paper samples from TEST, GPT-3 Curie-generated samples from OOD-GPT3, human-written samples processed with a different parser from OOD-REAL, and ChatGPT-generated samples from TECG.",
+      "I": "DetectGPT, evaluated as a zero-shot detector without task-specific training.",
+      "R": "Benchmark labels based on whether the text came from a human-written paper or a known generator.",
+      "D": "Machine-generated scientific text versus human-written scientific text.",
+      "T": "Not reported",
+      "context": "Results, Section 4.3, Table 3. OOD-GPT3 and TECG contain only machine-generated samples; OOD-REAL contains only human-written samples.",
+      "statement": "DetectGPT achieved 61.5% accuracy on TEST, 0.0% on OOD-GPT3, 99.9% on OOD-REAL, and 68.7% on TECG. It was not evaluated on TEST-CC.",
+      "metrics": [
+        {"outcome": "accuracy", "measure": "Accuracy", "value": "61.5", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "DetectGPT", "column": "TEST"},
+        {"outcome": "accuracy", "measure": "Accuracy", "value": "0.0", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "DetectGPT", "column": "OOD-GPT3"},
+        {"outcome": "accuracy", "measure": "Accuracy", "value": "99.9", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "DetectGPT", "column": "OOD-REAL"},
+        {"outcome": "accuracy", "measure": "Accuracy", "value": "68.7", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "DetectGPT", "column": "TECG"}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text": "DetectGPT - 61.5% 0.0% 99.9% 68.7% N/A", "pdf_page": 12},
+        {"text": "GPT-3 and DetectGPT have not been evaluated against TEST-CC due to limited computing resources and API credits.", "pdf_page": 12},
+        {"text": "Indeed, it performs well on OOD-REAL (100%) and poorly on OOD-GPT3 (0%).", "pdf_page": 13}
+      ],
+      "notes": "The prose on PDF page 13 rounds OOD-REAL accuracy to 100%; Table 3 gives 99.9%, which is reported here. The TEST-CC cell is N/A, not zero."
+    },
+    {
+      "id": "F23",
+      "found": true,
+      "P": "Randomly sampled scientific-paper records from TEST, OOD-GPT3, OOD-REAL, TECG, and TEST-CC, including human-written, machine-generated, and ChatGPT-paraphrased records.",
+      "I": "ChatGPT few-shot prompting (ChatGPT-FS): input-output prompting with annotated paper examples in the prompt, using gpt-3.5-turbo-16k-0613.",
+      "R": "Benchmark labels established from the source or generation procedure for each sample.",
+      "D": "Machine-generated scientific text versus human-written scientific text, also evaluated on human–machine co-created text.",
+      "T": "Not reported",
+      "context": "Appendix B.3, Table A3, with the prompting protocol described in Section 4.2.6. The model receives the abstract, introduction, and conclusion.",
+      "statement": "ChatGPT-FS achieved 59% accuracy on TEST, 2% on OOD-GPT3, 100% on OOD-REAL, 0% on TECG, and 0% on TEST-CC.",
+      "metrics": [
+        {"outcome": "accuracy", "measure": "Accuracy", "value": "59", "unit": "%", "pdf_page": 26, "table_or_figure": "Table A3", "row": "ChatGPT-FS (*)", "column": "TEST"},
+        {"outcome": "accuracy", "measure": "Accuracy", "value": "2", "unit": "%", "pdf_page": 26, "table_or_figure": "Table A3", "row": "ChatGPT-FS (*)", "column": "OOD-GPT3"},
+        {"outcome": "accuracy", "measure": "Accuracy", "value": "100", "unit": "%", "pdf_page": 26, "table_or_figure": "Table A3", "row": "ChatGPT-FS (*)", "column": "OOD-REAL"},
+        {"outcome": "accuracy", "measure": "Accuracy", "value": "0", "unit": "%", "pdf_page": 26, "table_or_figure": "Table A3", "row": "ChatGPT-FS (*)", "column": "TECG"},
+        {"outcome": "accuracy", "measure": "Accuracy", "value": "0", "unit": "%", "pdf_page": 26, "table_or_figure": "Table A3", "row": "ChatGPT-FS (*)", "column": "TEST-CC"}
+      ],
+      "numbers": [
+        {"label": "Annotated examples in the few-shot prompt", "value": "6", "unit": "examples", "pdf_page": 10, "table_or_figure": "Not applicable", "row": "Not applicable", "column": "Not applicable"},
+        {"label": "Randomly sampled papers per test set per prompting style", "value": "100", "unit": "papers", "pdf_page": 26, "table_or_figure": "Table A3", "row": "Not applicable (caption)", "column": "Not applicable (caption)"}
+      ],
+      "spans": [
+        {"text": "6 annotated examples—one example from each generator and one real example—in the prompt", "pdf_page": 10},
+        {"text": "We do not perform task-specific fine-tuning.", "pdf_page": 10},
+        {"text": "ChatGPT-FS (*) TRAIN + GPT3 59% 2% 100% 0% 0%", "pdf_page": 26},
+        {"text": "(*) ChatGPT accuracies have been evaluated on randomly sampled subsets of 100 scientific papers per test set and prompting style due to API limits.", "pdf_page": 26}
+      ],
+      "notes": "Table A3 lists TRAIN + GPT3 under Train Dataset for ChatGPT-FS. Section 4.2.6 describes in-prompt examples and explicitly states that no task-specific fine-tuning was performed."
+    },
+    {
+      "id": "F36",
+      "found": true,
+      "P": "Human-written and machine-generated scientific papers represented by their abstract, introduction, and conclusion.",
+      "I": "Large Language Model Feature Extractor (LLMFE): an LLM proposes interpretable features from real–fake pairs, similar features are consolidated using hierarchical clustering of their embeddings, an LLM scores each paper on the retained features, and a Random Forest predicts the label.",
+      "R": "Known benchmark class labels (real or fake) used to train the Random Forest.",
+      "D": "Machine-generated scientific text versus human-written scientific text.",
+      "T": "Not reported",
+      "context": "Methods, Section 4.2.7 and Figure 4. At inference, the method uses the retained features to score a paper and then applies the trained Random Forest.",
+      "statement": "LLMFE turned 884 candidate features from 100 real–fake paper pairs into 83 retained features. It scored papers on those features and trained a Random Forest on 600 labeled papers.",
+      "metrics": [],
+      "numbers": [
+        {"label": "Real–fake pairs used for feature engineering", "value": "100", "unit": "pairs", "pdf_page": 11, "table_or_figure": "Not applicable", "row": "Not applicable", "column": "Not applicable"},
+        {"label": "Candidate features before consolidation", "value": "884", "unit": "features", "pdf_page": 11, "table_or_figure": "Not applicable", "row": "Not applicable", "column": "Not applicable"},
+        {"label": "Feature score range", "value": "0 to 10", "unit": "integer score", "pdf_page": 11, "table_or_figure": "Not applicable", "row": "Not applicable", "column": "Not applicable"},
+        {"label": "Clustering distance threshold", "value": "0.05", "unit": "cosine distance", "pdf_page": 12, "table_or_figure": "Not applicable", "row": "Not applicable", "column": "Not applicable"},
+        {"label": "Features retained after consolidation", "value": "83", "unit": "features", "pdf_page": 12, "table_or_figure": "Not applicable", "row": "Not applicable", "column": "Not applicable"},
+        {"label": "Random Forest training sample", "value": "600", "unit": "papers", "pdf_page": 12, "table_or_figure": "Not applicable", "row": "Not applicable", "column": "Not applicable"},
+        {"label": "Human-written papers in the training sample", "value": "300", "unit": "papers", "pdf_page": 12, "table_or_figure": "Not applicable", "row": "Not applicable", "column": "Not applicable"},
+        {"label": "Machine-generated training papers per generator", "value": "60", "unit": "papers per generator", "pdf_page": 12, "table_or_figure": "Not applicable", "row": "Not applicable", "column": "Not applicable"}
+      ],
+      "spans": [
+        {"text": "It is then instructed to assign an integer value from 0 to 10 to each feature that most accurately describes the scientific paper.", "pdf_page": 11},
+        {"text": "We set n_pairs=100 and obtained 884 features from the Feature Engineering step.", "pdf_page": 11},
+        {"text": "We chose d_thres=0.05 as this resulted in a convenient balance between de-duplication and semantic feature diversity, yielding a final set of 83 features.", "pdf_page": 12},
+        {"text": "We finally trained a Random Forest classifier with scikit-learn’s [60] default hyperparameters on 600 papers from the TRAIN dataset (300 real papers and 60 fake papers from each generator).", "pdf_page": 12}
+      ],
+      "notes": "No performance metric is reported for the method description itself. On PDF page 12, the methods prose calls the training dataset TRAIN, while Table 3 lists TRAIN + GPT3 in the LLMFE row."
+    },
+    {
+      "id": "F38",
+      "found": true,
+      "P": "Human-written arXiv samples, samples generated by SCIgen, GPT-2, Galactica, ChatGPT, or GPT-3, and human-written samples paraphrased by ChatGPT.",
+      "I": "Not reported",
+      "R": "Dataset groups defined by provenance: human-written arXiv, model-generated, or human-written and then paraphrased by ChatGPT.",
+      "D": "Scientific-text provenance: human-written, machine-generated, or human–machine co-created.",
+      "T": "For the human-written corpus, papers published after November 2022 were excluded (PDF page 5). The timeframe for the generated and paraphrased samples is not reported.",
+      "context": "Methods, Section 3, Table 1. The table describes the benchmark's composition, not detector performance.",
+      "statement": "The benchmark contains 33 k samples and 28.5 M tokens: 16 k human-written samples, 13 k machine-generated samples, and 4 k human–machine co-created samples.",
+      "metrics": [],
+      "numbers": [
+        {"label": "Sample count", "value": "12", "unit": "k samples", "pdf_page": 4, "table_or_figure": "Table 1", "row": "arXiv parsing 1 (real)", "column": "Quantity"},
+        {"label": "Token count", "value": "13.4", "unit": "M tokens", "pdf_page": 4, "table_or_figure": "Table 1", "row": "arXiv parsing 1 (real)", "column": "Tokens"},
+        {"label": "Sample count", "value": "4", "unit": "k samples", "pdf_page": 4, "table_or_figure": "Table 1", "row": "arXiv parsing 2 (real)", "column": "Quantity"},
+        {"label": "Token count", "value": "3.2", "unit": "M tokens", "pdf_page": 4, "table_or_figure": "Table 1", "row": "arXiv parsing 2 (real)", "column": "Tokens"},
+        {"label": "Sample count", "value": "3", "unit": "k samples", "pdf_page": 4, "table_or_figure": "Table 1", "row": "SCIgen (fake)", "column": "Quantity"},
+        {"label": "Token count", "value": "1.8", "unit": "M tokens", "pdf_page": 4, "table_or_figure": "Table 1", "row": "SCIgen (fake)", "column": "Tokens"},
+        {"label": "Sample count", "value": "3", "unit": "k samples", "pdf_page": 4, "table_or_figure": "Table 1", "row": "GPT-2 (fake)", "column": "Quantity"},
+        {"label": "Token count", "value": "2.9", "unit": "M tokens", "pdf_page": 4, "table_or_figure": "Table 1", "row": "GPT-2 (fake)", "column": "Tokens"},
+        {"label": "Sample count", "value": "3", "unit": "k samples", "pdf_page": 4, "table_or_figure": "Table 1", "row": "Galactica (fake)", "column": "Quantity"},
+        {"label": "Token count", "value": "2.0", "unit": "M tokens", "pdf_page": 4, "table_or_figure": "Table 1", "row": "Galactica (fake)", "column": "Tokens"},
+        {"label": "Sample count", "value": "3", "unit": "k samples", "pdf_page": 4, "table_or_figure": "Table 1", "row": "ChatGPT (fake)", "column": "Quantity"},
+        {"label": "Token count", "value": "1.2", "unit": "M tokens", "pdf_page": 4, "table_or_figure": "Table 1", "row": "ChatGPT (fake)", "column": "Tokens"},
+        {"label": "Sample count", "value": "1", "unit": "k samples", "pdf_page": 4, "table_or_figure": "Table 1", "row": "GPT-3 (fake)", "column": "Quantity"},
+        {"label": "Token count", "value": "0.5", "unit": "M tokens", "pdf_page": 4, "table_or_figure": "Table 1", "row": "GPT-3 (fake)", "column": "Tokens"},
+        {"label": "Sample count", "value": "4", "unit": "k samples", "pdf_page": 4, "table_or_figure": "Table 1", "row": "ChatGPT (paraphrased real)", "column": "Quantity"},
+        {"label": "Token count", "value": "3.5", "unit": "M tokens", "pdf_page": 4, "table_or_figure": "Table 1", "row": "ChatGPT (paraphrased real)", "column": "Tokens"},
+        {"label": "Sample count", "value": "16", "unit": "k samples", "pdf_page": 4, "table_or_figure": "Table 1", "row": "Total real (extraction)", "column": "Quantity"},
+        {"label": "Token count", "value": "16.6", "unit": "M tokens", "pdf_page": 4, "table_or_figure": "Table 1", "row": "Total real (extraction)", "column": "Tokens"},
+        {"label": "Sample count", "value": "13", "unit": "k samples", "pdf_page": 4, "table_or_figure": "Table 1", "row": "Total fake (generators)", "column": "Quantity"},
+        {"label": "Token count", "value": "8.4", "unit": "M tokens", "pdf_page": 4, "table_or_figure": "Table 1", "row": "Total fake (generators)", "column": "Tokens"},
+        {"label": "Sample count", "value": "4", "unit": "k samples", "pdf_page": 4, "table_or_figure": "Table 1", "row": "Total co-created (paraphrased)", "column": "Quantity"},
+        {"label": "Token count", "value": "3.5", "unit": "M tokens", "pdf_page": 4, "table_or_figure": "Table 1", "row": "Total co-created (paraphrased)", "column": "Tokens"},
+        {"label": "Sample count", "value": "33", "unit": "k samples", "pdf_page": 4, "table_or_figure": "Table 1", "row": "Total", "column": "Quantity"},
+        {"label": "Token count", "value": "28.5", "unit": "M tokens", "pdf_page": 4, "table_or_figure": "Table 1", "row": "Total", "column": "Tokens"},
+        {"label": "Human-written corpus publication cutoff", "value": "November 2022", "unit": "month and year", "pdf_page": 5, "table_or_figure": "Not applicable", "row": "Not applicable", "column": "Not applicable"}
+      ],
+      "spans": [
+        {"text": "Table 1. Data sources included in our dataset and their respective sizes.", "pdf_page": 4},
+        {"text": "Total real (extraction) 16 k 16.6 M", "pdf_page": 4},
+        {"text": "Total fake (generators) 13 k 8.4 M", "pdf_page": 4},
+        {"text": "Total co-created (paraphrased) 4 k 3.5 M", "pdf_page": 4},
+        {"text": "Total 33 k 28.5 M", "pdf_page": 4},
+        {"text": "We exclude scientific papers published after ChatGPT (after November 2022) to avoid machine-generated papers leaking into our real dataset.", "pdf_page": 5}
+      ],
+      "notes": "Performance metrics are not reported for this dataset-composition finding."
+    }
+  ]
+}

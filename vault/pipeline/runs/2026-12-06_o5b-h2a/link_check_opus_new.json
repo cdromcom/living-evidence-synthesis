@@ -1,0 +1,140 @@
+{
+ "Adam-et-al-2026-Large-Language-Model-Risk-of-Bia": {
+  "links": {
+   "E-F10|C-C1b": {
+    "verdict": "weak",
+    "stance": "refutes",
+    "why": "Human-human exact kappa is low too, so the LLM shortfall against humans is less damning; human-only data."
+   },
+   "E-F11|C-C1b": {
+    "verdict": "weak",
+    "stance": "supports",
+    "why": "High human agreement with consensus sets a benchmark for LLMs; no LLM data in this item."
+   },
+   "E-F12|C-C1b": {
+    "verdict": "weak",
+    "stance": "supports",
+    "why": "High human agreement with consensus is a baseline LLMs must match; human-only figures."
+   },
+   "E-F13|C-C1b": {
+    "verdict": "weak",
+    "stance": "refutes",
+    "why": "Low human-human kappa shows humans also disagree, which softens the LLM reliability gap; human-only."
+   },
+   "E-F15|C-C1b": {
+    "verdict": "keep",
+    "stance": "supports",
+    "why": "Only 66.2% exact match even on low-risk pairs indicates LLM ratings are not independently reliable."
+   },
+   "E-F16|C-C1b": {
+    "verdict": "keep",
+    "stance": "supports",
+    "why": "39.7% exact match on probably-low pairs shows poor LLM reliability."
+   },
+   "E-F17|C-C1b": {
+    "verdict": "keep",
+    "stance": "supports",
+    "why": "48% exact match on probably-high pairs shows the LLM is unreliable as a second reviewer."
+   }
+  },
+  "unlinked": {
+   "E-F7": {
+    "clm": null,
+    "stance": "",
+    "why": "Description of the dataset and benchmark distribution; supports no claim."
+   },
+   "E-F27": {
+    "clm": null,
+    "stance": "",
+    "why": "Cost figure; no claim addresses cost."
+   },
+   "E-F28": {
+    "clm": null,
+    "stance": "",
+    "why": "Cost figure; no claim addresses cost."
+   }
+  }
+ },
+ "Cheng-et-al-2026-Head-to-head-evaluation-of-larg": {
+  "links": {
+   "E-F1|C-C1a": {
+    "verdict": "keep",
+    "stance": "supports",
+    "why": "Binary low vs at-risk accuracy of 0.836 shows the LLM separates low-risk domains well."
+   },
+   "E-F2|C-C1a": {
+    "verdict": "keep",
+    "stance": "supports",
+    "why": "Binary accuracy of 0.857 for ChatGPT-5 directly backs accurate low vs concern discrimination."
+   },
+   "E-F5|C-C1b": {
+    "verdict": "keep",
+    "stance": "supports",
+    "why": "Three-level accuracy of 0.829 for DeepSeek-R1 bears directly on overall categorical accuracy."
+   },
+   "E-F6|C-C1b": {
+    "verdict": "keep",
+    "stance": "supports",
+    "why": "Three-level accuracy of 0.839 for ChatGPT-5 backs high overall accuracy across categories."
+   },
+   "E-F15|C-C1b": {
+    "verdict": "weak",
+    "stance": "supports",
+    "why": "Revised prompts raised accuracy, but only in domain 2, not overall across categories."
+   },
+   "E-F16|C-C5": {
+    "verdict": "weak",
+    "stance": "supports",
+    "why": "Accuracy varies by domain, which suggests limits that call for human oversight."
+   },
+   "E-F17|C-C5": {
+    "verdict": "weak",
+    "stance": "supports",
+    "why": "Accuracy fell in review 5 after prompt revision, an inconsistency that argues for human review."
+   },
+   "E-F19|C-C2a": {
+    "verdict": "weak",
+    "stance": "supports",
+    "why": "Inter-LLM kappa was moderate in domain 2, but agreement fell to 0.39 in review 5, so the result is mixed."
+   },
+   "E-F20|C-C5": {
+    "verdict": "weak",
+    "stance": "supports",
+    "why": "High-risk ratings did not improve after revision, a limitation consistent with keeping humans in the loop."
+   }
+  },
+  "unlinked": {
+   "E-F22": {
+    "clm": null,
+    "stance": "",
+    "why": "Human inter-rater agreement in the reference standard; this describes data quality, not an LLM claim."
+   }
+  }
+ },
+ "Forero-et-al-2025-Automated-analyses-of-risk-of-": {
+  "links": {
+   "E-F17|C-C6": {
+    "verdict": "keep",
+    "stance": "supports",
+    "why": "Accuracy as low as 0-70% across chatbots shows frequent appraisal errors, backing the barrier claim."
+   }
+  },
+  "unlinked": {}
+ },
+ "Lettner-et-al-2026-A-new-peer-reviewer-Comparing": {
+  "links": {
+   "E-F11|C-C2": {
+    "verdict": "keep",
+    "stance": "supports",
+    "why": "Both LLMs often moved expert judgments between yes, unclear and no, consistent with reversals of expert calls."
+   }
+  },
+  "unlinked": {
+   "E-F12": {
+    "clm": null,
+    "stance": "",
+    "why": "Describes the trial sample and sources only. It is a dataset description, not a finding about any claim."
+   }
+  }
+ }
+}

@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F3",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The other models’ rows needed to verify that MULTIVERS ranks highest in F1 and average precision on SCIFACT-OPEN.",
+      "reason": "The complete MULTIVERS row matches the quote and all reported values, and shows F1 dropping from 72.5 on SCIFACT-ORIG to 52.4 on SCIFACT-OPEN."
+    }
+  ]
+}

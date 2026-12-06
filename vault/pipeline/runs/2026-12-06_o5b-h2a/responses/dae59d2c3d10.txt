@@ -1,0 +1,577 @@
+{
+  "findings": [
+    {
+      "id": "F1",
+      "found": true,
+      "P": "RoB-2 domain judgments for 56 randomized controlled trials from five systematic reviews and meta-analyses.",
+      "I": "LLM-1 using the preliminary RoB-2 prompt.",
+      "R": "Manual RoB-2 domain judgments reported in the original reviews.",
+      "D": "At-risk (some concerns or high risk) versus low risk.",
+      "T": "Preliminary analysis.",
+      "context": "Binary classification, pooled across the five RoB-2 domains.",
+      "statement": "LLM-1 had 0.836 accuracy, 0.707 sensitivity, 0.869 specificity, and 0.586 PPV.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Accuracy","value":"0.836","unit":"proportion","pdf_page":7,"table_or_figure":"Table 1, Binary analysis","row":"LLM-1 / Overall","column":"Accuracy 95% CI (%)"},
+        {"outcome":"accuracy","measure":"Sensitivity","value":"0.707","unit":"proportion","pdf_page":7,"table_or_figure":"Table 1, Binary analysis","row":"LLM-1 / Overall","column":"Sensitivity"},
+        {"outcome":"accuracy","measure":"Specificity","value":"0.869","unit":"proportion","pdf_page":7,"table_or_figure":"Table 1, Binary analysis","row":"LLM-1 / Overall","column":"Specificity"},
+        {"outcome":"accuracy","measure":"PPV","value":"0.586","unit":"proportion","pdf_page":7,"table_or_figure":"Table 1, Binary analysis","row":"LLM-1 / Overall","column":"PPV"},
+        {"outcome":"accuracy","measure":"NPV","value":"0.919","unit":"proportion","pdf_page":7,"table_or_figure":"Table 1, Binary analysis","row":"LLM-1 / Overall","column":"NPV"},
+        {"outcome":"accuracy","measure":"F1 score","value":"0.641","unit":"none","pdf_page":7,"table_or_figure":"Table 1, Binary analysis","row":"LLM-1 / Overall","column":"F1 score"},
+        {"outcome":"accuracy","measure":"MCC","value":"0.539","unit":"none","pdf_page":7,"table_or_figure":"Table 1, Binary analysis","row":"LLM-1 / Overall","column":"MCC"}
+      ],
+      "numbers": [
+        {"label":"Accuracy 95% CI","value":"0.788–0.875","unit":"proportion","pdf_page":7,"table_or_figure":"Table 1, Binary analysis","row":"LLM-1 / Overall","column":"Accuracy 95% CI (%)"}
+      ],
+      "spans": [
+        {"text":"Overall        0.836 (0.788-0.875)       0.707               0.869          0.586     0.919        0.641        0.539","pdf_page":7}
+      ],
+      "notes": "The table column header includes (%), but its entries are proportions; the prose on PDF page 5 gives the equivalent percentage."
+    },
+    {
+      "id": "F2",
+      "found": true,
+      "P": "RoB-2 domain judgments for 56 randomized controlled trials from five systematic reviews and meta-analyses.",
+      "I": "LLM-2 using the preliminary RoB-2 prompt.",
+      "R": "Manual RoB-2 domain judgments reported in the original reviews.",
+      "D": "At-risk (some concerns or high risk) versus low risk.",
+      "T": "Preliminary analysis.",
+      "context": "Binary classification, pooled across the five RoB-2 domains.",
+      "statement": "LLM-2 had 0.857 accuracy, 0.776 sensitivity, 0.878 specificity, and 0.625 PPV.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Accuracy","value":"0.857","unit":"proportion","pdf_page":7,"table_or_figure":"Table 1, Binary analysis","row":"LLM-2 / Overall","column":"Accuracy 95% CI (%)"},
+        {"outcome":"accuracy","measure":"Sensitivity","value":"0.776","unit":"proportion","pdf_page":7,"table_or_figure":"Table 1, Binary analysis","row":"LLM-2 / Overall","column":"Sensitivity"},
+        {"outcome":"accuracy","measure":"Specificity","value":"0.878","unit":"proportion","pdf_page":7,"table_or_figure":"Table 1, Binary analysis","row":"LLM-2 / Overall","column":"Specificity"},
+        {"outcome":"accuracy","measure":"PPV","value":"0.625","unit":"proportion","pdf_page":7,"table_or_figure":"Table 1, Binary analysis","row":"LLM-2 / Overall","column":"PPV"},
+        {"outcome":"accuracy","measure":"NPV","value":"0.938","unit":"proportion","pdf_page":7,"table_or_figure":"Table 1, Binary analysis","row":"LLM-2 / Overall","column":"NPV"},
+        {"outcome":"accuracy","measure":"F1 score","value":"0.692","unit":"none","pdf_page":7,"table_or_figure":"Table 1, Binary analysis","row":"LLM-2 / Overall","column":"F1 score"},
+        {"outcome":"accuracy","measure":"MCC","value":"0.607","unit":"none","pdf_page":7,"table_or_figure":"Table 1, Binary analysis","row":"LLM-2 / Overall","column":"MCC"}
+      ],
+      "numbers": [
+        {"label":"Accuracy 95% CI","value":"0.811–0.893","unit":"proportion","pdf_page":7,"table_or_figure":"Table 1, Binary analysis","row":"LLM-2 / Overall","column":"Accuracy 95% CI (%)"}
+      ],
+      "spans": [
+        {"text":"Overall        0.857 (0.811-0.893)       0.776               0.878          0.625     0.938        0.692        0.607","pdf_page":7}
+      ],
+      "notes": "The table column header includes (%), but its entries are proportions; the prose on PDF page 5 gives the equivalent percentage."
+    },
+    {
+      "id": "F3",
+      "found": true,
+      "P": "RoB-2 domain judgments for 56 randomized controlled trials from five systematic reviews and meta-analyses.",
+      "I": "LLM-1 after refinement of the Domain 2 prompt.",
+      "R": "Manual RoB-2 domain judgments reported in the original reviews.",
+      "D": "At-risk (some concerns or high risk) versus low risk.",
+      "T": "Post-hoc analysis.",
+      "context": "Binary classification, pooled across the five RoB-2 domains.",
+      "statement": "LLM-1 had 0.868 accuracy, 0.707 sensitivity, 0.910 specificity, and 0.672 PPV.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Accuracy","value":"0.868","unit":"proportion","pdf_page":8,"table_or_figure":"Table 2, Binary analysis","row":"LLM-1 / Overall","column":"Accuracy 95% CI (%)"},
+        {"outcome":"accuracy","measure":"Sensitivity","value":"0.707","unit":"proportion","pdf_page":8,"table_or_figure":"Table 2, Binary analysis","row":"LLM-1 / Overall","column":"Sensitivity"},
+        {"outcome":"accuracy","measure":"Specificity","value":"0.910","unit":"proportion","pdf_page":8,"table_or_figure":"Table 2, Binary analysis","row":"LLM-1 / Overall","column":"Specificity"},
+        {"outcome":"accuracy","measure":"PPV","value":"0.672","unit":"proportion","pdf_page":8,"table_or_figure":"Table 2, Binary analysis","row":"LLM-1 / Overall","column":"PPV"},
+        {"outcome":"accuracy","measure":"NPV","value":"0.922","unit":"proportion","pdf_page":8,"table_or_figure":"Table 2, Binary analysis","row":"LLM-1 / Overall","column":"NPV"},
+        {"outcome":"accuracy","measure":"F1 score","value":"0.689","unit":"none","pdf_page":8,"table_or_figure":"Table 2, Binary analysis","row":"LLM-1 / Overall","column":"F1 score"},
+        {"outcome":"accuracy","measure":"MCC","value":"0.606","unit":"none","pdf_page":8,"table_or_figure":"Table 2, Binary analysis","row":"LLM-1 / Overall","column":"MCC"}
+      ],
+      "numbers": [
+        {"label":"Accuracy 95% CI","value":"0.823–0.903","unit":"proportion","pdf_page":8,"table_or_figure":"Table 2, Binary analysis","row":"LLM-1 / Overall","column":"Accuracy 95% CI (%)"}
+      ],
+      "spans": [
+        {"text":"Overall       0.868 (0.823-0.903)        0.707               0.910          0.672     0.922        0.689        0.606","pdf_page":8}
+      ],
+      "notes": "The table column header includes (%), but its entries are proportions; the prose on PDF page 5 gives the equivalent percentage."
+    },
+    {
+      "id": "F4",
+      "found": true,
+      "P": "RoB-2 domain judgments for 56 randomized controlled trials from five systematic reviews and meta-analyses.",
+      "I": "LLM-2 after refinement of the Domain 2 prompt.",
+      "R": "Manual RoB-2 domain judgments reported in the original reviews.",
+      "D": "At-risk (some concerns or high risk) versus low risk.",
+      "T": "Post-hoc analysis.",
+      "context": "Binary classification, pooled across the five RoB-2 domains.",
+      "statement": "LLM-2 had 0.893 accuracy, 0.724 sensitivity, 0.937 specificity, and 0.750 PPV.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Accuracy","value":"0.893","unit":"proportion","pdf_page":8,"table_or_figure":"Table 2, Binary analysis","row":"LLM-2 / Overall","column":"Accuracy 95% CI (%)"},
+        {"outcome":"accuracy","measure":"Sensitivity","value":"0.724","unit":"proportion","pdf_page":8,"table_or_figure":"Table 2, Binary analysis","row":"LLM-2 / Overall","column":"Sensitivity"},
+        {"outcome":"accuracy","measure":"Specificity","value":"0.937","unit":"proportion","pdf_page":8,"table_or_figure":"Table 2, Binary analysis","row":"LLM-2 / Overall","column":"Specificity"},
+        {"outcome":"accuracy","measure":"PPV","value":"0.750","unit":"proportion","pdf_page":8,"table_or_figure":"Table 2, Binary analysis","row":"LLM-2 / Overall","column":"PPV"},
+        {"outcome":"accuracy","measure":"NPV","value":"0.929","unit":"proportion","pdf_page":8,"table_or_figure":"Table 2, Binary analysis","row":"LLM-2 / Overall","column":"NPV"},
+        {"outcome":"accuracy","measure":"F1 score","value":"0.737","unit":"none","pdf_page":8,"table_or_figure":"Table 2, Binary analysis","row":"LLM-2 / Overall","column":"F1 score"},
+        {"outcome":"accuracy","measure":"MCC","value":"0.670","unit":"none","pdf_page":8,"table_or_figure":"Table 2, Binary analysis","row":"LLM-2 / Overall","column":"MCC"}
+      ],
+      "numbers": [
+        {"label":"Accuracy 95% CI","value":"0.851–0.924","unit":"proportion","pdf_page":8,"table_or_figure":"Table 2, Binary analysis","row":"LLM-2 / Overall","column":"Accuracy 95% CI (%)"}
+      ],
+      "spans": [
+        {"text":"Overall       0.893 (0.851-0.924)        0.724               0.937          0.750     0.929        0.737        0.670","pdf_page":8}
+      ],
+      "notes": "The table column header includes (%), but its entries are proportions; the prose on PDF page 5 gives the equivalent percentage."
+    },
+    {
+      "id": "F5",
+      "found": true,
+      "P": "RoB-2 domain judgments for 56 randomized controlled trials from five systematic reviews and meta-analyses.",
+      "I": "LLM-1 using the preliminary RoB-2 prompt.",
+      "R": "Manual RoB-2 domain judgments reported in the original reviews.",
+      "D": "Low risk, some concerns, or high risk.",
+      "T": "Preliminary analysis.",
+      "context": "Pooled ternary classification; kappa and ICC compare the model with the manual reference.",
+      "statement": "LLM-1 had ternary accuracy 0.829, MCC 0.535, Cohen's kappa 0.531, and ICC 0.556.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Accuracy","value":"0.829","unit":"proportion","pdf_page":7,"table_or_figure":"Table 1, Ternary analysis","row":"LLM-1","column":"Accuracy (%)"},
+        {"outcome":"accuracy","measure":"MCC","value":"0.535","unit":"none","pdf_page":7,"table_or_figure":"Table 1, Ternary analysis","row":"LLM-1","column":"MCC"},
+        {"outcome":"consistency","measure":"Cohen's kappa","value":"0.531","unit":"none","pdf_page":7,"table_or_figure":"Table 1, Ternary analysis","row":"LLM-1","column":"Kappa"},
+        {"outcome":"consistency","measure":"ICC (3,1)","value":"0.556","unit":"none","pdf_page":7,"table_or_figure":"Table 1, Ternary analysis","row":"LLM-1","column":"ICC 95% CI"}
+      ],
+      "numbers": [
+        {"label":"ICC 95% CI","value":"0.470–0.632","unit":"none","pdf_page":7,"table_or_figure":"Table 1, Ternary analysis","row":"LLM-1","column":"ICC 95% CI"}
+      ],
+      "spans": [
+        {"text":"LLM-1          0.829                     Low risk            0.919          0.869     0.894        0.531        0.535     0.556 (0.470-0.632)","pdf_page":7}
+      ],
+      "notes": "Accuracy, kappa, MCC, and ICC apply to the entire model, not just the Low risk class. The ICC specification is in Methods section 2.7 on PDF page 4."
+    },
+    {
+      "id": "F6",
+      "found": true,
+      "P": "RoB-2 domain judgments for 56 randomized controlled trials from five systematic reviews and meta-analyses.",
+      "I": "LLM-2 using the preliminary RoB-2 prompt.",
+      "R": "Manual RoB-2 domain judgments reported in the original reviews.",
+      "D": "Low risk, some concerns, or high risk.",
+      "T": "Preliminary analysis.",
+      "context": "Pooled ternary classification; kappa and ICC compare the model with the manual reference.",
+      "statement": "LLM-2 had ternary accuracy 0.839, MCC 0.570, Cohen's kappa 0.563, and ICC 0.632.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Accuracy","value":"0.839","unit":"proportion","pdf_page":7,"table_or_figure":"Table 1, Ternary analysis","row":"LLM-2","column":"Accuracy (%)"},
+        {"outcome":"accuracy","measure":"MCC","value":"0.570","unit":"none","pdf_page":7,"table_or_figure":"Table 1, Ternary analysis","row":"LLM-2","column":"MCC"},
+        {"outcome":"consistency","measure":"Cohen's kappa","value":"0.563","unit":"none","pdf_page":7,"table_or_figure":"Table 1, Ternary analysis","row":"LLM-2","column":"Kappa"},
+        {"outcome":"consistency","measure":"ICC (3,1)","value":"0.632","unit":"none","pdf_page":7,"table_or_figure":"Table 1, Ternary analysis","row":"LLM-2","column":"ICC 95% CI"}
+      ],
+      "numbers": [
+        {"label":"ICC 95% CI","value":"0.556–0.697","unit":"none","pdf_page":7,"table_or_figure":"Table 1, Ternary analysis","row":"LLM-2","column":"ICC 95% CI"}
+      ],
+      "spans": [
+        {"text":"LLM-2          0.839                     Low risk            0.938          0.878     0.907        0.563        0.570     0.632 (0.556-0.697)","pdf_page":7}
+      ],
+      "notes": "Accuracy, kappa, MCC, and ICC apply to the entire model, not just the Low risk class. The ICC specification is in Methods section 2.7 on PDF page 4."
+    },
+    {
+      "id": "F7",
+      "found": true,
+      "P": "RoB-2 domain judgments for 56 randomized controlled trials from five systematic reviews and meta-analyses.",
+      "I": "LLM-1 after refinement of the Domain 2 prompt.",
+      "R": "Manual RoB-2 domain judgments reported in the original reviews.",
+      "D": "Low risk, some concerns, or high risk.",
+      "T": "Post-hoc analysis.",
+      "context": "Pooled ternary classification; kappa and ICC compare the model with the manual reference.",
+      "statement": "LLM-1 had ternary accuracy 0.857, MCC 0.586, Cohen's kappa 0.585, and ICC 0.622.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Accuracy","value":"0.857","unit":"proportion","pdf_page":8,"table_or_figure":"Table 2, Ternary analysis","row":"LLM-1","column":"Accuracy (%)"},
+        {"outcome":"accuracy","measure":"MCC","value":"0.586","unit":"none","pdf_page":8,"table_or_figure":"Table 2, Ternary analysis","row":"LLM-1","column":"MCC"},
+        {"outcome":"consistency","measure":"Cohen's kappa","value":"0.585","unit":"none","pdf_page":8,"table_or_figure":"Table 2, Ternary analysis","row":"LLM-1","column":"Kappa"},
+        {"outcome":"consistency","measure":"ICC (3,1)","value":"0.622","unit":"none","pdf_page":8,"table_or_figure":"Table 2, Ternary analysis","row":"LLM-1","column":"ICC 95% CI"}
+      ],
+      "numbers": [
+        {"label":"ICC 95% CI","value":"0.545–0.689","unit":"none","pdf_page":8,"table_or_figure":"Table 2, Ternary analysis","row":"LLM-1","column":"ICC 95% CI"}
+      ],
+      "spans": [
+        {"text":"LLM-1         0.857                      Low risk            0.922          0.910     0.916        0.585        0.586     0.622 (0.545-0.689)","pdf_page":8}
+      ],
+      "notes": "Accuracy, kappa, MCC, and ICC apply to the entire model, not just the Low risk class. The ICC specification is in Methods section 2.7 on PDF page 4."
+    },
+    {
+      "id": "F8",
+      "found": true,
+      "P": "RoB-2 domain judgments for 56 randomized controlled trials from five systematic reviews and meta-analyses.",
+      "I": "LLM-2 after refinement of the Domain 2 prompt.",
+      "R": "Manual RoB-2 domain judgments reported in the original reviews.",
+      "D": "Low risk, some concerns, or high risk.",
+      "T": "Post-hoc analysis.",
+      "context": "Pooled ternary classification; kappa and ICC compare the model with the manual reference.",
+      "statement": "LLM-2 had ternary accuracy 0.875, MCC 0.625, Cohen's kappa 0.624, and ICC 0.689.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Accuracy","value":"0.875","unit":"proportion","pdf_page":8,"table_or_figure":"Table 2, Ternary analysis","row":"LLM-2","column":"Accuracy (%)"},
+        {"outcome":"accuracy","measure":"MCC","value":"0.625","unit":"none","pdf_page":8,"table_or_figure":"Table 2, Ternary analysis","row":"LLM-2","column":"MCC"},
+        {"outcome":"consistency","measure":"Cohen's kappa","value":"0.624","unit":"none","pdf_page":8,"table_or_figure":"Table 2, Ternary analysis","row":"LLM-2","column":"Kappa"},
+        {"outcome":"consistency","measure":"ICC (3,1)","value":"0.689","unit":"none","pdf_page":8,"table_or_figure":"Table 2, Ternary analysis","row":"LLM-2","column":"ICC 95% CI"}
+      ],
+      "numbers": [
+        {"label":"ICC 95% CI","value":"0.622–0.746","unit":"none","pdf_page":8,"table_or_figure":"Table 2, Ternary analysis","row":"LLM-2","column":"ICC 95% CI"}
+      ],
+      "spans": [
+        {"text":"LLM-2         0.875                      Low risk            0.929          0.937     0.933        0.624        0.625     0.689 (0.622-0.746)","pdf_page":8}
+      ],
+      "notes": "Accuracy, kappa, MCC, and ICC apply to the entire model, not just the Low risk class. The ICC specification is in Methods section 2.7 on PDF page 4."
+    },
+    {
+      "id": "F9",
+      "found": true,
+      "P": "Paired RoB-2 domain judgments for 56 randomized controlled trials.",
+      "I": "LLM-1 RoB-2 ratings.",
+      "R": "LLM-2 RoB-2 ratings as the comparison rater, not a human reference standard.",
+      "D": "Agreement on low risk versus at-risk.",
+      "T": "Preliminary and post-hoc analyses.",
+      "context": "Pooled binary inter-model agreement across the five domains.",
+      "statement": "Pooled Cohen's kappa increased from 0.547 in the preliminary analysis to 0.601 in the post-hoc analysis.",
+      "metrics": [
+        {"outcome":"consistency","measure":"Cohen's kappa (preliminary inter-model)","value":"0.547","unit":"none","pdf_page":56,"table_or_figure":"Table S8, Preliminary Analysis","row":"Overall","column":"Kappa"},
+        {"outcome":"consistency","measure":"Cohen's kappa (post-hoc inter-model)","value":"0.601","unit":"none","pdf_page":57,"table_or_figure":"Table S8, Post-hoc Analysis","row":"Overall","column":"Kappa"}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text":"Overall             0.547   0.000     Moderate         185   25   23   47","pdf_page":56},
+        {"text":"Overall   0.601   0.000   Substantial   203   16   21   40","pdf_page":57}
+      ],
+      "notes": "The preliminary Overall row appears before the post-hoc heading on PDF page 56; the post-hoc Overall row is on the following page."
+    },
+    {
+      "id": "F10",
+      "found": true,
+      "P": "The 56 randomized controlled trials included in the timing comparison.",
+      "I": "LLM-1 and LLM-2 RoB-2 output generation, timed from prompt submission to the completed table.",
+      "R": "Manual assessment time, averaged between two medically trained investigators.",
+      "D": "Time saved per trial when generating a RoB-2 assessment.",
+      "T": "Per-trial assessment; no clinical follow-up applies.",
+      "context": "Figure 4(B) reports mean savings in seconds; section 3.6 gives the rounded result in minutes.",
+      "statement": "Mean savings were 954.4 seconds for LLM-1 and 956.1 seconds for LLM-2, approximately 16 minutes per trial for either model.",
+      "metrics": [
+        {"outcome":"time","measure":"Mean time saved per RCT (LLM-1; DeepSeek-R1 per supplied mapping)","value":"954.4","unit":"seconds","pdf_page":10,"table_or_figure":"Figure 4(B)","row":"Avg Savings: / LLM_1","column":"Not applicable (plot annotation)"},
+        {"outcome":"time","measure":"Mean time saved per RCT (LLM-2; ChatGPT-5 per supplied mapping)","value":"956.1","unit":"seconds","pdf_page":10,"table_or_figure":"Figure 4(B)","row":"Avg Savings: / LLM_2","column":"Not applicable (plot annotation)"},
+        {"outcome":"time","measure":"Approximate mean time saved per RCT (both models)","value":"approximately 16","unit":"minutes","pdf_page":9,"table_or_figure":"Results §3.6, referring to Figure 4(B)","row":"Not applicable","column":"Not applicable"}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text":"LLM_1: 954.4s","pdf_page":10},
+        {"text":"LLM_2: 956.1s","pdf_page":10},
+        {"text":"16 minutes on average compared to manual assessment (Figure 4(B)).","pdf_page":9}
+      ],
+      "notes": "Figure 4 identifies the models only as LLM_1 and LLM_2. PDF page 13 names both experimental models but does not independently establish the label-to-name mapping in this excerpt. The reported savings compare generation time with manual assessment time, not a complete human-verified workflow."
+    },
+    {
+      "id": "F11",
+      "found": true,
+      "P": "Randomized trials in the reviews for which a post-hoc meta-reanalysis was performed.",
+      "I": "Sensitivity analyses excluding trials persistently rated high risk by the LLMs.",
+      "R": "The original meta-analytic findings with the flagged trials included.",
+      "D": "Whether excluding flagged trials materially changed the pooled findings.",
+      "T": "Post-hoc, after the two LLM assessment phases.",
+      "context": "The Results describe exclusions and reanalysis for Studies 1, 2, and 4.",
+      "statement": "The authors report excluding six RCTs from three reviews. They report that the exclusions neither reversed nor substantially altered the original findings.",
+      "metrics": [],
+      "numbers": [
+        {"label":"High-risk RCTs excluded","value":"6","unit":"RCTs","pdf_page":9,"table_or_figure":"Results §3.7; see Table S11","row":"Not applicable","column":"Not applicable"},
+        {"label":"Original reviews contributing excluded RCTs","value":"3","unit":"reviews","pdf_page":9,"table_or_figure":"Results §3.7","row":"Not applicable","column":"Not applicable"}
+      ],
+      "spans": [
+        {"text":"Six high-risk RCTs from three original systematic reviews and meta-analyses (Table S11 in Appendix 1) were","pdf_page":9},
+        {"text":"neither reversed nor substantially altered the original findings.","pdf_page":10},
+        {"text":"this exclusion strengthened the robustness and reliability of the meta-","pdf_page":10}
+      ],
+      "notes": "A quantitative measure of strengthened robustness is Not reported in this Results passage. Table S11 on PDF pages 64–65 lists all six trials under LLM-1 but only three under LLM-2, so it does not support interpreting all six exclusions as unanimous between models."
+    },
+    {
+      "id": "F12",
+      "found": true,
+      "P": "RCTs remaining in the reanalysis of Study 1, the review of exercise-based interventions for breast cancer therapy-related cardiac dysfunction.",
+      "I": "Reanalysis after exclusion of LLM-flagged high-risk trials.",
+      "R": "Original Study 1 synthesis before exclusion.",
+      "D": "Pooled exercise-versus-control effects on left ventricular ejection fraction (LVEF) and global longitudinal strain (GLS).",
+      "T": "Post-hoc reanalysis; a common clinical follow-up interval is Not reported in Figure S12.",
+      "context": "Figure S12 presents separate forest plots for LVEF and GLS.",
+      "statement": "After exclusion, the random-effects mean difference was 0.81 for LVEF and 0.46 for GLS. Both 95% confidence intervals included zero.",
+      "metrics": [],
+      "numbers": [
+        {"label":"LVEF pooled mean difference and 95% CI","value":"0.81 [-0.53; 2.15]","unit":"mean difference","pdf_page":66,"table_or_figure":"Figure S12(A)","row":"Random effects model","column":"MD 95% CI"},
+        {"label":"GLS pooled mean difference and 95% CI","value":"0.46 [-1.15; 2.07]","unit":"mean difference","pdf_page":66,"table_or_figure":"Figure S12(B)","row":"Random effects model","column":"MD 95% CI"}
+      ],
+      "spans": [
+        {"text":"Figure S12. Meta-reanalysis in Study 1. (A) Meta-reanalysis for left ventricular ejection fraction (LVEF) in Study 1. (B) Meta-reanalysis of global longitudinal strain (GLS) in Study 1.","pdf_page":66},
+        {"text":"0.81 [-0.53; 2.15]","pdf_page":66},
+        {"text":"0.46 [-1.15; 2.07]","pdf_page":66}
+      ],
+      "notes": "Figure S12 does not present a side-by-side numerical change from the original pooled estimates. The plotted effect sizes are clinical outcomes, not LLM performance metrics."
+    },
+    {
+      "id": "F13",
+      "found": true,
+      "P": "RCTs remaining in the reanalysis of Study 2, the review of long-term exercise and multidomain interventions in older adults.",
+      "I": "Reanalysis after exclusion of LLM-flagged high-risk trials.",
+      "R": "Original Study 2 synthesis before exclusion.",
+      "D": "Global cognitive function, dementia incidence, and mild cognitive impairment incidence.",
+      "T": "Post-hoc reanalysis of long-term interventions; a common follow-up interval is Not reported in Figure S13.",
+      "context": "Figure S13 has two panels for global cognition and one panel each for dementia and mild cognitive impairment.",
+      "statement": "After exclusion, all four random-effects confidence intervals crossed the null.",
+      "metrics": [],
+      "numbers": [
+        {"label":"Long-term exercise: global cognitive function pooled effect and 95% CI","value":"0.00 [-0.39; 0.39]","unit":"standardized mean difference","pdf_page":67,"table_or_figure":"Figure S13(A)","row":"Random effects model","column":"SMD / 95%-CI"},
+        {"label":"Multidomain interventions: global cognitive function pooled effect and 95% CI","value":"0.06 [-0.06; 0.18]","unit":"standardized mean difference","pdf_page":67,"table_or_figure":"Figure S13(B)","row":"Random effects model","column":"SMD / 95%-CI"},
+        {"label":"Dementia incidence pooled effect and 95% CI","value":"0.85 [0.44; 1.61]","unit":"risk ratio","pdf_page":67,"table_or_figure":"Figure S13(C)","row":"Random effects model","column":"RR / 95% CI"},
+        {"label":"Mild cognitive impairment incidence pooled effect and 95% CI","value":"0.87 [0.28; 2.69]","unit":"risk ratio","pdf_page":67,"table_or_figure":"Figure S13(D)","row":"Random effects model","column":"RR / 95% CI"}
+      ],
+      "spans": [
+        {"text":"Figure S13. Meta-reanalysis in Study 2. (A) Meta-reanalysis of Long-Term Exercise Interventions on Global Cognitive Function in Study 2.","pdf_page":67},
+        {"text":"Meta-reanalysis of multidomain interventions on global cognitive function in Study 2. (C) Meta-reanalysis of dementia incidence risk in Study 2. (D)","pdf_page":67},
+        {"text":"Meta-reanalysis of mild cognitive impairment (MCI) incidence risk in Study 2.","pdf_page":67}
+      ],
+      "notes": "The appendix places both incidence outcomes in Figure S13(C–D), despite the Results reference on PDF page 9 to S14 for those outcomes. Values are from the random-effects rows, not the common-effect rows."
+    },
+    {
+      "id": "F14",
+      "found": true,
+      "P": "RCTs remaining in the reanalysis of Study 4, the review of intensive lifestyle interventions in people with prediabetes or type 2 diabetes.",
+      "I": "Reanalysis after exclusion of the LLM-flagged high-risk trial.",
+      "R": "Original Study 4 synthesis before exclusion.",
+      "D": "All-cause mortality and cardiovascular mortality.",
+      "T": "Post-hoc reanalysis; a common clinical follow-up interval is Not reported in Figure S14.",
+      "context": "The appendix labels the two mortality forest plots Figure S14(A–B).",
+      "statement": "The random-effects risk ratios after exclusion were 0.93 for all-cause mortality and 0.98 for cardiovascular mortality. Both 95% confidence intervals included 1.",
+      "metrics": [],
+      "numbers": [
+        {"label":"All-cause mortality pooled risk ratio and 95% CI","value":"0.93 [0.83; 1.04]","unit":"risk ratio","pdf_page":68,"table_or_figure":"Figure S14(A)","row":"Random effects model","column":"RR / 95% CI"},
+        {"label":"Cardiovascular mortality pooled risk ratio and 95% CI","value":"0.98 [0.66; 1.45]","unit":"risk ratio","pdf_page":68,"table_or_figure":"Figure S14(B)","row":"Random effects model","column":"RR / 95% CI"}
+      ],
+      "spans": [
+        {"text":"Figure S14. Meta-reanalysis in Study 4. (A) Meta-reanalysis of intensive lifestyle interventions on all-cause mortality in Study 4. (B) Meta-reanalysis","pdf_page":68},
+        {"text":"0.93 [0.83; 1.04]","pdf_page":68},
+        {"text":"0.98 [0.66; 1.45]","pdf_page":68}
+      ],
+      "notes": "The appendix figure label is used instead of the mismatched references to S22 and S23 in Results §3.7. The plotted risk ratios are clinical outcomes, not LLM performance metrics."
+    },
+    {
+      "id": "F15",
+      "found": true,
+      "P": "Domain 2 RoB-2 judgments for the included randomized controlled trials.",
+      "I": "LLM-1 and LLM-2, before and after adding Domain 2 signaling questions.",
+      "R": "Manual Domain 2 judgments in the original reviews.",
+      "D": "Low risk versus at-risk for bias due to deviations from intended interventions.",
+      "T": "Preliminary and post-hoc analyses.",
+      "context": "The prompt refinement targeted Domain 2 after both models performed poorly on it in the preliminary analysis.",
+      "statement": "Domain 2 accuracy and MCC increased for both models. Specificity rose for both, but LLM-2 sensitivity fell; its NPV also fell.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Domain 2 Accuracy (LLM-1 preliminary)","value":"0.696","unit":"proportion","pdf_page":7,"table_or_figure":"Table 1, Binary analysis","row":"LLM-1 / Domain 2","column":"Accuracy 95% CI (%)"},
+        {"outcome":"accuracy","measure":"Domain 2 Accuracy (LLM-1 post-hoc)","value":"0.857","unit":"proportion","pdf_page":8,"table_or_figure":"Table 2, Binary analysis","row":"LLM-1 / Domain 2","column":"Accuracy 95% CI (%)"},
+        {"outcome":"accuracy","measure":"Domain 2 MCC (LLM-1 preliminary)","value":"0.380","unit":"none","pdf_page":7,"table_or_figure":"Table 1, Binary analysis","row":"LLM-1 / Domain 2","column":"MCC"},
+        {"outcome":"accuracy","measure":"Domain 2 MCC (LLM-1 post-hoc)","value":"0.684","unit":"none","pdf_page":8,"table_or_figure":"Table 2, Binary analysis","row":"LLM-1 / Domain 2","column":"MCC"},
+        {"outcome":"accuracy","measure":"Domain 2 Accuracy (LLM-2 preliminary)","value":"0.643","unit":"proportion","pdf_page":7,"table_or_figure":"Table 1, Binary analysis","row":"LLM-2 / Domain 2","column":"Accuracy 95% CI (%)"},
+        {"outcome":"accuracy","measure":"Domain 2 Accuracy (LLM-2 post-hoc)","value":"0.821","unit":"proportion","pdf_page":8,"table_or_figure":"Table 2, Binary analysis","row":"LLM-2 / Domain 2","column":"Accuracy 95% CI (%)"},
+        {"outcome":"accuracy","measure":"Domain 2 MCC (LLM-2 preliminary)","value":"0.371","unit":"none","pdf_page":7,"table_or_figure":"Table 1, Binary analysis","row":"LLM-2 / Domain 2","column":"MCC"},
+        {"outcome":"accuracy","measure":"Domain 2 MCC (LLM-2 post-hoc)","value":"0.604","unit":"none","pdf_page":8,"table_or_figure":"Table 2, Binary analysis","row":"LLM-2 / Domain 2","column":"MCC"},
+        {"outcome":"accuracy","measure":"Domain 2 Specificity (LLM-1 preliminary)","value":"0.694","unit":"proportion","pdf_page":7,"table_or_figure":"Table 1, Binary analysis","row":"LLM-1 / Domain 2","column":"Specificity"},
+        {"outcome":"accuracy","measure":"Domain 2 Specificity (LLM-1 post-hoc)","value":"0.944","unit":"proportion","pdf_page":8,"table_or_figure":"Table 2, Binary analysis","row":"LLM-1 / Domain 2","column":"Specificity"},
+        {"outcome":"accuracy","measure":"Domain 2 Specificity (LLM-2 preliminary)","value":"0.528","unit":"proportion","pdf_page":7,"table_or_figure":"Table 1, Binary analysis","row":"LLM-2 / Domain 2","column":"Specificity"},
+        {"outcome":"accuracy","measure":"Domain 2 Specificity (LLM-2 post-hoc)","value":"0.889","unit":"proportion","pdf_page":8,"table_or_figure":"Table 2, Binary analysis","row":"LLM-2 / Domain 2","column":"Specificity"},
+        {"outcome":"accuracy","measure":"Domain 2 Sensitivity (LLM-2 preliminary)","value":"0.850","unit":"proportion","pdf_page":7,"table_or_figure":"Table 1, Binary analysis","row":"LLM-2 / Domain 2","column":"Sensitivity"},
+        {"outcome":"accuracy","measure":"Domain 2 Sensitivity (LLM-2 post-hoc)","value":"0.700","unit":"proportion","pdf_page":8,"table_or_figure":"Table 2, Binary analysis","row":"LLM-2 / Domain 2","column":"Sensitivity"},
+        {"outcome":"accuracy","measure":"Domain 2 NPV (LLM-1 preliminary)","value":"0.806","unit":"proportion","pdf_page":7,"table_or_figure":"Table 1, Binary analysis","row":"LLM-1 / Domain 2","column":"NPV"},
+        {"outcome":"accuracy","measure":"Domain 2 NPV (LLM-1 post-hoc)","value":"0.850","unit":"proportion","pdf_page":8,"table_or_figure":"Table 2, Binary analysis","row":"LLM-1 / Domain 2","column":"NPV"},
+        {"outcome":"accuracy","measure":"Domain 2 NPV (LLM-2 preliminary)","value":"0.864","unit":"proportion","pdf_page":7,"table_or_figure":"Table 1, Binary analysis","row":"LLM-2 / Domain 2","column":"NPV"},
+        {"outcome":"accuracy","measure":"Domain 2 NPV (LLM-2 post-hoc)","value":"0.842","unit":"proportion","pdf_page":8,"table_or_figure":"Table 2, Binary analysis","row":"LLM-2 / Domain 2","column":"NPV"}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text":"Domain 2       0.696 (0.567-0.801)       0.700               0.694          0.560     0.806        0.622        0.380","pdf_page":7},
+        {"text":"Domain 2      0.857 (0.743-0.926)        0.700               0.944          0.875     0.850        0.778        0.684","pdf_page":8},
+        {"text":"Domain 2       0.643 (0.512-0.755)       0.850               0.528          0.500     0.864        0.630        0.371","pdf_page":7},
+        {"text":"Domain 2      0.821 (0.702-0.900)        0.700               0.889          0.778     0.842        0.737        0.604","pdf_page":8}
+      ],
+      "notes": "The Results prose on PDF page 7 describes increases in Domain 2 specificity and NPV. The tables confirm the specificity increase for both models but show the NPV increase only for LLM-1."
+    },
+    {
+      "id": "F16",
+      "found": true,
+      "P": "Domain 3 and Domain 5 RoB-2 judgments for the included randomized controlled trials.",
+      "I": "LLM-1 and LLM-2 RoB-2 ratings.",
+      "R": "Manual domain judgments in the original reviews.",
+      "D": "Low risk versus at-risk for missing outcome data (Domain 3) and selection of the reported result (Domain 5).",
+      "T": "Post-hoc analysis; the same values are reported in the preliminary analysis.",
+      "context": "Domain-specific binary performance rather than pooled performance.",
+      "statement": "For LLM-1, Domain 5 had higher accuracy and MCC than Domain 3. For LLM-2, the two domains had the same accuracy and similar MCCs.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Domain 3 Accuracy (LLM-1)","value":"0.750","unit":"proportion","pdf_page":8,"table_or_figure":"Table 2, Binary analysis","row":"LLM-1 / Domain 3","column":"Accuracy 95% CI (%)"},
+        {"outcome":"accuracy","measure":"Domain 3 MCC (LLM-1)","value":"0.358","unit":"none","pdf_page":8,"table_or_figure":"Table 2, Binary analysis","row":"LLM-1 / Domain 3","column":"MCC"},
+        {"outcome":"accuracy","measure":"Domain 5 Accuracy (LLM-1)","value":"0.929","unit":"proportion","pdf_page":8,"table_or_figure":"Table 2, Binary analysis","row":"LLM-1 / Domain 5","column":"Accuracy 95% CI (%)"},
+        {"outcome":"accuracy","measure":"Domain 5 MCC (LLM-1)","value":"0.793","unit":"none","pdf_page":8,"table_or_figure":"Table 2, Binary analysis","row":"LLM-1 / Domain 5","column":"MCC"},
+        {"outcome":"accuracy","measure":"Domain 3 Accuracy (LLM-2)","value":"0.893","unit":"proportion","pdf_page":8,"table_or_figure":"Table 2, Binary analysis","row":"LLM-2 / Domain 3","column":"Accuracy 95% CI (%)"},
+        {"outcome":"accuracy","measure":"Domain 3 MCC (LLM-2)","value":"0.686","unit":"none","pdf_page":8,"table_or_figure":"Table 2, Binary analysis","row":"LLM-2 / Domain 3","column":"MCC"},
+        {"outcome":"accuracy","measure":"Domain 5 Accuracy (LLM-2)","value":"0.893","unit":"proportion","pdf_page":8,"table_or_figure":"Table 2, Binary analysis","row":"LLM-2 / Domain 5","column":"Accuracy 95% CI (%)"},
+        {"outcome":"accuracy","measure":"Domain 5 MCC (LLM-2)","value":"0.699","unit":"none","pdf_page":8,"table_or_figure":"Table 2, Binary analysis","row":"LLM-2 / Domain 5","column":"MCC"}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text":"Domain 3      0.750 (0.623-0.845)        0.636               0.778          0.412     0.897        0.500        0.358","pdf_page":8},
+        {"text":"Domain 5      0.929 (0.830-0.972)        0.769               0.977          0.909     0.933        0.833        0.793","pdf_page":8},
+        {"text":"Domain 3      0.893 (0.785-0.950)        0.818               0.911          0.692     0.953        0.750        0.686","pdf_page":8},
+        {"text":"Domain 5      0.893 (0.785-0.950)        0.769               0.930          0.769     0.930        0.769        0.699","pdf_page":8}
+      ],
+      "notes": "The corresponding Domain 3 and Domain 5 metrics are identical in Table 1 on PDF page 7."
+    },
+    {
+      "id": "F17",
+      "found": true,
+      "P": "RoB-2 domain judgments grouped by source review, particularly Study 3 (health promotion through professional sport) and Study 5 (tDCS for obsessive-compulsive disorder).",
+      "I": "Post-hoc LLM-1 and LLM-2 RoB-2 ratings.",
+      "R": "Manual RoB-2 judgments of the corresponding original review.",
+      "D": "At-risk versus low-risk domains.",
+      "T": "Post-hoc analysis.",
+      "context": "The table's Study rows group domain judgments by source systematic review, not by individual RCT.",
+      "statement": "Study 3 had the highest post-hoc accuracy and MCC for both models among the five source reviews. Study 5 had substantially lower MCCs.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Study 3 post-hoc Accuracy (LLM-1)","value":"0.933","unit":"proportion","pdf_page":8,"table_or_figure":"Table 2, Binary analysis","row":"LLM-1 / Study 3","column":"Accuracy 95% CI (%)"},
+        {"outcome":"accuracy","measure":"Study 3 post-hoc MCC (LLM-1)","value":"0.760","unit":"none","pdf_page":8,"table_or_figure":"Table 2, Binary analysis","row":"LLM-1 / Study 3","column":"MCC"},
+        {"outcome":"accuracy","measure":"Study 3 post-hoc Accuracy (LLM-2)","value":"0.967","unit":"proportion","pdf_page":8,"table_or_figure":"Table 2, Binary analysis","row":"LLM-2 / Study 3","column":"Accuracy 95% CI (%)"},
+        {"outcome":"accuracy","measure":"Study 3 post-hoc MCC (LLM-2)","value":"0.894","unit":"none","pdf_page":8,"table_or_figure":"Table 2, Binary analysis","row":"LLM-2 / Study 3","column":"MCC"},
+        {"outcome":"accuracy","measure":"Study 5 post-hoc Accuracy (LLM-1)","value":"0.860","unit":"proportion","pdf_page":8,"table_or_figure":"Table 2, Binary analysis","row":"LLM-1 / Study 5","column":"Accuracy 95% CI (%)"},
+        {"outcome":"accuracy","measure":"Study 5 post-hoc MCC (LLM-1)","value":"0.400","unit":"none","pdf_page":8,"table_or_figure":"Table 2, Binary analysis","row":"LLM-1 / Study 5","column":"MCC"},
+        {"outcome":"accuracy","measure":"Study 5 post-hoc Accuracy (LLM-2)","value":"0.840","unit":"proportion","pdf_page":8,"table_or_figure":"Table 2, Binary analysis","row":"LLM-2 / Study 5","column":"Accuracy 95% CI (%)"},
+        {"outcome":"accuracy","measure":"Study 5 post-hoc MCC (LLM-2)","value":"0.273","unit":"none","pdf_page":8,"table_or_figure":"Table 2, Binary analysis","row":"LLM-2 / Study 5","column":"MCC"}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text":"Study 3       0.933 (0.787-0.982)        0.800               0.960          0.800     0.960        0.800        0.760","pdf_page":8},
+        {"text":"Study 3       0.967 (0.833-0.994)        1.000               0.960          0.833     1.000        0.909        0.894","pdf_page":8},
+        {"text":"0.860 (0.738-0.931)","pdf_page":8},
+        {"text":"0.840 (0.715-0.917)","pdf_page":8}
+      ],
+      "notes": "Study 5 had the lowest post-hoc MCC for each model, but not the lowest post-hoc accuracy for LLM-1."
+    },
+    {
+      "id": "F18",
+      "found": true,
+      "P": "RoB-2 domain judgments for the included randomized controlled trials.",
+      "I": "Post-hoc LLM-1 and LLM-2 RoB-2 ratings.",
+      "R": "Manual RoB-2 domain judgments in the original reviews.",
+      "D": "Low risk, some concerns, and high risk, evaluated separately.",
+      "T": "Post-hoc analysis.",
+      "context": "Class-specific metrics from the ternary analysis.",
+      "statement": "Both models had their highest F1 score for low risk. High-risk precision was high, but high-risk recall was below one-half for both models.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Low risk F1 score (LLM-1)","value":"0.916","unit":"none","pdf_page":8,"table_or_figure":"Table 2, Ternary analysis","row":"LLM-1 / Low risk","column":"F1 score"},
+        {"outcome":"accuracy","measure":"Some concern F1 score (LLM-1)","value":"0.648","unit":"none","pdf_page":8,"table_or_figure":"Table 2, Ternary analysis","row":"LLM-1 / Some concern","column":"F1 score"},
+        {"outcome":"accuracy","measure":"High risk Precision (LLM-1)","value":"0.800","unit":"proportion","pdf_page":8,"table_or_figure":"Table 2, Ternary analysis","row":"LLM-1 / High risk","column":"Precision"},
+        {"outcome":"accuracy","measure":"High risk Recall (LLM-1)","value":"0.444","unit":"proportion","pdf_page":8,"table_or_figure":"Table 2, Ternary analysis","row":"LLM-1 / High risk","column":"Recall"},
+        {"outcome":"accuracy","measure":"High risk F1 score (LLM-1)","value":"0.571","unit":"none","pdf_page":8,"table_or_figure":"Table 2, Ternary analysis","row":"LLM-1 / High risk","column":"F1 score"},
+        {"outcome":"accuracy","measure":"Low risk F1 score (LLM-2)","value":"0.933","unit":"none","pdf_page":8,"table_or_figure":"Table 2, Ternary analysis","row":"LLM-2 / Low risk","column":"F1 score"},
+        {"outcome":"accuracy","measure":"Some concern F1 score (LLM-2)","value":"0.667","unit":"none","pdf_page":8,"table_or_figure":"Table 2, Ternary analysis","row":"LLM-2 / Some concern","column":"F1 score"},
+        {"outcome":"accuracy","measure":"High risk Precision (LLM-2)","value":"1.000","unit":"proportion","pdf_page":8,"table_or_figure":"Table 2, Ternary analysis","row":"LLM-2 / High risk","column":"Precision"},
+        {"outcome":"accuracy","measure":"High risk Recall (LLM-2)","value":"0.333","unit":"proportion","pdf_page":8,"table_or_figure":"Table 2, Ternary analysis","row":"LLM-2 / High risk","column":"Recall"},
+        {"outcome":"accuracy","measure":"High risk F1 score (LLM-2)","value":"0.500","unit":"none","pdf_page":8,"table_or_figure":"Table 2, Ternary analysis","row":"LLM-2 / High risk","column":"F1 score"}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text":"Low risk            0.922          0.910     0.916","pdf_page":8},
+        {"text":"Some concern        0.607          0.694     0.648","pdf_page":8},
+        {"text":"High risk           0.800          0.444     0.571","pdf_page":8},
+        {"text":"Low risk            0.929          0.937     0.933","pdf_page":8},
+        {"text":"Some concern        0.642          0.694     0.667","pdf_page":8},
+        {"text":"High risk           1.000          0.333     0.500","pdf_page":8}
+      ],
+      "notes": "Perfect high-risk precision for LLM-2 does not mean it identified every high-risk domain; the recall was 0.333."
+    },
+    {
+      "id": "F19",
+      "found": true,
+      "P": "Paired binary RoB-2 judgments for Domains 2 and 5 of the included trials.",
+      "I": "LLM-1 ratings.",
+      "R": "LLM-2 ratings as the comparison rater, not a human reference standard.",
+      "D": "Inter-model agreement on low risk versus at-risk by domain.",
+      "T": "Preliminary and post-hoc analyses.",
+      "context": "Domain-level inter-model agreement from the continuing portions of Table S8.",
+      "statement": "Domain 2 kappa rose from 0.267 to 0.578. Domain 5 kappa was 0.894 in both phases.",
+      "metrics": [
+        {"outcome":"consistency","measure":"Domain 2 inter-model kappa (preliminary)","value":"0.267","unit":"none","pdf_page":55,"table_or_figure":"Table S8, Preliminary Analysis","row":"Domain 2","column":"Kappa"},
+        {"outcome":"consistency","measure":"Domain 2 inter-model kappa (post-hoc)","value":"0.578","unit":"none","pdf_page":56,"table_or_figure":"Table S8, Post-hoc Analysis","row":"Domain 2","column":"Kappa"},
+        {"outcome":"consistency","measure":"Domain 5 inter-model kappa (preliminary)","value":"0.894","unit":"none","pdf_page":55,"table_or_figure":"Table S8, Preliminary Analysis","row":"Domain 5","column":"Kappa"},
+        {"outcome":"consistency","measure":"Domain 5 inter-model kappa (post-hoc)","value":"0.894","unit":"none","pdf_page":56,"table_or_figure":"Table S8, Post-hoc Analysis","row":"Domain 5","column":"Kappa"},
+        {"outcome":"consistency","measure":"Study 5 inter-model kappa (preliminary)","value":"0.735","unit":"none","pdf_page":55,"table_or_figure":"Table S8, Preliminary Analysis","row":"Study 5","column":"Kappa"},
+        {"outcome":"consistency","measure":"Study 5 inter-model kappa (post-hoc)","value":"0.390","unit":"none","pdf_page":56,"table_or_figure":"Table S8, Post-hoc Analysis","row":"Study 5","column":"Kappa"}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text":"Domain 2                 0.267              0.035          Fair","pdf_page":55},
+        {"text":"Domain 2            0.578   0.000     Moderate","pdf_page":56},
+        {"text":"Domain 5                 0.894              0.000          Almost Perfect","pdf_page":55},
+        {"text":"Domain 5            0.894   0.000     Almost Perfect","pdf_page":56},
+        {"text":"Study 5             0.390   0.005     Fair","pdf_page":56}
+      ],
+      "notes": "Domain 5 and Study 5 are different rows. Despite the broad improvement described in Results §3.5, Table S8 shows no change in Domains 1, 3, 4, or 5; the domain-level increase was confined to Domain 2."
+    },
+    {
+      "id": "F20",
+      "found": true,
+      "P": "Full-text reports of the randomized controlled trials from the five original reviews.",
+      "I": "The two LLMs using the preliminary and revised RoB-2 prompts.",
+      "R": "Manual assessments from the original publications.",
+      "D": "Distribution of domain judgments across low risk, some concerns, and high risk.",
+      "T": "Preliminary and post-hoc analyses.",
+      "context": "Results §3.2 describes revising the prompt with signaling questions for situations where blinding or intended interventions were not fully achieved.",
+      "statement": "After prompt refinement both models assigned fewer judgments to some concerns and more to low risk. High-risk predictions decreased for LLM-1 and were unchanged for LLM-2.",
+      "metrics": [],
+      "numbers": [
+        {"label":"LLM-1 preliminary predicted low / some / high","value":"210 / 62 / 8","unit":"domain judgments","pdf_page":6,"table_or_figure":"Figure 2(A)","row":"All reference-standard rows summed","column":"Prediction: Low / Some / High"},
+        {"label":"LLM-1 post-hoc predicted low / some / high","value":"219 / 56 / 5","unit":"domain judgments","pdf_page":6,"table_or_figure":"Figure 2(C)","row":"All reference-standard rows summed","column":"Prediction: Low / Some / High"},
+        {"label":"LLM-2 preliminary predicted low / some / high","value":"208 / 69 / 3","unit":"domain judgments","pdf_page":6,"table_or_figure":"Figure 2(E)","row":"All reference-standard rows summed","column":"Prediction: Low / Some / High"},
+        {"label":"LLM-2 post-hoc predicted low / some / high","value":"224 / 53 / 3","unit":"domain judgments","pdf_page":6,"table_or_figure":"Figure 2(G)","row":"All reference-standard rows summed","column":"Prediction: Low / Some / High"}
+      ],
+      "spans": [
+        {"text":"Manual RoB-2 assessments from the original publications served as the reference","pdf_page":5},
+        {"text":"we conducted a post-hoc analysis using an improved","pdf_page":5},
+        {"text":"effectively reduced the number of “Some concerns” and “High risk” ratings, aligning LLM evaluation distributions closer to","pdf_page":5},
+        {"text":"The use of ChatGPT-5 and","pdf_page":13}
+      ],
+      "notes": "No metric was specified for F20; this is the qualitative prompt-refinement and distribution finding on the indicated Results pages. Counts are sums of the plotted confusion-matrix columns. The prose describes fewer high-risk predictions across the analyses, but the LLM-2 high-risk prediction count did not fall."
+    },
+    {
+      "id": "F21",
+      "found": true,
+      "P": "All RCTs listed in the timing table.",
+      "I": "Per-trial processing time for LLM-1 and LLM-2.",
+      "R": "Per-trial manual assessment time.",
+      "D": "Observed minimum and maximum assessment time for each method.",
+      "T": "Per RCT, from the assessment start defined for each method to completion.",
+      "context": "Extrema obtained by scanning all rows across the five pages of Table S10.",
+      "statement": "Manual times ranged from 5 to 30 minutes, LLM-1 times from 14.8 to 112.9 seconds, and LLM-2 times from 8.6 to 99.3 seconds.",
+      "metrics": [
+        {"outcome":"time","measure":"Minimum manual time per RCT","value":"5","unit":"minutes","pdf_page":59,"table_or_figure":"Table S10","row":"8 / Foulkes 2023","column":"Manual"},
+        {"outcome":"time","measure":"Maximum manual time per RCT","value":"30","unit":"minutes","pdf_page":60,"table_or_figure":"Table S10","row":"23 / Zotcheva 2022","column":"Manual"},
+        {"outcome":"time","measure":"Minimum LLM-1 time per RCT","value":"14.8","unit":"seconds","pdf_page":60,"table_or_figure":"Table S10","row":"12 / Ma 2018","column":"LLM-1"},
+        {"outcome":"time","measure":"Maximum LLM-1 time per RCT","value":"112.9","unit":"seconds","pdf_page":62,"table_or_figure":"Table S10","row":"42 / ThailandDPP 2019","column":"LLM-1"},
+        {"outcome":"time","measure":"Minimum LLM-2 time per RCT","value":"8.6","unit":"seconds","pdf_page":63,"table_or_figure":"Table S10","row":"56 / Agrawal 2024","column":"LLM-2"},
+        {"outcome":"time","measure":"Maximum LLM-2 time per RCT","value":"99.3","unit":"seconds","pdf_page":61,"table_or_figure":"Table S10","row":"37 / DaQingDPOS 2021","column":"LLM-2"}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text":"8            Foulkes 2023                    29.2s              30.6s    5min","pdf_page":59},
+        {"text":"23   Zotcheva 2022           23.6s   40.5s   30min","pdf_page":60},
+        {"text":"12   Ma 2018                 14.8s   26.6s   20min","pdf_page":60},
+        {"text":"42   ThailandDPP 2019       112.9s   22.8s   23min","pdf_page":62},
+        {"text":"56   Agrawal 2024            27.1s   8.6s     15min","pdf_page":63},
+        {"text":"37   DaQingDPOS 2021        25.7s   99.3s   22min","pdf_page":61}
+      ],
+      "notes": "The table lists individual trial times, not a separate extrema row. The malformed LLM-2 entry “24..9s” for Harika-Germaneau 2024 is not an extreme."
+    },
+    {
+      "id": "F22",
+      "found": true,
+      "P": "The randomized trials included in Study 3, George et al.'s systematic review of adult health promotion interventions delivered through professional sport.",
+      "I": "RoB-2 assessments by one human reviewer in the original review.",
+      "R": "Independent RoB-2 assessments by the other human reviewer in the original review.",
+      "D": "Agreement on risk-of-bias ratings.",
+      "T": "The original review's assessment, before the LLM validation study.",
+      "context": "Table S4 describes how the original reviews conducted their risk-of-bias assessments.",
+      "statement": "Study 3 reported human inter-rater Cohen's kappa of 0.91.",
+      "metrics": [
+        {"outcome":"consistency","measure":"Original human inter-rater Cohen's kappa (Study 3)","value":"0.91","unit":"none","pdf_page":49,"table_or_figure":"Table S4","row":"Study 3 (George et al.)","column":"Evaluation process and tools"}
+      ],
+      "numbers": [
+        {"label":"Included studies in Study 3","value":"6","unit":"RCTs","pdf_page":48,"table_or_figure":"Table S4","row":"Study 3 (George et al.)","column":"Included studies"}
+      ],
+      "spans": [
+        {"text":"Using Cohen’s kappa,","pdf_page":48},
+        {"text":"was 0.91, indicating a","pdf_page":49},
+        {"text":"high level of agreement","pdf_page":49}
+      ],
+      "notes": "The Study 3 row begins on PDF page 48 and continues onto PDF page 49, where the kappa value is printed. This is agreement between the original human reviewers, not agreement with an LLM."
+    }
+  ]
+}

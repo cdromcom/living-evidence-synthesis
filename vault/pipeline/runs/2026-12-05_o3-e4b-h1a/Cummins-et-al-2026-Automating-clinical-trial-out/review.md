@@ -1,0 +1,19 @@
+# Review: Cummins-et-al-2026-Automating-clinical-trial-out
+
+PDF: Cummins et al. - 2026 - Automating clinical trial outcome identification and misreporting detection using RegCheck.pdf (29 pages, text layer: True)
+
+## Spot check A (JP): read these first
+
+- **F1** (primary) [agreed by GPT-6.2 Sol] Relative to the COMPare Trials reference standard, RegCheck achieved 91.2% (95% CI 86.8% to 94.9%) outcome extraction recall across 59 clinical trials, identifying 1,195 of 1,311 outcomes and missing 116. (flags: multi_page, quote_differs_from_print)
+- **F2** (primary) [agreed by GPT-6.2 Sol] Among 1,195 mutually identified outcomes across 59 clinical trials, RegCheck achieved 83.6% (95% CI 73.8% to 93.0%) overall classification accuracy (999/1,195) for categorising outcomes as primary, secondary, or non-pres (flags: multi_page, quote_differs_from_print)
+- **F3** (primary) [not flagged] For primary outcomes in COMPare, RegCheck achieved 93.3% (95% CI 84.3% to 100.0%) classification accuracy, correctly classifying 83 of 89 outcomes. (flags: none)
+- **F4** (primary) [not flagged] For secondary outcomes in COMPare, RegCheck achieved 77.6% (95% CI 64.4% to 92.5%) classification accuracy, correctly classifying 589 of 759 outcomes. (flags: none)
+- **F5** (primary) [not flagged] For non-prespecified outcomes in COMPare, RegCheck achieved 94.2% (95% CI 89.5% to 97.7%) classification accuracy, correctly classifying 327 of 347 outcomes. (flags: none)
+- **F6** (secondary) [agreed by GPT-6.2 Sol] In the outcome classification confusion matrix across 1,195 outcomes, the dominant error was RegCheck classifying 161 COMPare secondary outcomes as non-prespecified (plus 9 as primary), while misclassifying 2 primary out (flags: multi_page)
+- **F7** (secondary) [agreed by GPT-6.2 Sol] RegCheck's outcome classification accuracy was substantially higher for trial registrations at 95.3% (95% CI 91.4% to 98.1%) across 40 trials than for trial protocols at 69.0% (95% CI 54.5% to 86.8%) across 19 trials. (flags: multi_page, quote_differs_from_print)
+- **F8** (secondary) [agreed by GPT-6.2 Sol] Low protocol classification accuracy originated from 3 specific protocols where RegCheck achieved 37.1% accuracy across 197 outcomes, compared with 87.8% accuracy across 335 outcomes in the remaining 16 protocols. (flags: quote_differs_from_print)
+- **F9** (primary) [agreed by GPT-6.2 Sol] Across 999 correctly extracted and classified outcomes, RegCheck achieved 85.6% (95% CI 81.6% to 89.2%; 855/999) overall accuracy, 90.6% (95% CI 85.3% to 94.7%; 481/531) sensitivity, and 79.9% (95% CI 73.7% to 85.5%; 374 (flags: multi_page, quote_differs_from_print)
+- **F10** (secondary) [agreed by GPT-6.2 Sol] Upon manual adjudication of 134 discrepancies between RegCheck and COMPare misreporting judgments, 92 (68.7%) favoured RegCheck and 42 favoured the original human COMPare judgments. (flags: multi_page, quote_differs_from_print)
+- **F11** (primary) [agreed by GPT-6.2 Sol] After updating misreporting judgments for manually adjudicated discrepancies, RegCheck's revised performance across 999 outcomes was 94.8% (95% CI 92.5% to 96.8%; 947/999) overall accuracy, 97.3% (95% CI 94.7% to 99.3%;  (flags: multi_page, quote_differs_from_print)
+- **F12** (primary) [agreed by GPT-6.2 Sol] Running the RegCheck workflow across the 59 analysed clinical trials cost 351.55 USD in total (187.59 USD for LLM-related costs and 163.96 USD for protocol document-parsing costs), averaging 5.94 USD per paper. (flags: multi_page, quote_differs_from_print)
+- **F13** (secondary) [agreed by GPT-6.2 Sol] Of 67 original COMPare trials, 5 were used for development and 62 entered validation; workflow or eligibility issues affected 4 validation trials (2 excluded for post-recruitment registration, 1 excluded due to GROBID fa (flags: multi_page, quote_differs_from_print)

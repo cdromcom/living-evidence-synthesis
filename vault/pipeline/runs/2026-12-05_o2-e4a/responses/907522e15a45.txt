@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F6",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The crop does not show the SciFact test-set label, the dense retrieval method, the SCitance source of the citance examples, or the F1 column header.",
+      "reason": "Both quoted spans are fully visible, and the crop shows retrieval of the top 3 documents per claim and a score of 71.7 in the GPT-4 few-shot citance row."
+    }
+  ]
+}

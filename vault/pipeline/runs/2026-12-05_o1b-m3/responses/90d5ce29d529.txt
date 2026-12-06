@@ -1,0 +1,366 @@
+```json
+{
+  "ratings": [
+    {
+      "signal": "tripod-1",
+      "rating": "partial",
+      "page": 1,
+      "quote_start": "How Large Language Models are Transforming",
+      "quote_end": "Language Models are Transforming Machine-Paraphrased Plagiarism",
+      "locator": "Title",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-3a",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "Therefore, the number of machine-plagiarized texts will increase",
+      "quote_end": "need robust solutions before models are widely misused.",
+      "locator": "1 Introduction",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-3b",
+      "rating": "partial",
+      "page": 1,
+      "quote_start": "Academic plagiarism is serious misconduct as its perpetrators",
+      "quote_end": "if their misbehavior remains undetected (Meuschke, 2021).",
+      "locator": "1 Introduction",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-4",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "This study focuses on understanding how humans and",
+      "quote_end": "perceive large autoregressive machine-generated paraphrase examples.",
+      "locator": "3 Methodology",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5a",
+      "rating": "fully",
+      "page": 4,
+      "quote_start": "To provide data for common sources of academic",
+      "quote_end": "P4P and PPDB 2.0 (Zhou and Bhat, 2021).",
+      "locator": "3.1 Paraphrase Generation",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5b",
+      "rating": "partial",
+      "page": 3,
+      "quote_start": "We then generate a dataset composed of 200,000",
+      "quote_end": "using the best configuration of both models.",
+      "locator": "3 Methodology",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-5c",
+      "rating": "not-reported",
+      "page": 1,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "3 Methodology",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5d",
+      "rating": "fully",
+      "page": 4,
+      "quote_start": "We excluded evaluators’ assessments if their explanations were",
+      "quote_end": "were short, vague, or otherwise non-interpretable.",
+      "locator": "3.2 Human Evaluation",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5e",
+      "rating": "partial",
+      "page": 4,
+      "quote_start": "Across experiments, 138 assessments (≈10%) were rejected and",
+      "quote_end": "rejected and not included in the experiments.",
+      "locator": "3.2 Human Evaluation",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-6a",
+      "rating": "partial",
+      "page": 5,
+      "quote_start": "We test the 220M, 770M, 3B, and 11B",
+      "quote_end": "Curie, and Davinci in the OpenAI API",
+      "locator": "4 Research Questions & Experiments",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6b",
+      "rating": "fully",
+      "page": 7,
+      "quote_start": "While detection results on large autoregressive paraphrasing seem",
+      "quote_end": "other data (upper part) or not fine-tuning (lower part).",
+      "locator": "4 Research Questions & Experiments",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6c",
+      "rating": "partial",
+      "page": 3,
+      "quote_start": "We provide the model with the maximum number",
+      "quote_end": "For both models, we use their default configuration.",
+      "locator": "3.1 Paraphrase Generation",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6d",
+      "rating": "partial",
+      "page": 4,
+      "quote_start": "In this paper, we choose generated candidates that",
+      "quote_end": "counterparts while minimizing their count-based similarity.",
+      "locator": "3.1 Paraphrase Generation",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-6e",
+      "rating": "fully",
+      "page": 7,
+      "quote_start": "For PlagScan, we assume positive examples when the",
+      "quote_end": "examples when the text-match is greater than 50%.",
+      "locator": "4 Research Questions & Experiments",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-7a",
+      "rating": "fully",
+      "page": 5,
+      "quote_start": "Table 4 shows the mean human accuracy (i.e.,",
+      "quote_end": "per participant) in detecting machine-paraphrased text.",
+      "locator": "4 Research Questions & Experiments",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7b",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "The quality of paraphrases is typically evaluated using",
+      "quote_end": "syntactic diversity (McCarthy et al., 2009; Zhou and Bhat, 2021).",
+      "locator": "3.1 Paraphrase Generation",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7c",
+      "rating": "fully",
+      "page": 4,
+      "quote_start": "In the first part of the human study",
+      "quote_end": "and a text field to justify their reasoning.",
+      "locator": "3.2 Human Evaluation",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7d",
+      "rating": "fully",
+      "page": 6,
+      "quote_start": "As quality assessments are challenging to evaluate, we",
+      "quote_end": "higher education degree (bachelor’s, master’s, or Ph.D. degree).",
+      "locator": "4 Research Questions & Experiments",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7e",
+      "rating": "fully",
+      "page": 6,
+      "quote_start": "To test the detection performance of automated plagiarism",
+      "quote_end": "to random guesses and a human baseline.",
+      "locator": "4 Research Questions & Experiments",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-8a",
+      "rating": "fully",
+      "page": 12,
+      "quote_start": "For the experiments in Q4, participants were given",
+      "quote_end": "rate on a scale from one to five.",
+      "locator": "Appendix A.3 Details on Questions",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-8b",
+      "rating": "fully",
+      "page": 11,
+      "quote_start": "The inter-annotator agreement according to Fleiss Kappa (Fleiss",
+      "quote_end": "50 participants in Q4 it was κ = 0.79.",
+      "locator": "Appendix A.2 Agreement",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-8c",
+      "rating": "fully",
+      "page": 11,
+      "quote_start": "Education & First Language: Most participants from Q4",
+      "quote_end": "master’s degree (24%) or Ph.D. degree (8%).",
+      "locator": "Appendix A.1 Demographic Information of Participants",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-9a",
+      "rating": "partial",
+      "page": 3,
+      "quote_start": "Instead of manually engineering suitable prompts for the",
+      "quote_end": "generated prompt was “Rephrase the following sentence.”",
+      "locator": "3.1 Paraphrase Generation",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-9b",
+      "rating": "not-reported",
+      "page": 3,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "3.1 Paraphrase Generation",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-10",
+      "rating": "not-applicable",
+      "page": 3,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "3 Methodology",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-11",
+      "rating": "not-applicable",
+      "page": 7,
+      "quote_start": "While detection results on large autoregressive paraphrasing seem",
+      "quote_end": "other data (upper part) or not fine-tuning (lower part).",
+      "locator": "4 Research Questions & Experiments",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-12",
+      "rating": "not-reported",
+      "page": 1,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Whole paper",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-13",
+      "rating": "not-reported",
+      "page": 9,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Ethics Statement",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14a",
+      "rating": "not-reported",
+      "page": 1,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Whole paper",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14b",
+      "rating": "not-reported",
+      "page": 1,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Whole paper",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14c",
+      "rating": "not-reported",
+      "page": 1,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Whole paper",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14d",
+      "rating": "not-reported",
+      "page": 1,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Whole paper",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14e",
+      "rating": "fully",
+      "page": 1,
+      "quote_start": "We make our code, data, and findings publicly",
+      "quote_end": "and findings publicly available for research purposes.",
+      "locator": "Abstract",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14f",
+      "rating": "fully",
+      "page": 1,
+      "quote_start": "We make our code, data, and findings publicly",
+      "quote_end": "and findings publicly available for research purposes.",
+      "locator": "Abstract",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-15",
+      "rating": "not-applicable",
+      "page": 1,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Whole paper",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-16a",
+      "rating": "partial",
+      "page": 4,
+      "quote_start": "For the first experiment, each participant evaluated five",
+      "quote_end": "for three parameters, totaling 1,340 text evaluations.",
+      "locator": "3.2 Human Evaluation",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-16b",
+      "rating": "fully",
+      "page": 11,
+      "quote_start": "Age & Gender: Participants were 24 years old",
+      "quote_end": "of participants were younger than 25 years old.",
+      "locator": "Appendix A.1 Demographic Information of Participants",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-16c",
+      "rating": "not-reported",
+      "page": 1,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "3 Methodology",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-16d",
+      "rating": "partial",
+      "page": 5,
+      "quote_start": "As examples, we sampled 30 machine-generated paragraphs for",
+      "quote_end": "the three sources (Wikipedia, arXiv, and student theses).",
+      "locator": "4 Research Questions & Experiments",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-18",
+      "rating": "not-reported",
+      "page": 1,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Whole paper",
+      "confidence": "high"
+    }
+  ]
+}
+```

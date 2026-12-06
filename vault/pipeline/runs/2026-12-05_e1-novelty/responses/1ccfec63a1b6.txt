@@ -1,0 +1,66 @@
+> [!success] **Summary**
+> Can large language models tell whether a research report shares its task, problem, or method with prior work, and can they back up that judgment? NovGauge tested models on report pairs and groups using expert-checked labels, source excerpts, and a separate check of whether the excerpts supported the explanation. Models missed genuine overlap more often than they flagged it incorrectly. Many correct overlap judgments lost credit because the cited text did not support the explanation. Method judgments were especially hard to substantiate, and grouping reports made performance worse. Longer inputs usually improved scores before evidence checks but lowered them afterward. The benchmark covers computing research, supplies the reports for comparison, and relies on model judges.
+
+### ❓ Questions
+- [[Q-Q3]] How well can large language models judge what is new about a research report’s task, problem, or method?
+
+### 🔬 Methods
+- **Design.** NovGauge tests large language models (LLMs) on overlap in a report’s application goal, technical challenge, and approach, using separate pairwise and grouping tasks.
+- **Tools.** NovGauge is the benchmark of expert-checked overlap labels and rules for scoring model judgments.
+- **Tools.** Dimension-specific prompts ask for structured judgments, source excerpts, and short explanations.
+- **Tools.** A text matcher checks excerpts against their source, allowing near matches to account for parsing artifacts.
+- **Tools.** Gemini-3.1-Pro checks whether the excerpts support the explanations from GPT-family models (Section 4.4, p. 6).
+- **Tools.** GPT-5.2 performs the same check for the other models (Section 4.4, p. 6).
+- **Sample.** The review pipeline screened 42,682 ICLR forums and kept 236 positive pairs after filtering and human review (Table 9, p. 15). From 459 computing surveys, the team verified 118 co-citation sentences and drew 227 positive pairs, 156 negative pairs, and 50 grouping sets (Section 3.2, p. 4).
+- **Procedure.**
+  1. Ask annotators to check which dimensions overlap, using reviewer claims and author concessions or survey groupings.
+  2. Ask each model to compare pairs or group reports on one labeled dimension at a time.
+  3. Repeat pairwise judgments with abstracts, abstracts plus introductions, and full reports to test the effect of more text.
+  4. Compare model judgments with the reference labels, scoring grouping outputs by the pairs placed together.
+  5. Check that each excerpt cited for overlap matches text from the correct report.
+  6. Ask the assigned judge whether the matched excerpts support the explanation.
+  7. Report raw F1, which balances precision and recall, and Verified F1, which gives credit only to correct overlap judgments that pass both evidence checks (Sections 3.4 and C.3, pp. 5, 12).
+
+**Table 2, p. 4.** Final benchmark sample by source and judgment type.
+
+| Source | Size | Main Dim. |
+| --- | --- | --- |
+| Pairwise | | |
+| ICLR review positives | 236 | method and problem |
+| Survey co-citation positives | 227 | task |
+| Survey cross-group negatives | 156 | method and task |
+| Multi-paper grouping | | |
+| Survey co-citation sets | 50 | task, problem, method |
+
+### 📊 Findings
+- [[E-F1]] **Primary: Evidence checks sharply reduce pairwise scores.** Across 18 models comparing full reports, Verified F1 retained 26% of raw F1 on average (Section 5.1, p. 6). Only 5 of 54 model and dimension results retained at least half their raw score (Figure 3, p. 6). Among correct overlap judgments with matched excerpts, judges flagged 72.5% as unsupported by those excerpts (Figure 4, p. 7).
+- [[E-F2]] **Primary: The lead changes after evidence checks.** GPT-5.5 led all models on Verified F1: 71.5% for task, 61.0% for problem, and 43.1% for method (Table 3, p. 7). Runner-up GPT-5.4-mini scored 52.1%, 37.3%, and 29.2%, respectively (Table 3, p. 7). Gemini 3.1 Flash-Lite led on raw problem F1 at 89.2%, but scored 22.9% after verification (Table 3, p. 7).
+- [[E-F3]] **Primary: Review-tuned models score lower after verification.** DeepReviewer-14B scored 15.9%, 15.7%, and 9.7% Verified F1 for task, problem, and method, below the leaders on each dimension (Table 3, p. 7). CycleReviewer-8B scored 2.4%, 2.9%, and 0.5%, respectively, below DeepReviewer-14B throughout (Table 3, p. 7). This finding is not yet confirmed by a human.
+- [[E-F4]] **Primary: Method overlap is harder to substantiate.** GPT-5.5 retained 55% of raw F1 for method overlap versus 84% for task overlap (Section 5.1, p. 6). GLM-5.1 cited unmatched excerpts in 27.2% of correct method-overlap judgments versus 0.0% of correct task-overlap judgments (Table 3, p. 7).
+- [[E-F5]] **Primary: Models miss overlap more than they overcall it.** Models correctly ruled out overlap 92% of the time for task, 97% for problem, and 90% for method (Figure 5, p. 7). They correctly detected overlap only 59%, 51%, and 47% of the time, respectively (Figure 5, p. 7).
+- [[E-F7]] **Primary: More text usually lowers verified scores.** Compared with abstracts, full reports raised raw F1 for 13 of 18 models, with a mean gain of 3.9 points (Section 5.2, p. 7). Verified F1 fell for 16 of 18 models, with a mean loss of 5.0 points (Section 5.2, p. 7). GPT-5.5 and GPT-5.4-mini were exceptions: their Verified F1 rose from 45.2% to 58.5% and 34.4% to 39.5%, respectively (Table 12, p. 19).
+- [[E-F9]] **Primary: Grouping scores trail scores for pairs.** Across 85 grouping cases, mean Verified F1 was 17% for task, 8% for problem, and 7% for method (Section 5.3, p. 8). That was 38–62% of the corresponding pairwise scores (Section 5.3, p. 8).
+- [[E-F10]] **Primary: Grouping explanations often outrun the excerpts.** Among correct grouping predictions with matched excerpts, judges found unsupported explanations at mean rates of 75% for task, 87% for problem, and 86% for method (Section 5.3, p. 8). Unmatched excerpts were less common, at 0.0%, 3.0%, and 5.6%, respectively (Section 5.3, p. 8).
+- [[E-F18]] **Secondary: Grouping shifts rankings below the leaders.** The top four models kept their Verified F1 ranks across pairwise and grouping tasks, but GLM-5.1 dropped from fifth to eleventh (Appendix J, p. 20). Claude Opus 4.7 fell to last on grouping, with 2.6% Verified F1 (Appendix J, p. 20).
+
+### 💡 Claim supported
+- [[C-C5]] The tested models did not reliably substantiate their novelty judgments, even when they correctly identified overlap with a supplied report.
+- [[C-C3a]] Models had the hardest time backing up judgments about shared methods.
+- [[C-C4]] Models were more likely to miss genuine overlap than to flag overlap that was not there.
+- [[C-C3b]] More report text usually helped models choose the right label, but it did not usually help them support that label with evidence.
+- [[C-C2]] Models had more trouble backing up overlap judgments across groups than across pairs of reports.
+
+### 🚧 Caveats
+- [[V-V1]] **Computing only.** The benchmark does not show whether the same patterns hold in other fields. "All data derives from ICLR and CS arXiv surveys. Cross-disciplinary generalization is untested." (p. 9)
+- [[V-V2]] **Scores depend on the judge.** On 100 sampled overlap outputs with matched excerpts, model judges agreed with human labels on whether the evidence supported the explanation in 87.0% of cases (Appendix K.1, p. 21). "Researchers without access can substitute another capable model at some cost in comparability." (p. 9)
+- [[V-V3]] **Few negative problem examples.** The uneven supply of non-overlapping examples makes the problem scores less stable. "Negative samples are uneven across dimensions, with the problem dimension having only 33 negatives, yielding wider variance in F1 estimates." (p. 9)
+- [[V-V4]] **Possible model assistance in reviews.** Some reviewer statements used to identify overlap came from reviews that may have been drafted with LLM help. "A fraction of ICLR 2025–2026 reviews may have been drafted with LLM assistance, though the underlying novelty judgments still reflect human expertise." (p. 9)
+- [[V-V5]] **No search test.** The benchmark supplies candidate reports, so the scores do not show whether models can find the relevant prior work. "NOVGAUGE evaluates judgment after candidate papers are retrieved." (p. 9)
+- [[V-V6]] **Survey sources are concentrated.** A small share of the contributing surveys supplies much of the evidence used to build survey examples. "The top-10 contributing surveys account for 54% of all sentences." (p. 17)
+
+### 📭 Not reported
+- DOI for the preprint.
+- Model release dates, exact API versions, and evaluation dates.
+- Inference time per pair or report.
+- Financial cost and token use for model runs and judging.
+- Cohen’s kappa, a measure of agreement beyond chance, for the human audit of benchmark labels.

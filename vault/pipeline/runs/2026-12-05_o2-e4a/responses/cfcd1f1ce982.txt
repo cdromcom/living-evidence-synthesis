@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F4",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The exact human median and IQR and the model-specific means and maxima are not shown in this crop.",
+      "reason": "Both quoted spans are fully visible and match, and the crop supports the stated direction by noting that LLMs can link over longer distances than humans, with Claude and LLaMA exceeding 2,200 sentences in One-by-One and Ministral producing shorter, less variable links."
+    }
+  ]
+}

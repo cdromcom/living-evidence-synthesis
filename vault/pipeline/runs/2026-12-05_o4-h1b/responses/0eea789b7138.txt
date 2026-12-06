@@ -1,0 +1,11 @@
+{
+  "slots": {
+    "P": "yes",
+    "I": "yes",
+    "R": "no",
+    "D": "yes",
+    "O": "no",
+    "T": "unsure"
+  },
+  "reason": "R is not supported because evaluation excluded disjoint spans; O is incorrect because the passage reports about 95% annotation coverage at L = 10 and strict and lenient micro-F1 scores; T is only partially supported because the protocol window and preprint date are stated but PURE's 2021 date is not."
+}

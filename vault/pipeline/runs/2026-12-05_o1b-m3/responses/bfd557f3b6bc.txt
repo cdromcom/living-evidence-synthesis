@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F24",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The column headers, accuracy metric label, table number, and page identifiers are not visible.",
+      "reason": "The highlighted LR-2gram (tf-idf) TRAIN row contains all five percentages in the stated order, and the finding makes no additional directional claim."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F28",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The column headers and the model identities and training setups are not visible in the crop.",
+      "reason": "The highlighted Discussion row contains the complete quoted sequence, and the values in the supplied column order show higher precision and micro-F1 but lower recall and macro-F1 for the section-specific model."
+    }
+  ]
+}

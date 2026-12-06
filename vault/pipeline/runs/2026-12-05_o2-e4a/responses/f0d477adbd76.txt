@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F1",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": false,
+      "direction_right": true,
+      "overall": "cannot_verify",
+      "unseen": "The sample size, oncology RCT context, conclusion-only input label, metric column headers, 95% confidence level, and confusion-matrix cells.",
+      "reason": "The highlighted quotes and all four metric values and interval bounds match, but the crop shows only the confusion-matrix caption, so the reported cell counts and percentages cannot be verified."
+    }
+  ]
+}

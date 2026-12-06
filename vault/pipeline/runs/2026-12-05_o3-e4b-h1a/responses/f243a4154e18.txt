@@ -1,0 +1,409 @@
+{
+  "findings": [
+    {
+      "id": "F1",
+      "found": true,
+      "P": "Claims and research abstracts in SciFact-Orig and SciFact-Open.",
+      "I": "VerT5erini.",
+      "R": "Human-annotated evidence labels, including original SciFact labels and additional pooled judgments for SciFact-Open.",
+      "D": "Identification of evidence-containing claim–abstract pairs and correct assignment of SUPPORTS or REFUTES.",
+      "T": "Not reported",
+      "context": "Results, Table 5. Abstract-level evaluation; rationale prediction is not required.",
+      "statement": "VerT5erini's precision fell from 64.0% on SciFact-Orig to 25.0% on SciFact-Open. On SciFact-Open, recall was 67.2%, F1 was 36.4%, and average precision was 27.5%.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Precision (SCIFACT-ORIG)","value":"64.0","unit":"%","pdf_page":6,"table_or_figure":"Table 5","row":"VerT5erini","column":"SCIFACT-ORIG / P"},
+        {"outcome":"accuracy","measure":"Recall (SCIFACT-ORIG)","value":"73.0","unit":"%","pdf_page":6,"table_or_figure":"Table 5","row":"VerT5erini","column":"SCIFACT-ORIG / R"},
+        {"outcome":"accuracy","measure":"F1 (SCIFACT-ORIG)","value":"68.2","unit":"%","pdf_page":6,"table_or_figure":"Table 5","row":"VerT5erini","column":"SCIFACT-ORIG / F1"},
+        {"outcome":"accuracy","measure":"Precision (SCIFACT-OPEN)","value":"25.0","unit":"%","pdf_page":6,"table_or_figure":"Table 5","row":"VerT5erini","column":"SCIFACT-OPEN / P"},
+        {"outcome":"accuracy","measure":"Recall (SCIFACT-OPEN)","value":"67.2","unit":"%","pdf_page":6,"table_or_figure":"Table 5","row":"VerT5erini","column":"SCIFACT-OPEN / R"},
+        {"outcome":"accuracy","measure":"F1 (SCIFACT-OPEN)","value":"36.4","unit":"%","pdf_page":6,"table_or_figure":"Table 5","row":"VerT5erini","column":"SCIFACT-OPEN / F1"},
+        {"outcome":"accuracy","measure":"Average precision (SCIFACT-OPEN)","value":"27.5","unit":"%","pdf_page":6,"table_or_figure":"Table 5","row":"VerT5erini","column":"SCIFACT-OPEN / Average Precision"}
+      ],
+      "numbers": [
+        {"label":"Open precision bootstrap SD","value":"1.9","unit":"percentage points","pdf_page":6,"table_or_figure":"Table 5","row":"VerT5erini","column":"SCIFACT-OPEN / P (subscript)"},
+        {"label":"Open recall bootstrap SD","value":"2.9","unit":"percentage points","pdf_page":6,"table_or_figure":"Table 5","row":"VerT5erini","column":"SCIFACT-OPEN / R (subscript)"},
+        {"label":"Open F1 bootstrap SD","value":"2.2","unit":"percentage points","pdf_page":6,"table_or_figure":"Table 5","row":"VerT5erini","column":"SCIFACT-OPEN / F1 (subscript)"},
+        {"label":"Open average precision bootstrap SD","value":"3.2","unit":"percentage points","pdf_page":6,"table_or_figure":"Table 5","row":"VerT5erini","column":"SCIFACT-OPEN / Average Precision (subscript)"}
+      ],
+      "spans": [
+        {"text":"Precision, recall, and F1 vary widely by system, based on the negative sampling rate used during training.","pdf_page":6}
+      ],
+      "notes": "The smaller subscript values are bootstrap standard deviations, not part of the point estimates."
+    },
+    {
+      "id": "F2",
+      "found": true,
+      "P": "Claims and research abstracts in SciFact-Orig and SciFact-Open.",
+      "I": "ParagraphJoint.",
+      "R": "Human-annotated evidence labels, including original SciFact labels and additional pooled judgments for SciFact-Open.",
+      "D": "Identification of evidence-containing claim–abstract pairs and correct assignment of SUPPORTS or REFUTES.",
+      "T": "Not reported",
+      "context": "Results, Table 5. Overall performance, not the claim-subgroup results in Table 11.",
+      "statement": "ParagraphJoint's precision was 54.7% on SciFact-Open, versus 75.8% on SciFact-Orig. On SciFact-Open, recall was 46.5%, F1 was 50.3%, and average precision was 40.5%.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Precision (SCIFACT-ORIG)","value":"75.8","unit":"%","pdf_page":6,"table_or_figure":"Table 5","row":"ParagraphJoint","column":"SCIFACT-ORIG / P"},
+        {"outcome":"accuracy","measure":"Recall (SCIFACT-ORIG)","value":"63.5","unit":"%","pdf_page":6,"table_or_figure":"Table 5","row":"ParagraphJoint","column":"SCIFACT-ORIG / R"},
+        {"outcome":"accuracy","measure":"F1 (SCIFACT-ORIG)","value":"69.1","unit":"%","pdf_page":6,"table_or_figure":"Table 5","row":"ParagraphJoint","column":"SCIFACT-ORIG / F1"},
+        {"outcome":"accuracy","measure":"Precision (SCIFACT-OPEN)","value":"54.7","unit":"%","pdf_page":6,"table_or_figure":"Table 5","row":"ParagraphJoint","column":"SCIFACT-OPEN / P"},
+        {"outcome":"accuracy","measure":"Recall (SCIFACT-OPEN)","value":"46.5","unit":"%","pdf_page":6,"table_or_figure":"Table 5","row":"ParagraphJoint","column":"SCIFACT-OPEN / R"},
+        {"outcome":"accuracy","measure":"F1 (SCIFACT-OPEN)","value":"50.3","unit":"%","pdf_page":6,"table_or_figure":"Table 5","row":"ParagraphJoint","column":"SCIFACT-OPEN / F1"},
+        {"outcome":"accuracy","measure":"Average precision (SCIFACT-OPEN)","value":"40.5","unit":"%","pdf_page":6,"table_or_figure":"Table 5","row":"ParagraphJoint","column":"SCIFACT-OPEN / Average Precision"}
+      ],
+      "numbers": [
+        {"label":"Open precision bootstrap SD","value":"3.2","unit":"percentage points","pdf_page":6,"table_or_figure":"Table 5","row":"ParagraphJoint","column":"SCIFACT-OPEN / P (subscript)"},
+        {"label":"Open recall bootstrap SD","value":"3.5","unit":"percentage points","pdf_page":6,"table_or_figure":"Table 5","row":"ParagraphJoint","column":"SCIFACT-OPEN / R (subscript)"},
+        {"label":"Open F1 bootstrap SD","value":"2.7","unit":"percentage points","pdf_page":6,"table_or_figure":"Table 5","row":"ParagraphJoint","column":"SCIFACT-OPEN / F1 (subscript)"},
+        {"label":"Open average precision bootstrap SD","value":"3.1","unit":"percentage points","pdf_page":6,"table_or_figure":"Table 5","row":"ParagraphJoint","column":"SCIFACT-OPEN / Average Precision (subscript)"}
+      ],
+      "spans": [
+        {"text":"Performance is substantially lower on SCIFACT-OPEN relative to SCIFACT-ORIG.","pdf_page":6},
+        {"text":"Higher-recall models generally perform better on well-studied claims, while high-precision models perform better on less-studied claims.","pdf_page":15}
+      ],
+      "notes": "PDF page 15 reports subgroup scores, not alternative overall scores."
+    },
+    {
+      "id": "F3",
+      "found": true,
+      "P": "Claims and research abstracts in SciFact-Orig and SciFact-Open.",
+      "I": "MultiVerS.",
+      "R": "Human-annotated evidence labels, including original SciFact labels and additional pooled judgments for SciFact-Open.",
+      "D": "Identification of evidence-containing claim–abstract pairs and correct assignment of SUPPORTS or REFUTES.",
+      "T": "Not reported",
+      "context": "Results, Table 5. These are the overall scores with the full annotation pool.",
+      "statement": "MultiVerS's precision was 73.6% on SciFact-Open, versus 73.8% on SciFact-Orig. On SciFact-Open, recall was 40.7%, F1 was 52.4%, and average precision was 44.9%.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Precision (SCIFACT-ORIG)","value":"73.8","unit":"%","pdf_page":6,"table_or_figure":"Table 5","row":"MultiVerS","column":"SCIFACT-ORIG / P"},
+        {"outcome":"accuracy","measure":"Recall (SCIFACT-ORIG)","value":"71.2","unit":"%","pdf_page":6,"table_or_figure":"Table 5","row":"MultiVerS","column":"SCIFACT-ORIG / R"},
+        {"outcome":"accuracy","measure":"F1 (SCIFACT-ORIG)","value":"72.5","unit":"%","pdf_page":6,"table_or_figure":"Table 5","row":"MultiVerS","column":"SCIFACT-ORIG / F1"},
+        {"outcome":"accuracy","measure":"Precision (SCIFACT-OPEN)","value":"73.6","unit":"%","pdf_page":6,"table_or_figure":"Table 5","row":"MultiVerS","column":"SCIFACT-OPEN / P"},
+        {"outcome":"accuracy","measure":"Recall (SCIFACT-OPEN)","value":"40.7","unit":"%","pdf_page":6,"table_or_figure":"Table 5","row":"MultiVerS","column":"SCIFACT-OPEN / R"},
+        {"outcome":"accuracy","measure":"F1 (SCIFACT-OPEN)","value":"52.4","unit":"%","pdf_page":6,"table_or_figure":"Table 5","row":"MultiVerS","column":"SCIFACT-OPEN / F1"},
+        {"outcome":"accuracy","measure":"Average precision (SCIFACT-OPEN)","value":"44.9","unit":"%","pdf_page":6,"table_or_figure":"Table 5","row":"MultiVerS","column":"SCIFACT-OPEN / Average Precision"}
+      ],
+      "numbers": [
+        {"label":"Open precision bootstrap SD","value":"2.9","unit":"percentage points","pdf_page":6,"table_or_figure":"Table 5","row":"MultiVerS","column":"SCIFACT-OPEN / P (subscript)"},
+        {"label":"Open recall bootstrap SD","value":"3.3","unit":"percentage points","pdf_page":6,"table_or_figure":"Table 5","row":"MultiVerS","column":"SCIFACT-OPEN / R (subscript)"},
+        {"label":"Open F1 bootstrap SD","value":"3.0","unit":"percentage points","pdf_page":6,"table_or_figure":"Table 5","row":"MultiVerS","column":"SCIFACT-OPEN / F1 (subscript)"},
+        {"label":"Open average precision bootstrap SD","value":"3.7","unit":"percentage points","pdf_page":6,"table_or_figure":"Table 5","row":"MultiVerS","column":"SCIFACT-OPEN / Average Precision (subscript)"}
+      ],
+      "spans": [
+        {"text":"Precision, recall, and F1 vary widely by system, based on the negative sampling rate used during training.","pdf_page":6},
+        {"text":"Change in F1 score when each model is included in the annotation pool, vs. excluded.","pdf_page":8}
+      ],
+      "notes": "Table 6 on PDF page 8 reports a separate pool-exclusion analysis."
+    },
+    {
+      "id": "F4",
+      "found": true,
+      "P": "Claims and research abstracts in SciFact-Orig and SciFact-Open.",
+      "I": "MultiVerS₁₀.",
+      "R": "Human-annotated evidence labels, including original SciFact labels and additional pooled judgments for SciFact-Open.",
+      "D": "Identification of evidence-containing claim–abstract pairs and correct assignment of SUPPORTS or REFUTES.",
+      "T": "Not reported",
+      "context": "Results, Table 5. This is the lower-negative-sampling variant of MultiVerS.",
+      "statement": "MultiVerS₁₀'s precision was 49.6% on SciFact-Open, versus 63.0% on SciFact-Orig. On SciFact-Open, recall was 53.0%, F1 was 51.3%, and average precision was 43.4%.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Precision (SCIFACT-ORIG)","value":"63.0","unit":"%","pdf_page":6,"table_or_figure":"Table 5","row":"MultiVerS₁₀","column":"SCIFACT-ORIG / P"},
+        {"outcome":"accuracy","measure":"Recall (SCIFACT-ORIG)","value":"73.0","unit":"%","pdf_page":6,"table_or_figure":"Table 5","row":"MultiVerS₁₀","column":"SCIFACT-ORIG / R"},
+        {"outcome":"accuracy","measure":"F1 (SCIFACT-ORIG)","value":"67.6","unit":"%","pdf_page":6,"table_or_figure":"Table 5","row":"MultiVerS₁₀","column":"SCIFACT-ORIG / F1"},
+        {"outcome":"accuracy","measure":"Precision (SCIFACT-OPEN)","value":"49.6","unit":"%","pdf_page":6,"table_or_figure":"Table 5","row":"MultiVerS₁₀","column":"SCIFACT-OPEN / P"},
+        {"outcome":"accuracy","measure":"Recall (SCIFACT-OPEN)","value":"53.0","unit":"%","pdf_page":6,"table_or_figure":"Table 5","row":"MultiVerS₁₀","column":"SCIFACT-OPEN / R"},
+        {"outcome":"accuracy","measure":"F1 (SCIFACT-OPEN)","value":"51.3","unit":"%","pdf_page":6,"table_or_figure":"Table 5","row":"MultiVerS₁₀","column":"SCIFACT-OPEN / F1"},
+        {"outcome":"accuracy","measure":"Average precision (SCIFACT-OPEN)","value":"43.4","unit":"%","pdf_page":6,"table_or_figure":"Table 5","row":"MultiVerS₁₀","column":"SCIFACT-OPEN / Average Precision"}
+      ],
+      "numbers": [
+        {"label":"Open precision bootstrap SD","value":"3.0","unit":"percentage points","pdf_page":6,"table_or_figure":"Table 5","row":"MultiVerS₁₀","column":"SCIFACT-OPEN / P (subscript)"},
+        {"label":"Open recall bootstrap SD","value":"3.7","unit":"percentage points","pdf_page":6,"table_or_figure":"Table 5","row":"MultiVerS₁₀","column":"SCIFACT-OPEN / R (subscript)"},
+        {"label":"Open F1 bootstrap SD","value":"2.4","unit":"percentage points","pdf_page":6,"table_or_figure":"Table 5","row":"MultiVerS₁₀","column":"SCIFACT-OPEN / F1 (subscript)"},
+        {"label":"Open average precision bootstrap SD","value":"3.4","unit":"percentage points","pdf_page":6,"table_or_figure":"Table 5","row":"MultiVerS₁₀","column":"SCIFACT-OPEN / Average Precision (subscript)"}
+      ],
+      "spans": [
+        {"text":"Precision, recall, and F1 vary widely by system, based on the negative sampling rate used during training.","pdf_page":6},
+        {"text":"Change in F1 score when each model is included in the annotation pool, vs. excluded.","pdf_page":8}
+      ],
+      "notes": "Table 6 on PDF page 8 reports a separate pool-exclusion analysis."
+    },
+    {
+      "id": "F5",
+      "found": true,
+      "P": "Claims and research abstracts in SciFact-Orig and SciFact-Open.",
+      "I": "ARSJoint.",
+      "R": "Human-annotated evidence labels. ARSJoint did not contribute predictions to the SciFact-Open annotation pool.",
+      "D": "Identification of evidence-containing claim–abstract pairs and correct assignment of SUPPORTS or REFUTES.",
+      "T": "Not reported",
+      "context": "Results, Table 5. Overall performance, not the claim-subgroup results in Table 11.",
+      "statement": "ARSJoint's precision was 46.1% on SciFact-Open, versus 72.2% on SciFact-Orig. On SciFact-Open, recall was 37.6% and F1 was 41.4%. Average precision was not reported.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Precision (SCIFACT-ORIG)","value":"72.2","unit":"%","pdf_page":6,"table_or_figure":"Table 5","row":"ARSJoint*","column":"SCIFACT-ORIG / P"},
+        {"outcome":"accuracy","measure":"Recall (SCIFACT-ORIG)","value":"70.3","unit":"%","pdf_page":6,"table_or_figure":"Table 5","row":"ARSJoint*","column":"SCIFACT-ORIG / R"},
+        {"outcome":"accuracy","measure":"F1 (SCIFACT-ORIG)","value":"71.2","unit":"%","pdf_page":6,"table_or_figure":"Table 5","row":"ARSJoint*","column":"SCIFACT-ORIG / F1"},
+        {"outcome":"accuracy","measure":"Precision (SCIFACT-OPEN)","value":"46.1","unit":"%","pdf_page":6,"table_or_figure":"Table 5","row":"ARSJoint*","column":"SCIFACT-OPEN / P"},
+        {"outcome":"accuracy","measure":"Recall (SCIFACT-OPEN)","value":"37.6","unit":"%","pdf_page":6,"table_or_figure":"Table 5","row":"ARSJoint*","column":"SCIFACT-OPEN / R"},
+        {"outcome":"accuracy","measure":"F1 (SCIFACT-OPEN)","value":"41.4","unit":"%","pdf_page":6,"table_or_figure":"Table 5","row":"ARSJoint*","column":"SCIFACT-OPEN / F1"},
+        {"outcome":"accuracy","measure":"Average precision (SCIFACT-OPEN)","value":"Not reported","unit":"%","pdf_page":6,"table_or_figure":"Table 5","row":"ARSJoint*","column":"SCIFACT-OPEN / Average Precision"}
+      ],
+      "numbers": [
+        {"label":"Open precision bootstrap SD","value":"2.9","unit":"percentage points","pdf_page":6,"table_or_figure":"Table 5","row":"ARSJoint*","column":"SCIFACT-OPEN / P (subscript)"},
+        {"label":"Open recall bootstrap SD","value":"3.4","unit":"percentage points","pdf_page":6,"table_or_figure":"Table 5","row":"ARSJoint*","column":"SCIFACT-OPEN / R (subscript)"},
+        {"label":"Open F1 bootstrap SD","value":"2.7","unit":"percentage points","pdf_page":6,"table_or_figure":"Table 5","row":"ARSJoint*","column":"SCIFACT-OPEN / F1 (subscript)"}
+      ],
+      "spans": [
+        {"text":"We did not compute model confidence scores for ARSJOINT; therefore average precision is not reported.","pdf_page":6},
+        {"text":"The results for ARSJOINT are not comparable with the other systems, since ARSJOINT was not used for data collection.","pdf_page":15}
+      ],
+      "notes": "The average-precision dash denotes an unreported value, not zero."
+    },
+    {
+      "id": "F6",
+      "found": true,
+      "P": "Predicted evidentiary claim–abstract pairs, split by whether the abstracts were already in SciFact-Orig or added in SciFact-Open.",
+      "I": "Pairwise comparison of predictions from ParagraphJoint, VerT5erini, MultiVerS, MultiVerS₁₀, and ARSJoint.",
+      "R": "The other system's prediction set for each comparison; no human reference labels are used for Jaccard similarity.",
+      "D": "Agreement on which claim–abstract pairs contain evidence.",
+      "T": "Not reported",
+      "context": "Results, Figure 4. The lower triangle is for original abstracts; the upper triangle is for newly added abstracts only.",
+      "statement": "Every model pair had lower Jaccard similarity on newly added abstracts than on abstracts already in SciFact-Orig.",
+      "metrics": [
+        {"outcome":"consistency","measure":"Jaccard similarity (SCIFACT-ORIG: ParagraphJoint–VerT5erini)","value":"0.51","unit":"proportion","pdf_page":6,"table_or_figure":"Figure 4","row":"VerT5erini","column":"ParagraphJoint"},
+        {"outcome":"consistency","measure":"Jaccard similarity (SCIFACT-ORIG: ParagraphJoint–MultiVerS)","value":"0.59","unit":"proportion","pdf_page":6,"table_or_figure":"Figure 4","row":"MultiVerS","column":"ParagraphJoint"},
+        {"outcome":"consistency","measure":"Jaccard similarity (SCIFACT-ORIG: VerT5erini–MultiVerS)","value":"0.75","unit":"proportion","pdf_page":6,"table_or_figure":"Figure 4","row":"MultiVerS","column":"VerT5erini"},
+        {"outcome":"consistency","measure":"Jaccard similarity (SCIFACT-ORIG: ParagraphJoint–MultiVerS₁₀)","value":"0.61","unit":"proportion","pdf_page":6,"table_or_figure":"Figure 4","row":"MultiVerS₁₀","column":"ParagraphJoint"},
+        {"outcome":"consistency","measure":"Jaccard similarity (SCIFACT-ORIG: VerT5erini–MultiVerS₁₀)","value":"0.62","unit":"proportion","pdf_page":6,"table_or_figure":"Figure 4","row":"MultiVerS₁₀","column":"VerT5erini"},
+        {"outcome":"consistency","measure":"Jaccard similarity (SCIFACT-ORIG: MultiVerS–MultiVerS₁₀)","value":"0.77","unit":"proportion","pdf_page":6,"table_or_figure":"Figure 4","row":"MultiVerS₁₀","column":"MultiVerS"},
+        {"outcome":"consistency","measure":"Jaccard similarity (SCIFACT-ORIG: ParagraphJoint–ARSJoint)","value":"0.54","unit":"proportion","pdf_page":6,"table_or_figure":"Figure 4","row":"ARSJoint","column":"ParagraphJoint"},
+        {"outcome":"consistency","measure":"Jaccard similarity (SCIFACT-ORIG: VerT5erini–ARSJoint)","value":"0.72","unit":"proportion","pdf_page":6,"table_or_figure":"Figure 4","row":"ARSJoint","column":"VerT5erini"},
+        {"outcome":"consistency","measure":"Jaccard similarity (SCIFACT-ORIG: MultiVerS–ARSJoint)","value":"0.73","unit":"proportion","pdf_page":6,"table_or_figure":"Figure 4","row":"ARSJoint","column":"MultiVerS"},
+        {"outcome":"consistency","measure":"Jaccard similarity (SCIFACT-ORIG: MultiVerS₁₀–ARSJoint)","value":"0.60","unit":"proportion","pdf_page":6,"table_or_figure":"Figure 4","row":"ARSJoint","column":"MultiVerS₁₀"},
+        {"outcome":"consistency","measure":"Jaccard similarity (new SCIFACT-OPEN abstracts: ParagraphJoint–VerT5erini)","value":"0.10","unit":"proportion","pdf_page":6,"table_or_figure":"Figure 4","row":"ParagraphJoint","column":"VerT5erini"},
+        {"outcome":"consistency","measure":"Jaccard similarity (new SCIFACT-OPEN abstracts: ParagraphJoint–MultiVerS)","value":"0.04","unit":"proportion","pdf_page":6,"table_or_figure":"Figure 4","row":"ParagraphJoint","column":"MultiVerS"},
+        {"outcome":"consistency","measure":"Jaccard similarity (new SCIFACT-OPEN abstracts: ParagraphJoint–MultiVerS₁₀)","value":"0.11","unit":"proportion","pdf_page":6,"table_or_figure":"Figure 4","row":"ParagraphJoint","column":"MultiVerS₁₀"},
+        {"outcome":"consistency","measure":"Jaccard similarity (new SCIFACT-OPEN abstracts: ParagraphJoint–ARSJoint)","value":"0.10","unit":"proportion","pdf_page":6,"table_or_figure":"Figure 4","row":"ParagraphJoint","column":"ARSJoint"},
+        {"outcome":"consistency","measure":"Jaccard similarity (new SCIFACT-OPEN abstracts: VerT5erini–MultiVerS)","value":"0.07","unit":"proportion","pdf_page":6,"table_or_figure":"Figure 4","row":"VerT5erini","column":"MultiVerS"},
+        {"outcome":"consistency","measure":"Jaccard similarity (new SCIFACT-OPEN abstracts: VerT5erini–MultiVerS₁₀)","value":"0.17","unit":"proportion","pdf_page":6,"table_or_figure":"Figure 4","row":"VerT5erini","column":"MultiVerS₁₀"},
+        {"outcome":"consistency","measure":"Jaccard similarity (new SCIFACT-OPEN abstracts: VerT5erini–ARSJoint)","value":"0.16","unit":"proportion","pdf_page":6,"table_or_figure":"Figure 4","row":"VerT5erini","column":"ARSJoint"},
+        {"outcome":"consistency","measure":"Jaccard similarity (new SCIFACT-OPEN abstracts: MultiVerS–MultiVerS₁₀)","value":"0.20","unit":"proportion","pdf_page":6,"table_or_figure":"Figure 4","row":"MultiVerS","column":"MultiVerS₁₀"},
+        {"outcome":"consistency","measure":"Jaccard similarity (new SCIFACT-OPEN abstracts: MultiVerS–ARSJoint)","value":"0.07","unit":"proportion","pdf_page":6,"table_or_figure":"Figure 4","row":"MultiVerS","column":"ARSJoint"},
+        {"outcome":"consistency","measure":"Jaccard similarity (new SCIFACT-OPEN abstracts: MultiVerS₁₀–ARSJoint)","value":"0.18","unit":"proportion","pdf_page":6,"table_or_figure":"Figure 4","row":"MultiVerS₁₀","column":"ARSJoint"}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text":"Overlap between the ECAPs predicted by different systems, as measured by Jaccard similarity.","pdf_page":6},
+        {"text":"Cells below the diagonal show the similarity for abstracts contained in SCIFACT-ORIG, while cells above the diagonal show similarity for abstracts that were added in SCIFACT-OPEN.","pdf_page":6}
+      ],
+      "notes": "The two triangles represent different abstract subsets, not two directions of the same comparison. Self-comparisons are omitted."
+    },
+    {
+      "id": "F12",
+      "found": true,
+      "P": "SciFact-Open claims and evidence judgments available under different pooling-system counts.",
+      "I": "VerT5erini and MultiVerS evaluated as the number of systems contributing to the pool increases.",
+      "R": "Original evidence plus human judgments available for each subset of pooling systems.",
+      "D": "Sensitivity of evidence-verification F1 to the number of systems contributing to the annotation pool.",
+      "T": "Not reported",
+      "context": "Dataset reliability, §5.2. Results are averaged across possible system orderings.",
+      "statement": "The authors describe a 10% relative F1 change for VerT5erini and MultiVerS when a fourth system is added to the pool.",
+      "metrics": [
+        {"outcome":"consistency","measure":"Relative F1 change when adding the fourth pooling system (VerT5erini and MultiVerS; prose report)","value":"10","unit":"%","pdf_page":7,"table_or_figure":"Not applicable (§5.2 prose)","row":"Not applicable","column":"Not applicable"}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text":"adding a fourth system still leads a 10% change in F1 score for VERT5ERINI and MULTIVERS","pdf_page":7},
+        {"text":"Absolute value of percentage change in F1 score, between adjacent points in Fig. 11a.","pdf_page":17}
+      ],
+      "notes": "The 10% figure is the prose report on PDF page 7. Figure 6b on PDF page 8 plots F1 by system count. The final points in Figure 11b on PDF page 17 appear below 10% for both models, and exact values are not printed on the plot. Table 6 tests exclusion of each evaluated model's own contributions instead."
+    },
+    {
+      "id": "F13",
+      "found": true,
+      "P": "SciFact-Open claims and candidate evidence used in the pooling evaluation.",
+      "I": "Each evaluated model, with its own contribution to the annotation pool included or excluded as applicable.",
+      "R": "Original evidence plus pooled human judgments, recomputed without the evaluated system's contributions in the excluded condition.",
+      "D": "Effect of pool inclusion on measured abstract-level evidence-verification F1.",
+      "T": "Not reported",
+      "context": "Dataset reliability, §5.3, Table 6.",
+      "statement": "Excluding each contributing system's predictions lowered its measured F1. The relative drop was much smaller for MultiVerS than for the other contributing models. ARSJoint did not contribute to the pool.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"F1 (Included: VerT5erini)","value":"36.4","unit":"%","pdf_page":8,"table_or_figure":"Table 6","row":"VerT5erini","column":"Included"},
+        {"outcome":"accuracy","measure":"F1 (Excluded: VerT5erini)","value":"30.5","unit":"%","pdf_page":8,"table_or_figure":"Table 6","row":"VerT5erini","column":"Excluded"},
+        {"outcome":"accuracy","measure":"Relative F1 change when excluded (VerT5erini)","value":"-16.3","unit":"%","pdf_page":8,"table_or_figure":"Table 6","row":"VerT5erini","column":"% Change"},
+        {"outcome":"accuracy","measure":"F1 (Included: ParagraphJoint)","value":"50.3","unit":"%","pdf_page":8,"table_or_figure":"Table 6","row":"ParagraphJoint","column":"Included"},
+        {"outcome":"accuracy","measure":"F1 (Excluded: ParagraphJoint)","value":"42.3","unit":"%","pdf_page":8,"table_or_figure":"Table 6","row":"ParagraphJoint","column":"Excluded"},
+        {"outcome":"accuracy","measure":"Relative F1 change when excluded (ParagraphJoint)","value":"-15.9","unit":"%","pdf_page":8,"table_or_figure":"Table 6","row":"ParagraphJoint","column":"% Change"},
+        {"outcome":"accuracy","measure":"F1 (Included: MultiVerS)","value":"52.4","unit":"%","pdf_page":8,"table_or_figure":"Table 6","row":"MultiVerS","column":"Included"},
+        {"outcome":"accuracy","measure":"F1 (Excluded: MultiVerS)","value":"51.6","unit":"%","pdf_page":8,"table_or_figure":"Table 6","row":"MultiVerS","column":"Excluded"},
+        {"outcome":"accuracy","measure":"Relative F1 change when excluded (MultiVerS)","value":"-1.5","unit":"%","pdf_page":8,"table_or_figure":"Table 6","row":"MultiVerS","column":"% Change"},
+        {"outcome":"accuracy","measure":"F1 (Included: MultiVerS₁₀)","value":"51.3","unit":"%","pdf_page":8,"table_or_figure":"Table 6","row":"MultiVerS₁₀","column":"Included"},
+        {"outcome":"accuracy","measure":"F1 (Excluded: MultiVerS₁₀)","value":"43.7","unit":"%","pdf_page":8,"table_or_figure":"Table 6","row":"MultiVerS₁₀","column":"Excluded"},
+        {"outcome":"accuracy","measure":"Relative F1 change when excluded (MultiVerS₁₀)","value":"-14.7","unit":"%","pdf_page":8,"table_or_figure":"Table 6","row":"MultiVerS₁₀","column":"% Change"},
+        {"outcome":"accuracy","measure":"F1 (Included: ARSJoint)","value":"Not reported","unit":"%","pdf_page":8,"table_or_figure":"Table 6","row":"ARSJoint","column":"Included"},
+        {"outcome":"accuracy","measure":"F1 (Excluded: ARSJoint)","value":"41.4","unit":"%","pdf_page":8,"table_or_figure":"Table 6","row":"ARSJoint","column":"Excluded"},
+        {"outcome":"accuracy","measure":"Relative F1 change when excluded (ARSJoint)","value":"Not reported","unit":"%","pdf_page":8,"table_or_figure":"Table 6","row":"ARSJoint","column":"% Change"}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text":"Change in F1 score when each model is included in the annotation pool, vs. excluded.","pdf_page":8},
+        {"text":"Omission leads to a performance decrease of roughly 15% for all models except MULTIVERS.","pdf_page":8}
+      ],
+      "notes": "The signed relative changes are transcribed from Table 6, not recomputed from rounded F1 scores or replaced by the prose approximation. ARSJoint's included condition and change are not applicable."
+    },
+    {
+      "id": "F14",
+      "found": true,
+      "P": "SciFact-Open claims and the claim–abstract pairs assessed during pooled annotation.",
+      "I": "Shared abstract retrieval pipeline: BM25 followed by a neural reranker.",
+      "R": "Human judgments of whether the pooled pairs contain supporting or refuting evidence.",
+      "D": "Distribution of discovered evidentiary pairs by abstract retrieval rank.",
+      "T": "Not reported",
+      "context": "Appendix A.3 and Figure 7. The analysis concerns evidence discovered through pooling.",
+      "statement": "Most discovered evidentiary abstracts were ranked in the top 20 for their claim, and few ranked below 40.",
+      "metrics": [],
+      "numbers": [
+        {"label":"Candidate abstracts retrieved per claim","value":"50","unit":"abstracts per claim","pdf_page":11,"table_or_figure":"Not applicable (Appendix A.3 prose)","row":"Not applicable","column":"Not applicable"},
+        {"label":"Rank cutoff containing the great majority of discovered evidentiary abstracts","value":"20","unit":"retrieval rank","pdf_page":12,"table_or_figure":"Figure 7 (caption)","row":"Not applicable","column":"Retrieval rank"},
+        {"label":"Evidentiary pairs discovered within retrieval ranks 1–10","value":"159","unit":"ECAPs","pdf_page":12,"table_or_figure":"Figure 7","row":"Cumulative ECAPs","column":"Retrieval rank 10"},
+        {"label":"Additional evidentiary pairs discovered at retrieval ranks 41–50","value":"11","unit":"ECAPs","pdf_page":12,"table_or_figure":"Figure 7","row":"Increment in cumulative ECAPs","column":"Retrieval ranks 41–50"}
+      ],
+      "spans": [
+        {"text":"The great majority of abstracts judged as ECAPs were ranked among the top 20 retrievals for their respective claims.","pdf_page":12},
+        {"text":"the great majority of evidentiary abstracts have retrieval ranks of 20 or better, and very few have ranks worse than 40.","pdf_page":11}
+      ],
+      "notes": "Corpus-wide retrieval recall beyond the cutoff is not reported by this analysis. PDF page 16 shows model confusion matrices, not retrieval-rank results."
+    },
+    {
+      "id": "F15",
+      "found": true,
+      "P": "SciFact-Open claim–abstract pairs included in the systems' confusion matrices.",
+      "I": "VerT5erini, ParagraphJoint, MultiVerS, MultiVerS₁₀, and ARSJoint.",
+      "R": "Gold evidence labels, with unlabeled pairs treated as NEI for evaluation.",
+      "D": "Confusing evidence direction versus missing evidence or predicting evidence for NEI pairs.",
+      "T": "Not reported",
+      "context": "Appendix C, Confusion matrices. Figure 9 labels refutation as CONTRADICT and support as SUPPORT.",
+      "statement": "All systems more often missed evidence or predicted evidence for a gold NEI pair than directly swapped SUPPORT and CONTRADICT.",
+      "metrics": [],
+      "numbers": [
+        {"label":"Gold CONTRADICT predicted as NEI","value":"112","unit":"pairs","pdf_page":16,"table_or_figure":"Figure 9 (ARSJoint)","row":"CONTRADICT","column":"NEI"},
+        {"label":"Gold CONTRADICT predicted as SUPPORT","value":"21","unit":"pairs","pdf_page":16,"table_or_figure":"Figure 9 (ARSJoint)","row":"CONTRADICT","column":"SUPPORT"},
+        {"label":"Gold NEI predicted as CONTRADICT","value":"88","unit":"pairs","pdf_page":16,"table_or_figure":"Figure 9 (ARSJoint)","row":"NEI","column":"CONTRADICT"},
+        {"label":"Gold NEI predicted as SUPPORT","value":"85","unit":"pairs","pdf_page":16,"table_or_figure":"Figure 9 (ARSJoint)","row":"NEI","column":"SUPPORT"},
+        {"label":"Gold SUPPORT predicted as CONTRADICT","value":"7","unit":"pairs","pdf_page":16,"table_or_figure":"Figure 9 (ARSJoint)","row":"SUPPORT","column":"CONTRADICT"},
+        {"label":"Gold SUPPORT predicted as NEI","value":"146","unit":"pairs","pdf_page":16,"table_or_figure":"Figure 9 (ARSJoint)","row":"SUPPORT","column":"NEI"},
+        {"label":"Gold CONTRADICT predicted as NEI","value":"92","unit":"pairs","pdf_page":16,"table_or_figure":"Figure 9 (MultiVerS₁₀)","row":"CONTRADICT","column":"NEI"},
+        {"label":"Gold CONTRADICT predicted as SUPPORT","value":"18","unit":"pairs","pdf_page":16,"table_or_figure":"Figure 9 (MultiVerS₁₀)","row":"CONTRADICT","column":"SUPPORT"},
+        {"label":"Gold NEI predicted as CONTRADICT","value":"77","unit":"pairs","pdf_page":16,"table_or_figure":"Figure 9 (MultiVerS₁₀)","row":"NEI","column":"CONTRADICT"},
+        {"label":"Gold NEI predicted as SUPPORT","value":"141","unit":"pairs","pdf_page":16,"table_or_figure":"Figure 9 (MultiVerS₁₀)","row":"NEI","column":"SUPPORT"},
+        {"label":"Gold SUPPORT predicted as CONTRADICT","value":"11","unit":"pairs","pdf_page":16,"table_or_figure":"Figure 9 (MultiVerS₁₀)","row":"SUPPORT","column":"CONTRADICT"},
+        {"label":"Gold SUPPORT predicted as NEI","value":"94","unit":"pairs","pdf_page":16,"table_or_figure":"Figure 9 (MultiVerS₁₀)","row":"SUPPORT","column":"NEI"},
+        {"label":"Gold CONTRADICT predicted as NEI","value":"112","unit":"pairs","pdf_page":16,"table_or_figure":"Figure 9 (MultiVerS)","row":"CONTRADICT","column":"NEI"},
+        {"label":"Gold CONTRADICT predicted as SUPPORT","value":"13","unit":"pairs","pdf_page":16,"table_or_figure":"Figure 9 (MultiVerS)","row":"CONTRADICT","column":"SUPPORT"},
+        {"label":"Gold NEI predicted as CONTRADICT","value":"15","unit":"pairs","pdf_page":16,"table_or_figure":"Figure 9 (MultiVerS)","row":"NEI","column":"CONTRADICT"},
+        {"label":"Gold NEI predicted as SUPPORT","value":"33","unit":"pairs","pdf_page":16,"table_or_figure":"Figure 9 (MultiVerS)","row":"NEI","column":"SUPPORT"},
+        {"label":"Gold SUPPORT predicted as CONTRADICT","value":"6","unit":"pairs","pdf_page":16,"table_or_figure":"Figure 9 (MultiVerS)","row":"SUPPORT","column":"CONTRADICT"},
+        {"label":"Gold SUPPORT predicted as NEI","value":"142","unit":"pairs","pdf_page":16,"table_or_figure":"Figure 9 (MultiVerS)","row":"SUPPORT","column":"NEI"},
+        {"label":"Gold CONTRADICT predicted as NEI","value":"102","unit":"pairs","pdf_page":16,"table_or_figure":"Figure 9 (ParagraphJoint)","row":"CONTRADICT","column":"NEI"},
+        {"label":"Gold CONTRADICT predicted as SUPPORT","value":"15","unit":"pairs","pdf_page":16,"table_or_figure":"Figure 9 (ParagraphJoint)","row":"CONTRADICT","column":"SUPPORT"},
+        {"label":"Gold NEI predicted as CONTRADICT","value":"64","unit":"pairs","pdf_page":16,"table_or_figure":"Figure 9 (ParagraphJoint)","row":"NEI","column":"CONTRADICT"},
+        {"label":"Gold NEI predicted as SUPPORT","value":"83","unit":"pairs","pdf_page":16,"table_or_figure":"Figure 9 (ParagraphJoint)","row":"NEI","column":"SUPPORT"},
+        {"label":"Gold SUPPORT predicted as CONTRADICT","value":"15","unit":"pairs","pdf_page":16,"table_or_figure":"Figure 9 (ParagraphJoint)","row":"SUPPORT","column":"CONTRADICT"},
+        {"label":"Gold SUPPORT predicted as NEI","value":"114","unit":"pairs","pdf_page":16,"table_or_figure":"Figure 9 (ParagraphJoint)","row":"SUPPORT","column":"NEI"},
+        {"label":"Gold CONTRADICT predicted as NEI","value":"52","unit":"pairs","pdf_page":16,"table_or_figure":"Figure 9 (VerT5erini)","row":"CONTRADICT","column":"NEI"},
+        {"label":"Gold CONTRADICT predicted as SUPPORT","value":"9","unit":"pairs","pdf_page":16,"table_or_figure":"Figure 9 (VerT5erini)","row":"CONTRADICT","column":"SUPPORT"},
+        {"label":"Gold NEI predicted as CONTRADICT","value":"327","unit":"pairs","pdf_page":16,"table_or_figure":"Figure 9 (VerT5erini)","row":"NEI","column":"CONTRADICT"},
+        {"label":"Gold NEI predicted as SUPPORT","value":"578","unit":"pairs","pdf_page":16,"table_or_figure":"Figure 9 (VerT5erini)","row":"NEI","column":"SUPPORT"},
+        {"label":"Gold SUPPORT predicted as CONTRADICT","value":"14","unit":"pairs","pdf_page":16,"table_or_figure":"Figure 9 (VerT5erini)","row":"SUPPORT","column":"CONTRADICT"},
+        {"label":"Gold SUPPORT predicted as NEI","value":"76","unit":"pairs","pdf_page":16,"table_or_figure":"Figure 9 (VerT5erini)","row":"SUPPORT","column":"NEI"}
+      ],
+      "spans": [
+        {"text":"Models rarely confuse SUPPORTS with REFUTES; much more commonly, they either mistake irrelevant abstracts for evidence or fail to identify relevant abstracts.","pdf_page":14},
+        {"text":"it’s not informative to compute agreement on unlabeled and unpredicted documents in the corpus.","pdf_page":16}
+      ],
+      "notes": "The numbers are off-diagonal counts, not error rates. The figure excludes agreement on unlabeled, unpredicted documents from the NEI/NEI count."
+    },
+    {
+      "id": "F16",
+      "found": true,
+      "P": "SciFact-Open claims and their annotated evidentiary claim–abstract pairs.",
+      "I": "Not applicable; this is a descriptive analysis of evidence availability.",
+      "R": "Original SciFact evidence annotations and additional human judgments collected by pooling.",
+      "D": "Unequal allocation of annotated evidence across claims.",
+      "T": "Not reported",
+      "context": "The SciFact-Open dataset, §3.2–3.3, and Appendix B.1. The full dataset and pooling-only results have different denominators.",
+      "statement": "Evidence was concentrated in a small subset of claims: 34 of 279 claims accounted for half of all annotated evidentiary pairs. For newly discovered pairs alone, 14 claims accounted for half.",
+      "metrics": [],
+      "numbers": [
+        {"label":"Total claims","value":"279","unit":"claims","pdf_page":4,"table_or_figure":"Table 2a","row":"Dataset summary","column":"Claims"},
+        {"label":"Original evidentiary pairs","value":"209","unit":"ECAPs","pdf_page":4,"table_or_figure":"Table 2a","row":"Dataset summary","column":"ECAPs / SCIFACT-ORIG"},
+        {"label":"New evidentiary pairs discovered by pooling","value":"251","unit":"ECAPs","pdf_page":4,"table_or_figure":"Table 2a","row":"Dataset summary","column":"ECAPs / Pooling"},
+        {"label":"Total evidentiary pairs","value":"460","unit":"ECAPs","pdf_page":4,"table_or_figure":"Table 2a","row":"Dataset summary","column":"ECAPs / Total"},
+        {"label":"Claims accounting for half of all annotated evidence","value":"34","unit":"claims","pdf_page":4,"table_or_figure":"Not applicable (§3.3 prose)","row":"Not applicable","column":"Not applicable"},
+        {"label":"Share of claims accounting for half of all annotated evidence","value":"12","unit":"%","pdf_page":4,"table_or_figure":"Not applicable (§3.3 prose)","row":"Not applicable","column":"Not applicable"},
+        {"label":"Share of total annotated evidence allocated to the highly studied claims described in the prose","value":"50","unit":"%","pdf_page":4,"table_or_figure":"Not applicable (§3.3 prose; stated as half)","row":"Not applicable","column":"Not applicable"},
+        {"label":"Claims with no annotated evidence","value":"73","unit":"claims","pdf_page":5,"table_or_figure":"Figure 3","row":"# Claims","column":"0 ECAPs / claim"},
+        {"label":"Claims with one evidentiary pair","value":"125","unit":"claims","pdf_page":5,"table_or_figure":"Figure 3","row":"# Claims","column":"1 ECAP / claim"},
+        {"label":"Claims with two evidentiary pairs","value":"36","unit":"claims","pdf_page":5,"table_or_figure":"Figure 3","row":"# Claims","column":"2 ECAPs / claim"},
+        {"label":"Claims with three evidentiary pairs","value":"12","unit":"claims","pdf_page":5,"table_or_figure":"Figure 3","row":"# Claims","column":"3 ECAPs / claim"},
+        {"label":"Claims with four evidentiary pairs","value":"11","unit":"claims","pdf_page":5,"table_or_figure":"Figure 3","row":"# Claims","column":"4 ECAPs / claim"},
+        {"label":"Claims with five evidentiary pairs","value":"8","unit":"claims","pdf_page":5,"table_or_figure":"Figure 3","row":"# Claims","column":"5 ECAPs / claim"},
+        {"label":"Claims with six or more evidentiary pairs","value":"14","unit":"claims","pdf_page":5,"table_or_figure":"Figure 3","row":"# Claims","column":"6+ ECAPs / claim"},
+        {"label":"Claims for which pooling found no new evidence","value":"198","unit":"claims","pdf_page":13,"table_or_figure":"Figure 8a","row":"Pooling","column":"0 ECAPs / claim"},
+        {"label":"Claims accounting for half of the evidence discovered by pooling","value":"14","unit":"claims","pdf_page":13,"table_or_figure":"Figure 8b (described in Appendix B.1 prose)","row":"Pooling","column":"Number of claims"},
+        {"label":"Share of pooled evidence accounted for by those claims","value":"50","unit":"%","pdf_page":13,"table_or_figure":"Figure 8b (described in Appendix B.1 prose)","row":"Pooling","column":"Fraction ECAPs"}
+      ],
+      "spans": [
+        {"text":"half of all ECAPs are allocated to 34 highly-studied claims (12% of all claims in the dataset).","pdf_page":4},
+        {"text":"For instance, 125 claims are associated with a single evidence-containing abstract.","pdf_page":5},
+        {"text":"14 claims account for 50% of the ECAPs discovered via pooling.","pdf_page":13}
+      ],
+      "notes": "A claim with no annotated evidence is not necessarily a claim for which no evidence exists. The pooling-only counts exclude inherited evidence."
+    },
+    {
+      "id": "F17",
+      "found": true,
+      "P": "SciFact-Open claims grouped by whether pooling discovered no new evidence or at least four new evidentiary pairs.",
+      "I": "Descriptive comparison of claim length, entity count, and PubMed search-result counts; BERN2 was used to identify entities.",
+      "R": "Human-annotated evidence counts from pooling define the two claim groups.",
+      "D": "Characteristics associated with claims for which pooling discovered more evidence.",
+      "T": "Not reported",
+      "context": "Appendix B.1, Table 7. The grouping is based on newly annotated evidence, not the total including inherited evidence.",
+      "statement": "Claims with more newly discovered evidence were shorter and mentioned fewer entities. Their entities had a median of 198K PubMed results, versus 49K for entities from claims with no new evidence.",
+      "metrics": [],
+      "numbers": [
+        {"label":"Average claim length, no new evidence","value":"14.1","unit":"tokens","pdf_page":13,"table_or_figure":"Table 7","row":"Avg. claim length (tokens)","column":"0 ECAPs"},
+        {"label":"Average claim length, higher-evidence group","value":"10.5","unit":"tokens","pdf_page":13,"table_or_figure":"Table 7","row":"Avg. claim length (tokens)","column":"≥ 4 ECAPs"},
+        {"label":"Average entities per claim, no new evidence","value":"2.3","unit":"entities per claim","pdf_page":13,"table_or_figure":"Table 7","row":"Avg. entities / claim","column":"0 ECAPs"},
+        {"label":"Average entities per claim, higher-evidence group","value":"1.7","unit":"entities per claim","pdf_page":13,"table_or_figure":"Table 7","row":"Avg. entities / claim","column":"≥ 4 ECAPs"},
+        {"label":"Median PubMed results, no new evidence","value":"49K","unit":"documents","pdf_page":13,"table_or_figure":"Table 7","row":"Median PubMed results","column":"0 ECAPs"},
+        {"label":"Median PubMed results, higher-evidence group","value":"198K","unit":"documents","pdf_page":13,"table_or_figure":"Table 7","row":"Median PubMed results","column":"≥ 4 ECAPs"},
+        {"label":"Significance level for the reported differences","value":"0.05","unit":"proportion","pdf_page":13,"table_or_figure":"Table 7 (caption)","row":"Not applicable","column":"Not applicable"}
+      ],
+      "spans": [
+        {"text":"All differences are significant at the 0.05 level.","pdf_page":13},
+        {"text":"Entities mentioned in well-studied claims return, on average, 4 times as many documents when entered into a PubMed search compared with entities mentioned in claims with no new evidence.","pdf_page":13}
+      ],
+      "notes": "The prose says 'on average,' but Table 7 explicitly labels the PubMed values as medians. The table's measure and values are used here."
+    },
+    {
+      "id": "F20",
+      "found": true,
+      "P": "SciFact-Open claims with at least two annotated evidentiary claim–abstract pairs.",
+      "I": "Not applicable; this is a descriptive analysis of evidence labels across abstracts.",
+      "R": "Human-assigned SUPPORTS and REFUTES labels for claim–abstract pairs.",
+      "D": "Conflicting evidence: a claim has at least one supporting abstract and at least one refuting abstract.",
+      "T": "Not reported",
+      "context": "The SciFact-Open dataset, §3.3, Conflicting evidence.",
+      "statement": "Of the 81 claims with at least two evidentiary pairs, 16 (20%) had both supporting and refuting evidence. The authors observed that such conflicts often involved differences in specificity.",
+      "metrics": [],
+      "numbers": [
+        {"label":"Minimum evidence count for the denominator","value":"2","unit":"ECAPs per claim","pdf_page":5,"table_or_figure":"Not applicable (§3.3 prose)","row":"Not applicable","column":"Not applicable"},
+        {"label":"Claims with at least two evidentiary pairs","value":"81","unit":"claims","pdf_page":5,"table_or_figure":"Not applicable (§3.3 prose)","row":"Not applicable","column":"Not applicable"},
+        {"label":"Claims with conflicting evidence among eligible claims","value":"16","unit":"claims","pdf_page":5,"table_or_figure":"Not applicable (§3.3 prose)","row":"Not applicable","column":"Not applicable"},
+        {"label":"Share of eligible claims with conflicting evidence","value":"20","unit":"%","pdf_page":5,"table_or_figure":"Not applicable (§3.3 prose)","row":"Not applicable","column":"Not applicable"}
+      ],
+      "spans": [
+        {"text":"Of the 81 claims in SCIFACT-OPEN with at least 2 ECAPs, 16 of them (20%)","pdf_page":5},
+        {"text":"have conflicting evidence.","pdf_page":6},
+        {"text":"we found that they were often a result of specificity mismatches","pdf_page":6}
+      ],
+      "notes": "The 20% denominator is claims with at least two evidentiary pairs, not all benchmark claims. The authors do not quantify how many conflicts were due to specificity mismatches."
+    }
+  ]
+}

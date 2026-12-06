@@ -1,0 +1,89 @@
+{
+ "items": [
+  {
+   "label": "Table 1",
+   "kind": "table",
+   "num": "1",
+   "caption": "Weighted F1 by model and prompting strat- egy for the end-to-end pipeline. The best result for each model is underlined. (*) denotes open-weight mod- els.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-/caption_crops/table1.png",
+   "page": 4,
+   "body": "Table 1: Weighted F1 by model and prompting strat- egy for the end-to-end pipeline. The best result for each model is underlined. (*) denotes open-weight mod- els. Model Basic FS CoT SR Gemini 3.1 Pro 0.853 0.828 0.843 0.845 Claude Opus 4.6 0.834 0.836 0.835 0.846 Llama 3.3 70B (*) 0.831 0.825 0.830 0.813 Qwen 3.5 397B (*) 0.830 0.836 0.825 0.776 Claude Sonnet 4.5 0.820 0.822 0.801 0.823 GPT-4o 0.810 0.782 0.827 0.811 GPT-5 0.805 0.803 0.798 0.791 GPT-4o mini 0.799 0.793 0.799 0.711",
+   "method": "text blocks after the caption (no table box found), plus footnote lines",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Table 2",
+   "kind": "table",
+   "num": "2",
+   "caption": "Class-level asymmetry and prompting effects on false-positive causal predictions in the end-to-end pipeline. F1C and F1NC denote per-class F1 under the Basic prompt. FPR, Miss, and Flip are reported as percentages. Changes under Few-Shot (FS), Chain-of-Thought (CoT), and Self-Refine (SR) are relative to Basic. ∆F1,w denotes the absolute change in weighted F1, and ∆FPR is reported in percentage points. Flip denotes the percentage of first-pass predictions reversed by SR.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-/caption_crops/table2.png",
+   "page": 6,
+   "body": "Table 2: Class-level asymmetry and prompting effects on false-positive causal predictions in the end-to-end pipeline. F1C and F1NC denote per-class F1 under the Basic prompt. FPR, Miss, and Flip are reported as percentages. Changes under Few-Shot (FS), Chain-of-Thought (CoT), and Self-Refine (SR) are relative to Basic. ∆F1,w denotes the absolute change in weighted F1, and ∆FPR is reported in percentage points. Flip denotes the percentage of first-pass predictions reversed by SR. Basic FS CoT SR Model F1C F1NC FPR Miss ∆F1,w ∆FPR ∆F1,w ∆FPR ∆F1,w ∆FPR Flip Gemini 3.1 Pro 0.901 0.715 29.2 9.6 −0.025 −9.2 −0.010 −0.8 −0.008 −7.7 6.2 GPT-4o 0.867 0.647 31.9 14.9 −0.028 −13.1 +0.017 −12.3 +0.001 −13.8 15.9 Claude Opus 4.6 0.895 0.665 39.9 7.4 +0.002 −12.4 +0.001 −5.4 +0.012 −4.3 5.8 Llama 3.3 70B 0.892 0.655 40.0 8.1 −0.006 −1.5 −0.001 0.0 −0.018 −13.5 17.8 Qwen 3.5 397B 0.895 0.646 43.1 6.8 +0.006 −16.2 −0.005 −2.7 −0.054 −32.7 27.4 Claude Sonnet 4.5 0.888 0.625 44.5 7.7 +0.002 −28.0 −0.019 −30.7 +0.003 −14.1 17.1 GPT-4o mini 0.867 0.607 40.8 12.6 −0.006 −11.2 0.000 −1.5 −0.088 0.0 40.1 GPT-5 0.884 0.581 51.5 6.5 −0.002 −15.0 −0.007 +1.9 −0.014 +8.1 7.5",
+   "method": "text blocks after the caption (no table box found), plus footnote lines",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Table 3",
+   "kind": "table",
+   "num": "3",
+   "caption": "Classification-only performance: LLMs un- der the Basic prompt vs. non-LLM baselines. Meth- ods are ranked by weighted F1(F1,w). F1NC denotes non-causal F1, and FPR denotes false-positive rate.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-/caption_crops/table3.png",
+   "page": 6,
+   "body": "Table 3: Classification-only performance: LLMs un- der the Basic prompt vs. non-LLM baselines. Meth- ods are ranked by weighted F1(F1,w). F1NC denotes non-causal F1, and FPR denotes false-positive rate. Model F1,w F1NC FPR SciBERT (fine-tuned) 0.842 0.682 0.358 Gemini 3.1 Pro 0.820 0.665 0.300 Llama 3.3 70B 0.816 0.658 0.308 Claude Opus 4.6 0.815 0.673 0.265 Qwen 3.5 397B 0.806 0.659 0.254 GPT-4o 0.800 0.667 0.192 Claude Sonnet 4.5 0.799 0.654 0.239 GPT-5 0.799 0.611 0.396 GPT-4o mini 0.749 0.630 0.127 TF-IDF + LogReg 0.778 0.571 0.427 TF-IDF + SVM 0.775 0.552 0.469 TF-IDF + RandomForest 0.734 0.365 0.750",
+   "method": "text blocks after the caption (no table box found), plus footnote lines",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Table 4",
+   "kind": "table",
+   "num": "4",
+   "caption": "Error decomposition under the Basic strat- egy. All values are percentages. Full = correct extraction and classification; Cls. = correct extraction but incorrect classification; Lucky = imperfect extraction but correct classification; Ext. = imperfect extraction and incorrect classification; Share = share of end-to-end errors associ- ated with imperfect extraction.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-/caption_crops/table4.png",
+   "page": 6,
+   "body": "Table 4: Error decomposition under the Basic strat- egy. All values are percentages. Full = correct extraction and classification; Cls. = correct extraction but incorrect classification; Lucky = imperfect extraction but correct classification; Ext. = imperfect extraction and incorrect classification; Share = share of end-to-end errors associ- ated with imperfect extraction. Model Full Cls. Lucky Ext. Share GPT-5 64.4 13.4 17.4 4.8 26.4 Gemini 3.1 Pro 64.0 10.8 21.3 3.9 26.5 Qwen 3.5 397B 66.9 11.7 16.9 4.5 27.8 Claude Sonnet 4.5 63.1 13.1 17.8 6.0 31.4 GPT-4o 58.7 13.2 22.0 6.1 31.6 Llama 3.3 70B 61.5 11.1 22.1 5.3 32.3 Claude Opus 4.6 66.5 12.1 15.3 6.1 33.5 GPT-4o mini 54.8 11.7 25.3 8.2 41.2",
+   "method": "text blocks after the caption (no table box found), plus footnote lines",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 1",
+   "kind": "figure",
+   "num": "1",
+   "error": "no image or drawing found next to the caption",
+   "decision": "no crop: no image or drawing found next to the caption"
+  }
+ ],
+ "untestable": [],
+ "summary": {
+  "items": 5,
+  "tested": 4,
+  "matches": 4,
+  "flagged": [],
+  "no_crop": [
+   "Figure 1"
+  ]
+ }
+}

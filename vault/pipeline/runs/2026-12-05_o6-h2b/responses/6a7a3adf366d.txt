@@ -1,0 +1,366 @@
+```json
+{
+  "ratings": [
+    {
+      "signal": "tripod-1",
+      "rating": "partial",
+      "page": 1,
+      "quote_start": "Large Language Models for Full-Text Methods Assessment: A",
+      "quote_end": "Methods Assessment: A Case Study on Mediation Analysis",
+      "locator": "Title",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-3a",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "Given the extensive expert time required for such reviews",
+      "quote_end": "nuanced methodological assessments that demand domain expertise [16–18].",
+      "locator": "Introduction",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-3b",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "To address these gaps, we designed and evaluated an",
+      "quote_end": "approximate the role of a domain expert reviewer.",
+      "locator": "Introduction",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-4",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "To address these gaps, we designed and evaluated an",
+      "quote_end": "automate methodological quality assessment from full-text articles.",
+      "locator": "Introduction",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5a",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "We analyzed the same set of 180 articles analyzed",
+      "quote_end": "PsycInfo database using the search term “mediation analys*”.",
+      "locator": "Methods, Dataset Construction",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5b",
+      "rating": "partial",
+      "page": 5,
+      "quote_start": "Each criterion required a binary assessment (Yes/No), yielding 2,520",
+      "quote_end": "2,520 total binary classifications per model run.",
+      "locator": "Methods, Evaluation Framework",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5c",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "We analyzed the same set of 180 articles analyzed",
+      "quote_end": "journals (ranked by impact factor at the time).",
+      "locator": "Methods, Dataset Construction",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5d",
+      "rating": "partial",
+      "page": 3,
+      "quote_start": "We then applied a state-of-the-art PDF extraction pipeline to",
+      "quote_end": "avoid exceeding the context window of the LLMs.",
+      "locator": "Methods, Dataset Construction",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-5e",
+      "rating": "partial",
+      "page": 7,
+      "quote_start": "Because the prevalence of studies meeting each methodological criterion",
+      "quote_end": "the model’s effectiveness at identifying rare positives).",
+      "locator": "Results, Performance by Methodological Domain",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-6a",
+      "rating": "partial",
+      "page": 6,
+      "quote_start": "In this study, we evaluated four state-of-the-art language models’",
+      "quote_end": "GPT-4o-mini [20], GPT-o3 [21], and GPT-5 [22].",
+      "locator": "Methods, Model Implementation",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6b",
+      "rating": "fully",
+      "page": 6,
+      "quote_start": "To assess how prompt design influenced model performance, we",
+      "quote_end": "Appendix A.4 for the exact prompts used).",
+      "locator": "Methods, Model Implementation",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6c",
+      "rating": "fully",
+      "page": 6,
+      "quote_start": "We set temperature to T=1.0 for o3 and GPT-5",
+      "quote_end": "single runs due to preview access limitations.",
+      "locator": "Methods, Model Implementation",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-6d",
+      "rating": "fully",
+      "page": 6,
+      "quote_start": "Both strategies also instructed models to provide confidence scores",
+      "quote_end": "accuracy metrics (see Appendix A.1 for details).",
+      "locator": "Methods, Model Implementation",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-6e",
+      "rating": "not-applicable",
+      "page": 5,
+      "quote_start": "Each criterion required a binary assessment (Yes/No), yielding 2,520",
+      "quote_end": "2,520 total binary classifications per model run.",
+      "locator": "Methods, Evaluation Framework",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7a",
+      "rating": "fully",
+      "page": 6,
+      "quote_start": "We evaluated six performance metrics: accuracy, the fraction of",
+      "quote_end": "which emphasizes performance on rare positive events.",
+      "locator": "Methods, Statistical Analysis and Error Inspection",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7b",
+      "rating": "fully",
+      "page": 7,
+      "quote_start": "This dual evaluation strategy enabled us to highlight performance",
+      "quote_end": "also sensitivity to less frequent methodological features.",
+      "locator": "Results, Performance by Methodological Domain",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7c",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "We considered 14 binary categories across the 180 articles",
+      "quote_end": "documented final consensus as our gold standard labels.",
+      "locator": "Methods, Dataset Construction",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7d",
+      "rating": "partial",
+      "page": 6,
+      "quote_start": "Finally, to probe model behavior, we examined error patterns",
+      "quote_end": "gaps, study-design misinterpretation, or inconsistent reasoning.",
+      "locator": "Methods, Statistical Analysis and Error Inspection",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-7e",
+      "rating": "fully",
+      "page": 6,
+      "quote_start": "To establish a benchmark of human-level performance, we assessed",
+      "quote_end": "based on each reviewer's initial pre-reconciliation assessments.",
+      "locator": "Methods, Statistical Analysis and Error Inspection",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-8a",
+      "rating": "partial",
+      "page": 3,
+      "quote_start": "Whenever reviewers disagreed on the answer, they engaged in",
+      "quote_end": "oversight, interpretive differences, or unclear article content.",
+      "locator": "Methods, Dataset Construction",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-8b",
+      "rating": "partial",
+      "page": 3,
+      "quote_start": "In Stuart et al. [7], each article was independently",
+      "quote_end": "related to key assumptions in mediation analysis.",
+      "locator": "Methods, Dataset Construction",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-8c",
+      "rating": "partial",
+      "page": 3,
+      "quote_start": "In Stuart et al. [7], each article was independently",
+      "quote_end": "related to key assumptions in mediation analysis.",
+      "locator": "Methods, Dataset Construction",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-9a",
+      "rating": "fully",
+      "page": 6,
+      "quote_start": "To assess how prompt design influenced model performance, we",
+      "quote_end": "Appendix A.4 for the exact prompts used).",
+      "locator": "Methods, Model Implementation",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-9b",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "none",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-10",
+      "rating": "not-applicable",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "none",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-11",
+      "rating": "not-applicable",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "none",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-12",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "none",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-13",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "none",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14a",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "none",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14b",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "none",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14c",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "none",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14d",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "none",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14e",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "none",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14f",
+      "rating": "fully",
+      "page": 6,
+      "quote_start": "All code to reproduce analyses is available at",
+      "quote_end": "reproduce analyses is available at https://github.com/yiqunchen/CausalJudge.",
+      "locator": "Methods, Statistical Analysis and Error Inspection",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-15",
+      "rating": "not-applicable",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "none",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-16a",
+      "rating": "partial",
+      "page": 4,
+      "quote_start": "Article selection and expert labels were drawn from Stuart",
+      "quote_end": "generated consensus labels on 14 methodological categories.",
+      "locator": "Methods, Figure 1",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-16b",
+      "rating": "partial",
+      "page": 9,
+      "quote_start": "Articles in the top accuracy quintile (highest 20%) averaged",
+      "quote_end": "at 3,089 words (two-sample t-test; p<0.001).",
+      "locator": "Results, Paper Characteristics and Model Error Analysis",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-16c",
+      "rating": "not-applicable",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "none",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-16d",
+      "rating": "partial",
+      "page": 7,
+      "quote_start": "Across 14 methodological criteria in 180 full-text articles, individual",
+      "quote_end": "when compared to the gold standard labels.",
+      "locator": "Results",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-18",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "none",
+      "confidence": "high"
+    }
+  ]
+}
+```

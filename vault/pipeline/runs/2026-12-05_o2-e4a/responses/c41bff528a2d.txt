@@ -1,0 +1,11 @@
+{
+  "slots": {
+    "P": "yes",
+    "I": "yes",
+    "R": "yes",
+    "D": "no",
+    "O": "no",
+    "T": "unsure"
+  },
+  "reason": "D describes the counts as matched pairs, but the passage reports retrieved pair counts without establishing that they are ground-truth matches; O is not missing because the passage reports pair counts, precision, recall, F1, and sentence gaps; T is only partly supported because the paper year is stated and evaluation dates are absent, but model release years are not established."
+}

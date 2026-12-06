@@ -1,0 +1,85 @@
+> [!success] **Summary**
+> The paper asks how accurately detectors can distinguish human-written scientific reports from machine-generated ones. It also asks whether detectors recognize reports from unfamiliar generators or reports that combine human writing with machine paraphrasing.
+>
+> The authors built a benchmark from selected sections of arXiv reports, generated and paraphrased counterparts, and compared detectors against the benchmark’s authorship labels.
+>
+> Several detectors scored highly when the test material resembled their training data. Most struggled with unfamiliar generators or partly paraphrased reports. Extracting features with a language model generally worked better than asking it for a direct verdict.
+>
+> The benchmark covers selected sections, not full reports. Some evaluations used small samples, and the human authorship labels were not independently verified.
+
+### ❓ Questions
+- [[Q-Q1]] How accurately can detectors tell human-written research reports from machine-generated ones?
+
+### 🔬 Methods
+- **Design.** A benchmark study compared binary detector predictions with labels assigned from how the text was collected or generated.
+- **Tools.** PyMuPDF extracted sections from arXiv documents.
+- **Tools.** SCIgen generated reports from a grammar; GPT-2 generated sections with separately tuned models; Galactica and GPT-3 generated sections in sequence (Section 3.2, pp. 5–7).
+- **Tools.** ChatGPT generated all target sections together, paraphrased human-written sections separately, and served as a directly prompted detector.
+- **Tools.** Logistic regression and random forest used TF-IDF, which weights words by their frequency in a report and their rarity across reports.
+- **Tools.** Galactica-mini classified combined sections, while RoBERTa-base classified sections separately and used a majority vote.
+- **Tools.** GPT-3 Ada served as a fine-tuned binary detector (Section 4.2.2, p. 9).
+- **Tools.** DetectGPT used changes in text probability to detect generated writing without task-specific training.
+- **Tools.** The large language model feature extractor (LLMFE) scored interpretable features with ChatGPT and passed those scores to a random forest.
+- **Tools.** LIME and SHAP estimated which words or phrases influenced individual predictions.
+- **Sample.** The authors excluded arXiv reports posted after November 2022 and discarded reports whose sections could not be parsed (Section 3.1, p. 5). The benchmark reports 16 k human-labeled, 13 k generated, and 4 k co-created records (Table 1, p. 4).
+- **Procedure.**
+  1. Extract abstracts, introductions, and conclusions from arXiv reports.
+  2. Generate matching types of sections, generally using arXiv titles as prompts.
+  3. Mix original sections with ChatGPT paraphrases to create reports with varying machine involvement.
+  4. Train supervised detectors on the standard split or variants that add GPT-3 examples, omit ChatGPT examples, or use a smaller standard sample (Table 2, p. 8).
+  5. Evaluate without titles. Measure accuracy, the percentage of report labels the detector got right.
+- **Test sets.** The standard test mixes human and generated text. Separate sets contain only GPT-3 outputs, differently parsed human reports, ChatGPT outputs, or co-created reports (Table 2, p. 8). On single-label sets, accuracy measures how often the detector assigns that label, not how well it distinguishes both classes.
+
+**Table 1, p. 4.** Benchmark sources, report counts, and token counts.
+
+| Source | Quantity | Tokens |
+| --- | --- | --- |
+| arXiv parsing 1 (real) | 12 k | 13.4 M |
+| arXiv parsing 2 (real) | 4 k | 3.2 M |
+| SCIgen (fake) | 3 k | 1.8 M |
+| GPT-2 (fake) | 3 k | 2.9 M |
+| Galactica (fake) | 3 k | 2.0 M |
+| ChatGPT (fake) | 3 k | 1.2 M |
+| GPT-3 (fake) | 1 k | 0.5 M |
+| ChatGPT (paraphrased real) | 4 k | 3.5 M |
+| Total real (extraction) | 16 k | 16.6 M |
+| Total fake (generators) | 13 k | 8.4 M |
+| Total co-created (paraphrased) | 4 k | 3.5 M |
+| Total | 33 k | 28.5 M |
+
+### 📊 Findings
+- [[E-F1]] **Logistic regression struggled with unfamiliar writing.** Primary: Standard training yielded 95.3% authorship accuracy on the mixed test, versus 4.0% on unseen GPT-3 reports and 7.8% on co-created reports (Table 3, p. 12). It scored 94.6% on human-only reports and 96.1% on ChatGPT-only reports (Table 3, p. 12).
+- [[E-F2]] **GPT-3 examples improved logistic regression detection.** Primary: With GPT-3 training examples, logistic regression scored 86.5% on GPT-3 reports but 13.7% on co-created reports (Table 3, p. 12). Authorship accuracy was 94.6% on the mixed test, 86.2% on human-only reports, and 97.8% on ChatGPT-only reports (Table 3, p. 12).
+- [[E-F3]] **Logistic regression missed most unseen outputs.** Primary: Without ChatGPT training examples, accuracy was 86.6% on the mixed test versus 32.6% on ChatGPT-only reports and 0.8% on GPT-3 reports (Table 3, p. 12). It correctly labeled 97.8% of human-only reports but detected only 1.2% of co-created reports (Table 3, p. 12).
+- [[E-F4]] **Random forest recognized familiar generated reports.** Primary: Standard training yielded 94.8% accuracy on the mixed test and 100.0% on ChatGPT-only reports, versus 24.7% on unseen GPT-3 reports (Table 3, p. 12). It scored 87.3% on human-only reports and 8.1% on co-created reports (Table 3, p. 12).
+- [[E-F5]] **GPT-3 examples helped random forest unevenly.** Primary: With GPT-3 examples, random forest scored 95.0% on GPT-3 reports and 100.0% on ChatGPT-only reports, versus 15.1% on co-created reports (Table 3, p. 12). Authorship accuracy was 91.7% on the mixed test and 69.3% on human-only reports (Table 3, p. 12).
+- [[E-F6]] **Random forest transferred poorly without ChatGPT examples.** Primary: Without ChatGPT training examples, random forest scored 97.6% on the mixed test versus 57.0% on ChatGPT-only reports (Table 3, p. 12). It scored 95.0% on human-only reports, 7.0% on GPT-3 reports, and 1.7% on co-created reports (Table 3, p. 12).
+- [[E-F7]] **Galactica performed best on the mixed test.** Primary: Standard training yielded 98.4% accuracy on the mixed test, versus 25.9% on unseen GPT-3 reports and 6.8% on co-created reports (Table 3, p. 12). Galactica scored 95.5% on human-only reports and 84.0% on ChatGPT-only reports (Table 3, p. 12).
+- [[E-F8]] **Adding GPT-3 examples helped Galactica detect them.** Primary: With GPT-3 training examples, Galactica scored 71.2% on GPT-3 reports and 12.0% on co-created reports, below its 98.5% on the mixed test (Table 3, p. 12). It scored 95.1% on human-only reports and 84.0% on ChatGPT-only reports (Table 3, p. 12).
+- [[E-F9]] **Galactica missed most co-created research reports.** Primary: Without ChatGPT training examples, Galactica scored 96.4% on the mixed test and 97.6% on human-only reports (Table 3, p. 12). It scored 61.3% on ChatGPT-only reports, 12.4% on GPT-3 reports, and 2.4% on co-created reports (Table 3, p. 12).
+- [[E-F10]] **RoBERTa favored ChatGPT detection over human recognition.** Primary: Standard training yielded 100.0% accuracy on ChatGPT-only reports, versus 50.0% on human-only reports and 55.5% on unseen GPT-3 reports (Table 3, p. 12). RoBERTa scored 72.3% on the mixed test and 63.5% on co-created reports (Table 3, p. 12).
+- [[E-F11]] **RoBERTa caught more edits but flagged humans.** Primary: With GPT-3 examples, RoBERTa scored 75.0% on co-created reports and 100.0% on both generator-only sets, versus 29.1% on human-only reports (Table 3, p. 12). Its mixed-test accuracy was 65.7%, below the standard-training run’s 72.3% (Table 3, p. 12). The authors suggest that RoBERTa’s tendency to call reports machine-generated helped its co-created score.
+- [[E-F12]] **RoBERTa recognized more human reports without ChatGPT examples.** Primary: Without ChatGPT training examples, RoBERTa scored 92.5% on human-only reports versus 86.0% on the mixed test (Table 3, p. 12). It scored 76.5% on ChatGPT-only reports, 2.0% on GPT-3 reports, and 9.2% on co-created reports (Table 3, p. 12).
+- [[E-F13]] **Fine-tuned Ada did not generalize to Curie.** Primary: GPT-3 Ada scored 100.0% on both the mixed test and ChatGPT-only reports, versus 25.9% on unseen GPT-3 Curie reports (Table 3, p. 12). It correctly labeled 99.0% of human-only reports and had no reported score on co-created reports (Table 3, p. 12).
+- [[E-F14]] **DetectGPT recognized humans but missed Curie.** Primary: Without task-specific training, DetectGPT scored 99.9% on human-only reports and 0.0% on GPT-3 reports (Table 3, p. 12). It scored 61.5% on the mixed test and 68.7% on ChatGPT-only reports, with no co-created score reported (Table 3, p. 12).
+- [[E-F15]] **Direct ChatGPT prompting rarely spotted machine involvement.** Primary: On 100 sampled reports per set, ChatGPT scored 89.0% on human-only reports versus 0.0% on ChatGPT-only reports and 3.0% on co-created reports (Table 3, p. 12). It scored 69.0% on the mixed test and 49.0% on GPT-3 reports (Table 3, p. 12).
+- [[E-F16]] **Feature extraction improved on direct prompting.** Primary: LLMFE scored 90.0% on ChatGPT-only reports, 33.0% on co-created reports, and 70.0% on human-only reports, versus 0.0%, 3.0%, and 89.0% for direct prompting (Table 3, p. 12). On the mixed and GPT-3 tests it scored 80.0% and 62.0%, versus 69.0% and 49.0% for direct prompting (Table 3, p. 12). The training split is not yet confirmed by a human: the table lists training with GPT-3, but the methods describe the standard split (Table 3 and Section 4.2.7, p. 12).
+- **Word choices differed by authorship label.** Primary: Word-based models associated human reports with more varied vocabulary and more references to earlier work or specific sections. They associated generated reports with more generic terms such as *approach* and *implications*.
+- **Transformer explanations highlighted phrases and artifacts.** Primary: Uncommon words and sentences opening with adverbs tended to favor a human label. Formulaic openings, repetition, word fragments, and unusually short sections tended to favor a generated label.
+- **Feature scores overlapped across authorship groups.** Primary: LLMFE used cues such as grammar, technical terminology, and cohesion. Human reports tended to have narrower score distributions, but many features had the same most common score in both groups.
+- **Reasoning prompts often returned no verdict.** Secondary: ChatGPT often answered *unknown* when asked to reason before deciding, unlike with the other prompt styles. The authors counted those responses as incorrect.
+- **Paraphrasing often shortened the longer sections.** Tertiary: ChatGPT’s paraphrased introductions and conclusions were often shorter than the originals despite length requests. Paraphrased abstracts stayed roughly the same length.
+
+### 💡 Claim supported
+- [[C-C1]] Detectors often classified familiar types of report accurately but lost accuracy when tested on outputs from an unseen generator.
+- [[C-C3a]] DetectGPT and direct ChatGPT prompting scored below several task-trained detectors on the mixed test. That ordering did not hold across every test set.
+- [[C-C3b]] Extracting and scoring features improved on direct ChatGPT prompting on most test sets, but it reduced accuracy on the human-only set.
+- [[C-C6]] Strong performance on familiar reports did not reliably carry over to unfamiliar or co-created reports. A high benchmark score alone is not enough to treat an individual detector verdict as proof of authorship.
+
+### 🚧 Caveats
+- [[V-V1]] **Human labels could contain errors.** The date cutoff reduced the risk of including generated text in the human class but did not verify authorship. "it is still possible that some of the remaining papers were machine-generated" (p. 5)
+- [[V-V2]] **Some training comparisons were unavailable.** Limited application programming interface (API) credits prevented testing the Ada detector with the augmented or ChatGPT-excluded training sets. "We exclude experiments entailing training GPT-3 on TRAIN + GPT3 and TRAIN-CG due to limited OpenAI API credits." (p. 12)
+- [[V-V3]] **Prompted and feature-based tests used samples.** API limits restricted both direct ChatGPT and LLMFE results to 100 sampled reports per test set (Table 3, p. 12). "we classify only 100 randomly sampled papers from each test set using each of the four prompting styles" (p. 10)
+- [[V-V4]] **The benchmark did not cover full reports.** Parsing and computing constraints limited the evaluation to abstracts, introductions, and conclusions. "Moreover, processing entire publications would require substantial computational efforts." (p. 100)
+- [[V-V5]] **Other zero-shot detectors were not tested at scale.** The DetectGPT result does not establish how GPTZero or other untested detectors would perform. "such solutions are not available for experiments at scale." (p. 100)
+- [[V-V6]] **Benchmark results may not transfer.** The selected sources and generation methods may reward cues specific to this dataset rather than cues that hold across scientific writing. "It is essential to develop robust countermeasures and strive for a diverse, representative dataset." (p. 100)

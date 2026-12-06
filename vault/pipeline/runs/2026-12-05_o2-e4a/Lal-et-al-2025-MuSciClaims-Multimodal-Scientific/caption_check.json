@@ -1,0 +1,376 @@
+{
+ "items": [
+  {
+   "label": "Figure 1",
+   "kind": "figure",
+   "num": "1",
+   "caption": "Each data point from MUSCICLAIMS contains a claim, its associated figure and caption and annota- tions about its relevant panels. Each claim, both original and perturbed, is also labeled with its relationship to the figure (SUPPORT, NEUTRAL, CONTRADICT). It also enables performing diagnostic tests. Models must identify the relevant panel as part of EVIDENCELOCALIZATION and answer a question about the figure for BASICVISU- ALUNDERSTANDING. To perform CROSS-MODALAGGREGATION, model performance should drop when given either just the figure or the caption. For EPISTEMICSENSITIVITY, model predictions must change across a pair of (original, perturbed) claims.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Lal-et-al-2025-MuSciClaims-Multimodal-Scientific/caption_crops/figure1.png",
+   "page": 4,
+   "body": "Q: Identify the relevant panel(s) to judge the claim. Original Claim: Atg-9 mutation suppresses PTLA but don’t fully restore it indicating that other processes also influence PTLA. SUPPORT Perturbed Claim: Atg-9 mutation enhances PTLA but don’t fully restore it indicating that other processes also influence PTLA. CONTRADICT Evidence Localization A: Panel D Basic Visual Understanding Q: How many days does the data span? A: 20days Cross-Modal Aggregation Causal Robustness 1) Given: (claim, figure, caption), assess the claim. 2) Given: (claim, caption), assess the claim. 3) Given: (claim, figure), assess the claim. (1) ≈ (2) + (3) Original Claim Perturbed Claim L1 L2 L1 != L2 Caption: Forward genetic screen for suppressors of PTLA phenotype … (D) Animals of the indicated genotypes were subjected to L1 arrest and periodically assessed for viability and development according to STAR Methods. Claim Verification Task Diagnostic Tasks What’s in the Data? Figure 1: Each data point from MUSCICLAIMS contains a claim, its associated figure and caption and annota- tions about its relevant panels. Each claim, both original and perturbed, is also labeled with its relationship to the figure (SUPPORT, NEUTRAL, CONTRADICT). It also enables performing diagnostic tests. Models must identify the relevant panel as part of EVIDENCELOCALIZATION and answer a question about the figure for BASICVISU- ALUNDERSTANDING. To perform CROSS-MODALAGGREGATION, model performance should drop when given either jus",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Table 1",
+   "kind": "table",
+   "num": "1",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 2",
+   "kind": "table",
+   "num": "2",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 3",
+   "kind": "table",
+   "num": "3",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Figure 2",
+   "kind": "figure",
+   "num": "2",
+   "caption": "Model performance on CLAIMVERIFICATION when prompted for (or provided) localization. Providing models with hints about the relevant panels of figures im- proves their claim verification. Textual hints (TH) guide models to focus on the correct part of the full figure, showing higher performance than R→D and I→R→D. Models using visual hints (VH; relevant panel as visual input instead of full figure) perform even better. This indicates that localizing to the relevant knowledge has the potential to improve models.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Lal-et-al-2025-MuSciClaims-Multimodal-Scientific/caption_crops/figure2.png",
+   "page": 7,
+   "body": "Weighted F1 0.00 0.25 0.50 0.75 1.00 4o-mini GPT-4o Sonnet Intern-VL R→D I→R→D TH→R→D VH→R→D Figure 2: Model performance on CLAIMVERIFICATION when prompted for (or provided) localization. Providing models with hints about the relevant panels of figures im- proves their claim verification. Textual hints (TH) guide models to focus on the correct part of the full figure, showing higher performance than R→D and I→R→D. Models using visual hints (VH; relevant panel as visual input instead of full figure) perform even better. This indicates that localizing to the relevant knowledge has the potential to improve models.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Table 4",
+   "kind": "table",
+   "num": "4",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 5",
+   "kind": "table",
+   "num": "5",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Figure 3",
+   "kind": "figure",
+   "num": "3",
+   "caption": "Model performance on BASICVISUALUN- DERSTANDING. Models fail to answer basic questions about components of figures associated with claims.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Lal-et-al-2025-MuSciClaims-Multimodal-Scientific/caption_crops/figure3.png",
+   "page": 8,
+   "body": "QA (EM) Accuracy 0.00% 25.00% 50.00% 75.00% 100.00% 4o-mini GPT-4o Sonnet Intern-VL Figure 3: Model performance on BASICVISUALUN- DERSTANDING. Models fail to answer basic questions about components of figures associated with claims.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 4",
+   "kind": "figure",
+   "num": "4",
+   "caption": "Instructions and UI of the application used to collect perturbations of claims from manual annotators.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Lal-et-al-2025-MuSciClaims-Multimodal-Scientific/caption_crops/figure4.png",
+   "page": 14,
+   "body": "Figure 4: Instructions and UI of the application used to collect perturbations of claims from manual annotators.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 5,
+    "DNA-VL-STEER-2B": 2,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 1,
+   "decision": "FLAG"
+  },
+  {
+   "label": "Figure 5",
+   "kind": "figure",
+   "num": "5",
+   "caption": "Instructions and UI of the application used to collect perturbations of claims from manual annotators (contd.).",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Lal-et-al-2025-MuSciClaims-Multimodal-Scientific/caption_crops/figure5.png",
+   "page": 15,
+   "body": "Figure 5: Instructions and UI of the application used to collect perturbations of claims from manual annotators (contd.).",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 2,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 2,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 6",
+   "kind": "figure",
+   "num": "6",
+   "caption": "Instructions and UI designed to collect a second round of manual annotation to verify that the perturbed claims are contradictions of the supported claims through Figure 4 and Figure 5. We ask three annotators to do this task and find that they full agree for all the perturbations.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Lal-et-al-2025-MuSciClaims-Multimodal-Scientific/caption_crops/figure6.png",
+   "page": 15,
+   "body": "Figure 6: Instructions and UI designed to collect a second round of manual annotation to verify that the perturbed claims are contradictions of the supported claims through Figure 4 and Figure 5. We ask three annotators to do this task and find that they full agree for all the perturbations.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Table 6",
+   "kind": "table",
+   "num": "6",
+   "caption": "Model performance on the claim verification task of MUSCICLAIMS by the scientific domain of the claims when prompted to simply generate the decision (D), and when asked to reason and then generating the decision (R→D).",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Lal-et-al-2025-MuSciClaims-Multimodal-Scientific/caption_crops/table6.png",
+   "page": 16,
+   "body": "Table 6: Model performance on the claim verification task of MUSCICLAIMS by the scientific domain of the claims when prompted to simply generate the decision (D), and when asked to reason and then generating the decision (R→D). Q: How many days does the data span? A: 20 days E.3 MUSCICLAIMS task as a two-class problem Table 10 presents the results when the main claim verification task of MUSCICLAIMS is converted from a three-class (SUPPORT, CONTRADICT, NEU- TRAL) problem to a two-class problem by merg- ing CONTRADICT and NEUTRAL classes to NON-",
+   "method": "PyMuPDF table box next to the caption, plus footnote lines",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 7",
+   "kind": "figure",
+   "num": "7",
+   "caption": "Each claim is accompanied by a diagnostic question that tests whether models can read the relevant panel of the claim’s associated figure.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Lal-et-al-2025-MuSciClaims-Multimodal-Scientific/caption_crops/figure7.png",
+   "page": 16,
+   "body": "Q: How many days does the data span? A: 20 days Figure 7: Each claim is accompanied by a diagnostic question that tests whether models can read the relevant panel of the claim’s associated figure.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Table 7",
+   "kind": "table",
+   "num": "7",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 8",
+   "kind": "table",
+   "num": "8",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 9",
+   "kind": "table",
+   "num": "9",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 10",
+   "kind": "table",
+   "num": "10",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 11",
+   "kind": "table",
+   "num": "11",
+   "caption": "Model (D) performance on BIOLOGY claims in MUSCICLAIMS. k denotes the number of few-shot examples provided as part of the prompt.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Lal-et-al-2025-MuSciClaims-Multimodal-Scientific/caption_crops/table11.png",
+   "page": 20,
+   "body": "Table 11: Model (D) performance on BIOLOGY claims in MUSCICLAIMS. k denotes the number of few-shot examples provided as part of the prompt. Single-Panel Multi-Panel P R F P R F 4o-mini D 0.59 0.47 0.41 0.65 0.51 0.47 R→D 0.58 0.49 0.46 0.56 0.51 0.48 I→R→D 0.6 0.45 0.4 0.57 0.46 0.41 4o D 0.73 0.54 0.52 0.77 0.55 0.53 R→D 0.69 0.58 0.56 0.72 0.61 0.59 I→R→D 0.73 0.51 0.47 0.76 0.53 0.5 Sonnet D 0.75 0.68 0.68 0.78 0.68 0.69 R→D 0.78 0.7 0.7 0.79 0.72 0.72 I→R→D 0.79 0.7 0.7 0.76 0.67 0.68",
+   "method": "PyMuPDF table box next to the caption, plus footnote lines",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Table 12",
+   "kind": "table",
+   "num": "12",
+   "caption": "Model performance on BIOLOGY claims when broken down by complexity of visual aggregation for claims",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Lal-et-al-2025-MuSciClaims-Multimodal-Scientific/caption_crops/table12.png",
+   "page": 20,
+   "body": "Single-Panel Multi-Panel P R F P R F 4o-mini D 0.59 0.47 0.41 0.65 0.51 0.47 R→D 0.58 0.49 0.46 0.56 0.51 0.48 I→R→D 0.6 0.45 0.4 0.57 0.46 0.41 4o D 0.73 0.54 0.52 0.77 0.55 0.53 R→D 0.69 0.58 0.56 0.72 0.61 0.59 I→R→D 0.73 0.51 0.47 0.76 0.53 0.5 Sonnet D 0.75 0.68 0.68 0.78 0.68 0.69 R→D 0.78 0.7 0.7 0.79 0.72 0.72 I→R→D 0.79 0.7 0.7 0.76 0.67 0.68 Table 12: Model performance on BIOLOGY claims when broken down by complexity of visual aggregation for claims",
+   "method": "PyMuPDF table box next to the caption, plus footnote lines",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Table 13",
+   "kind": "table",
+   "num": "13",
+   "caption": "Comparison of MUSCICLAIMS against related work benchmarks across different desired characteristics for a multimodal claim verification task.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Lal-et-al-2025-MuSciClaims-Multimodal-Scientific/caption_crops/table13.png",
+   "page": 20,
+   "body": "ArXivQa ✓ ✓ × ✓ ✓ × MMC ✓ ✓ × ✓ ✓ × PlotQA × ✓ × × × × SPIQA ✓ ✓ × ✓ ✓ × FigureQA × ✓ × × × × DVQA × ✓ × × × × ChartQA × ✓ × × ✓ × ChartBench × ✓ × ✓ ✓ × ChartX × ✓ × ✓ × × MultiChartQA × ✓ × ✓ ✓ ✓ ChartCheck × ✓ ✓ × ✓ × SciFact ✓ × ✓ × × × SciFact-Open ✓ × ✓ × × × PubHealthTab × × ✓ × × × MuSciClaims ✓ ✓ ✓ ✓ ✓ ✓ Table 13: Comparison of MUSCICLAIMS against related work benchmarks across different desired characteristics for a multimodal claim verification task.",
+   "method": "PyMuPDF table box next to the caption, plus footnote lines",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 8",
+   "kind": "figure",
+   "num": "8",
+   "caption": "Prompt for Sonnet for the D experiment",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Lal-et-al-2025-MuSciClaims-Multimodal-Scientific/caption_crops/figure8.png",
+   "page": 21,
+   "body": "Figure 8: Prompt for Sonnet for the D experiment",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 9",
+   "kind": "figure",
+   "num": "9",
+   "caption": "Prompt for Sonnet for the R→D experiment",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Lal-et-al-2025-MuSciClaims-Multimodal-Scientific/caption_crops/figure9.png",
+   "page": 21,
+   "body": "Figure 9: Prompt for Sonnet for the R→D experiment",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 10",
+   "kind": "figure",
+   "num": "10",
+   "caption": "Prompt for Sonnet for the I→R→D experi- ment",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Lal-et-al-2025-MuSciClaims-Multimodal-Scientific/caption_crops/figure10.png",
+   "page": 21,
+   "body": "Figure 10: Prompt for Sonnet for the I→R→D experi- ment",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 11",
+   "kind": "figure",
+   "num": "11",
+   "caption": "Prompt for InternVL3 for the D experiment",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Lal-et-al-2025-MuSciClaims-Multimodal-Scientific/caption_crops/figure11.png",
+   "page": 21,
+   "body": "Figure 11: Prompt for InternVL3 for the D experiment",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 12",
+   "kind": "figure",
+   "num": "12",
+   "caption": "Prompt for InternVL3 for the R→D experi- ment",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Lal-et-al-2025-MuSciClaims-Multimodal-Scientific/caption_crops/figure12.png",
+   "page": 22,
+   "body": "Figure 12: Prompt for InternVL3 for the R→D experi- ment",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 13",
+   "kind": "figure",
+   "num": "13",
+   "caption": "Prompt for InternVL3 for the I→R→D experiment",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Lal-et-al-2025-MuSciClaims-Multimodal-Scientific/caption_crops/figure13.png",
+   "page": 22,
+   "body": "Figure 13: Prompt for InternVL3 for the I→R→D experiment",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 3,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 2,
+   "decision": "matches"
+  }
+ ],
+ "untestable": [],
+ "summary": {
+  "items": 26,
+  "tested": 17,
+  "matches": 16,
+  "flagged": [
+   "Figure 4"
+  ],
+  "no_crop": [
+   "Table 1",
+   "Table 2",
+   "Table 3",
+   "Table 4",
+   "Table 5",
+   "Table 7",
+   "Table 8",
+   "Table 9",
+   "Table 10"
+  ]
+ }
+}

@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F3",
+      "whole_quote": false,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "cannot_verify",
+      "unseen": "SCIFACT training, evaluation on the development set, and the development set size of 300 claims.",
+      "reason": "The crop clips the top of the SciBERT row, so the full quote is not visible, although the readable text and scores match and support the reported F1 ranking."
+    }
+  ]
+}

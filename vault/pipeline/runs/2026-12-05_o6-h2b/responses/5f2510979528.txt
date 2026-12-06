@@ -1,0 +1,37 @@
+```json
+{
+  "id": "E-F14",
+  "numbers": [
+    {
+      "number": "100",
+      "found_in": "numbers_list",
+      "where": "RoB 2 sample size (100 RCTs), Text, printed page 3; also in finding statement and P"
+    },
+    {
+      "number": "0.52",
+      "found_in": "span",
+      "where": "Table 4 row for Gemini Flash 2.0, printed page 6; also in numbers_list and screenshot"
+    },
+    {
+      "number": "95",
+      "found_in": "numbers_list",
+      "where": "95% CI in Table 4 Intra-κ (95% CI) column label and finding statement"
+    },
+    {
+      "number": "0.34",
+      "found_in": "span",
+      "where": "Table 4 row for Gemini Flash 2.0, printed page 6; also in numbers_list and screenshot"
+    },
+    {
+      "number": "0.69",
+      "found_in": "span",
+      "where": "Table 4 row for Gemini Flash 2.0, printed page 6; also in numbers_list and screenshot"
+    }
+  ],
+  "fidelity_problems": [],
+  "verdict": "unchanged",
+  "corrected_statement": "",
+  "changes": [],
+  "note": "The statement accurately matches the finding, numbers list, and Table 4 row in the screenshot; the low fidelity score likely occurred because the single-row quote and screenshot do not display table headers, the sample size, or Grok 3's row."
+}
+```

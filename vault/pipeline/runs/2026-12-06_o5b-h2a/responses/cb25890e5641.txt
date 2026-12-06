@@ -1,0 +1,67 @@
+> [!success] **Summary**
+> How well do large language models assess risk of bias in randomized trials? The study asks which checklist items they judge differently from an expert.
+>
+> The authors compared model and human ratings of orthopedic trial reports using the same risk-of-bias checklist.
+>
+> The models agreed more with each other than with the expert. They matched human ratings on some checklist items but reversed expert judgments more often than the less experienced reviewer did. The authors suggest using models for initial checks, not final judgments.
+>
+> The study used a small orthopedic sample and a single expert benchmark. It did not test whether model ratings are repeatable or whether using models saves reviewers time.
+
+### ❓ Questions
+- [[Q-Q1]] How accurately can large language models judge the methods described in randomized trial reports?
+- [[Q-Q2]] How closely do model ratings of risk of bias match an expert reviewer’s ratings?
+- [[Q-Q3]] How well do model and human appraisals of randomized trials match when both use the same checklist?
+- [[Q-Q4]] On which checklist items do models agree or disagree with an expert reviewer?
+
+### 🔬 Methods
+- **Design.** Retrospective comparison of independent model and human ratings of risk of bias.
+- **Tools.** ChatGPT, a large language model identified as GPT-4 in the software table (Table 1, p. 1447).
+- **Tools.** DeepSeek, a large language model identified as Standard R1 in the software table (Table 1, p. 1447).
+- **Tools.** Revised Joanna Briggs Institute (JBI) checklist for appraising risk of bias in randomized trials.
+- **Sample.** Initial and excluded counts were not reported. The final sample contained 13 English-language orthopedic trials with full text and clear reporting of randomization and blinding (Study design and Study selection, p. 1446).
+- **Procedure.**
+  1. Remove author names, journal titles, and publication details before assessment.
+  2. Have an experienced reviewer and a less experienced reviewer rate the reports independently.
+  3. Upload the full-text files to each model.
+  4. Ask each model once per report to apply the revised JBI checklist using the same prompt.
+  5. Have an independent third party compile the ratings.
+  6. Compare exact matches across raters and count disagreements, including opposite Yes and No ratings, against the experienced reviewer’s judgments.
+
+**Table 1, p. 1447.** Software specifications for the models (selected rows).
+
+| Aspect | ChatGPT (OpenAI, GPT-4, April 2025) | DeepSeek (Standard R1 2025) |
+| --- | --- | --- |
+| Interface | OpenAI REST API v1.0 | HTTPS REST endpoint with JSON responses |
+| Document upload | Binary multipart upload via OpenAI Files API | Multipart/form-data upload |
+
+### 📊 Findings
+- [[E-F1]] **All raters matched on some checklist items.** Primary finding. On the JBI appraisal, the models and both humans gave identical ratings on Q8 and Q9 for all 13 trials (Table 2, p. 1448). Four-rater JBI agreement was 92.30% on Q6 and 84.60% each on Q1, Q10, and Q12 (Table 2, p. 1448).
+- [[E-F2]] **Trial design drew the least agreement.** Primary finding. All four raters matched least often on JBI trial design adequacy, Q13, at 38.46% (Table 2, p. 1448). Four-rater JBI agreement was also low on Q7 at 46.15% and baseline comparability, Q3, at 53.80% (Table 2, p. 1448).
+- [[E-F3]] **ChatGPT differed from the expert on key items.** Primary finding. ChatGPT’s mean JBI rating deviation from the expert was 17.77% (Table 3, p. 1448). Its JBI ratings differed from the expert’s on 38.50% of trials each for Q2, Q3, Q7, and Q13 (Table 3, p. 1448). ChatGPT matched the expert on every JBI rating for Q8, Q9, and Q11 (Table 3, p. 1448).
+- [[E-F4]] **DeepSeek showed a similar pattern of disagreement.** Primary finding. DeepSeek’s mean JBI rating deviation from the expert was 17.18% (Table 3, p. 1448). Its JBI ratings differed from the expert’s on 38.50% of trials each for Q2, Q3, and Q7, and 30.80% for Q13 (Table 3, p. 1448). DeepSeek matched the expert on every JBI rating for Q8, Q9, Q11, and Q12 (Table 3, p. 1448).
+- **The models agreed with each other more often.** Primary finding. ChatGPT and DeepSeek gave identical JBI ratings on 154 of 169 items, or 91.12% (Table 4, p. 2). They matched each other on every Q3 rating, yet each differed from the expert on five Q3 ratings (Tables 3 and 4, pp. 1448 and 2).
+- [[E-F8]] **Human and model pairs ranked items similarly.** Primary finding. Kendall’s tau measures how similarly raters order items. For JBI ratings, tau was 0.792 for the human pair and 0.787 for the model pair (Correlation of reviewer pairs, p. 1448). All model–human pairs had lower JBI tau values, ranging from 0.612 to 0.706 (Correlation of reviewer pairs, p. 1448).
+- [[E-F9]] **Model ratings correlated most strongly with each other.** Primary finding. Pearson’s r measures linear association, not exact agreement. For coded JBI ratings, Pearson’s r was 0.91 between models and 0.89 between humans (Table 5, p. 2). For model–human pairs, Pearson’s r on coded JBI ratings ranged from 0.64 to 0.76 (Table 5, p. 2).
+- [[E-F10]] **Models more often gave the opposite answer.** Primary finding. JBI Yes-to-No or No-to-Yes reversals relative to the expert occurred on 15 of 169 items for ChatGPT and 13 for DeepSeek (Magnitude of discrepancies, p. 2). The less experienced reviewer reversed the expert’s JBI judgment on 4 of 169 items (Magnitude of discrepancies, p. 2).
+- [[E-F5]] **The less experienced reviewer differed less often.** Secondary finding. The less experienced reviewer’s mean JBI deviation from the expert was 10.66%, compared with 17.77% for ChatGPT and 17.18% for DeepSeek (Table 3, p. 1448). That reviewer’s highest JBI deviation from the expert was 23.10%, on both allocation concealment and trial design adequacy (Table 3, p. 1448).
+- [[E-F7]] **The human pair matched on most items.** Secondary finding. The experienced and less experienced reviewers gave identical JBI ratings on 151 of 169 items, or 89.34% (Table 4, p. 2). Their JBI ratings matched on every item for Q8, Q9, Q10, and Q12 (Table 4, p. 2).
+
+### 💡 Claim supported
+- [[C-C1]] The authors argue that models can handle clear, predictable checklist items. The observed matches show agreement in this sample, not that the models applied the checklist correctly.
+- [[C-C2]] Both models sometimes gave the opposite risk-of-bias judgment from the expert. Those reversals argue against using either model as a standalone reviewer.
+- [[C-C3]] The less experienced reviewer matched the expert more closely than either model did, including on several items that required interpretation. That comparison does not establish a general advantage for human reviewers.
+- [[C-C5]] The authors propose using models to screen objective criteria while trained reviewers make interpretive judgments. The study did not test whether that workflow saves time.
+
+### 🚧 Caveats
+- [[V-V1]] **Whole-trial ratings can miss outcome differences.** The models often rated the trial as a whole instead of judging bias separately for each outcome. "Instead, they tended to default to a more general, study-level interpretation" (p. 1450).
+- [[V-V2]] **Evidence scattered across reports was harder to use.** The authors describe models overlooking or misreading methods reported indirectly or in different parts of a report. "AI systems were more likely to overlook or misinterpret these cues" (p. 1450).
+- [[V-V3]] **Matching ratings can be hard to audit.** A model can match the expert without showing which passages support its judgment. "even when outputs appear accurate, the underlying reasoning is often not accessible." (p. 1450).
+- [[V-V4]] **Reviewers may accept model ratings without checking.** The authors flag automation bias as a risk, not a measured outcome. "the tendency of users to accept AI-generated outputs uncritically, even when they may conflict with expert judgement." (p. 1451).
+- [[V-V5]] **The sample was narrow.** The study selected recent orthopedic trials with clear reporting of randomization and blinding. The results "may not fully capture the heterogeneity of reporting practices across medical disciplines." (p. 1451).
+- [[V-V6]] **The reasoning setup is unclear.** The Methods prose says DeepThink was enabled, while the software table describes a flag to deactivate it. The authors describe "an experimental framework for comparing models but may not fully reflect" (p. 1451).
+- [[V-V7]] **One expert is not a consensus benchmark.** Disagreement with the expert does not by itself establish that the model was wrong. "the use of a single expert reviewer as the reference standard" (p. 1451).
+- [[V-V8]] **The study did not measure workflow effects.** The comparison cannot show whether a model saves work after reviewers check and correct its ratings. "the study did not evaluate practical workflow metrics, such as appraisal time, resource utilization, or user satisfaction" (p. 1451).
+- [[V-V9]] **The results apply to the versions tested.** Newer model versions may produce different ratings. "given the rapid evolution of AI systems and the growing landscape of open-source alternatives" (p. 1451).
+- [[V-V10]] **The study did not test repeatability.** Agreement between the models does not tell us whether either model would give the same ratings again. "each model was queried only once per article, and prompts were not repeated" (p. 1451).
+- [[V-V11]] **Naming the right checklist is not enough.** Both models identified the revised tool, but that did not show they applied it as intended. "this apparent self-verification does not necessarily ensure that the tool was applied accurately" (p. 1451).
+- **The abstract and supplement complicate interpretation.** The abstract’s model–expert agreement percentages appear to express correlations as exact agreement. The supplement also lists an extra trial and labels some checklist items differently from the main text.

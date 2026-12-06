@@ -1,0 +1,93 @@
+{
+ "items": [
+  {
+   "label": "Table 1",
+   "kind": "table",
+   "num": "1",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 2",
+   "kind": "table",
+   "num": "2",
+   "caption": "Degree of Agreement Consensus based risk of bias judgments reported in systematic reviews Low risk of bias Some concerns High risk of bias Optimized ChatGPT prompt",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Pitre-et-al-2023-ChatGPT-for-assessing-risk-of-b/caption_crops/table2.png",
+   "page": 15,
+   "body": "Table 2: Degree of Agreement Consensus based risk of bias judgments reported in systematic reviews Low risk of bias Some concerns High risk of bias Optimized ChatGPT prompt Low risk of bias 4 (2.55%) 2 (1.27%) 0 (0%) Some concerns 41 (26.11%) 71 (45.22%) 33 (21.02%) High risk of bias 0 (0%) 2 (1.27%) 4 (2.55%) Mi i l L i k f bi 3 (1 91%) 5 (3 18%) 1 (0 64%)",
+   "method": "PyMuPDF table box next to the caption, plus footnote lines",
+   "decision": "not tested (only one table)"
+  },
+  {
+   "label": "Table 3",
+   "kind": "table",
+   "num": "3",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Figure 1",
+   "kind": "figure",
+   "num": "1",
+   "caption": "Overview of methods 504",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Pitre-et-al-2023-ChatGPT-for-assessing-risk-of-b/caption_crops/figure1.png",
+   "page": 17,
+   "body": "Figure 1: Overview of methods 504 505 506",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 2,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 2,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 2",
+   "kind": "figure",
+   "num": "2",
+   "caption": "Screening process 507",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Pitre-et-al-2023-ChatGPT-for-assessing-risk-of-b/caption_crops/figure2.png",
+   "page": 18,
+   "body": "Figure 2: Screening process 507 508",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 3",
+   "kind": "figure",
+   "num": "3",
+   "caption": "Flow diagram representing changes in risk of bias judgments 510",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Pitre-et-al-2023-ChatGPT-for-assessing-risk-of-b/caption_crops/figure3.png",
+   "page": 19,
+   "body": "Figure 3: Flow diagram representing changes in risk of bias judgments 510 511",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  }
+ ],
+ "untestable": [
+  "table"
+ ],
+ "summary": {
+  "items": 6,
+  "tested": 3,
+  "matches": 3,
+  "flagged": [],
+  "no_crop": [
+   "Table 1",
+   "Table 3"
+  ]
+ }
+}

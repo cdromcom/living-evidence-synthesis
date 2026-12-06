@@ -1,0 +1,94 @@
+{
+  "ratings": [
+    {
+      "signal": "internal-validity",
+      "rating": "high-risk",
+      "page": 17,
+      "quote_start": "However, the inability to establish a definitive causal link",
+      "quote_end": "assess the true impact of LLM interventions.",
+      "locator": "Section 6, Conclusion and future work",
+      "reason": "The surveys describe perceived usefulness, but without a no-assistant control, the observed revisions cannot be distinguished from edits authors would have made anyway."
+    },
+    {
+      "signal": "baseline-adequacy",
+      "rating": "partial",
+      "page": 14,
+      "quote_start": "We find that on questions where the authors changed",
+      "quote_end": "improved 7% of the time and was worse 12%",
+      "locator": "Section 4.2.3, Analysis of Re-submissions; Figure 11",
+      "reason": "Unchanged checklist responses and original justifications provide useful reference points for score changes, but no comparator establishes whether the assistant improves submissions over ordinary author revision."
+    },
+    {
+      "signal": "exact-p-values",
+      "rating": "partial",
+      "page": 7,
+      "quote_start": "The only question that had a comparable variance",
+      "quote_end": "was the question on ethics (Q9; p > 0.4).",
+      "locator": "Section 3.2, Prompt engineering",
+      "reason": "Section 4.1.3 reports numerical adjusted p-values for the main survey tests, but the consistency and selection-bias analyses report only thresholds."
+    },
+    {
+      "signal": "tripod-7b",
+      "rating": "fully",
+      "page": 12,
+      "quote_start": "For authors to make meaningful changes to their papers,",
+      "quote_end": "specific to the checklist answers or more generic.",
+      "locator": "Section 4.2.1, Characterization of LLM Feedback by Question",
+      "reason": "The paper explains why feedback specificity matters: authors need concrete suggestions they can act on when revising a submission."
+    },
+    {
+      "signal": "tripod-7c",
+      "rating": "fully",
+      "page": 9,
+      "quote_start": "Responses were recorded on a four-point Likert scale,",
+      "quote_end": "ranging from strongly disagree to strongly agree.",
+      "locator": "Section 4.1.2, Survey Methodology; Figure 4",
+      "reason": "The paper provides the survey items and response scale and separately defines checklist scores and how resubmission changes were measured."
+    },
+    {
+      "signal": "tripod-7e",
+      "rating": "fully",
+      "page": 15,
+      "quote_start": "The blue bars show the average score and",
+      "quote_end": "for the original, unmodified justifications submitted by authors.",
+      "locator": "Section 5.1, Gaming the review system; Figure 12",
+      "reason": "The paper describes the comparisons it actually uses, including original versus revised justifications and unchanged versus edited checklist responses."
+    },
+    {
+      "signal": "tripod-8a",
+      "rating": "partial",
+      "page": 26,
+      "quote_start": "Finally, after performing all previous steps, conclude your",
+      "quote_end": "Needs improvements. Use this score sparingly; 0: Critical issues).",
+      "locator": "Appendix B, Prompt",
+      "reason": "The paper provides the automated scoring rubric and describes the manual coding of free-text responses, but it does not report the guidelines used by the human coders."
+    },
+    {
+      "signal": "tripod-8c",
+      "rating": "not-reported",
+      "page": 10,
+      "quote_start": "We manually categorized the reported issues from these responses",
+      "quote_end": "concerns, listed in order of decreasing frequency (summarized in Figure 8):",
+      "locator": "Section 4.1.4, Challenges in Usage",
+      "reason": "The paper reports manual categorization but does not describe the human coders’ expertise, training, or background."
+    },
+    {
+      "signal": "tripod-9b",
+      "rating": "partial",
+      "page": 6,
+      "quote_start": "Tuning was carried out using a dozen papers.",
+      "quote_end": "planted errors to verify robustness and calibrate the scores.",
+      "locator": "Section 3.2, Prompt engineering",
+      "reason": "The paper describes the tuning papers and the use of planted errors but does not explicitly confirm that the tuning papers were excluded from evaluation."
+    },
+    {
+      "signal": "tripod-15",
+      "rating": "fully",
+      "page": 8,
+      "quote_start": "To assess authors’ perceptions of the usefulness of the",
+      "quote_end": "using the Author Checklist Assistant (post-usage).",
+      "locator": "Section 4.1.2, Survey Methodology",
+      "reason": "The paper reports how the intended end users participated: NeurIPS authors voluntarily tried the tool and provided feedback through pre- and post-use surveys."
+    }
+  ]
+}

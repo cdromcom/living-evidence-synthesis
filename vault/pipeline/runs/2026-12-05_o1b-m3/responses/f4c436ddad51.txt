@@ -1,0 +1,3 @@
+```json
+{"checks": [{"id": "F26", "whole_quote": true, "quote_matches": true, "numbers_match": null, "direction_right": null, "overall": "cannot_verify", "unseen": "Column headers (TEST, OOD-GPT3, OOD-REAL, TECG, TEST-CC) and the metric being reported (accuracy) are not in the crop. The top edge of the row label 'LR-2gram' is also tight against the crop boundary.", "reason": "The row values 73.3%, 0.0%, 99.6%, 1.4% and 0.6% are present, but with no header row visible, the crop cannot confirm which number belongs to which test set, and that mapping is the whole claim."}]}
+```

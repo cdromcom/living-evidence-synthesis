@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "signal": "statistical-rigor",
+      "rating": "some-concerns",
+      "page": 14,
+      "quote_start": "We estimate this value and its 95% confidence interval",
+      "quote_end": "via a bootstrap procedure with 1000 resamples.",
+      "locator": "Section 5.2, bootstrap analysis preceding Table 7",
+      "reason": "The regression accounts for insertion model and the bootstrap quantifies uncertainty, but resampling paper–error pairs rather than underlying papers does not account for dependence when both insertion models modify the same paper."
+    },
+    {
+      "signal": "reproducibility",
+      "rating": "some-concerns",
+      "page": 3,
+      "quote_start": "We release our code and benchmark dataset at",
+      "quote_end": "our code and benchmark dataset at https://github.com/xasayi/FLAWS.",
+      "locator": "Section 1, code and dataset release; Appendix B, prompts",
+      "reason": "The reported code and dataset release and the published prompts support replication, but the paper does not pin exact API snapshots or report inference settings needed to recreate the original model runs."
+    },
+    {
+      "signal": "human-baseline",
+      "rating": "not-addressed",
+      "page": 12,
+      "quote_start": "For each paper, we collect manual judgments for all",
+      "quote_end": "collect manual judgments for all five identification models.",
+      "locator": "Section 5.1, human validation of automated insertion and evaluation",
+      "reason": "The human annotators validate the inserted errors and score model outputs, but the study does not measure how well humans independently find and rank errors under the benchmark conditions."
+    },
+    {
+      "signal": "statistical-power",
+      "rating": "justified",
+      "page": 9,
+      "quote_start": "For each paper in each subset, if there are",
+      "quote_end": "we randomly sample one of them.",
+      "locator": "Section 3.2.3, PDF compilation and final benchmark sampling",
+      "reason": "The final sample size follows a stated rule: retain one successfully compiled error variant for each surviving paper in each insertion-model subset."
+    },
+    {
+      "signal": "spin",
+      "rating": "partial",
+      "page": 15,
+      "quote_start": "For immediate deployment in peer review workflows, we recommend",
+      "quote_end": "since it demonstrates the strongest performance overall.",
+      "locator": "Section 5.2, model comparison following Table 6",
+      "reason": "The abstract and limitations accurately report the low benchmark hit rate, but the recommendation for immediate deployment goes beyond the evidence from synthetic errors without a study of real peer-review workflows."
+    },
+    {
+      "signal": "tripod-6b",
+      "rating": "fully",
+      "page": 10,
+      "quote_start": "We evaluate each model by prompting it to identify",
+      "quote_end": "erroneous text excerpts from the compiled PDF of each paper.",
+      "locator": "Section 4.1, Error Identification; Appendix B.7, full identification prompt",
+      "reason": "The paper describes the evaluation as direct prompting of named existing models with compiled PDFs and supplies the full prompt, making clear that the study uses prompting rather than training or fine-tuning."
+    }
+  ]
+}

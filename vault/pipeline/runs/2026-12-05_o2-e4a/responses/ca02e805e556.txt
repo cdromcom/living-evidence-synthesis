@@ -1,0 +1,366 @@
+```json
+{
+  "ratings": [
+    {
+      "signal": "tripod-1",
+      "rating": "fully",
+      "page": 1,
+      "quote_start": "Zero-shot Scientific Claim Verification Using LLMs and Citation",
+      "quote_end": "Scientific Claim Verification Using LLMs and Citation Text",
+      "locator": "Title",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-3a",
+      "rating": "fully",
+      "page": 1,
+      "quote_start": "Verifying scientific claims is important for assessing the",
+      "quote_end": "which can be expensive to curate and difficult to scale.",
+      "locator": "Introduction",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-3b",
+      "rating": "partial",
+      "page": 1,
+      "quote_start": "Verifying scientific claims is important for assessing the",
+      "quote_end": "such as misinformation or misinterpretation of scientific output.",
+      "locator": "Introduction",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-4",
+      "rating": "fully",
+      "page": 1,
+      "quote_start": "Here, we investigate two questions: (i) whether expert-written",
+      "quote_end": "with no need for supervision labels or model finetuning.",
+      "locator": "Introduction",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5a",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "We derive our dataset, SCitance, from SciFact (Wadden",
+      "quote_end": "biomedical papers verified against over 5000 evidence documents.",
+      "locator": "Dataset",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5b",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "The final 251 SUPPORT, 225 REFUTE, and 180",
+      "quote_end": "Label distributions are provided in Table 1.",
+      "locator": "Dataset, Table 1",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5c",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5d",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "We implement two additional checks to improve the",
+      "quote_end": "whether they are proper negations of one another.",
+      "locator": "Dataset",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5e",
+      "rating": "partial",
+      "page": 2,
+      "quote_start": "We keep all citance-evidence pairs from the train",
+      "quote_end": "translates to only one instance in our dataset.",
+      "locator": "Dataset",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-6a",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "All prompting experiments are conducted with two models",
+      "quote_end": "and GPT-4 (gpt-4-0613) (OpenAI, 2023).",
+      "locator": "Experiments",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6b",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "We prompt models in zero- and few-shot ICL",
+      "quote_end": "split of SCitance or SciFact depending on the experiment.",
+      "locator": "Experiments",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6c",
+      "rating": "partial",
+      "page": 3,
+      "quote_start": "Temperature was set to 0.2 and no limit",
+      "quote_end": "and no limit was placed on maximum tokens.",
+      "locator": "Experiments",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6d",
+      "rating": "partial",
+      "page": 7,
+      "quote_start": "Please return your answer as only the capitalized",
+      "quote_end": "an explanation or rationale for the answer.",
+      "locator": "Appendix A, Table 4",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-6e",
+      "rating": "not-applicable",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7a",
+      "rating": "partial",
+      "page": 4,
+      "quote_start": "Surprisingly, zero-shot prompting with GPT-4 yields the best",
+      "quote_end": "with in-context examples (75.4 micro-F1).",
+      "locator": "Results",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-7b",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7c",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "We adopt the abstract-level scientific claim verification task",
+      "quote_end": "or offers insufficient information towards the claim.",
+      "locator": "Experiments",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7d",
+      "rating": "partial",
+      "page": 6,
+      "quote_start": "We test six prompts on twenty citances using",
+      "quote_end": "the original sentence” yields the best results.",
+      "locator": "Appendix B",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-7e",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "We compare prompting methods against pretrained language models",
+      "quote_end": "then fine-tuned on SciFact (Wadden et al., 2020).",
+      "locator": "Experiments",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-8a",
+      "rating": "partial",
+      "page": 6,
+      "quote_start": "We evaluate negations on the following criteria: (i)",
+      "quote_end": "made in the citance should be negated.",
+      "locator": "Appendix B",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-8b",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-8c",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-9a",
+      "rating": "fully",
+      "page": 6,
+      "quote_start": "Prompts used for all experiments are reproduced in",
+      "quote_end": "SCitance, with test claims instead of citances.",
+      "locator": "Appendix A, Table 4",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-9b",
+      "rating": "partial",
+      "page": 2,
+      "quote_start": "To identify effective prompt instructions for generating negations,",
+      "quote_end": "compare results on 20 citances sampled from SCitance.",
+      "locator": "Dataset",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-10",
+      "rating": "not-applicable",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-11",
+      "rating": "not-applicable",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-12",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-13",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14a",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14b",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14c",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14d",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14e",
+      "rating": "fully",
+      "page": 1,
+      "quote_start": "Code and data at https://github.com/larchlab/scitance",
+      "quote_end": "Code and data at https://github.com/larchlab/scitance",
+      "locator": "Abstract, Footnote 1",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14f",
+      "rating": "fully",
+      "page": 1,
+      "quote_start": "Code and data at https://github.com/larchlab/scitance",
+      "quote_end": "Code and data at https://github.com/larchlab/scitance",
+      "locator": "Abstract, Footnote 1",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-15",
+      "rating": "not-applicable",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-16a",
+      "rating": "partial",
+      "page": 2,
+      "quote_start": "We keep all citance-evidence pairs from the train",
+      "quote_end": "yielding 251 supporting and 180 NEI entries.",
+      "locator": "Dataset",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-16b",
+      "rating": "partial",
+      "page": 2,
+      "quote_start": "We derive our dataset, SCitance, from SciFact (Wadden",
+      "quote_end": "biomedical papers verified against over 5000 evidence documents.",
+      "locator": "Dataset",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-16c",
+      "rating": "partial",
+      "page": 2,
+      "quote_start": "Table 1: Distribution of labels in SCitance",
+      "quote_end": "Table 1: Distribution of labels in SCitance",
+      "locator": "Dataset, Table 1",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-16d",
+      "rating": "partial",
+      "page": 2,
+      "quote_start": "Test 35 39 17 91 All 251",
+      "quote_end": "Table 1: Distribution of labels in SCitance",
+      "locator": "Dataset, Table 1",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-18",
+      "rating": "partial",
+      "page": 2,
+      "quote_start": "The model we used to generate negations in",
+      "quote_end": "SCitance, text-davinci-003, has since been deprecated.",
+      "locator": "Dataset, Footnote 2",
+      "confidence": "medium"
+    }
+  ]
+}
+```

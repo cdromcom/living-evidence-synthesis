@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F19",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "NovBench's EMNLP 2023 provenance, the COLING 2020 subset's manual annotation, and the table's column headers and page label.",
+      "reason": "Both quoted rows are fully visible and match, with NovBench showing more papers but fewer novelty description sentences per paper than COLING 2020, and 7.7 novelty evaluations per paper."
+    }
+  ]
+}

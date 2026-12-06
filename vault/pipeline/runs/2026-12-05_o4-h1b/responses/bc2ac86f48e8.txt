@@ -1,0 +1,387 @@
+{
+  "findings": [
+    {
+      "id": "F7",
+      "found": true,
+      "P": "Held-out protocol and results publications in SPIRIT-CONSORT-TM; evaluation was not restricted to sentences with gold term annotations.",
+      "I": "Baseline PURE span-based term extraction model with PubMedBERT.",
+      "R": "Expert-annotated term spans and checklist-item types.",
+      "D": "Detection and typing of text spans that report trial checklist items.",
+      "T": "Not reported",
+      "context": "Table 4, With samples from all sentences. Strict matching requires exact span boundaries and the correct type; lenient matching permits overlap but still requires the correct type.",
+      "statement": "Baseline PURE had strict F1 of 0.462 and lenient F1 of 0.553 when evaluated without restricting the input to sentences with gold term annotations.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Strict precision","value":"0.572","unit":"proportion","pdf_page":12,"table_or_figure":"Table 4","row":"Baseline (PURE)","column":"Strict / Precision"},
+        {"outcome":"accuracy","measure":"Strict recall","value":"0.390","unit":"proportion","pdf_page":12,"table_or_figure":"Table 4","row":"Baseline (PURE)","column":"Strict / Recall"},
+        {"outcome":"accuracy","measure":"Strict F1","value":"0.462","unit":"proportion","pdf_page":12,"table_or_figure":"Table 4","row":"Baseline (PURE)","column":"Strict / F1"},
+        {"outcome":"accuracy","measure":"Lenient precision","value":"0.692","unit":"proportion","pdf_page":12,"table_or_figure":"Table 4","row":"Baseline (PURE)","column":"Lenient / Precision"},
+        {"outcome":"accuracy","measure":"Lenient recall","value":"0.463","unit":"proportion","pdf_page":12,"table_or_figure":"Table 4","row":"Baseline (PURE)","column":"Lenient / Recall"},
+        {"outcome":"accuracy","measure":"Lenient F1","value":"0.553","unit":"proportion","pdf_page":12,"table_or_figure":"Table 4","row":"Baseline (PURE)","column":"Lenient / F1"}
+      ],
+      "numbers": [
+        {"label":"Strict precision 95% CI","value":"0.550–0.589","unit":"proportion","pdf_page":12,"table_or_figure":"Table 4","row":"Baseline (PURE)","column":"Strict / Precision"},
+        {"label":"Strict recall 95% CI","value":"0.356–0.432","unit":"proportion","pdf_page":12,"table_or_figure":"Table 4","row":"Baseline (PURE)","column":"Strict / Recall"},
+        {"label":"Strict F1 95% CI","value":"0.441–0.489","unit":"proportion","pdf_page":12,"table_or_figure":"Table 4","row":"Baseline (PURE)","column":"Strict / F1"},
+        {"label":"Lenient precision 95% CI","value":"0.676–0.707","unit":"proportion","pdf_page":12,"table_or_figure":"Table 4","row":"Baseline (PURE)","column":"Lenient / Precision"},
+        {"label":"Lenient recall 95% CI","value":"0.421–0.511","unit":"proportion","pdf_page":12,"table_or_figure":"Table 4","row":"Baseline (PURE)","column":"Lenient / Recall"},
+        {"label":"Lenient F1 95% CI","value":"0.524–0.584","unit":"proportion","pdf_page":12,"table_or_figure":"Table 4","row":"Baseline (PURE)","column":"Lenient / F1"}
+      ],
+      "spans": [
+        {"text":"With samples from all sentences","pdf_page":12},
+        {"text":"The baseline PURE model yields 0.462 F1 score in strict evaluation when all test sentences are used and 0.505 F1 score when only positive sentences are used.","pdf_page":12},
+        {"text":"Note that term mentions with disjoint spans were excluded from evaluation.","pdf_page":13}
+      ],
+      "notes": "The values come from the all-sentences block on PDF page 12. The table caption and exclusion note are on PDF page 13."
+    },
+    {
+      "id": "F8",
+      "found": true,
+      "P": "Held-out protocol and results publications in SPIRIT-CONSORT-TM; evaluation was not restricted to sentences with gold term annotations.",
+      "I": "The authors’ PURE-based term extraction model with top-level section headers and relative sentence-position information.",
+      "R": "Expert-annotated term spans and checklist-item types.",
+      "D": "Detection and typing of text spans that report trial checklist items.",
+      "T": "Not reported",
+      "context": "Table 4, With samples from all sentences. Strict matching requires exact span boundaries and the correct type; lenient matching permits overlap but still requires the correct type.",
+      "statement": "With section headers and relative position added, the model had strict F1 of 0.545 and lenient F1 of 0.663. Compared with baseline PURE in the same block, recall was higher and precision was lower under both matching criteria.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Strict precision","value":"0.554","unit":"proportion","pdf_page":12,"table_or_figure":"Table 4","row":"Our model","column":"Strict / Precision"},
+        {"outcome":"accuracy","measure":"Strict recall","value":"0.537","unit":"proportion","pdf_page":12,"table_or_figure":"Table 4","row":"Our model","column":"Strict / Recall"},
+        {"outcome":"accuracy","measure":"Strict F1","value":"0.545","unit":"proportion","pdf_page":12,"table_or_figure":"Table 4","row":"Our model","column":"Strict / F1"},
+        {"outcome":"accuracy","measure":"Lenient precision","value":"0.683","unit":"proportion","pdf_page":12,"table_or_figure":"Table 4","row":"Our model","column":"Lenient / Precision"},
+        {"outcome":"accuracy","measure":"Lenient recall","value":"0.644","unit":"proportion","pdf_page":12,"table_or_figure":"Table 4","row":"Our model","column":"Lenient / Recall"},
+        {"outcome":"accuracy","measure":"Lenient F1","value":"0.663","unit":"proportion","pdf_page":12,"table_or_figure":"Table 4","row":"Our model","column":"Lenient / F1"}
+      ],
+      "numbers": [
+        {"label":"Strict precision 95% CI","value":"0.544–0.570","unit":"proportion","pdf_page":12,"table_or_figure":"Table 4","row":"Our model","column":"Strict / Precision"},
+        {"label":"Strict recall 95% CI","value":"0.530–0.542","unit":"proportion","pdf_page":12,"table_or_figure":"Table 4","row":"Our model","column":"Strict / Recall"},
+        {"label":"Strict F1 95% CI","value":"0.539–0.552","unit":"proportion","pdf_page":12,"table_or_figure":"Table 4","row":"Our model","column":"Strict / F1"},
+        {"label":"Lenient precision 95% CI","value":"0.669–0.699","unit":"proportion","pdf_page":12,"table_or_figure":"Table 4","row":"Our model","column":"Lenient / Precision"},
+        {"label":"Lenient recall 95% CI","value":"0.637–0.650","unit":"proportion","pdf_page":12,"table_or_figure":"Table 4","row":"Our model","column":"Lenient / Recall"},
+        {"label":"Lenient F1 95% CI","value":"0.655–0.669","unit":"proportion","pdf_page":12,"table_or_figure":"Table 4","row":"Our model","column":"Lenient / F1"}
+      ],
+      "spans": [
+        {"text":"With samples from all sentences","pdf_page":12},
+        {"text":"with a significant improvement in recall with some drop in precision.","pdf_page":12},
+        {"text":"Note that term mentions with disjoint spans were excluded from evaluation.","pdf_page":13}
+      ],
+      "notes": "The values come from the all-sentences block on PDF page 12, not the continuation on PDF page 13."
+    },
+    {
+      "id": "F9",
+      "found": true,
+      "P": "Held-out sentences that contain gold term annotations in SPIRIT-CONSORT-TM.",
+      "I": "Baseline PURE span-based term extraction model with PubMedBERT.",
+      "R": "Expert-annotated term spans and checklist-item types.",
+      "D": "Detection and typing of text spans that report trial checklist items.",
+      "T": "Not reported",
+      "context": "Table 4, With samples from sentences including term annotations only. The subset was selected using gold annotations, not a preceding classifier.",
+      "statement": "On sentences with gold term annotations, baseline PURE had strict F1 of 0.505 and lenient F1 of 0.604.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Strict precision","value":"0.722","unit":"proportion","pdf_page":13,"table_or_figure":"Table 4","row":"Baseline (PURE)","column":"Strict / Precision"},
+        {"outcome":"accuracy","measure":"Strict recall","value":"0.390","unit":"proportion","pdf_page":13,"table_or_figure":"Table 4","row":"Baseline (PURE)","column":"Strict / Recall"},
+        {"outcome":"accuracy","measure":"Strict F1","value":"0.505","unit":"proportion","pdf_page":13,"table_or_figure":"Table 4","row":"Baseline (PURE)","column":"Strict / F1"},
+        {"outcome":"accuracy","measure":"Lenient precision","value":"0.878","unit":"proportion","pdf_page":13,"table_or_figure":"Table 4","row":"Baseline (PURE)","column":"Lenient / Precision"},
+        {"outcome":"accuracy","measure":"Lenient recall","value":"0.463","unit":"proportion","pdf_page":13,"table_or_figure":"Table 4","row":"Baseline (PURE)","column":"Lenient / Recall"},
+        {"outcome":"accuracy","measure":"Lenient F1","value":"0.604","unit":"proportion","pdf_page":13,"table_or_figure":"Table 4","row":"Baseline (PURE)","column":"Lenient / F1"}
+      ],
+      "numbers": [
+        {"label":"Strict precision 95% CI","value":"0.697–0.745","unit":"proportion","pdf_page":13,"table_or_figure":"Table 4","row":"Baseline (PURE)","column":"Strict / Precision"},
+        {"label":"Strict recall 95% CI","value":"0.356–0.432","unit":"proportion","pdf_page":13,"table_or_figure":"Table 4","row":"Baseline (PURE)","column":"Strict / Recall"},
+        {"label":"Strict F1 95% CI","value":"0.479–0.540","unit":"proportion","pdf_page":13,"table_or_figure":"Table 4","row":"Baseline (PURE)","column":"Strict / F1"},
+        {"label":"Lenient precision 95% CI","value":"0.861–0.892","unit":"proportion","pdf_page":13,"table_or_figure":"Table 4","row":"Baseline (PURE)","column":"Lenient / Precision"},
+        {"label":"Lenient recall 95% CI","value":"0.421–0.511","unit":"proportion","pdf_page":13,"table_or_figure":"Table 4","row":"Baseline (PURE)","column":"Lenient / Recall"},
+        {"label":"Lenient F1 95% CI","value":"0.569–0.643","unit":"proportion","pdf_page":13,"table_or_figure":"Table 4","row":"Baseline (PURE)","column":"Lenient / F1"}
+      ],
+      "spans": [
+        {"text":"With samples from sentences including term annotations only","pdf_page":12},
+        {"text":"Note that term mentions with disjoint spans were excluded from evaluation.","pdf_page":13}
+      ],
+      "notes": "The block heading and column definitions are on PDF page 12; the values are in the continuation on PDF page 13."
+    },
+    {
+      "id": "F10",
+      "found": true,
+      "P": "Held-out sentences that contain gold term annotations in SPIRIT-CONSORT-TM.",
+      "I": "The authors’ PURE-based term extraction model with top-level section headers and relative sentence-position information.",
+      "R": "Expert-annotated term spans and checklist-item types.",
+      "D": "Detection and typing of text spans that report trial checklist items.",
+      "T": "Not reported",
+      "context": "Table 4, With samples from sentences including term annotations only. The subset was selected using gold annotations, not a preceding classifier.",
+      "statement": "On sentences with gold term annotations, the augmented model had strict F1 of 0.613 and lenient F1 of 0.746.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Strict precision","value":"0.714","unit":"proportion","pdf_page":13,"table_or_figure":"Table 4","row":"Our model","column":"Strict / Precision"},
+        {"outcome":"accuracy","measure":"Strict recall","value":"0.537","unit":"proportion","pdf_page":13,"table_or_figure":"Table 4","row":"Our model","column":"Strict / Recall"},
+        {"outcome":"accuracy","measure":"Strict F1","value":"0.613","unit":"proportion","pdf_page":13,"table_or_figure":"Table 4","row":"Our model","column":"Strict / F1"},
+        {"outcome":"accuracy","measure":"Lenient precision","value":"0.886","unit":"proportion","pdf_page":13,"table_or_figure":"Table 4","row":"Our model","column":"Lenient / Precision"},
+        {"outcome":"accuracy","measure":"Lenient recall","value":"0.644","unit":"proportion","pdf_page":13,"table_or_figure":"Table 4","row":"Our model","column":"Lenient / Recall"},
+        {"outcome":"accuracy","measure":"Lenient F1","value":"0.746","unit":"proportion","pdf_page":13,"table_or_figure":"Table 4","row":"Our model","column":"Lenient / F1"}
+      ],
+      "numbers": [
+        {"label":"Strict precision 95% CI","value":"0.699–0.728","unit":"proportion","pdf_page":13,"table_or_figure":"Table 4","row":"Our model","column":"Strict / Precision"},
+        {"label":"Strict recall 95% CI","value":"0.531–0.542","unit":"proportion","pdf_page":13,"table_or_figure":"Table 4","row":"Our model","column":"Strict / Recall"},
+        {"label":"Strict F1 95% CI","value":"0.604–0.622","unit":"proportion","pdf_page":13,"table_or_figure":"Table 4","row":"Our model","column":"Strict / F1"},
+        {"label":"Lenient precision 95% CI","value":"0.881–0.889","unit":"proportion","pdf_page":13,"table_or_figure":"Table 4","row":"Our model","column":"Lenient / Precision"},
+        {"label":"Lenient recall 95% CI","value":"0.637–0.650","unit":"proportion","pdf_page":13,"table_or_figure":"Table 4","row":"Our model","column":"Lenient / Recall"},
+        {"label":"Lenient F1 95% CI","value":"0.741–0.750","unit":"proportion","pdf_page":13,"table_or_figure":"Table 4","row":"Our model","column":"Lenient / F1"}
+      ],
+      "spans": [
+        {"text":"With samples from sentences including term annotations only","pdf_page":12},
+        {"text":"Note that term mentions with disjoint spans were excluded from evaluation.","pdf_page":13}
+      ],
+      "notes": "The block heading is on PDF page 12 and the values are on PDF page 13. The positive-only lenient F1 gain over baseline exceeds the improvement range stated in the prose on PDF page 12; the table values are used."
+    },
+    {
+      "id": "F12",
+      "found": true,
+      "P": "Independently annotated protocol–results pairs included in the inter-annotator agreement analysis.",
+      "I": "Experts’ sentence-level checklist-item label sets.",
+      "R": "Other experts’ independently assigned label sets for the same sentences; no external reference standard.",
+      "D": "Agreement on which reporting checklist items apply to a sentence.",
+      "T": "Three successive annotation stages; calendar dates not reported.",
+      "context": "Technical Validation, Inter-annotator agreement. MASI distance accounts for overlap between label sets.",
+      "statement": "Sentence-level Krippendorff’s alpha with MASI distance increased from 0.566 to 0.619 to 0.662 across the three annotation stages.",
+      "metrics": [
+        {"outcome":"consistency","measure":"Krippendorff's alpha (MASI distance)","value":"0.566","unit":"none","pdf_page":9,"table_or_figure":"Table 2","row":"Sentence-level","column":"001-005"},
+        {"outcome":"consistency","measure":"Krippendorff's alpha (MASI distance)","value":"0.619","unit":"none","pdf_page":9,"table_or_figure":"Table 2","row":"Sentence-level","column":"006-019"},
+        {"outcome":"consistency","measure":"Krippendorff's alpha (MASI distance)","value":"0.662","unit":"none","pdf_page":9,"table_or_figure":"Table 2","row":"Sentence-level","column":"020-030"}
+      ],
+      "numbers": [
+        {"label":"Trials in agreement analysis","value":"30","unit":"trials","pdf_page":9,"table_or_figure":"Table 2 (caption)","row":"","column":""},
+        {"label":"Publications in agreement analysis","value":"60","unit":"publications","pdf_page":9,"table_or_figure":"Table 2 (caption)","row":"","column":""},
+        {"label":"Trials in first annotation stage","value":"5","unit":"trials","pdf_page":9,"table_or_figure":"","row":"","column":""},
+        {"label":"Trials in second annotation stage","value":"14","unit":"trials","pdf_page":9,"table_or_figure":"","row":"","column":""},
+        {"label":"Trials in third annotation stage","value":"11","unit":"trials","pdf_page":9,"table_or_figure":"","row":"","column":""}
+      ],
+      "spans": [
+        {"text":"MASI metric","pdf_page":9},
+        {"text":"was used at the sentence level to account for set overlap.","pdf_page":9},
+        {"text":"from 0.682 to 0.773 at the article level and from 0.566 to 0.662 at the sentence level.","pdf_page":9}
+      ],
+      "notes": "These are sentence-level agreement scores, not the article-level alpha scores calculated with binary distance."
+    },
+    {
+      "id": "F13",
+      "found": true,
+      "P": "Term annotations from protocol–results pairs included in the inter-annotator agreement analysis.",
+      "I": "One expert’s term annotations, treated as predictions for the agreement comparison.",
+      "R": "Another expert’s term annotations, treated as ground truth for the agreement comparison.",
+      "D": "Agreement on term-level checklist annotations under exact and overlap-permitting span matching.",
+      "T": "Three successive annotation stages; calendar dates not reported.",
+      "context": "Technical Validation, Inter-annotator agreement. The entries in each Table 2 cell are ordered exact/approximate.",
+      "statement": "Term-level inter-annotator F1 increased across stages from 0.300/0.500 to 0.548/0.741 to 0.599/0.760 for exact/approximate matching, respectively.",
+      "metrics": [
+        {"outcome":"consistency","measure":"Inter-annotator F1 score (exact)","value":"0.300","unit":"proportion","pdf_page":9,"table_or_figure":"Table 2","row":"Term-level","column":"001-005"},
+        {"outcome":"consistency","measure":"Inter-annotator F1 score (approximate)","value":"0.500","unit":"proportion","pdf_page":9,"table_or_figure":"Table 2","row":"Term-level","column":"001-005"},
+        {"outcome":"consistency","measure":"Inter-annotator F1 score (exact)","value":"0.548","unit":"proportion","pdf_page":9,"table_or_figure":"Table 2","row":"Term-level","column":"006-019"},
+        {"outcome":"consistency","measure":"Inter-annotator F1 score (approximate)","value":"0.741","unit":"proportion","pdf_page":9,"table_or_figure":"Table 2","row":"Term-level","column":"006-019"},
+        {"outcome":"consistency","measure":"Inter-annotator F1 score (exact)","value":"0.599","unit":"proportion","pdf_page":9,"table_or_figure":"Table 2","row":"Term-level","column":"020-030"},
+        {"outcome":"consistency","measure":"Inter-annotator F1 score (approximate)","value":"0.760","unit":"proportion","pdf_page":9,"table_or_figure":"Table 2","row":"Term-level","column":"020-030"}
+      ],
+      "numbers": [
+        {"label":"Trials in agreement analysis","value":"30","unit":"trials","pdf_page":9,"table_or_figure":"Table 2 (caption)","row":"","column":""},
+        {"label":"Publications in agreement analysis","value":"60","unit":"publications","pdf_page":9,"table_or_figure":"Table 2 (caption)","row":"","column":""}
+      ],
+      "spans": [
+        {"text":"treating one annotator’s labels as ground truth and the other’s as predictions.","pdf_page":9},
+        {"text":"Both exact and approximate matching (allowing term overlaps) were considered.","pdf_page":9},
+        {"text":"IAA further increased to 0.599 (exact) and 0.76 (approximate).","pdf_page":9}
+      ],
+      "notes": "These are human agreement scores. The table’s three-decimal formatting is retained where the prose uses fewer decimals."
+    },
+    {
+      "id": "F14",
+      "found": true,
+      "P": "Held-out sentences and articles from SPIRIT-CONSORT-TM protocols and results publications.",
+      "I": "The multi-label sentence classifier and article-level predictions derived from it.",
+      "R": "Expert-derived checklist-item labels.",
+      "D": "Recognition of reporting checklist items, including infrequent items and items with similar meanings.",
+      "T": "Not reported",
+      "context": "Technical Validation, qualitative error analysis following the aggregate classifier results.",
+      "statement": "The authors report that the model performed poorly on infrequently reported items, such as post-trial care, and confused similar labels, such as eligibility of participants versus eligibility of centers or interventionists.",
+      "metrics": [],
+      "numbers": [],
+      "spans": [
+        {"text":"model does not perform well on infrequently reported items (e.g., 30_Post_trial_care),","pdf_page":10},
+        {"text":"often confuses labels that are similar (e.g., 10a_Participants_inclusion and 10b_Center_interventionist_inclusion).","pdf_page":10}
+      ],
+      "notes": "No numerical metric for these specific error patterns is reported on the cited page. Table 3 gives aggregate performance, not counts or scores for these errors."
+    },
+    {
+      "id": "F15",
+      "found": true,
+      "P": "Checklist-item term mentions in SPIRIT-CONSORT-TM.",
+      "I": "The span-based term extraction model.",
+      "R": "Expert-annotated term boundaries and checklist-item types.",
+      "D": "Recognition of term types and precise term boundaries.",
+      "T": "Not reported",
+      "context": "PDF page 8 describes mention lengths; the Technical Validation error analysis on PDF page 12 relates mention form and length to model performance.",
+      "statement": "Standardized mentions, such as registry numbers, performed well with either matching rule. Longer mentions, including title population, title intervention, and randomization generation, showed larger strict–lenient performance gaps. The authors also identify long mentions as a possible contributor to poor extraction of analysis-population and missing-data terms.",
+      "metrics": [],
+      "numbers": [
+        {"label":"Maximum observed analysis-population term length","value":"72","unit":"tokens","pdf_page":8,"table_or_figure":"","row":"","column":""},
+        {"label":"Maximum observed missing-data term length","value":"45","unit":"tokens","pdf_page":8,"table_or_figure":"","row":"","column":""}
+      ],
+      "spans": [
+        {"text":"(up to 72 tokens for the former and 45 for the latter).","pdf_page":8},
+        {"text":"perform well in both strict and lenient evaluations due to their more standardized mentions, which share similar linguistic and contextual patterns.","pdf_page":12},
+        {"text":"making exact boundaries harder to determine.","pdf_page":12}
+      ],
+      "notes": "The term-length counts are descriptive, not accuracy metrics. PDF page 12 refers readers to Supplementary Table S6 for item-level scores."
+    },
+    {
+      "id": "F16",
+      "found": true,
+      "P": "Term-level annotations in SPIRIT-CONSORT-TM, including discontinuous mentions in the corpus.",
+      "I": "PURE-based extraction using contiguous candidate spans.",
+      "R": "Expert-annotated term spans, with disjoint mentions removed from the modeling evaluation.",
+      "D": "Ability to represent and extract checklist-item terms with disjoint spans.",
+      "T": "Not reported",
+      "context": "PDF page 8 reports the prevalence of disjoint mentions; PDF page 11 explains the modeling exclusion.",
+      "statement": "The corpus contains 128 disjoint-span annotations (3%). The term extraction model excluded those mentions from training and evaluation because its candidate spans are contiguous.",
+      "metrics": [],
+      "numbers": [
+        {"label":"Annotations with disjoint spans","value":"128","unit":"annotations","pdf_page":8,"table_or_figure":"","row":"","column":""},
+        {"label":"Share of annotations with disjoint spans","value":"3","unit":"percent","pdf_page":8,"table_or_figure":"","row":"","column":""}
+      ],
+      "spans": [
+        {"text":"128 annotations (3%) have disjoint spans","pdf_page":8},
+        {"text":"We excluded term mentions with disjoint spans from training and evaluation, as they are incompatible with a span prediction formulation for NER.","pdf_page":11}
+      ],
+      "notes": "The count and percentage characterize the corpus, not model performance. The exclusion is also confirmed in the Table 4 caption on PDF page 13."
+    },
+    {
+      "id": "F17",
+      "found": true,
+      "P": "Parallel-group randomized trials of interventions registered on ClinicalTrials.gov, with a published protocol and primary results publication; pilot and feasibility studies were excluded.",
+      "I": "Not reported",
+      "R": "Not reported",
+      "D": "Eligibility of trials and their publications for the paired corpus.",
+      "T": "Protocols from January 2011 through August 2022 were searched on August 10, 2022; the search concluded in September 2022 (PDF page 3, Trial selection).",
+      "context": "Methods, Trial selection and Figure 1. Protocol candidates came from PubMed Central; citations were sampled by year and screened in duplicate.",
+      "statement": "After filtering PubMed Central candidates for a ClinicalTrials.gov identifier, the authors randomly sampled 500 articles per year and screened records until they had 100 eligible protocol–main-results pairs.",
+      "metrics": [],
+      "numbers": [
+        {"label":"Protocol candidates from the PubMed Central search","value":"108,713","unit":"articles","pdf_page":4,"table_or_figure":"Figure 1","row":"RCT protocol candidates identified from search of PubMed Central, 2011-2022","column":""},
+        {"label":"Articles excluded without a ClinicalTrials.gov identifier","value":"80,896","unit":"articles","pdf_page":4,"table_or_figure":"Figure 1","row":"Articles excluded without a ClinicalTrials.gov identifier","column":""},
+        {"label":"Number randomly selected from each year","value":"500","unit":"articles per year","pdf_page":4,"table_or_figure":"Figure 1","row":"Randomly selected 500 articles from each year","column":""},
+        {"label":"Total randomly selected for the screening pool","value":"6,000","unit":"citations","pdf_page":4,"table_or_figure":"Figure 1","row":"Randomly selected 500 articles from each year","column":""},
+        {"label":"Included protocol–results pairs","value":"100","unit":"pairs","pdf_page":3,"table_or_figure":"","row":"","column":""},
+        {"label":"Protocol publication window start","value":"January 2011","unit":"date","pdf_page":3,"table_or_figure":"","row":"","column":""},
+        {"label":"Protocol publication window end","value":"August 2022","unit":"date","pdf_page":3,"table_or_figure":"","row":"","column":""},
+        {"label":"PubMed Central search date","value":"August 10, 2022","unit":"date","pdf_page":3,"table_or_figure":"","row":"","column":""},
+        {"label":"Search conclusion","value":"September 2022","unit":"date","pdf_page":3,"table_or_figure":"","row":"","column":""}
+      ],
+      "spans": [
+        {"text":"We included parallel group RCTs of interventions because CONSORT applies to parallel group trials.","pdf_page":3},
+        {"text":"We excluded pilot and feasibility studies for which other reporting guidelines are available.","pdf_page":3},
+        {"text":"We then randomly selected 500 articles from each year, yielding 6000 citations.","pdf_page":3},
+        {"text":"Randomly selected 500 articles from each year","pdf_page":4}
+      ],
+      "notes": "The flow-chart count of 6,000 is the sampled citation pool; the authors stopped screening once they reached the target number of eligible pairs."
+    },
+    {
+      "id": "F18",
+      "found": true,
+      "P": "All protocol and main-results articles in SPIRIT-CONSORT-TM.",
+      "I": "Not reported",
+      "R": "Not reported",
+      "D": "Article-level presence or absence of information relevant to a checklist item.",
+      "T": "Not reported",
+      "context": "Data Records, article-level dataset and descriptive statistics. The unit of labeling is an article–checklist-item combination.",
+      "statement": "The article-level dataset covers 200 publications from 100 protocol–results pairs. It contains 8,285 positive and 8,315 negative labels, with an average of 41.43 checklist items present out of 83 per article.",
+      "metrics": [],
+      "numbers": [
+        {"label":"Publications","value":"200","unit":"articles","pdf_page":7,"table_or_figure":"Table 1","row":"Articles (protocols/results)","column":"Total No."},
+        {"label":"Protocol–results pairs","value":"100","unit":"pairs","pdf_page":7,"table_or_figure":"","row":"","column":""},
+        {"label":"Positive article-level labels","value":"8,285","unit":"labels","pdf_page":7,"table_or_figure":"Table 1","row":"Checklist items included","column":"Total No."},
+        {"label":"Negative article-level labels","value":"8,315","unit":"labels","pdf_page":7,"table_or_figure":"","row":"","column":""},
+        {"label":"Mean checklist items present per article","value":"41.43","unit":"items per article","pdf_page":7,"table_or_figure":"Table 1","row":"Checklist items included","column":"Mean (Std)"},
+        {"label":"Standard deviation of checklist items present per article","value":"7.54","unit":"items per article","pdf_page":7,"table_or_figure":"Table 1","row":"Checklist items included","column":"Mean (Std)"},
+        {"label":"Checklist items represented in article-level labeling","value":"83","unit":"items","pdf_page":8,"table_or_figure":"","row":"","column":""}
+      ],
+      "spans": [
+        {"text":"We annotated a total of 200 articles (100 protocol-results pairs).","pdf_page":7},
+        {"text":"dataset included 8,285 positive and 8,315 negative labels.","pdf_page":7},
+        {"text":"reports 41.43 (±7.54) items (out of 83)","pdf_page":8}
+      ],
+      "notes": "A positive label indicates that relevant information was present, not that the item was reported in full as recommended."
+    },
+    {
+      "id": "F19",
+      "found": true,
+      "P": "Protocol and main-results publications in the corpus, assessed against their respective guideline subsets.",
+      "I": "Not reported",
+      "R": "Not reported",
+      "D": "Frequency of reporting items in the SPIRIT and CONSORT subsets.",
+      "T": "Not reported",
+      "context": "Data Records, Article-level dataset. These percentages describe reporting presence, not model accuracy.",
+      "statement": "On average, protocols reported 61.8% of the SPIRIT items considered, while results papers reported 75.6% of the CONSORT items considered. Common items such as eligibility criteria and intervention descriptions appeared in more than 97% of articles; consent provisions, code sharing, and consent materials appeared in fewer than 4% of relevant articles.",
+      "metrics": [],
+      "numbers": [
+        {"label":"Mean share of selected SPIRIT items present in protocols","value":"61.8","unit":"percent","pdf_page":8,"table_or_figure":"","row":"","column":""},
+        {"label":"Mean share of selected CONSORT items present in results papers","value":"75.6","unit":"percent","pdf_page":8,"table_or_figure":"","row":"","column":""},
+        {"label":"Reporting threshold exceeded by the most common listed items","value":">97","unit":"percent of articles","pdf_page":8,"table_or_figure":"","row":"","column":""},
+        {"label":"Reporting threshold not reached by the least frequent listed items","value":"<4","unit":"percent of relevant articles","pdf_page":8,"table_or_figure":"","row":"","column":""}
+      ],
+      "spans": [
+        {"text":"On average, 61.8% of SPIRIT items considered were present in the protocol papers, while 75.6% of CONSORT items considered were reported in the results papers.","pdf_page":8},
+        {"text":"reported in more than 97% of the articles.","pdf_page":8},
+        {"text":"reported in fewer than 4% of relevant articles.","pdf_page":8}
+      ],
+      "notes": "The two mean percentages use different checklist subsets. They are not a comparison against an identical set of items."
+    },
+    {
+      "id": "F20",
+      "found": true,
+      "P": "Sentences and section headers from the protocol and results publications in SPIRIT-CONSORT-TM.",
+      "I": "Not reported",
+      "R": "Not reported",
+      "D": "Sentence-level assignment of one or more reporting checklist items, or no item.",
+      "T": "Not reported",
+      "context": "Data Records, sentence-level dataset and descriptive statistics. The overall total includes section headers, but the reported annotated-sentence percentage excludes them.",
+      "statement": "The dataset contains 52,294 sentences, including 6,777 section headers. There are 26,613 annotated sentences (58.5% when headers are excluded) and 30,960 annotations.",
+      "metrics": [],
+      "numbers": [
+        {"label":"Total sentences including section headers","value":"52,294","unit":"sentences","pdf_page":7,"table_or_figure":"Table 1","row":"Sentences","column":"Total No."},
+        {"label":"Section headers","value":"6,777","unit":"headers","pdf_page":8,"table_or_figure":"","row":"","column":""},
+        {"label":"Annotated sentences","value":"26,613","unit":"sentences","pdf_page":7,"table_or_figure":"Table 1","row":"Annotated sentences","column":"Total No."},
+        {"label":"Annotated share excluding headers","value":"58.5","unit":"percent","pdf_page":8,"table_or_figure":"","row":"","column":""},
+        {"label":"Sentence-level annotations","value":"30,960","unit":"annotations","pdf_page":7,"table_or_figure":"Table 1","row":"Annotations (Sentence-level)","column":"Total No."},
+        {"label":"Mean item labels per annotated sentence","value":"1.16","unit":"labels per annotated sentence","pdf_page":8,"table_or_figure":"","row":"","column":""},
+        {"label":"Mean annotations per sentence including unlabeled sentences","value":"0.68","unit":"annotations per sentence","pdf_page":8,"table_or_figure":"","row":"","column":""}
+      ],
+      "spans": [
+        {"text":"The sentence-level dataset contains 52,294 sentences, including 6,777 section headers.","pdf_page":8},
+        {"text":"26,613 sentences (58.5%, excluding section headers) were annotated with checklist items.","pdf_page":8},
+        {"text":"Each annotated sentence was annotated with an average of 1.16 items.","pdf_page":8}
+      ],
+      "notes": "The annotation count exceeds the number of annotated sentences because a sentence may have multiple checklist-item labels."
+    },
+    {
+      "id": "F21",
+      "found": true,
+      "P": "Expert-annotated terms from the protocol and results publications in SPIRIT-CONSORT-TM.",
+      "I": "Not reported",
+      "R": "Not reported",
+      "D": "Term-level spans that precisely identify trial reporting characteristics.",
+      "T": "Not reported",
+      "context": "Data Records, term-level dataset and descriptive statistics.",
+      "statement": "The term-level dataset contains 4,231 annotations, averaging 21.16 per article, across 22 possible checklist-item labels. An average of 13.27 of those labels were represented per article.",
+      "metrics": [],
+      "numbers": [
+        {"label":"Term-level annotations","value":"4,231","unit":"annotations","pdf_page":7,"table_or_figure":"Table 1","row":"Annotations (Term-level)","column":"Total No."},
+        {"label":"Mean term-level annotations per article","value":"21.16","unit":"annotations per article","pdf_page":7,"table_or_figure":"Table 1","row":"Annotations (Term-level)","column":"Mean (Std)"},
+        {"label":"Unique term mentions","value":"3,926","unit":"mentions","pdf_page":7,"table_or_figure":"Table 1","row":"Unique term mentions","column":"Total No."},
+        {"label":"Unique term types","value":"2,654","unit":"types","pdf_page":7,"table_or_figure":"Table 1","row":"Unique term types","column":"Total No."},
+        {"label":"Possible term-level checklist-item labels","value":"22","unit":"items","pdf_page":8,"table_or_figure":"","row":"","column":""},
+        {"label":"Mean checklist-item labels annotated per article","value":"13.27","unit":"items per article","pdf_page":8,"table_or_figure":"","row":"","column":""},
+        {"label":"Standard deviation of checklist-item labels annotated per article","value":"3.05","unit":"items per article","pdf_page":8,"table_or_figure":"","row":"","column":""}
+      ],
+      "spans": [
+        {"text":"The term-level dataset includes a total of 4,231 annotations, for an average of 21.16 terms per article.","pdf_page":8},
+        {"text":"Out of 22 items, on average, 13.27 (±3.05) were annotated per article.","pdf_page":8}
+      ],
+      "notes": "The mean number of term annotations and the mean number of checklist-item labels represented per article count different things."
+    }
+  ]
+}

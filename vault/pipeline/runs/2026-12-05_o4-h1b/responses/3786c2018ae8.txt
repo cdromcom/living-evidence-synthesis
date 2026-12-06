@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F17",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The 10-article sample, zero-shot setting, PubMedBERT's best-performing status and comparator scores (0.48 for 7b and 0.40 for 9), and GPT-4's exact F1 scores for 11b (0.50), 6a (0.58), 12a (0.61), and 3b, 6b, 14b, and 17b (0.00 each).",
+      "reason": "The full highlighted quote and all quoted table values match, and the text supports the reported direction of better recognition on the named rare items and lower performance on the named common items."
+    }
+  ]
+}

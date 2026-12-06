@@ -1,0 +1,116 @@
+{
+ "items": [
+  {
+   "label": "Figure 1",
+   "kind": "figure",
+   "num": "1",
+   "caption": "Flow diagram.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Cheng-et-al-2026-Head-to-head-evaluation-of-larg/caption_crops/figure1.png",
+   "page": 5,
+   "body": "Figure 1. Flow diagram.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 3,
+    "DNA-VL-STEER-2B": 4,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 1,
+   "decision": "FLAG"
+  },
+  {
+   "label": "Figure 2",
+   "kind": "figure",
+   "num": "2",
+   "caption": "Consolidated evaluation results from two rounds of LLMs analysis. (A) Confusion matrix of preliminary analysis results by LLM-1. (B) Risk stratification distribution from LLM-1 preliminary analysis. (C) Confusion matrix of post-hoc analysis results by LLM-1. (D) Risk stratification distribution from LLM-1 post-hoc analysis. (E) Confusion matrix of preliminary analysis results by LLM- 2. (F) Risk stratification distribution from LLM-2 initial analysis. (G) Confusion matrix of post-hoc analysis results by LLM-2. (H) Risk stratification distribution from LLM-2 post-hoc analysis.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Cheng-et-al-2026-Head-to-head-evaluation-of-larg/caption_crops/figure2.png",
+   "page": 6,
+   "body": "Figure 2. Consolidated evaluation results from two rounds of LLMs analysis. (A) Confusion matrix of preliminary analysis results by LLM-1. (B) Risk stratification distribution from LLM-1 preliminary analysis. (C) Confusion matrix of post-hoc analysis results by LLM-1. (D) Risk stratification distribution from LLM-1 post-hoc analysis. (E) Confusion matrix of preliminary analysis results by LLM- 2. (F) Risk stratification distribution from LLM-2 initial analysis. (G) Confusion matrix of post-hoc analysis results by LLM-2. (H) Risk stratification distribution from LLM-2 post-hoc analysis. 6 DIGITAL HEALTH 12",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Table 1",
+   "kind": "table",
+   "num": "1",
+   "caption": "Data matrices for preliminary analysis.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Cheng-et-al-2026-Head-to-head-evaluation-of-larg/caption_crops/table1.png",
+   "page": 7,
+   "body": "Table 1. Data matrices for preliminary analysis. Preliminary analysis Binary analysis",
+   "method": "text blocks after the caption (no table box found), plus footnote lines",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Table 2",
+   "kind": "table",
+   "num": "2",
+   "caption": "Data matrices for post-hoc analysis.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Cheng-et-al-2026-Head-to-head-evaluation-of-larg/caption_crops/table2.png",
+   "page": 8,
+   "body": "Table 2. Data matrices for post-hoc analysis. Post-hoc analysis Binary analysis",
+   "method": "text blocks after the caption (no table box found), plus footnote lines",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 3",
+   "kind": "figure",
+   "num": "3",
+   "caption": "Binary classification model comparisons. (A) Radar chart of performance metrics for LLMs in preliminary analysis. (B) Radar chart of performance metrics for LLMs in post-hoc analysis. (C) Accuracy point-line plot comparing LLMs in preliminary analysis. (D) Accuracy point-line plot comparing LLMs in post-hoc analysis.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Cheng-et-al-2026-Head-to-head-evaluation-of-larg/caption_crops/figure3.png",
+   "page": 9,
+   "body": "Figure 3. Binary classification model comparisons. (A) Radar chart of performance metrics for LLMs in preliminary analysis. (B) Radar chart of performance metrics for LLMs in post-hoc analysis. (C) Accuracy point-line plot comparing LLMs in preliminary analysis. (D) Accuracy point-line plot comparing LLMs in post-hoc analysis. Cheng et al. 9",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 4",
+   "kind": "figure",
+   "num": "4",
+   "caption": "Time efficiency comparison: LLMs vs. manual evaluation. (A) Ridge plots under logarithmic time scale. (B) Waterfall plots of mean time savings per assessment.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Cheng-et-al-2026-Head-to-head-evaluation-of-larg/caption_crops/figure4.png",
+   "page": 10,
+   "body": "Figure 4. Time efficiency comparison: LLMs vs. manual evaluation. (A) Ridge plots under logarithmic time scale. (B) Waterfall plots of mean time savings per assessment. 10 DIGITAL HEALTH 12",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  }
+ ],
+ "untestable": [],
+ "summary": {
+  "items": 6,
+  "tested": 6,
+  "matches": 5,
+  "flagged": [
+   "Figure 1"
+  ],
+  "no_crop": []
+ }
+}

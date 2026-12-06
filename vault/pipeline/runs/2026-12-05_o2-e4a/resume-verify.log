@@ -1,0 +1,76 @@
+run 2026-12-05_o2-e4a: 5 paper(s), mode batch, cap $20.0
+question tiers: every paper of this run has an entry already
+link reasons: every node of this run already has them
+link_stance2: using the saved answers (no new call)
+Alvarez-et-al-2024-Zero-shot-S: 29 supports, 5 refutes; unlinked EVDs proposed: {'E-F3': {'clm': 'C-C3', 'stance': 'refutes', 'why': 'GPT-3.5 does poorly on raw citation sentences, so not all LLMs manage'}, 'E-F4': {'clm': 'C-C3', 'stance': 'refutes', 'why': 'GPT-3.5 stays weak even with examples on unrewritten citation sentences'}, 'E-F8': {'clm': 'C-C1', 'stance': 'supports', 'why': 'GPT-4 with no examples is already fairly close to the fine-tuned model'}, 'E-F9': {'clm': 'C-C4', 'stance': 'supports', 'why': 'GPT-3.5 does about equally with citation and claim examples'}, 'E-F10': {'clm': 'C-C4', 'stance': 'supports', 'why': 'Claim examples barely beat citation examples for GPT-3.5, so comparable'}, 'E-F11': {'clm': 'C-C1', 'stance': 'refutes', 'why': 'GPT-3.5 zero-shot falls far below the fine-tuned model'}, 'E-F18': {'clm': 'C-C2', 'stance': 'supports', 'why': 'Shows LLMs can be prompted to generate negations for citation data'}, 'E-F19': {'clm': None, 'stance': '', 'why': 'dataset size and label counts fit no claim in this paper'}}
+Javaji-et-al-2025-Can-AI-Valid: 17 supports, 17 refutes; unlinked EVDs proposed: {'E-F9': {'clm': None, 'stance': '', 'why': 'Describes dataset building; no claim covers annotation setup'}, 'E-F10': {'clm': None, 'stance': '', 'why': 'Concerns human rater agreement, not LLM behavior; no claim fits'}}
+Ko-et-al-2026-Can-LLMs-Reliabl: 2 supports, 11 refutes; unlinked EVDs proposed: {}
+Koechli-et-al-2026-Large-Langu: 28 supports, 0 refutes; unlinked EVDs proposed: {'E-F14': {'clm': 'C-C1', 'stance': 'supports', 'why': 'Low rater disagreement makes the reference labels, and scores, trustworthy'}, 'E-F15': {'clm': None, 'stance': '', 'why': 'Label split describes the dataset; no claim covers it'}}
+Lal-et-al-2025-MuSciClaims-Mul: 16 supports, 10 refutes; unlinked EVDs proposed: {'E-F5': {'clm': 'C-C1a', 'stance': 'supports', 'why': 'Scores stayed low across fields, lowest in physics'}, 'E-F13': {'clm': None, 'stance': '', 'why': 'Checks label quality of the dataset, no claim covers it'}, 'E-F15': {'clm': 'C-C1a', 'stance': 'refutes', 'why': 'Few examples help, qualifying the no-training struggle claim'}, 'E-F17': {'clm': 'C-C3', 'stance': 'refutes', 'why': 'Better results on multi-panel figures cut against panel-missing'}, 'E-F18': {'clm': None, 'stance': '', 'why': 'Cost and compute details fit no claim'}, 'E-F19': {'clm': None, 'stance': '', 'why': 'Dataset makeup description, no claim covers it'}}
+link_check_opus: using the saved answers (no new call)
+{}
+link_auto: Opus 5.5 removed 0, kept 0, kept as weak 0; stance changed on 0
+link_check_opus_new: using the saved answers (no new call)
+link_check_new: started 12:35:39, ended 12:35:39, 0 s; {'Alvarez-': (7, 1), 'Javaji-e': (0, 2), 'Koechli-': (1, 1), 'Lal-et-a': (3, 3)}
+144 link(s), 0 flagged by the models: /Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/link_review.tsv
+131 node(s) to verify: /Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/content_verification.tsv and /Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/content_verification.html
+stage verify_sonnet: 323 request(s), batch; worst case $6.74; spent so far $9.46 of $20.00
+297 of 323 requests finished; the rest get 5 more minutes
+stragglers after 5 minutes: cancelling the batch; finished results are kept and the rest go to human review
+stage verify_sonnet: done, actual $0.605 (worst case $6.74); total spent $10.07 of $20.00
+verify: 1348 items; {'CLM fail': 11, 'CLM pass': 36, 'CLM split': 2, 'CVT fail': 11, 'CVT pass': 47, 'CVT split': 6, 'PIRDOT fail': 86, 'PIRDOT pass': 418, 'PIRDOT split': 24, 'QUALITY fail': 93, 'QUALITY pass': 337, 'QUALITY split': 37, 'QUE fail': 4, 'QUE pass': 32, 'QUE split': 3, 'QUOTE fail': 8, 'QUOTE pass': 193}
+verify_images: 738 of 791 screenshots scored by Liquid d1.2-ultra
+Alvarez-et-al-2024-Zero-: 40 checks in 13 s; 24 network requests (33 from cache); paper found by doi; DOI 10.18653/v1/2024.sdp-1.25
+Javaji-et-al-2025-Can-AI: 66 checks in 13 s; 37 network requests (59 from cache); paper found by doi; DOI 10.18653/v1/2025.ijcnlp-long.127
+Ko-et-al-2026-Can-LLMs-R: 30 checks in 6 s; 16 network requests (22 from cache); paper found by doi; DOI 10.18653/2026.findings-emnlp.597
+Koechli-et-al-2026-Large: 54 checks in 31 s; 40 network requests (61 from cache); paper found by doi; DOI 10.2196/78221
+Lal-et-al-2025-MuSciClai: 46 checks in 63 s; 37 network requests (33 from cache); paper found by doi; DOI 10.18653/v1/2025.ijcnlp-long.175
+Alvarez-et-al-2024-Zero-: 62 signals exported for alvarezZeroShotScientificClaim2024
+Javaji-et-al-2025-Can-AI: 62 signals exported for javajiCanAIValidate2025
+Ko-et-al-2026-Can-LLMs-R: 62 signals exported for koCanLLMsReliably2026
+Koechli-et-al-2026-Large: 62 signals exported for koechliLargeLanguageModels2025
+Lal-et-al-2025-MuSciClai: 62 signals exported for lalMuSciClaimsMultimodalScientific2025
+quality signals workbook: saved /Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/qs_gsheet/LIVES - Appraisals - 2026-12-05 - Batch 05 - Quality appraisal, TRIPOD-LLM and Quality signals (Pangram included) (o2 e4a).xlsx. Next (Claude): create the Drive folders, upload the screenshot shards (drive_upload_plan.py, run id 2026-12-05_o2-e4a-qs), rebuild with --link-map, upload the sheet to 03 - AI-assisted Appraisals/date/batch.
+run finished: status awaiting_spot_check_a; spent $10.07 of $20.00
+# Timing report for 2026-12-05_o2-e4a
+
+5 paper(s). Minutes unless stated.
+
+## Extract and rate (pipeline stages, whole batch)
+
+| Stage | Mode | Minutes | Papers in the stage | Share per paper |
+| --- | --- | --- | --- | --- |
+| picost | batch | 12.2 | 5 | 2.4 |
+| quote_check | standard | 1.6 | 5 | 0.3 |
+| recheck | batch | 3.8 | 5 | 0.8 |
+| adjudicate | batch | 1.7 | 2 | 0.9 |
+| checks_vision | standard | 0.8 | 5 | 0.2 |
+| checks_opus | standard | 0.3 | 5 | 0.1 |
+| draft_r0 | batch | 2.5 | 5 | 0.5 |
+| draft_check | batch | 4.1 | 5 | 0.8 |
+| draft_rework | standard | 1.2 | 5 | 0.2 |
+| question_tier | batch | 1.7 | 5 | 0.3 |
+| link_reasons | batch | 1.7 | 5 | 0.3 |
+| qs | two raters and an adjudicator | 17.5 | 5 | 3.5 |
+| qs_adjudicate | batch | 3.4 | 5 | 0.7 |
+| verify_sonnet | batch | 8.8 | 5 | 1.8 |
+| **Total of stage times** |  | **61.4** |  | **12.8** |
+
+A batch stage covers all its papers at once, so the share per paper is the stage time divided by the papers in that stage. A stage log that was merged from a resumed run lists stages of several sessions.
+
+## Publish (SRC page, review sheet, screenshots)
+
+### Per paper
+
+| Paper | Step | Started (UTC) | Minutes |
+| --- | --- | --- | --- |
+| (none recorded) |  |  |  |
+
+### Per batch (the whole run)
+
+| Step | Minutes |
+| --- | --- |
+| (none recorded) |  |
+
+Publish total (SRC batch, sheet and screenshot steps, whole run): 0.0 minutes. Per-paper rows for src_write and src_judge show the same shared wait for every paper in the batch, so they are not added up.
+

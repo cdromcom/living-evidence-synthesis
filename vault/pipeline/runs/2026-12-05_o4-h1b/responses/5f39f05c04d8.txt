@@ -1,0 +1,90 @@
+> [!success] **Summary**
+> The authors asked how accurately large language models (LLMs) can check whether systematic reviews follow PRISMA, a reporting guideline. They tested whether checklist format mattered.
+>
+> They compared model judgments with human ratings on emergency medicine and rehabilitation reviews, testing checklist formats, model differences, and errors on individual items.
+>
+> Models agreed with human reviewers more often when given a checklist than when given only the manuscript. No checklist format clearly outperformed the others. Some models often credited items that human reviewers marked as missing.
+>
+> Performance varied across models and checklist items. The benchmark covered only two specialties, and human ratings may contain inconsistencies. The authors recommend expert verification before editorial decisions.
+
+### ❓ Questions
+- [[Q-Q1]] How accurately can LLMs check reporting adherence when they receive the checklist in different formats?
+- [[Q-Q2]] How closely do LLM judgments about reporting adherence match human judgments?
+- [[Q-Q5]] Which checklist items do LLMs judge correctly, and which do they tend to miss or wrongly credit?
+
+### 🔬 Methods
+- **Design.** The study compared model judgments with existing human ratings for each checklist item, using emergency medicine for development and rehabilitation for validation.
+- **Tools.** PRISMA (Preferred Reporting Items for Systematic Reviews and Meta-Analyses) supplied the criteria for abstracts and main text.
+- **Tools.** Markdown supplied a checklist that people and software could read.
+- **Tools.** JSON (JavaScript Object Notation) supplied a checklist format and the structure for model responses.
+- **Tools.** XML (Extensible Markup Language) supplied a tagged checklist format.
+- **Tools.** Plain text supplied a checklist without markup.
+- **Tools.** GPT-5, an OpenAI model, ran with high reasoning effort (Section Parameter optimization, p. 22).
+- **Tools.** GPT-4o, an OpenAI model, ran with randomness set to its lowest available setting (Section Parameter optimization, p. 22).
+- **Tools.** Gemini 2.5 Pro, a Google model, took the same manuscript and checklist inputs as the other development models (Section Parameter optimization, p. 22).
+- **Tools.** Claude Opus 4.1, an Anthropic model, was used to test prompt order and reasoning budget (Section Parameter optimization, p. 22).
+- **Tools.** Claude Sonnet 4.5, an Anthropic model, used the reasoning budget selected with Opus (Section Parameter optimization, p. 22).
+- **Tools.** GPT-OSS-120B, an OpenAI model, ran through OpenRouter (Section LLM selection and API access, p. 21).
+- **Tools.** Qwen3-235B, an Alibaba model, ran through OpenRouter (Section LLM selection and API access, p. 21).
+- **Tools.** Qwen3-Max, an Alibaba model, was used for the extended rehabilitation error analysis (Section Item-level error characterization, p. 23).
+- **Tools.** Grok-4, an xAI model, ran through OpenRouter (Section LLM selection and API access, p. 21).
+- **Tools.** Grok-4-fast, another xAI model, ran through OpenRouter (Section LLM selection and API access, p. 21).
+- **Tools.** GPT-5.1, an OpenAI model, joined the comparison in validation (Section Validation, p. 23).
+- **Tools.** Gemini 3 Pro, a Google model, joined the comparison in validation (Section Validation, p. 23).
+- **Sample.** Of 137 emergency medicine and 120 rehabilitation reviews, 40 and 68, respectively, met the Creative Commons license criteria, leaving 108 for public release (Section Dataset characteristics, p. 4).
+- **Sample.** The authors sampled 5 emergency medicine reviews for setup, 10 different ones for comparison, and 10 rehabilitation reviews for validation (Section Dataset characteristics, p. 4).
+- **Procedure.**
+  1. Convert publisher PDFs and appendices into structured text with Adobe PDF Services.
+  2. Build the checklist from the original guideline and have another investigator check it.
+  3. Tune prompt order and reasoning settings on the setup sample.
+  4. Compare checklist formats with a manuscript-only control on the development sample.
+  5. Collect a yes or no decision and a brief rationale for each item.
+  6. Score decisions against independent human ratings reconciled by discussion, with a third reviewer when needed.
+  7. Apply the locked Markdown workflow to the rehabilitation validation sample.
+  8. Extend the item-level error analysis to all 120 rehabilitation reviews, including those outside the public benchmark (Section Item-level error characterization, p. 23).
+
+**Table 2, p. 8.** Models in the development comparison, with mean processing time and cost per systematic review (SR), in seconds and US dollars (USD).
+
+| Model | Mean time per SR (sec) | Cost per SR (USD) |
+| --- | --- | --- |
+| GPT-5 | 282.4 | 0.179 |
+| GPT-4o | 31.7 | 0.047 |
+| Gemini 2.5 Pro | 82.0 | 0.048 |
+| Claude Opus 4.1 | 101.3 | 0.598 |
+| Claude Sonnet 4.5 | 183.6 | 0.178 |
+| GPT-OSS-120B | 45.0 | 0.002 |
+| Qwen3-235B | 46.7 | 0.004 |
+| Qwen3-Max | 47.8 | 0.030 |
+| Grok-4 | 103.0 | 0.106 |
+| Grok-4-fast | 36.2 | 0.005 |
+
+### 📊 Findings
+- [[E-F1]] **Primary: Checklists improved agreement with human ratings.** For PRISMA items, mean accuracy, the share matching human ratings, was 78.7–79.7% with checklists versus 45.2% without one (Section Format comparison, p. 5). Sensitivity, the share of human-rated reported items correctly credited, was 86.4–88.0% with checklists versus 55.3% without one (Section Format comparison, p. 5). Specificity, the share of human-rated missing items correctly identified, was 66.8–68.2% with checklists versus 31.3% without one (Section Format comparison, p. 5).
+- [[E-F2]] **Primary: No checklist format clearly outperformed another.** Each format improved PRISMA agreement with human ratings over manuscript-only input (p<0.01; Section Format comparison, p. 5). Markdown, JSON, XML, and plain text showed no statistically significant differences from one another (p>0.9; Section Format comparison, p. 5).
+- [[E-F3]] **Primary: Models differed in what they detected.** Against human PRISMA ratings in emergency medicine, accuracy ranged from 70.6% for GPT-4o to 82.8% for Grok-4-fast (Section Model comparison, p. 5). GPT-4o had higher sensitivity than GPT-5 (97.3% versus 77.2%) but lower specificity (33.9% versus 85.7%) on those items (Section Model comparison, p. 5).
+- [[E-F4]] **Primary: Follow-up tests confirmed a model trade-off.** Against human PRISMA ratings, GPT-4o had lower accuracy, higher sensitivity, and lower specificity than GPT-5 (adjusted p=0.018, p<0.05, and p≤0.001, respectively; Section Model comparison, p. 5).
+- [[E-F5]] **Primary: Model differences persisted in rehabilitation reviews.** Against human PRISMA ratings, Grok-4 Fast led with 83.0% accuracy, while GPT-4o ranked lowest at 68.5% (Section Validation with rehabilitation dataset, p. 8). GPT-4o had higher sensitivity than Qwen3-Max (97.0% versus 96.0%) but lower specificity (32.2% versus 55.0%) on the same PRISMA items (Section Validation with rehabilitation dataset, p. 8).
+- [[E-F6]] **Primary: Abstract judgments matched human ratings less often.** Across 120 rehabilitation reviews, Qwen3-Max matched human PRISMA ratings on 80.1% of main-text items versus 71.8% of abstract items (Section Item-level error profile, p. 9). Overall PRISMA accuracy was 78.2%; sensitivity was 95.1%, compared with 49.3% specificity (Section Item-level error profile, p. 9).
+- [[E-F7]] **Primary: The model missed reported protocol amendments.** Among items humans rated as reported, Qwen3-Max missed protocol amendments in 50 of 58 cases (86.2%), versus 55 of 91 for data availability (60.4%) (Table 4a, p. 11). It missed reported search strategies in 33 of 62 cases (53.2%), versus 3 of 7 for abstract funding (42.9%) (Table 4a, p. 11).
+- [[E-F8]] **Primary: The model credited unreported methods.** For 14 checklist items, Qwen3-Max credited every case humans rated as missing (Section Item-level error profile, p. 9). It wrongly credited tabulation or visualization methods in all 92 human-rated missing cases (Table 4b, p. 14). It also wrongly credited other data variables in all 75 missing cases and outcome data items in all 68 missing cases (Table 4b, p. 13).
+- **Secondary: Prompt order made little difference in setup.** Against human PRISMA ratings, Claude Opus 4.1 scored 80.4% accuracy with the checklist first versus 79.6% with the manuscript first (Section Parameter optimization, p. 4). Specificity was 50.0% with the checklist first versus 56.9% with the manuscript first (Section Parameter optimization, p. 4).
+- **Secondary: Reasoning settings affected the setup runs.** Claude Opus 4.1 showed 82.9% PRISMA accuracy against human ratings at 28,000 thinking tokens versus 79.0% at 24,000 tokens (Section Parameter optimization, p. 4). At every tested budget, reported accuracy was lower than both sensitivity and specificity, which cannot occur with the same pooled binary counts. GPT-5 returned complete structured outputs at high reasoning effort, unlike at minimal or medium effort (Section Parameter optimization, p. 4).
+- **Secondary: Processing time and model charges varied.** For PRISMA checks in development, mean processing time ranged from 31.7 seconds for GPT-4o to 282.4 seconds for GPT-5 (Table 2, p. 8). Mean model charges ranged from $0.002 for GPT-OSS-120B to $0.598 for Claude Opus 4.1 per review (Table 2, p. 8). In validation, Grok-4 Fast averaged 27.0 seconds per PRISMA check versus 207.8 seconds for Claude Sonnet 4.5 (Table 3, p. 9). Validation charges ranged from $0.002 per review for GPT-OSS-120B to $0.562 for Claude Opus 4.1 (Table 3, p. 9).
+- **Secondary: Accuracy was similar across license groups.** Against human PRISMA ratings, Qwen3-Max scored 78.1% accuracy on Creative Commons-licensed rehabilitation reviews versus 78.5% on reviews without those licenses (Section Item-level error profile, p. 9).
+- **Tertiary: The benchmark covered two clinical specialties.** The Creative Commons filter retained 29.2% of emergency medicine reviews versus 56.7% of rehabilitation reviews (Section Dataset characteristics, p. 4). Across the shareable benchmark, human reviewers found a median of 5 of 12 abstract items reported versus 28 of 41 main-text items (Section Dataset characteristics, p. 4).
+
+### 💡 Claim supported
+- [[C-C1a]] Supplying the PRISMA checklist improved agreement with human ratings compared with supplying only the manuscript.
+- [[C-C1b]] The tested checklist formats performed similarly. The authors chose Markdown for later comparisons because people could read it easily.
+- [[C-C2]] Models differed in how well they recognized reported items and detected omissions. The trade-off persisted when the authors moved from emergency medicine to rehabilitation.
+- [[C-C3a]] The detailed Qwen error analysis found that the model sometimes missed reported information, including data availability and abstract funding.
+- [[C-C3b]] The same analysis showed that a model can credit methodological details that human reviewers judge unreported.
+- [[C-C4]] The authors conclude that LLMs can assist with PRISMA checks but should not replace expert reviewers. In practice, reviewers should verify model judgments before using them in editorial decisions.
+
+### 🚧 Caveats
+- [[V-V1]] **Only two specialties.** Results from emergency medicine and rehabilitation do not establish performance in other fields. "our domain scope is limited to emergency medicine and rehabilitation, which may affect generalizability to other medical specialties." (p. 19)
+- [[V-V2]] **Human ratings can be inconsistent.** Some apparent model errors may reflect inconsistencies in the reference labels. "human reference labels may retain residual inconsistencies despite standardized annotation protocols, potentially affecting the accuracy of performance metrics." (p. 19)
+- [[V-V3]] **Not reliable as a standalone check.** Better agreement with a checklist does not establish that the workflow can run without human oversight. "current performance remains insufficient for fully automated evaluation." (p. 19)
+- [[V-V4]] **Wrongly credited items can hide omissions.** A model’s positive judgment does not show that a review met the criterion. "human expert review remains essential for verification of flagged items before making decisions." (p. 20)
+- [[V-V5]] **Item labels differ between text and table.** The discussion names information sources, but the error table identifies search strategy among the most frequently missed items. "The identified false negative-prone items (data availability, funding sources, information sources) warrant particular human attention during review." (p. 19)
+- [[V-V6]] **The full workflow requires technical skills.** The authors offer a way to check individual papers without coding, but running the benchmark workflow can still be difficult. "poses challenges for users lacking API or coding expertise." (p. 20)

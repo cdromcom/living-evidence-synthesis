@@ -1,0 +1,291 @@
+{
+  "findings": [
+    {
+      "id": "F1",
+      "found": true,
+      "P": "Outcomes identified by COMPare in the analyzed clinical trial reports.",
+      "I": "RegCheck outcome extraction.",
+      "R": "Manual outcome identification in the COMPare Trials reports.",
+      "D": "Identification of outcomes in the trial materials.",
+      "T": "Not reported",
+      "context": "Results, RQ1. The paper calls this extraction accuracy, but the measure is recall relative to COMPare.",
+      "statement": "RegCheck recovered 1,195 of the 1,311 outcomes identified by COMPare, for a recall of 91.2%.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Outcome extraction recall (accuracy)","value":"91.2","unit":"%","pdf_page":14,"table_or_figure":"Table 1","row":"RQ1 outcome extraction accuracy","column":"Point estimate"}
+      ],
+      "numbers": [
+        {"label":"95% CI for outcome extraction recall","value":"86.8 to 94.9","unit":"%","pdf_page":14,"table_or_figure":"Table 1","row":"RQ1 outcome extraction accuracy","column":"95% CI"},
+        {"label":"Outcomes recovered / outcomes identified by COMPare","value":"1195/1311","unit":"outcomes","pdf_page":14,"table_or_figure":"Table 1","row":"RQ1 outcome extraction accuracy","column":"Counts/denominator"},
+        {"label":"COMPARE outcomes not recovered","value":"116","unit":"outcomes","pdf_page":13,"table_or_figure":"","row":"","column":""}
+      ],
+      "spans": [
+        {"text":"Relative to the COMPare reference standard, RegCheck achieved 91.2% recall in","pdf_page":13},
+        {"text":"reports there were a total of 1,311 outcomes identified; of these, RegCheck identified","pdf_page":13},
+        {"text":"91.2%                 86.8 to 94.9           1195/1311","pdf_page":14}
+      ],
+      "notes": "The denominator contains COMPare outcomes only; the metric does not measure the precision of RegCheck's extractions."
+    },
+    {
+      "id": "F2",
+      "found": true,
+      "P": "Outcomes identified by both RegCheck and COMPare.",
+      "I": "RegCheck classification as primary, secondary, or non-prespecified.",
+      "R": "Manual outcome classifications in the COMPare Trials reports.",
+      "D": "Correct outcome designation relative to COMPare.",
+      "T": "Not reported",
+      "context": "Results, RQ2. Outcomes not found by both methods were excluded from the classification analysis.",
+      "statement": "RegCheck agreed with COMPare on the designation of 999 of 1,195 mutually identified outcomes, for an overall classification accuracy of 83.6%.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Overall classification accuracy","value":"83.6","unit":"%","pdf_page":14,"table_or_figure":"Table 1","row":"RQ2 overall classification accuracy","column":"Point estimate"}
+      ],
+      "numbers": [
+        {"label":"95% CI for overall classification accuracy","value":"73.8 to 93.0","unit":"%","pdf_page":14,"table_or_figure":"Table 1","row":"RQ2 overall classification accuracy","column":"95% CI"},
+        {"label":"Correct classifications / mutually identified outcomes","value":"999/1195","unit":"outcomes","pdf_page":14,"table_or_figure":"Table 1","row":"RQ2 overall classification accuracy","column":"Counts/denominator"}
+      ],
+      "spans": [
+        {"text":"Among those 1,195 outcomes present in both RegCheck and COMPare reports, RegCheck","pdf_page":13},
+        {"text":"categorized 999 of the 1,195 mutually found outcomes.","pdf_page":13},
+        {"text":"83.6%                 73.8 to 93.0           999/1195","pdf_page":14}
+      ],
+      "notes": ""
+    },
+    {
+      "id": "F6",
+      "found": true,
+      "P": "Outcomes identified by both RegCheck and COMPare.",
+      "I": "RegCheck classification as primary, secondary, or non-prespecified.",
+      "R": "Manual outcome classifications in the COMPare Trials reports.",
+      "D": "Pattern of agreement and disagreement across outcome designations.",
+      "T": "Not reported",
+      "context": "Results, RQ2. Table 2 gives the confusion matrix, with COMPare designations in the rows and RegCheck designations in the columns.",
+      "statement": "The most frequent classification disagreement was RegCheck labeling an outcome non-prespecified when COMPare labeled it secondary (161 outcomes).",
+      "metrics": [],
+      "numbers": [
+        {"label":"Outcomes","value":"83","unit":"outcomes","pdf_page":15,"table_or_figure":"Table 2","row":"COMPare: Primary","column":"RegCheck: Primary"},
+        {"label":"Outcomes","value":"2","unit":"outcomes","pdf_page":15,"table_or_figure":"Table 2","row":"COMPare: Primary","column":"RegCheck: Secondary"},
+        {"label":"Outcomes","value":"4","unit":"outcomes","pdf_page":15,"table_or_figure":"Table 2","row":"COMPare: Primary","column":"RegCheck: Non-prespecified"},
+        {"label":"Outcomes","value":"9","unit":"outcomes","pdf_page":15,"table_or_figure":"Table 2","row":"COMPare: Secondary","column":"RegCheck: Primary"},
+        {"label":"Outcomes","value":"589","unit":"outcomes","pdf_page":15,"table_or_figure":"Table 2","row":"COMPare: Secondary","column":"RegCheck: Secondary"},
+        {"label":"Outcomes","value":"161","unit":"outcomes","pdf_page":15,"table_or_figure":"Table 2","row":"COMPare: Secondary","column":"RegCheck: Non-prespecified"},
+        {"label":"Outcomes","value":"4","unit":"outcomes","pdf_page":15,"table_or_figure":"Table 2","row":"COMPare: Non-prespecified","column":"RegCheck: Primary"},
+        {"label":"Outcomes","value":"16","unit":"outcomes","pdf_page":15,"table_or_figure":"Table 2","row":"COMPare: Non-prespecified","column":"RegCheck: Secondary"},
+        {"label":"Outcomes","value":"327","unit":"outcomes","pdf_page":15,"table_or_figure":"Table 2","row":"COMPare: Non-prespecified","column":"RegCheck: Non-prespecified"}
+      ],
+      "spans": [
+        {"text":"The full confusion matrix for these","pdf_page":13},
+        {"text":"categorisations is reported in Table 2.","pdf_page":13},
+        {"text":"Table 2. Confusion matrix for RegCheck’s outcome classification against the COMPare","pdf_page":15},
+        {"text":"COMPare: Secondary                     9                           589                         161","pdf_page":15}
+      ],
+      "notes": "Separate summary metric: Not reported. The finding is supported by the confusion-matrix counts."
+    },
+    {
+      "id": "F7",
+      "found": true,
+      "P": "Outcomes identified by both RegCheck and COMPare, grouped by whether the prespecification source was a trial registration or a protocol.",
+      "I": "RegCheck outcome classification.",
+      "R": "Manual outcome classifications in the COMPare Trials reports.",
+      "D": "Correct outcome designation by prespecification source.",
+      "T": "Not reported",
+      "context": "Results, RQ2. The authors examined the source types separately after noting that most classification disagreements came from protocols.",
+      "statement": "Overall classification accuracy was 95.3% for registrations and 69.0% for protocols.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Overall classification accuracy (registrations)","value":"95.3","unit":"%","pdf_page":15,"table_or_figure":"","row":"","column":""},
+        {"outcome":"accuracy","measure":"Overall classification accuracy (protocols)","value":"69.0","unit":"%","pdf_page":15,"table_or_figure":"","row":"","column":""}
+      ],
+      "numbers": [
+        {"label":"95% CI for registration classification accuracy","value":"91.4 to 98.1","unit":"%","pdf_page":15,"table_or_figure":"","row":"","column":""},
+        {"label":"95% CI for protocol classification accuracy","value":"54.5 to 86.8","unit":"%","pdf_page":15,"table_or_figure":"","row":"","column":""},
+        {"label":"Reports assessed against registrations","value":"40","unit":"reports","pdf_page":13,"table_or_figure":"","row":"","column":""},
+        {"label":"Reports assessed against protocols","value":"19","unit":"reports","pdf_page":13,"table_or_figure":"","row":"","column":""}
+      ],
+      "spans": [
+        {"text":"40 reports were based on the study registrations, and","pdf_page":13},
+        {"text":"19 reports were based on the study protocol.","pdf_page":13},
+        {"text":"95.3%, 95% CI [91.4, 98.1] overall accuracy for registrations, and 69.0%, 95% CI [54.5,","pdf_page":15},
+        {"text":"86.8] overall accuracy for protocols.","pdf_page":15}
+      ],
+      "notes": "The subgroup estimates are reported in the Results prose, not in Table 2."
+    },
+    {
+      "id": "F8",
+      "found": true,
+      "P": "Mutually identified outcomes from protocol-based trials, grouped into the three protocols highlighted by the authors and the remaining protocols.",
+      "I": "RegCheck outcome classification.",
+      "R": "Manual outcome classifications in the COMPare Trials reports.",
+      "D": "Correct outcome designation within each protocol group.",
+      "T": "Not reported",
+      "context": "Results, RQ2. The authors examined the protocol results further to understand the low overall accuracy for protocols.",
+      "statement": "Classification accuracy was 37.1% across 197 outcomes in the three highlighted protocols and 87.8% across 335 outcomes in the remaining 16 protocols.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Classification accuracy (3 outlier protocols)","value":"37.1","unit":"%","pdf_page":15,"table_or_figure":"","row":"","column":""},
+        {"outcome":"accuracy","measure":"Classification accuracy (remaining 16 protocols)","value":"87.8","unit":"%","pdf_page":15,"table_or_figure":"","row":"","column":""}
+      ],
+      "numbers": [
+        {"label":"Highlighted protocols","value":"3","unit":"protocols","pdf_page":15,"table_or_figure":"","row":"","column":""},
+        {"label":"Outcomes in highlighted protocols","value":"197","unit":"outcomes","pdf_page":15,"table_or_figure":"","row":"","column":""},
+        {"label":"Remaining protocols","value":"16","unit":"protocols","pdf_page":15,"table_or_figure":"","row":"","column":""},
+        {"label":"Outcomes in remaining protocols","value":"335","unit":"outcomes","pdf_page":15,"table_or_figure":"","row":"","column":""}
+      ],
+      "spans": [
+        {"text":"appears to originate from three specific protocols (for Trials 39, 53, and 63) with a","pdf_page":15},
+        {"text":"its accuracy among the 197 total outcomes in","pdf_page":15},
+        {"text":"these three protocols was 37.1%; by contrast, its accuracy among the remaining sixteen","pdf_page":15},
+        {"text":"protocols’ 335 total outcomes was 87.8%.","pdf_page":15}
+      ],
+      "notes": "Confidence intervals for these two groups are not reported."
+    },
+    {
+      "id": "F9",
+      "found": true,
+      "P": "Outcomes identified by both methods for which RegCheck agreed with COMPare on outcome designation.",
+      "I": "RegCheck's binary judgment of accurate reporting versus misreporting.",
+      "R": "Original COMPare Trials judgments, before discrepancy adjudication.",
+      "D": "Outcome misreporting.",
+      "T": "Not reported",
+      "context": "Results, RQ3. This is the registered pre-adjudication comparison, conditional on correct outcome identification and classification.",
+      "statement": "Relative to the original COMPare judgments, RegCheck had 85.6% overall accuracy, 90.6% sensitivity for misreporting, and 79.9% specificity for accurate reporting.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Overall misreporting accuracy","value":"85.6","unit":"%","pdf_page":14,"table_or_figure":"Table 1","row":"RQ3 overall misreporting accuracy","column":"Point estimate"},
+        {"outcome":"accuracy","measure":"Sensitivity for misreporting","value":"90.6","unit":"%","pdf_page":14,"table_or_figure":"Table 1","row":"RQ3 sensitivity for misreporting","column":"Point estimate"},
+        {"outcome":"accuracy","measure":"Specificity for accurate reporting","value":"79.9","unit":"%","pdf_page":14,"table_or_figure":"Table 1","row":"RQ3 specificity for accurate reporting","column":"Point estimate"}
+      ],
+      "numbers": [
+        {"label":"95% CI for accuracy","value":"81.6 to 89.2","unit":"%","pdf_page":14,"table_or_figure":"Table 1","row":"RQ3 overall misreporting accuracy","column":"95% CI"},
+        {"label":"Correct judgments / evaluated outcomes","value":"855/999","unit":"outcomes","pdf_page":14,"table_or_figure":"Table 1","row":"RQ3 overall misreporting accuracy","column":"Counts/denominator"},
+        {"label":"95% CI for sensitivity","value":"85.3 to 94.7","unit":"%","pdf_page":14,"table_or_figure":"Table 1","row":"RQ3 sensitivity for misreporting","column":"95% CI"},
+        {"label":"True positives / reference positives","value":"481/531","unit":"outcomes","pdf_page":14,"table_or_figure":"Table 1","row":"RQ3 sensitivity for misreporting","column":"Counts/denominator"},
+        {"label":"95% CI for specificity","value":"73.7 to 85.5","unit":"%","pdf_page":14,"table_or_figure":"Table 1","row":"RQ3 specificity for accurate reporting","column":"95% CI"},
+        {"label":"True negatives / reference negatives","value":"374/468","unit":"outcomes","pdf_page":14,"table_or_figure":"Table 1","row":"RQ3 specificity for accurate reporting","column":"Counts/denominator"},
+        {"label":"True positives","value":"481","unit":"outcomes","pdf_page":18,"table_or_figure":"Table 4","row":"True positives","column":"Value"},
+        {"label":"False positives","value":"94","unit":"outcomes","pdf_page":18,"table_or_figure":"Table 4","row":"False positives","column":"Value"},
+        {"label":"True negatives","value":"374","unit":"outcomes","pdf_page":18,"table_or_figure":"Table 4","row":"True negatives","column":"Value"},
+        {"label":"False negatives","value":"50","unit":"outcomes","pdf_page":18,"table_or_figure":"Table 4","row":"False negatives","column":"Value"}
+      ],
+      "spans": [
+        {"text":"For the detection of outcome misreporting, RegCheck achieved 85.6% overall accuracy","pdf_page":16},
+        {"text":"misreported outcomes was 90.6%, 95% CI [85.3, 94.7], and specificity was 79.9%, 95% CI","pdf_page":16},
+        {"text":"85.6%                 81.6 to 89.2           855/999","pdf_page":14}
+      ],
+      "notes": "The estimates are agreement with the original reference judgments, not end-to-end performance over all COMPare outcomes."
+    },
+    {
+      "id": "F10",
+      "found": true,
+      "P": "Manually adjudicated disagreements between RegCheck and COMPare about outcome misreporting.",
+      "I": "RegCheck's misreporting judgments.",
+      "R": "Author adjudication of disagreements using the original materials and both judgments.",
+      "D": "Whether the manual adjudication favored RegCheck's misreporting judgment.",
+      "T": "Not reported",
+      "context": "Results, RQ3. The denominator is adjudicated disagreements, not all evaluated outcomes or all disagreements.",
+      "statement": "Manual adjudication favored RegCheck in 92 of the 134 discrepancies listed as adjudicated (68.7%); 42 favored the original human judgment.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Percentage of adjudicated discrepancies favouring RegCheck","value":"68.7","unit":"%","pdf_page":18,"table_or_figure":"Table 4","row":"Percentage of adjudicated discrepancies favouring RegCheck","column":"Value"}
+      ],
+      "numbers": [
+        {"label":"Total disagreements before adjudication","value":"144","unit":"discrepancies","pdf_page":16,"table_or_figure":"","row":"","column":""},
+        {"label":"Total discrepancies manually adjudicated","value":"134","unit":"discrepancies","pdf_page":18,"table_or_figure":"Table 4","row":"Total discrepancies manually adjudicated","column":"Value"},
+        {"label":"Discrepancies favouring RegCheck","value":"92","unit":"discrepancies","pdf_page":18,"table_or_figure":"Table 4","row":"Discrepancies favouring RegCheck","column":"Value"},
+        {"label":"Discrepancies favouring original human judgment","value":"42","unit":"discrepancies","pdf_page":18,"table_or_figure":"Table 4","row":"Discrepancies favouring original human judgment","column":"Value"}
+      ],
+      "spans": [
+        {"text":"There were 144 total discrepancies between RegCheck and COMPare judgements of","pdf_page":16},
+        {"text":"reviews of RegCheck-COMPare discrepancies suggested that 92 favoured RegCheck and","pdf_page":17},
+        {"text":"42 favoured the original human judgments. In other words, 68.7% of apparent","pdf_page":17},
+        {"text":"Total discrepancies manually adjudicated                                     134","pdf_page":18}
+      ],
+      "notes": "The prose reports 144 total disagreements and describes reviewing all discrepancies, but Table 4 lists 134 as manually adjudicated. The reported 68.7% uses the table denominator of 134. The excerpt does not reconcile these counts."
+    },
+    {
+      "id": "F11",
+      "found": true,
+      "P": "The same outcomes eligible for the pre-adjudication misreporting analysis.",
+      "I": "RegCheck's binary judgment of accurate reporting versus misreporting.",
+      "R": "Original COMPare judgments updated using the authors' manual adjudication of discrepancies.",
+      "D": "Outcome misreporting after discrepancy adjudication.",
+      "T": "Not reported",
+      "context": "Results, RQ3. These revised estimates were not part of the registered analysis plan.",
+      "statement": "After discrepancy adjudication, reported accuracy was 94.8%, sensitivity for misreporting was 97.3%, and specificity for accurate reporting was 91.7%.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Overall revised misreporting accuracy","value":"94.8","unit":"%","pdf_page":14,"table_or_figure":"Table 1","row":"RQ3 overall revised misreporting accuracy","column":"Point estimate"},
+        {"outcome":"accuracy","measure":"Revised sensitivity for misreporting","value":"97.3","unit":"%","pdf_page":14,"table_or_figure":"Table 1","row":"RQ3 revised sensitivity for misreporting","column":"Point estimate"},
+        {"outcome":"accuracy","measure":"Revised specificity for accurate reporting","value":"91.7","unit":"%","pdf_page":14,"table_or_figure":"Table 1","row":"RQ3 revised specificity for accurate reporting","column":"Point estimate"}
+      ],
+      "numbers": [
+        {"label":"95% CI for revised accuracy","value":"92.5 to 96.8","unit":"%","pdf_page":14,"table_or_figure":"Table 1","row":"RQ3 overall revised misreporting accuracy","column":"95% CI"},
+        {"label":"Correct judgments / evaluated outcomes after revision","value":"947/999","unit":"outcomes","pdf_page":14,"table_or_figure":"Table 1","row":"RQ3 overall revised misreporting accuracy","column":"Counts/denominator"},
+        {"label":"95% CI for revised sensitivity","value":"94.7 to 99.3","unit":"%","pdf_page":14,"table_or_figure":"Table 1","row":"RQ3 revised sensitivity for misreporting","column":"95% CI"},
+        {"label":"True positives / revised reference positives","value":"538/553","unit":"outcomes","pdf_page":14,"table_or_figure":"Table 1","row":"RQ3 revised sensitivity for misreporting","column":"Counts/denominator"},
+        {"label":"95% CI for revised specificity","value":"88.0 to 95.1","unit":"%","pdf_page":14,"table_or_figure":"Table 1","row":"RQ3 revised specificity for accurate reporting","column":"95% CI"},
+        {"label":"True negatives / revised reference negatives","value":"409/446","unit":"outcomes","pdf_page":14,"table_or_figure":"Table 1","row":"RQ3 revised specificity for accurate reporting","column":"Counts/denominator"}
+      ],
+      "spans": [
+        {"text":"94.8%                 92.5 to 96.8           947/999","pdf_page":14},
+        {"text":"97.3%                 94.7 to 99.3           538/553","pdf_page":14},
+        {"text":"91.7%                 88.0 to 95.1           409/446","pdf_page":14},
+        {"text":"Although not part of our initially registered analysis plan, it appears informative to update","pdf_page":17},
+        {"text":"when only disagreeing cases are inspected.","pdf_page":12}
+      ],
+      "notes": "The authors caution that reviewing disagreements only can bias the revised estimates upward. Pre-adjudication accuracy was the registered primary RQ3 result."
+    },
+    {
+      "id": "F12",
+      "found": true,
+      "P": "Papers in the final analyzed sample, excluding pilot papers.",
+      "I": "RegCheck workflow, including LLM use and document parsing.",
+      "R": "Not reported",
+      "D": "Not applicable; the outcome is workflow operating cost.",
+      "T": "Not reported",
+      "context": "Results, RQ4. Document-parsing costs were for trial protocols; no paper-level cost breakdown was reported.",
+      "statement": "The reported mean cost was 5.94 USD per paper. The total was 351.55 USD, comprising 187.59 USD in LLM-related costs and 163.96 USD in document-parsing costs.",
+      "metrics": [
+        {"outcome":"cost","measure":"Mean cost per paper","value":"5.94","unit":"USD per paper","pdf_page":14,"table_or_figure":"Table 1","row":"RQ4 mean cost per paper","column":"Point estimate"},
+        {"outcome":"cost","measure":"Total workflow cost","value":"351.55","unit":"USD","pdf_page":17,"table_or_figure":"","row":"","column":""},
+        {"outcome":"cost","measure":"Total LLM-related cost","value":"187.59","unit":"USD","pdf_page":17,"table_or_figure":"","row":"","column":""},
+        {"outcome":"cost","measure":"Total document-parsing cost","value":"163.96","unit":"USD","pdf_page":17,"table_or_figure":"","row":"","column":""}
+      ],
+      "numbers": [
+        {"label":"Papers in the cost calculation","value":"59","unit":"papers","pdf_page":14,"table_or_figure":"Table 1","row":"RQ4 mean cost per paper","column":"Counts/denominator"}
+      ],
+      "spans": [
+        {"text":"RQ4 mean cost per paper                         $5.94                 NA                     N=59 papers","pdf_page":14},
+        {"text":"excluding the five used for piloting) was 187.59 USD for LLM-related costs, and an","pdf_page":17},
+        {"text":"additional 163.96 USD for document-parsing costs (for trial protocols). As such, the total","pdf_page":17},
+        {"text":"cost was 351.55 USD, which translates to an average cost of approximately 5.94 USD per","pdf_page":17}
+      ],
+      "notes": "The table and prose agree on the reported mean, but dividing the reported total by the reported paper count does not reproduce it. The reported mean is retained."
+    },
+    {
+      "id": "F13",
+      "found": true,
+      "P": "Clinical trial reports from the original COMPare Trials project.",
+      "I": "RegCheck validation workflow.",
+      "R": "Original COMPare Trials assessments using the corresponding registrations or protocols.",
+      "D": "Not applicable; this finding describes sample selection and prespecification sources.",
+      "T": "Not reported",
+      "context": "Methods, Sample, and Results, Sample Characteristics. Development trials were set aside before validation. The final sample excludes an unparseable letter-format report and two trials with no registration or protocol version available from before recruitment. A separate trial was partially retained after one of its two studies could not be ingested.",
+      "statement": "Of 67 original trials, five were used for development, leaving 62 for validation. The final analysis included 59 trials: 40 assessed against registrations and 19 against protocols.",
+      "metrics": [],
+      "numbers": [
+        {"label":"Original COMPare trials","value":"67","unit":"trials","pdf_page":7,"table_or_figure":"","row":"","column":""},
+        {"label":"Trials used for workflow development","value":"5","unit":"trials","pdf_page":7,"table_or_figure":"","row":"","column":""},
+        {"label":"Validation sample before exclusions","value":"62","unit":"trial reports","pdf_page":12,"table_or_figure":"","row":"","column":""},
+        {"label":"Trials in which workflow or eligibility issues arose","value":"4","unit":"trials","pdf_page":12,"table_or_figure":"","row":"","column":""},
+        {"label":"Trials excluded because every registration or protocol version postdated recruitment start","value":"2","unit":"trials","pdf_page":13,"table_or_figure":"","row":"","column":""},
+        {"label":"Final analyzed sample","value":"59","unit":"trials","pdf_page":13,"table_or_figure":"","row":"","column":""},
+        {"label":"Reports assessed against registrations","value":"40","unit":"reports","pdf_page":13,"table_or_figure":"","row":"","column":""},
+        {"label":"Reports assessed against protocols","value":"19","unit":"reports","pdf_page":13,"table_or_figure":"","row":"","column":""}
+      ],
+      "spans": [
+        {"text":"The original COMPare Trials project examined 67 clinical trials. As registered, we used five","pdf_page":7},
+        {"text":"The validation sample comprised the 62 trial reports drawn from COMPare Trials which","pdf_page":12},
+        {"text":"Study 2 from Trial 12 was ingested successfully. Therefore, Trial 12 remained included but","pdf_page":12},
+        {"text":"were registered after the start of participant recruitment. We therefore also excluded these","pdf_page":13},
+        {"text":"total of 59 clinical trials. Across these trials, prespecification sources varied as either","pdf_page":13},
+        {"text":"40 reports were based on the study registrations, and","pdf_page":13},
+        {"text":"19 reports were based on the study protocol.","pdf_page":13}
+      ],
+      "notes": "Performance metric: Not reported for this sample-characteristics finding."
+    }
+  ]
+}

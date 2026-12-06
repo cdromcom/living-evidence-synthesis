@@ -1,0 +1,49 @@
+{
+  "ratings": [
+    {
+      "signal": "reproducibility",
+      "rating": "some-concerns",
+      "page": 12,
+      "quote_start": "We finally trained a Random Forest classifier with",
+      "quote_end": "papers and 60 fake papers from each generator).",
+      "locator": "Section 4.2.7, LLMFE hyperparameters; Table 3",
+      "reason": "The paper shares the dataset, baseline models, and testing code, but the methods identify TRAIN as the source of the LLMFE training sample while Table 3 lists TRAIN + GPT3."
+    },
+    {
+      "signal": "effect-size",
+      "rating": "not-addressed",
+      "page": 12,
+      "quote_start": "Table 3 presents a summary of the accuracy",
+      "quote_end": "accuracy scores achieved by our models on various splits.",
+      "locator": "Section 4.3, Performance; Table 3",
+      "reason": "The paper reports absolute accuracies by model and split but does not report a comparative effect estimate, such as a percentage-point difference between training conditions."
+    },
+    {
+      "signal": "spin",
+      "rating": "partial",
+      "page": 1,
+      "quote_start": "Our work makes an important step towards creating",
+      "quote_end": "papers, ultimately ensuring the integrity of scientific literature.",
+      "locator": "Abstract, final sentence",
+      "reason": "The conclusions acknowledge weak out-of-domain performance, but the abstract implies that better detection will ensure scientific integrity, an outcome the study did not evaluate."
+    },
+    {
+      "signal": "tripod-3b",
+      "rating": "fully",
+      "page": 1,
+      "quote_start": "Reliably identifying machine-generated scientific publications becomes, thus, crucial",
+      "quote_end": "the scientific literature and fostering trust among researchers.",
+      "locator": "Section 1, Introduction",
+      "reason": "The background explicitly identifies scientific publishing as the intended application setting."
+    },
+    {
+      "signal": "tripod-7a",
+      "rating": "partial",
+      "page": 12,
+      "quote_start": "Table 3. Experiment results reported with accuracy metric.",
+      "quote_end": "Experiment results reported with accuracy metric.",
+      "locator": "Section 4.3, Table 3 caption",
+      "reason": "The paper names accuracy and explains how indeterminate ChatGPT responses are scored, but it does not explicitly define the accuracy calculation."
+    }
+  ]
+}

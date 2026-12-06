@@ -1,0 +1,168 @@
+```json
+{
+  "ratings": [
+    {
+      "signal": "construct-validity",
+      "rating": "some-concerns",
+      "page": 13,
+      "quote_start": "Our annotators are graduate students who are experts at",
+      "quote_end": "require more domain knowledge than they possess.",
+      "locator": "Appendix B",
+      "confidence": "high"
+    },
+    {
+      "signal": "internal-validity",
+      "rating": "some-concerns",
+      "page": 17,
+      "quote_start": "We present the exact prompts used for different experiments",
+      "quote_end": "InternVL3 in Figure 11, Figure 12 and Figure 13.",
+      "locator": "Appendix G",
+      "confidence": "medium"
+    },
+    {
+      "signal": "external-validity",
+      "rating": "some-concerns",
+      "page": 9,
+      "quote_start": "Our work only investigates English-language documents and this limits",
+      "quote_end": "although most scientific articles are disseminated in English.",
+      "locator": "Limitations",
+      "confidence": "high"
+    },
+    {
+      "signal": "statistical-rigor",
+      "rating": "some-concerns",
+      "page": 6,
+      "quote_start": "Results show that reasoning leads to improvements",
+      "quote_end": "Llava-Next, but the gains are rather small.",
+      "locator": "Section 5, Table 1",
+      "confidence": "medium"
+    },
+    {
+      "signal": "reproducibility",
+      "rating": "some-concerns",
+      "page": 14,
+      "quote_start": "The models were downloaded from Huggingface and hosted for",
+      "quote_end": "for inference using Huggingface transformers module and vLLM.",
+      "locator": "Appendix D",
+      "confidence": "high"
+    },
+    {
+      "signal": "baseline-adequacy",
+      "rating": "partial",
+      "page": 5,
+      "quote_start": "We conduct the aforementioned evaluation on a set of",
+      "quote_end": "InternVL3-38B (InternVL3), Qwen2.5-VL-32B (Qwen2.5) and deepseek-VL2-small (DeepSeek).",
+      "locator": "Section 4.2",
+      "confidence": "medium"
+    },
+    {
+      "signal": "human-baseline",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Not reported",
+      "confidence": "high"
+    },
+    {
+      "signal": "train-dev-test",
+      "rating": "partial",
+      "page": 9,
+      "quote_start": "Due to the difficulty of creating data that VLMs",
+      "quote_end": "we are unable to train models for this task.",
+      "locator": "Limitations",
+      "confidence": "medium"
+    },
+    {
+      "signal": "ablation-experiments",
+      "rating": "addressed",
+      "page": 8,
+      "quote_start": "Table 4 compares model performance when provided both the",
+      "quote_end": "just the caption and just the figure.",
+      "locator": "Section 6, Table 4",
+      "confidence": "high"
+    },
+    {
+      "signal": "confidence-intervals",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Not reported",
+      "confidence": "high"
+    },
+    {
+      "signal": "chance-corrected-metrics",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Not reported",
+      "confidence": "high"
+    },
+    {
+      "signal": "multiple-comparisons",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Not reported",
+      "confidence": "high"
+    },
+    {
+      "signal": "data-leakage",
+      "rating": "unresolved",
+      "page": 9,
+      "quote_start": "Due to the difficulty of creating data that VLMs",
+      "quote_end": "we are unable to train models for this task.",
+      "locator": "Limitations",
+      "confidence": "medium"
+    },
+    {
+      "signal": "statistical-power",
+      "rating": "not-justified",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Not reported",
+      "confidence": "high"
+    },
+    {
+      "signal": "effect-size",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Not reported",
+      "confidence": "medium"
+    },
+    {
+      "signal": "exact-p-values",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Not reported",
+      "confidence": "high"
+    },
+    {
+      "signal": "spin",
+      "rating": "partial",
+      "page": 1,
+      "quote_start": "Our diagnostics show models are bad at localizing correct",
+      "quote_end": "fail to understand basic components of the figure.",
+      "locator": "Abstract",
+      "confidence": "medium"
+    },
+    {
+      "signal": "study-type",
+      "rating": "exploratory",
+      "page": 6,
+      "quote_start": "Table 1 presents the performance of all the models",
+      "quote_end": "for the multimodal scientific claim verification task.",
+      "locator": "Section 5, Table 1",
+      "confidence": "high"
+    }
+  ]
+}
+```

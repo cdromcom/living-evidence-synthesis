@@ -1,0 +1,132 @@
+{
+  "nodes": [
+    {
+      "id": "E-F1",
+      "type": "EVD",
+      "source_id": "F1",
+      "tier": "primary",
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "link_reasons": {},
+      "statement": "InternVL3, Sonnet, Qwen2.5, and Llava-Next gave zero-shot direct judgments on 1,515 MuSciClaims claim and figure pairs in physics, chemistry, and biology; InternVL3 scored highest and Llava-Next lowest (F1 scores: 0.70 vs. 0.64, 0.63, 0.33).",
+      "quote": "InternVL3 D 0.62 0.79 0.70 0.83 0.68 0.75 0.70 0.64 0.67 0.72 0.70 0.70",
+      "page": "6"
+    },
+    {
+      "id": "E-F2",
+      "type": "EVD",
+      "source_id": "F2",
+      "tier": "primary",
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "link_reasons": {},
+      "statement": "o3 and o4-mini reasoned zero-shot before judging 1,515 MuSciClaims physics, chemistry, and biology claims and tied for first (F1 scores: overall 0.72 each; support 0.71 each; neutral 0.74 vs. 0.76; contradict 0.70 vs. 0.69).",
+      "quote": "o3 and o4-mini, models trained to analyze and do reasoning over images, achieve the highest performance (0.72 F1).",
+      "page": "6"
+    },
+    {
+      "id": "E-F3",
+      "type": "EVD",
+      "source_id": "F3",
+      "tier": "primary",
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "link_reasons": {},
+      "statement": "Llava-Next and InternVL3 judged 1,515 MuSciClaims physics, chemistry, and biology claims zero-shot without reasoning; Llava-Next fared worst on contradictions (F1 scores: overall 0.33 vs. 0.70; support 0.53 vs. 0.70; contradict 0.01 vs. 0.67).",
+      "quote": "Llava-Next D 0.37 0.92 0.53 0.68 0.33 0.44 1.00 0.00 0.01 0.68 0.42 0.33",
+      "page": "6"
+    },
+    {
+      "id": "E-F5",
+      "type": "EVD",
+      "source_id": "F5",
+      "tier": "primary",
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "link_reasons": {},
+      "statement": "o4-mini, InternVL3, and o3 judged MuSciClaims claims zero-shot and led in physics, chemistry, or biology, with the lowest top score in physics (best F1 scores: 0.57 for 288 physics, 0.72 for 309 chemistry, 0.77 for 918 biology claims).",
+      "quote": "On average, models are worst at verifying PHYSICS claims and best at judging CHEMISTRY claims. However, the highest performance is achieved on BIOLOGY claims.",
+      "page": "7"
+    },
+    {
+      "id": "E-F7",
+      "type": "EVD",
+      "source_id": "F7",
+      "tier": "primary",
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "link_reasons": {},
+      "statement": "4o-mini, 4o, Sonnet, and InternVL3 judged 918 MuSciClaims biology claims; picking panels before reasoning lowered F1 scores for the first two but not the others (full figure vs. panel first: 0.46 vs. 0.40; 0.56 vs. 0.47; 0.70 each; 0.58 each).",
+      "quote": "Model performance deteriorates when localizing before reasoning (I→R→D) as compared to reasoning over the entire figure (R→D).",
+      "page": "7"
+    },
+    {
+      "id": "E-F8",
+      "type": "EVD",
+      "source_id": "F8",
+      "tier": "primary",
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "link_reasons": {},
+      "statement": "Sonnet, 4o, InternVL3, and 4o-mini picked relevant figure panels for 918 MuSciClaims biology claims; Sonnet matched the gold panel labels best (F1 scores: 0.70 vs. 0.61, 0.55, 0.50).",
+      "quote": "Sonnet 0.62 0.80 0.70",
+      "page": "7"
+    },
+    {
+      "id": "E-F10",
+      "type": "EVD",
+      "source_id": "F10",
+      "tier": "primary",
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "link_reasons": {},
+      "statement": "Sonnet, InternVL3, GPT-4o, and 4o-mini answered basic questions about MuSciClaims biology figures; Sonnet matched the human-written answers most often (exact match accuracy: 78.65% vs. 68.41%, 54.90%, 42.27%).",
+      "quote": "Figure 3 shows that most models perform poorly on such questions. Sonnet performs the best, correctly answering ∼78% of the questions.",
+      "page": "8"
+    },
+    {
+      "id": "E-F11",
+      "type": "EVD",
+      "source_id": "F11",
+      "tier": "primary",
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "link_reasons": {},
+      "statement": "4o-mini judged 918 MuSciClaims biology claims better with captions alone than with figures and captions, both directly and after reasoning (F1 scores: direct 0.46 vs. 0.42; after reasoning 0.50 vs. 0.46).",
+      "quote": "4o-mini D 0.42 0.46 0.38",
+      "page": "8"
+    },
+    {
+      "id": "E-F12",
+      "type": "EVD",
+      "source_id": "F12",
+      "tier": "primary",
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "link_reasons": {},
+      "statement": "InternVL3, Sonnet, 4o, and 4o-mini judged paired MuSciClaims biology claims; only direct InternVL3 changed labels when both the observation and inference changed (prediction changes: 50% vs. 0%).",
+      "quote": "InternVL D 67% 72% 50% 65%",
+      "page": "8"
+    }
+  ],
+  "dropped_links": [
+    {"node": "E-F1", "link": "Q-Q1", "reason": "The extraction gave no question wording or claim to carry this link."},
+    {"node": "E-F1", "link": "Q-Q3", "reason": "The extraction gave no question wording or claim to carry this link."},
+    {"node": "E-F2", "link": "Q-Q1", "reason": "The extraction gave no question wording or claim to carry this link."},
+    {"node": "E-F2", "link": "Q-Q3", "reason": "The extraction gave no question wording or claim to carry this link."},
+    {"node": "E-F3", "link": "Q-Q1", "reason": "The extraction gave no question wording or claim to carry this link."},
+    {"node": "E-F3", "link": "Q-Q3", "reason": "The extraction gave no question wording or claim to carry this link."},
+    {"node": "E-F5", "link": "Q-Q1", "reason": "The extraction gave no question wording or claim to carry this link."},
+    {"node": "E-F5", "link": "Q-Q3", "reason": "The extraction gave no question wording or claim to carry this link."},
+    {"node": "E-F7", "link": "Q-Q2", "reason": "The extraction gave no question wording or claim to carry this link."},
+    {"node": "E-F7", "link": "Q-Q4", "reason": "The extraction gave no question wording or claim to carry this link."},
+    {"node": "E-F8", "link": "Q-Q2", "reason": "The extraction gave no question wording or claim to carry this link."},
+    {"node": "E-F8", "link": "Q-Q4", "reason": "The extraction gave no question wording or claim to carry this link."},
+    {"node": "E-F10", "link": "Q-Q2", "reason": "The extraction gave no question wording or claim to carry this link."},
+    {"node": "E-F10", "link": "Q-Q4", "reason": "The extraction gave no question wording or claim to carry this link."},
+    {"node": "E-F11", "link": "Q-Q2", "reason": "The extraction gave no question wording or claim to carry this link."},
+    {"node": "E-F11", "link": "Q-Q4", "reason": "The extraction gave no question wording or claim to carry this link."},
+    {"node": "E-F12", "link": "Q-Q2", "reason": "The extraction gave no question wording or claim to carry this link."},
+    {"node": "E-F12", "link": "Q-Q4", "reason": "The extraction gave no question wording or claim to carry this link."}
+  ]
+}

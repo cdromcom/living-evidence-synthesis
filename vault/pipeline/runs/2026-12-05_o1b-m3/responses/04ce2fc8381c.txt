@@ -1,0 +1,86 @@
+```json
+{
+  "bullets": [
+    {
+      "id": "E-F1",
+      "verdict": "supported",
+      "reason": "All five accuracy percentages, the logistic regression model under standard training, and the Table 3 p. 12 citation match the node, numbers list, and spans."
+    },
+    {
+      "id": "E-F2",
+      "verdict": "partly",
+      "reason": "All five accuracy percentages match the numbers list, but the heading \"GPT-3 examples improved logistic regression detection\" makes a comparative claim without a baseline comparator in the bullet or in the material, which only reports \"TRAIN + GPT3\" scores."
+    },
+    {
+      "id": "E-F3",
+      "verdict": "supported",
+      "reason": "All five accuracy percentages, the logistic regression model trained without ChatGPT examples, and the Table 3 p. 12 citation match the node, numbers list, and spans."
+    },
+    {
+      "id": "E-F4",
+      "verdict": "supported",
+      "reason": "All five accuracy percentages, the random forest model under standard training, and the Table 3 p. 12 citation match the node, numbers list, and spans."
+    },
+    {
+      "id": "E-F5",
+      "verdict": "partly",
+      "reason": "All five accuracy percentages match the numbers list, but the heading \"GPT-3 examples helped random forest unevenly\" implies a comparison to a baseline that is left out of the bullet and absent from the material, which only reports \"TRAIN + GPT3\" results."
+    },
+    {
+      "id": "E-F6",
+      "verdict": "partly",
+      "reason": "All five percentages match the numbers list, but the bullet only states \"scored 97.6%\" and \"scored 95.0%\" without naming the metric, whereas the material specifies \"accuracy\"."
+    },
+    {
+      "id": "E-F7",
+      "verdict": "supported",
+      "reason": "All five accuracy percentages, the Galactica model under standard training, and the comparison showing its highest score on the mixed test match the node, numbers list, and spans."
+    },
+    {
+      "id": "E-F8",
+      "verdict": "partly",
+      "reason": "All five percentages match the numbers list, but the bullet never names the \"accuracy\" metric (saying only \"scored\") and the heading \"Adding GPT-3 examples helped Galactica detect them\" implies a baseline comparison not present in the \"TRAIN + GPT3\" material."
+    },
+    {
+      "id": "E-F9",
+      "verdict": "partly",
+      "reason": "All five percentages match the numbers list, but the bullet only says \"scored 96.4%\" and \"scored 61.3%\" without naming the metric, whereas the material specifies \"accuracy\"."
+    },
+    {
+      "id": "E-F10",
+      "verdict": "supported",
+      "reason": "All five accuracy percentages, the RoBERTa model under standard training, and the Table 3 p. 12 citation match the node, numbers list, and spans."
+    },
+    {
+      "id": "E-F11",
+      "verdict": "partly",
+      "reason": "The five \"TRAIN + GPT3\" accuracy percentages and the note on high-recall bias match the material, but \"below the standard-training run's 72.3%\" and \"caught more edits\" rely on baseline figures not present in this bullet's node, numbers list, or spans."
+    },
+    {
+      "id": "E-F12",
+      "verdict": "partly",
+      "reason": "All five percentages match the numbers list, but the bullet never names the \"accuracy\" metric (saying only \"scored\") and the heading \"recognized more human reports without ChatGPT examples\" implies a baseline comparison absent from the \"TRAIN-CG\" material."
+    },
+    {
+      "id": "E-F13",
+      "verdict": "partly",
+      "reason": "The four percentages and missing co-created score match the material, but the bullet names \"Curie\" and \"GPT-3 Curie reports\", whereas the material only refers to \"OOD-GPT3\" and \"held-out GPT-3 reports\"."
+    },
+    {
+      "id": "E-F14",
+      "verdict": "partly",
+      "reason": "The four percentages and missing co-created score match the material, but the bullet never names the \"accuracy\" metric (saying only \"scored\") and the heading mentions \"Curie\", whereas the material only refers to \"OOD-GPT3\" and \"GPT-3\"."
+    },
+    {
+      "id": "E-F15",
+      "verdict": "partly",
+      "reason": "The sample size of 100 and all five percentages match the material, but the bullet only says \"scored 89.0%\" and \"scored 69.0%\" without naming the metric, whereas the material specifies \"accuracy\"."
+    },
+    {
+      "id": "E-F16",
+      "verdict": "partly",
+      "reason": "All five LLMFE percentages match the numbers list, but the bullet does not name the \"accuracy\" metric, cites direct-prompting percentages not in this bullet's material, and claims \"The training split is not yet confirmed by a human\" despite the node's \"content verified by JP\" status."
+    }
+  ]
+}
+```

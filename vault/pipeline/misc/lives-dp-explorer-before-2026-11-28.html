@@ -1,0 +1,342 @@
+<title>LIVES-DP Explorer</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+/* Layout concept: a workbench. Left: the pipeline as seven phase columns of step cards you can filter and click. Right: a detail sheet for the chosen step. Below: cost chart, evidence table, models table. */
+:root{
+  --bg:#f6f7f6; --panel:#ffffff; --ink:#1b2321; --ink2:#55615e; --line:#dfe4e2; --accent:#0f6e5f; --accent-soft:#dcefeb;
+  --c-script:#4b6b8a; --c-frontier:#b0502d; --c-decision:#0f6e5f; --c-embed:#7a5a9b; --c-human:#8a7a1f; --c-service:#6d7673;
+  --ok:#2f7d4f; --mid:#b27a12; --none:#8b9491; --shadow:0 1px 2px rgba(20,30,28,.08),0 6px 18px rgba(20,30,28,.06);
+  --font-head:'Space Grotesk',system-ui,sans-serif; --font-body:'Inter',system-ui,sans-serif; --font-mono:ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f1514; --panel:#171f1d; --ink:#e8eeec; --ink2:#a2b0ac; --line:#2a3633; --accent:#5fcdb8; --accent-soft:#1c3a35;
+  --c-script:#8fb2d3; --c-frontier:#ee9a77; --c-decision:#5fcdb8; --c-embed:#bc9ddb; --c-human:#d6c75f; --c-service:#9aa6a2;
+  --ok:#6fcf93; --mid:#e0b04f; --none:#7f8c88; --shadow:0 1px 2px rgba(0,0,0,.4),0 6px 18px rgba(0,0,0,.3); color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f1514; --panel:#171f1d; --ink:#e8eeec; --ink2:#a2b0ac; --line:#2a3633; --accent:#5fcdb8; --accent-soft:#1c3a35;
+  --c-script:#8fb2d3; --c-frontier:#ee9a77; --c-decision:#5fcdb8; --c-embed:#bc9ddb; --c-human:#d6c75f; --c-service:#9aa6a2;
+  --ok:#6fcf93; --mid:#e0b04f; --none:#7f8c88; --shadow:0 1px 2px rgba(0,0,0,.4),0 6px 18px rgba(0,0,0,.3); color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--font-body);font-size:14px;line-height:1.5;padding-block:20px 56px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1280px;margin:0 auto}
+h1{font-family:var(--font-head);font-size:30px;line-height:1.15;margin:0 0 6px;letter-spacing:-.01em;text-wrap:balance}
+h2{font-family:var(--font-head);font-size:19px;margin:34px 0 4px;letter-spacing:-.005em}
+.lede{color:var(--ink2);max-width:72ch;margin:0 0 14px}
+.sub{color:var(--ink2);max-width:72ch;margin:0 0 12px;font-size:13px}
+.controls{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:10px 0 14px}
+.grp{display:flex;flex-wrap:wrap;gap:6px;align-items:center;min-width:0}
+.grp>b{font-size:11px;text-transform:uppercase;letter-spacing:.07em;color:var(--ink2);margin-right:2px;font-weight:600}
+.chip{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:4px 10px;font:inherit;font-size:12.5px;cursor:pointer;display:inline-flex;gap:6px;align-items:center}
+.chip[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:var(--ink)}
+.chip i{width:9px;height:9px;border-radius:50%;display:inline-block}
+.chip:focus-visible,.card:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+input[type=search]{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:8px;padding:5px 9px;font:inherit;font-size:13px;min-width:0;width:190px;max-width:100%}
+.main{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:16px;align-items:start}
+@media (max-width:980px){.main{grid-template-columns:minmax(0,1fr)}.sheet{position:static!important}}
+.mapscroll{overflow-x:auto;padding-bottom:8px}
+.map{display:grid;grid-template-columns:repeat(7,minmax(172px,1fr));gap:10px;min-width:1250px}
+.ph{min-width:0}
+.phh{font-family:var(--font-head);font-size:13px;font-weight:600;border-bottom:2px solid var(--ink);padding:0 0 5px;margin-bottom:8px;display:flex;justify-content:space-between;gap:6px}
+.phh span{color:var(--ink2);font-weight:500;font-size:11.5px;font-family:var(--font-body)}
+.card{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--cc,var(--none));border-radius:8px;padding:7px 8px 8px;margin-bottom:8px;cursor:pointer;text-align:left;width:100%;font:inherit;color:inherit;display:block;box-shadow:var(--shadow);transition:opacity .15s}
+.card[aria-pressed="true"]{outline:2px solid var(--accent);outline-offset:1px}
+.card.dim{opacity:.22}
+.card .t{font-weight:600;font-size:12.5px;line-height:1.25;display:block}
+.card .m{color:var(--ink2);font-size:11.5px;display:block;margin:2px 0 5px;overflow-wrap:anywhere}
+.bar{height:6px;border-radius:3px;background:var(--line);overflow:hidden}
+.bar>s{display:block;height:100%;background:var(--cc,var(--none));text-decoration:none}
+.bar.ev>s{background:var(--evc)}
+.val{font-size:11.5px;color:var(--ink);font-variant-numeric:tabular-nums;display:block;margin-top:3px}
+.val em{font-style:normal;color:var(--ink2)}
+.sheet{position:sticky;top:12px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 14px 16px;box-shadow:var(--shadow);max-height:calc(100vh - 24px);overflow:auto}
+.sheet h3{font-family:var(--font-head);font-size:17px;margin:0 0 2px;line-height:1.25}
+.tag{display:inline-block;font-size:11px;border-radius:999px;padding:1px 8px;border:1px solid var(--line);margin:2px 4px 2px 0}
+.kv{display:grid;grid-template-columns:104px minmax(0,1fr);gap:4px 10px;margin:10px 0 0;font-size:13px}
+.kv dt{color:var(--ink2);font-size:12px}
+.kv dd{margin:0;overflow-wrap:anywhere}
+.note{font-size:12px;color:var(--ink2);border-top:1px dashed var(--line);margin-top:10px;padding-top:8px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12px;color:var(--ink2);margin:6px 0 0}
+.legend span{display:inline-flex;align-items:center;gap:5px}
+.legend i{width:10px;height:10px;border-radius:2px;display:inline-block}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 12px 8px;box-shadow:var(--shadow)}
+svg{display:block;max-width:100%}
+svg text{fill:var(--ink2);font-family:var(--font-body);font-size:11px}
+.tbl{overflow-x:auto}
+.panel ul{margin:6px 0 10px;padding-left:20px}.panel li{margin:5px 0;max-width:100ch}.panel p{margin:6px 0;max-width:100ch}
+table{border-collapse:collapse;width:100%;font-size:12.5px;min-width:760px}
+th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--ink2);font-weight:600;cursor:pointer;white-space:nowrap}
+td.n{font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px}
+#tip{position:fixed;pointer-events:none;background:var(--panel);border:1px solid var(--line);box-shadow:var(--shadow);border-radius:8px;padding:6px 9px;font-size:12px;max-width:260px;z-index:20;display:none}
+.kpis{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 4px}
+.kpi{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:8px 12px;min-width:150px;flex:1 1 150px}
+.kpi b{font-family:var(--font-head);font-size:22px;display:block;font-variant-numeric:tabular-nums}
+.kpi span{font-size:12px;color:var(--ink2)}
+details{margin-top:18px;color:var(--ink2);font-size:12.5px;max-width:90ch}
+@media (prefers-reduced-motion:reduce){.card{transition:none}}
+</style>
+
+<div class="wrap">
+<h1>LIVES-DP Explorer</h1>
+<p class="lede" id="lede">Loading the pipeline.</p>
+<div class="kpis" id="kpis"></div>
+
+<div class="controls" role="group" aria-label="Filters">
+  <div class="grp" id="gMetric"><b>Show</b></div>
+  <div class="grp" id="gClass"><b>Tool type</b></div>
+  <div class="grp" id="gPhase"><b>Phase</b></div>
+  <div class="grp"><input type="search" id="q" placeholder="Search steps, models, tools" aria-label="Search steps, models and tools"><button class="chip" id="reset">Reset</button></div>
+</div>
+
+<div class="main">
+  <div>
+    <div class="mapscroll"><div class="map" id="map"></div></div>
+    <div class="legend" id="legend"></div>
+  </div>
+  <aside class="sheet" id="sheet" aria-live="polite"></aside>
+</div>
+
+<h2>Cost per paper, step by step</h2>
+<p class="sub">Bars follow pipeline order. Only steps with a measured or estimated cost are drawn. Hover a bar for the figure; click to open the step.</p>
+<div class="panel"><div id="costChart"></div></div>
+
+<h2>How much of the cost is a frontier model?</h2>
+<p class="sub" id="classSub"></p>
+<div class="panel"><div id="classChart"></div></div>
+
+<h2>What each number rests on</h2>
+<p class="sub">No step has been scored against JP's labels yet. The column "Evidence" says what the accuracy figure compares: values checked in the paper (463 table numbers), agreement between models, or nothing measured.</p>
+<div class="panel tbl"><table id="evTable"></table></div>
+
+<h2>Models and tools</h2>
+<p class="sub">Prices are list prices from the model registry (per million tokens unless stated). Click a column to sort.</p>
+<div class="panel tbl"><table id="modTable"></table></div>
+
+
+<h2>Time per phase, run and batch</h2>
+<p class="sub">Time per paper is not recorded. Each stage handles every paper of a run in one go, and the call log's latency field is 0 for every call. The charts show the wall-clock time of each stage in a run (start to end of the final attempt) and divide it by the papers the stage covered, which gives an average and not a measurement of one paper. Batch stages include the provider's queue wait. Stages with no timestamps (scripts, sheets) are left out.</p>
+<div class="panel"><div id="timeRun"></div></div>
+<p class="sub" style="margin-top:14px">Seconds per paper by phase (average per stage). Each dot is one stage in one run; hover for its name.</p>
+<div class="panel"><div id="timeStrip"></div></div>
+<p class="sub" style="margin-top:14px">Every timed stage, by run. Cost is the billed amount for the stage.</p>
+<div class="panel tbl"><table id="timeTable"></table></div>
+
+<h2>Per paper</h2>
+<p class="sub">Cost and counts that the run manifests record for each paper. Time per paper is not recorded (see above). Bougie was extracted in both runs (the first extraction failed in batch02), and Tyser in both; the later run is the one used elsewhere on this page.</p>
+<div class="panel tbl"><table id="paperTable"></table></div>
+
+<h2>What the verification counts mean</h2>
+<div class="panel">
+<p>Each extracted item (a PICOST slot, a question, a claim, a caveat, a quality rating or a quote) is compared with the passage it cites. Three decision models each give a score from 0 to 1, and a score of 0.5 or higher is a vote for “supported”. A judge model (Sol or Neon, never the model that wrote the item) is asked when the decision models do not all agree, and for every quality rating. The sheet columns “pass”, “fail” and “split” are the majority of those votes. No item has been checked by JP yet, so these are model opinions.</p>
+<ul>
+<li><b>Supported: 832 of 975 items (85%).</b> More voters scored the item at or above the threshold.</li>
+<li><b>Not supported: 121 items (12%), called “fail” in the sheet.</b> More voters scored the item below 0.5, which means the sentence adds something its cited passage does not show. It does not mean the paper is wrong. In 84 of the 121 all voting decision models agreed, so no judge was needed. In 37 the judge was asked, and in 31 of those it also scored the item below 0.5. By type: PICOST slots 55 of 426, quality ratings 34 of 196, questions 13 of 48, caveats 11 of 59, claims 7 of 36, quote text 1 of 210.</li>
+<li><b>Tied: 22 items (2%), called “split” in the sheet.</b> The same number of voters said yes and no. In 8 of the 22, Baseten and Perplexity said no while Liquid and the judge said yes. Quality ratings are 12 of the 22.</li>
+</ul>
+<p><b>Examples</b> (sheet tab “Verification (all nodes)”; run folder verification.json):</p>
+<ul>
+<li>PICOST F1 Intervention, Sarol 2024, batch02: “Fine-tuned PubMedBERT sentence-level binary classifier for citation context identification”. Scores: Perplexity 0.12, Liquid 0.29, judge 0. The judge wrote that the table names a fine-tuned BERT model but not PubMedBERT or a sentence-level binary classifier.</li>
+<li>CVT V4, Woelfle 2024, batch02: the caveat says smaller models may have won because they are biased toward pragmatic scores. Liquid and the judge scored it below 0.5, Perplexity 0.56. The passage says a more balanced dataset could challenge the smaller models’ advantage, but never says they are biased.</li>
+<li>QUE Q7, Woelfle 2024, batch02: the reframed question “Does combining multiple LLMs improve accuracy in evidence appraisal?” drops the original aim of finding out how much assessment complexity current LLMs can handle. Judge 0, Perplexity 0.44, Liquid 0.59.</li>
+<li>Tied, CLM C3, Bougie 2024, batch04: “Although open-weight models currently yield slightly lower review quality than closed models like GPT-4o, they offer potential for cost-effective and adaptable AI review systems.” Liquid 0.54 and Baseten 0.82 said yes; Perplexity 0.29 and the judge 0 said no, because the passage does not name closed models such as GPT-4o as the comparison.</li>
+</ul>
+</div>
+
+<details><summary>How the figures were gathered</summary>
+<p>Costs are the billed amounts (actual_usd) in the run manifests of batch02 (Woelfle, Sarol) and batch04 (Bougie, Tyser), run on 27 Nov 2026 in batch mode, which is half the list price. Each paper uses the latest run that covered it. Extraction, second reading and settling disagreements are split by paper in the manifests; for every other stage the run total is divided by the papers the run covered. Batch04 was still marked running when this page was refreshed. Time is wall-clock seconds for a whole stage in a run (start to end of the final attempt; the call log records no per-call latency, so time per paper is an average) (two papers, batch queue wait included for batch stages), not per paper; times marked per paper come from earlier timed tests. The model roles follow the lean plan JP chose on 27 Nov 2026, which is pending validation: Sol writes first drafts with no critique or vote, two raters (Neon high, Opus 5.5 medium) rate quality rows with Sol adjudicating (changed 28 Nov, not yet run; the 27 Nov runs used one Neon rater with a Sol fallback), and a model never checks its own work. The “could an open or cheaper model do this” lines are assessments, not tests.</p>
+</details>
+</div>
+<div id="tip" role="tooltip"></div>
+
+<script>
+const CLASSES={script:{n:'Python script or package',c:'var(--c-script)'},frontier:{n:'Frontier LLM',c:'var(--c-frontier)'},decision:{n:'Decision model',c:'var(--c-decision)'},embed:{n:'Embedding model',c:'var(--c-embed)'},human:{n:'Human review',c:'var(--c-human)'},service:{n:'Free web service',c:'var(--c-service)'}};
+const EV={verified:{n:'Checked against verified values',c:'var(--ok)',w:100},agree:{n:'Agreement between models',c:'var(--mid)',w:60},none:{n:'Not measured',c:'var(--none)',w:14}};
+const PHASES=['Intake','Extraction','Checks on findings','Drafting nodes','Quality signals and TRIPOD-LLM','Verification layer','Grouping and review'];
+/* cost: USD per paper (m = measured, e = estimate), time: seconds per paper or null, ev: evidence level */
+const S=[
+{id:'s01',ph:0,name:'Preflight and page map',cls:'script',tools:['PyMuPDF'],what:'Reads the PDF, hashes it, maps printed page numbers to PDF pages and slices the pages a step needs.',cost:0,cb:'m',time:null,tb:'not timed',ev:'none',metric:'No accuracy figure for the page map.',src:'scripts/pdf_pages.py, lives_run.py',alt:'Already code; nothing to replace.'},
+{id:'s02',ph:1,name:'Extract findings (PICOST)',cls:'frontier',tools:['Gemini 4 Neon (High; medium for long papers)'],what:'Reads the whole PDF and writes questions, findings in three tiers, six PICOST slots, numbers with table locators, claims and caveats, each with a verbatim quote.',cost:0.41,cb:'m',cr:'$0.28 to $0.50 per paper, 4 papers, batch (latest run for each paper: batch02 for Woelfle and Sarol, batch04 for Bougie and Tyser)',time:580,tb:'batch job 648 seconds (batch02, 4 papers) and 512 seconds (batch04, 2 papers), submitted to done',tu:' per batch',ev:'agree',metric:'71 findings and 211 quotes; every quote was found in the PDF text. 45 of 71 findings (63%) were flagged for a second reading.',src:'Papers tab; manifest stage log (batch02, batch04)',alt:'Needs a long-context reader that handles tables and returns structured JSON. An open-weight model is a candidate for a benchmark; untested here.'},
+{id:'s03',ph:1,name:'Locate and repair quotes',cls:'script',tools:['PyMuPDF'],what:'Finds each quote in the PDF text, repairs symbol and hyphen differences and marks how well it matched (exact, letters and digits, repaired).',cost:0,cb:'m',tb:'not timed',ev:'verified',metric:'211 of 211 quotes located (the PDF text is the check).',src:'Quote checks tab',alt:'Already code.'},
+{id:'s04',ph:1,name:'Read each quote from a screenshot',cls:'frontier',tools:['GPT-6.2 Sol (vision, low effort)'],what:'Looks at a highlighted page image of every quote and writes what is printed, to compare with the model quote. Sol does this because Neon extracted the quotes.',cost:0.17,cb:'m',cr:'$0.36 for Woelfle and Sarol (batch02) plus $0.32 for Bougie and Tyser (batch04); about $0.003 per quote',time:70,tb:'88 seconds (batch02) and 53 seconds (batch04), standard mode',tu:' per run',ev:'agree',metric:'Printed text equals the model quote for 127 of 157 quotes (81%) in batch02 and 83 of 101 (82%) in batch04. Meaning changed: 1 and 8; all 8 are in Bougie and are symbol differences, for example a greater-than sign printed as a superscript.',src:'Verification tab, quote rows',alt:'Digits: Liquid d1.2-ultra reads them reliably (229 image comparisons, 227 judged correct). Words stay with a vision model from a different developer than the extractor. Sonnet 5.5 read quotes in the 26 Nov runs.'},
+{id:'s05',ph:1,name:'Statement numbers on the cited pages',cls:'script',tools:['PyMuPDF with symbol repair','Liquid d1.2-ultra (screenshots)'],what:'Looks for every number of a statement in the cited pages; numbers missing from the text layer are searched on the screenshots.',cost:0,cb:'m',tb:'seconds',ev:'verified',metric:'Batch02: 1 of 34 findings had a number missing from the cited pages, and it was seen on a screenshot. Batch04: 11 of 37 findings; 32 of 44 missing numbers (73%) were seen on screenshots.',src:'Numbers check tab',alt:'Already code plus a decision model that costs cents.'},
+{id:'s06',ph:1,name:'Second reading of flagged findings',cls:'frontier',tools:['GPT-6.2 Sol (High)'],what:'Rereads each flagged finding without seeing the first reader’s numbers.',cost:0.12,cb:'m',cr:'$0.08 to $0.16 per paper, 4 papers, batch',time:389,tb:'batch job 528 seconds (batch02, 3 papers) and 249 seconds (batch04, 2 papers)',tu:' per batch',ev:'agree',metric:'Sol and Neon disagree on 30 of 45 flagged findings (67%).',src:'Rechecks tab',alt:'Any strong reader from another developer; the value is independence, not size. Open-weight candidate untested.'},
+{id:'s07',ph:1,name:'Settle disagreements',cls:'frontier',tools:['Claude Sonnet 5.5 (High)'],what:'Decides, from a slice of the PDF, which reader had the right numbers.',cost:0.12,cb:'m',cr:'$0.07 to $0.17 per paper, 4 papers, batch. Opus 5.5 did this job before 27 Nov ($0.47 per paper); JP stopped using it on 27 Nov.',time:410,tb:'batch job 679 seconds (batch02, 3 papers) and 140 seconds (batch04, 2 papers)',tu:' per batch',ev:'agree',metric:'1 of 30 disputes stayed unsure and went to JP.',src:'Rechecks tab',alt:'Sonnet 5.5 and Opus 5.5 were not compared on the same disputes.'},
+{id:'s08',ph:2,name:'Score each finding',cls:'decision',tools:['Liquid d1.2-ultra','Perplexity Decider 1.3'],what:'Four questions per finding: relevancy, fidelity, numbers in the source, table cell match. Returns probabilities.',cost:0.005,cb:'m',tb:'seconds',ev:'agree',metric:'Earlier pilot figure: 13 of 76 findings scored below 0.5 on relevancy by d1.2-ultra; none on the other questions. Not recomputed for this refresh.',src:'Decision-model checks tab',alt:'Already a cheap model.'},
+{id:'s09',ph:2,name:'Screenshot check of every finding',cls:'frontier',tools:['GPT-6.2 Sol (vision)'],what:'Looks at the crop of each finding and says pass, not matched or cannot verify.',cost:0.08,cb:'m',cr:'$0.17 in batch02 (2 papers) and $0.15 in batch04 (2 papers)',time:21,tb:'25 seconds (batch02) and 16 seconds (batch04), standard mode',tu:' per run',ev:'agree',metric:'Of 71 findings, 13 ended in cannot verify (2 in batch02, 11 in batch04) and 1 failed.',src:'Decision-model checks tab',alt:'Quote reading (step 4) covers most of this; a comparison of the two is a TODO.'},
+{id:'s10',ph:2,name:'Settle disputes with the screenshot',cls:'frontier',tools:['Claude Sonnet 5.5 (vision)'],what:'Asked only when the decision models and Sol disagree.',cost:0.04,cb:'m',cr:'$0.08 in batch02 and $0.09 in batch04',time:13,tb:'14 seconds (batch02) and 12 seconds (batch04), standard mode',tu:' per run',ev:'none',metric:'No accuracy figure. 14 disputes over 71 findings (7 per run); none needed JP.',src:'Decision-model checks tab',alt:'Rare; keep. Opus 5.5 did this job before 27 Nov.'},
+{id:'s11',ph:3,name:'First drafts',cls:'frontier',tools:['GPT-6.2 Sol (medium)'],what:'Sol drafts EVD, QUE, CLM and CVT nodes from the extraction card. The earlier three-model draft, critique and vote was cut in the lean plan JP chose on 27 Nov (pending validation).',cost:0.09,cb:'m',cr:'$0.18 in batch02 (2 papers) and $0.17 in batch04 (2 papers)',time:197,tb:'290 seconds (batch02) and 103 seconds (batch04), batch',tu:' per run',ev:'none',metric:'143 nodes drafted (41, 28, 36 and 38 per paper). Not scored against JP’s labels; JP reviews the chosen texts.',src:'Drafts tab',alt:'Wording quality is the task. The lean plan tests whether one drafter is enough; compare with the three-model result on JP’s labels.'},
+{id:'s14',ph:3,name:'Writing-rules check',cls:'script',tools:['Python (lives_stages.py)'],what:'At most 247 characters, numbers on the card, one or two parenthesis sets, no brackets, no all-caps words, no em dash, a quote present.',cost:0,cb:'m',tb:'milliseconds',ev:'verified',metric:'Deterministic.',src:'Writing-rules tab',alt:'Already code.'},
+{id:'s15',ph:3,name:'Node-detail check',cls:'frontier',tools:['Gemini 4 Neon (medium)'],what:'Checks that each drafted node says only what its quote supports. Neon checks because Sol wrote the drafts.',cost:0.25,cb:'m',cr:'$0.40 in batch02 (2 papers); $0.40 in batch04 plus $0.19 for one retry after an output cutoff',time:331,tb:'169 seconds (batch02) and 492 seconds (batch04), batch',tu:' per run',ev:'agree',metric:'100 of 143 nodes pass (70%): 25 of 41, 23 of 28, 24 of 36 and 28 of 38. No label comparison yet.',src:'Drafts tab',alt:'Decision models already cover part of this question.'},
+{id:'s16',ph:3,name:'Rework low-scoring EVDs',cls:'frontier',tools:['Gemini 4 Neon (medium)'],what:'Rewrites an EVD whose decision-model score is low, or says the extraction looks wrong. Neon fixes errors only in EVDs with low decision-model scores.',cost:0.1,cb:'m',cr:'$0.27 in batch02 (4 rework calls) and $0.13 in batch04 (2 rework calls), standard mode',time:45,tb:'31 seconds (batch02) and 59 seconds (batch04)',tu:' per run',ev:'none',metric:'No accuracy figure. Rework calls: 4 in batch02, 2 in batch04.',src:'EVD rework tab',alt:'A different family from the drafter (Sol) so a model never checks its own work.'},
+{id:'s31',ph:3,name:'Write the SRC page',cls:'frontier',tools:['GPT-6.2 Sol (medium)'],what:'Writes the SRC (source) page of a paper from the run’s findings, drafted nodes and PDF text (scripts/write_src.py, stage src_write). Batch API only.',tb:'not run in batch02 or batch04',ev:'none',metric:'Added 27 Nov. No cost or accuracy figure yet.',src:'scripts/write_src.py',alt:'A wording task; a smaller model is untested.'},
+{id:'s32',ph:3,name:'Judge each SRC findings bullet',cls:'frontier',tools:['Gemini 4 Neon (medium)'],what:'Judges each Findings bullet of a written SRC page against its EVD node and the extraction (stage src_judge). Not the model that wrote the page (Sol). Batch API only.',tb:'not run in batch02 or batch04',ev:'none',metric:'Added 27 Nov. No cost or accuracy figure yet.',src:'scripts/write_src.py',alt:'Decision models could take part of this; untested.'},
+{id:'s17',ph:4,name:'Rate 67 rows (27 signals and 40 TRIPOD-LLM items)',cls:'frontier',tools:['Gemini 4 Neon (High)','Claude Opus 5.5 (Medium, second rater)','GPT-6.2 Sol (Medium, adjudicates)'],what:'Each row is rated by a model that reads the PDF and cites a quote copied between two anchors. Some rows also depend on a script (links, repositories, statistics checks) or can be read from the TRIPOD-LLM table and the quality appraisal table, which is not in the vault now. JP’s design (28 Nov, now in config/models.json, not yet run): two raters, Neon (high) and Claude Opus 5.5 (medium), rate each row blind, and Sol (medium) adjudicates the rows where they differ. What ran on 27 Nov was one Neon rater, with Sol rating only the rows where Neon was unsure.',cost:1.2,cb:'e',cr:'Estimate for the two-rater plan: about $1.1 to $1.3 per paper (Opus at batch prices is a third dearer than Neon per token but runs at lower effort, and Sol only reads disagreements). Measured for the one-rater run: Neon $0.94 (batch02, 2 papers) and $1.03 (batch04, 2 papers); Sol on unsure rows $0.10 and $0.24; about $0.58 per paper. Two raters with an adjudicator measured $1.0 to $1.2 per paper in the 26 Nov runs, which is the likely cost of JP’s design.',time:778,tb:'Neon 415 seconds and Sol 190 seconds (batch02); Neon 381 and Sol 570 (batch04), start to end of the final attempt; the recorded elapsed times are longer for Neon (623 and 1,104 seconds) because they include retries',tu:' per batch',ev:'none',metric:'One-rater run: Neon was unsure or gave an invalid answer on 11 of 268 rows (4%); Sol decided 9 of them and 2 were left for a person. With one rater there is no second opinion to compare, so these runs have no agreement figure. The only measured agreement is from 26 Nov with two raters (24 to 25 of 27 signals).',src:'QS and TRIPOD tabs',alt:'JP chose Opus 5.5 at medium effort on 28 Nov so the sheet columns stay Neon, Opus and Sol. Opus comes from a different developer than Neon (Google) and Sol (OpenAI, the adjudicator). Not run yet, so cost, time and agreement are still unmeasured; JP accepts higher cost and time.'},
+{id:'s18',ph:4,name:'Copy quotes from the PDF between anchors',cls:'script',tools:['PyMuPDF (text_between)'],what:'Raters give a page and the first and last words; the code copies the exact text between them.',cost:0,cb:'m',tb:'seconds',ev:'verified',metric:'Earlier pilot: 4 quotes not found across 4 papers (all Woelfle). Not recomputed for the single-rater runs.',src:'QS tabs',alt:'Already code.'},
+{id:'s19',ph:4,name:'Provenance, links and repositories',cls:'service',tools:['OpenAlex','Crossref','DOAJ','OpenCitations','GitHub API','Software Heritage','Zenodo','DataCite'],what:'Retraction status with ORCID matching, links alive, code and data repositories, FAIR parts, registration, funders and affiliations.',cost:0,cb:'m',time:20,tb:'4 to 35 seconds per paper',ev:'none',metric:'Hand checks of 2 items per paper found 8 problems; all fixed.',src:'QS tabs, Code-only check rows',alt:'Free web services; no model needed.'},
+{id:'s20',ph:4,name:'Statistics checks (18 scripted)',cls:'script',tools:['stat_checks.py'],what:'Percent sums, GRIM, interval containment, F1 from precision and recall, p from t and df, and others, on the paper’s own numbers.',cost:0,cb:'m',time:null,tb:'seconds',ev:'verified',metric:'26 to 148 passages examined per paper; 0 clues in the four pilot papers.',src:'QS tabs',alt:'Already code.'},
+{id:'s21',ph:4,name:'Table cells',cls:'script',tools:['PyMuPDF find_tables with symbol repair','Marker and MinerU (benchmark only)'],what:'Reads table cells from the text layer, turns rotated pages upright, repairs symbol problems; MinerU and Marker run beside it for comparison.',cost:0,cb:'m',time:1.3,tb:'0.28 s per page PyMuPDF; 0.32 Marker; 1.78 MinerU',ev:'verified',metric:'431 of 463 verified table values found (93.1%) after repair; MinerU 431. The approved scoring rule (captions, footnotes and any cell) is expected to give about 97%.',src:'table-parsers/RESULTS.md',alt:'Already code; MinerU is a fallback.'},
+{id:'s22',ph:5,name:'First pass on every item',cls:'decision',tools:['Liquid d1.2-ultra (d1.3-ultra when the API accepts it)','Perplexity Decider 1.3','Baseten bison-1'],what:'Judges each PICOST slot, question rewording, claim, caveat and quality rating against its passage. Three decision models vote; bison-1 and Perplexity read text only.',cost:0.005,cb:'m',time:0,tb:'seconds',ev:'agree',metric:'Each item is scored by three decision models, and by a judge (Sol or Neon) when they disagree. Of 975 items from the latest run of each paper, most voters supported 832 (85%), most voters scored 121 (12%) below 0.5 because the checked sentence says something its passage does not show, and 22 (2%) were tied. Not supported does not mean the paper is wrong; JP reads these first. Examples are in the section below. Perplexity and Liquid agree on PICOST 96% (406 of 422), quote text 99% (202 of 204), quality ratings 83% (163 of 196), claims 86%, caveats 95% and questions 85%.',src:'Verification tab',alt:'Already cheap.'},
+{id:'s23',ph:5,name:'Judge only where they disagree',cls:'frontier',tools:['GPT-6.2 Sol (judge)','Gemini 4 Neon (judges Sol’s items)'],what:'Called when the decision models differ (quality ratings: always). A model never checks its own work: Sol judges items Neon produced, Neon judges items Sol produced, and a quality rating goes to whichever of the two did not rate it.',cost:0.09,cb:'m',cr:'$0.15 in batch02 (2 papers) and $0.20 in batch04 (2 papers)',time:21,tb:'17 seconds (batch02) and 25 seconds (batch04), standard mode',tu:' per run',ev:'agree',metric:'The judge was called for 475 of 975 items (49%).',src:'Verification tab',alt:'A cheaper judge is a candidate; untested.'},
+{id:'s24',ph:5,name:'Digits on screenshots',cls:'decision',tools:['Liquid d1.2-ultra (image input)'],what:'Compares every digit of a quote with the highlighted screenshot.',cost:0.005,cb:'m',tb:'seconds',ev:'verified',metric:'In the latest runs, 227 of 229 image comparisons were judged correct and 2 failed. Earlier test: separated correct quotes from quotes with one digit changed (60 quotes, area under the curve 1.0).',src:'Verification tab',alt:'Already a cheap model.'},
+{id:'s25',ph:5,name:'Third voting model (bison-1)',cls:'decision',tools:['Baseten bison-1 (31B, text)'],what:'Votes on text items next to Perplexity and Liquid (JP, 27 Nov). Before 27 Nov it only scored items beside the voters.',cost:0.003,cb:'e',cr:'$0.10 per million tokens',tb:'seconds',ev:'agree',metric:'It voted on 468 of 975 items in the latest runs and agrees with Liquid d1.2-ultra on 308 of 356 text items (87%) where both scored.',src:'Verification tab',alt:'The weights are 65 GB; running them locally on another device is planned.'},
+{id:'s27',ph:6,name:'Group research questions',cls:'embed',tools:['EmbeddingGemma 2 (local)','Gemini 4 Neon (grouping)'],what:'Clusters similar questions across papers and proposes a nested set.',cost:0.02,cb:'e',tb:'seconds to minutes',ev:'none',metric:'Threshold 0.92 not validated; JP reviews the groups.',src:'Question groups tab',alt:'Harrier-OSS (already local) is a candidate to compare on clustering.'},
+{id:'s28',ph:6,name:'Build review sheets',cls:'script',tools:['openpyxl','Pillow','Google Drive and Sheets connectors'],what:'Writes one workbook per run with images, hover notes and JP columns, then uploads it.',cost:0,cb:'m',time:null,tb:'about 5 minutes per run',ev:'none',metric:'No accuracy figure.',src:'scripts/run_to_gsheet.py',alt:'Already code.'},
+{id:'s29',ph:6,name:'JP validates in the sheet',cls:'human',tools:['JP'],what:'Labels the queue (claims, caveats, quality ratings, rewordings) and judges the extractions.',cost:null,cb:'m',time:null,tb:'JP’s time; not recorded',ev:'verified',metric:'Becomes the ground truth that every agreement figure here lacks.',src:'Verification tab, columns S and T',alt:'Not replaceable.'},
+{id:'s30',ph:6,name:'Vault, repository and web app',cls:'script',tools:['git and GitHub CLI','Next.js app'],what:'Validated output enters the vault, the repository and the LIVES site.',cost:0,cb:'m',time:null,tb:'minutes',ev:'none',metric:'Only after JP’s validation.',src:'Welcome.md',alt:'Already code.'}
+];
+const MODELS=[
+['Gemini 4 Neon','frontier','Google','US','$3 in, $15 out ($1.50, $7.50 batch)','s02, s15, s16, s17, s23, s27, s32'],
+['GPT-6.2 Sol','frontier','OpenAI','US','$2 in, $10 out ($1, $5 batch)','s04, s06, s09, s11, s17 (adjudicates), s23, s31'],
+['Claude Sonnet 5.5','frontier','Anthropic','US','$2 in, $10 out ($1, $5 batch)','s07, s10'],
+['Claude Opus 5.5','frontier','Anthropic','US','$4 in, $20 out ($2, $10 batch)','s17 (second rater, medium)'],
+['Liquid d1.2-ultra','decision','Liquid AI','US','$0.042 in','s05, s08, s22, s24'],
+['Liquid d1.3-ultra','decision','Liquid AI','US','$0.042 in (not confirmed; the API returned “model does not exist” on 27 Nov)','s22 (when the API accepts it)'],
+['Perplexity Decider 1.3','decision','Perplexity','US','$0.02 in','s08, s22'],
+['Baseten bison-1','decision','Baseten (Base Labs)','US','$0.10 per million tokens','s22, s25'],
+['EmbeddingGemma 2','embed','Google','local','free, runs on this machine','s27'],
+['PyMuPDF','script','Artifex','local','free (AGPL)','s01, s03, s05, s18, s21'],
+['Marker, MinerU','script','open source','local','free; 0.32 and 1.78 s per page','s21 (benchmark)'],
+['OpenAlex, Crossref, GitHub API and others','service','various','web','free','s19']
+];
+const $=(s,e=document)=>e.querySelector(s), $$=(s,e=document)=>[...e.querySelectorAll(s)];
+const st={metric:'cost',cls:new Set(Object.keys(CLASSES)),ph:new Set(PHASES.map((_,i)=>i)),q:'',sel:null};
+const maxCost=Math.max(...S.map(s=>s.cost||0));
+const money=v=>v===undefined?'not measured yet':v==null?'JP’s time':v===0?'$0':v<0.01?'under $0.01':'$'+v.toFixed(2);
+const timeTxt=s=>s.time==null?'not recorded':s.time>=120?(s.time/60).toFixed(0)+' min':s.time<10?s.time.toFixed(1)+' s':Math.round(s.time)+' s';
+function mk(tag,attrs={},kids=[]){const e=document.createElement(tag);for(const[k,v]of Object.entries(attrs)){if(k==='text')e.textContent=v;else if(k==='style')e.style.cssText=v;else if(k.startsWith('on'))e.addEventListener(k.slice(2),v);else e.setAttribute(k,v)}for(const c of [].concat(kids))if(c)e.append(c);return e}
+function matches(s){if(!st.cls.has(s.cls)||!st.ph.has(s.ph))return false;if(!st.q)return true;const t=(s.name+' '+s.tools.join(' ')+' '+s.what+' '+CLASSES[s.cls].n).toLowerCase();return st.q.toLowerCase().split(/\s+/).every(w=>t.includes(w))}
+function controls(){
+  const gm=$('#gMetric');[['cost','Cost'],['time','Time'],['ev','Accuracy evidence']].forEach(([k,l])=>gm.append(mk('button',{class:'chip','aria-pressed':String(st.metric===k),'data-k':k,onclick:()=>{st.metric=k;controlsState();render()},text:l})));
+  const gc=$('#gClass');Object.entries(CLASSES).forEach(([k,v])=>gc.append(mk('button',{class:'chip','aria-pressed':'true','data-c':k,onclick:()=>{st.cls.has(k)?st.cls.delete(k):st.cls.add(k);if(!st.cls.size)Object.keys(CLASSES).forEach(x=>st.cls.add(x));controlsState();render()}},[mk('i',{style:'background:'+v.c}),v.n])));
+  const gp=$('#gPhase');PHASES.forEach((p,i)=>gp.append(mk('button',{class:'chip','aria-pressed':'true','data-p':i,onclick:()=>{st.ph.has(i)?st.ph.delete(i):st.ph.add(i);if(!st.ph.size)PHASES.forEach((_,j)=>st.ph.add(j));controlsState();render()},text:(i+1)+' '+p.split(' and ')[0]})));
+  $('#q').addEventListener('input',e=>{st.q=e.target.value.trim();render()});
+  $('#reset').addEventListener('click',()=>{st.metric='cost';st.cls=new Set(Object.keys(CLASSES));st.ph=new Set(PHASES.map((_,i)=>i));st.q='';$('#q').value='';controlsState();render()});
+}
+function controlsState(){$$('#gMetric .chip').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.k===st.metric)));$$('#gClass .chip').forEach(b=>b.setAttribute('aria-pressed',String(st.cls.has(b.dataset.c))));$$('#gPhase .chip').forEach(b=>b.setAttribute('aria-pressed',String(st.ph.has(+b.dataset.p))))}
+function tip(html,ev){const t=$('#tip');t.innerHTML=html;t.style.display='block';const r=t.getBoundingClientRect();let x=ev.clientX+14,y=ev.clientY+14;if(x+r.width>innerWidth-8)x=ev.clientX-r.width-14;if(y+r.height>innerHeight-8)y=ev.clientY-r.height-14;t.style.left=Math.max(8,x)+'px';t.style.top=Math.max(8,y)+'px'}
+function untip(){$('#tip').style.display='none'}
+function stepTip(s){return `<b>${esc(s.name)}</b><br>${esc(CLASSES[s.cls].n)}<br>Cost: ${money(s.cost)} per paper${s.cb==='e'?' (estimate)':''}<br>Time: ${esc(timeTxt(s))}<br>Evidence: ${esc(EV[s.ev].n)}`}
+function esc(x){return String(x).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+function renderMap(){
+  const map=$('#map');map.replaceChildren();
+  PHASES.forEach((p,i)=>{
+    const steps=S.filter(s=>s.ph===i);const col=mk('div',{class:'ph'});
+    col.append(mk('div',{class:'phh'},[mk('div',{text:(i+1)+'. '+p}),mk('span',{text:steps.filter(matches).length+'/'+steps.length})]));
+    steps.forEach(s=>{
+      const on=matches(s);const cc=CLASSES[s.cls].c;
+      let barW,valTxt;
+      if(st.metric==='cost'){barW=s.cost==null?0:Math.max(s.cost>0?4:0,Math.sqrt(s.cost/maxCost)*100);valTxt=[money(s.cost),s.cb==='e'?' estimate':' per paper']}
+      else if(st.metric==='time'){barW=s.time==null?0:Math.max(4,Math.min(100,Math.log10(s.time+1)/Math.log10(1200)*100));valTxt=[timeTxt(s),s.time==null?'':(s.tu||' per paper')]}
+      else{barW=EV[s.ev].w;valTxt=[EV[s.ev].n,'']}
+      const bar=mk('div',{class:'bar'+(st.metric==='ev'?' ev':''),style:`--evc:${EV[s.ev].c}`},[mk('s',{style:`width:${barW}%`})]);
+      const card=mk('button',{class:'card'+(on?'':' dim'),style:'--cc:'+cc,'aria-pressed':String(st.sel===s.id),'aria-label':s.name+', '+CLASSES[s.cls].n,onclick:()=>{st.sel=s.id;render();document.getElementById('sheet').scrollIntoView({block:'nearest',behavior:'smooth'})},onmousemove:e=>tip(stepTip(s),e),onmouseleave:untip,onfocus:e=>{},onblur:untip},[mk('span',{class:'t',text:s.name}),mk('span',{class:'m',text:s.tools.join(', ')}),bar,mk('span',{class:'val'},[valTxt[0],mk('em',{text:valTxt[1]})])]);
+      col.append(card)});
+    map.append(col)});
+  const lg=$('#legend');lg.replaceChildren();Object.values(CLASSES).forEach(v=>lg.append(mk('span',{},[mk('i',{style:'background:'+v.c}),v.n])));
+  if(st.metric==='ev')Object.values(EV).forEach(v=>lg.append(mk('span',{},[mk('i',{style:'background:'+v.c}),v.n])));
+}
+function renderSheet(){
+  const el=$('#sheet');el.replaceChildren();const s=S.find(x=>x.id===st.sel);
+  if(!s){el.append(mk('h3',{text:'Choose a step'}),mk('p',{class:'sub',text:'Click any step card to see what it does, which model or tool runs it, what it costs, how long it takes and what its accuracy figure rests on.'}),
+    mk('p',{class:'sub',text:'Filter by tool type to see where frontier models are used and where scripts, decision models or embedding models already do the work.'}));return}
+  const cc=CLASSES[s.cls];
+  el.append(mk('h3',{text:s.name}),mk('div',{},[mk('span',{class:'tag',style:`border-color:${cc.c};color:${cc.c}`,text:cc.n}),mk('span',{class:'tag',text:'Phase '+(s.ph+1)+': '+PHASES[s.ph]})]),mk('p',{style:'margin:8px 0 0',text:s.what}));
+  const dl=mk('dl',{class:'kv'});const add=(k,v)=>{dl.append(mk('dt',{text:k}),mk('dd',{},[].concat(v)))};
+  add('Runs on',s.tools.join('; '));
+  add('Cost per paper',money(s.cost)+(s.cb==='e'?' (estimate)':s.cost==null?'':' (measured)')+(s.cr?'. '+s.cr:''));
+  add('Time',timeTxt(s)+(s.tb?'. '+s.tb:''));
+  add('Evidence',[mk('span',{class:'dot',style:'background:'+EV[s.ev].c}),EV[s.ev].n]);
+  add('Result',s.metric);
+  add('Where to look',s.src);
+  el.append(dl,mk('div',{class:'note'},[mk('b',{text:'Could an open or cheaper model do this? '}),s.alt,mk('br'),mk('em',{text:'Assessment, not a test.'})]));
+}
+function costChart(){
+  const data=S.filter(s=>s.cost!=null&&s.cost>0&&matches(s));const host=$('#costChart');host.replaceChildren();
+  if(!data.length){host.append(mk('p',{class:'sub',text:'No step with a cost matches the filters.'}));return}
+  const W=Math.max(320,host.clientWidth||900),ml=W<560?150:240,mr=70,rh=20,h=data.length*rh+30;const mx=Math.max(...data.map(d=>d.cost))*1.08;
+  const ns='http://www.w3.org/2000/svg';const svg=document.createElementNS(ns,'svg');svg.setAttribute('viewBox',`0 0 ${W} ${h}`);svg.setAttribute('width','100%');svg.setAttribute('role','img');svg.setAttribute('aria-label','Cost per paper by pipeline step');
+  const x=v=>ml+(W-ml-mr)*v/mx;
+  [0,.25,.5,.75,1].forEach(f=>{const v=mx*f;const l=document.createElementNS(ns,'line');l.setAttribute('x1',x(v));l.setAttribute('x2',x(v));l.setAttribute('y1',4);l.setAttribute('y2',h-22);l.setAttribute('stroke','var(--line)');svg.append(l);const t=document.createElementNS(ns,'text');t.setAttribute('x',x(v));t.setAttribute('y',h-6);t.setAttribute('text-anchor','middle');t.textContent='$'+v.toFixed(2);svg.append(t)});
+  data.forEach((d,i)=>{const y=6+i*rh;const g=document.createElementNS(ns,'g');g.style.cursor='pointer';
+    const lab=document.createElementNS(ns,'text');lab.setAttribute('x',ml-8);lab.setAttribute('y',y+13);lab.setAttribute('text-anchor','end');let nm=d.name;const maxc=Math.floor((ml-14)/5.6);if(nm.length>maxc)nm=nm.slice(0,maxc-1)+'…';lab.textContent=nm;g.append(lab);
+    const r=document.createElementNS(ns,'rect');r.setAttribute('x',ml);r.setAttribute('y',y+2);r.setAttribute('height',rh-6);r.setAttribute('width',Math.max(2,x(d.cost)-ml));r.setAttribute('rx',2);r.style.fill=CLASSES[d.cls].c;r.style.opacity=d.cb==='e'?.55:1;g.append(r);
+    const vt=document.createElementNS(ns,'text');vt.setAttribute('x',x(d.cost)+5);vt.setAttribute('y',y+13);vt.textContent='$'+d.cost.toFixed(2)+(d.cb==='e'?' est.':'');g.append(vt);
+    g.addEventListener('mousemove',e=>tip(stepTip(d),e));g.addEventListener('mouseleave',untip);g.addEventListener('click',()=>{st.sel=d.id;render()});svg.append(g)});
+  host.append(svg);
+}
+function classChart(){
+  const tot={};S.forEach(s=>{if(s.cost)tot[s.cls]=(tot[s.cls]||0)+s.cost});const sum=Object.values(tot).reduce((a,b)=>a+b,0);
+  const host=$('#classChart');host.replaceChildren();
+  const fr=(tot.frontier||0)/sum;$('#classSub').textContent=`Frontier models account for $${(tot.frontier||0).toFixed(2)} of $${sum.toFixed(2)} per paper (${Math.round(fr*100)}%) across the steps with a cost. Decision models, embedding models and scripts together are under $${(sum-(tot.frontier||0)).toFixed(2)}. Estimates are included where marked.`;
+  const bar=mk('div',{style:'display:flex;height:34px;border-radius:6px;overflow:hidden;margin:4px 0 10px;border:1px solid var(--line)',role:'img','aria-label':'Share of cost by tool type'});
+  Object.entries(tot).sort((a,b)=>b[1]-a[1]).forEach(([k,v])=>bar.append(mk('div',{style:`width:${v/sum*100}%;background:${CLASSES[k].c};min-width:2px`,onmousemove:e=>tip(`<b>${esc(CLASSES[k].n)}</b><br>$${v.toFixed(2)} per paper, ${(v/sum*100).toFixed(1)}%`,e),onmouseleave:untip})));
+  host.append(bar);
+  const lg=mk('div',{class:'legend',style:'margin-bottom:6px'});Object.entries(tot).sort((a,b)=>b[1]-a[1]).forEach(([k,v])=>lg.append(mk('span',{},[mk('i',{style:'background:'+CLASSES[k].c}),`${CLASSES[k].n}: $${v.toFixed(2)}`])));host.append(lg);
+  const fm={};S.filter(s=>s.cls==='frontier'&&s.cost).forEach(s=>{const n=s.tools.length;s.tools.forEach(t=>{const k=t.replace(/ \(.*\)/,'');fm[k]=(fm[k]||0)+s.cost/n})});
+  host.append(mk('p',{class:'sub',style:'margin-top:10px',text:'Frontier cost split evenly across the models named in each step (an approximation; the call logs give exact amounts per call):'}));
+  const l2=mk('div',{class:'legend'});Object.entries(fm).sort((a,b)=>b[1]-a[1]).forEach(([k,v])=>l2.append(mk('span',{},[`${k}: $${v.toFixed(2)}`])));host.append(l2);
+}
+function tables(){
+  const t=$('#evTable');t.replaceChildren();const hd=mk('tr',{},['Step','Tool type','Evidence','What the figure says'].map(h=>mk('th',{text:h})));t.append(mk('thead',{},[hd]));
+  const tb=mk('tbody');S.filter(matches).forEach(s=>tb.append(mk('tr',{style:'cursor:pointer',onclick:()=>{st.sel=s.id;render();scrollTo({top:0,behavior:'smooth'})}},[mk('td',{text:s.name}),mk('td',{},[mk('span',{class:'dot',style:'background:'+CLASSES[s.cls].c}),CLASSES[s.cls].n]),mk('td',{},[mk('span',{class:'dot',style:'background:'+EV[s.ev].c}),EV[s.ev].n]),mk('td',{text:s.metric})])));t.append(tb);
+  const m=$('#modTable');m.replaceChildren();m.append(mk('thead',{},[mk('tr',{},['Model or tool','Type','Developer','Country','Price','Steps'].map((h,i)=>mk('th',{text:h,onclick:()=>{MODELS.sort((a,b)=>String(a[i]).localeCompare(String(b[i])));tables()}})))]));
+  const mb=mk('tbody');MODELS.forEach(r=>mb.append(mk('tr',{},[mk('td',{text:r[0]}),mk('td',{},[mk('span',{class:'dot',style:'background:'+CLASSES[r[1]].c}),CLASSES[r[1]].n]),mk('td',{text:r[2]}),mk('td',{text:r[3]}),mk('td',{text:r[4]}),mk('td',{text:r[5]})])));m.append(mb);
+}
+function kpis(){
+  const k=$('#kpis');k.replaceChildren();const costed=S.filter(s=>s.cost);const total=costed.reduce((a,s)=>a+s.cost,0);const fr=costed.filter(s=>s.cls==='frontier').reduce((a,s)=>a+s.cost,0);
+  const meas=S.filter(s=>s.ev!=='none').length;
+  [[`${S.length}`,'steps in 7 phases'],[`$${total.toFixed(2)}`,'per paper, measured plus marked estimates'],[`${Math.round(fr/total*100)}%`,'of that cost is frontier models'],[`${S.filter(s=>s.cls==='frontier').length} of ${S.length}`,'steps run on a frontier model'],[`0 of ${S.length}`,'steps scored against JP’s labels yet']].forEach(([a,b])=>k.append(mk('div',{class:'kpi'},[mk('b',{text:a}),mk('span',{text:b})])));
+  $('#lede').textContent=`The pipeline reads a research paper, extracts and checks its evidence, drafts nodes, rates quality signals and the TRIPOD-LLM table, and waits for JP to validate in the review sheets. ${S.filter(s=>s.cls==='frontier').length} of the ${S.length} steps use a frontier model for the work that decides accuracy; scripts, free web services, decision models and an embedding model do the rest.`;
+}
+
+const TIMES=[{"run": "batch02", "ph": 1, "stage": "Extract findings", "mode": "batch", "n": 4, "s": 648, "el": null, "cost": 1.7499, "start": "01:12:42", "end": "01:23:30"}, {"run": "batch02", "ph": 1, "stage": "Read quotes from screenshots", "mode": "standard", "n": 3, "s": 87, "el": null, "cost": 0.5112, "start": "01:29:23", "end": "01:30:50"}, {"run": "batch02", "ph": 1, "stage": "Second reading", "mode": "batch", "n": 3, "s": 528, "el": null, "cost": 0.3313, "start": "01:30:50", "end": "01:39:38"}, {"run": "batch02", "ph": 1, "stage": "Settle disagreements", "mode": "batch", "n": 3, "s": 679, "el": null, "cost": 0.3373, "start": "01:39:38", "end": "01:50:57"}, {"run": "batch02", "ph": 2, "stage": "Screenshot check of findings", "mode": "standard", "n": 2, "s": 25, "el": null, "cost": 0.1685, "start": "01:51:44", "end": "01:52:09"}, {"run": "batch02", "ph": 2, "stage": "Settle disputes (screenshot)", "mode": "standard", "n": 2, "s": 14, "el": null, "cost": 0.0801, "start": "01:52:09", "end": "01:52:23"}, {"run": "batch02", "ph": 3, "stage": "First drafts", "mode": "batch", "n": 2, "s": 290, "el": null, "cost": 0.1847, "start": "01:52:23", "end": "01:57:13"}, {"run": "batch02", "ph": 3, "stage": "Node-detail check", "mode": "batch", "n": 2, "s": 170, "el": null, "cost": 0.4045, "start": "01:57:13", "end": "02:00:03"}, {"run": "batch02", "ph": 3, "stage": "Rework low-scoring EVDs", "mode": "standard", "n": 1, "s": 32, "el": null, "cost": 0.2681, "start": "02:00:07", "end": "02:00:39"}, {"run": "batch02", "ph": 4, "stage": "Rate quality rows (Neon)", "mode": "batch", "n": 2, "s": 415, "el": 623, "cost": 0.9407, "start": "02:00:42", "end": "02:07:37"}, {"run": "batch02", "ph": 4, "stage": "Sol rates unsure rows", "mode": "batch", "n": 2, "s": 190, "el": null, "cost": 0.1036, "start": "02:07:38", "end": "02:10:48"}, {"run": "batch02", "ph": 5, "stage": "Judge disagreements", "mode": "standard", "n": 2, "s": 17, "el": null, "cost": 0.15, "start": "02:12:28", "end": "02:12:45"}, {"run": "batch02", "ph": 4, "stage": "Statistics checks (script)", "mode": "script", "n": 2, "s": 29, "el": null, "cost": null, "start": null, "end": null}, {"run": "batch04", "ph": 1, "stage": "Extract findings", "mode": "batch", "n": 2, "s": 512, "el": null, "cost": 0.861, "start": "02:36:11", "end": "02:44:43"}, {"run": "batch04", "ph": 1, "stage": "Read quotes from screenshots", "mode": "standard", "n": 2, "s": 53, "el": null, "cost": 0.3191, "start": "02:50:14", "end": "02:51:07"}, {"run": "batch04", "ph": 1, "stage": "Second reading", "mode": "batch", "n": 2, "s": 249, "el": null, "cost": 0.2692, "start": "02:51:07", "end": "02:55:16"}, {"run": "batch04", "ph": 1, "stage": "Settle disagreements", "mode": "batch", "n": 2, "s": 140, "el": null, "cost": 0.2966, "start": "02:55:16", "end": "02:57:36"}, {"run": "batch04", "ph": 2, "stage": "Screenshot check of findings", "mode": "standard", "n": 2, "s": 16, "el": null, "cost": 0.1539, "start": "02:57:42", "end": "02:57:58"}, {"run": "batch04", "ph": 2, "stage": "Settle disputes (screenshot)", "mode": "standard", "n": 2, "s": 12, "el": null, "cost": 0.0907, "start": "02:57:58", "end": "02:58:10"}, {"run": "batch04", "ph": 3, "stage": "First drafts", "mode": "batch", "n": 2, "s": 103, "el": null, "cost": 0.1744, "start": "02:58:10", "end": "02:59:53"}, {"run": "batch04", "ph": 3, "stage": "Node-detail check", "mode": "batch", "n": 2, "s": 246, "el": 492, "cost": 0.4024, "start": "02:59:53", "end": "03:03:59"}, {"run": "batch04", "ph": 3, "stage": "Node-detail check, retry after an output cutoff", "mode": "batch", "n": 1, "s": 246, "el": null, "cost": 0.1883, "start": "03:03:59", "end": "03:08:05"}, {"run": "batch04", "ph": 3, "stage": "Rework low-scoring EVDs", "mode": "standard", "n": 1, "s": 59, "el": null, "cost": 0.1252, "start": "03:08:10", "end": "03:09:09"}, {"run": "batch04", "ph": 4, "stage": "Rate quality rows (Neon)", "mode": "batch", "n": 2, "s": 381, "el": 1104, "cost": 1.0288, "start": "03:09:10", "end": "03:15:31"}, {"run": "batch04", "ph": 4, "stage": "Sol rates unsure rows", "mode": "batch", "n": 2, "s": 570, "el": null, "cost": 0.2422, "start": "03:15:33", "end": "03:25:03"}, {"run": "batch04", "ph": 5, "stage": "Judge disagreements", "mode": "standard", "n": 2, "s": 25, "el": null, "cost": 0.2006, "start": "03:32:05", "end": "03:32:30"}, {"run": "batch04", "ph": 4, "stage": "Statistics checks (script)", "mode": "script", "n": 2, "s": 15, "el": null, "cost": null, "start": null, "end": null}];
+const PAPERS=[{"paper": "Woelfle 2024", "run": "batch02", "findings": 19, "quotes": 60, "flagged": 11, "ext": 0.4994, "rec": 0.1148, "adj": 0.1237, "dis": 8}, {"paper": "Sarol 2024", "run": "batch02", "findings": 15, "quotes": 50, "flagged": 8, "ext": 0.2798, "rec": 0.0775, "adj": 0.0736, "dis": 4}, {"paper": "Tyser 2024", "run": "batch02", "findings": 17, "quotes": 48, "flagged": 11, "ext": 0.4202, "rec": 0.139, "adj": null, "dis": 7}, {"paper": "Bougie 2024", "run": "batch04", "findings": 19, "quotes": 53, "flagged": 15, "ext": 0.4744, "rec": 0.1606, "adj": 0.1723, "dis": 11}, {"paper": "Tyser 2024", "run": "batch04", "findings": 18, "quotes": 48, "flagged": 11, "ext": 0.3866, "rec": 0.1085, "adj": 0.1243, "dis": 7}];
+const RUNCOL={batch02:'var(--accent)',batch04:'var(--c-frontier)'};
+const PHCOL=['var(--ink2)','var(--c-script)','var(--accent)','var(--c-embed)','var(--c-human)','var(--c-frontier)','var(--c-service)'];
+const fmtS=v=>v>=120?(v/60).toFixed(1)+' min':Math.round(v)+' s';
+function svgEl(ns,tag,a){const e=document.createElementNS(ns,tag);for(const[k,v]of Object.entries(a))e.setAttribute(k,v);return e}
+function timeCharts(){
+  const ns='http://www.w3.org/2000/svg';
+  const host=$('#timeRun');host.replaceChildren();
+  const W=Math.max(320,host.clientWidth||900),ml=W<560?96:150,mr=24,rh=34;
+  const runs=['batch02','batch04'];
+  const tot=Object.fromEntries(runs.map(r=>[r,TIMES.filter(t=>t.run===r).reduce((a,t)=>a+t.s,0)]));const mx=Math.max(...Object.values(tot))*1.04;
+  const svg=svgEl(ns,'svg',{viewBox:`0 0 ${W} ${runs.length*rh+34}`,width:'100%',role:'img','aria-label':'Wall-clock time per run, by phase'});
+  const x=v=>ml+(W-ml-mr)*v/mx;
+  [0,.25,.5,.75,1].forEach(f=>{const v=mx*f;svg.append(svgEl(ns,'line',{x1:x(v),x2:x(v),y1:2,y2:runs.length*rh+4,stroke:'var(--line)'}));const t=svgEl(ns,'text',{x:x(v),y:runs.length*rh+22,'text-anchor':'middle'});t.textContent=fmtS(v);svg.append(t)});
+  runs.forEach((r,i)=>{const y=6+i*rh;const lab=svgEl(ns,'text',{x:ml-8,y:y+16,'text-anchor':'end'});lab.textContent=r+' ('+fmtS(tot[r])+')';svg.append(lab);
+    let acc=0;[1,2,3,4,5].forEach(p=>{const v=TIMES.filter(t=>t.run===r&&t.ph===p).reduce((a,t)=>a+t.s,0);if(!v)return;
+      const rc=svgEl(ns,'rect',{x:x(acc),y:y+2,width:Math.max(1,x(acc+v)-x(acc)),height:rh-12,fill:PHCOL[p]});
+      rc.style.cursor='default';rc.addEventListener('mousemove',e=>tip(`<b>${esc(r)}, phase ${p+1}: ${esc(PHASES[p])}</b><br>${fmtS(v)} of wall-clock time`,e));rc.addEventListener('mouseleave',untip);svg.append(rc);acc+=v})});
+  host.append(svg);
+  const lg=mk('div',{class:'legend'});[1,2,3,4,5].forEach(p=>lg.append(mk('span',{},[mk('i',{style:'background:'+PHCOL[p]}),(p+1)+'. '+PHASES[p]])));host.append(lg);
+  const h2=$('#timeStrip');h2.replaceChildren();
+  const rows=[1,2,3,4,5],ml2=W<560?110:230,rh2=30,xmax=Math.max(...TIMES.map(t=>t.s/t.n))*1.15;
+  const sv=svgEl(ns,'svg',{viewBox:`0 0 ${W} ${rows.length*rh2+40}`,width:'100%',role:'img','aria-label':'Seconds per paper by phase'});
+  const lx=v=>ml2+(W-ml2-mr)*Math.log10(v+1)/Math.log10(xmax+1);
+  [0,10,30,100,300].filter(v=>v<xmax).forEach(v=>{sv.append(svgEl(ns,'line',{x1:lx(v),x2:lx(v),y1:2,y2:rows.length*rh2+4,stroke:'var(--line)'}));const t=svgEl(ns,'text',{x:lx(v),y:rows.length*rh2+22,'text-anchor':'middle'});t.textContent=fmtS(v);sv.append(t)});
+  rows.forEach((p,i)=>{const y=6+i*rh2;const lab=svgEl(ns,'text',{x:ml2-8,y:y+17,'text-anchor':'end'});let nm=(p+1)+'. '+PHASES[p];const mc=Math.floor((ml2-14)/5.6);if(nm.length>mc)nm=nm.slice(0,mc-1)+'…';lab.textContent=nm;sv.append(lab);
+    TIMES.filter(t=>t.ph===p).forEach(t=>{const c=svgEl(ns,'circle',{cx:lx(t.s/t.n),cy:y+13,r:6,fill:RUNCOL[t.run],'fill-opacity':.8,stroke:'var(--panel)'});
+      c.addEventListener('mousemove',e=>tip(`<b>${esc(t.stage)}</b><br>${esc(t.run)}, ${esc(t.mode)}, ${t.n} paper(s)<br>${fmtS(t.s)} in total, about ${fmtS(t.s/t.n)} per paper`,e));c.addEventListener('mouseleave',untip);sv.append(c)})});
+  h2.append(sv);const l2=mk('div',{class:'legend'});Object.entries(RUNCOL).forEach(([k,v])=>l2.append(mk('span',{},[mk('i',{style:'background:'+v}),k])));h2.append(l2);
+}
+function timeTable(){
+  const t=$('#timeTable');t.replaceChildren();
+  t.append(mk('thead',{},[mk('tr',{},['Run','Phase','Stage','Mode','Papers','Seconds in total','Seconds per paper (average)','Cost','Cost per paper (average)','Note'].map(h=>mk('th',{text:h,style:'cursor:default'})))]));
+  const tb=mk('tbody');
+  TIMES.slice().sort((a,b)=>a.run.localeCompare(b.run)||a.ph-b.ph).forEach(r=>tb.append(mk('tr',{},[mk('td',{text:r.run}),mk('td',{text:(r.ph+1)+'. '+PHASES[r.ph]}),mk('td',{text:r.stage}),mk('td',{text:r.mode}),mk('td',{class:'n',text:String(r.n)}),mk('td',{class:'n',text:String(r.s)}),mk('td',{class:'n',text:(r.s/r.n).toFixed(1)}),mk('td',{class:'n',text:r.cost==null?'':'$'+r.cost.toFixed(2)}),mk('td',{class:'n',text:r.cost==null?'':'$'+(r.cost/r.n).toFixed(2)}),mk('td',{text:(r.start?r.start+' to '+r.end+' UTC':'')+(r.el?'; recorded elapsed '+r.el+' s (includes retries)':'')})])));
+  t.append(tb);
+}
+function paperTable(){
+  const t=$('#paperTable');t.replaceChildren();
+  t.append(mk('thead',{},[mk('tr',{},['Paper','Run','Findings','Quotes','Flagged for second reading','Sol and Neon disagree','Extraction cost','Second reading cost','Settling cost','Time'].map(h=>mk('th',{text:h,style:'cursor:default'})))]));
+  const f=v=>v==null?'':'$'+v.toFixed(2);const tb=mk('tbody');
+  PAPERS.forEach(r=>tb.append(mk('tr',{},[mk('td',{text:r.paper}),mk('td',{text:r.run}),mk('td',{class:'n',text:r.findings==null?'':String(r.findings)}),mk('td',{class:'n',text:r.quotes==null?'':String(r.quotes)}),mk('td',{class:'n',text:r.flagged==null?'':String(r.flagged)}),mk('td',{class:'n',text:r.dis==null?'':String(r.dis)}),mk('td',{class:'n',text:f(r.ext)}),mk('td',{class:'n',text:f(r.rec)}),mk('td',{class:'n',text:f(r.adj)}),mk('td',{text:'not recorded'})])));
+  t.append(tb);
+}
+function render(){renderMap();renderSheet();costChart();classChart();timeCharts();timeTable();paperTable();tables()}
+controls();kpis();render();
+let rz;addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(()=>{costChart();timeCharts()},120)});
+</script>

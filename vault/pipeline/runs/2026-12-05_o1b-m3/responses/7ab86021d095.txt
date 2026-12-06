@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F32",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "Column headers, the F1-macro label, the GPT-3 parameter count, RoBERTa fine-tuning details, and an explicit random baseline.",
+      "reason": "The full highlighted RoBERTa row matches the quote, and its last three scores are 53.14, 49.90, and 53.81, all close to 50%."
+    }
+  ]
+}

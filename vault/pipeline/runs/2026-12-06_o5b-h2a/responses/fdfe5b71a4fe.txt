@@ -1,0 +1,369 @@
+{
+  "nodes": [
+    {
+      "id": "E-F18",
+      "type": "EVD",
+      "source_id": "F18",
+      "tier": "secondary",
+      "statement": "GPT-4o, Gemini 2.0 Flash, DeepSeek V3, and QWEN 2.5 Max assessed 20 health sciences systematic reviews from Innocenti et al. with ROBIS; some rated bias lower than experts, and QWEN 2.5 Max used an invalid label (moderate: 90%).",
+      "quote": "A detailed analysis of the responses for each of the 4 LLM chatbots (Figure 1), for the selected sample of SRs, showed that, in multiple cases, some LLM chatbots underestimated the overall risk of bias or exhibited an almost fixed answer, such as those for QWEN.",
+      "page": 2,
+      "answers_QUE": [],
+      "supports_EVD": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5", "E-F6", "E-F7", "E-F8"],
+      "link_reasons": {
+        "E-F1": "The error analysis adds direction and response patterns to the ROBIS accuracy comparison.",
+        "E-F2": "The error analysis adds direction and response patterns to the ROBIS accuracy comparison.",
+        "E-F3": "The error analysis adds direction and response patterns to the ROBIS accuracy comparison.",
+        "E-F4": "The error analysis adds direction and response patterns to the ROBIS accuracy comparison.",
+        "E-F5": "The error analysis shows what disagreements with experts looked like on ROBIS.",
+        "E-F6": "The error analysis shows what disagreements with experts looked like on ROBIS.",
+        "E-F7": "The error analysis shows what disagreements with experts looked like on ROBIS.",
+        "E-F8": "The error analysis shows what disagreements with experts looked like on ROBIS."
+      }
+    },
+    {
+      "id": "E-F19",
+      "type": "EVD",
+      "source_id": "F19",
+      "tier": "secondary",
+      "statement": "GPT-4o, Gemini 2.0 Flash, DeepSeek V3, and QWEN 2.5 Max assessed 20 health sciences systematic reviews from Minozzi, Matthias, and Bojcic et al. with AMSTAR 2; some rated confidence higher than experts or gave nearly fixed ratings.",
+      "quote": "A detailed analysis of the responses for each of the 4 LLM chatbots (Figure 2), for the selected sample of SRs, showed that, in multiple cases, some LLM chatbots overestimate the overall confidence of the results or exhibit an almost fixed answer, such as those for QWEN (moderate, in 90% of the answers for ROBIS).",
+      "page": 2,
+      "answers_QUE": [],
+      "supports_EVD": ["E-F9", "E-F10", "E-F11", "E-F12", "E-F13", "E-F14", "E-F15", "E-F16"],
+      "link_reasons": {
+        "E-F9": "The error analysis adds direction and response patterns to the AMSTAR 2 accuracy comparison.",
+        "E-F10": "The error analysis adds direction and response patterns to the AMSTAR 2 accuracy comparison.",
+        "E-F11": "The error analysis adds direction and response patterns to the AMSTAR 2 accuracy comparison.",
+        "E-F12": "The error analysis adds direction and response patterns to the AMSTAR 2 accuracy comparison.",
+        "E-F13": "The error analysis shows what disagreements with experts looked like on AMSTAR 2.",
+        "E-F14": "The error analysis shows what disagreements with experts looked like on AMSTAR 2.",
+        "E-F15": "The error analysis shows what disagreements with experts looked like on AMSTAR 2.",
+        "E-F16": "The error analysis shows what disagreements with experts looked like on AMSTAR 2."
+      }
+    },
+    {
+      "id": "Q-Q1",
+      "type": "QUE",
+      "source_id": "Q1",
+      "title": "How accurately can LLMs judge the methodological rigor of systematic reviews?",
+      "original_wording": "To explore the performance of 4 large language model (LLM) chatbots for the analysis of 2 of the most commonly used tools for the advanced analysis of systematic reviews (SRs) and meta-analyses."
+    },
+    {
+      "id": "Q-Q2",
+      "type": "QUE",
+      "source_id": "Q2",
+      "title": "How accurately can LLMs judge the methodological rigor of systematic reviews?",
+      "original_wording": "The purpose of the current study was to explore the performance of 4 LLM chatbots for the analysis of 2 of the most commonly used tools (ROBIS and AMSTAR 2) for the advanced analysis of SRs and MAs."
+    },
+    {
+      "id": "C-C1a",
+      "type": "CLM",
+      "source_id": "C1",
+      "statement": "A chatbot can lead its peers in both accuracy and agreement with experts on review risk of bias.",
+      "quote": "Gemini showed the best agreement with human experts, among the 4 LLM chatbots tested",
+      "answers_QUE": ["Q-Q1", "Q-Q2"],
+      "supports": ["E-F1", "E-F5"],
+      "link_reasons": {
+        "Q-Q1": "The comparison shows how the leading chatbot performs when judging risk of bias.",
+        "Q-Q2": "The comparison shows how the leading chatbot performs when judging risk of bias.",
+        "E-F1": "The leading chatbot matches expert risk-of-bias ratings most accurately.",
+        "E-F5": "The same chatbot leads the comparison on interrater reliability for risk of bias."
+      }
+    },
+    {
+      "id": "C-C1b",
+      "type": "CLM",
+      "source_id": "C1",
+      "statement": "A chatbot can tie for best accuracy without leading in reliability on review confidence ratings.",
+      "quote": "Gemini showed the best agreement with human experts, among the 4 LLM chatbots tested, for both ROBIS and AMSTAR 2.",
+      "answers_QUE": ["Q-Q1", "Q-Q2"],
+      "supports": ["E-F9", "E-F10", "E-F13", "E-F14"],
+      "link_reasons": {
+        "Q-Q1": "The comparison shows why the most accurate chatbot need not have the strongest agreement with experts.",
+        "Q-Q2": "The comparison shows why the most accurate chatbot need not have the strongest agreement with experts.",
+        "E-F9": "Gemini shares the accuracy lead on review confidence ratings.",
+        "E-F10": "QWEN ties Gemini on the accuracy of review confidence ratings.",
+        "E-F13": "Gemini does not lead on interrater reliability for review confidence.",
+        "E-F14": "QWEN exceeds Gemini on interrater reliability for review confidence."
+      }
+    },
+    {
+      "id": "C-C2a",
+      "type": "CLM",
+      "source_id": "C2",
+      "statement": "A chatbot can rank just below the leader on both accuracy and expert agreement for review risk of bias.",
+      "quote": "On the other hand, the second best LLM chatbots were ChatGPT and QWEN, for ROBIS and AMSTAR 2, respectively.",
+      "answers_QUE": ["Q-Q1", "Q-Q2"],
+      "supports": ["E-F2", "E-F6"],
+      "link_reasons": {
+        "Q-Q1": "The comparison shows how a runner-up chatbot ranks when judging review risk of bias.",
+        "Q-Q2": "The comparison shows how a runner-up chatbot ranks when judging review risk of bias.",
+        "E-F2": "ChatGPT ranks just below the leader on risk-of-bias accuracy.",
+        "E-F6": "ChatGPT also ranks just below the leader on risk-of-bias interrater reliability."
+      }
+    },
+    {
+      "id": "C-C2b",
+      "type": "CLM",
+      "source_id": "C2",
+      "statement": "Interrater reliability can distinguish chatbots with equal accuracy on review confidence ratings.",
+      "quote": "On the other hand, the second best LLM chatbots were ChatGPT and QWEN, for ROBIS and AMSTAR 2, respectively.",
+      "answers_QUE": ["Q-Q1", "Q-Q2"],
+      "supports": ["E-F9", "E-F10", "E-F13", "E-F14"],
+      "link_reasons": {
+        "Q-Q1": "The comparison shows that an accuracy tie can mask differences in agreement with experts.",
+        "Q-Q2": "The comparison shows that an accuracy tie can mask differences in agreement with experts.",
+        "E-F9": "Gemini has the same accuracy as QWEN on review confidence ratings.",
+        "E-F10": "QWEN has the same accuracy as Gemini on review confidence ratings.",
+        "E-F13": "Gemini has lower interrater reliability despite the accuracy tie.",
+        "E-F14": "QWEN has higher interrater reliability despite the accuracy tie."
+      }
+    },
+    {
+      "id": "C-C3a",
+      "type": "CLM",
+      "source_id": "C3",
+      "statement": "Some chatbots judge systematic reviews to be at lower risk of bias than human experts do.",
+      "quote": "some of the LLM chatbots, in comparison with the assessments carried out by human experts, underestimated the risk of bias",
+      "answers_QUE": ["Q-Q1", "Q-Q2"],
+      "supports": ["E-F18"],
+      "link_reasons": {
+        "Q-Q1": "Underestimating risk of bias is one way a chatbot's appraisal can differ from an expert's.",
+        "Q-Q2": "Underestimating risk of bias is one way a chatbot's appraisal can differ from an expert's.",
+        "E-F18": "The ROBIS error analysis found lower risk-of-bias ratings than those given by experts."
+      }
+    },
+    {
+      "id": "C-C3b",
+      "type": "CLM",
+      "source_id": "C3",
+      "statement": "Some chatbots rate confidence in systematic review results higher than human experts do.",
+      "quote": "overestimated the confidence of the results in published SRs",
+      "answers_QUE": ["Q-Q1", "Q-Q2"],
+      "supports": ["E-F19"],
+      "link_reasons": {
+        "Q-Q1": "Overstating confidence is one way a chatbot's appraisal can differ from an expert's.",
+        "Q-Q2": "Overstating confidence is one way a chatbot's appraisal can differ from an expert's.",
+        "E-F19": "The AMSTAR 2 error analysis found instances of higher confidence ratings than experts gave."
+      }
+    },
+    {
+      "id": "C-C4",
+      "type": "CLM",
+      "source_id": "C4",
+      "statement": "Some chatbots may favor middle ratings over more definite judgments when appraising systematic reviews.",
+      "quote": "In addition, it is possible that the overrepresentation of moderate categories among the answers of several LLM chatbots might indicate a bias to avoid absolute classifications.",
+      "answers_QUE": ["Q-Q1", "Q-Q2"],
+      "supports": ["E-F18"],
+      "link_reasons": {
+        "Q-Q1": "A preference for middle ratings could explain a pattern of errors in review appraisal.",
+        "Q-Q2": "A preference for middle ratings could explain a pattern of errors in review appraisal.",
+        "E-F18": "One chatbot repeatedly chose moderate even though it was not a valid risk-of-bias rating."
+      }
+    },
+    {
+      "id": "C-C5a",
+      "type": "CLM",
+      "source_id": "C5",
+      "statement": "Automated appraisal could make systematic review evaluations more cost-effective.",
+      "quote": "The automated analysis of tools such as ROBIS and AMSTAR 2 has a potential for more cost-effective and efficient evaluations of published SRs and MAs",
+      "answers_QUE": [],
+      "supports": [],
+      "link_reasons": {}
+    },
+    {
+      "id": "C-C5b",
+      "type": "CLM",
+      "source_id": "C5",
+      "statement": "Automated appraisal could make systematic review evaluations more efficient.",
+      "quote": "The automated analysis of tools such as ROBIS and AMSTAR 2 has a potential for more cost-effective and efficient evaluations of published SRs and MAs",
+      "answers_QUE": [],
+      "supports": [],
+      "link_reasons": {}
+    },
+    {
+      "id": "C-C6",
+      "type": "CLM",
+      "source_id": "C6",
+      "statement": "Errors in chatbot appraisals limit their broad use in health sciences research.",
+      "quote": "Common errors in LLMs outputs are a major barrier to a broad use in health sciences research, as the tools employed for scientific activities should have a high accuracy.",
+      "answers_QUE": ["Q-Q1", "Q-Q2"],
+      "supports": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5", "E-F6", "E-F7", "E-F8", "E-F11", "E-F12", "E-F15", "E-F16", "E-F18", "E-F19"],
+      "link_reasons": {
+        "Q-Q1": "The claim explains why appraisal errors matter for relying on chatbots in research.",
+        "Q-Q2": "The claim explains why appraisal errors matter for relying on chatbots in research.",
+        "E-F1": "The accuracy comparison measures errors in overall risk-of-bias ratings.",
+        "E-F2": "The accuracy comparison measures errors in overall risk-of-bias ratings.",
+        "E-F3": "The accuracy comparison measures errors in overall risk-of-bias ratings.",
+        "E-F4": "The accuracy comparison measures errors in overall risk-of-bias ratings.",
+        "E-F5": "The reliability comparison measures agreement with experts on overall risk of bias.",
+        "E-F6": "The reliability comparison measures agreement with experts on overall risk of bias.",
+        "E-F7": "The reliability comparison measures agreement with experts on overall risk of bias.",
+        "E-F8": "The reliability comparison measures agreement with experts on overall risk of bias.",
+        "E-F11": "The accuracy comparison measures errors in overall review confidence ratings.",
+        "E-F12": "The accuracy comparison measures errors in overall review confidence ratings.",
+        "E-F15": "The reliability comparison measures agreement with experts on overall review confidence.",
+        "E-F16": "The reliability comparison measures agreement with experts on overall review confidence.",
+        "E-F18": "Underestimated bias and repeated invalid ratings show concrete risks of relying on chatbot appraisals.",
+        "E-F19": "Overstated confidence and nearly fixed ratings show concrete risks of relying on chatbot appraisals."
+      }
+    },
+    {
+      "id": "C-C7",
+      "type": "CLM",
+      "source_id": "C7",
+      "statement": "Head-to-head comparisons of chatbots for systematic review appraisal are still in their early stages.",
+      "quote": "This is one of the first studies comparing the performance of several LLM chatbots for the automated analyses of ROBIS and AMSTAR 2.",
+      "answers_QUE": [],
+      "supports": [],
+      "link_reasons": {}
+    },
+    {
+      "id": "V-V1",
+      "type": "CVT",
+      "source_id": "V1",
+      "limitation": "The small sample of 20 systematic reviews per appraisal tool limits how broadly the findings apply.",
+      "quote": "Limitations of the current study include the homogenous nature and relatively small sample size of the included studies,27,28 in addition to the use of the free versions of the selected LLM chatbots.",
+      "applies_to": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5", "E-F6", "E-F7", "E-F8", "E-F9", "E-F10", "E-F11", "E-F12", "E-F13", "E-F14", "E-F15", "E-F16", "E-F17", "E-F18", "E-F19"],
+      "link_reasons": {
+        "E-F1": "The small sample limits how broadly the risk-of-bias accuracy result applies.",
+        "E-F2": "The small sample limits how broadly the risk-of-bias accuracy result applies.",
+        "E-F3": "The small sample limits how broadly the risk-of-bias accuracy result applies.",
+        "E-F4": "The small sample limits how broadly the risk-of-bias accuracy result applies.",
+        "E-F5": "The small sample limits how broadly the risk-of-bias agreement result applies.",
+        "E-F6": "The small sample limits how broadly the risk-of-bias agreement result applies.",
+        "E-F7": "The small sample limits how broadly the risk-of-bias agreement result applies.",
+        "E-F8": "The small sample limits how broadly the risk-of-bias agreement result applies.",
+        "E-F9": "The small sample limits how broadly the review confidence accuracy result applies.",
+        "E-F10": "The small sample limits how broadly the review confidence accuracy result applies.",
+        "E-F11": "The small sample limits how broadly the review confidence accuracy result applies.",
+        "E-F12": "The small sample limits how broadly the review confidence accuracy result applies.",
+        "E-F13": "The small sample limits how broadly the review confidence agreement result applies.",
+        "E-F14": "The small sample limits how broadly the review confidence agreement result applies.",
+        "E-F15": "The small sample limits how broadly the review confidence agreement result applies.",
+        "E-F16": "The small sample limits how broadly the review confidence agreement result applies.",
+        "E-F17": "The small sample limits how broadly the benchmark finding applies.",
+        "E-F18": "The small sample limits how confidently the risk-of-bias error pattern extends to other reviews.",
+        "E-F19": "The small sample limits how confidently the review confidence error pattern extends to other reviews."
+      }
+    },
+    {
+      "id": "V-V2",
+      "type": "CVT",
+      "source_id": "V2",
+      "limitation": "The study did not repeat prompts to test whether chatbots gave the same ratings across runs.",
+      "quote": "Another key use for future studies is to examine the test–retest reliability of the outputs generated by LLMs",
+      "applies_to": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5", "E-F6", "E-F7", "E-F8", "E-F9", "E-F10", "E-F11", "E-F12", "E-F13", "E-F14", "E-F15", "E-F16"],
+      "link_reasons": {
+        "E-F1": "The accuracy estimate does not show whether the chatbot repeats its risk-of-bias judgments.",
+        "E-F2": "The accuracy estimate does not show whether the chatbot repeats its risk-of-bias judgments.",
+        "E-F3": "The accuracy estimate does not show whether the chatbot repeats its risk-of-bias judgments.",
+        "E-F4": "The accuracy estimate does not show whether the chatbot repeats its risk-of-bias judgments.",
+        "E-F5": "Agreement with experts on risk of bias does not measure consistency across chatbot runs.",
+        "E-F6": "Agreement with experts on risk of bias does not measure consistency across chatbot runs.",
+        "E-F7": "Agreement with experts on risk of bias does not measure consistency across chatbot runs.",
+        "E-F8": "Agreement with experts on risk of bias does not measure consistency across chatbot runs.",
+        "E-F9": "The accuracy estimate does not show whether the chatbot repeats its confidence judgments.",
+        "E-F10": "The accuracy estimate does not show whether the chatbot repeats its confidence judgments.",
+        "E-F11": "The accuracy estimate does not show whether the chatbot repeats its confidence judgments.",
+        "E-F12": "The accuracy estimate does not show whether the chatbot repeats its confidence judgments.",
+        "E-F13": "Agreement with experts on review confidence does not measure consistency across chatbot runs.",
+        "E-F14": "Agreement with experts on review confidence does not measure consistency across chatbot runs.",
+        "E-F15": "Agreement with experts on review confidence does not measure consistency across chatbot runs.",
+        "E-F16": "Agreement with experts on review confidence does not measure consistency across chatbot runs."
+      }
+    },
+    {
+      "id": "V-V3",
+      "type": "CVT",
+      "source_id": "V3",
+      "limitation": "Limited access to model training details makes it hard to explain why chatbots gave erroneous ratings.",
+      "quote": "An identification of the causes of confabulations is hampered by the “Black Box” phenomenon,41 as the information of their training is not transparent and publicly available.40",
+      "applies_to": ["E-F18", "E-F19"],
+      "link_reasons": {
+        "E-F18": "The risk-of-bias errors are visible, but undisclosed training details make their causes hard to identify.",
+        "E-F19": "The review confidence errors are visible, but undisclosed training details make their causes hard to identify."
+      }
+    },
+    {
+      "id": "V-V4",
+      "type": "CVT",
+      "source_id": "V4",
+      "limitation": "The benchmark did not test whether its findings extend to other review types, such as omics reviews.",
+      "quote": "Future studies will be needed to test other LLMs, including those designed specifically for epidemiological research,39 for other types of SRs and MAs, such as those synthesizing results from omics studies, which have other challenges.1,42",
+      "applies_to": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5", "E-F6", "E-F7", "E-F8", "E-F9", "E-F10", "E-F11", "E-F12", "E-F13", "E-F14", "E-F15", "E-F16"],
+      "link_reasons": {
+        "E-F1": "Risk-of-bias accuracy on the sampled reviews does not establish accuracy on omics reviews.",
+        "E-F2": "Risk-of-bias accuracy on the sampled reviews does not establish accuracy on omics reviews.",
+        "E-F3": "Risk-of-bias accuracy on the sampled reviews does not establish accuracy on omics reviews.",
+        "E-F4": "Risk-of-bias accuracy on the sampled reviews does not establish accuracy on omics reviews.",
+        "E-F5": "Expert agreement on risk of bias may differ for review types outside the benchmark.",
+        "E-F6": "Expert agreement on risk of bias may differ for review types outside the benchmark.",
+        "E-F7": "Expert agreement on risk of bias may differ for review types outside the benchmark.",
+        "E-F8": "Expert agreement on risk of bias may differ for review types outside the benchmark.",
+        "E-F9": "Confidence rating accuracy on the sampled reviews does not establish accuracy on omics reviews.",
+        "E-F10": "Confidence rating accuracy on the sampled reviews does not establish accuracy on omics reviews.",
+        "E-F11": "Confidence rating accuracy on the sampled reviews does not establish accuracy on omics reviews.",
+        "E-F12": "Confidence rating accuracy on the sampled reviews does not establish accuracy on omics reviews.",
+        "E-F13": "Expert agreement on confidence may differ for review types outside the benchmark.",
+        "E-F14": "Expert agreement on confidence may differ for review types outside the benchmark.",
+        "E-F15": "Expert agreement on confidence may differ for review types outside the benchmark.",
+        "E-F16": "Expert agreement on confidence may differ for review types outside the benchmark."
+      }
+    },
+    {
+      "id": "V-V5",
+      "type": "CVT",
+      "source_id": "V5",
+      "limitation": "The study did not report precision or F1 scores for the appraisal scales with multiple rating categories.",
+      "quote": "As the results for ROBIS and AMSTAR 2 involve several categories, we did not use analyses traditionally based on dichotomic responses, such as precision or F1 scores.29",
+      "applies_to": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F9", "E-F10", "E-F11", "E-F12"],
+      "link_reasons": {
+        "E-F1": "The ROBIS accuracy result has no accompanying precision or F1 score.",
+        "E-F2": "The ROBIS accuracy result has no accompanying precision or F1 score.",
+        "E-F3": "The ROBIS accuracy result has no accompanying precision or F1 score.",
+        "E-F4": "The ROBIS accuracy result has no accompanying precision or F1 score.",
+        "E-F9": "The AMSTAR 2 accuracy result has no accompanying precision or F1 score.",
+        "E-F10": "The AMSTAR 2 accuracy result has no accompanying precision or F1 score.",
+        "E-F11": "The AMSTAR 2 accuracy result has no accompanying precision or F1 score.",
+        "E-F12": "The AMSTAR 2 accuracy result has no accompanying precision or F1 score."
+      }
+    }
+  ],
+  "dropped_links": [
+    {"node": "C-C4", "link": "E-F19", "reason": "Nearly fixed AMSTAR 2 ratings do not establish a preference for the middle category."},
+    {"node": "C-C5a", "link": "Q-Q1", "reason": "Potential cost savings do not answer how accurately chatbots appraise reviews."},
+    {"node": "C-C5a", "link": "Q-Q2", "reason": "Potential cost savings do not answer how accurately chatbots appraise reviews."},
+    {"node": "C-C5a", "link": "E-F1", "reason": "Appraisal accuracy alone does not establish cost-effectiveness."},
+    {"node": "C-C5a", "link": "E-F9", "reason": "Appraisal accuracy alone does not establish cost-effectiveness."},
+    {"node": "C-C5a", "link": "E-F10", "reason": "Appraisal accuracy alone does not establish cost-effectiveness."},
+    {"node": "C-C5a", "link": "E-F14", "reason": "Agreement with experts does not establish cost-effectiveness."},
+    {"node": "C-C5a", "link": "E-F17", "reason": "The extraction does not state what E-F17 measured, so cost support cannot be verified."},
+    {"node": "C-C5b", "link": "Q-Q1", "reason": "Potential efficiency gains do not answer how accurately chatbots appraise reviews."},
+    {"node": "C-C5b", "link": "Q-Q2", "reason": "Potential efficiency gains do not answer how accurately chatbots appraise reviews."},
+    {"node": "C-C5b", "link": "E-F1", "reason": "Appraisal accuracy alone does not establish an efficiency gain."},
+    {"node": "C-C5b", "link": "E-F9", "reason": "Appraisal accuracy alone does not establish an efficiency gain."},
+    {"node": "C-C5b", "link": "E-F10", "reason": "Appraisal accuracy alone does not establish an efficiency gain."},
+    {"node": "C-C5b", "link": "E-F14", "reason": "Agreement with experts does not establish an efficiency gain."},
+    {"node": "C-C5b", "link": "E-F17", "reason": "The extraction does not state what E-F17 measured, so efficiency support cannot be verified."},
+    {"node": "C-C7", "link": "Q-Q1", "reason": "The timing of the comparison does not answer how accurately chatbots appraise reviews."},
+    {"node": "C-C7", "link": "Q-Q2", "reason": "The timing of the comparison does not answer how accurately chatbots appraise reviews."},
+    {"node": "C-C7", "link": "E-F1", "reason": "The benchmark result does not establish when comparable studies appeared."},
+    {"node": "C-C7", "link": "E-F2", "reason": "The benchmark result does not establish when comparable studies appeared."},
+    {"node": "C-C7", "link": "E-F3", "reason": "The benchmark result does not establish when comparable studies appeared."},
+    {"node": "C-C7", "link": "E-F4", "reason": "The benchmark result does not establish when comparable studies appeared."},
+    {"node": "C-C7", "link": "E-F5", "reason": "The benchmark result does not establish when comparable studies appeared."},
+    {"node": "C-C7", "link": "E-F6", "reason": "The benchmark result does not establish when comparable studies appeared."},
+    {"node": "C-C7", "link": "E-F7", "reason": "The benchmark result does not establish when comparable studies appeared."},
+    {"node": "C-C7", "link": "E-F8", "reason": "The benchmark result does not establish when comparable studies appeared."},
+    {"node": "C-C7", "link": "E-F9", "reason": "The benchmark result does not establish when comparable studies appeared."},
+    {"node": "C-C7", "link": "E-F10", "reason": "The benchmark result does not establish when comparable studies appeared."},
+    {"node": "C-C7", "link": "E-F11", "reason": "The benchmark result does not establish when comparable studies appeared."},
+    {"node": "C-C7", "link": "E-F12", "reason": "The benchmark result does not establish when comparable studies appeared."},
+    {"node": "C-C7", "link": "E-F13", "reason": "The benchmark result does not establish when comparable studies appeared."},
+    {"node": "C-C7", "link": "E-F14", "reason": "The benchmark result does not establish when comparable studies appeared."},
+    {"node": "C-C7", "link": "E-F15", "reason": "The benchmark result does not establish when comparable studies appeared."},
+    {"node": "C-C7", "link": "E-F16", "reason": "The benchmark result does not establish when comparable studies appeared."}
+  ]
+}

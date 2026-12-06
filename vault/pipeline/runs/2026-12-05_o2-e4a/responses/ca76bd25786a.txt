@@ -1,0 +1,168 @@
+```json
+{
+  "ratings": [
+    {
+      "signal": "construct-validity",
+      "rating": "some-concerns",
+      "page": 9,
+      "quote_start": "Our binary causal/non-causal scheme, which aims to support",
+      "quote_end": "representing an important direction for future work.",
+      "locator": "Limitations",
+      "confidence": "high"
+    },
+    {
+      "signal": "internal-validity",
+      "rating": "some-concerns",
+      "page": 9,
+      "quote_start": "We also observed API-level safety refusals for Claude",
+      "quote_end": "Other models exhibited refusal rates below 0.5%.",
+      "locator": "Limitations",
+      "confidence": "medium"
+    },
+    {
+      "signal": "external-validity",
+      "rating": "some-concerns",
+      "page": 9,
+      "quote_start": "Although this provides broad cross-disciplinary coverage, abstracts may not",
+      "quote_end": "evidentiary norms may differ substantially across these fields.",
+      "locator": "Limitations",
+      "confidence": "high"
+    },
+    {
+      "signal": "statistical-rigor",
+      "rating": "some-concerns",
+      "page": 12,
+      "quote_start": "To quantify uncertainty in our reported metrics, we",
+      "quote_end": "with replacement over the 1,000-abstract dataset.",
+      "locator": "Appendix B.2",
+      "confidence": "medium"
+    },
+    {
+      "signal": "reproducibility",
+      "rating": "low-risk",
+      "page": 12,
+      "quote_start": "Table B.4 lists exact model identifiers, API providers,",
+      "quote_end": "and inference configurations for all evaluated LLMs.",
+      "locator": "Appendix B.3, Table B.4",
+      "confidence": "medium"
+    },
+    {
+      "signal": "baseline-adequacy",
+      "rating": "addressed",
+      "page": 7,
+      "quote_start": "We further contextualize each pipeline stage using non-LLM",
+      "quote_end": "all eight LLMs by 2.2 to 9.3 percentage points.",
+      "locator": "Section 4.4, Table 3",
+      "confidence": "high"
+    },
+    {
+      "signal": "human-baseline",
+      "rating": "partial",
+      "page": 3,
+      "quote_start": "Pre-adjudication Cohen’s κ for the causal/non-causal classification",
+      "quote_end": "is 0.638, indicating substantial inter-annotator agreement.",
+      "locator": "Section 3",
+      "confidence": "medium"
+    },
+    {
+      "signal": "train-dev-test",
+      "rating": "addressed",
+      "page": 15,
+      "quote_start": "All classifiers are evaluated via 5-fold stratified cross-validation",
+      "quote_end": "via 5-fold stratified cross-validation with random seed 42.",
+      "locator": "Appendix B.6",
+      "confidence": "medium"
+    },
+    {
+      "signal": "ablation-experiments",
+      "rating": "addressed",
+      "page": 7,
+      "quote_start": "To test whether our findings depend on the",
+      "quote_end": "or non-causal without first extracting a conclusion.",
+      "locator": "Section 4.5",
+      "confidence": "high"
+    },
+    {
+      "signal": "confidence-intervals",
+      "rating": "addressed",
+      "page": 12,
+      "quote_start": "To quantify uncertainty in our reported metrics, we",
+      "quote_end": "with replacement over the 1,000-abstract dataset.",
+      "locator": "Appendix B.2, Table B.3",
+      "confidence": "high"
+    },
+    {
+      "signal": "chance-corrected-metrics",
+      "rating": "not-addressed",
+      "page": 4,
+      "quote_start": "We use weighted F1 as the primary evaluation",
+      "quote_end": "as well as bootstrap estimates, are provided in Appendix B.",
+      "locator": "Section 4.1",
+      "confidence": "high"
+    },
+    {
+      "signal": "multiple-comparisons",
+      "rating": "not-addressed",
+      "page": 1,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "none",
+      "confidence": "high"
+    },
+    {
+      "signal": "data-leakage",
+      "rating": "addressed",
+      "page": 17,
+      "quote_start": "The Few-Shot examples were constructed as illustrative cases",
+      "quote_end": "in our evaluation dataset, eliminating data leakage.",
+      "locator": "Appendix D",
+      "confidence": "medium"
+    },
+    {
+      "signal": "statistical-power",
+      "rating": "not-justified",
+      "page": 1,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "none",
+      "confidence": "high"
+    },
+    {
+      "signal": "effect-size",
+      "rating": "addressed",
+      "page": 5,
+      "quote_start": "Across all eight models, Few-Shot examples reduce false",
+      "quote_end": "Claude Sonnet showing the largest reduction (−28.0 pp).",
+      "locator": "Section 4.3, Table 2",
+      "confidence": "high"
+    },
+    {
+      "signal": "exact-p-values",
+      "rating": "not-addressed",
+      "page": 14,
+      "quote_start": "Mean human scores increase monotonically with SBERT cosine",
+      "quote_end": "and Pearson r = 0.412 (p < 0.0001).",
+      "locator": "Appendix B.4",
+      "confidence": "high"
+    },
+    {
+      "signal": "spin",
+      "rating": "addressed",
+      "page": 1,
+      "quote_start": "LLMs systematically produce false-positive causal predictions on non-causal",
+      "quote_end": "and more stable results in biomedical fields.",
+      "locator": "Abstract",
+      "confidence": "high"
+    },
+    {
+      "signal": "study-type",
+      "rating": "exploratory",
+      "page": 1,
+      "quote_start": "In this work, we present an extensive evaluation",
+      "quote_end": "for AI researchers developing causal reasoning systems.",
+      "locator": "Section 1",
+      "confidence": "high"
+    }
+  ]
+}
+```

@@ -1,0 +1,366 @@
+```json
+{
+  "ratings": [
+    {
+      "signal": "tripod-1",
+      "rating": "partial",
+      "page": 1,
+      "quote_start": "Large language models for automated PRISMA 2020 adherence checking",
+      "quote_end": "Large language models for automated PRISMA 2020 adherence checking",
+      "locator": "Title",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-3a",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "No prior study has systematically compared checklist input formats",
+      "quote_end": "adherence checking in peer-review workflows.",
+      "locator": "Introduction",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-3b",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "Adherence checks are typically performed manually by reviewers",
+      "quote_end": "an already heavy peer-review workload (5–7).",
+      "locator": "Introduction",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-4",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "This study systematically evaluates LLM performance in PRISMA 2020",
+      "quote_end": "accuracy profiles for individual PRISMA checklist items.",
+      "locator": "Introduction",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5a",
+      "rating": "fully",
+      "page": 20,
+      "quote_start": "We used existing, item-level reference annotations from published studies",
+      "quote_end": "under harmonized prompt and decoding settings.",
+      "locator": "Methods, Study design and datasets",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5b",
+      "rating": "fully",
+      "page": 4,
+      "quote_start": "Abstract checklist adherence had a median of 5 of",
+      "quote_end": "range 25–32; Suda median 28; Tsuge median 28).",
+      "locator": "Results, Dataset characteristics",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5c",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5d",
+      "rating": "partial",
+      "page": 20,
+      "quote_start": "We used the Adobe PDF Services API to extract",
+      "quote_end": "DOCX) were converted to PDF before extraction.",
+      "locator": "Methods, Data preparation and licensing",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-5e",
+      "rating": "partial",
+      "page": 21,
+      "quote_start": "For public release, we included records under any Creative",
+      "quote_end": "excluded records with unknown or no license.",
+      "locator": "Methods, License identification and filtering",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-6a",
+      "rating": "fully",
+      "page": 22,
+      "quote_start": "Model-specific locked parameters were: - OpenAI GPT-5 (gpt-5-2025-08-07): no",
+      "quote_end": "and Grok-4-fast (x-ai/grok-4-fast): temperature=0.0.",
+      "locator": "Methods, Parameter optimization",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6b",
+      "rating": "fully",
+      "page": 44,
+      "quote_start": "This study evaluated pre-trained LLMs on PRISMA 2020 guideline",
+      "quote_end": "procedures (items 2g, 5c, 6b, 11, 18 not applicable).",
+      "locator": "Supplemental Material, Supplemental Table 1",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6c",
+      "rating": "fully",
+      "page": 22,
+      "quote_start": "Where a temperature control was available, we set temperature=0.0.",
+      "quote_end": "Output length limits followed each provider’s cap.",
+      "locator": "Methods, Parameter optimization",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6d",
+      "rating": "fully",
+      "page": 22,
+      "quote_start": "To avoid free-text variability and ensure item-level comparability, we",
+      "quote_end": "binary decision (yes/no) and a brief rationale per item.",
+      "locator": "Methods, Structured outputs",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6e",
+      "rating": "not-applicable",
+      "page": 22,
+      "quote_start": "For each article, models produced a JSON object indexed",
+      "quote_end": "binary decision (yes/no) and a brief rationale per item.",
+      "locator": "Methods, Structured outputs",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7a",
+      "rating": "fully",
+      "page": 23,
+      "quote_start": "From these counts we computed accuracy = (TP+TN)/N, sensitivity",
+      "quote_end": "and specificity = TN/(TN+FP), where N is the number",
+      "locator": "Methods, Statistical analysis",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7b",
+      "rating": "fully",
+      "page": 19,
+      "quote_start": "For practical implementation, model selection should consider the intended",
+      "quote_end": "preferable for initial screening to minimize missed items.",
+      "locator": "Discussion",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7c",
+      "rating": "fully",
+      "page": 21,
+      "quote_start": "As the reference standard, we used PRISMA 2020 checklist",
+      "quote_end": "with a third reviewer consulted when necessary.",
+      "locator": "Methods, Reference standard",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7d",
+      "rating": "partial",
+      "page": 21,
+      "quote_start": "As the reference standard, we used PRISMA 2020 checklist",
+      "quote_end": "with a third reviewer consulted when necessary.",
+      "locator": "Methods, Reference standard",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-7e",
+      "rating": "fully",
+      "page": 23,
+      "quote_start": "Following parameter optimization, we evaluated ten randomly sampled SRs",
+      "quote_end": "ten LLM models using the locked parameter settings.",
+      "locator": "Methods, Format and model comparison",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-8a",
+      "rating": "partial",
+      "page": 20,
+      "quote_start": "We used existing, item-level reference annotations from published studies",
+      "quote_end": "studies in emergency medicine and rehabilitation (3,4)",
+      "locator": "Methods, Study design and datasets",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-8b",
+      "rating": "partial",
+      "page": 21,
+      "quote_start": "As the reference standard, we used PRISMA 2020 checklist",
+      "quote_end": "with a third reviewer consulted when necessary.",
+      "locator": "Methods, Reference standard",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-8c",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-9a",
+      "rating": "partial",
+      "page": 22,
+      "quote_start": "Each model received a standardized prompt that presented the",
+      "quote_end": "item as “Yes” or “No” with a brief rationale.",
+      "locator": "Methods, Parameter optimization",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-9b",
+      "rating": "fully",
+      "page": 4,
+      "quote_start": "From the Suda et al. dataset, we randomly sampled",
+      "quote_end": "randomly sampled 10 SRs for validation across clinical domains.",
+      "locator": "Results, Dataset characteristics",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-10",
+      "rating": "not-applicable",
+      "page": 44,
+      "quote_start": "The task is binary classification (Yes/No for checklist items),",
+      "quote_end": "text production (item 7a, 10 not applicable).",
+      "locator": "Supplemental Material, Supplemental Table 1",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-11",
+      "rating": "not-applicable",
+      "page": 44,
+      "quote_start": "This study evaluated pre-trained LLMs on PRISMA 2020 guideline",
+      "quote_end": "procedures (items 2g, 5c, 6b, 11, 18 not applicable).",
+      "locator": "Supplemental Material, Supplemental Table 1",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-12",
+      "rating": "fully",
+      "page": 8,
+      "quote_start": "Processing time per SR varied, ranging from 27.0 s",
+      "quote_end": "to $0.562 (Claude Opus 4.1) (Table 3).",
+      "locator": "Results, Validation with rehabilitation dataset, Table 3",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-13",
+      "rating": "fully",
+      "page": 24,
+      "quote_start": "This work does not constitute human participants research and",
+      "quote_end": "ethics approval and informed consent were not required.",
+      "locator": "Ethical consideration",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14a",
+      "rating": "fully",
+      "page": 24,
+      "quote_start": "The application programming interface fee was supported by a",
+      "quote_end": "decision to publish, or preparation of the manuscript.",
+      "locator": "Acknowledgements",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14b",
+      "rating": "fully",
+      "page": 25,
+      "quote_start": "R.S. reports grants from the Osake-no-Kagaku Foundation, speaker’s honoraria",
+      "quote_end": "The remaining authors declare no competing interests.",
+      "locator": "Competing interests",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14c",
+      "rating": "partial",
+      "page": 39,
+      "quote_start": "Indicate where the study protocol can be accessed or",
+      "quote_end": "a protocol was not prepared. N/A (protocol not pre-registered)",
+      "locator": "Supplemental Material, Supplemental Table 1",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-14d",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14e",
+      "rating": "fully",
+      "page": 24,
+      "quote_start": "Datasets are available at Zenodo (https://doi.org/10.5281/zenodo.17547700).",
+      "quote_end": "Datasets are available at Zenodo (https://doi.org/10.5281/zenodo.17547700).",
+      "locator": "Data and code availability",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14f",
+      "rating": "fully",
+      "page": 24,
+      "quote_start": "Source codes are available at GitHub (https://github.com/youkiti/PRISMA-AI-Share).",
+      "quote_end": "Source codes are available at GitHub (https://github.com/youkiti/PRISMA-AI-Share).",
+      "locator": "Data and code availability",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-15",
+      "rating": "not-applicable",
+      "page": 40,
+      "quote_start": "N/A (no patient/public involvement; analysis of published systematic reviews)",
+      "quote_end": "N/A (no patient/public involvement; analysis of published systematic reviews)",
+      "locator": "Supplemental Material, Supplemental Table 1",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-16a",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "Figure 1 shows the complete three-phase methodological pipeline: parameter",
+      "quote_end": "model comparison, and validation across clinical domains.",
+      "locator": "Results, Study overview, Figure 1",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-16b",
+      "rating": "fully",
+      "page": 4,
+      "quote_start": "Across this dataset, after converting the full-text PDFs into",
+      "quote_end": "3,920–5,801; Suda median 4,239; Tsuge median 5,100).",
+      "locator": "Results, Dataset characteristics",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-16c",
+      "rating": "partial",
+      "page": 4,
+      "quote_start": "Abstract checklist adherence had a median of 5 of",
+      "quote_end": "range 25–32; Suda median 28; Tsuge median 28).",
+      "locator": "Results, Dataset characteristics",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-16d",
+      "rating": "fully",
+      "page": 4,
+      "quote_start": "From the Suda et al. dataset, we randomly sampled",
+      "quote_end": "randomly sampled 10 SRs for validation across clinical domains.",
+      "locator": "Results, Dataset characteristics",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-18",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "medium"
+    }
+  ]
+}
+```

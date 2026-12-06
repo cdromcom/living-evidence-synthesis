@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F9",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": false,
+      "direction_right": true,
+      "overall": "fail",
+      "unseen": "Claude Sonnet 4.5’s FPR decrease of 30.7 percentage points, GPT-5’s FPR increase of 1.9 percentage points, and the table headers needed to identify the +0.001 entry.",
+      "reason": "The visible prose supports the reported directions but gives Claude Opus a weighted F1 gain of +0.002, not +0.001."
+    }
+  ]
+}

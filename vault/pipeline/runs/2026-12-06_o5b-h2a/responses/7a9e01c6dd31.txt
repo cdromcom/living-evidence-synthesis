@@ -1,0 +1,312 @@
+{
+  "findings": [
+    {
+      "id": "F5",
+      "found": true,
+      "P": "Paper-domain assessments from open-access studies in one systematic review.",
+      "I": "GPT-5-mini ratings based on human-selected passages.",
+      "R": "Human consensus ratings.",
+      "D": "Risk of bias across the assessed Navigation Guide domains.",
+      "T": "First model run; elapsed time not reported.",
+      "context": "Primary passage-based analysis. Exact concordance requires identical risk-of-bias labels.",
+      "statement": "Exact concordance varied by domain. It was lowest for selection bias and highest for outcome assessment.",
+      "metrics": [
+        {"outcome":"consistency","measure":"Percent concordance (exact match): selection bias","value":"28.3","unit":"%","pdf_page":5,"table_or_figure":"Figure 1","row":"Domain 1 (selection bias)","column":"Exact match"},
+        {"outcome":"consistency","measure":"Percent concordance (exact match): blinding","value":"81.7","unit":"%","pdf_page":5,"table_or_figure":"Figure 1","row":"Domain 2 (blinding)","column":"Exact match"},
+        {"outcome":"consistency","measure":"Percent concordance (exact match): exposure assessment","value":"68.5","unit":"%","pdf_page":5,"table_or_figure":"Figure 1","row":"Domain 3 (exposure assessment)","column":"Exact match"},
+        {"outcome":"consistency","measure":"Percent concordance (exact match): outcome assessment","value":"90.5","unit":"%","pdf_page":5,"table_or_figure":"Figure 1","row":"Domain 4 (outcome assessment)","column":"Exact match"},
+        {"outcome":"consistency","measure":"Percent concordance (exact match): confounding","value":"50.8","unit":"%","pdf_page":5,"table_or_figure":"Figure 1","row":"Domain 5 (confounding)","column":"Exact match"},
+        {"outcome":"consistency","measure":"Percent concordance (exact match): incomplete outcome data","value":"51.2","unit":"%","pdf_page":5,"table_or_figure":"Figure 1","row":"Domain 6 (incomplete outcome data)","column":"Exact match"},
+        {"outcome":"consistency","measure":"Percent concordance (exact match): selective outcome reporting","value":"53.2","unit":"%","pdf_page":5,"table_or_figure":"Figure 1","row":"Domain 7 (selective outcome reporting)","column":"Exact match"},
+        {"outcome":"consistency","measure":"Percent concordance (exact match): conflict of interest","value":"90.3","unit":"%","pdf_page":5,"table_or_figure":"Figure 1","row":"Domain 8 (conflict of interest)","column":"Exact match"}
+      ],
+      "numbers": [
+        {"label":"Exact matches","value":"36","unit":"paper-domain pairs","pdf_page":5,"table_or_figure":"Figure 1","row":"Domain 1 (selection bias)","column":"Exact match"},
+        {"label":"Exact matches","value":"103","unit":"paper-domain pairs","pdf_page":5,"table_or_figure":"Figure 1","row":"Domain 2 (blinding)","column":"Exact match"},
+        {"label":"Exact matches","value":"87","unit":"paper-domain pairs","pdf_page":5,"table_or_figure":"Figure 1","row":"Domain 3 (exposure assessment)","column":"Exact match"},
+        {"label":"Exact matches","value":"114","unit":"paper-domain pairs","pdf_page":5,"table_or_figure":"Figure 1","row":"Domain 4 (outcome assessment)","column":"Exact match"},
+        {"label":"Exact matches","value":"65","unit":"paper-domain pairs","pdf_page":5,"table_or_figure":"Figure 1","row":"Domain 5 (confounding)","column":"Exact match"},
+        {"label":"Exact matches","value":"63","unit":"paper-domain pairs","pdf_page":5,"table_or_figure":"Figure 1","row":"Domain 6 (incomplete outcome data)","column":"Exact match"},
+        {"label":"Exact matches","value":"67","unit":"paper-domain pairs","pdf_page":5,"table_or_figure":"Figure 1","row":"Domain 7 (selective outcome reporting)","column":"Exact match"},
+        {"label":"Exact matches","value":"112","unit":"paper-domain pairs","pdf_page":5,"table_or_figure":"Figure 1","row":"Domain 8 (conflict of interest)","column":"Exact match"},
+        {"label":"Selection bias exact concordance as stated in prose","value":"28.1","unit":"%","pdf_page":5,"table_or_figure":"Results prose","row":"Performance by Domain","column":"Not applicable"},
+        {"label":"Selection bias denominator as stated in prose","value":"128","unit":"paper-domain pairs","pdf_page":5,"table_or_figure":"Results prose","row":"Performance by Domain","column":"Not applicable"}
+      ],
+      "spans": [
+        {"text":"Blue indicates where the large language model (LLM) matched the consensus exactly","pdf_page":5},
+        {"text":"28.3%","pdf_page":5},
+        {"text":"81.7%","pdf_page":5},
+        {"text":"68.5%","pdf_page":5},
+        {"text":"90.5%","pdf_page":5},
+        {"text":"50.8%","pdf_page":5},
+        {"text":"51.2%","pdf_page":5},
+        {"text":"53.2%","pdf_page":5},
+        {"text":"90.3%","pdf_page":5},
+        {"text":"28.1% (36/128)","pdf_page":5}
+      ],
+      "notes": "For selection bias, Figure 1 shows 28.3% with 36 exact matches, whereas the prose on the same page gives 28.1% (36/128). The metric uses the figure value."
+    },
+    {
+      "id": "F12",
+      "found": true,
+      "P": "Paper-domain assessments with ratings from Human 2 and a final human consensus rating.",
+      "I": "Human 2 risk-of-bias ratings.",
+      "R": "Final human consensus ratings.",
+      "D": "Direction of Navigation Guide risk of bias.",
+      "T": "Not reported",
+      "context": "Human benchmark in the primary analysis. Partial matching accepts ratings in the same direction even when they differ in magnitude.",
+      "statement": "Human 2 showed high directional concordance with the final human consensus.",
+      "metrics": [
+        {"outcome":"consistency","measure":"Percent concordance (partial match)","value":"98.6","unit":"%","pdf_page":5,"table_or_figure":"Table 3","row":"Human 2","column":"Percent concordance (95% CI)"},
+        {"outcome":"consistency","measure":"Gwet AC2","value":"0.986","unit":"none","pdf_page":5,"table_or_figure":"Table 3","row":"Human 2","column":"Gwet AC2 (95% CI)"},
+        {"outcome":"consistency","measure":"Quadratic-weighted Cohen κ","value":"0.643","unit":"none","pdf_page":5,"table_or_figure":"Table 3","row":"Human 2","column":"Cohen κ (95% CI)"},
+        {"outcome":"accuracy","measure":"Macro F1-score","value":"0.821","unit":"none","pdf_page":5,"table_or_figure":"Table 3","row":"Human 2","column":"F1-score (95% CI)"}
+      ],
+      "numbers": [
+        {"label":"Assessments in the table row","value":"1006","unit":"paper-domain pairs","pdf_page":5,"table_or_figure":"Table 3","row":"Human 2","column":"Number of citations, n"}
+      ],
+      "spans": [
+        {"text":"98.6 (97.7-99.2)","pdf_page":5},
+        {"text":"0.986 (0.978-0.993)","pdf_page":5},
+        {"text":"0.643 (0.469-0.817)","pdf_page":5},
+        {"text":"0.821 (0.724-0.898)","pdf_page":5}
+      ],
+      "notes": "The Human 2 row appears on the continuation of Table 3."
+    },
+    {
+      "id": "F13",
+      "found": true,
+      "P": "Paper-domain assessments rated by both human reviewers.",
+      "I": "Human 1 risk-of-bias ratings.",
+      "R": "Human 2 risk-of-bias ratings as the interrater comparator, not the final consensus.",
+      "D": "Direction of Navigation Guide risk of bias.",
+      "T": "Not reported",
+      "context": "Human-to-human benchmark in the primary analysis. Partial matching accepts ratings in the same direction even when they differ in magnitude.",
+      "statement": "The two human reviewers had high raw directional concordance, but the weighted Cohen κ was low.",
+      "metrics": [
+        {"outcome":"consistency","measure":"Percent concordance (partial match)","value":"97.5","unit":"%","pdf_page":5,"table_or_figure":"Table 3","row":"Human 1-Human 2","column":"Percent concordance (95% CI)"},
+        {"outcome":"consistency","measure":"Gwet AC2","value":"0.974","unit":"none","pdf_page":5,"table_or_figure":"Table 3","row":"Human 1-Human 2","column":"Gwet AC2 (95% CI)"},
+        {"outcome":"consistency","measure":"Quadratic-weighted Cohen κ","value":"0.181","unit":"none","pdf_page":5,"table_or_figure":"Table 3","row":"Human 1-Human 2","column":"Cohen κ (95% CI)"},
+        {"outcome":"accuracy","measure":"Macro F1-score","value":"0.590","unit":"none","pdf_page":5,"table_or_figure":"Table 3","row":"Human 1-Human 2","column":"F1-score (95% CI)"}
+      ],
+      "numbers": [
+        {"label":"Assessments in the table row","value":"1006","unit":"paper-domain pairs","pdf_page":5,"table_or_figure":"Table 3","row":"Human 1-Human 2","column":"Number of citations, n"},
+        {"label":"Paper-domain pairs reviewed as stated in prose","value":"1007","unit":"paper-domain pairs","pdf_page":4,"table_or_figure":"Results prose","row":"Overall Performance","column":"Not applicable"}
+      ],
+      "spans": [
+        {"text":"97.5 (96.6-98.5)","pdf_page":5},
+        {"text":"0.974 (0.964-0.985)","pdf_page":5},
+        {"text":"0.181 (−0.008-0.370)","pdf_page":5},
+        {"text":"0.590 (0.494-0.683)","pdf_page":5},
+        {"text":"The 2 human reviewers, while reviewing 1007 paper-domain","pdf_page":4}
+      ],
+      "notes": "The prose describes 1007 reviewed pairs, but the continuation of Table 3 gives 1006 for this comparison. The extraction uses the table denominator; the table footnote says not-applicable assessments were removed."
+    },
+    {
+      "id": "F15",
+      "found": true,
+      "P": "Paper-domain assessments with a human consensus rating of low risk of bias.",
+      "I": "GPT-5-mini ratings based on human-selected passages.",
+      "R": "Human consensus ratings.",
+      "D": "Navigation Guide risk of bias in the low-consensus subgroup.",
+      "T": "First model run; elapsed time not reported.",
+      "context": "Primary passage-based analysis stratified by the human consensus label.",
+      "statement": "In the low-consensus subgroup, GPT-5-mini matched the direction of the human rating more often than it matched the exact label.",
+      "metrics": [
+        {"outcome":"consistency","measure":"Percent concordance (exact match)","value":"66.2","unit":"%","pdf_page":5,"table_or_figure":"Figure 1","row":"Consensus low","column":"Exact match"},
+        {"outcome":"consistency","measure":"Percent concordance (partial match, inclusive of exact matches)","value":"93.6","unit":"%","pdf_page":5,"table_or_figure":"Results prose","row":"Performance by Human RoB Assessment: low","column":"Not applicable"},
+        {"outcome":"accuracy","measure":"Directional disagreement rate","value":"6.4","unit":"%","pdf_page":5,"table_or_figure":"Figure 1","row":"Consensus low","column":"Disagreement"}
+      ],
+      "numbers": [
+        {"label":"Exact matches","value":"612","unit":"paper-domain pairs","pdf_page":5,"table_or_figure":"Figure 1","row":"Consensus low","column":"Exact match"},
+        {"label":"Directional matches, including exact matches","value":"865","unit":"paper-domain pairs","pdf_page":5,"table_or_figure":"Results prose","row":"Performance by Human RoB Assessment: low","column":"Not applicable"},
+        {"label":"Subgroup denominator","value":"924","unit":"paper-domain pairs","pdf_page":5,"table_or_figure":"Results prose","row":"Performance by Human RoB Assessment: low","column":"Not applicable"},
+        {"label":"Directional disagreements","value":"59","unit":"paper-domain pairs","pdf_page":5,"table_or_figure":"Figure 1","row":"Consensus low","column":"Disagreement"}
+      ],
+      "spans": [
+        {"text":"612/924, 66.2%","pdf_page":5},
+        {"text":"865/924, 93.6% for partial match","pdf_page":5},
+        {"text":"6.4%","pdf_page":5},
+        {"text":"(n=59)","pdf_page":5}
+      ],
+      "notes": "The prose reports inclusive directional concordance. The yellow segment in Figure 1 shows only matches in direction that are not exact."
+    },
+    {
+      "id": "F16",
+      "found": true,
+      "P": "Paper-domain assessments with a human consensus rating of probably low risk of bias.",
+      "I": "GPT-5-mini ratings based on human-selected passages.",
+      "R": "Human consensus ratings.",
+      "D": "Navigation Guide risk of bias in the probably-low-consensus subgroup.",
+      "T": "First model run; elapsed time not reported.",
+      "context": "Primary passage-based analysis stratified by the human consensus label.",
+      "statement": "In the probably-low-consensus subgroup, GPT-5-mini matched the direction of the human rating more often than it matched the exact label.",
+      "metrics": [
+        {"outcome":"consistency","measure":"Percent concordance (exact match)","value":"39.7","unit":"%","pdf_page":5,"table_or_figure":"Figure 1","row":"Consensus probably low","column":"Exact match"},
+        {"outcome":"consistency","measure":"Percent concordance (partial match, inclusive of exact matches)","value":"72.4","unit":"%","pdf_page":5,"table_or_figure":"Results prose","row":"Performance by Human RoB Assessment: probably low","column":"Not applicable"},
+        {"outcome":"accuracy","measure":"Directional disagreement rate","value":"27.6","unit":"%","pdf_page":5,"table_or_figure":"Figure 1","row":"Consensus probably low","column":"Disagreement"}
+      ],
+      "numbers": [
+        {"label":"Exact matches","value":"23","unit":"paper-domain pairs","pdf_page":5,"table_or_figure":"Figure 1","row":"Consensus probably low","column":"Exact match"},
+        {"label":"Directional matches, including exact matches","value":"42","unit":"paper-domain pairs","pdf_page":5,"table_or_figure":"Results prose","row":"Performance by Human RoB Assessment: probably low","column":"Not applicable"},
+        {"label":"Subgroup denominator","value":"58","unit":"paper-domain pairs","pdf_page":5,"table_or_figure":"Results prose","row":"Performance by Human RoB Assessment: probably low","column":"Not applicable"},
+        {"label":"Directional disagreements","value":"16","unit":"paper-domain pairs","pdf_page":5,"table_or_figure":"Figure 1","row":"Consensus probably low","column":"Disagreement"}
+      ],
+      "spans": [
+        {"text":"39.7% for exact match and 42/58, 72.4% for partial match","pdf_page":5},
+        {"text":"27.6%","pdf_page":5},
+        {"text":"(n=16)","pdf_page":5}
+      ],
+      "notes": "The inclusive directional concordance comes from the prose and the subgroup counts, not from adding the separately rounded percentages in Figure 1."
+    },
+    {
+      "id": "F18",
+      "found": true,
+      "P": "Paper-domain assessments included in the GPT-5-mini reproducibility analysis.",
+      "I": "GPT-5-mini risk-of-bias ratings across independent runs.",
+      "R": "Not reported",
+      "D": "Reproducibility of Navigation Guide risk-of-bias labels and directions.",
+      "T": "Five independent runs; time between runs not reported.",
+      "context": "Within-model agreement, not agreement with human consensus.",
+      "statement": "GPT-5-mini was more reproducible in the direction of its ratings than in the exact labels. Few assessments produced at least three distinct labels.",
+      "metrics": [
+        {"outcome":"consistency","measure":"5-run exact agreement (overall)","value":"62","unit":"%","pdf_page":6,"table_or_figure":"Table 4","row":"Overall","column":"GPT-5-mini all agree—exact match, n/N (%)"},
+        {"outcome":"consistency","measure":"5-run partial agreement (overall)","value":"90","unit":"%","pdf_page":6,"table_or_figure":"Table 4","row":"Overall","column":"GPT-5-mini all agree—partial match, n/N (%)"},
+        {"outcome":"consistency","measure":"Rate of assessments with at least 3 distinct labels across 5 runs","value":"4","unit":"%","pdf_page":6,"table_or_figure":"Results prose","row":"Consistency Assessment","column":"Not applicable"}
+      ],
+      "numbers": [
+        {"label":"All runs agreed exactly","value":"632/1019","unit":"paper-domain pairs","pdf_page":6,"table_or_figure":"Table 4","row":"Overall","column":"GPT-5-mini all agree—exact match, n/N (%)"},
+        {"label":"All runs agreed in direction","value":"917/1019","unit":"paper-domain pairs","pdf_page":6,"table_or_figure":"Table 4","row":"Overall","column":"GPT-5-mini all agree—partial match, n/N (%)"}
+      ],
+      "spans": [
+        {"text":"through each LLM 5 times, independently","pdf_page":5},
+        {"text":"632/1019 (62)","pdf_page":6},
+        {"text":"917/1019 (90)","pdf_page":6},
+        {"text":"with three or more distinct labels across the 5 (4%) runs.","pdf_page":6}
+      ],
+      "notes": "The prose reports the percentage of assessments with at least three distinct labels but does not give a count for that statistic."
+    },
+    {
+      "id": "F19",
+      "found": true,
+      "P": "Paper-domain assessments included in the Gemini-3 reproducibility analysis.",
+      "I": "Gemini-3 risk-of-bias ratings across independent runs.",
+      "R": "Not reported",
+      "D": "Reproducibility of Navigation Guide risk-of-bias labels and directions.",
+      "T": "Five independent runs; time between runs not reported.",
+      "context": "Within-model agreement, not agreement with human consensus.",
+      "statement": "Gemini-3 agreed with itself across all runs more often in direction than in exact label.",
+      "metrics": [
+        {"outcome":"consistency","measure":"5-run exact agreement (overall)","value":"59","unit":"%","pdf_page":6,"table_or_figure":"Table 4","row":"Overall","column":"Gemini-3 all agree—exact match, n/N (%)"},
+        {"outcome":"consistency","measure":"5-run partial agreement (overall)","value":"95","unit":"%","pdf_page":6,"table_or_figure":"Table 4","row":"Overall","column":"Gemini-3 all agree—partial match, n/N (%)"}
+      ],
+      "numbers": [
+        {"label":"All runs agreed exactly","value":"602/1021","unit":"paper-domain pairs","pdf_page":6,"table_or_figure":"Table 4","row":"Overall","column":"Gemini-3 all agree—exact match, n/N (%)"},
+        {"label":"All runs agreed in direction","value":"971/1021","unit":"paper-domain pairs","pdf_page":6,"table_or_figure":"Table 4","row":"Overall","column":"Gemini-3 all agree—partial match, n/N (%)"}
+      ],
+      "spans": [
+        {"text":"through each LLM 5 times, independently","pdf_page":5},
+        {"text":"602/1021 (59)","pdf_page":6},
+        {"text":"971/1021 (95)","pdf_page":6}
+      ],
+      "notes": ""
+    },
+    {
+      "id": "F20",
+      "found": true,
+      "P": "Paper-domain assessments included in the GPT-5-mini reproducibility analysis.",
+      "I": "GPT-5-mini ratings evaluated using any-run matching and majority voting.",
+      "R": "Human consensus ratings.",
+      "D": "Navigation Guide risk-of-bias labels and directions.",
+      "T": "Five independent runs; time between runs not reported.",
+      "context": "Table 4 distinguishes agreement in at least one run from agreement by the most-voted label.",
+      "statement": "For GPT-5-mini, at least one run matched the human consensus more often than the majority-vote rating did, for both exact and directional matching.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Any of 5 runs = human consensus (exact match)","value":"78","unit":"%","pdf_page":6,"table_or_figure":"Table 4","row":"Any LLM label=human consensus","column":"GPT-5-mini all agree—exact match, n/N (%)"},
+        {"outcome":"accuracy","measure":"Any of 5 runs = human consensus (partial match)","value":"94","unit":"%","pdf_page":6,"table_or_figure":"Table 4","row":"Any LLM label=human consensus","column":"GPT-5-mini all agree—partial match, n/N (%)"},
+        {"outcome":"accuracy","measure":"Majority vote = human consensus (exact match)","value":"64","unit":"%","pdf_page":6,"table_or_figure":"Table 4","row":"Majority vote=human consensus","column":"GPT-5-mini all agree—exact match, n/N (%)"},
+        {"outcome":"accuracy","measure":"Majority vote = human consensus (partial match)","value":"89","unit":"%","pdf_page":6,"table_or_figure":"Table 4","row":"Majority vote=human consensus","column":"GPT-5-mini all agree—partial match, n/N (%)"}
+      ],
+      "numbers": [
+        {"label":"Any-run exact matches","value":"795/1019","unit":"paper-domain pairs","pdf_page":6,"table_or_figure":"Table 4","row":"Any LLM label=human consensus","column":"GPT-5-mini all agree—exact match, n/N (%)"},
+        {"label":"Any-run directional matches","value":"958/1019","unit":"paper-domain pairs","pdf_page":6,"table_or_figure":"Table 4","row":"Any LLM label=human consensus","column":"GPT-5-mini all agree—partial match, n/N (%)"},
+        {"label":"Majority-vote exact matches","value":"652/1019","unit":"paper-domain pairs","pdf_page":6,"table_or_figure":"Table 4","row":"Majority vote=human consensus","column":"GPT-5-mini all agree—exact match, n/N (%)"},
+        {"label":"Majority-vote directional matches","value":"907/1019","unit":"paper-domain pairs","pdf_page":6,"table_or_figure":"Table 4","row":"Majority vote=human consensus","column":"GPT-5-mini all agree—partial match, n/N (%)"}
+      ],
+      "spans": [
+        {"text":"795/1019 (78)","pdf_page":6},
+        {"text":"958/1019 (94)","pdf_page":6},
+        {"text":"652/1019 (64)","pdf_page":6},
+        {"text":"907/1019 (89)","pdf_page":6}
+      ],
+      "notes": "Although the column headers say “all agree,” these two rows report any-run and majority-vote agreement with human consensus."
+    },
+    {
+      "id": "F21",
+      "found": true,
+      "P": "Paper-domain assessments included in the Gemini-3 reproducibility analysis.",
+      "I": "Gemini-3 ratings evaluated using any-run matching and majority voting.",
+      "R": "Human consensus ratings.",
+      "D": "Navigation Guide risk-of-bias labels and directions.",
+      "T": "Five independent runs; time between runs not reported.",
+      "context": "Table 4 distinguishes agreement in at least one run from agreement by the most-voted label.",
+      "statement": "For Gemini-3, at least one run matched the human consensus more often than the majority-vote rating did, for both exact and directional matching.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Any of 5 runs = human consensus (exact match)","value":"75","unit":"%","pdf_page":6,"table_or_figure":"Table 4","row":"Any LLM label=human consensus","column":"Gemini-3 all agree—exact match, n/N (%)"},
+        {"outcome":"accuracy","measure":"Any of 5 runs = human consensus (partial match)","value":"97","unit":"%","pdf_page":6,"table_or_figure":"Table 4","row":"Any LLM label=human consensus","column":"Gemini-3 all agree—partial match, n/N (%)"},
+        {"outcome":"accuracy","measure":"Majority vote = human consensus (exact match)","value":"54","unit":"%","pdf_page":6,"table_or_figure":"Table 4","row":"Majority vote=human consensus","column":"Gemini-3 all agree—exact match, n/N (%)"},
+        {"outcome":"accuracy","measure":"Majority vote = human consensus (partial match)","value":"96","unit":"%","pdf_page":6,"table_or_figure":"Table 4","row":"Majority vote=human consensus","column":"Gemini-3 all agree—partial match, n/N (%)"}
+      ],
+      "numbers": [
+        {"label":"Any-run exact matches","value":"767/1021","unit":"paper-domain pairs","pdf_page":6,"table_or_figure":"Table 4","row":"Any LLM label=human consensus","column":"Gemini-3 all agree—exact match, n/N (%)"},
+        {"label":"Any-run directional matches","value":"991/1021","unit":"paper-domain pairs","pdf_page":6,"table_or_figure":"Table 4","row":"Any LLM label=human consensus","column":"Gemini-3 all agree—partial match, n/N (%)"},
+        {"label":"Majority-vote exact matches","value":"552/1021","unit":"paper-domain pairs","pdf_page":6,"table_or_figure":"Table 4","row":"Majority vote=human consensus","column":"Gemini-3 all agree—exact match, n/N (%)"},
+        {"label":"Majority-vote directional matches","value":"981/1021","unit":"paper-domain pairs","pdf_page":6,"table_or_figure":"Table 4","row":"Majority vote=human consensus","column":"Gemini-3 all agree—partial match, n/N (%)"}
+      ],
+      "spans": [
+        {"text":"767/1021 (75)","pdf_page":6},
+        {"text":"991/1021 (97)","pdf_page":6},
+        {"text":"552/1021 (54)","pdf_page":6},
+        {"text":"981/1021 (96)","pdf_page":6}
+      ],
+      "notes": "Although the column headers say “all agree,” these two rows report any-run and majority-vote agreement with human consensus."
+    },
+    {
+      "id": "F25",
+      "found": true,
+      "P": "All assessed paper-domain pairs for the initial disagreement rate; only pairs with human–model directional disagreement for the re-adjudication results.",
+      "I": "GPT-5-mini risk-of-bias ratings and generated justifications.",
+      "R": "Original human consensus for initial disagreement; a subject expert's re-adjudicated rating after review of both justifications for post-AI agreement.",
+      "D": "Navigation Guide risk-of-bias labels and directions.",
+      "T": "Re-adjudication after the original ratings; elapsed time not reported.",
+      "context": "The subject expert re-adjudicated only cases in which the human consensus and GPT-5-mini disagreed in direction.",
+      "statement": "In the directionally discordant cases, the expert's re-adjudicated rating matched the original human rating exactly more often than it matched GPT-5-mini exactly. Some re-adjudicated labels fell between the two original ratings.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Directional disagreement rate","value":"8.4","unit":"%","pdf_page":7,"table_or_figure":"Table 5","row":"Overall","column":"Number of disagreements, n/N (%)"},
+        {"outcome":"accuracy","measure":"Post-AI adjudication exact agreement with GPT-5-mini","value":"30.6","unit":"%","pdf_page":7,"table_or_figure":"Table 5","row":"Overall","column":"Post-AI adjudication agreement: GPT-5-mini, n/N (%)"},
+        {"outcome":"accuracy","measure":"Post-AI adjudication exact agreement with the original human rating","value":"47.0","unit":"%","pdf_page":7,"table_or_figure":"Table 5","row":"Overall","column":"Post-AI adjudication agreement: Human, n/N (%)"},
+        {"outcome":"accuracy","measure":"Post-AI adjudication rating between the original ratings","value":"22.4","unit":"%","pdf_page":7,"table_or_figure":"Table 5","row":"Overall","column":"Post-AI adjudication agreement: Between, n/N (%)"},
+        {"outcome":"accuracy","measure":"Post-AI adjudication directional agreement with the original human rating","value":"55.3","unit":"%","pdf_page":7,"table_or_figure":"Table 5","row":"Overall","column":"Agreement in direction: Human, n/N (%)"},
+        {"outcome":"accuracy","measure":"Post-AI adjudication directional agreement with GPT-5-mini","value":"44.7","unit":"%","pdf_page":7,"table_or_figure":"Table 5","row":"Overall","column":"Agreement in direction: GPT-5-mini, n/N (%)"}
+      ],
+      "numbers": [
+        {"label":"Initial directional disagreements","value":"85/1007","unit":"paper-domain pairs","pdf_page":7,"table_or_figure":"Table 5","row":"Overall","column":"Number of disagreements, n/N (%)"},
+        {"label":"Exact agreement with GPT-5-mini after adjudication","value":"26/85","unit":"paper-domain pairs","pdf_page":7,"table_or_figure":"Table 5","row":"Overall","column":"Post-AI adjudication agreement: GPT-5-mini, n/N (%)"},
+        {"label":"Exact agreement with the original human rating after adjudication","value":"40/85","unit":"paper-domain pairs","pdf_page":7,"table_or_figure":"Table 5","row":"Overall","column":"Post-AI adjudication agreement: Human, n/N (%)"},
+        {"label":"Adjudicated rating between the original ratings","value":"19/85","unit":"paper-domain pairs","pdf_page":7,"table_or_figure":"Table 5","row":"Overall","column":"Post-AI adjudication agreement: Between, n/N (%)"},
+        {"label":"Directional agreement with the original human rating after adjudication","value":"47/85","unit":"paper-domain pairs","pdf_page":7,"table_or_figure":"Table 5","row":"Overall","column":"Agreement in direction: Human, n/N (%)"},
+        {"label":"Directional agreement with GPT-5-mini after adjudication","value":"38/85","unit":"paper-domain pairs","pdf_page":7,"table_or_figure":"Table 5","row":"Overall","column":"Agreement in direction: GPT-5-mini, n/N (%)"}
+      ],
+      "spans": [
+        {"text":"the human and AI ratings disagreed in their direction.","pdf_page":6},
+        {"text":"85/1007 (8.4)","pdf_page":7},
+        {"text":"26/85 (30.6)","pdf_page":7},
+        {"text":"40/85 (47.0)","pdf_page":7},
+        {"text":"19/85 (22.4)","pdf_page":7},
+        {"text":"47/85 (55.3)","pdf_page":7},
+        {"text":"38/85 (44.7)","pdf_page":7}
+      ],
+      "notes": "Table 5 supplies the more precise percentages for the adjudication categories rounded to whole percentages in the preceding prose. Post-adjudication agreement rates apply only to the directionally discordant subset."
+    }
+  ]
+}

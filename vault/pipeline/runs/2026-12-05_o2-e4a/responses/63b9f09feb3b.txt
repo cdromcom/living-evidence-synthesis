@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F16",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": false,
+      "direction_right": true,
+      "overall": "cannot_verify",
+      "unseen": "Classification-only FPRs for GPT-4o (0.192) and Llama 3.3 70B (0.308).",
+      "reason": "The highlighted evidence matches the quote and supports the stated comparisons, but the crop omits the two classification-only table rows needed to verify those FPRs."
+    }
+  ]
+}

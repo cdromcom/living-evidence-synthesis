@@ -1,0 +1,40 @@
+{
+  "ratings": [
+    {
+      "signal": "reproducibility",
+      "rating": "some-concerns",
+      "page": 24,
+      "quote_start": "For clarity and space efficiency, some prompts are lightly",
+      "quote_end": "full specifications are available in the released code.",
+      "locator": "Appendix E, Prompts",
+      "reason": "The paper links code and data and provides substantial implementation detail, but exact prompts depend on the external release and the rejection criteria and statistics promised in Section 3.2 are not fully reported in Appendix C.2."
+    },
+    {
+      "signal": "tripod-7b",
+      "rating": "fully",
+      "page": 8,
+      "quote_start": "The former measures relative ordering consistency with",
+      "quote_end": "substantive strengths and weaknesses emphasized by human reviewers.",
+      "locator": "Section 5.2, Error-Aware AI Peer Review",
+      "reason": "The paper explains how ranking and content coverage assess agreement with human reviewers and distinguishes recovery of planted errors from the validity of other findings in manuscript auditing."
+    },
+    {
+      "signal": "tripod-7d",
+      "rating": "fully",
+      "page": 6,
+      "quote_start": "Here, matched errors and findings are identified",
+      "quote_end": "rank stability across judges (Appendix B.2).",
+      "locator": "Section 5.1, Evaluation Metrics",
+      "reason": "The paper identifies the semantic adjudicator, provides explicit matching rules in Table 24, and reports a judge-swap check; Table 6 shows that some ranks change, but the procedure for handling subjective judgments is reported."
+    },
+    {
+      "signal": "tripod-8a",
+      "rating": "fully",
+      "page": 14,
+      "quote_start": "Your task is to judge whether the tampered passage",
+      "quote_end": "descriptions, invalid methodological logic, or unsupported conclusions.",
+      "locator": "Appendix B.1, Instructions Given to Participants",
+      "reason": "The paper reproduces the annotator instructions, including the permitted evidence, binary response labels, and examples of substantive errors."
+    }
+  ]
+}

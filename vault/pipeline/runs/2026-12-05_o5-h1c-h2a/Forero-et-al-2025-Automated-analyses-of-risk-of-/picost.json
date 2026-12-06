@@ -1,0 +1,2451 @@
+{
+ "paper": {
+  "title": "Automated analyses of risk of bias and critical appraisal of systematic reviews (ROBIS and AMSTAR 2): a comparison of the performance of 4 large language models",
+  "authors": "Diego A. Forero, Sandra E. Abreu, Blanca E. Tovar, Marilyn H. Oermann",
+  "year": "2025",
+  "venue": "Journal of the American Medical Informatics Association",
+  "doi": "10.1093/jamia/ocaf117",
+  "version": "published",
+  "task_type": "Risk-of-bias and critical appraisal"
+ },
+ "questions": [
+  {
+   "id": "Q1",
+   "original_wording": "To explore the performance of 4 large language model (LLM) chatbots for the analysis of 2 of the most commonly used tools for the advanced analysis of systematic reviews (SRs) and meta-analyses.",
+   "kind": "aim",
+   "section": "Abstract",
+   "pdf_page": 1,
+   "reframed": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"
+  },
+  {
+   "id": "Q2",
+   "original_wording": "The purpose of the current study was to explore the performance of 4 LLM chatbots for the analysis of 2 of the most commonly used tools (ROBIS and AMSTAR 2) for the advanced analysis of SRs and MAs.",
+   "kind": "aim",
+   "section": "Introduction",
+   "pdf_page": 1,
+   "reframed": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"
+  }
+ ],
+ "findings": [
+  {
+   "id": "F1",
+   "tier": "primary",
+   "tier_reason": "Directly measures Gemini's accuracy on ROBIS against human experts, answering Q1 and Q2.",
+   "answers_QUE": [
+    "Q1",
+    "Q2"
+   ],
+   "supports": [],
+   "section": "Results",
+   "statement": "On ROBIS across 20 systematic reviews, Gemini (2.0 Flash) achieved 58% overall accuracy and domain accuracies of 25% (Domain 1), 55% (Domain 2), 55% (Domain 3), and 55% (Domain 4), highest among the four LLMs.",
+   "P": "20 health sciences systematic reviews randomly selected from Innocenti et al. (2022) (rehabilitation journals).",
+   "I": "Free web version of Gemini (2.0 Flash) prompted with full-text PDFs and ROBIS prompts.",
+   "R": "Manual ROBIS assessments by human experts from Innocenti et al. (2022) supplementary files.",
+   "D": "Risk of bias in systematic reviews across four ROBIS domains and overall rating (high, low, unclear).",
+   "T": "Evaluated in March 2025 using Gemini 2.0 Flash; model release date not reported.",
+   "context": "Free web interface; full-text PDFs uploaded with text prompts (Supplementary File 2).",
+   "metrics": [
+    {
+     "outcome": "accuracy",
+     "measure": "Accuracy (Overall)",
+     "value": "58",
+     "unit": "%",
+     "pdf_page": 2,
+     "table_or_figure": "Table 1",
+     "row": "Gemini",
+     "column": "Overall"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "Accuracy (Domain 1)",
+     "value": "25",
+     "unit": "%",
+     "pdf_page": 2,
+     "table_or_figure": "Table 1",
+     "row": "Gemini",
+     "column": "Domain 1"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "Accuracy (Domain 2)",
+     "value": "55",
+     "unit": "%",
+     "pdf_page": 2,
+     "table_or_figure": "Table 1",
+     "row": "Gemini",
+     "column": "Domain 2"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "Accuracy (Domain 3)",
+     "value": "55",
+     "unit": "%",
+     "pdf_page": 2,
+     "table_or_figure": "Table 1",
+     "row": "Gemini",
+     "column": "Domain 3"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "Accuracy (Domain 4)",
+     "value": "55",
+     "unit": "%",
+     "pdf_page": 2,
+     "table_or_figure": "Table 1",
+     "row": "Gemini",
+     "column": "Domain 4"
+    }
+   ],
+   "numbers": [
+    {
+     "label": "Sample size (ROBIS systematic reviews)",
+     "value": "20",
+     "unit": "systematic reviews",
+     "pdf_page": 2,
+     "table_or_figure": "None",
+     "row": "Methods",
+     "column": "Text"
+    },
+    {
+     "label": "Gemini ROBIS Overall accuracy",
+     "value": "58",
+     "unit": "%",
+     "pdf_page": 2,
+     "table_or_figure": "Table 1",
+     "row": "Gemini",
+     "column": "Overall"
+    },
+    {
+     "label": "Gemini ROBIS Domain 1 accuracy",
+     "value": "25",
+     "unit": "%",
+     "pdf_page": 2,
+     "table_or_figure": "Table 1",
+     "row": "Gemini",
+     "column": "Domain 1"
+    },
+    {
+     "label": "Gemini ROBIS Domain 2 accuracy",
+     "value": "55",
+     "unit": "%",
+     "pdf_page": 2,
+     "table_or_figure": "Table 1",
+     "row": "Gemini",
+     "column": "Domain 2"
+    },
+    {
+     "label": "Gemini ROBIS Domain 3 accuracy",
+     "value": "55",
+     "unit": "%",
+     "pdf_page": 2,
+     "table_or_figure": "Table 1",
+     "row": "Gemini",
+     "column": "Domain 3"
+    },
+    {
+     "label": "Gemini ROBIS Domain 4 accuracy",
+     "value": "55",
+     "unit": "%",
+     "pdf_page": 2,
+     "table_or_figure": "Table 1",
+     "row": "Gemini",
+     "column": "Domain 4"
+    }
+   ],
+   "spans": [
+    {
+     "text": "Gemini 25 55 55 55 58",
+     "pdf_page": 2
+    },
+    {
+     "text": "For the overall risk of bias, the 2 LLM chatbots with the best agreement with human experts were Gemini and ChatGPT (accuracy: 58% and 38%, respectively), and for each one of the 4 domains, Gemini also showed the best agreement with human experts (accuracy between 25% and 55%).",
+     "pdf_page": 2
+    }
+   ],
+   "multi_page": false,
+   "confidence": "high",
+   "notes": "Gemini tied with DeepSeek on Domain 1 (25%) and Domain 2 (55%) in Table 1; scoring weight for partially correct responses (Figure 1) that produced 58% on 20 SRs is not explained."
+  },
+  {
+   "id": "F2",
+   "tier": "primary",
+   "tier_reason": "Directly measures ChatGPT's accuracy on ROBIS against human experts, answering Q1 and Q2.",
+   "answers_QUE": [
+    "Q1",
+    "Q2"
+   ],
+   "supports": [],
+   "section": "Results",
+   "statement": "On ROBIS across 20 systematic reviews, ChatGPT (GPT-4o) achieved 38% overall accuracy and domain accuracies of 15% (Domain 1), 50% (Domain 2), 25% (Domain 3), and 25% (Domain 4).",
+   "P": "20 health sciences systematic reviews randomly selected from Innocenti et al. (2022) (rehabilitation journals).",
+   "I": "Free web version of ChatGPT (GPT-4o) prompted with full-text PDFs and ROBIS prompts.",
+   "R": "Manual ROBIS assessments by human experts from Innocenti et al. (2022) supplementary files.",
+   "D": "Risk of bias in systematic reviews across four ROBIS domains and overall rating (high, low, unclear).",
+   "T": "Evaluated in March 2025 using ChatGPT (GPT-4o); model release date not reported.",
+   "context": "Free web interface; full-text PDFs uploaded with text prompts (Supplementary File 2).",
+   "metrics": [
+    {
+     "outcome": "accuracy",
+     "measure": "Accuracy (Overall)",
+     "value": "38",
+     "unit": "%",
+     "pdf_page": 2,
+     "table_or_figure": "Table 1",
+     "row": "ChatGPT",
+     "column": "Overall"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "Accuracy (Domain 1)",
+     "value": "15",
+     "unit": "%",
+     "pdf_page": 2,
+     "table_or_figure": "Table 1",
+     "row": "ChatGPT",
+     "column": "Domain 1"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "Accuracy (Domain 2)",
+     "value": "50",
+     "unit": "%",
+     "pdf_page": 2,
+     "table_or_figure": "Table 1",
+     "row": "ChatGPT",
+     "column": "Domain 2"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "Accuracy (Domain 3)",
+     "value": "25",
+     "unit": "%",
+     "pdf_page": 2,
+     "table_or_figure": "Table 1",
+     "row": "ChatGPT",
+     "column": "Domain 3"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "Accuracy (Domain 4)",
+     "value": "25",
+     "unit": "%",
+     "pdf_page": 2,
+     "table_or_figure": "Table 1",
+     "row": "ChatGPT",
+     "column": "Domain 4"
+    }
+   ],
+   "numbers": [
+    {
+     "label": "Sample size (ROBIS systematic reviews)",
+     "value": "20",
+     "unit": "systematic reviews",
+     "pdf_page": 2,
+     "table_or_figure": "None",
+     "row": "Methods",
+     "column": "Text"
+    },
+    {
+     "label": "ChatGPT ROBIS Overall accuracy",
+     "value": "38",
+     "unit": "%",
+     "pdf_page": 2,
+     "table_or_figure": "Table 1",
+     "row": "ChatGPT",
+     "column": "Overall"
+    },
+    {
+     "label": "ChatGPT ROBIS Domain 1 accuracy",
+     "value": "15",
+     "unit": "%",
+     "pdf_page": 2,
+     "table_or_figure": "Table 1",
+     "row": "ChatGPT",
+     "column": "Domain 1"
+    },
+    {
+     "label": "ChatGPT ROBIS Domain 2 accuracy",
+     "value": "50",
+     "unit": "%",
+     "pdf_page": 2,
+     "table_or_figure": "Table 1",
+     "row": "ChatGPT",
+     "column": "Domain 2"
+    },
+    {
+     "label": "ChatGPT ROBIS Domain 3 accuracy",
+     "value": "25",
+     "unit": "%",
+     "pdf_page": 2,
+     "table_or_figure": "Table 1",
+     "row": "ChatGPT",
+     "column": "Domain 3"
+    },
+    {
+     "label": "ChatGPT ROBIS Domain 4 accuracy",
+     "value": "25",
+     "unit": "%",
+     "pdf_page": 2,
+     "table_or_figure": "Table 1",
+     "row": "ChatGPT",
+     "column": "Domain 4"
+    }
+   ],
+   "spans": [
+    {
+     "text": "ChatGPT 15 50 25 25 38",
+     "pdf_page": 2
+    }
+   ],
+   "multi_page": false,
+   "confidence": "high",
+   "notes": "Second highest overall ROBIS accuracy after Gemini (58%)."
+  },
+  {
+   "id": "F3",
+   "tier": "primary",
+   "tier_reason": "Directly measures DeepSeek's accuracy on ROBIS against human experts, answering Q1 and Q2.",
+   "answers_QUE": [
+    "Q1",
+    "Q2"
+   ],
+   "supports": [],
+   "section": "Results",
+   "statement": "On ROBIS across 20 systematic reviews, DeepSeek (V3) achieved 10% overall accuracy and domain accuracies of 25% (Domain 1), 55% (Domain 2), 10% (Domain 3), and 15% (Domain 4).",
+   "P": "20 health sciences systematic reviews randomly selected from Innocenti et al. (2022) (rehabilitation journals).",
+   "I": "Free web version of DeepSeek (V3) prompted with full-text PDFs and ROBIS prompts.",
+   "R": "Manual ROBIS assessments by human experts from Innocenti et al. (2022) supplementary files.",
+   "D": "Risk of bias in systematic reviews across four ROBIS domains and overall rating (high, low, unclear).",
+   "T": "Evaluated in March 2025 using DeepSeek (V3); model release date not reported.",
+   "context": "Free web interface; full-text PDFs uploaded with text prompts (Supplementary File 2).",
+   "metrics": [
+    {
+     "outcome": "accuracy",
+     "measure": "Accuracy (Overall)",
+     "value": "10",
+     "unit": "%",
+     "pdf_page": 2,
+     "table_or_figure": "Table 1",
+     "row": "DeepSeek",
+     "column": "Overall"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "Accuracy (Domain 1)",
+     "value": "25",
+     "unit": "%",
+     "pdf_page": 2,
+     "table_or_figure": "Table 1",
+     "row": "DeepSeek",
+     "column": "Domain 1"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "Accuracy (Domain 2)",
+     "value": "55",
+     "unit": "%",
+     "pdf_page": 2,
+     "table_or_figure": "Table 1",
+     "row": "DeepSeek",
+     "column": "Domain 2"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "Accuracy (Domain 3)",
+     "value": "10",
+     "unit": "%",
+     "pdf_page": 2,
+     "table_or_figure": "Table 1",
+     "row": "DeepSeek",
+     "column": "Domain 3"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "Accuracy (Domain 4)",
+     "value": "15",
+     "unit": "%",
+     "pdf_page": 2,
+     "table_or_figure": "Table 1",
+     "row": "DeepSeek",
+     "column": "Domain 4"
+    }
+   ],
+   "numbers": [
+    {
+     "label": "Sample size (ROBIS systematic reviews)",
+     "value": "20",
+     "unit": "systematic reviews",
+     "pdf_page": 2,
+     "table_or_figure": "None",
+     "row": "Methods",
+     "column": "Text"
+    },
+    {
+     "label": "DeepSeek ROBIS Overall accuracy",
+     "value": "10",
+     "unit": "%",
+     "pdf_page": 2,
+     "table_or_figure": "Table 1",
+     "row": "DeepSeek",
+     "column": "Overall"
+    },
+    {
+     "label": "DeepSeek ROBIS Domain 1 accuracy",
+     "value": "25",
+     "unit": "%",
+     "pdf_page": 2,
+     "table_or_figure": "Table 1",
+     "row": "DeepSeek",
+     "column": "Domain 1"
+    },
+    {
+     "label": "DeepSeek ROBIS Domain 2 accuracy",
+     "value": "55",
+     "unit": "%",
+     "pdf_page": 2,
+     "table_or_figure": "Table 1",
+     "row": "DeepSeek",
+     "column": "Domain 2"
+    },
+    {
+     "label": "DeepSeek ROBIS Domain 3 accuracy",
+     "value": "10",
+     "unit": "%",
+     "pdf_page": 2,
+     "table_or_figure": "Table 1",
+     "row": "DeepSeek",
+     "column": "Domain 3"
+    },
+    {
+     "label": "DeepSeek ROBIS Domain 4 accuracy",
+     "value": "15",
+     "unit": "%",
+     "pdf_page": 2,
+     "table_or_figure": "Table 1",
+     "row": "DeepSeek",
+     "column": "Domain 4"
+    }
+   ],
+   "spans": [
+    {
+     "text": "DeepSeek 25 55 10 15 10",
+     "pdf_page": 2
+    }
+   ],
+   "multi_page": false,
+   "confidence": "high",
+   "notes": "Tied with Gemini on Domain 1 (25%) and Domain 2 (55%)."
+  },
+  {
+   "id": "F4",
+   "tier": "primary",
+   "tier_reason": "Directly measures QWEN's accuracy on ROBIS against human experts, answering Q1 and Q2.",
+   "answers_QUE": [
+    "Q1",
+    "Q2"
+   ],
+   "supports": [],
+   "section": "Results",
+   "statement": "On ROBIS across 20 systematic reviews, QWEN (2.5 Max) achieved 0% overall accuracy and domain accuracies of 20% (Domain 1), 15% (Domain 2), 25% (Domain 3), and 35% (Domain 4).",
+   "P": "20 health sciences systematic reviews randomly selected from Innocenti et al. (2022) (rehabilitation journals).",
+   "I": "Free web version of QWEN (2.5 Max) prompted with full-text PDFs and ROBIS prompts.",
+   "R": "Manual ROBIS assessments by human experts from Innocenti et al. (2022) supplementary files.",
+   "D": "Risk of bias in systematic reviews across four ROBIS domains and overall rating (high, low, unclear).",
+   "T": "Evaluated in March 2025 using QWEN (2.5 Max); model release date not reported.",
+   "context": "Free web interface; full-text PDFs uploaded with text prompts (Supplementary File 2).",
+   "metrics": [
+    {
+     "outcome": "accuracy",
+     "measure": "Accuracy (Overall)",
+     "value": "0",
+     "unit": "%",
+     "pdf_page": 2,
+     "table_or_figure": "Table 1",
+     "row": "QWEN",
+     "column": "Overall"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "Accuracy (Domain 1)",
+     "value": "20",
+     "unit": "%",
+     "pdf_page": 2,
+     "table_or_figure": "Table 1",
+     "row": "QWEN",
+     "column": "Domain 1"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "Accuracy (Domain 2)",
+     "value": "15",
+     "unit": "%",
+     "pdf_page": 2,
+     "table_or_figure": "Table 1",
+     "row": "QWEN",
+     "column": "Domain 2"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "Accuracy (Domain 3)",
+     "value": "25",
+     "unit": "%",
+     "pdf_page": 2,
+     "table_or_figure": "Table 1",
+     "row": "QWEN",
+     "column": "Domain 3"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "Accuracy (Domain 4)",
+     "value": "35",
+     "unit": "%",
+     "pdf_page": 2,
+     "table_or_figure": "Table 1",
+     "row": "QWEN",
+     "column": "Domain 4"
+    }
+   ],
+   "numbers": [
+    {
+     "label": "Sample size (ROBIS systematic reviews)",
+     "value": "20",
+     "unit": "systematic reviews",
+     "pdf_page": 2,
+     "table_or_figure": "None",
+     "row": "Methods",
+     "column": "Text"
+    },
+    {
+     "label": "QWEN ROBIS Overall accuracy",
+     "value": "0",
+     "unit": "%",
+     "pdf_page": 2,
+     "table_or_figure": "Table 1",
+     "row": "QWEN",
+     "column": "Overall"
+    },
+    {
+     "label": "QWEN ROBIS Domain 1 accuracy",
+     "value": "20",
+     "unit": "%",
+     "pdf_page": 2,
+     "table_or_figure": "Table 1",
+     "row": "QWEN",
+     "column": "Domain 1"
+    },
+    {
+     "label": "QWEN ROBIS Domain 2 accuracy",
+     "value": "15",
+     "unit": "%",
+     "pdf_page": 2,
+     "table_or_figure": "Table 1",
+     "row": "QWEN",
+     "column": "Domain 2"
+    },
+    {
+     "label": "QWEN ROBIS Domain 3 accuracy",
+     "value": "25",
+     "unit": "%",
+     "pdf_page": 2,
+     "table_or_figure": "Table 1",
+     "row": "QWEN",
+     "column": "Domain 3"
+    },
+    {
+     "label": "QWEN ROBIS Domain 4 accuracy",
+     "value": "35",
+     "unit": "%",
+     "pdf_page": 2,
+     "table_or_figure": "Table 1",
+     "row": "QWEN",
+     "column": "Domain 4"
+    }
+   ],
+   "spans": [
+    {
+     "text": "QWEN 20 15 25 35 0",
+     "pdf_page": 2
+    }
+   ],
+   "multi_page": false,
+   "confidence": "high",
+   "notes": "Lowest overall ROBIS accuracy among the four LLMs."
+  },
+  {
+   "id": "F5",
+   "tier": "primary",
+   "tier_reason": "Directly measures Gemini's interrater reliability with human experts on ROBIS overall risk of bias, answering Q1 and Q2.",
+   "answers_QUE": [
+    "Q1",
+    "Q2"
+   ],
+   "supports": [],
+   "section": "Results",
+   "statement": "For ROBIS overall risk of bias across 20 systematic reviews, Gemini (2.0 Flash) had a Krippendorff's alpha of 0.308 and Cohen's kappa of 0.297 versus human experts, highest among the four LLMs.",
+   "P": "20 health sciences systematic reviews randomly selected from Innocenti et al. (2022) (rehabilitation journals).",
+   "I": "Free web version of Gemini (2.0 Flash) prompted with full-text PDFs and ROBIS prompts.",
+   "R": "Manual ROBIS assessments by human experts from Innocenti et al. (2022) supplementary files.",
+   "D": "Overall risk of bias in systematic reviews using ROBIS (high, low, unclear).",
+   "T": "Evaluated in March 2025 using Gemini 2.0 Flash; model release date not reported.",
+   "context": "Free web interface; full-text PDFs uploaded with text prompts (Supplementary File 2).",
+   "metrics": [
+    {
+     "outcome": "consistency",
+     "measure": "Krippendorff's alpha",
+     "value": "0.308",
+     "unit": "none",
+     "pdf_page": 3,
+     "table_or_figure": "Table 3",
+     "row": "Gemini–Human experts",
+     "column": "Krippendorff’s alpha"
+    },
+    {
+     "outcome": "consistency",
+     "measure": "Cohen's kappa",
+     "value": "0.297",
+     "unit": "none",
+     "pdf_page": 3,
+     "table_or_figure": "Table 3",
+     "row": "Gemini–Human experts",
+     "column": "Cohen’s kappa"
+    }
+   ],
+   "numbers": [
+    {
+     "label": "Sample size (ROBIS systematic reviews)",
+     "value": "20",
+     "unit": "systematic reviews",
+     "pdf_page": 2,
+     "table_or_figure": "None",
+     "row": "Methods",
+     "column": "Text"
+    },
+    {
+     "label": "Gemini ROBIS Krippendorff's alpha",
+     "value": "0.308",
+     "unit": "none",
+     "pdf_page": 3,
+     "table_or_figure": "Table 3",
+     "row": "Gemini–Human experts",
+     "column": "Krippendorff’s alpha"
+    },
+    {
+     "label": "Gemini ROBIS Cohen's kappa",
+     "value": "0.297",
+     "unit": "none",
+     "pdf_page": 3,
+     "table_or_figure": "Table 3",
+     "row": "Gemini–Human experts",
+     "column": "Cohen’s kappa"
+    }
+   ],
+   "spans": [
+    {
+     "text": "Gemini–Human experts 0.308 0.297",
+     "pdf_page": 3
+    }
+   ],
+   "multi_page": false,
+   "confidence": "high",
+   "notes": "Computed using JASP version 0.18.3.0."
+  },
+  {
+   "id": "F6",
+   "tier": "primary",
+   "tier_reason": "Directly measures ChatGPT's interrater reliability with human experts on ROBIS overall risk of bias, answering Q1 and Q2.",
+   "answers_QUE": [
+    "Q1",
+    "Q2"
+   ],
+   "supports": [],
+   "section": "Results",
+   "statement": "For ROBIS overall risk of bias across 20 systematic reviews, ChatGPT (GPT-4o) had a Krippendorff's alpha of 0.047 and Cohen's kappa of 0.186 versus human experts.",
+   "P": "20 health sciences systematic reviews randomly selected from Innocenti et al. (2022) (rehabilitation journals).",
+   "I": "Free web version of ChatGPT (GPT-4o) prompted with full-text PDFs and ROBIS prompts.",
+   "R": "Manual ROBIS assessments by human experts from Innocenti et al. (2022) supplementary files.",
+   "D": "Overall risk of bias in systematic reviews using ROBIS (high, low, unclear).",
+   "T": "Evaluated in March 2025 using ChatGPT (GPT-4o); model release date not reported.",
+   "context": "Free web interface; full-text PDFs uploaded with text prompts (Supplementary File 2).",
+   "metrics": [
+    {
+     "outcome": "consistency",
+     "measure": "Krippendorff's alpha",
+     "value": "0.047",
+     "unit": "none",
+     "pdf_page": 3,
+     "table_or_figure": "Table 3",
+     "row": "ChatGPT–Human experts",
+     "column": "Krippendorff’s alpha"
+    },
+    {
+     "outcome": "consistency",
+     "measure": "Cohen's kappa",
+     "value": "0.186",
+     "unit": "none",
+     "pdf_page": 3,
+     "table_or_figure": "Table 3",
+     "row": "ChatGPT–Human experts",
+     "column": "Cohen’s kappa"
+    }
+   ],
+   "numbers": [
+    {
+     "label": "Sample size (ROBIS systematic reviews)",
+     "value": "20",
+     "unit": "systematic reviews",
+     "pdf_page": 2,
+     "table_or_figure": "None",
+     "row": "Methods",
+     "column": "Text"
+    },
+    {
+     "label": "ChatGPT ROBIS Krippendorff's alpha",
+     "value": "0.047",
+     "unit": "none",
+     "pdf_page": 3,
+     "table_or_figure": "Table 3",
+     "row": "ChatGPT–Human experts",
+     "column": "Krippendorff’s alpha"
+    },
+    {
+     "label": "ChatGPT ROBIS Cohen's kappa",
+     "value": "0.186",
+     "unit": "none",
+     "pdf_page": 3,
+     "table_or_figure": "Table 3",
+     "row": "ChatGPT–Human experts",
+     "column": "Cohen’s kappa"
+    }
+   ],
+   "spans": [
+    {
+     "text": "ChatGPT–Human experts 0.047 0.186",
+     "pdf_page": 3
+    }
+   ],
+   "multi_page": false,
+   "confidence": "high",
+   "notes": "Second highest ROBIS interrater reliability after Gemini."
+  },
+  {
+   "id": "F7",
+   "tier": "primary",
+   "tier_reason": "Directly measures DeepSeek's interrater reliability with human experts on ROBIS overall risk of bias, answering Q1 and Q2.",
+   "answers_QUE": [
+    "Q1",
+    "Q2"
+   ],
+   "supports": [],
+   "section": "Results",
+   "statement": "For ROBIS overall risk of bias across 20 systematic reviews, DeepSeek (V3) had a Krippendorff's alpha of -0.176 and Cohen's kappa of 0.034 versus human experts.",
+   "P": "20 health sciences systematic reviews randomly selected from Innocenti et al. (2022) (rehabilitation journals).",
+   "I": "Free web version of DeepSeek (V3) prompted with full-text PDFs and ROBIS prompts.",
+   "R": "Manual ROBIS assessments by human experts from Innocenti et al. (2022) supplementary files.",
+   "D": "Overall risk of bias in systematic reviews using ROBIS (high, low, unclear).",
+   "T": "Evaluated in March 2025 using DeepSeek (V3); model release date not reported.",
+   "context": "Free web interface; full-text PDFs uploaded with text prompts (Supplementary File 2).",
+   "metrics": [
+    {
+     "outcome": "consistency",
+     "measure": "Krippendorff's alpha",
+     "value": "-0.176",
+     "unit": "none",
+     "pdf_page": 3,
+     "table_or_figure": "Table 3",
+     "row": "DeepSeek–Human experts",
+     "column": "Krippendorff’s alpha"
+    },
+    {
+     "outcome": "consistency",
+     "measure": "Cohen's kappa",
+     "value": "0.034",
+     "unit": "none",
+     "pdf_page": 3,
+     "table_or_figure": "Table 3",
+     "row": "DeepSeek–Human experts",
+     "column": "Cohen’s kappa"
+    }
+   ],
+   "numbers": [
+    {
+     "label": "Sample size (ROBIS systematic reviews)",
+     "value": "20",
+     "unit": "systematic reviews",
+     "pdf_page": 2,
+     "table_or_figure": "None",
+     "row": "Methods",
+     "column": "Text"
+    },
+    {
+     "label": "DeepSeek ROBIS Krippendorff's alpha",
+     "value": "-0.176",
+     "unit": "none",
+     "pdf_page": 3,
+     "table_or_figure": "Table 3",
+     "row": "DeepSeek–Human experts",
+     "column": "Krippendorff’s alpha"
+    },
+    {
+     "label": "DeepSeek ROBIS Cohen's kappa",
+     "value": "0.034",
+     "unit": "none",
+     "pdf_page": 3,
+     "table_or_figure": "Table 3",
+     "row": "DeepSeek–Human experts",
+     "column": "Cohen’s kappa"
+    }
+   ],
+   "spans": [
+    {
+     "text": "DeepSeek–Human experts −0.176 0.034",
+     "pdf_page": 3
+    }
+   ],
+   "multi_page": false,
+   "confidence": "high",
+   "notes": "Results text on page 2 also reports DeepSeek's Cohen's kappa of 0.034."
+  },
+  {
+   "id": "F8",
+   "tier": "primary",
+   "tier_reason": "Directly measures QWEN's interrater reliability with human experts on ROBIS overall risk of bias, answering Q1 and Q2.",
+   "answers_QUE": [
+    "Q1",
+    "Q2"
+   ],
+   "supports": [],
+   "section": "Results",
+   "statement": "For ROBIS overall risk of bias across 20 systematic reviews, QWEN (2.5 Max) had a Krippendorff's alpha of -0.423 and Cohen's kappa of -0.042 versus human experts, lowest among the four LLMs.",
+   "P": "20 health sciences systematic reviews randomly selected from Innocenti et al. (2022) (rehabilitation journals).",
+   "I": "Free web version of QWEN (2.5 Max) prompted with full-text PDFs and ROBIS prompts.",
+   "R": "Manual ROBIS assessments by human experts from Innocenti et al. (2022) supplementary files.",
+   "D": "Overall risk of bias in systematic reviews using ROBIS (high, low, unclear).",
+   "T": "Evaluated in March 2025 using QWEN (2.5 Max); model release date not reported.",
+   "context": "Free web interface; full-text PDFs uploaded with text prompts (Supplementary File 2).",
+   "metrics": [
+    {
+     "outcome": "consistency",
+     "measure": "Krippendorff's alpha",
+     "value": "-0.423",
+     "unit": "none",
+     "pdf_page": 3,
+     "table_or_figure": "Table 3",
+     "row": "QWEN–Human experts",
+     "column": "Krippendorff’s alpha"
+    },
+    {
+     "outcome": "consistency",
+     "measure": "Cohen's kappa",
+     "value": "-0.042",
+     "unit": "none",
+     "pdf_page": 3,
+     "table_or_figure": "Table 3",
+     "row": "QWEN–Human experts",
+     "column": "Cohen’s kappa"
+    }
+   ],
+   "numbers": [
+    {
+     "label": "Sample size (ROBIS systematic reviews)",
+     "value": "20",
+     "unit": "systematic reviews",
+     "pdf_page": 2,
+     "table_or_figure": "None",
+     "row": "Methods",
+     "column": "Text"
+    },
+    {
+     "label": "QWEN ROBIS Krippendorff's alpha",
+     "value": "-0.423",
+     "unit": "none",
+     "pdf_page": 3,
+     "table_or_figure": "Table 3",
+     "row": "QWEN–Human experts",
+     "column": "Krippendorff’s alpha"
+    },
+    {
+     "label": "QWEN ROBIS Cohen's kappa",
+     "value": "-0.042",
+     "unit": "none",
+     "pdf_page": 3,
+     "table_or_figure": "Table 3",
+     "row": "QWEN–Human experts",
+     "column": "Cohen’s kappa"
+    }
+   ],
+   "spans": [
+    {
+     "text": "QWEN–Human experts −0.423 −0.042",
+     "pdf_page": 3
+    }
+   ],
+   "multi_page": false,
+   "confidence": "high",
+   "notes": "Results text on page 2 also reports QWEN's Cohen's kappa of -0.042."
+  },
+  {
+   "id": "F9",
+   "tier": "primary",
+   "tier_reason": "Directly measures Gemini's accuracy on AMSTAR 2 against human experts, answering Q1 and Q2.",
+   "answers_QUE": [
+    "Q1",
+    "Q2"
+   ],
+   "supports": [],
+   "section": "Results",
+   "statement": "On AMSTAR 2 across 20 systematic reviews, Gemini (2.0 Flash) achieved 70% overall accuracy and critical-item accuracies of 70% (Item 2), 40% (Item 4), 45% (Item 7), 70% (Item 9), 70% (Item 11), 75% (Item 13), and 60% (Item 15).",
+   "P": "20 health sciences systematic reviews randomly selected from Minozzi et al. (2022), Matthias et al. (2020), and Bojcic et al. (2024).",
+   "I": "Free web version of Gemini (2.0 Flash) prompted with full-text PDFs and AMSTAR 2 prompts.",
+   "R": "Manual AMSTAR 2 assessments by human experts from published meta-research supplementary files.",
+   "D": "Critical appraisal of systematic reviews across seven AMSTAR 2 critical items and overall confidence rating.",
+   "T": "Evaluated in March 2025 using Gemini 2.0 Flash; model release date not reported.",
+   "context": "Free web interface; full-text PDFs uploaded with text prompts (Supplementary File 2).",
+   "metrics": [
+    {
+     "outcome": "accuracy",
+     "measure": "Accuracy (Overall)",
+     "value": "70",
+     "unit": "%",
+     "pdf_page": 3,
+     "table_or_figure": "Table 2",
+     "row": "Gemini",
+     "column": "Overall"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "Accuracy (Item 2)",
+     "value": "70",
+     "unit": "%",
+     "pdf_page": 3,
+     "table_or_figure": "Table 2",
+     "row": "Gemini",
+     "column": "Item 2"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "Accuracy (Item 4)",
+     "value": "40",
+     "unit": "%",
+     "pdf_page": 3,
+     "table_or_figure": "Table 2",
+     "row": "Gemini",
+     "column": "Item 4"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "Accuracy (Item 7)",
+     "value": "45",
+     "unit": "%",
+     "pdf_page": 3,
+     "table_or_figure": "Table 2",
+     "row": "Gemini",
+     "column": "Item 7"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "Accuracy (Item 9)",
+     "value": "70",
+     "unit": "%",
+     "pdf_page": 3,
+     "table_or_figure": "Table 2",
+     "row": "Gemini",
+     "column": "Item 9"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "Accuracy (Item 11)",
+     "value": "70",
+     "unit": "%",
+     "pdf_page": 3,
+     "table_or_figure": "Table 2",
+     "row": "Gemini",
+     "column": "Item 11"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "Accuracy (Item 13)",
+     "value": "75",
+     "unit": "%",
+     "pdf_page": 3,
+     "table_or_figure": "Table 2",
+     "row": "Gemini",
+     "column": "Item 13"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "Accuracy (Item 15)",
+     "value": "60",
+     "unit": "%",
+     "pdf_page": 3,
+     "table_or_figure": "Table 2",
+     "row": "Gemini",
+     "column": "Item 15"
+    }
+   ],
+   "numbers": [
+    {
+     "label": "Sample size (AMSTAR 2 systematic reviews)",
+     "value": "20",
+     "unit": "systematic reviews",
+     "pdf_page": 2,
+     "table_or_figure": "None",
+     "row": "Methods",
+     "column": "Text"
+    },
+    {
+     "label": "Gemini AMSTAR 2 Overall accuracy",
+     "value": "70",
+     "unit": "%",
+     "pdf_page": 3,
+     "table_or_figure": "Table 2",
+     "row": "Gemini",
+     "column": "Overall"
+    },
+    {
+     "label": "Gemini AMSTAR 2 Item 2 accuracy",
+     "value": "70",
+     "unit": "%",
+     "pdf_page": 3,
+     "table_or_figure": "Table 2",
+     "row": "Gemini",
+     "column": "Item 2"
+    },
+    {
+     "label": "Gemini AMSTAR 2 Item 4 accuracy",
+     "value": "40",
+     "unit": "%",
+     "pdf_page": 3,
+     "table_or_figure": "Table 2",
+     "row": "Gemini",
+     "column": "Item 4"
+    },
+    {
+     "label": "Gemini AMSTAR 2 Item 7 accuracy",
+     "value": "45",
+     "unit": "%",
+     "pdf_page": 3,
+     "table_or_figure": "Table 2",
+     "row": "Gemini",
+     "column": "Item 7"
+    },
+    {
+     "label": "Gemini AMSTAR 2 Item 9 accuracy",
+     "value": "70",
+     "unit": "%",
+     "pdf_page": 3,
+     "table_or_figure": "Table 2",
+     "row": "Gemini",
+     "column": "Item 9"
+    },
+    {
+     "label": "Gemini AMSTAR 2 Item 11 accuracy",
+     "value": "70",
+     "unit": "%",
+     "pdf_page": 3,
+     "table_or_figure": "Table 2",
+     "row": "Gemini",
+     "column": "Item 11"
+    },
+    {
+     "label": "Gemini AMSTAR 2 Item 13 accuracy",
+     "value": "75",
+     "unit": "%",
+     "pdf_page": 3,
+     "table_or_figure": "Table 2",
+     "row": "Gemini",
+     "column": "Item 13"
+    },
+    {
+     "label": "Gemini AMSTAR 2 Item 15 accuracy",
+     "value": "60",
+     "unit": "%",
+     "pdf_page": 3,
+     "table_or_figure": "Table 2",
+     "row": "Gemini",
+     "column": "Item 15"
+    }
+   ],
+   "spans": [
+    {
+     "text": "Gemini 70 40 45 70 70 75 60 70",
+     "pdf_page": 3
+    }
+   ],
+   "multi_page": false,
+   "confidence": "high",
+   "notes": "Tied with QWEN (70%) for highest overall AMSTAR 2 accuracy in Table 2."
+  },
+  {
+   "id": "F10",
+   "tier": "primary",
+   "tier_reason": "Directly measures QWEN's accuracy on AMSTAR 2 against human experts, answering Q1 and Q2.",
+   "answers_QUE": [
+    "Q1",
+    "Q2"
+   ],
+   "supports": [],
+   "section": "Results",
+   "statement": "On AMSTAR 2 across 20 systematic reviews, QWEN (2.5 Max) achieved 70% overall accuracy and critical-item accuracies of 65% (Item 2), 50% (Item 4), 60% (Item 7), 90% (Item 9), 55% (Item 11), 85% (Item 13), and 30% (Item 15).",
+   "P": "20 health sciences systematic reviews randomly selected from Minozzi et al. (2022), Matthias et al. (2020), and Bojcic et al. (2024).",
+   "I": "Free web version of QWEN (2.5 Max) prompted with full-text PDFs and AMSTAR 2 prompts.",
+   "R": "Manual AMSTAR 2 assessments by human experts from published meta-research supplementary files.",
+   "D": "Critical appraisal of systematic reviews across seven AMSTAR 2 critical items and overall confidence rating.",
+   "T": "Evaluated in March 2025 using QWEN (2.5 Max); model release date not reported.",
+   "context": "Free web interface; full-text PDFs uploaded with text prompts (Supplementary File 2).",
+   "metrics": [
+    {
+     "outcome": "accuracy",
+     "measure": "Accuracy (Overall)",
+     "value": "70",
+     "unit": "%",
+     "pdf_page": 3,
+     "table_or_figure": "Table 2",
+     "row": "QWEN",
+     "column": "Overall"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "Accuracy (Item 2)",
+     "value": "65",
+     "unit": "%",
+     "pdf_page": 3,
+     "table_or_figure": "Table 2",
+     "row": "QWEN",
+     "column": "Item 2"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "Accuracy (Item 4)",
+     "value": "50",
+     "unit": "%",
+     "pdf_page": 3,
+     "table_or_figure": "Table 2",
+     "row": "QWEN",
+     "column": "Item 4"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "Accuracy (Item 7)",
+     "value": "60",
+     "unit": "%",
+     "pdf_page": 3,
+     "table_or_figure": "Table 2",
+     "row": "QWEN",
+     "column": "Item 7"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "Accuracy (Item 9)",
+     "value": "90",
+     "unit": "%",
+     "pdf_page": 3,
+     "table_or_figure": "Table 2",
+     "row": "QWEN",
+     "column": "Item 9"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "Accuracy (Item 11)",
+     "value": "55",
+     "unit": "%",
+     "pdf_page": 3,
+     "table_or_figure": "Table 2",
+     "row": "QWEN",
+     "column": "Item 11"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "Accuracy (Item 13)",
+     "value": "85",
+     "unit": "%",
+     "pdf_page": 3,
+     "table_or_figure": "Table 2",
+     "row": "QWEN",
+     "column": "Item 13"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "Accuracy (Item 15)",
+     "value": "30",
+     "unit": "%",
+     "pdf_page": 3,
+     "table_or_figure": "Table 2",
+     "row": "QWEN",
+     "column": "Item 15"
+    }
+   ],
+   "numbers": [
+    {
+     "label": "Sample size (AMSTAR 2 systematic reviews)",
+     "value": "20",
+     "unit": "systematic reviews",
+     "pdf_page": 2,
+     "table_or_figure": "None",
+     "row": "Methods",
+     "column": "Text"
+    },
+    {
+     "label": "QWEN AMSTAR 2 Overall accuracy",
+     "value": "70",
+     "unit": "%",
+     "pdf_page": 3,
+     "table_or_figure": "Table 2",
+     "row": "QWEN",
+     "column": "Overall"
+    },
+    {
+     "label": "QWEN AMSTAR 2 Item 2 accuracy",
+     "value": "65",
+     "unit": "%",
+     "pdf_page": 3,
+     "table_or_figure": "Table 2",
+     "row": "QWEN",
+     "column": "Item 2"
+    },
+    {
+     "label": "QWEN AMSTAR 2 Item 4 accuracy",
+     "value": "50",
+     "unit": "%",
+     "pdf_page": 3,
+     "table_or_figure": "Table 2",
+     "row": "QWEN",
+     "column": "Item 4"
+    },
+    {
+     "label": "QWEN AMSTAR 2 Item 7 accuracy",
+     "value": "60",
+     "unit": "%",
+     "pdf_page": 3,
+     "table_or_figure": "Table 2",
+     "row": "QWEN",
+     "column": "Item 7"
+    },
+    {
+     "label": "QWEN AMSTAR 2 Item 9 accuracy",
+     "value": "90",
+     "unit": "%",
+     "pdf_page": 3,
+     "table_or_figure": "Table 2",
+     "row": "QWEN",
+     "column": "Item 9"
+    },
+    {
+     "label": "QWEN AMSTAR 2 Item 11 accuracy",
+     "value": "55",
+     "unit": "%",
+     "pdf_page": 3,
+     "table_or_figure": "Table 2",
+     "row": "QWEN",
+     "column": "Item 11"
+    },
+    {
+     "label": "QWEN AMSTAR 2 Item 13 accuracy",
+     "value": "85",
+     "unit": "%",
+     "pdf_page": 3,
+     "table_or_figure": "Table 2",
+     "row": "QWEN",
+     "column": "Item 13"
+    },
+    {
+     "label": "QWEN AMSTAR 2 Item 15 accuracy",
+     "value": "30",
+     "unit": "%",
+     "pdf_page": 3,
+     "table_or_figure": "Table 2",
+     "row": "QWEN",
+     "column": "Item 15"
+    }
+   ],
+   "spans": [
+    {
+     "text": "QWEN 65 50 60 90 55 85 30 70",
+     "pdf_page": 3
+    }
+   ],
+   "multi_page": false,
+   "confidence": "high",
+   "notes": "Abstract and Discussion describe QWEN as second best for AMSTAR 2 behind Gemini, although Table 2 shows both tied at 70% overall accuracy and Table 4 shows higher reliability for QWEN."
+  },
+  {
+   "id": "F11",
+   "tier": "primary",
+   "tier_reason": "Directly measures ChatGPT's accuracy on AMSTAR 2 against human experts, answering Q1 and Q2.",
+   "answers_QUE": [
+    "Q1",
+    "Q2"
+   ],
+   "supports": [],
+   "section": "Results",
+   "statement": "On AMSTAR 2 across 20 systematic reviews, ChatGPT (GPT-4o) achieved 58% overall accuracy and critical-item accuracies of 75% (Item 2), 40% (Item 4), 65% (Item 7), 70% (Item 9), 55% (Item 11), 45% (Item 13), and 65% (Item 15).",
+   "P": "20 health sciences systematic reviews randomly selected from Minozzi et al. (2022), Matthias et al. (2020), and Bojcic et al. (2024).",
+   "I": "Free web version of ChatGPT (GPT-4o) prompted with full-text PDFs and AMSTAR 2 prompts.",
+   "R": "Manual AMSTAR 2 assessments by human experts from published meta-research supplementary files.",
+   "D": "Critical appraisal of systematic reviews across seven AMSTAR 2 critical items and overall confidence rating.",
+   "T": "Evaluated in March 2025 using ChatGPT (GPT-4o); model release date not reported.",
+   "context": "Free web interface; full-text PDFs uploaded with text prompts (Supplementary File 2).",
+   "metrics": [
+    {
+     "outcome": "accuracy",
+     "measure": "Accuracy (Overall)",
+     "value": "58",
+     "unit": "%",
+     "pdf_page": 3,
+     "table_or_figure": "Table 2",
+     "row": "ChatGPT",
+     "column": "Overall"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "Accuracy (Item 2)",
+     "value": "75",
+     "unit": "%",
+     "pdf_page": 3,
+     "table_or_figure": "Table 2",
+     "row": "ChatGPT",
+     "column": "Item 2"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "Accuracy (Item 4)",
+     "value": "40",
+     "unit": "%",
+     "pdf_page": 3,
+     "table_or_figure": "Table 2",
+     "row": "ChatGPT",
+     "column": "Item 4"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "Accuracy (Item 7)",
+     "value": "65",
+     "unit": "%",
+     "pdf_page": 3,
+     "table_or_figure": "Table 2",
+     "row": "ChatGPT",
+     "column": "Item 7"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "Accuracy (Item 9)",
+     "value": "70",
+     "unit": "%",
+     "pdf_page": 3,
+     "table_or_figure": "Table 2",
+     "row": "ChatGPT",
+     "column": "Item 9"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "Accuracy (Item 11)",
+     "value": "55",
+     "unit": "%",
+     "pdf_page": 3,
+     "table_or_figure": "Table 2",
+     "row": "ChatGPT",
+     "column": "Item 11"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "Accuracy (Item 13)",
+     "value": "45",
+     "unit": "%",
+     "pdf_page": 3,
+     "table_or_figure": "Table 2",
+     "row": "ChatGPT",
+     "column": "Item 13"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "Accuracy (Item 15)",
+     "value": "65",
+     "unit": "%",
+     "pdf_page": 3,
+     "table_or_figure": "Table 2",
+     "row": "ChatGPT",
+     "column": "Item 15"
+    }
+   ],
+   "numbers": [
+    {
+     "label": "Sample size (AMSTAR 2 systematic reviews)",
+     "value": "20",
+     "unit": "systematic reviews",
+     "pdf_page": 2,
+     "table_or_figure": "None",
+     "row": "Methods",
+     "column": "Text"
+    },
+    {
+     "label": "ChatGPT AMSTAR 2 Overall accuracy",
+     "value": "58",
+     "unit": "%",
+     "pdf_page": 3,
+     "table_or_figure": "Table 2",
+     "row": "ChatGPT",
+     "column": "Overall"
+    },
+    {
+     "label": "ChatGPT AMSTAR 2 Item 2 accuracy",
+     "value": "75",
+     "unit": "%",
+     "pdf_page": 3,
+     "table_or_figure": "Table 2",
+     "row": "ChatGPT",
+     "column": "Item 2"
+    },
+    {
+     "label": "ChatGPT AMSTAR 2 Item 4 accuracy",
+     "value": "40",
+     "unit": "%",
+     "pdf_page": 3,
+     "table_or_figure": "Table 2",
+     "row": "ChatGPT",
+     "column": "Item 4"
+    },
+    {
+     "label": "ChatGPT AMSTAR 2 Item 7 accuracy",
+     "value": "65",
+     "unit": "%",
+     "pdf_page": 3,
+     "table_or_figure": "Table 2",
+     "row": "ChatGPT",
+     "column": "Item 7"
+    },
+    {
+     "label": "ChatGPT AMSTAR 2 Item 9 accuracy",
+     "value": "70",
+     "unit": "%",
+     "pdf_page": 3,
+     "table_or_figure": "Table 2",
+     "row": "ChatGPT",
+     "column": "Item 9"
+    },
+    {
+     "label": "ChatGPT AMSTAR 2 Item 11 accuracy",
+     "value": "55",
+     "unit": "%",
+     "pdf_page": 3,
+     "table_or_figure": "Table 2",
+     "row": "ChatGPT",
+     "column": "Item 11"
+    },
+    {
+     "label": "ChatGPT AMSTAR 2 Item 13 accuracy",
+     "value": "45",
+     "unit": "%",
+     "pdf_page": 3,
+     "table_or_figure": "Table 2",
+     "row": "ChatGPT",
+     "column": "Item 13"
+    },
+    {
+     "label": "ChatGPT AMSTAR 2 Item 15 accuracy",
+     "value": "65",
+     "unit": "%",
+     "pdf_page": 3,
+     "table_or_figure": "Table 2",
+     "row": "ChatGPT",
+     "column": "Item 15"
+    }
+   ],
+   "spans": [
+    {
+     "text": "ChatGPT 75 40 65 70 55 45 65 58",
+     "pdf_page": 3
+    }
+   ],
+   "multi_page": false,
+   "confidence": "high",
+   "notes": "Highest accuracy among the four LLMs on Item 2 (75%) and Item 7 (65%); scoring weight for the partially correct response in Figure 2 (SR9) yielding 58% is not explained."
+  },
+  {
+   "id": "F12",
+   "tier": "primary",
+   "tier_reason": "Directly measures DeepSeek's accuracy on AMSTAR 2 against human experts, answering Q1 and Q2.",
+   "answers_QUE": [
+    "Q1",
+    "Q2"
+   ],
+   "supports": [],
+   "section": "Results",
+   "statement": "On AMSTAR 2 across 20 systematic reviews, DeepSeek (V3) achieved 30% overall accuracy and critical-item accuracies of 65% (Item 2), 50% (Item 4), 45% (Item 7), 75% (Item 9), 75% (Item 11), 80% (Item 13), and 80% (Item 15).",
+   "P": "20 health sciences systematic reviews randomly selected from Minozzi et al. (2022), Matthias et al. (2020), and Bojcic et al. (2024).",
+   "I": "Free web version of DeepSeek (V3) prompted with full-text PDFs and AMSTAR 2 prompts.",
+   "R": "Manual AMSTAR 2 assessments by human experts from published meta-research supplementary files.",
+   "D": "Critical appraisal of systematic reviews across seven AMSTAR 2 critical items and overall confidence rating.",
+   "T": "Evaluated in March 2025 using DeepSeek (V3); model release date not reported.",
+   "context": "Free web interface; full-text PDFs uploaded with text prompts (Supplementary File 2).",
+   "metrics": [
+    {
+     "outcome": "accuracy",
+     "measure": "Accuracy (Overall)",
+     "value": "30",
+     "unit": "%",
+     "pdf_page": 3,
+     "table_or_figure": "Table 2",
+     "row": "DeepSeek",
+     "column": "Overall"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "Accuracy (Item 2)",
+     "value": "65",
+     "unit": "%",
+     "pdf_page": 3,
+     "table_or_figure": "Table 2",
+     "row": "DeepSeek",
+     "column": "Item 2"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "Accuracy (Item 4)",
+     "value": "50",
+     "unit": "%",
+     "pdf_page": 3,
+     "table_or_figure": "Table 2",
+     "row": "DeepSeek",
+     "column": "Item 4"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "Accuracy (Item 7)",
+     "value": "45",
+     "unit": "%",
+     "pdf_page": 3,
+     "table_or_figure": "Table 2",
+     "row": "DeepSeek",
+     "column": "Item 7"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "Accuracy (Item 9)",
+     "value": "75",
+     "unit": "%",
+     "pdf_page": 3,
+     "table_or_figure": "Table 2",
+     "row": "DeepSeek",
+     "column": "Item 9"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "Accuracy (Item 11)",
+     "value": "75",
+     "unit": "%",
+     "pdf_page": 3,
+     "table_or_figure": "Table 2",
+     "row": "DeepSeek",
+     "column": "Item 11"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "Accuracy (Item 13)",
+     "value": "80",
+     "unit": "%",
+     "pdf_page": 3,
+     "table_or_figure": "Table 2",
+     "row": "DeepSeek",
+     "column": "Item 13"
+    },
+    {
+     "outcome": "accuracy",
+     "measure": "Accuracy (Item 15)",
+     "value": "80",
+     "unit": "%",
+     "pdf_page": 3,
+     "table_or_figure": "Table 2",
+     "row": "DeepSeek",
+     "column": "Item 15"
+    }
+   ],
+   "numbers": [
+    {
+     "label": "Sample size (AMSTAR 2 systematic reviews)",
+     "value": "20",
+     "unit": "systematic reviews",
+     "pdf_page": 2,
+     "table_or_figure": "None",
+     "row": "Methods",
+     "column": "Text"
+    },
+    {
+     "label": "DeepSeek AMSTAR 2 Overall accuracy",
+     "value": "30",
+     "unit": "%",
+     "pdf_page": 3,
+     "table_or_figure": "Table 2",
+     "row": "DeepSeek",
+     "column": "Overall"
+    },
+    {
+     "label": "DeepSeek AMSTAR 2 Item 2 accuracy",
+     "value": "65",
+     "unit": "%",
+     "pdf_page": 3,
+     "table_or_figure": "Table 2",
+     "row": "DeepSeek",
+     "column": "Item 2"
+    },
+    {
+     "label": "DeepSeek AMSTAR 2 Item 4 accuracy",
+     "value": "50",
+     "unit": "%",
+     "pdf_page": 3,
+     "table_or_figure": "Table 2",
+     "row": "DeepSeek",
+     "column": "Item 4"
+    },
+    {
+     "label": "DeepSeek AMSTAR 2 Item 7 accuracy",
+     "value": "45",
+     "unit": "%",
+     "pdf_page": 3,
+     "table_or_figure": "Table 2",
+     "row": "DeepSeek",
+     "column": "Item 7"
+    },
+    {
+     "label": "DeepSeek AMSTAR 2 Item 9 accuracy",
+     "value": "75",
+     "unit": "%",
+     "pdf_page": 3,
+     "table_or_figure": "Table 2",
+     "row": "DeepSeek",
+     "column": "Item 9"
+    },
+    {
+     "label": "DeepSeek AMSTAR 2 Item 11 accuracy",
+     "value": "75",
+     "unit": "%",
+     "pdf_page": 3,
+     "table_or_figure": "Table 2",
+     "row": "DeepSeek",
+     "column": "Item 11"
+    },
+    {
+     "label": "DeepSeek AMSTAR 2 Item 13 accuracy",
+     "value": "80",
+     "unit": "%",
+     "pdf_page": 3,
+     "table_or_figure": "Table 2",
+     "row": "DeepSeek",
+     "column": "Item 13"
+    },
+    {
+     "label": "DeepSeek AMSTAR 2 Item 15 accuracy",
+     "value": "80",
+     "unit": "%",
+     "pdf_page": 3,
+     "table_or_figure": "Table 2",
+     "row": "DeepSeek",
+     "column": "Item 15"
+    }
+   ],
+   "spans": [
+    {
+     "text": "DeepSeek 65 50 45 75 75 80 80 30",
+     "pdf_page": 3
+    }
+   ],
+   "multi_page": false,
+   "confidence": "high",
+   "notes": "Lowest overall AMSTAR 2 accuracy (30%), despite highest accuracy on Item 11 (75%) and Item 15 (80%) and tying QWEN on Item 4 (50%)."
+  },
+  {
+   "id": "F13",
+   "tier": "primary",
+   "tier_reason": "Directly measures Gemini's interrater reliability with human experts on AMSTAR 2 overall confidence, answering Q1 and Q2.",
+   "answers_QUE": [
+    "Q1",
+    "Q2"
+   ],
+   "supports": [],
+   "section": "Results",
+   "statement": "For AMSTAR 2 overall confidence across 20 systematic reviews, Gemini (2.0 Flash) had a Krippendorff's alpha of 0.566 and Cohen's kappa of 0.560 versus human experts.",
+   "P": "20 health sciences systematic reviews randomly selected from Minozzi et al. (2022), Matthias et al. (2020), and Bojcic et al. (2024).",
+   "I": "Free web version of Gemini (2.0 Flash) prompted with full-text PDFs and AMSTAR 2 prompts.",
+   "R": "Manual AMSTAR 2 assessments by human experts from published meta-research supplementary files.",
+   "D": "Overall confidence in systematic review results using AMSTAR 2 (high, moderate, low, critically low).",
+   "T": "Evaluated in March 2025 using Gemini 2.0 Flash; model release date not reported.",
+   "context": "Free web interface; full-text PDFs uploaded with text prompts (Supplementary File 2).",
+   "metrics": [
+    {
+     "outcome": "consistency",
+     "measure": "Krippendorff's alpha",
+     "value": "0.566",
+     "unit": "none",
+     "pdf_page": 4,
+     "table_or_figure": "Table 4",
+     "row": "Gemini–Human experts",
+     "column": "Krippendorff’s alpha"
+    },
+    {
+     "outcome": "consistency",
+     "measure": "Cohen's kappa",
+     "value": "0.560",
+     "unit": "none",
+     "pdf_page": 4,
+     "table_or_figure": "Table 4",
+     "row": "Gemini–Human experts",
+     "column": "Cohen’s kappa"
+    }
+   ],
+   "numbers": [
+    {
+     "label": "Sample size (AMSTAR 2 systematic reviews)",
+     "value": "20",
+     "unit": "systematic reviews",
+     "pdf_page": 2,
+     "table_or_figure": "None",
+     "row": "Methods",
+     "column": "Text"
+    },
+    {
+     "label": "Gemini AMSTAR 2 Krippendorff's alpha",
+     "value": "0.566",
+     "unit": "none",
+     "pdf_page": 4,
+     "table_or_figure": "Table 4",
+     "row": "Gemini–Human experts",
+     "column": "Krippendorff’s alpha"
+    },
+    {
+     "label": "Gemini AMSTAR 2 Cohen's kappa",
+     "value": "0.560",
+     "unit": "none",
+     "pdf_page": 4,
+     "table_or_figure": "Table 4",
+     "row": "Gemini–Human experts",
+     "column": "Cohen’s kappa"
+    }
+   ],
+   "spans": [
+    {
+     "text": "Gemini–Human experts 0.566 0.560",
+     "pdf_page": 4
+    }
+   ],
+   "multi_page": false,
+   "confidence": "high",
+   "notes": "Second highest AMSTAR 2 interrater reliability in Table 4, behind QWEN (alpha 0.597, kappa 0.605), though Abstract and Discussion rank Gemini first."
+  },
+  {
+   "id": "F14",
+   "tier": "primary",
+   "tier_reason": "Directly measures QWEN's interrater reliability with human experts on AMSTAR 2 overall confidence, answering Q1 and Q2.",
+   "answers_QUE": [
+    "Q1",
+    "Q2"
+   ],
+   "supports": [],
+   "section": "Results",
+   "statement": "For AMSTAR 2 overall confidence across 20 systematic reviews, QWEN (2.5 Max) had a Krippendorff's alpha of 0.597 and Cohen's kappa of 0.605 versus human experts, highest among the four LLMs.",
+   "P": "20 health sciences systematic reviews randomly selected from Minozzi et al. (2022), Matthias et al. (2020), and Bojcic et al. (2024).",
+   "I": "Free web version of QWEN (2.5 Max) prompted with full-text PDFs and AMSTAR 2 prompts.",
+   "R": "Manual AMSTAR 2 assessments by human experts from published meta-research supplementary files.",
+   "D": "Overall confidence in systematic review results using AMSTAR 2 (high, moderate, low, critically low).",
+   "T": "Evaluated in March 2025 using QWEN (2.5 Max); model release date not reported.",
+   "context": "Free web interface; full-text PDFs uploaded with text prompts (Supplementary File 2).",
+   "metrics": [
+    {
+     "outcome": "consistency",
+     "measure": "Krippendorff's alpha",
+     "value": "0.597",
+     "unit": "none",
+     "pdf_page": 4,
+     "table_or_figure": "Table 4",
+     "row": "QWEN–Human experts",
+     "column": "Krippendorff’s alpha"
+    },
+    {
+     "outcome": "consistency",
+     "measure": "Cohen's kappa",
+     "value": "0.605",
+     "unit": "none",
+     "pdf_page": 4,
+     "table_or_figure": "Table 4",
+     "row": "QWEN–Human experts",
+     "column": "Cohen’s kappa"
+    }
+   ],
+   "numbers": [
+    {
+     "label": "Sample size (AMSTAR 2 systematic reviews)",
+     "value": "20",
+     "unit": "systematic reviews",
+     "pdf_page": 2,
+     "table_or_figure": "None",
+     "row": "Methods",
+     "column": "Text"
+    },
+    {
+     "label": "QWEN AMSTAR 2 Krippendorff's alpha",
+     "value": "0.597",
+     "unit": "none",
+     "pdf_page": 4,
+     "table_or_figure": "Table 4",
+     "row": "QWEN–Human experts",
+     "column": "Krippendorff’s alpha"
+    },
+    {
+     "label": "QWEN AMSTAR 2 Cohen's kappa",
+     "value": "0.605",
+     "unit": "none",
+     "pdf_page": 4,
+     "table_or_figure": "Table 4",
+     "row": "QWEN–Human experts",
+     "column": "Cohen’s kappa"
+    }
+   ],
+   "spans": [
+    {
+     "text": "QWEN–Human experts 0.597 0.605",
+     "pdf_page": 4
+    }
+   ],
+   "multi_page": false,
+   "confidence": "high",
+   "notes": "Highest Krippendorff's alpha and Cohen's kappa in Table 4, contrasting with Abstract and Discussion prose naming Gemini best and QWEN second best for AMSTAR 2."
+  },
+  {
+   "id": "F15",
+   "tier": "primary",
+   "tier_reason": "Directly measures ChatGPT's interrater reliability with human experts on AMSTAR 2 overall confidence, answering Q1 and Q2.",
+   "answers_QUE": [
+    "Q1",
+    "Q2"
+   ],
+   "supports": [],
+   "section": "Results",
+   "statement": "For AMSTAR 2 overall confidence across 20 systematic reviews, ChatGPT (GPT-4o) had a Krippendorff's alpha of 0.465 and Cohen's kappa of 0.470 versus human experts.",
+   "P": "20 health sciences systematic reviews randomly selected from Minozzi et al. (2022), Matthias et al. (2020), and Bojcic et al. (2024).",
+   "I": "Free web version of ChatGPT (GPT-4o) prompted with full-text PDFs and AMSTAR 2 prompts.",
+   "R": "Manual AMSTAR 2 assessments by human experts from published meta-research supplementary files.",
+   "D": "Overall confidence in systematic review results using AMSTAR 2 (high, moderate, low, critically low).",
+   "T": "Evaluated in March 2025 using ChatGPT (GPT-4o); model release date not reported.",
+   "context": "Free web interface; full-text PDFs uploaded with text prompts (Supplementary File 2).",
+   "metrics": [
+    {
+     "outcome": "consistency",
+     "measure": "Krippendorff's alpha",
+     "value": "0.465",
+     "unit": "none",
+     "pdf_page": 4,
+     "table_or_figure": "Table 4",
+     "row": "ChatGPT–Human experts",
+     "column": "Krippendorff’s alpha"
+    },
+    {
+     "outcome": "consistency",
+     "measure": "Cohen's kappa",
+     "value": "0.470",
+     "unit": "none",
+     "pdf_page": 4,
+     "table_or_figure": "Table 4",
+     "row": "ChatGPT–Human experts",
+     "column": "Cohen’s kappa"
+    }
+   ],
+   "numbers": [
+    {
+     "label": "Sample size (AMSTAR 2 systematic reviews)",
+     "value": "20",
+     "unit": "systematic reviews",
+     "pdf_page": 2,
+     "table_or_figure": "None",
+     "row": "Methods",
+     "column": "Text"
+    },
+    {
+     "label": "ChatGPT AMSTAR 2 Krippendorff's alpha",
+     "value": "0.465",
+     "unit": "none",
+     "pdf_page": 4,
+     "table_or_figure": "Table 4",
+     "row": "ChatGPT–Human experts",
+     "column": "Krippendorff’s alpha"
+    },
+    {
+     "label": "ChatGPT AMSTAR 2 Cohen's kappa",
+     "value": "0.470",
+     "unit": "none",
+     "pdf_page": 4,
+     "table_or_figure": "Table 4",
+     "row": "ChatGPT–Human experts",
+     "column": "Cohen’s kappa"
+    }
+   ],
+   "spans": [
+    {
+     "text": "ChatGPT–Human experts 0.465 0.470",
+     "pdf_page": 4
+    }
+   ],
+   "multi_page": false,
+   "confidence": "high",
+   "notes": "Third highest AMSTAR 2 interrater reliability in Table 4."
+  },
+  {
+   "id": "F16",
+   "tier": "primary",
+   "tier_reason": "Directly measures DeepSeek's interrater reliability with human experts on AMSTAR 2 overall confidence, answering Q1 and Q2.",
+   "answers_QUE": [
+    "Q1",
+    "Q2"
+   ],
+   "supports": [],
+   "section": "Results",
+   "statement": "For AMSTAR 2 overall confidence across 20 systematic reviews, DeepSeek (V3) had a Krippendorff's alpha of 0.060 and Cohen's kappa of 0.169 versus human experts, lowest among the four LLMs.",
+   "P": "20 health sciences systematic reviews randomly selected from Minozzi et al. (2022), Matthias et al. (2020), and Bojcic et al. (2024).",
+   "I": "Free web version of DeepSeek (V3) prompted with full-text PDFs and AMSTAR 2 prompts.",
+   "R": "Manual AMSTAR 2 assessments by human experts from published meta-research supplementary files.",
+   "D": "Overall confidence in systematic review results using AMSTAR 2 (high, moderate, low, critically low).",
+   "T": "Evaluated in March 2025 using DeepSeek (V3); model release date not reported.",
+   "context": "Free web interface; full-text PDFs uploaded with text prompts (Supplementary File 2).",
+   "metrics": [
+    {
+     "outcome": "consistency",
+     "measure": "Krippendorff's alpha",
+     "value": "0.060",
+     "unit": "none",
+     "pdf_page": 4,
+     "table_or_figure": "Table 4",
+     "row": "DeepSeek–Human experts",
+     "column": "Krippendorff’s alpha"
+    },
+    {
+     "outcome": "consistency",
+     "measure": "Cohen's kappa",
+     "value": "0.169",
+     "unit": "none",
+     "pdf_page": 4,
+     "table_or_figure": "Table 4",
+     "row": "DeepSeek–Human experts",
+     "column": "Cohen’s kappa"
+    }
+   ],
+   "numbers": [
+    {
+     "label": "Sample size (AMSTAR 2 systematic reviews)",
+     "value": "20",
+     "unit": "systematic reviews",
+     "pdf_page": 2,
+     "table_or_figure": "None",
+     "row": "Methods",
+     "column": "Text"
+    },
+    {
+     "label": "DeepSeek AMSTAR 2 Krippendorff's alpha",
+     "value": "0.060",
+     "unit": "none",
+     "pdf_page": 4,
+     "table_or_figure": "Table 4",
+     "row": "DeepSeek–Human experts",
+     "column": "Krippendorff’s alpha"
+    },
+    {
+     "label": "DeepSeek AMSTAR 2 Cohen's kappa",
+     "value": "0.169",
+     "unit": "none",
+     "pdf_page": 4,
+     "table_or_figure": "Table 4",
+     "row": "DeepSeek–Human experts",
+     "column": "Cohen’s kappa"
+    }
+   ],
+   "spans": [
+    {
+     "text": "DeepSeek–Human experts 0.060 0.169",
+     "pdf_page": 4
+    }
+   ],
+   "multi_page": false,
+   "confidence": "high",
+   "notes": "Lowest AMSTAR 2 interrater reliability in Table 4."
+  },
+  {
+   "id": "F17",
+   "tier": "primary",
+   "tier_reason": "Directly compares LLM performance across the two critical appraisal tools (AMSTAR 2 vs ROBIS), answering Q1 and Q2.",
+   "answers_QUE": [
+    "Q1",
+    "Q2"
+   ],
+   "supports": [],
+   "section": "Results",
+   "statement": "Across the samples of 20 systematic reviews per tool, each of the four LLM chatbots achieved higher accuracy on AMSTAR 2 than on ROBIS.",
+   "P": "Samples of 20 systematic reviews for ROBIS and 20 systematic reviews for AMSTAR 2.",
+   "I": "Free web versions of ChatGPT (GPT-4o), Gemini (2.0 Flash), DeepSeek (V3), and QWEN (2.5 Max).",
+   "R": "Manual ROBIS and AMSTAR 2 assessments by human experts.",
+   "D": "Risk of bias (ROBIS) and critical appraisal overall confidence (AMSTAR 2) in systematic reviews.",
+   "T": "Evaluated in March 2025; model release dates not reported.",
+   "context": "Cross-tool comparison across Tables 1–4.",
+   "metrics": [],
+   "numbers": [
+    {
+     "label": "Sample size per tool",
+     "value": "20",
+     "unit": "systematic reviews",
+     "pdf_page": 2,
+     "table_or_figure": "None",
+     "row": "Methods",
+     "column": "Text"
+    }
+   ],
+   "spans": [
+    {
+     "text": "For the analysis of the AMSTAR 2 tool, the accuracy of the responses for each one of the LLM chatbots was shown to be higher than for ROBIS.",
+     "pdf_page": 2
+    }
+   ],
+   "multi_page": false,
+   "confidence": "high",
+   "notes": "Confirmed across all four chatbots in Tables 1–4 (overall accuracy and both interrater reliability metrics were higher on AMSTAR 2 than on ROBIS for every model)."
+  },
+  {
+   "id": "F18",
+   "tier": "secondary",
+   "tier_reason": "Failure-pattern analysis explaining why ROBIS accuracy and reliability were low for several LLMs, supporting F1–F8.",
+   "answers_QUE": [],
+   "supports": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7",
+    "F8"
+   ],
+   "section": "Results",
+   "statement": "In ROBIS assessments across 20 systematic reviews, several LLM chatbots underestimated overall risk of bias or gave nearly fixed answers, with QWEN outputting moderate in 90% of its ROBIS responses.",
+   "P": "20 health sciences systematic reviews randomly selected from Innocenti et al. (2022) (rehabilitation journals).",
+   "I": "Free web versions of ChatGPT (GPT-4o), Gemini (2.0 Flash), DeepSeek (V3), and QWEN (2.5 Max).",
+   "R": "Manual ROBIS assessments by human experts from Innocenti et al. (2022) supplementary files.",
+   "D": "Error patterns in ROBIS overall risk of bias ratings (underestimation and fixed-category responses).",
+   "T": "Evaluated in March 2025; model release dates not reported.",
+   "context": "Item-level response inspection in Figure 1.",
+   "metrics": [],
+   "numbers": [
+    {
+     "label": "Sample size (ROBIS systematic reviews)",
+     "value": "20",
+     "unit": "systematic reviews",
+     "pdf_page": 2,
+     "table_or_figure": "None",
+     "row": "Methods",
+     "column": "Text"
+    },
+    {
+     "label": "QWEN moderate responses for ROBIS",
+     "value": "90",
+     "unit": "%",
+     "pdf_page": 2,
+     "table_or_figure": "None",
+     "row": "Results",
+     "column": "Text"
+    }
+   ],
+   "spans": [
+    {
+     "text": "A detailed analysis of the responses for each of the 4 LLM chatbots (Figure 1), for the selected sample of SRs, showed that, in multiple cases, some LLM chatbots underestimated the overall risk of bias or exhibited an almost fixed answer, such as those for QWEN.",
+     "pdf_page": 2
+    },
+    {
+     "text": "such as those for QWEN (moderate, in 90% of the answers for ROBIS).",
+     "pdf_page": 2
+    }
+   ],
+   "multi_page": false,
+   "confidence": "high",
+   "notes": "The 90% figure is placed in the AMSTAR 2 paragraph on page 2, but explicitly says 'for ROBIS' and matches Figure 1 on page 3 (18 of 20 SRs rated Moderate by QWEN)."
+  },
+  {
+   "id": "F19",
+   "tier": "secondary",
+   "tier_reason": "Failure-pattern analysis characterizing bias in LLM AMSTAR 2 ratings, supporting F9–F16.",
+   "answers_QUE": [],
+   "supports": [
+    "F9",
+    "F10",
+    "F11",
+    "F12",
+    "F13",
+    "F14",
+    "F15",
+    "F16"
+   ],
+   "section": "Results",
+   "statement": "In AMSTAR 2 assessments across 20 systematic reviews, several LLM chatbots overestimated overall confidence in the results or exhibited an almost fixed answer.",
+   "P": "20 health sciences systematic reviews randomly selected from Minozzi et al. (2022), Matthias et al. (2020), and Bojcic et al. (2024).",
+   "I": "Free web versions of ChatGPT (GPT-4o), Gemini (2.0 Flash), DeepSeek (V3), and QWEN (2.5 Max).",
+   "R": "Manual AMSTAR 2 assessments by human experts from published meta-research supplementary files.",
+   "D": "Error patterns in AMSTAR 2 overall confidence ratings (overestimation and fixed-category responses).",
+   "T": "Evaluated in March 2025; model release dates not reported.",
+   "context": "Item-level response inspection in Figure 2.",
+   "metrics": [],
+   "numbers": [
+    {
+     "label": "Sample size (AMSTAR 2 systematic reviews)",
+     "value": "20",
+     "unit": "systematic reviews",
+     "pdf_page": 2,
+     "table_or_figure": "None",
+     "row": "Methods",
+     "column": "Text"
+    }
+   ],
+   "spans": [
+    {
+     "text": "A detailed analysis of the responses for each of the 4 LLM chatbots (Figure 2), for the selected sample of SRs, showed that, in multiple cases, some LLM chatbots overestimate the overall confidence of the results or exhibit an almost fixed answer, such as those for QWEN (moderate, in 90% of the answers for ROBIS).",
+     "pdf_page": 2
+    }
+   ],
+   "multi_page": false,
+   "confidence": "high",
+   "notes": "Figure 2 (page 4) visually depicts the AMSTAR 2 overestimation pattern across the 20 SRs."
+  }
+ ],
+ "caveats": [
+  {
+   "id": "V1",
+   "section": "Discussion",
+   "text": "The included systematic review samples were homogeneous and relatively small (20 SRs per tool), limiting generalizability.",
+   "applies_to": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7",
+    "F8",
+    "F9",
+    "F10",
+    "F11",
+    "F12",
+    "F13",
+    "F14",
+    "F15",
+    "F16",
+    "F17",
+    "F18",
+    "F19"
+   ],
+   "span": {
+    "text": "Limitations of the current study include the homogenous nature and relatively small sample size of the included studies,27,28 in addition to the use of the free versions of the selected LLM chatbots.",
+    "pdf_page": 4
+   }
+  },
+  {
+   "id": "V2",
+   "section": "Discussion",
+   "text": "Only the free versions of the selected LLM chatbots were evaluated rather than paid versions.",
+   "applies_to": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7",
+    "F8",
+    "F9",
+    "F10",
+    "F11",
+    "F12",
+    "F13",
+    "F14",
+    "F15",
+    "F16",
+    "F17",
+    "F18",
+    "F19"
+   ],
+   "span": {
+    "text": "Future studies need the use of more heterogeneous and larger samples of SRs and to evaluate the paid versions of these LLM chatbots.",
+    "pdf_page": 4
+   }
+  },
+  {
+   "id": "V3",
+   "section": "Discussion",
+   "text": "Overrepresentation of moderate categories among several LLM chatbots' responses may reflect a bias to avoid absolute classifications.",
+   "applies_to": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7",
+    "F8",
+    "F9",
+    "F10",
+    "F11",
+    "F12",
+    "F13",
+    "F14",
+    "F15",
+    "F16",
+    "F18",
+    "F19"
+   ],
+   "span": {
+    "text": "In addition, it is possible that the overrepresentation of moderate categories among the answers of several LLM chatbots might indicate a bias to avoid absolute classifications.",
+    "pdf_page": 3
+   }
+  },
+  {
+   "id": "V4",
+   "section": "Discussion",
+   "text": "Identifying the causes of LLM confabulations is hindered by the lack of transparency and public availability of model training details ('Black Box' phenomenon).",
+   "applies_to": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7",
+    "F8",
+    "F9",
+    "F10",
+    "F11",
+    "F12",
+    "F13",
+    "F14",
+    "F15",
+    "F16",
+    "F18",
+    "F19"
+   ],
+   "span": {
+    "text": "An identification of the causes of confabulations is hampered by the “Black Box” phenomenon,41 as the information of their training is not transparent and publicly available.40",
+    "pdf_page": 4
+   }
+  },
+  {
+   "id": "V5",
+   "section": "Discussion",
+   "text": "Test–retest reliability of LLM outputs was not examined despite their stochastic nature.",
+   "applies_to": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7",
+    "F8",
+    "F9",
+    "F10",
+    "F11",
+    "F12",
+    "F13",
+    "F14",
+    "F15",
+    "F16",
+    "F17",
+    "F18",
+    "F19"
+   ],
+   "span": {
+    "text": "Another key use for future studies is to examine the test–retest reliability of the outputs generated by LLMs",
+    "pdf_page": 4
+   }
+  },
+  {
+   "id": "V6",
+   "section": "Discussion",
+   "text": "Other LLMs (such as epidemiology-specific models) and other types of SRs/MAs (such as omics syntheses) were not tested.",
+   "applies_to": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7",
+    "F8",
+    "F9",
+    "F10",
+    "F11",
+    "F12",
+    "F13",
+    "F14",
+    "F15",
+    "F16",
+    "F17"
+   ],
+   "span": {
+    "text": "Future studies will be needed to test other LLMs, including those designed specifically for epidemiological research,39 for other types of SRs and MAs, such as those synthesizing results from omics studies, which have other challenges.1,42",
+    "pdf_page": 4
+   }
+  }
+ ],
+ "claims": [
+  {
+   "id": "C1",
+   "section": "Discussion",
+   "text": "Gemini showed the best agreement with human experts among the four LLM chatbots tested for both ROBIS and AMSTAR 2, while ChatGPT and QWEN were second best for ROBIS and AMSTAR 2, respectively.",
+   "answers_QUE": [
+    "Q1",
+    "Q2"
+   ],
+   "supports": [
+    "F1",
+    "F2",
+    "F5",
+    "F6",
+    "F9",
+    "F10",
+    "F13",
+    "F14"
+   ],
+   "span": {
+    "text": "In our analysis, Gemini showed the best agreement with human experts, among the 4 LLM chatbots tested, for both ROBIS and AMSTAR 2. On the other hand, the second best LLM chatbots were ChatGPT and QWEN, for ROBIS and AMSTAR 2, respectively.",
+    "pdf_page": 3
+   }
+  },
+  {
+   "id": "C2",
+   "section": "Discussion",
+   "text": "Some LLM chatbots underestimated risk of bias or overestimated confidence in the results of published SRs compared with human experts, consistent with recent studies on other tools.",
+   "answers_QUE": [
+    "Q1",
+    "Q2"
+   ],
+   "supports": [
+    "F18",
+    "F19"
+   ],
+   "span": {
+    "text": "In general, our results highlight that some of the LLM chatbots, in comparison with the assessments carried out by human experts, underestimated the risk of bias or overestimated the confidence of the results in published SRs, which is compatible with recent articles for other tools.18",
+    "pdf_page": 3
+   }
+  },
+  {
+   "id": "C3",
+   "section": "Discussion",
+   "text": "Some LLM chatbots exhibited higher accuracy while others had low agreement with human experts.",
+   "answers_QUE": [
+    "Q1",
+    "Q2"
+   ],
+   "supports": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7",
+    "F8",
+    "F9",
+    "F10",
+    "F11",
+    "F12",
+    "F13",
+    "F14",
+    "F15",
+    "F16"
+   ],
+   "span": {
+    "text": "Our results show that some LLM chatbots exhibited a higher accuracy in their results but that others had a low agreement with human experts.",
+    "pdf_page": 3
+   }
+  },
+  {
+   "id": "C4",
+   "section": "Discussion",
+   "text": "Automated analysis of ROBIS and AMSTAR 2 has the potential to provide more cost-effective and efficient evaluations of published SRs and MAs, though fine-tuning or purpose-built models will be needed.",
+   "answers_QUE": [
+    "Q1",
+    "Q2"
+   ],
+   "supports": [
+    "F1",
+    "F9",
+    "F10",
+    "F13",
+    "F14",
+    "F17"
+   ],
+   "span": {
+    "text": "The automated analysis of tools such as ROBIS and AMSTAR 2 has a potential for more cost-effective and efficient evaluations of published SRs and MAs, which will be of interest particularly for those research areas with large numbers of published articles.37",
+    "pdf_page": 4
+   }
+  },
+  {
+   "id": "C5",
+   "section": "Discussion",
+   "text": "Common errors in LLM outputs are a major barrier to broad use in health sciences research because scientific tools require high accuracy.",
+   "answers_QUE": [
+    "Q1",
+    "Q2"
+   ],
+   "supports": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7",
+    "F8",
+    "F9",
+    "F10",
+    "F11",
+    "F12",
+    "F13",
+    "F14",
+    "F15",
+    "F16",
+    "F18",
+    "F19"
+   ],
+   "span": {
+    "text": "Common errors in LLMs outputs are a major barrier to a broad use in health sciences research, as the tools employed for scientific activities should have a high accuracy.",
+    "pdf_page": 4
+   }
+  },
+  {
+   "id": "C6",
+   "section": "Abstract",
+   "text": "This is one of the first studies comparing the performance of several LLM chatbots for automated analyses of ROBIS and AMSTAR 2.",
+   "answers_QUE": [
+    "Q1",
+    "Q2"
+   ],
+   "supports": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F9",
+    "F10",
+    "F11",
+    "F12"
+   ],
+   "span": {
+    "text": "This is one of the first studies comparing the performance of several LLM chatbots for the automated analyses of ROBIS and AMSTAR 2.",
+    "pdf_page": 1
+   }
+  }
+ ],
+ "not_reported": [
+  "Evaluation runtime or speed per systematic review (time metrics)",
+  "Monetary cost or token usage (free web versions were used without reporting token counts or cost)",
+  "Exact prompt wording (located in external Supplementary File 2, not in PDF)",
+  "Model release dates, exact build snapshots, and decoding parameters such as temperature (further chatbot details in external Table S1, not in PDF)",
+  "Confidence intervals and p-values for accuracy, Krippendorff's alpha, and Cohen's kappa",
+  "Precision, recall, and F1 scores (explicitly omitted due to multi-category outcomes)",
+  "Interrater reliability (Krippendorff's alpha and Cohen's kappa) for individual ROBIS domains or individual AMSTAR 2 critical items",
+  "Interrater reliability among the reference human experts",
+  "Test–retest reliability or number of repeated runs per systematic review",
+  "Weighting rule for 'partially correct' responses in Figures 1 and 2 used to calculate overall accuracy percentages",
+  "List of the 20 included SRs per tool (Supplementary File 1) and qualitative LLM explanation texts (Tables S2 and S3)",
+  "Performance of paid/commercial LLM versions or API-based models"
+ ]
+}

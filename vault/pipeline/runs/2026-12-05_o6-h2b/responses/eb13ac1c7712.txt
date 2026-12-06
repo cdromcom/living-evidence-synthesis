@@ -1,0 +1,125 @@
+{
+  "nodes": [
+    {
+      "id": "E-F1",
+      "type": "EVD",
+      "source_id": "F1",
+      "tier": "primary",
+      "link_reasons": {},
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "statement": "Claude-Sonnet-4.6 and GPT-4o mini appraised 10 pharmacoepidemiology research reports with APPRAISE and ranked first and last against human judgments (accuracy: 66.1% vs. 12.9%; median across 40 models: 52.0%).",
+      "quote": "Overall accuracy ranged from 12.9% to 66.1%. The highest-performing model was Claude-Sonnet-4.6, which achieved an accuracy of 66.1%, followed by o3 (65.4%) and Gemini-3.1-pro-preview (65.0%).",
+      "page": 5
+    },
+    {
+      "id": "E-F2",
+      "type": "EVD",
+      "source_id": "F2",
+      "tier": "primary",
+      "link_reasons": {},
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "statement": "o3 and GPT-4o mini appraised 10 pharmacoepidemiology research reports on APPRAISE items 3-28 and ranked first and last against human judgments (F1 score: 66.9% vs. 30.9%).",
+      "quote": "F1 scores ranged from 30.9% to 66.9%, reflecting considerable variability in balanced classification performance across models.",
+      "page": 5
+    },
+    {
+      "id": "E-F3",
+      "type": "EVD",
+      "source_id": "F3",
+      "tier": "primary",
+      "link_reasons": {},
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "statement": "Gemini-3.1-pro-preview and GROK-4 appraised 10 pharmacoepidemiology research reports with APPRAISE against human judgments, leading on precision and recall, respectively (precision: 68.1%, median 52.5%; recall: 61.3%, median 43.8%).",
+      "quote": "N = 40 models . Dashed lines = overall median (recall = 43.8%, precision = 52.5%)",
+      "page": 8
+    },
+    {
+      "id": "E-F4",
+      "type": "EVD",
+      "source_id": "F4",
+      "tier": "primary",
+      "link_reasons": {},
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "statement": "Claude-sonnet-4.6 and Claude-haiku-4.5 appraised 10 pharmacoepidemiology research reports with APPRAISE and ranked first and last among Anthropic models against human judgments (F1 score: 63.3% vs. 33.4%; accuracy: 66.1% vs. 24.3%).",
+      "quote": "63.3% (57.7-77.0)",
+      "page": 6
+    },
+    {
+      "id": "E-F5",
+      "type": "EVD",
+      "source_id": "F5",
+      "tier": "primary",
+      "link_reasons": {},
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "statement": "o3 and GPT-4o mini appraised 10 pharmacoepidemiology research reports with APPRAISE and ranked first and last among OpenAI models against human judgments (F1 score: 66.9% vs. 30.9%; accuracy: 65.4% vs. 12.9%).",
+      "quote": "66.9% (58.7-78.5)",
+      "page": 6
+    },
+    {
+      "id": "E-F6",
+      "type": "EVD",
+      "source_id": "F6",
+      "tier": "primary",
+      "link_reasons": {},
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "statement": "Gemini-3.1-pro-preview and Gemini-2.5-flash-lite appraised 10 pharmacoepidemiology research reports with APPRAISE and ranked first and last among Google models against human judgments (F1 score: 65.4% vs. 42.2%; accuracy: 65.0% vs. 39.6%).",
+      "quote": "65.4% (63.2-74.8)",
+      "page": 6
+    },
+    {
+      "id": "E-F7",
+      "type": "EVD",
+      "source_id": "F7",
+      "tier": "primary",
+      "link_reasons": {},
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "statement": "GROK-4 and GROK-4.2 FNR appraised 10 pharmacoepidemiology research reports with APPRAISE and ranked first and last among xAI models against human judgments (F1 score: 65.5% vs. 31.0%; accuracy: 61.8% vs. 13.6%).",
+      "quote": "65.5% (59.0-78.0)",
+      "page": 6
+    },
+    {
+      "id": "E-F8",
+      "type": "EVD",
+      "source_id": "F8",
+      "tier": "primary",
+      "link_reasons": {},
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "statement": "Llama-3.1-8B and Llama-4 Scout appraised 10 pharmacoepidemiology research reports with APPRAISE against human judgments; the former scored higher on F1 but lower on accuracy (F1 score: 55.8% vs. 54.9%; accuracy: 51.4% vs. 55.7%).",
+      "quote": "37.7% (33.5-43.8) 22.9% (15.7-23.0) 55.8% (44.3-61.5)",
+      "page": 6
+    },
+    {
+      "id": "E-F9",
+      "type": "EVD",
+      "source_id": "F9",
+      "tier": "primary",
+      "link_reasons": {},
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "statement": "Deepseek-chat and Deepseek-reasoner appraised 10 pharmacoepidemiology research reports with APPRAISE; the chat model scored higher against human judgments (F1 score: 51.4% vs. 47.7%; accuracy: 52.1% vs. 51.8%).",
+      "quote": "51.4% (48.7-70.1)",
+      "page": 6
+    },
+    {
+      "id": "E-F10",
+      "type": "EVD",
+      "source_id": "F10",
+      "tier": "primary",
+      "link_reasons": {},
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "statement": "All 40 models appraised 10 pharmacoepidemiology research reports with APPRAISE faster than human reviewers (mean time per report: 0.80-17.22 vs. 61.05 minutes; median across models: 5.0 minutes).",
+      "quote": "Human reviewers required an average of 61.05 minutes to assess each study. All evaluated LLMs were significantly faster, with average time ranging from 0.80 to 17.22 minutes relative to the human benchmark.",
+      "page": 5
+    }
+  ],
+  "dropped_links": []
+}

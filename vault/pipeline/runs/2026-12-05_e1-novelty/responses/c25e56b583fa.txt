@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F4",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The per-model results needed to verify that method-level novelty is least faithful for nearly all models.",
+      "reason": "Both quoted sentences are fully visible and match, showing higher hallucination on method than on task for GLM-5.1 (27.2% vs. 0.0%) and lower F1 retention on method than on task for GPT-5.5 (55% vs. 84%)."
+    }
+  ]
+}

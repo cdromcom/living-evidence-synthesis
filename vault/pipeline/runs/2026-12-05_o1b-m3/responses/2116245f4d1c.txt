@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F36",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The crop does not identify the pairs as real–fake papers, name the feature engineering method as LLMFE, or explicitly specify agglomerative clustering and cosine distance.",
+      "reason": "Both quoted spans are fully visible and confirm that 100 pairs yielded 884 candidate features and that a threshold of 0.05 reduced the set to 83 final features."
+    }
+  ]
+}

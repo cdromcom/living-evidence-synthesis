@@ -1,0 +1,25 @@
+```json
+{"nodes": {
+"C-C1a": {"link_reasons": {}, "doubts": {
+"Q-Q2": "The claim only states that accuracy varies across models; it does not explain why agreement differs, so the reason overstates the match.",
+"E-F3": "The reason is generic. Precision and recall leaders against a median show spread, but only loosely support the claim about accuracy."}},
+"C-C1b": {"link_reasons": {}, "doubts": {}},
+"C-C2": {"link_reasons": {}, "doubts": {}},
+"C-C3": {"link_reasons": {}, "doubts": {
+"Q-Q1": "The claim is about performance across bias categories versus overall accuracy, not how accurately LLMs assess bias, so the match is loose.",
+"Q-Q2": "The claim does not explain why the choice of metric matters; the reason is loose.",
+"E-F1": "Overall accuracy is not broken down by bias category, so it does not show performance across categories.",
+"E-F4": "Anthropic-only F1 and accuracy rankings do not show performance across bias categories; the reason is vague.",
+"E-F5": "OpenAI-only F1 and accuracy rankings do not show performance across bias categories; the reason is vague.",
+"E-F7": "xAI-only F1 and accuracy rankings do not show performance across bias categories; the reason is vague."}},
+"C-C4a": {"link_reasons": {}, "doubts": {}},
+"C-C4b": {"link_reasons": {}, "doubts": {
+"Q-Q1": "The claim is about which model type suits detailed appraisal, not how accurate LLMs are, so the match is loose.",
+"Q-Q2": "The claim is about model suitability, not accuracy, and the reason about distinguishing models for detailed appraisal is loose.",
+"E-F1": "Accuracy differences across models do not show that higher-capacity reasoning models do better, so the link is loose.",
+"E-F2": "F1 differences across models do not show that higher-capacity reasoning models do better, so the link is loose."}},
+"C-C5": {"link_reasons": {}, "doubts": {
+"Q-Q1": "The claim is about the role of LLMs (assist versus replace), not how accurate they are, so the match is loose.",
+"Q-Q2": "The claim is about the role of LLMs rather than accuracy against expert judgments, so the match is loose."}}
+}}
+```

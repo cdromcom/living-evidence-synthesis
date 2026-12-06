@@ -1,0 +1,11 @@
+{
+  "slots": {
+    "P": "yes",
+    "I": "yes",
+    "R": "no",
+    "D": "unsure",
+    "O": "unsure",
+    "T": "no"
+  },
+  "reason": "R incorrectly treats baseline PubMedBERT as a reference standard rather than a comparator; D's count of 34 follows from the exclusions, but the CONSORT 2010 edition is not specified; O's values match Table 2, but the table labels 0.68 as F without specifying micro-averaging; and T adds two 2021 dates not supported by the passage, which confirms only the April 1, 2024 preprint posting."
+}

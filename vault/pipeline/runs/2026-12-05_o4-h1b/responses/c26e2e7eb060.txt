@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F22",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The crop labels the comparator group 'Best-performing model' without identifying it as PubMedBERT, and labels the F1 column without specifying micro-averaging.",
+      "reason": "Both quoted spans are visible, all eight values match the reported rows and columns, and the caption confirms that the differences are not statistically significant."
+    }
+  ]
+}

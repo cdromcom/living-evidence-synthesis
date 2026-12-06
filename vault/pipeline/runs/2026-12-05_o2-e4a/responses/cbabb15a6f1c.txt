@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F7",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": false,
+      "direction_right": false,
+      "overall": "cannot_verify",
+      "unseen": "The Biology subset size (918) and the Table 2 rows for Sonnet and InternVL3.",
+      "reason": "The visible rows confirm the F1 decreases for 4o-mini and 4o, but Table 2 is cut off before the Sonnet and InternVL3 rows, so the reported ties cannot be verified."
+    }
+  ]
+}

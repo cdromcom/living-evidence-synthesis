@@ -1,0 +1,36 @@
+```json
+{
+  "bullets": [
+    {
+      "id": "E-F1",
+      "verdict": "supported",
+      "reason": "All counts, recall percentage, confidence interval, page citations, and the note that extraction precision was not reported match the node, numbers list, spans, and notes."
+    },
+    {
+      "id": "E-F2",
+      "verdict": "partly",
+      "reason": "The classification figures match Table 1, but the headline claim that 'Outcome classification was less reliable than extraction' is not stated in the material, which only reports '83.6% overall classification accuracy' without comparing it to extraction."
+    },
+    {
+      "id": "E-F9",
+      "verdict": "supported",
+      "reason": "Every accuracy, sensitivity, specificity, confidence interval, and confusion-matrix count matches the node, numbers list, and spans."
+    },
+    {
+      "id": "E-F11",
+      "verdict": "partly",
+      "reason": "All revised metrics and confidence intervals match Table 1, but referring to 'the revised benchmark' omits the node's key qualifier that COMPare judgments were 'revised after review of disagreements only' and the note's warning about upward discrepant analysis bias."
+    },
+    {
+      "id": "E-F12",
+      "verdict": "supported",
+      "reason": "All reported cost figures, the sample size, the arithmetic discrepancy with the reported mean, and the absence of a manual cost comparator match the node, numbers list, spans, and notes."
+    },
+    {
+      "id": "E-F10",
+      "verdict": "partly",
+      "reason": "The adjudication counts, percentage, and 144 total disagreements match the material, but the bullet cites 'RQ3: Misreporting Detection Accuracy, p. 273' whereas the notes cite 'prose on p. 16' and page 273 does not appear in the material."
+    }
+  ]
+}
+```

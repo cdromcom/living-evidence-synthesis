@@ -1,0 +1,365 @@
+{
+  "nodes": [
+    {
+      "id": "E-F14",
+      "type": "EVD",
+      "source_id": "F14",
+      "tier": "secondary",
+      "statement": "Seven human reviewers varied in appraising mediation research reports against expert consensus, and the best reviewer did worse on linearity tests (average accuracy 97.7%; average F1 score 89.3% vs. 0.17 for linearity).",
+      "quote": "Moreover, human performance also varied substantially across reviewers: the top-performing reviewer achieved near-perfect performance on almost all criteria, with an average accuracy of 97.7% and F1 of 89.3%, except for linearity tests, where the F1 fell to 0.17.",
+      "page": 7,
+      "answers_QUE": [],
+      "supports_EVD": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5", "E-F6", "E-F7", "E-F8", "E-F9", "E-F10", "E-F11"],
+      "link_reasons": {
+        "E-F1": "The best reviewer’s scores show how much an overall comparison can depend on the human baseline.",
+        "E-F2": "Variation among reviewers adds context to comparisons that use average human performance.",
+        "E-F3": "Variation among reviewers shows that the human baseline was not uniform across criteria.",
+        "E-F4": "The spread in human performance qualifies comparisons with models on individual criteria.",
+        "E-F5": "Individual reviewer scores put comparisons with average human performance in context.",
+        "E-F6": "The reviewer breakdown shows that a single human baseline hides differences among reviewers.",
+        "E-F7": "Human scores varied enough to matter when interpreting criterion-level comparisons.",
+        "E-F8": "Even the best human reviewer had a low F1 score on linearity tests.",
+        "E-F9": "Weaker reviewers missed positive cases and also flagged cases that consensus did not.",
+        "E-F10": "The range of reviewer performance qualifies comparisons with human accuracy.",
+        "E-F11": "The reviewers’ false positives and false negatives add context to model error patterns."
+      }
+    },
+    {
+      "id": "E-F15",
+      "type": "EVD",
+      "source_id": "F15",
+      "tier": "secondary",
+      "statement": "GPT-5 and GPT-o3 gained more from detailed than basic prompts when identifying causal mediation in psychology and psychiatry research reports, while gains on temporal ordering were smaller (F1 score gains: 0.30-0.35 vs. about 0.01-0.03).",
+      "quote": "Second, detailed prompting yielded targeted rather than uniform gains, most notably improving causal mediation identification.",
+      "page": 9,
+      "answers_QUE": [],
+      "supports_EVD": ["E-F3", "E-F4", "E-F8", "E-F10", "E-F11"],
+      "link_reasons": {
+        "E-F3": "The prompt comparison shows that gains on one appraisal criterion did not carry over to every criterion.",
+        "E-F4": "Causal mediation identification showed the largest reported F1 gains from detailed prompts.",
+        "E-F8": "The linearity example shows that detailed prompts could make positive cases harder to detect.",
+        "E-F10": "Temporal ordering showed small F1 gains, and GPT-o3 ranked cases less well with detailed prompts.",
+        "E-F11": "The prompt comparison documents losses as well as gains in criterion-level performance."
+      }
+    },
+    {
+      "id": "E-F16",
+      "type": "EVD",
+      "source_id": "F16",
+      "tier": "secondary",
+      "statement": "LLMs appraising mediation research reports were more accurate on shorter reports (mean word count: 623 in the most accurate fifth vs. 3,089 in the least accurate fifth; two-sample t-test p < 0.001).",
+      "quote": "Articles in the top accuracy quintile (highest 20%) averaged only 623 words, whereas those in the bottom accuracy quintile (lowest 20%) averaged significantly longer at 3,089 words (two-sample t-test; p<0.001).",
+      "page": 9,
+      "answers_QUE": [],
+      "supports_EVD": ["E-F1", "E-F3", "E-F4", "E-F5", "E-F6", "E-F7", "E-F8", "E-F9", "E-F10", "E-F11"],
+      "link_reasons": {
+        "E-F1": "The word-count comparison shows that overall appraisal accuracy varied with report length.",
+        "E-F3": "The length comparison gives corpus-level context without isolating its effect on this criterion.",
+        "E-F4": "Report length was associated with accuracy across reports, not tested separately for this criterion.",
+        "E-F5": "The length comparison adds context about the reports on which the models were most accurate.",
+        "E-F6": "The models’ least accurate reports were longer, a source of variation beyond the criteria themselves.",
+        "E-F7": "The word-count comparison qualifies benchmark accuracy without attributing errors on this criterion to length.",
+        "E-F8": "The report-level association does not establish whether length explains errors on this criterion.",
+        "E-F9": "The length result helps explain why scores from this collection may not carry over to reports of other lengths.",
+        "E-F10": "The most accurate reports were shorter, but the analysis does not isolate this criterion.",
+        "E-F11": "The length result adds report-level context to model errors without identifying a cause."
+      }
+    },
+    {
+      "id": "E-F17",
+      "type": "EVD",
+      "source_id": "F17",
+      "tier": "secondary",
+      "statement": "LLMs appraising mediation research reports showed no significant accuracy difference between reports with and without an explicit methods section, and publication year was not significantly associated with accuracy (methods section p = 0.8).",
+      "quote": "Conversely, LLM performance did not differ significantly between papers with and without an explicit Methods section (p=0.8), suggesting that LLMs effectively identified methodological details even without explicit structural cues.",
+      "page": 9,
+      "answers_QUE": [],
+      "supports_EVD": ["E-F1", "E-F3", "E-F4", "E-F5", "E-F6", "E-F7", "E-F8", "E-F9", "E-F10", "E-F11"],
+      "link_reasons": {
+        "E-F1": "Overall accuracy showed no detected association with a methods heading or publication year.",
+        "E-F3": "The methods-section comparison adds context without testing the effect of headings on this criterion alone.",
+        "E-F4": "Neither report feature was associated with overall accuracy, but the analysis did not isolate this criterion.",
+        "E-F5": "The report-level comparison checks whether an explicit methods section made appraisal easier overall.",
+        "E-F6": "The analysis found no overall accuracy difference by methods heading, not equivalence on this criterion.",
+        "E-F7": "The report-level analysis does not show whether methods headings matter for this criterion specifically.",
+        "E-F8": "The heading and year results qualify the benchmark as a whole rather than explaining this criterion’s errors.",
+        "E-F9": "The analysis offers no evidence that the presence of a methods heading explained overall accuracy differences.",
+        "E-F10": "The publication-year result concerns overall accuracy rather than performance on this criterion alone.",
+        "E-F11": "The report-level analysis did not identify methods headings or year as explanations for overall accuracy differences."
+      }
+    },
+    {
+      "id": "E-F18",
+      "type": "EVD",
+      "source_id": "F18",
+      "tier": "secondary",
+      "statement": "GPT-4o-mini, GPT-4o, GPT-o3, and GPT-5 appraising mediation research reports showed weak confidence-score discrimination for randomization with both basic and detailed prompts (AUC: 0.22-0.62 vs. 0.33-0.49; PR-AUC: 0.19-0.40).",
+      "quote": "PR-AUC values were modest across models (0.19–0.40), consistent with <20% prevalence for this criterion and score-calibration differences; despite this, operating-point precision and recall remained high.",
+      "page": 17,
+      "answers_QUE": [],
+      "supports_EVD": ["E-F3", "E-F7", "E-F8", "E-F11"],
+      "link_reasons": {
+        "E-F3": "Randomization showed that strong binary judgments could coexist with weak confidence-score rankings.",
+        "E-F7": "Low positive prevalence helps explain why precision-recall results gave a different picture from AUC.",
+        "E-F8": "The sensitivity-analysis example shows why high AUC alone can mislead when positive cases are rare.",
+        "E-F11": "The gap between hard labels and confidence-score rankings exposes a weakness binary accuracy can miss."
+      }
+    },
+    {
+      "id": "E-F19",
+      "type": "EVD",
+      "source_id": "F19",
+      "tier": "tertiary",
+      "statement": "The Stuart et al. benchmark used 180 psychiatry and psychology research reports to assess mediation methods against expert consensus on 14 yes-or-no criteria (2,520 judgments per model run; fewer than 20% positive for randomization).",
+      "quote": "Each criterion required a binary assessment (Yes/No), yielding 2,520 total binary classifications per model run.",
+      "page": 5,
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "link_reasons": {}
+    },
+    {
+      "id": "Q-Q1",
+      "type": "QUE",
+      "source_id": "Q1",
+      "title": "How accurately can LLMs appraise mediation methods in full-text research reports compared with expert reviewers?",
+      "original_wording": "Here, using causal mediation analysis as a representative methodological domain, we benchmarked state-of-the-art LLMs against expert human reviewers across 180 full-text scientific articles."
+    },
+    {
+      "id": "Q-Q2",
+      "type": "QUE",
+      "source_id": "Q2",
+      "title": "How accurately can LLMs judge the rigor of methods in full-text research reports?",
+      "original_wording": "To address these gaps, we designed and evaluated an LLM-based pipeline to automate methodological quality assessment from full-text articles."
+    },
+    {
+      "id": "Q-Q3",
+      "type": "QUE",
+      "source_id": "Q3",
+      "title": "How do LLMs’ errors in appraising research methods compare with those of expert reviewers?",
+      "original_wording": "We evaluated whether LLMs can reliably perform expert-level methodological review by comparing their performance against human experts and summarizing detailed error patterns."
+    },
+    {
+      "id": "C-C1",
+      "type": "CLM",
+      "source_id": "C1",
+      "statement": "LLMs can match average human reviewers at extracting straightforward details about research methods.",
+      "quote": "Our study demonstrates that as of September 2025, state-of-the-art LLMs can match average human reviewers in extracting straightforward methodological information from systematic reviews.",
+      "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q3"],
+      "supports": ["E-F1", "E-F3", "E-F4", "E-F5", "E-F7", "E-F8", "E-F9", "E-F11"],
+      "link_reasons": {
+        "Q-Q1": "The claim identifies where LLMs can reach the average human reviewer’s performance.",
+        "Q-Q2": "The claim limits human-level performance to straightforward details about methods.",
+        "Q-Q3": "The claim identifies the kind of judgment on which model errors need not exceed the average reviewer’s.",
+        "E-F1": "The overall comparison sets the human baseline for interpreting performance on simpler criteria.",
+        "E-F3": "The comparison on straightforward criteria supports parity with average reviewers on explicit details.",
+        "E-F4": "The causal mediation result helps define the boundary of the claim about straightforward extraction.",
+        "E-F5": "The criterion-level comparison helps show which details models can extract as well as people.",
+        "E-F7": "Performance on an individual criterion helps show why parity should be judged criterion by criterion.",
+        "E-F8": "Weak detection on difficult criteria limits the parity claim to straightforward extraction.",
+        "E-F9": "Performance on harder judgments shows why parity on simple extraction does not imply parity across the appraisal.",
+        "E-F11": "Criterion-level errors help distinguish simple extraction from assessments that still challenge models."
+      }
+    },
+    {
+      "id": "C-C2",
+      "type": "CLM",
+      "source_id": "C2",
+      "statement": "Even advanced LLMs fall short of the best human reviewers at appraising research methods.",
+      "quote": "Notably, even the most advanced LLM models tested remain outperformed by the best human reviewers, highlighting the importance of criterion-specific deployment strategies.",
+      "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q3"],
+      "supports": ["E-F1", "E-F3", "E-F7", "E-F8", "E-F9", "E-F11", "E-F14"],
+      "link_reasons": {
+        "Q-Q1": "The claim answers whether the tested models reach the strongest human performance.",
+        "Q-Q2": "The claim sets a limit on the accuracy of automated methods appraisal.",
+        "Q-Q3": "The claim distinguishes the strongest reviewers from the average human baseline when comparing errors.",
+        "E-F1": "The overall benchmark compares model performance with the human reviewer baseline.",
+        "E-F3": "Strong performance on straightforward criteria does not establish parity across the full appraisal.",
+        "E-F7": "Criterion-level performance adds context to the overall gap with the strongest reviewers.",
+        "E-F8": "Poor detection on some criteria helps explain why high overall accuracy does not establish expert-level appraisal.",
+        "E-F9": "Results on difficult judgments show where model performance can fall short.",
+        "E-F11": "Criterion-level errors help explain why strong models can still trail the best reviewers overall.",
+        "E-F14": "The strongest reviewer’s results show how high the human benchmark was and where even that reviewer struggled."
+      }
+    },
+    {
+      "id": "C-C3",
+      "type": "CLM",
+      "source_id": "C3",
+      "statement": "Human reviewers and LLMs may both rely on superficial wording when appraising research methods.",
+      "quote": "This suggests that while language models may overly rely on superficial linguistic cues, human reviewers may share similar tendencies.",
+      "answers_QUE": ["Q-Q3"],
+      "supports": ["E-F2", "E-F13", "E-F14"],
+      "link_reasons": {
+        "Q-Q3": "The claim offers a possible explanation for similar error patterns in people and models.",
+        "E-F2": "The correlation across criteria suggests shared difficulty but does not establish that both groups use the same cues.",
+        "E-F13": "The error patterns provide context for the hypothesis that superficial wording can mislead both groups.",
+        "E-F14": "False positives and missed cases among reviewers show that these kinds of errors are not unique to LLMs."
+      }
+    },
+    {
+      "id": "C-C4",
+      "type": "CLM",
+      "source_id": "C4",
+      "statement": "Accuracy alone can hide how poorly LLMs detect rare features when appraising research methods.",
+      "quote": "To mitigate this, we recommend complementary metrics less sensitive to class imbalance, such as F1 scores and PR-AUC, which provide better discriminatory power when benchmarking models against human reviewers.",
+      "answers_QUE": ["Q-Q2"],
+      "supports": ["E-F7", "E-F8", "E-F18"],
+      "link_reasons": {
+        "Q-Q2": "The claim explains why overall accuracy is not enough to judge methods appraisal.",
+        "E-F7": "The criterion-level results show why accuracy can be misleading when positive cases are uncommon.",
+        "E-F8": "Weak detection of positive cases illustrates what an aggregate score can hide.",
+        "E-F18": "The confidence-score results show why precision-recall measures matter when positive cases are rare."
+      }
+    },
+    {
+      "id": "C-C5",
+      "type": "CLM",
+      "source_id": "C5",
+      "statement": "Methods appraisal benchmarks can provide a template for evaluating LLMs in other evidence reviews.",
+      "quote": "Our evaluation framework and pipeline are readily generalizable, providing a robust foundation for reproducible benchmarking and facilitating responsible integration of LLMs into diverse evidence-synthesis workflows.",
+      "answers_QUE": ["Q-Q2"],
+      "supports": ["E-F1", "E-F12"],
+      "link_reasons": {
+        "Q-Q2": "The claim concerns how to measure appraisal accuracy in other reviews, not how well the models will perform there.",
+        "E-F1": "The comparison with an expert reference standard illustrates the proposed benchmarking template.",
+        "E-F12": "The pipeline evidence grounds the proposed reuse of the evaluation approach."
+      }
+    },
+    {
+      "id": "V-V1",
+      "type": "CVT",
+      "source_id": "V1",
+      "limitation": "The benchmark covered mediation analysis in psychiatry and psychology, so the results may not generalize to other methods.",
+      "quote": "First, it specifically focuses on synthesizing methodological details of mediation analysis; thus, our findings might not translate directly to other methodological domains.",
+      "applies_to": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5", "E-F6", "E-F7", "E-F8", "E-F9", "E-F10", "E-F11", "E-F12"],
+      "link_reasons": {
+        "E-F1": "The overall comparison does not establish performance in other methodological domains.",
+        "E-F2": "Human and model performance may track differently on criteria outside mediation analysis.",
+        "E-F3": "Success on explicit mediation details may not transfer to other appraisal tasks.",
+        "E-F4": "The result concerns causal mediation rather than causal methods in general.",
+        "E-F5": "This criterion was assessed only in the context of mediation research.",
+        "E-F6": "The reported performance reflects a criterion applied to mediation reports.",
+        "E-F7": "The prevalence and difficulty of the criterion may differ in other domains.",
+        "E-F8": "The result does not establish how models judge analogous checks outside mediation analysis.",
+        "E-F9": "The difficult judgments tested may not resemble those in other methodological domains.",
+        "E-F10": "The result is limited to the temporal relationships examined in mediation reports.",
+        "E-F11": "The error patterns may not recur when the models appraise different methods.",
+        "E-F12": "The pipeline was demonstrated on mediation analysis rather than on other appraisal tasks."
+      }
+    },
+    {
+      "id": "V-V2",
+      "type": "CVT",
+      "source_id": "V2",
+      "limitation": "The benchmark scored yes-or-no labels and did not test open-ended methods appraisals.",
+      "quote": "Second, our evaluation relied on binary labels, whereas more nuanced, open-ended assessments could enhance the applicability of our findings to broader methodological synthesis.",
+      "applies_to": ["E-F1", "E-F3", "E-F4", "E-F5", "E-F6", "E-F7", "E-F8", "E-F9", "E-F10", "E-F11", "E-F12"],
+      "link_reasons": {
+        "E-F1": "The overall scores measure label agreement, not the quality of a written appraisal.",
+        "E-F3": "A correct label does not show that the model can explain the relevant methods detail.",
+        "E-F4": "Identifying causal mediation does not test whether the model can justify its assessment.",
+        "E-F5": "The score does not capture nuance beyond the yes-or-no judgment.",
+        "E-F6": "Performance on a fixed label does not establish competence at open-ended review.",
+        "E-F7": "The evaluation measures binary decisions rather than the quality of the model’s reasoning.",
+        "E-F8": "A binary label does not capture partial or qualified judgments about the criterion.",
+        "E-F9": "The model was not scored on how well it explained the harder judgments.",
+        "E-F10": "A temporal-order label does not reveal how well the model explains conflicting evidence.",
+        "E-F11": "The error analysis concerns incorrect labels rather than errors in written critiques.",
+        "E-F12": "The pipeline was not validated for open-ended methodological review."
+      }
+    },
+    {
+      "id": "V-V3",
+      "type": "CVT",
+      "source_id": "V3",
+      "limitation": "The comparison required expert consensus labels, which are rarely available in routine methods reviews.",
+      "quote": "Additionally, comparative evaluations of this nature depend heavily on gold-standard reference labels, which are seldom accessible in practice.",
+      "applies_to": ["E-F1", "E-F2", "E-F14"],
+      "link_reasons": {
+        "E-F1": "Repeating the overall comparison requires a reference standard that routine review may lack.",
+        "E-F2": "The comparison across criteria relies on a common set of consensus labels.",
+        "E-F14": "The individual reviewer scores depend on access to the reconciled labels."
+      }
+    },
+    {
+      "id": "V-V4",
+      "type": "CVT",
+      "source_id": "V4",
+      "limitation": "Rare positive cases can make accuracy look high even when models miss most of them.",
+      "quote": "As in many LLM benchmarks, class imbalance is a serious concern in our dataset: depending on the distribution of positives and negatives, a naïve classifier that always predicts one class could achieve deceptively high accuracy.",
+      "applies_to": ["E-F1", "E-F7", "E-F8", "E-F9", "E-F11", "E-F18"],
+      "link_reasons": {
+        "E-F1": "Overall accuracy can be driven by correct predictions of the common class.",
+        "E-F7": "A strong accuracy score can mask poor detection of a rare feature.",
+        "E-F8": "Rare positive labels can make weak detection look better when only accuracy is reported.",
+        "E-F9": "When positive cases are sparse, many correct negatives can conceal missed cases.",
+        "E-F11": "The balance of positive and negative cases affects how much each error type contributes to accuracy.",
+        "E-F18": "Rare positive cases matter when interpreting precision-recall performance from confidence scores."
+      }
+    },
+    {
+      "id": "V-V5",
+      "type": "CVT",
+      "source_id": "V5",
+      "limitation": "GPT-5 results came from single runs rather than averages across repeated runs like the other models.",
+      "quote": "Results for GPT-4o, GPT-4o-mini, and GPT-o3 are all averaged over 5 runs; GPT-5 used single runs due to preview access limitations.",
+      "applies_to": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5", "E-F6", "E-F7", "E-F8", "E-F9", "E-F10", "E-F11", "E-F15"],
+      "link_reasons": {
+        "E-F1": "The models’ overall scores were not based on the same amount of repetition.",
+        "E-F2": "The single runs leave GPT-5’s contribution to the model comparison less certain.",
+        "E-F3": "The GPT-5 result does not show whether its performance repeats across runs.",
+        "E-F4": "The GPT-5 result on causal mediation lacks a repeated-run check.",
+        "E-F5": "The criterion-level comparison gives less information about GPT-5’s run-to-run stability.",
+        "E-F6": "A single run cannot show how much GPT-5’s result varies across runs.",
+        "E-F7": "The GPT-5 estimate for this criterion was not averaged over repeated runs.",
+        "E-F8": "The evaluation cannot show whether GPT-5’s performance on this criterion repeats.",
+        "E-F9": "The observed GPT-5 errors may not recur at the same rate on another run.",
+        "E-F10": "The GPT-5 result cannot establish how consistently it judges temporal ordering.",
+        "E-F11": "GPT-5’s observed errors cannot be separated from run-to-run variation.",
+        "E-F15": "The prompt comparison does not establish whether GPT-5’s gains repeat across runs."
+      }
+    },
+    {
+      "id": "V-V6",
+      "type": "CVT",
+      "source_id": "V6",
+      "limitation": "Reviewers gave no continuous confidence scores, so their judgments could not be compared with models using AUC or PR-AUC.",
+      "quote": "Note that we did not compute AUC and PR-AUC for the human benchmark, as these metrics require continuous confidence scores, which were not provided by reviewers in the initial study.",
+      "applies_to": ["E-F6", "E-F7", "E-F8", "E-F18"],
+      "link_reasons": {
+        "E-F6": "The model’s confidence-score discrimination cannot be compared directly with that of human reviewers.",
+        "E-F7": "The confidence-based metrics have no equivalent human benchmark for this result.",
+        "E-F8": "The model’s ranking of cases cannot be judged against a human confidence ranking.",
+        "E-F18": "The randomization and sensitivity-analysis AUC results apply only to models."
+      }
+    },
+    {
+      "id": "V-V7",
+      "type": "CVT",
+      "source_id": "V7",
+      "limitation": "The reconciled reference labels could miss a problem if both reviewers overlooked it.",
+      "quote": "Importantly, this consensus process also enables us to assess the accuracy of individual human reviewers against the consensus standard, under the assumption that at least one reviewer would have identified any methodological error or oversight.",
+      "applies_to": ["E-F1", "E-F2", "E-F14"],
+      "link_reasons": {
+        "E-F1": "Model and human accuracy both depend on the consensus not overlooking problems.",
+        "E-F2": "Shared reviewer oversights could affect comparisons based on the reconciled labels.",
+        "E-F14": "A reviewer’s agreement with consensus cannot reveal errors that both reviewers missed."
+      }
+    },
+    {
+      "id": "V-V8",
+      "type": "CVT",
+      "source_id": "V8",
+      "limitation": "The benchmark did not isolate whether reasoning architecture itself improved methods appraisal.",
+      "quote": "future studies could systematically investigate whether reasoning models inherently outperform others on such tasks as well as exploring fine-tuning of open-weight models.",
+      "applies_to": ["E-F1", "E-F4", "E-F9", "E-F12"],
+      "link_reasons": {
+        "E-F1": "Overall differences between models cannot be attributed to their reasoning architectures alone.",
+        "E-F4": "The causal mediation comparison does not isolate architecture as the reason for a model’s performance.",
+        "E-F9": "Performance on harder judgments does not establish an intrinsic advantage for reasoning architectures.",
+        "E-F12": "The evaluated pipeline does not establish that its results depend on a particular reasoning architecture."
+      }
+    }
+  ],
+  "dropped_links": []
+}

@@ -1,0 +1,3627 @@
+{
+ "authors": {
+  "sol": {
+   "r0": {
+    "E-F1": {
+     "id": "E-F1",
+     "type": "EVD",
+     "source_id": "F1",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Claude-Sonnet-4.6 and GPT-4o mini appraised 10 pharmacoepidemiology research reports with APPRAISE and ranked first and last against human judgments (accuracy: 66.1% vs. 12.9%; median across 40 models: 52.0%).",
+     "quote": "Overall accuracy ranged from 12.9% to 66.1%. The highest-performing model was Claude-Sonnet-4.6, which achieved an accuracy of 66.1%, followed by o3 (65.4%) and Gemini-3.1-pro-preview (65.0%).",
+     "page": 5
+    },
+    "E-F2": {
+     "id": "E-F2",
+     "type": "EVD",
+     "source_id": "F2",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "o3 and GPT-4o mini appraised 10 pharmacoepidemiology research reports on APPRAISE items 3-28 and ranked first and last against human judgments (F1 score: 66.9% vs. 30.9%).",
+     "quote": "F1 scores ranged from 30.9% to 66.9%, reflecting considerable variability in balanced classification performance across models.",
+     "page": 5
+    },
+    "E-F3": {
+     "id": "E-F3",
+     "type": "EVD",
+     "source_id": "F3",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Gemini-3.1-pro-preview and GROK-4 appraised 10 pharmacoepidemiology research reports with APPRAISE against human judgments, leading on precision and recall, respectively (precision: 68.1%, median 52.5%; recall: 61.3%, median 43.8%).",
+     "quote": "N = 40 models . Dashed lines = overall median (recall = 43.8%, precision = 52.5%)",
+     "page": 8
+    },
+    "E-F4": {
+     "id": "E-F4",
+     "type": "EVD",
+     "source_id": "F4",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Claude-sonnet-4.6 and Claude-haiku-4.5 appraised 10 pharmacoepidemiology research reports with APPRAISE and ranked first and last among Anthropic models against human judgments (F1 score: 63.3% vs. 33.4%; accuracy: 66.1% vs. 24.3%).",
+     "quote": "63.3% (57.7-77.0)",
+     "page": 6
+    },
+    "E-F5": {
+     "id": "E-F5",
+     "type": "EVD",
+     "source_id": "F5",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "o3 and GPT-4o mini appraised 10 pharmacoepidemiology research reports with APPRAISE and ranked first and last among OpenAI models against human judgments (F1 score: 66.9% vs. 30.9%; accuracy: 65.4% vs. 12.9%).",
+     "quote": "66.9% (58.7-78.5)",
+     "page": 6
+    },
+    "E-F6": {
+     "id": "E-F6",
+     "type": "EVD",
+     "source_id": "F6",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Gemini-3.1-pro-preview and Gemini-2.5-flash-lite appraised 10 pharmacoepidemiology research reports with APPRAISE and ranked first and last among Google models against human judgments (F1 score: 65.4% vs. 42.2%; accuracy: 65.0% vs. 39.6%).",
+     "quote": "65.4% (63.2-74.8)",
+     "page": 6
+    },
+    "E-F7": {
+     "id": "E-F7",
+     "type": "EVD",
+     "source_id": "F7",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "GROK-4 and GROK-4.2 FNR appraised 10 pharmacoepidemiology research reports with APPRAISE and ranked first and last among xAI models against human judgments (F1 score: 65.5% vs. 31.0%; accuracy: 61.8% vs. 13.6%).",
+     "quote": "65.5% (59.0-78.0)",
+     "page": 6
+    },
+    "E-F8": {
+     "id": "E-F8",
+     "type": "EVD",
+     "source_id": "F8",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Llama-3.1-8B and Llama-4 Scout appraised 10 pharmacoepidemiology research reports with APPRAISE against human judgments; the former scored higher on F1 but lower on accuracy (F1 score: 55.8% vs. 54.9%; accuracy: 51.4% vs. 55.7%).",
+     "quote": "37.7% (33.5-43.8) 22.9% (15.7-23.0) 55.8% (44.3-61.5)",
+     "page": 6
+    },
+    "E-F9": {
+     "id": "E-F9",
+     "type": "EVD",
+     "source_id": "F9",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Deepseek-chat and Deepseek-reasoner appraised 10 pharmacoepidemiology research reports with APPRAISE; the chat model scored higher against human judgments (F1 score: 51.4% vs. 47.7%; accuracy: 52.1% vs. 51.8%).",
+     "quote": "51.4% (48.7-70.1)",
+     "page": 6
+    },
+    "E-F10": {
+     "id": "E-F10",
+     "type": "EVD",
+     "source_id": "F10",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "All 40 models appraised 10 pharmacoepidemiology research reports with APPRAISE faster than human reviewers (mean time per report: 0.80-17.22 vs. 61.05 minutes; median across models: 5.0 minutes).",
+     "quote": "Human reviewers required an average of 61.05 minutes to assess each study. All evaluated LLMs were significantly faster, with average time ranging from 0.80 to 17.22 minutes relative to the human benchmark.",
+     "page": 5
+    }
+   },
+   "r0_writing_rules": {
+    "E-F1": {
+     "chars": 209,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [
+      "APPRAISE"
+     ],
+     "caps_ok": false,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F2": {
+     "chars": 171,
+     "length_ok": true,
+     "numbers_not_on_card": [
+      "-28"
+     ],
+     "parentheses_ok": true,
+     "caps_words": [
+      "APPRAISE"
+     ],
+     "caps_ok": false,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F3": {
+     "chars": 232,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [
+      "APPRAISE",
+      "GROK"
+     ],
+     "caps_ok": false,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F4": {
+     "chars": 232,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [
+      "APPRAISE"
+     ],
+     "caps_ok": false,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F5": {
+     "chars": 209,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [
+      "APPRAISE"
+     ],
+     "caps_ok": false,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F6": {
+     "chars": 239,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [
+      "APPRAISE"
+     ],
+     "caps_ok": false,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F7": {
+     "chars": 211,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [
+      "APPRAISE",
+      "GROK"
+     ],
+     "caps_ok": false,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F8": {
+     "chars": 229,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [
+      "APPRAISE"
+     ],
+     "caps_ok": false,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F9": {
+     "chars": 210,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [
+      "APPRAISE"
+     ],
+     "caps_ok": false,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F10": {
+     "chars": 195,
+     "length_ok": true,
+     "numbers_not_on_card": [
+      "-17.22"
+     ],
+     "parentheses_ok": true,
+     "caps_words": [
+      "APPRAISE"
+     ],
+     "caps_ok": false,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    }
+   },
+   "dropped_links": [],
+   "r1": {
+    "E-F1": {
+     "id": "E-F1",
+     "type": "EVD",
+     "source_id": "F1",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Claude-Sonnet-4.6 and GPT-4o mini appraised 10 pharmacoepidemiology research reports with APPRAISE and ranked first and last against human judgments (accuracy: 66.1% vs. 12.9%; median across 40 models: 52.0%).",
+     "quote": "Overall accuracy ranged from 12.9% to 66.1%. The highest-performing model was Claude-Sonnet-4.6, which achieved an accuracy of 66.1%, followed by o3 (65.4%) and Gemini-3.1-pro-preview (65.0%).",
+     "page": 5
+    },
+    "E-F2": {
+     "id": "E-F2",
+     "type": "EVD",
+     "source_id": "F2",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "o3 and GPT-4o mini appraised 10 pharmacoepidemiology research reports on APPRAISE items 3-28 and ranked first and last against human judgments (F1 score: 66.9% vs. 30.9%).",
+     "quote": "F1 scores ranged from 30.9% to 66.9%, reflecting considerable variability in balanced classification performance across models.",
+     "page": 5
+    },
+    "E-F3": {
+     "id": "E-F3",
+     "type": "EVD",
+     "source_id": "F3",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Gemini-3.1-pro-preview and GROK-4 appraised 10 pharmacoepidemiology research reports with APPRAISE against human judgments, leading on precision and recall, respectively (precision: 68.1%, median 52.5%; recall: 61.3%, median 43.8%).",
+     "quote": "N = 40 models . Dashed lines = overall median (recall = 43.8%, precision = 52.5%)",
+     "page": 8
+    },
+    "E-F4": {
+     "id": "E-F4",
+     "type": "EVD",
+     "source_id": "F4",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Claude-sonnet-4.6 and Claude-haiku-4.5 appraised 10 pharmacoepidemiology research reports with APPRAISE and ranked first and last among Anthropic models against human judgments (F1 score: 63.3% vs. 33.4%; accuracy: 66.1% vs. 24.3%).",
+     "quote": "63.3% (57.7-77.0)",
+     "page": 6
+    },
+    "E-F5": {
+     "id": "E-F5",
+     "type": "EVD",
+     "source_id": "F5",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "o3 and GPT-4o mini appraised 10 pharmacoepidemiology research reports with APPRAISE and ranked first and last among OpenAI models against human judgments (F1 score: 66.9% vs. 30.9%; accuracy: 65.4% vs. 12.9%).",
+     "quote": "66.9% (58.7-78.5)",
+     "page": 6
+    },
+    "E-F6": {
+     "id": "E-F6",
+     "type": "EVD",
+     "source_id": "F6",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Gemini-3.1-pro-preview and Gemini-2.5-flash-lite appraised 10 pharmacoepidemiology research reports with APPRAISE and ranked first and last among Google models against human judgments (F1 score: 65.4% vs. 42.2%; accuracy: 65.0% vs. 39.6%).",
+     "quote": "65.4% (63.2-74.8)",
+     "page": 6
+    },
+    "E-F7": {
+     "id": "E-F7",
+     "type": "EVD",
+     "source_id": "F7",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "GROK-4 and GROK-4.2 FNR appraised 10 pharmacoepidemiology research reports with APPRAISE and ranked first and last among xAI models against human judgments (F1 score: 65.5% vs. 31.0%; accuracy: 61.8% vs. 13.6%).",
+     "quote": "65.5% (59.0-78.0)",
+     "page": 6
+    },
+    "E-F8": {
+     "id": "E-F8",
+     "type": "EVD",
+     "source_id": "F8",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Llama-3.1-8B and Llama-4 Scout appraised 10 pharmacoepidemiology research reports with APPRAISE against human judgments; the former scored higher on F1 but lower on accuracy (F1 score: 55.8% vs. 54.9%; accuracy: 51.4% vs. 55.7%).",
+     "quote": "37.7% (33.5-43.8) 22.9% (15.7-23.0) 55.8% (44.3-61.5)",
+     "page": 6
+    },
+    "E-F9": {
+     "id": "E-F9",
+     "type": "EVD",
+     "source_id": "F9",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Deepseek-chat and Deepseek-reasoner appraised 10 pharmacoepidemiology research reports with APPRAISE; the chat model scored higher against human judgments (F1 score: 51.4% vs. 47.7%; accuracy: 52.1% vs. 51.8%).",
+     "quote": "51.4% (48.7-70.1)",
+     "page": 6
+    },
+    "E-F10": {
+     "id": "E-F10",
+     "type": "EVD",
+     "source_id": "F10",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "All 40 models appraised 10 pharmacoepidemiology research reports with APPRAISE faster than human reviewers (mean time per report: 0.80-17.22 vs. 61.05 minutes; median across models: 5.0 minutes).",
+     "quote": "Human reviewers required an average of 61.05 minutes to assess each study. All evaluated LLMs were significantly faster, with average time ranging from 0.80 to 17.22 minutes relative to the human benchmark.",
+     "page": 5
+    }
+   },
+   "r1_writing_rules": {
+    "E-F1": {
+     "chars": 209,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [
+      "APPRAISE"
+     ],
+     "caps_ok": false,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F2": {
+     "chars": 171,
+     "length_ok": true,
+     "numbers_not_on_card": [
+      "-28"
+     ],
+     "parentheses_ok": true,
+     "caps_words": [
+      "APPRAISE"
+     ],
+     "caps_ok": false,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F3": {
+     "chars": 232,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [
+      "APPRAISE",
+      "GROK"
+     ],
+     "caps_ok": false,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F4": {
+     "chars": 232,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [
+      "APPRAISE"
+     ],
+     "caps_ok": false,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F5": {
+     "chars": 209,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [
+      "APPRAISE"
+     ],
+     "caps_ok": false,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F6": {
+     "chars": 239,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [
+      "APPRAISE"
+     ],
+     "caps_ok": false,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F7": {
+     "chars": 211,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [
+      "APPRAISE",
+      "GROK"
+     ],
+     "caps_ok": false,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F8": {
+     "chars": 229,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [
+      "APPRAISE"
+     ],
+     "caps_ok": false,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F9": {
+     "chars": 210,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [
+      "APPRAISE"
+     ],
+     "caps_ok": false,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F10": {
+     "chars": 195,
+     "length_ok": true,
+     "numbers_not_on_card": [
+      "-17.22"
+     ],
+     "parentheses_ok": true,
+     "caps_words": [
+      "APPRAISE"
+     ],
+     "caps_ok": false,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    }
+   },
+   "critiques": []
+  }
+ },
+ "single": {
+  "author": "sol",
+  "nodes": {
+   "E-F11": {
+    "id": "E-F11",
+    "type": "EVD",
+    "source_id": "F11",
+    "tier": "secondary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "GROK-4 took longest among 40 LLMs appraising 10 pharmacoepidemiology research reports with APPRAISE, while Llama-4 Scout, Llama-3.1-8B, Gemini-2.5-flash-lite, and GPT-4.1 nano were fastest (17.22 vs. 0.80-1.57 minutes per report).",
+    "quote": "GROK-4 had the slowest time of any evaluated model at an average of 17.22 minutes, while Meta and Gemini models, including Llama-4 Scout, Llama-3.1-8B, Gemini-2.5-flash-lite, and GPT-4.1 nano, achieved the fastest assessment time averaging between 0.80 and 1.57 minutes per study (Figure 4).",
+    "page": 5
+   },
+   "E-F12": {
+    "id": "E-F12",
+    "type": "EVD",
+    "source_id": "F12",
+    "tier": "secondary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "The two human reviewers who supplied the LLM reference ratings agreed substantially with each other before adjudication on 280 APPRAISE items from 10 pharmacoepidemiology research reports (Cohen's kappa: 0.67, 95% CI: 0.60-0.74).",
+    "quote": "Interrater agreement between the 2 human reviewers prior to adjudication was kappa = 0.67 (95% CI = 0.60-0.74), indicating substantial agreement (Supplementary Appendix C, Figure C1).",
+    "page": 5
+   },
+   "E-F13": {
+    "id": "E-F13",
+    "type": "EVD",
+    "source_id": "F13",
+    "tier": "secondary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "Claude-Sonnet-4.6 and Llama-4 Scout led the closed- and open-source models, respectively, in appraising 10 pharmacoepidemiology research reports with APPRAISE against human adjudication (accuracy: 66.1% vs. 55.7%).",
+    "quote": "Step-function lines trace the performance frontier for closed-source (yellow) and open-source (blue) models over time.",
+    "page": 7
+   },
+   "E-F14": {
+    "id": "E-F14",
+    "type": "EVD",
+    "source_id": "F14",
+    "tier": "secondary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "Across 39 LLMs appraising 10 pharmacoepidemiology research reports with APPRAISE, agreement with human adjudication varied by bias domain (F1 score: study design 31.19-76.08%, misclassification 40.00-86.65%, confounding 49.24-78.23%).",
+    "quote": "Bias domain-stratified analyses demonstrated that model performance was largely consistent across bias domains and aligned with the primary results, with no meaningful deviations observed (Supplementary Appendix C, Table C1).",
+    "page": 5
+   },
+   "E-F15": {
+    "id": "E-F15",
+    "type": "EVD",
+    "source_id": "F15",
+    "tier": "secondary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "Across 40 LLMs appraising 10 pharmacoepidemiology research reports with APPRAISE, agreement with human adjudication varied by report (accuracy: 0.00-92.86%, o3: 42.86-92.86%; F1 score: 9.09-90.00%).",
+    "quote": "o3 92.86% 71.43% 75.00% 64.29% 42.86% 82.14% 42.86% 78.57% 50.00% 53.57%",
+    "page": 32
+   },
+   "E-F16": {
+    "id": "E-F16",
+    "type": "EVD",
+    "source_id": "F16",
+    "tier": "tertiary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "The 10 pharmacoepidemiology research reports selected for bias appraisal covered US databases and national registries and included more retrospective cohort studies than retrospective medical record reviews (9 vs. 1).",
+    "quote": "Ten published RWE studies were selected as test cases for bias appraisal.",
+    "page": 3
+   },
+   "Q-Q1": {
+    "id": "Q-Q1",
+    "type": "QUE",
+    "source_id": "Q1",
+    "title": "How accurately can LLMs assess risk of bias in research reports?",
+    "original_wording": "To compare the performance of LLMs from 6 major artificial intelligence (AI) technology providers against human expert assessments in appraising bias in published RWE studies using the Appraisal of Potential Bias in Real-World Evidence Studies framework."
+   },
+   "Q-Q2": {
+    "id": "Q-Q2",
+    "type": "QUE",
+    "source_id": "Q2",
+    "title": "How accurately can LLMs assess risk of bias in research reports?",
+    "original_wording": "To address this gap, we evaluated LLMs from 6 major artificial intelligence (AI) technology providers (OpenAI, Anthropic, Google, xAI, Meta, and DeepSeek) in their capacity to conduct APPRAISE-based bias assessments of published RWE studies, benchmarked against a human-adjudicated reference standard."
+   },
+   "C-C1a": {
+    "id": "C-C1a",
+    "type": "CLM",
+    "source_id": "C1",
+    "link_reasons": {
+     "Q-Q1": "The claim says that accuracy in assessing risk of bias depends on the model.",
+     "Q-Q2": "The claim explains why agreement with expert bias judgments differs across models.",
+     "E-F1": "Overall accuracy shows how often models match the reference judgments.",
+     "E-F2": "F1 scores show how classification performance differs across models.",
+     "E-F3": "The comparison with human judgments adds evidence of uneven model performance."
+    },
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2"
+    ],
+    "statement": "LLMs vary in how accurately they assess risk of bias in research reports.",
+    "quote": "their accuracy remains mixed and model dependent",
+    "supports": [
+     "E-F1",
+     "E-F2",
+     "E-F3"
+    ]
+   },
+   "C-C1b": {
+    "id": "C-C1b",
+    "type": "CLM",
+    "source_id": "C1",
+    "link_reasons": {
+     "E-F10": "The timing comparison shows that models complete bias appraisals faster than human reviewers."
+    },
+    "answers_QUE": [],
+    "statement": "LLMs assess risk of bias in research reports faster than human reviewers do.",
+    "quote": "LLMs offer considerable efficiency advantages over manual appraisal",
+    "supports": [
+     "E-F10"
+    ]
+   },
+   "C-C2": {
+    "id": "C-C2",
+    "type": "CLM",
+    "source_id": "C2",
+    "link_reasons": {
+     "Q-Q1": "The claim describes how limited overall model accuracy is on structured bias appraisal.",
+     "Q-Q2": "The claim addresses how closely models match adjudicated risk-of-bias judgments.",
+     "E-F1": "Overall item accuracy shows how often even the best models miss the reference judgment."
+    },
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2"
+    ],
+    "statement": "Even the best-performing LLMs have limited accuracy on structured risk-of-bias assessments.",
+    "quote": "No evaluated model exceeded 68% overall accuracy, a ceiling that reflects the inherent cognitive demands of structured bias appraisal.",
+    "supports": [
+     "E-F1"
+    ]
+   },
+   "C-C3": {
+    "id": "C-C3",
+    "type": "CLM",
+    "source_id": "C3",
+    "link_reasons": {
+     "Q-Q1": "The claim distinguishes appraisal across bias categories from accuracy averaged over all items.",
+     "Q-Q2": "The claim explains why the choice of metric matters when comparing models with expert judgments.",
+     "E-F1": "Overall accuracy provides the comparison for judging performance across bias categories.",
+     "E-F2": "F1 scores show performance when less common classes receive equal weight.",
+     "E-F4": "The classification results help show what overall accuracy can miss.",
+     "E-F5": "The classification results help assess performance beyond the most common judgments.",
+     "E-F7": "The results help assess judgments that an overall accuracy figure can obscure."
+    },
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2"
+    ],
+    "statement": "LLMs can perform well across bias categories without leading in overall accuracy.",
+    "quote": "Conversely, where the objective is comprehensive bias appraisal in which accurate identification of rare or complex bias domains carries equal weight, as in detailed HTA or regulatory submissions, models demonstrating higher F1 scores, may offer superior epistemic reliability despite lower global accuracy.",
+    "supports": [
+     "E-F1",
+     "E-F2",
+     "E-F4",
+     "E-F5",
+     "E-F7"
+    ]
+   },
+   "C-C4a": {
+    "id": "C-C4a",
+    "type": "CLM",
+    "source_id": "C4",
+    "link_reasons": {
+     "E-F10": "The time saved over manual appraisal is the basis for considering models for initial screening.",
+     "E-F11": "The model-by-model timings identify options that can process reports quickly."
+    },
+    "answers_QUE": [],
+    "statement": "Smaller, faster LLMs are better suited to initial bias screening than to detailed appraisal.",
+    "quote": "and smaller, faster models for initial screening where the primary objective is volume reduction.",
+    "supports": [
+     "E-F10",
+     "E-F11"
+    ]
+   },
+   "C-C4b": {
+    "id": "C-C4b",
+    "type": "CLM",
+    "source_id": "C4",
+    "link_reasons": {
+     "Q-Q1": "The claim identifies which kinds of models may be better suited to detailed bias appraisal.",
+     "Q-Q2": "The claim draws on comparisons with the expert reference to distinguish models for detailed appraisal.",
+     "E-F1": "Accuracy differences show why model choice matters for detailed appraisal.",
+     "E-F2": "Differences in classification balance matter when detailed appraisal covers less common judgments."
+    },
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2"
+    ],
+    "statement": "Higher-capacity reasoning LLMs are better suited to detailed risk-of-bias appraisal.",
+    "quote": "with high-capacity reasoning models reserved for comprehensive assessments that require sustained reasoning",
+    "supports": [
+     "E-F1",
+     "E-F2"
+    ]
+   },
+   "C-C5": {
+    "id": "C-C5",
+    "type": "CLM",
+    "source_id": "C5",
+    "link_reasons": {
+     "Q-Q1": "The claim explains what limited risk-of-bias accuracy means for using models in practice.",
+     "Q-Q2": "The claim puts model performance against expert judgments in the context of decision support.",
+     "E-F1": "Limited accuracy against adjudicated judgments weighs against replacing expert review.",
+     "E-F2": "Uneven classification performance weighs against relying on models alone.",
+     "E-F10": "Faster appraisals give models a practical role even when experts retain the final judgment."
+    },
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2"
+    ],
+    "statement": "LLMs are better suited to assisting experts than replacing them in risk-of-bias appraisal.",
+    "quote": "In this role, LLMs are best positioned as decision-support tools that complement expert judgment rather than supplant it, particularly given that no model approached the accuracy levels expected of trained pharmacoepidemiologists.",
+    "supports": [
+     "E-F1",
+     "E-F2",
+     "E-F10"
+    ]
+   },
+   "V-V1": {
+    "id": "V-V1",
+    "type": "CVT",
+    "source_id": "V1",
+    "limitation": "The 10 handpicked studies may not represent the range of pharmacoepidemiology research.",
+    "quote": "First, although the included studies were selected using a purposive sampling approach to maximize heterogeneity across study designs, analytic methods, data sources, and other key methodological dimensions, the sample may not fully capture the breadth of variability observed across all pharmacoepidemiology studies.",
+    "link_reasons": {
+     "E-F1": "Overall accuracy may differ on a more representative set of reports.",
+     "E-F2": "F1 scores may change if other studies have a different mix of bias judgments.",
+     "E-F3": "Agreement with the reference may change on other types of studies.",
+     "E-F4": "The sampled reports may not cover the full range of appraisal cases.",
+     "E-F5": "The selected studies may not reflect how often these judgments occur elsewhere.",
+     "E-F6": "The measured performance may depend on which studies were selected.",
+     "E-F7": "Other reports may pose appraisal problems not represented in this sample.",
+     "E-F8": "This set of reports may not represent the appraisal difficulty of the wider literature.",
+     "E-F9": "Performance on these selected cases may not carry over to other studies.",
+     "E-F10": "The time savings may differ on reports of other lengths or designs.",
+     "E-F11": "Relative model speeds may differ on other types of reports.",
+     "E-F13": "The leading open- and closed-source models may differ on a broader sample.",
+     "E-F14": "Other study designs may present different challenges within each bias domain.",
+     "E-F15": "The observed spread in article-level performance comes from a small, selected set."
+    },
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10",
+     "E-F11",
+     "E-F13",
+     "E-F14",
+     "E-F15"
+    ]
+   },
+   "V-V2": {
+    "id": "V-V2",
+    "type": "CVT",
+    "source_id": "V2",
+    "limitation": "The reference ratings still involve expert judgment after independent review and third-party adjudication.",
+    "quote": "Second, although human adjudication served as the reference standard, human assessments are inherently subject to variability. This was mitigated through a dual-reviewer process with third-party adjudication of disagreements, although some degree of evaluative subjectivity cannot be ruled out.",
+    "link_reasons": {
+     "E-F1": "Overall accuracy measures agreement with expert ratings, not with an objective truth.",
+     "E-F2": "F1 scores depend on the bias classifications the experts assigned.",
+     "E-F3": "The model comparison inherits uncertainty in the reference judgments.",
+     "E-F4": "Some apparent model errors may reflect a debatable reference rating.",
+     "E-F5": "The interpretation of classification errors depends on the expert-assigned labels.",
+     "E-F6": "Different experts might assign different labels to borderline items.",
+     "E-F7": "Some mismatches may reflect judgment calls rather than clear errors.",
+     "E-F8": "Adjudication resolves disagreements without eliminating subjectivity.",
+     "E-F9": "Agreement with the adjudicated labels does not independently establish correctness.",
+     "E-F12": "Agreement between the reviewers does not establish that their shared judgments were correct.",
+     "E-F14": "Domain-level results depend on the reference ratings within each bias domain.",
+     "E-F15": "Some variation across reports may reflect differences in how hard the reference judgments were to make."
+    },
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F12",
+     "E-F14",
+     "E-F15"
+    ]
+   },
+   "V-V3": {
+    "id": "V-V3",
+    "type": "CVT",
+    "source_id": "V3",
+    "limitation": "The 50,000-character input limit may have hidden relevant methods from models appraising longer reports.",
+    "quote": "Third, study texts were truncated at 50,000 characters for input to each model. For longer RWE publications, relevant methodological details appearing beyond this threshold were inaccessible to the model during assessment, which may have affected performance on items dependent on information reported later in the study.",
+    "link_reasons": {
+     "E-F1": "Missing text may have lowered overall accuracy on items that needed later methods details.",
+     "E-F2": "Missing details may have changed which bias categories models could identify.",
+     "E-F3": "Limited access to the report may account for some disagreement with reviewers.",
+     "E-F4": "Some classification errors may reflect methods details the model never saw.",
+     "E-F5": "A missing passage may have contained evidence needed to distinguish the ratings.",
+     "E-F6": "The result reflects performance on the text supplied, not necessarily on the full report.",
+     "E-F7": "Some items may have been harder to assess because relevant text fell beyond the cutoff.",
+     "E-F8": "Truncation may have removed evidence needed to make the appraisal judgment.",
+     "E-F9": "The findings may not carry over to appraisals that give models the entire report.",
+     "E-F14": "Truncation may have affected domains differently depending on where their methods were described.",
+     "E-F15": "The cutoff may have affected longer reports more than shorter ones."
+    },
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F14",
+     "E-F15"
+    ]
+   },
+   "V-V4": {
+    "id": "V-V4",
+    "type": "CVT",
+    "source_id": "V4",
+    "limitation": "The benchmark applies to the model versions tested, which developers may update or replace.",
+    "quote": "Fourth, the LLMs evaluated represent specific model versions available at the time of the study. Developers update models continuously, and performance characteristics may differ in subsequent versions.",
+    "link_reasons": {
+     "E-F1": "Overall accuracy may change when developers update the models.",
+     "E-F2": "Later versions may handle the bias categories differently.",
+     "E-F3": "Agreement with expert judgments may not persist across versions.",
+     "E-F4": "A later model version may make different classification errors.",
+     "E-F5": "The reported comparison applies to the versions tested.",
+     "E-F6": "The result may not hold for later releases of the models.",
+     "E-F7": "Updated models may handle these appraisal judgments differently.",
+     "E-F8": "The observed performance is a snapshot of the tested releases.",
+     "E-F9": "The result does not establish how later versions will perform.",
+     "E-F10": "Later versions may take more or less time to complete an appraisal.",
+     "E-F11": "The fastest and slowest models may change as versions change.",
+     "E-F13": "New releases may change which open- or closed-source models lead in accuracy.",
+     "E-F14": "An update may improve performance in some bias domains more than others.",
+     "E-F15": "Later model versions may show a different spread in performance across reports."
+    },
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10",
+     "E-F11",
+     "E-F13",
+     "E-F14",
+     "E-F15"
+    ]
+   },
+   "V-V5": {
+    "id": "V-V5",
+    "type": "CVT",
+    "source_id": "V5",
+    "limitation": "The benchmark checked final bias ratings, not whether the models' explanations were valid or coherent.",
+    "quote": "Fifth, the study evaluated final item-level classification agreement but did not assess the validity or coherence of the model's stated reasoning.",
+    "link_reasons": {
+     "E-F1": "A matching rating does not show that the model reached it for the right reason.",
+     "E-F2": "The F1 score reflects label performance, not the quality of the explanations.",
+     "E-F3": "Agreement with the reference does not establish agreement in reasoning.",
+     "E-F4": "The classification results do not show whether the explanations justify the ratings.",
+     "E-F5": "The scores cannot distinguish sound reasoning from a correct guess.",
+     "E-F6": "Final judgments do not show whether the models used the right evidence.",
+     "E-F7": "The appraisal labels do not establish whether the explanations are coherent.",
+     "E-F8": "The comparison evaluates the selected labels rather than the arguments for them.",
+     "E-F9": "The results cannot tell whether the stated reasoning is trustworthy.",
+     "E-F14": "Domain scores do not show which models reasoned well about each type of bias.",
+     "E-F15": "High accuracy on an individual report does not establish sound reasoning about that report."
+    },
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F14",
+     "E-F15"
+    ]
+   },
+   "V-V6": {
+    "id": "V-V6",
+    "type": "CVT",
+    "source_id": "V6",
+    "limitation": "The benchmark did not test whether models gave the same answers when run again with identical prompts.",
+    "quote": "Sixth, given the stochastic (ie, probabilistic, nondeterministic) nature of LLM outputs, classification responses may vary across repeated runs using identical prompts, and the reproducibility of assessments was not evaluated.",
+    "link_reasons": {
+     "E-F1": "Overall accuracy may differ when the same model repeats the appraisal.",
+     "E-F2": "F1 scores may change if models assign different labels on reruns.",
+     "E-F3": "Agreement with human judgments does not measure agreement across model runs.",
+     "E-F4": "The benchmark does not show whether the same classification pattern recurs.",
+     "E-F5": "It is unknown whether another run would produce the same errors.",
+     "E-F6": "The result does not establish repeatability under identical prompts.",
+     "E-F7": "The model may judge the same appraisal item differently on another run.",
+     "E-F8": "The result does not show how stable the classifications are across runs.",
+     "E-F9": "The reported performance may change even with the same reports and prompts.",
+     "E-F10": "The time comparison does not show what a workflow that checks for stable answers would take.",
+     "E-F11": "The speed ranking does not show whether the fastest outputs are repeatable.",
+     "E-F14": "The domain results do not show whether ratings within each domain recur on reruns.",
+     "E-F15": "Variation across reports is not a measure of repeatability on the same report."
+    },
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10",
+     "E-F11",
+     "E-F14",
+     "E-F15"
+    ]
+   },
+   "V-V7": {
+    "id": "V-V7",
+    "type": "CVT",
+    "source_id": "V7",
+    "limitation": "Scoring penalized every mismatch equally, even when one rating was closer to the expert judgment than another.",
+    "quote": "All misclassifications were treated equally regardless of degree of discordance. For example, a model selecting “Unclear” when the reference was “Yes” represents a lesser error than selecting “No,” yet both were penalized identically.",
+    "link_reasons": {
+     "E-F1": "Accuracy counts a near miss the same as a directly opposing judgment.",
+     "E-F2": "F1 scores do not separate minor disagreements from more consequential ones.",
+     "E-F3": "The comparison does not show how far a model's ratings depart from expert judgments.",
+     "E-F4": "The scoring treats cautious and opposing misclassifications alike.",
+     "E-F5": "Equal penalties can hide differences in the kinds of errors models make.",
+     "E-F6": "The result counts disagreements without distinguishing their severity.",
+     "E-F7": "A model can score poorly without making the most consequential kinds of mistakes.",
+     "E-F8": "A mismatch does not necessarily mean the model reached the opposite conclusion.",
+     "E-F9": "The scores do not show the practical consequences of the errors.",
+     "E-F14": "Domain scores do not reveal whether errors are more serious in one bias domain than another.",
+     "E-F15": "Report-level scores do not show whether errors on a given report were minor or severe."
+    },
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F14",
+     "E-F15"
+    ]
+   },
+   "V-V8": {
+    "id": "V-V8",
+    "type": "CVT",
+    "source_id": "V8",
+    "limitation": "The benchmark did not test what changed when parts of the three-layer prompt were altered or removed.",
+    "quote": "Lastly, because the study's primary aim was to compare LLM performance against a human reference standard using a standardized prompting approach, prompt ablation or sensitivity analyses varying the prompting architecture were not conducted.",
+    "link_reasons": {
+     "E-F1": "Overall accuracy may depend on the prompt structure used in the benchmark.",
+     "E-F2": "Other prompts might change how well models handle different bias categories.",
+     "E-F3": "Agreement with the reference may shift if the instructions change.",
+     "E-F4": "The result does not show which parts of the prompt affected classifications.",
+     "E-F5": "Different instructions might change the observed pattern of errors.",
+     "E-F6": "The result does not show whether a simpler prompt would perform as well.",
+     "E-F7": "Appraisal performance under alternative instructions remains unknown.",
+     "E-F8": "The study cannot separate the role of individual prompt layers in the result.",
+     "E-F9": "The result may not generalize to workflows that prompt models differently.",
+     "E-F10": "A different prompt structure could change the time saved over manual appraisal.",
+     "E-F11": "Changing the instructions might change which models finish fastest.",
+     "E-F14": "The benchmark does not show whether prompt changes help some bias domains more than others.",
+     "E-F15": "The study does not show whether a different prompt would reduce variation across reports."
+    },
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10",
+     "E-F11",
+     "E-F14",
+     "E-F15"
+    ]
+   }
+  },
+  "dropped_links": [
+   {
+    "node": "E-F11",
+    "link": "E-F10",
+    "reason": "The model timings qualify the aggregate timing result, but the graph does not allow evidence-to-evidence links."
+   },
+   {
+    "node": "E-F12",
+    "link": "E-F1",
+    "reason": "Human agreement contextualizes model accuracy, but the graph does not allow evidence-to-evidence links."
+   },
+   {
+    "node": "E-F12",
+    "link": "E-F2",
+    "reason": "Human agreement contextualizes the reference ratings, but the graph does not allow evidence-to-evidence links."
+   },
+   {
+    "node": "E-F12",
+    "link": "E-F3",
+    "reason": "Human agreement describes the reference process, but the graph does not allow evidence-to-evidence links."
+   },
+   {
+    "node": "E-F13",
+    "link": "E-F1",
+    "reason": "The release-date analysis qualifies overall accuracy, but the graph does not allow evidence-to-evidence links."
+   },
+   {
+    "node": "E-F14",
+    "link": "E-F1",
+    "reason": "Domain scores qualify overall accuracy, but the graph does not allow evidence-to-evidence links."
+   },
+   {
+    "node": "E-F14",
+    "link": "E-F2",
+    "reason": "Domain F1 scores qualify aggregate F1, but the graph does not allow evidence-to-evidence links."
+   },
+   {
+    "node": "E-F14",
+    "link": "E-F3",
+    "reason": "Domain results qualify the overall comparison, but the graph does not allow evidence-to-evidence links."
+   },
+   {
+    "node": "E-F15",
+    "link": "E-F1",
+    "reason": "Report-level accuracy qualifies overall accuracy, but the graph does not allow evidence-to-evidence links."
+   },
+   {
+    "node": "E-F15",
+    "link": "E-F2",
+    "reason": "Report-level F1 qualifies aggregate F1, but the graph does not allow evidence-to-evidence links."
+   },
+   {
+    "node": "E-F15",
+    "link": "E-F3",
+    "reason": "The spread across reports qualifies the overall comparison, but the graph does not allow evidence-to-evidence links."
+   },
+   {
+    "node": "C-C1b",
+    "link": "Q-Q1",
+    "reason": "The speed claim does not answer how accurately models appraise bias."
+   },
+   {
+    "node": "C-C1b",
+    "link": "Q-Q2",
+    "reason": "The speed claim does not address agreement with adjudicated bias ratings."
+   },
+   {
+    "node": "C-C2",
+    "link": "E-F12",
+    "reason": "Human interrater kappa is not a measure of model accuracy and does not establish its ceiling."
+   },
+   {
+    "node": "C-C4a",
+    "link": "Q-Q1",
+    "reason": "The initial screening claim concerns throughput, not screening accuracy."
+   },
+   {
+    "node": "C-C4a",
+    "link": "Q-Q2",
+    "reason": "Fast screening does not establish agreement with adjudicated bias ratings."
+   },
+   {
+    "node": "C-C5",
+    "link": "E-F12",
+    "reason": "Agreement between human reviewers does not by itself establish whether models can replace them."
+   }
+  ],
+  "writing_rules": {
+   "E-F11": {
+    "chars": 230,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-1.57"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [
+     "APPRAISE",
+     "GROK"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F12": {
+    "chars": 229,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "APPRAISE"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F13": {
+    "chars": 214,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "APPRAISE"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F14": {
+    "chars": 234,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-76.08",
+     "-78.23",
+     "-86.65"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [
+     "APPRAISE"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F15": {
+    "chars": 198,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-90.00",
+     "-92.86"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [
+     "APPRAISE"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F16": {
+    "chars": 217,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q1": {
+    "chars": 64,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q2": {
+    "chars": 64,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C1a": {
+    "chars": 73,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C1b": {
+    "chars": 76,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C2": {
+    "chars": 91,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C3": {
+    "chars": 81,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C4a": {
+    "chars": 92,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C4b": {
+    "chars": 84,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C5": {
+    "chars": 90,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V1": {
+    "chars": 87,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V2": {
+    "chars": 106,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V3": {
+    "chars": 104,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V4": {
+    "chars": 91,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V5": {
+    "chars": 102,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V6": {
+    "chars": 102,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V7": {
+    "chars": 110,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V8": {
+    "chars": 101,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   }
+  },
+  "failed": false
+ },
+ "votes": {},
+ "finals": {
+  "E-F1": {
+   "node": {
+    "id": "E-F1",
+    "type": "EVD",
+    "source_id": "F1",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "Claude-Sonnet-4.6 and GPT-4o mini appraised 10 pharmacoepidemiology research reports with APPRAISE and ranked first and last against human judgments (accuracy: 66.1% vs. 12.9%; median across 40 models: 52.0%).",
+    "quote": "Overall accuracy ranged from 12.9% to 66.1%. The highest-performing model was Claude-Sonnet-4.6, which achieved an accuracy of 66.1%, followed by o3 (65.4%) and Gemini-3.1-pro-preview (65.0%).",
+    "page": 5,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 209,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "APPRAISE"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.812,
+     "numbers_in_source": 0.924
+    },
+    "score": 0.812,
+    "spread": 0.325
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F1",
+    "details": [
+     {
+      "detail": "Claude-Sonnet-4.6 and GPT-4o mini ranked first and last on accuracy against human judgments (66.1% vs. 12.9%)",
+      "verdict": "supported",
+      "words": "Overall accuracy ranged from 12.9% to 66.1%. The highest-performing model was Claude-Sonnet-4.6, which achieved an accuracy of 66.1%... The models demonstrating the lowest accuracy were GPT-4o-mini (12.9%)"
+     },
+     {
+      "detail": "10 pharmacoepidemiology research reports appraised with APPRAISE",
+      "verdict": "supported",
+      "words": "Across the 10 included studies, 280 APPRAISE item-level assessments were evaluated per model."
+     },
+     {
+      "detail": "median across 40 models: 52.0%",
+      "verdict": "supported",
+      "words": "N = 40 models .Dashed lines = overall median (accuracy = 52.0%, time = 5.0 min)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F2": {
+   "node": {
+    "id": "E-F2",
+    "type": "EVD",
+    "source_id": "F2",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "o3 and GPT-4o mini appraised 10 pharmacoepidemiology research reports on APPRAISE items 3-28 and ranked first and last against human judgments (F1 score: 66.9% vs. 30.9%).",
+    "quote": "F1 scores ranged from 30.9% to 66.9%, reflecting considerable variability in balanced classification performance across models.",
+    "page": 5,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 171,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-28"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [
+     "APPRAISE"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.859,
+     "numbers_in_source": 0.899
+    },
+    "score": 0.859,
+    "spread": 0.161
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F2",
+    "details": [
+     {
+      "detail": "o3 and GPT-4o mini ranked first and last on F1 score against human judgments (66.9% vs. 30.9%)",
+      "verdict": "supported",
+      "words": "F1 scores ranged from 30.9% to 66.9%... The highest F1 score was achieved by o3 (66.9%)... the lowest was recorded for GPT-4o mini (30.9%)"
+     },
+     {
+      "detail": "10 pharmacoepidemiology research reports on APPRAISE items 3-28",
+      "verdict": "supported",
+      "words": "10 published RWE pharmacoepidemiology studies (2016–2025), 260 APPRAISE item-level assessments per model (items 3–28 across 10 studies)."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F3": {
+   "node": {
+    "id": "E-F3",
+    "type": "EVD",
+    "source_id": "F3",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "Gemini-3.1-pro-preview and GROK-4 appraised 10 pharmacoepidemiology research reports with APPRAISE against human judgments, leading on precision and recall, respectively (precision: 68.1%, median 52.5%; recall: 61.3%, median 43.8%).",
+    "quote": "N = 40 models . Dashed lines = overall median (recall = 43.8%, precision = 52.5%)",
+    "page": 8,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 232,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "APPRAISE",
+     "GROK"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.651,
+     "numbers_in_source": 0.841
+    },
+    "score": 0.651,
+    "spread": 0.387
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F3",
+    "details": [
+     {
+      "detail": "Gemini-3.1-pro-preview led on precision (68.1%, median 52.5%)",
+      "verdict": "supported",
+      "words": "Precision ranged from 25.0% to 68.1%... N = 40 models . Dashed lines = overall median (recall = 43.8%, precision = 52.5%)"
+     },
+     {
+      "detail": "GROK-4 led on recall (61.3%, median 43.8%)",
+      "verdict": "supported",
+      "words": "Figure 1 on PDF page 6 shows the highest recall is 61.3% (GROK-4)... overall median (recall = 43.8%, precision = 52.5%)"
+     },
+     {
+      "detail": "10 pharmacoepidemiology research reports with APPRAISE against human judgments",
+      "verdict": "supported",
+      "words": "10 published RWE pharmacoepidemiology studies (2016–2025)... Human-adjudicated reference standard"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F4": {
+   "node": {
+    "id": "E-F4",
+    "type": "EVD",
+    "source_id": "F4",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "Claude-sonnet-4.6 and Claude-haiku-4.5 appraised 10 pharmacoepidemiology research reports with APPRAISE and ranked first and last among Anthropic models against human judgments (F1 score: 63.3% vs. 33.4%; accuracy: 66.1% vs. 24.3%).",
+    "quote": "63.3% (57.7-77.0)",
+    "page": 6,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 232,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "APPRAISE"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.82,
+     "numbers_in_source": 0.923
+    },
+    "score": 0.82,
+    "spread": 0.215
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F4",
+    "details": [
+     {
+      "detail": "Claude-sonnet-4.6 and Claude-haiku-4.5 ranked first and last among Anthropic models",
+      "verdict": "supported",
+      "words": "Among the 7 Anthropic models, overall accuracy ranged from 24.3% (Claude-haiku-4.5) to 66.1% (Claude-sonnet-4.6) and macro-averaged F1 ranged from 33.4% to 63.3%"
+     },
+     {
+      "detail": "F1 score: 63.3% vs. 33.4%; accuracy: 66.1% vs. 24.3%",
+      "verdict": "supported",
+      "words": "66.1% (60.7-71.4); 24.3% (19.6-29.3); 63.3% (57.7-77.0)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F5": {
+   "node": {
+    "id": "E-F5",
+    "type": "EVD",
+    "source_id": "F5",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "o3 and GPT-4o mini appraised 10 pharmacoepidemiology research reports with APPRAISE and ranked first and last among OpenAI models against human judgments (F1 score: 66.9% vs. 30.9%; accuracy: 65.4% vs. 12.9%).",
+    "quote": "66.9% (58.7-78.5)",
+    "page": 6,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 209,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "APPRAISE"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.782,
+     "numbers_in_source": 0.93
+    },
+    "score": 0.782,
+    "spread": 0.233
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F5",
+    "details": [
+     {
+      "detail": "o3 and GPT-4o mini ranked first and last among OpenAI models",
+      "verdict": "supported",
+      "words": "Among the 14 OpenAI models, overall accuracy ranged from 12.9% (GPT-4o mini) to 65.4% (o3) and macro-averaged F1 ranged from 30.9% (GPT-4o mini) to 66.9% (o3)"
+     },
+     {
+      "detail": "F1 score: 66.9% vs. 30.9%; accuracy: 65.4% vs. 12.9%",
+      "verdict": "supported",
+      "words": "65.4% (60.0-70.4); 66.9% (58.7-78.5); 12.9% (8.9-16.8)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F6": {
+   "node": {
+    "id": "E-F6",
+    "type": "EVD",
+    "source_id": "F6",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "Gemini-3.1-pro-preview and Gemini-2.5-flash-lite appraised 10 pharmacoepidemiology research reports with APPRAISE and ranked first and last among Google models against human judgments (F1 score: 65.4% vs. 42.2%; accuracy: 65.0% vs. 39.6%).",
+    "quote": "65.4% (63.2-74.8)",
+    "page": 6,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "proposed_clm": {
+     "clm": "C-C4b",
+     "stance": "supports",
+     "why": "Larger Gemini pro beat small flash-lite on both measures"
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 239,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "APPRAISE"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.816,
+     "numbers_in_source": 0.92
+    },
+    "score": 0.816,
+    "spread": 0.198
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F6",
+    "details": [
+     {
+      "detail": "Gemini-3.1-pro-preview and Gemini-2.5-flash-lite ranked first and last among Google models",
+      "verdict": "supported",
+      "words": "Among the 6 Google Gemini models, overall accuracy ranged from 39.6% (Gemini-2.5-flash-lite) to 65.0% (Gemini-3.1-pro-preview) and macro-averaged F1 ranged from 42.2% to 65.4%"
+     },
+     {
+      "detail": "F1 score: 65.4% vs. 42.2%; accuracy: 65.0% vs. 39.6%",
+      "verdict": "supported",
+      "words": "65.0% (59.6-70.7); 39.6% (33.9-45.0); 65.4% (63.2-74.8)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F7": {
+   "node": {
+    "id": "E-F7",
+    "type": "EVD",
+    "source_id": "F7",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "GROK-4 and GROK-4.2 FNR appraised 10 pharmacoepidemiology research reports with APPRAISE and ranked first and last among xAI models against human judgments (F1 score: 65.5% vs. 31.0%; accuracy: 61.8% vs. 13.6%).",
+    "quote": "65.5% (59.0-78.0)",
+    "page": 6,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 211,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "APPRAISE",
+     "GROK"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.816,
+     "numbers_in_source": 0.923
+    },
+    "score": 0.816,
+    "spread": 0.214
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F7",
+    "details": [
+     {
+      "detail": "GROK-4 and GROK-4.2 FNR ranked first and last among xAI models",
+      "verdict": "supported",
+      "words": "Among the 8 xAI Grok models, overall accuracy ranged from 13.6% (GROK-4.2 FNR) to 61.8% (GROK-4) and macro-averaged F1 ranged from 31.0% to 65.5%"
+     },
+     {
+      "detail": "F1 score: 65.5% vs. 31.0%; accuracy: 61.8% vs. 13.6%",
+      "verdict": "supported",
+      "words": "61.8% (56.1-67.5); 65.5% (59.0-78.0); 13.6% (9.3-17.5)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F8": {
+   "node": {
+    "id": "E-F8",
+    "type": "EVD",
+    "source_id": "F8",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "Llama-3.1-8B and Llama-4 Scout appraised 10 pharmacoepidemiology research reports with APPRAISE against human judgments; the former scored higher on F1 but lower on accuracy (F1 score: 55.8% vs. 54.9%; accuracy: 51.4% vs. 55.7%).",
+    "quote": "37.7% (33.5-43.8) 22.9% (15.7-23.0) 55.8% (44.3-61.5)",
+    "page": 6,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "proposed_clm": {
+     "clm": "C-C3",
+     "stance": "supports",
+     "why": "A model with higher F1 but lower accuracy fits the claim"
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 229,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "APPRAISE"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.835,
+     "numbers_in_source": 0.904
+    },
+    "score": 0.835,
+    "spread": 0.19
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F8",
+    "details": [
+     {
+      "detail": "Llama-3.1-8B scored higher on F1 than Llama-4 Scout (55.8% vs. 54.9%)",
+      "verdict": "supported",
+      "words": "Llama-3.1-8B achieved the highest F1 (55.8%, accuracy 51.4%)... Llama-4 Scout achieved the highest accuracy (55.7%, F1 54.9%)"
+     },
+     {
+      "detail": "Llama-3.1-8B scored lower on accuracy than Llama-4 Scout (51.4% vs. 55.7%)",
+      "verdict": "supported",
+      "words": "55.7% (50.4-61.4)... 37.7% (33.5-43.8) 22.9% (15.7-23.0) 55.8% (44.3-61.5)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F9": {
+   "node": {
+    "id": "E-F9",
+    "type": "EVD",
+    "source_id": "F9",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "Deepseek-chat and Deepseek-reasoner appraised 10 pharmacoepidemiology research reports with APPRAISE; the chat model scored higher against human judgments (F1 score: 51.4% vs. 47.7%; accuracy: 52.1% vs. 51.8%).",
+    "quote": "51.4% (48.7-70.1)",
+    "page": 6,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "proposed_clm": {
+     "clm": "C-C4b",
+     "stance": "refutes",
+     "why": "The reasoning model did not beat the chat model"
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 210,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "APPRAISE"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.878,
+     "numbers_in_source": 0.942
+    },
+    "score": 0.878,
+    "spread": 0.136
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F9",
+    "details": [
+     {
+      "detail": "Deepseek-chat scored higher than Deepseek-reasoner (F1: 51.4% vs. 47.7%; accuracy: 52.1% vs. 51.8%)",
+      "verdict": "supported",
+      "words": "Deepseek-chat achieved 52.1% accuracy... and 51.4% F1... while Deepseek-reasoner achieved 51.8% accuracy... and 47.7% F1... 52.1% (46.8-57.9); 51.8% (46.1-57.1); 51.4% (48.7-70.1)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F10": {
+   "node": {
+    "id": "E-F10",
+    "type": "EVD",
+    "source_id": "F10",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "All 40 models appraised 10 pharmacoepidemiology research reports with APPRAISE faster than human reviewers (mean time per report: 0.80-17.22 vs. 61.05 minutes; median across models: 5.0 minutes).",
+    "quote": "Human reviewers required an average of 61.05 minutes to assess each study. All evaluated LLMs were significantly faster, with average time ranging from 0.80 to 17.22 minutes relative to the human benchmark.",
+    "page": 5,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 195,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-17.22"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [
+     "APPRAISE"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.887,
+     "numbers_in_source": 0.917
+    },
+    "score": 0.887,
+    "spread": 0.138
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F10",
+    "details": [
+     {
+      "detail": "All 40 models appraised 10 reports faster than human reviewers (0.80-17.22 vs. 61.05 minutes)",
+      "verdict": "supported",
+      "words": "Human reviewers required an average of 61.05 minutes to assess each study. All evaluated LLMs were significantly faster, with average time ranging from 0.80 to 17.22 minutes relative to the human benchmark."
+     },
+     {
+      "detail": "median across models: 5.0 minutes",
+      "verdict": "supported",
+      "words": "N = 40 models .Dashed lines = overall median (accuracy = 52.0%, time = 5.0 min)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F11": {
+   "node": {
+    "id": "E-F11",
+    "type": "EVD",
+    "source_id": "F11",
+    "tier": "secondary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "GROK-4 took longest among 40 LLMs appraising 10 pharmacoepidemiology research reports with APPRAISE, while Llama-4 Scout, Llama-3.1-8B, Gemini-2.5-flash-lite, and GPT-4.1 nano were fastest (17.22 vs. 0.80-1.57 minutes per report).",
+    "quote": "GROK-4 had the slowest time of any evaluated model at an average of 17.22 minutes, while Meta and Gemini models, including Llama-4 Scout, Llama-3.1-8B, Gemini-2.5-flash-lite, and GPT-4.1 nano, achieved the fastest assessment time averaging between 0.80 and 1.57 minutes per study (Figure 4).",
+    "page": 5,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 230,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-1.57"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [
+     "APPRAISE",
+     "GROK"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.878,
+     "numbers_in_source": 0.873
+    },
+    "score": 0.873,
+    "spread": 0.274
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F11",
+    "details": [
+     {
+      "detail": "GROK-4 took longest among 40 LLMs (17.22 minutes per report)",
+      "verdict": "supported",
+      "words": "GROK-4 had the slowest time of any evaluated model at an average of 17.22 minutes"
+     },
+     {
+      "detail": "Llama-4 Scout, Llama-3.1-8B, Gemini-2.5-flash-lite, and GPT-4.1 nano were fastest (0.80-1.57 minutes per report)",
+      "verdict": "supported",
+      "words": "while Meta and Gemini models, including Llama-4 Scout, Llama-3.1-8B, Gemini-2.5-flash-lite, and GPT-4.1 nano, achieved the fastest assessment time averaging between 0.80 and 1.57 minutes per study (Figure 4)."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F12": {
+   "node": {
+    "id": "E-F12",
+    "type": "EVD",
+    "source_id": "F12",
+    "tier": "secondary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "The two human reviewers who supplied the LLM reference ratings agreed substantially with each other before adjudication on 280 APPRAISE items from 10 pharmacoepidemiology research reports (Cohen's kappa: 0.67, 95% CI: 0.60-0.74).",
+    "quote": "Interrater agreement between the 2 human reviewers prior to adjudication was kappa = 0.67 (95% CI = 0.60-0.74), indicating substantial agreement (Supplementary Appendix C, Figure C1).",
+    "page": 5,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "proposed_clm": {
+     "clm": null,
+     "stance": "",
+     "why": "It describes reference rating reliability, which no claim covers"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 229,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "APPRAISE"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.834,
+     "numbers_in_source": 0.869
+    },
+    "score": 0.834,
+    "spread": 0.323
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F12",
+    "details": [
+     {
+      "detail": "Two human reviewers agreed substantially before adjudication on 280 APPRAISE items from 10 reports",
+      "verdict": "supported",
+      "words": "Interrater agreement between the 2 human reviewers prior to adjudication was kappa = 0.67 (95% CI = 0.60-0.74), indicating substantial agreement"
+     },
+     {
+      "detail": "Cohen's kappa: 0.67, 95% CI: 0.60-0.74",
+      "verdict": "supported",
+      "words": "kappa = 0.67 (95% CI = 0.60-0.74)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F13": {
+   "node": {
+    "id": "E-F13",
+    "type": "EVD",
+    "source_id": "F13",
+    "tier": "secondary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "Claude-Sonnet-4.6 and Llama-4 Scout led the closed- and open-source models, respectively, in appraising 10 pharmacoepidemiology research reports with APPRAISE against human adjudication (accuracy: 66.1% vs. 55.7%).",
+    "quote": "Step-function lines trace the performance frontier for closed-source (yellow) and open-source (blue) models over time.",
+    "page": 7,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "proposed_clm": {
+     "clm": "C-C1a",
+     "stance": "supports",
+     "why": "Closed and open models differ in accuracy"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 214,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "APPRAISE"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.79,
+     "numbers_in_source": 0.892
+    },
+    "score": 0.79,
+    "spread": 0.312
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F13",
+    "details": [
+     {
+      "detail": "Claude-Sonnet-4.6 led closed-source models (66.1%) and Llama-4 Scout led open-source models (55.7%)",
+      "verdict": "supported",
+      "words": "the closed-source accuracy frontier rose from GPT-4 turbo (39.3%) to GPT-4.1 (58.2%), o3 (65.4%), and Claude-Sonnet-4.6 (66.1%), while the open-source frontier remained lower, rising from Llama-3.1-8B (51.4%) and deepseek-chat (52.1%) to Llama-4 Scout (55.7%)."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F14": {
+   "node": {
+    "id": "E-F14",
+    "type": "EVD",
+    "source_id": "F14",
+    "tier": "secondary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "Across 39 LLMs appraising 10 pharmacoepidemiology research reports with APPRAISE, agreement with human adjudication varied by bias domain (F1 score: study design 31.19-76.08%, misclassification 40.00-86.65%, confounding 49.24-78.23%).",
+    "quote": "Bias domain-stratified analyses demonstrated that model performance was largely consistent across bias domains and aligned with the primary results, with no meaningful deviations observed (Supplementary Appendix C, Table C1).",
+    "page": 5,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "proposed_clm": {
+     "clm": "C-C3",
+     "stance": "supports",
+     "why": "Models scored well in each bias domain, per the stated quote"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 234,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-76.08",
+     "-78.23",
+     "-86.65"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [
+     "APPRAISE"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.57,
+     "numbers_in_source": 0.813
+    },
+    "score": 0.57,
+    "spread": 0.502
+   },
+   "rework": {
+    "model": "gemini-4-neon",
+    "original": "Across 39 LLMs appraising 10 pharmacoepidemiology research reports with APPRAISE, agreement with human adjudication varied by bias domain (F1 score: study design 31.19-76.08%, misclassification 40.00-86.65%, confounding 49.24-78.23%).",
+    "dm_before": {
+     "means": {
+      "fidelity": 0.57,
+      "numbers_in_source": 0.813
+     },
+     "score": 0.57,
+     "spread": 0.502
+    },
+    "numbers": [
+     {
+      "number": "39",
+      "found_in": "numbers_list",
+      "where": "Supplement Table C1, Models listed (p. 1091)"
+     },
+     {
+      "number": "10",
+      "found_in": "screenshot",
+      "where": "Results text ('Across the 10 included studies') and finding P"
+     },
+     {
+      "number": "31.19",
+      "found_in": "numbers_list",
+      "where": "Supplement Table C1, Study design bias macro F1 min (p. 1091)"
+     },
+     {
+      "number": "76.08",
+      "found_in": "numbers_list",
+      "where": "Supplement Table C1, Study design bias macro F1 max (p. 1091)"
+     },
+     {
+      "number": "40.00",
+      "found_in": "numbers_list",
+      "where": "Supplement Table C1, Misclassification bias macro F1 min (p. 1091)"
+     },
+     {
+      "number": "86.65",
+      "found_in": "span",
+      "where": "Gemini-3.1-pro-preview row in span, screenshot, and numbers_list (p. 1092)"
+     },
+     {
+      "number": "49.24",
+      "found_in": "numbers_list",
+      "where": "Supplement Table C1, Confounding bias macro F1 min (p. 1091)"
+     },
+     {
+      "number": "78.23",
+      "found_in": "numbers_list",
+      "where": "Supplement Table C1, Confounding bias macro F1 max (p. 1092)"
+     }
+    ],
+    "fidelity_problems": [
+     "Statement says agreement varied by bias domain, contradicting the source which states performance was largely consistent across bias domains with no meaningful deviations"
+    ],
+    "verdict": "rewrite",
+    "proposal": "Across 39 LLMs appraising 10 pharmacoepidemiology studies with APPRAISE, agreement with human adjudication was largely consistent across bias domains (F1 score: study design 31.19-76.08%, misclassification 40.00-86.65%, confounding 49.24-78.23%).",
+    "changes": [
+     {
+      "old": "research reports",
+      "new": "studies",
+      "reason": "shorten to stay within 247-character limit and match source wording"
+     },
+     {
+      "old": "varied by bias domain",
+      "new": "was largely consistent across bias domains",
+      "reason": "source states performance was largely consistent across bias domains, not that it varied"
+     }
+    ],
+    "note": "Fixed the conclusion to match the source quote stating performance was largely consistent across bias domains, and shortened 'research reports' to 'studies' to keep the statement within 247 characters.",
+    "accepted": false,
+    "changes_reproduce_rewrite": true,
+    "writing_rules_after": {
+     "chars": 246,
+     "length_ok": true,
+     "numbers_not_on_card": [
+      "-76.08",
+      "-78.23",
+      "-86.65"
+     ],
+     "parentheses_ok": true,
+     "caps_words": [
+      "APPRAISE"
+     ],
+     "caps_ok": false,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "dm_after": {
+     "means": {
+      "fidelity": 0.775,
+      "numbers_in_source": 0.859
+     },
+     "score": 0.775,
+     "spread": 0.214
+    }
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F14",
+    "details": [
+     {
+      "detail": "Across 39 LLMs appraising 10 pharmacoepidemiology research reports with APPRAISE",
+      "verdict": "supported",
+      "words": "Across the 39 models reported in bias domain-stratified analyses... 10 published RWE pharmacoepidemiology studies"
+     },
+     {
+      "detail": "F1 score ranges: study design 31.19-76.08%, misclassification 40.00-86.65%, confounding 49.24-78.23%",
+      "verdict": "supported",
+      "words": "macro F1 ranged from... 31.19% to 76.08% for study design bias... 40.00% to 86.65% for misclassification bias, and... 49.24% to 78.23% for confounding bias"
+     },
+     {
+      "detail": "agreement with human adjudication varied by bias domain",
+      "verdict": "partly",
+      "words": "Bias domain-stratified analyses demonstrated that model performance was largely consistent across bias domains and aligned with the primary results, with no meaningful deviations observed (Supplementary Appendix C, Table C1)."
+     }
+    ],
+    "overall": "minor",
+    "fix": "Clarify that the reported F1 ranges span the 39 models within each domain and that the authors reported performance was largely consistent across bias domains (despite individual models varying across domains)."
+   },
+   "status": "approved by JP"
+  },
+  "E-F15": {
+   "node": {
+    "id": "E-F15",
+    "type": "EVD",
+    "source_id": "F15",
+    "tier": "secondary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "Across 40 LLMs appraising 10 pharmacoepidemiology research reports with APPRAISE, agreement with human adjudication varied by report (accuracy: 0.00-92.86%, o3: 42.86-92.86%; F1 score: 9.09-90.00%).",
+    "quote": "o3 92.86% 71.43% 75.00% 64.29% 42.86% 82.14% 42.86% 78.57% 50.00% 53.57%",
+    "page": 32,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "proposed_clm": {
+     "clm": "C-C1a",
+     "stance": "supports",
+     "why": "Accuracy varied widely across reports and models"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 198,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-90.00",
+     "-92.86"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [
+     "APPRAISE"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.784,
+     "numbers_in_source": 0.922
+    },
+    "score": 0.784,
+    "spread": 0.086
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F15",
+    "details": [
+     {
+      "detail": "Across 40 LLMs appraising 10 pharmacoepidemiology research reports with APPRAISE",
+      "verdict": "supported",
+      "words": "In article-level analyses across all 40 LLMs and 10 studies"
+     },
+     {
+      "detail": "agreement with human adjudication varied by report (accuracy: 0.00-92.86%, o3: 42.86-92.86%; F1 score: 9.09-90.00%)",
+      "verdict": "supported",
+      "words": "individual study accuracy ranged from 0.00% (GPT-4o mini, Article 1) to 92.86% (o3, Article 1) and numeric macro F1 ranged from 9.09% (GPT-5.4-nano, Article 1) to 90.00% (Claude-opus-4.6, Article 4)... o3 92.86% 71.43% 75.00% 64.29% 42.86% 82.14% 42.86% 78.57% 50.00% 53.57%"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F16": {
+   "node": {
+    "id": "E-F16",
+    "type": "EVD",
+    "source_id": "F16",
+    "tier": "tertiary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "The 10 pharmacoepidemiology research reports selected for bias appraisal covered US databases and national registries and included more retrospective cohort studies than retrospective medical record reviews (9 vs. 1).",
+    "quote": "Ten published RWE studies were selected as test cases for bias appraisal.",
+    "page": 3,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "proposed_clm": {
+     "clm": null,
+     "stance": "",
+     "why": "It describes how reports were selected, not any claim"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 217,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.788,
+     "numbers_in_source": 0.949
+    },
+    "score": 0.788,
+    "spread": 0.241
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F16",
+    "details": [
+     {
+      "detail": "10 pharmacoepidemiology research reports selected for bias appraisal",
+      "verdict": "supported",
+      "words": "Ten published RWE studies were selected as test cases for bias appraisal."
+     },
+     {
+      "detail": "covered US databases and national registries",
+      "verdict": "supported",
+      "words": "Datasets spanned US claims/EHR/VA databases and national registries in Denmark, Japan, Taiwan, France, and Sweden"
+     },
+     {
+      "detail": "more retrospective cohort studies than retrospective medical record reviews (9 vs. 1)",
+      "verdict": "supported",
+      "words": "comprised 9 retrospective cohort studies (including 3 target trial emulations) and 1 retrospective medical record review"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "Q-Q1": {
+   "node": {
+    "id": "Q-Q1",
+    "type": "QUE",
+    "source_id": "Q1",
+    "title": "How accurately can LLMs assess risk of bias in research reports?",
+    "original_wording": "To compare the performance of LLMs from 6 major artificial intelligence (AI) technology providers against human expert assessments in appraising bias in published RWE studies using the Appraisal of Potential Bias in Real-World Evidence Studies framework.",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 64,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "approved by JP"
+  },
+  "Q-Q2": {
+   "node": {
+    "id": "Q-Q2",
+    "type": "QUE",
+    "source_id": "Q2",
+    "title": "How accurately can LLMs assess risk of bias in research reports?",
+    "original_wording": "To address this gap, we evaluated LLMs from 6 major artificial intelligence (AI) technology providers (OpenAI, Anthropic, Google, xAI, Meta, and DeepSeek) in their capacity to conduct APPRAISE-based bias assessments of published RWE studies, benchmarked against a human-adjudicated reference standard.",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 64,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "approved by JP"
+  },
+  "C-C1a": {
+   "node": {
+    "id": "C-C1a",
+    "type": "CLM",
+    "source_id": "C1",
+    "link_reasons": {
+     "Q-Q1": "The claim says that accuracy in assessing risk of bias depends on the model.",
+     "Q-Q2": "The claim explains why agreement with expert bias judgments differs across models.",
+     "E-F1": "Overall accuracy shows how often models match the reference judgments.",
+     "E-F2": "F1 scores show how classification performance differs across models.",
+     "E-F3": "The comparison with human judgments adds evidence of uneven model performance."
+    },
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2"
+    ],
+    "statement": "LLMs vary in how accurately they assess risk of bias in research reports.",
+    "quote": "their accuracy remains mixed and model dependent",
+    "supports": [
+     "E-F1",
+     "E-F2",
+     "E-F3"
+    ],
+    "link_checked": true,
+    "link_doubts": {
+     "Q-Q2": "The claim only states that accuracy varies across models; it does not explain why agreement differs, so the reason overstates the match.",
+     "E-F3": "The reason is generic. Precision and recall leaders against a median show spread, but only loosely support the claim about accuracy."
+    },
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "link_stance": {
+     "Q-Q1": {
+      "stance": "refutes",
+      "why": "Mixed, model-dependent accuracy is a shortfall, not a reliable positive answer"
+     },
+     "Q-Q2": {
+      "stance": "refutes",
+      "why": "Mixed, model-dependent accuracy is a shortfall, not a reliable positive answer"
+     },
+     "E-F1": {
+      "stance": "supports",
+      "why": "Accuracy spread widely across models"
+     },
+     "E-F2": {
+      "stance": "supports",
+      "why": "F1 varied widely between top and bottom models"
+     },
+     "E-F3": {
+      "stance": "supports",
+      "why": "Precision and recall differed across models, with different leaders"
+     }
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 73,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C1a",
+    "details": [
+     {
+      "detail": "LLMs vary in how accurately they assess risk of bias in research reports",
+      "verdict": "supported",
+      "words": "their accuracy remains mixed and model dependent"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "C-C1b": {
+   "node": {
+    "id": "C-C1b",
+    "type": "CLM",
+    "source_id": "C1",
+    "link_reasons": {
+     "E-F10": "The timing comparison shows that models complete bias appraisals faster than human reviewers."
+    },
+    "answers_QUE": [],
+    "statement": "LLMs assess risk of bias in research reports faster than human reviewers do.",
+    "quote": "LLMs offer considerable efficiency advantages over manual appraisal",
+    "supports": [
+     "E-F10"
+    ],
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "link_stance": {
+     "E-F10": {
+      "stance": "supports",
+      "why": "Every model was faster than human reviewers"
+     }
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 76,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C1b",
+    "details": [
+     {
+      "detail": "LLMs assess risk of bias in research reports faster than human reviewers do",
+      "verdict": "supported",
+      "words": "LLMs offer considerable efficiency advantages over manual appraisal"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "C-C2": {
+   "node": {
+    "id": "C-C2",
+    "type": "CLM",
+    "source_id": "C2",
+    "link_reasons": {
+     "Q-Q1": "The claim describes how limited overall model accuracy is on structured bias appraisal.",
+     "Q-Q2": "The claim addresses how closely models match adjudicated risk-of-bias judgments.",
+     "E-F1": "Overall item accuracy shows how often even the best models miss the reference judgment."
+    },
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2"
+    ],
+    "statement": "Even the best-performing LLMs have limited accuracy on structured risk-of-bias assessments.",
+    "quote": "No evaluated model exceeded 68% overall accuracy, a ceiling that reflects the inherent cognitive demands of structured bias appraisal.",
+    "supports": [
+     "E-F1"
+    ],
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "link_stance": {
+     "Q-Q1": {
+      "stance": "refutes",
+      "why": "Says even the best models have limited accuracy"
+     },
+     "Q-Q2": {
+      "stance": "refutes",
+      "why": "Says even the best models have limited accuracy"
+     },
+     "E-F1": {
+      "stance": "supports",
+      "why": "Even the top model's accuracy was well short of perfect"
+     }
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 91,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C2",
+    "details": [
+     {
+      "detail": "Even the best-performing LLMs have limited accuracy on structured risk-of-bias assessments",
+      "verdict": "supported",
+      "words": "No evaluated model exceeded 68% overall accuracy, a ceiling that reflects the inherent cognitive demands of structured bias appraisal."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "C-C3": {
+   "node": {
+    "id": "C-C3",
+    "type": "CLM",
+    "source_id": "C3",
+    "link_reasons": {
+     "Q-Q1": "The claim distinguishes appraisal across bias categories from accuracy averaged over all items.",
+     "Q-Q2": "The claim explains why the choice of metric matters when comparing models with expert judgments.",
+     "E-F1": "Overall accuracy provides the comparison for judging performance across bias categories.",
+     "E-F2": "F1 scores show performance when less common classes receive equal weight.",
+     "E-F4": "The classification results help show what overall accuracy can miss.",
+     "E-F5": "The classification results help assess performance beyond the most common judgments.",
+     "E-F7": "The results help assess judgments that an overall accuracy figure can obscure."
+    },
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2"
+    ],
+    "statement": "LLMs can perform well across bias categories without leading in overall accuracy.",
+    "quote": "Conversely, where the objective is comprehensive bias appraisal in which accurate identification of rare or complex bias domains carries equal weight, as in detailed HTA or regulatory submissions, models demonstrating higher F1 scores, may offer superior epistemic reliability despite lower global accuracy.",
+    "supports": [
+     "E-F1",
+     "E-F2",
+     "E-F4",
+     "E-F5",
+     "E-F7"
+    ],
+    "link_checked": true,
+    "link_doubts": {
+     "Q-Q1": "The claim is about performance across bias categories versus overall accuracy, not how accurately LLMs assess bias, so the match is loose.",
+     "Q-Q2": "The claim does not explain why the choice of metric matters; the reason is loose.",
+     "E-F1": "Overall accuracy is not broken down by bias category, so it does not show performance across categories.",
+     "E-F4": "Anthropic-only F1 and accuracy rankings do not show performance across bias categories; the reason is vague.",
+     "E-F5": "OpenAI-only F1 and accuracy rankings do not show performance across bias categories; the reason is vague.",
+     "E-F7": "xAI-only F1 and accuracy rankings do not show performance across bias categories; the reason is vague."
+    },
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "link_stance": {
+     "Q-Q1": {
+      "stance": "supports",
+      "why": "Says LLMs can do well across bias categories"
+     },
+     "Q-Q2": {
+      "stance": "supports",
+      "why": "Says LLMs can do well across bias categories"
+     },
+     "E-F1": {
+      "stance": "refutes",
+      "why": "Top accuracy models, such as o3, also rank high on F1"
+     },
+     "E-F2": {
+      "stance": "refutes",
+      "why": "The top F1 model, o3, was also near the top on accuracy"
+     },
+     "E-F4": {
+      "stance": "refutes",
+      "why": "The same model led on both F1 and accuracy"
+     },
+     "E-F5": {
+      "stance": "refutes",
+      "why": "The same model led on both F1 and accuracy"
+     },
+     "E-F7": {
+      "stance": "refutes",
+      "why": "The same model led on both F1 and accuracy"
+     }
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 81,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C3",
+    "details": [
+     {
+      "detail": "LLMs can perform well across bias categories without leading in overall accuracy",
+      "verdict": "supported",
+      "words": "accurate identification of rare or complex bias domains carries equal weight... models demonstrating higher F1 scores, may offer superior epistemic reliability despite lower global accuracy."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "C-C4a": {
+   "node": {
+    "id": "C-C4a",
+    "type": "CLM",
+    "source_id": "C4",
+    "link_reasons": {
+     "E-F10": "The time saved over manual appraisal is the basis for considering models for initial screening.",
+     "E-F11": "The model-by-model timings identify options that can process reports quickly."
+    },
+    "answers_QUE": [],
+    "statement": "Smaller, faster LLMs are better suited to initial bias screening than to detailed appraisal.",
+    "quote": "and smaller, faster models for initial screening where the primary objective is volume reduction.",
+    "supports": [
+     "E-F10",
+     "E-F11"
+    ],
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "link_stance": {
+     "E-F10": {
+      "stance": "supports",
+      "why": "Speed gains suit quick initial screening"
+     },
+     "E-F11": {
+      "stance": "supports",
+      "why": "Small models were fastest, which suits screening"
+     }
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 92,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C4a",
+    "details": [
+     {
+      "detail": "Smaller, faster LLMs are better suited to initial bias screening than to detailed appraisal",
+      "verdict": "supported",
+      "words": "with high-capacity reasoning models reserved for comprehensive assessments that require sustained reasoning, and smaller, faster models for initial screening where the primary objective is volume reduction."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "C-C4b": {
+   "node": {
+    "id": "C-C4b",
+    "type": "CLM",
+    "source_id": "C4",
+    "link_reasons": {
+     "Q-Q1": "The claim identifies which kinds of models may be better suited to detailed bias appraisal.",
+     "Q-Q2": "The claim draws on comparisons with the expert reference to distinguish models for detailed appraisal.",
+     "E-F1": "Accuracy differences show why model choice matters for detailed appraisal.",
+     "E-F2": "Differences in classification balance matter when detailed appraisal covers less common judgments."
+    },
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2"
+    ],
+    "statement": "Higher-capacity reasoning LLMs are better suited to detailed risk-of-bias appraisal.",
+    "quote": "with high-capacity reasoning models reserved for comprehensive assessments that require sustained reasoning",
+    "supports": [
+     "E-F1",
+     "E-F2"
+    ],
+    "link_checked": true,
+    "link_doubts": {
+     "Q-Q1": "The claim is about which model type suits detailed appraisal, not how accurate LLMs are, so the match is loose.",
+     "Q-Q2": "The claim is about model suitability, not accuracy, and the reason about distinguishing models for detailed appraisal is loose.",
+     "E-F1": "Accuracy differences across models do not show that higher-capacity reasoning models do better, so the link is loose.",
+     "E-F2": "F1 differences across models do not show that higher-capacity reasoning models do better, so the link is loose."
+    },
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "link_stance": {
+     "Q-Q1": {
+      "stance": "supports",
+      "why": "Says reasoning models are suited to detailed appraisal, a positive answer"
+     },
+     "Q-Q2": {
+      "stance": "supports",
+      "why": "Says reasoning models are suited to detailed appraisal, a positive answer"
+     },
+     "E-F1": {
+      "stance": "supports",
+      "why": "Top accuracy came from large reasoning-capable models"
+     },
+     "E-F2": {
+      "stance": "supports",
+      "why": "Reasoning model o3 led while a small model ranked last"
+     }
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 84,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C4b",
+    "details": [
+     {
+      "detail": "Higher-capacity reasoning LLMs are better suited to detailed risk-of-bias appraisal",
+      "verdict": "supported",
+      "words": "with high-capacity reasoning models reserved for comprehensive assessments that require sustained reasoning"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "C-C5": {
+   "node": {
+    "id": "C-C5",
+    "type": "CLM",
+    "source_id": "C5",
+    "link_reasons": {
+     "Q-Q1": "The claim explains what limited risk-of-bias accuracy means for using models in practice.",
+     "Q-Q2": "The claim puts model performance against expert judgments in the context of decision support.",
+     "E-F1": "Limited accuracy against adjudicated judgments weighs against replacing expert review.",
+     "E-F2": "Uneven classification performance weighs against relying on models alone.",
+     "E-F10": "Faster appraisals give models a practical role even when experts retain the final judgment."
+    },
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2"
+    ],
+    "statement": "LLMs are better suited to assisting experts than replacing them in risk-of-bias appraisal.",
+    "quote": "In this role, LLMs are best positioned as decision-support tools that complement expert judgment rather than supplant it, particularly given that no model approached the accuracy levels expected of trained pharmacoepidemiologists.",
+    "supports": [
+     "E-F1",
+     "E-F2",
+     "E-F10"
+    ],
+    "link_checked": true,
+    "link_doubts": {
+     "Q-Q1": "The claim is about the role of LLMs (assist versus replace), not how accurate they are, so the match is loose.",
+     "Q-Q2": "The claim is about the role of LLMs rather than accuracy against expert judgments, so the match is loose."
+    },
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "link_stance": {
+     "Q-Q1": {
+      "stance": "refutes",
+      "why": "No model reached expert-level accuracy, so they only assist"
+     },
+     "Q-Q2": {
+      "stance": "refutes",
+      "why": "No model reached expert-level accuracy, so they only assist"
+     },
+     "E-F1": {
+      "stance": "supports",
+      "why": "Best accuracy was limited, so experts are still needed"
+     },
+     "E-F2": {
+      "stance": "supports",
+      "why": "Even the best F1 was moderate, favouring expert oversight"
+     },
+     "E-F10": {
+      "stance": "supports",
+      "why": "Speed fits a support role alongside human experts"
+     }
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 90,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C5",
+    "details": [
+     {
+      "detail": "LLMs are better suited to assisting experts than replacing them in risk-of-bias appraisal",
+      "verdict": "supported",
+      "words": "LLMs are best positioned as decision-support tools that complement expert judgment rather than supplant it"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "V-V1": {
+   "node": {
+    "id": "V-V1",
+    "type": "CVT",
+    "source_id": "V1",
+    "limitation": "The 10 handpicked studies may not represent the range of pharmacoepidemiology research.",
+    "quote": "First, although the included studies were selected using a purposive sampling approach to maximize heterogeneity across study designs, analytic methods, data sources, and other key methodological dimensions, the sample may not fully capture the breadth of variability observed across all pharmacoepidemiology studies.",
+    "link_reasons": {
+     "E-F1": "Overall accuracy may differ on a more representative set of reports.",
+     "E-F2": "F1 scores may change if other studies have a different mix of bias judgments.",
+     "E-F3": "Agreement with the reference may change on other types of studies.",
+     "E-F4": "The sampled reports may not cover the full range of appraisal cases.",
+     "E-F5": "The selected studies may not reflect how often these judgments occur elsewhere.",
+     "E-F6": "The measured performance may depend on which studies were selected.",
+     "E-F7": "Other reports may pose appraisal problems not represented in this sample.",
+     "E-F8": "This set of reports may not represent the appraisal difficulty of the wider literature.",
+     "E-F9": "Performance on these selected cases may not carry over to other studies.",
+     "E-F10": "The time savings may differ on reports of other lengths or designs.",
+     "E-F11": "Relative model speeds may differ on other types of reports.",
+     "E-F13": "The leading open- and closed-source models may differ on a broader sample.",
+     "E-F14": "Other study designs may present different challenges within each bias domain.",
+     "E-F15": "The observed spread in article-level performance comes from a small, selected set."
+    },
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10",
+     "E-F11",
+     "E-F13",
+     "E-F14",
+     "E-F15"
+    ],
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 87,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V1",
+    "details": [
+     {
+      "detail": "The 10 handpicked studies may not represent the range of pharmacoepidemiology research",
+      "verdict": "supported",
+      "words": "selected using a purposive sampling approach... the sample may not fully capture the breadth of variability observed across all pharmacoepidemiology studies."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "V-V2": {
+   "node": {
+    "id": "V-V2",
+    "type": "CVT",
+    "source_id": "V2",
+    "limitation": "The reference ratings still involve expert judgment after independent review and third-party adjudication.",
+    "quote": "Second, although human adjudication served as the reference standard, human assessments are inherently subject to variability. This was mitigated through a dual-reviewer process with third-party adjudication of disagreements, although some degree of evaluative subjectivity cannot be ruled out.",
+    "link_reasons": {
+     "E-F1": "Overall accuracy measures agreement with expert ratings, not with an objective truth.",
+     "E-F2": "F1 scores depend on the bias classifications the experts assigned.",
+     "E-F3": "The model comparison inherits uncertainty in the reference judgments.",
+     "E-F4": "Some apparent model errors may reflect a debatable reference rating.",
+     "E-F5": "The interpretation of classification errors depends on the expert-assigned labels.",
+     "E-F6": "Different experts might assign different labels to borderline items.",
+     "E-F7": "Some mismatches may reflect judgment calls rather than clear errors.",
+     "E-F8": "Adjudication resolves disagreements without eliminating subjectivity.",
+     "E-F9": "Agreement with the adjudicated labels does not independently establish correctness.",
+     "E-F12": "Agreement between the reviewers does not establish that their shared judgments were correct.",
+     "E-F14": "Domain-level results depend on the reference ratings within each bias domain.",
+     "E-F15": "Some variation across reports may reflect differences in how hard the reference judgments were to make."
+    },
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F12",
+     "E-F14",
+     "E-F15"
+    ],
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 106,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V2",
+    "details": [
+     {
+      "detail": "The reference ratings still involve expert judgment after independent review and third-party adjudication",
+      "verdict": "supported",
+      "words": "This was mitigated through a dual-reviewer process with third-party adjudication of disagreements, although some degree of evaluative subjectivity cannot be ruled out."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "V-V3": {
+   "node": {
+    "id": "V-V3",
+    "type": "CVT",
+    "source_id": "V3",
+    "limitation": "The 50,000-character input limit may have hidden relevant methods from models appraising longer reports.",
+    "quote": "Third, study texts were truncated at 50,000 characters for input to each model. For longer RWE publications, relevant methodological details appearing beyond this threshold were inaccessible to the model during assessment, which may have affected performance on items dependent on information reported later in the study.",
+    "link_reasons": {
+     "E-F1": "Missing text may have lowered overall accuracy on items that needed later methods details.",
+     "E-F2": "Missing details may have changed which bias categories models could identify.",
+     "E-F3": "Limited access to the report may account for some disagreement with reviewers.",
+     "E-F4": "Some classification errors may reflect methods details the model never saw.",
+     "E-F5": "A missing passage may have contained evidence needed to distinguish the ratings.",
+     "E-F6": "The result reflects performance on the text supplied, not necessarily on the full report.",
+     "E-F7": "Some items may have been harder to assess because relevant text fell beyond the cutoff.",
+     "E-F8": "Truncation may have removed evidence needed to make the appraisal judgment.",
+     "E-F9": "The findings may not carry over to appraisals that give models the entire report.",
+     "E-F14": "Truncation may have affected domains differently depending on where their methods were described.",
+     "E-F15": "The cutoff may have affected longer reports more than shorter ones."
+    },
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F14",
+     "E-F15"
+    ],
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 104,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V3",
+    "details": [
+     {
+      "detail": "The 50,000-character input limit may have hidden relevant methods from models appraising longer reports",
+      "verdict": "supported",
+      "words": "study texts were truncated at 50,000 characters for input to each model. For longer RWE publications, relevant methodological details appearing beyond this threshold were inaccessible to the model during assessment"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "V-V4": {
+   "node": {
+    "id": "V-V4",
+    "type": "CVT",
+    "source_id": "V4",
+    "limitation": "The benchmark applies to the model versions tested, which developers may update or replace.",
+    "quote": "Fourth, the LLMs evaluated represent specific model versions available at the time of the study. Developers update models continuously, and performance characteristics may differ in subsequent versions.",
+    "link_reasons": {
+     "E-F1": "Overall accuracy may change when developers update the models.",
+     "E-F2": "Later versions may handle the bias categories differently.",
+     "E-F3": "Agreement with expert judgments may not persist across versions.",
+     "E-F4": "A later model version may make different classification errors.",
+     "E-F5": "The reported comparison applies to the versions tested.",
+     "E-F6": "The result may not hold for later releases of the models.",
+     "E-F7": "Updated models may handle these appraisal judgments differently.",
+     "E-F8": "The observed performance is a snapshot of the tested releases.",
+     "E-F9": "The result does not establish how later versions will perform.",
+     "E-F10": "Later versions may take more or less time to complete an appraisal.",
+     "E-F11": "The fastest and slowest models may change as versions change.",
+     "E-F13": "New releases may change which open- or closed-source models lead in accuracy.",
+     "E-F14": "An update may improve performance in some bias domains more than others.",
+     "E-F15": "Later model versions may show a different spread in performance across reports."
+    },
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10",
+     "E-F11",
+     "E-F13",
+     "E-F14",
+     "E-F15"
+    ],
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 91,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V4",
+    "details": [
+     {
+      "detail": "The benchmark applies to the model versions tested, which developers may update or replace",
+      "verdict": "supported",
+      "words": "the LLMs evaluated represent specific model versions available at the time of the study. Developers update models continuously, and performance characteristics may differ in subsequent versions."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "V-V5": {
+   "node": {
+    "id": "V-V5",
+    "type": "CVT",
+    "source_id": "V5",
+    "limitation": "The benchmark checked final bias ratings, not whether the models' explanations were valid or coherent.",
+    "quote": "Fifth, the study evaluated final item-level classification agreement but did not assess the validity or coherence of the model's stated reasoning.",
+    "link_reasons": {
+     "E-F1": "A matching rating does not show that the model reached it for the right reason.",
+     "E-F2": "The F1 score reflects label performance, not the quality of the explanations.",
+     "E-F3": "Agreement with the reference does not establish agreement in reasoning.",
+     "E-F4": "The classification results do not show whether the explanations justify the ratings.",
+     "E-F5": "The scores cannot distinguish sound reasoning from a correct guess.",
+     "E-F6": "Final judgments do not show whether the models used the right evidence.",
+     "E-F7": "The appraisal labels do not establish whether the explanations are coherent.",
+     "E-F8": "The comparison evaluates the selected labels rather than the arguments for them.",
+     "E-F9": "The results cannot tell whether the stated reasoning is trustworthy.",
+     "E-F14": "Domain scores do not show which models reasoned well about each type of bias.",
+     "E-F15": "High accuracy on an individual report does not establish sound reasoning about that report."
+    },
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F14",
+     "E-F15"
+    ],
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 102,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V5",
+    "details": [
+     {
+      "detail": "The benchmark checked final bias ratings, not whether the models' explanations were valid or coherent",
+      "verdict": "supported",
+      "words": "the study evaluated final item-level classification agreement but did not assess the validity or coherence of the model's stated reasoning."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "V-V6": {
+   "node": {
+    "id": "V-V6",
+    "type": "CVT",
+    "source_id": "V6",
+    "limitation": "The benchmark did not test whether models gave the same answers when run again with identical prompts.",
+    "quote": "Sixth, given the stochastic (ie, probabilistic, nondeterministic) nature of LLM outputs, classification responses may vary across repeated runs using identical prompts, and the reproducibility of assessments was not evaluated.",
+    "link_reasons": {
+     "E-F1": "Overall accuracy may differ when the same model repeats the appraisal.",
+     "E-F2": "F1 scores may change if models assign different labels on reruns.",
+     "E-F3": "Agreement with human judgments does not measure agreement across model runs.",
+     "E-F4": "The benchmark does not show whether the same classification pattern recurs.",
+     "E-F5": "It is unknown whether another run would produce the same errors.",
+     "E-F6": "The result does not establish repeatability under identical prompts.",
+     "E-F7": "The model may judge the same appraisal item differently on another run.",
+     "E-F8": "The result does not show how stable the classifications are across runs.",
+     "E-F9": "The reported performance may change even with the same reports and prompts.",
+     "E-F10": "The time comparison does not show what a workflow that checks for stable answers would take.",
+     "E-F11": "The speed ranking does not show whether the fastest outputs are repeatable.",
+     "E-F14": "The domain results do not show whether ratings within each domain recur on reruns.",
+     "E-F15": "Variation across reports is not a measure of repeatability on the same report."
+    },
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10",
+     "E-F11",
+     "E-F14",
+     "E-F15"
+    ],
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 102,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V6",
+    "details": [
+     {
+      "detail": "The benchmark did not test whether models gave the same answers when run again with identical prompts",
+      "verdict": "supported",
+      "words": "classification responses may vary across repeated runs using identical prompts, and the reproducibility of assessments was not evaluated."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "V-V7": {
+   "node": {
+    "id": "V-V7",
+    "type": "CVT",
+    "source_id": "V7",
+    "limitation": "Scoring penalized every mismatch equally, even when one rating was closer to the expert judgment than another.",
+    "quote": "All misclassifications were treated equally regardless of degree of discordance. For example, a model selecting “Unclear” when the reference was “Yes” represents a lesser error than selecting “No,” yet both were penalized identically.",
+    "link_reasons": {
+     "E-F1": "Accuracy counts a near miss the same as a directly opposing judgment.",
+     "E-F2": "F1 scores do not separate minor disagreements from more consequential ones.",
+     "E-F3": "The comparison does not show how far a model's ratings depart from expert judgments.",
+     "E-F4": "The scoring treats cautious and opposing misclassifications alike.",
+     "E-F5": "Equal penalties can hide differences in the kinds of errors models make.",
+     "E-F6": "The result counts disagreements without distinguishing their severity.",
+     "E-F7": "A model can score poorly without making the most consequential kinds of mistakes.",
+     "E-F8": "A mismatch does not necessarily mean the model reached the opposite conclusion.",
+     "E-F9": "The scores do not show the practical consequences of the errors.",
+     "E-F14": "Domain scores do not reveal whether errors are more serious in one bias domain than another.",
+     "E-F15": "Report-level scores do not show whether errors on a given report were minor or severe."
+    },
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F14",
+     "E-F15"
+    ],
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 110,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V7",
+    "details": [
+     {
+      "detail": "Scoring penalized every mismatch equally, even when one rating was closer to the expert judgment than another",
+      "verdict": "supported",
+      "words": "All misclassifications were treated equally regardless of degree of discordance. For example, a model selecting “Unclear” when the reference was “Yes” represents a lesser error than selecting “No,” yet both were penalized identically."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "V-V8": {
+   "node": {
+    "id": "V-V8",
+    "type": "CVT",
+    "source_id": "V8",
+    "limitation": "The benchmark did not test what changed when parts of the three-layer prompt were altered or removed.",
+    "quote": "Lastly, because the study's primary aim was to compare LLM performance against a human reference standard using a standardized prompting approach, prompt ablation or sensitivity analyses varying the prompting architecture were not conducted.",
+    "link_reasons": {
+     "E-F1": "Overall accuracy may depend on the prompt structure used in the benchmark.",
+     "E-F2": "Other prompts might change how well models handle different bias categories.",
+     "E-F3": "Agreement with the reference may shift if the instructions change.",
+     "E-F4": "The result does not show which parts of the prompt affected classifications.",
+     "E-F5": "Different instructions might change the observed pattern of errors.",
+     "E-F6": "The result does not show whether a simpler prompt would perform as well.",
+     "E-F7": "Appraisal performance under alternative instructions remains unknown.",
+     "E-F8": "The study cannot separate the role of individual prompt layers in the result.",
+     "E-F9": "The result may not generalize to workflows that prompt models differently.",
+     "E-F10": "A different prompt structure could change the time saved over manual appraisal.",
+     "E-F11": "Changing the instructions might change which models finish fastest.",
+     "E-F14": "The benchmark does not show whether prompt changes help some bias domains more than others.",
+     "E-F15": "The study does not show whether a different prompt would reduce variation across reports."
+    },
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10",
+     "E-F11",
+     "E-F14",
+     "E-F15"
+    ],
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 101,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V8",
+    "details": [
+     {
+      "detail": "The benchmark did not test what changed when parts of the three-layer prompt were altered or removed",
+      "verdict": "supported",
+      "words": "prompt ablation or sensitivity analyses varying the prompting architecture were not conducted."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  }
+ }
+}

@@ -1,0 +1,27 @@
+```json
+{
+  "id": "E-F11",
+  "numbers": [
+    {
+      "number": "10",
+      "found_in": "numbers_list",
+      "where": "Sampled test articles (pdf_page 11), also in finding statement and P"
+    },
+    {
+      "number": "0.46",
+      "found_in": "span",
+      "where": "Table 2 row GPT-4 (five-shot), column F1 (Micro-F1); also in numbers_list and screenshot"
+    },
+    {
+      "number": "0.47",
+      "found_in": "span",
+      "where": "Table 2 row GPT-4 (five-shot), column Macro-F1; also in numbers_list and screenshot"
+    }
+  ],
+  "fidelity_problems": [],
+  "verdict": "unchanged",
+  "corrected_statement": "",
+  "changes": [],
+  "note": "All numbers, model details, dataset, and comparison match the finding, Numbers list, and Table 2 screenshot; the 0.583 fidelity score likely reflects that the quoted table row lacks the column headers, sample size, and zero-shot/one-shot comparison."
+}
+```

@@ -1,0 +1,377 @@
+{
+  "nodes": [
+    {
+      "id": "E-F5",
+      "type": "EVD",
+      "source_id": "F5",
+      "tier": "secondary",
+      "statement": "MultiVerS, trained on claims rather than citation sentences, served as the supervised baseline for checking 91 biomedical citation sentences against SCitance abstracts, including pairs with insufficient evidence (F1 score = 73.8).",
+      "quote": "Yes Citance-abstract pairs MultiVerS∗ 73.8 73.6",
+      "page": 3,
+      "answers_QUE": [],
+      "supports_EVD": ["E-F1", "E-F2", "E-F3", "E-F4"],
+      "link_reasons": {
+        "E-F1": "The supervised baseline puts the zero-shot citation verification score in context.",
+        "E-F2": "The supervised baseline puts the few-shot citation verification score in context.",
+        "E-F3": "The supervised baseline anchors comparison on the three-way citation verification task.",
+        "E-F4": "The supervised baseline anchors comparison on the three-way citation verification task."
+      }
+    },
+    {
+      "id": "E-F12",
+      "type": "EVD",
+      "source_id": "F12",
+      "tier": "secondary",
+      "statement": "MultiVerS, fine-tuned on manually curated claims, scored highest among the models tested on biomedical claim verification against the SciFact leaderboard labels (F1 score = 72.5).",
+      "quote": "MultiVerS Trained on claims 72.5",
+      "page": 4,
+      "answers_QUE": [],
+      "supports_EVD": ["E-F6", "E-F7", "E-F8", "E-F9", "E-F10", "E-F11"],
+      "link_reasons": {
+        "E-F6": "The fine-tuned baseline shows how the citation-example prompt compares with supervised training.",
+        "E-F7": "The fine-tuned baseline anchors the comparison with prompted verification on SciFact.",
+        "E-F8": "The baseline provides a supervised comparison on the same claim verification benchmark.",
+        "E-F9": "The baseline provides a supervised comparison on the same claim verification benchmark.",
+        "E-F10": "The baseline provides a supervised comparison on the same claim verification benchmark.",
+        "E-F11": "The baseline provides a supervised comparison on the same claim verification benchmark."
+      }
+    },
+    {
+      "id": "E-F13",
+      "type": "EVD",
+      "source_id": "F13",
+      "tier": "secondary",
+      "statement": "GPT-4 zero-shot checked whether abstracts supported or contradicted biomedical citation sentences in SCitance and scored against the reference labels with insufficient-evidence cases excluded (F1 score = 88.1).",
+      "quote": "No Citance-abstract pairs Zero-shot GPT-4 88.1 88.1",
+      "page": 3,
+      "answers_QUE": [],
+      "supports_EVD": ["E-F1", "E-F6"],
+      "link_reasons": {
+        "E-F1": "The binary test shows zero-shot performance when the insufficient-evidence class is removed.",
+        "E-F6": "The binary test helps characterize the citation data used for in-context examples."
+      }
+    },
+    {
+      "id": "E-F14",
+      "type": "EVD",
+      "source_id": "F14",
+      "tier": "secondary",
+      "statement": "GPT-4 few-shot checked whether abstracts supported or contradicted biomedical citation sentences in SCitance and scored against the reference labels with insufficient-evidence cases excluded (F1 score = 86.8).",
+      "quote": "No Citance-abstract pairs Few-shot GPT-4 86.8 86.7",
+      "page": 3,
+      "answers_QUE": [],
+      "supports_EVD": ["E-F2", "E-F6"],
+      "link_reasons": {
+        "E-F2": "The binary test shows few-shot performance when the insufficient-evidence class is removed.",
+        "E-F6": "The few-shot binary test helps characterize the citation data used for in-context examples."
+      }
+    },
+    {
+      "id": "E-F15",
+      "type": "EVD",
+      "source_id": "F15",
+      "tier": "secondary",
+      "statement": "GPT-4 zero-shot classified biomedical SCitance citation sentences as supported or contradicted against the reference labels and scored lower without the cited abstracts (F1 score = 69.7).",
+      "quote": "No Citance-only Zero-shot GPT-4 69.7 68.4",
+      "page": 3,
+      "answers_QUE": [],
+      "supports_EVD": ["E-F1", "E-F6", "E-F13"],
+      "link_reasons": {
+        "E-F1": "Removing the abstracts tests whether zero-shot citation verification depends on the evidence text.",
+        "E-F6": "The citation-only test checks for shortcuts in the dataset used to supply prompt examples.",
+        "E-F13": "The citation-only score shows how zero-shot performance changed when the abstracts were withheld."
+      }
+    },
+    {
+      "id": "E-F16",
+      "type": "EVD",
+      "source_id": "F16",
+      "tier": "secondary",
+      "statement": "GPT-4 few-shot classified biomedical SCitance citation sentences as supported or contradicted against the reference labels and scored lower without the cited abstracts (F1 score = 71.6).",
+      "quote": "No Citance-only Few-shot GPT-4 71.6 70.9",
+      "page": 3,
+      "answers_QUE": [],
+      "supports_EVD": ["E-F2", "E-F6", "E-F14"],
+      "link_reasons": {
+        "E-F2": "Removing the abstracts tests whether few-shot citation verification depends on the evidence text.",
+        "E-F6": "The citation-only test checks for shortcuts in the dataset used to supply prompt examples.",
+        "E-F14": "The citation-only score shows how few-shot performance changed when the abstracts were withheld."
+      }
+    },
+    {
+      "id": "E-F17",
+      "type": "EVD",
+      "source_id": "F17",
+      "tier": "secondary",
+      "statement": "GPT-2 scored original biomedical SCitance citation sentences and GPT-3.5-generated negations, and a two-tailed t-test found no significant difference in their perplexity distributions (t = 0.727; p = 0.468).",
+      "quote": "We conduct an independent two-tailed T-test and find that any difference between the two perplexity distributions (Figure 1) is not statistically significant (t = 0.727; p = 0.468).",
+      "page": 6,
+      "answers_QUE": [],
+      "supports_EVD": ["E-F1", "E-F2", "E-F6", "E-F15", "E-F16"],
+      "link_reasons": {
+        "E-F1": "The perplexity test checks for wording differences in the benchmark used for zero-shot verification.",
+        "E-F2": "The perplexity test checks for wording differences in the benchmark used for few-shot verification.",
+        "E-F6": "The perplexity test checks the generated negations in the source of the in-context examples.",
+        "E-F15": "The perplexity test complements the zero-shot test for shortcuts that do not require abstracts.",
+        "E-F16": "The perplexity test complements the few-shot test for shortcuts that do not require abstracts."
+      }
+    },
+    {
+      "id": "E-F18",
+      "type": "EVD",
+      "source_id": "F18",
+      "tier": "secondary",
+      "statement": "GPT-4 and GPT-3.5 tried six negation prompts on twenty biomedical SCitance citation sentences, and human reviewers found that GPT-4 tended to insert words like 'not' while GPT-3.5 flipped word meanings.",
+      "quote": "Upon comparing model outputs, we find that GPT-4 tends to negate by inserting negation words like “not” rather than flipping the meaning of words in the sentence.",
+      "page": 3,
+      "answers_QUE": [],
+      "supports_EVD": ["E-F1", "E-F2", "E-F6"],
+      "link_reasons": {
+        "E-F1": "The prompt comparison explains how the negations used in the zero-shot benchmark were selected.",
+        "E-F2": "The prompt comparison explains how the negations used in the few-shot benchmark were selected.",
+        "E-F6": "The prompt comparison explains how the negations in the source dataset for the examples were made."
+      }
+    },
+    {
+      "id": "E-F19",
+      "type": "EVD",
+      "source_id": "F19",
+      "tier": "tertiary",
+      "statement": "SCitance contained 656 biomedical citation sentence and abstract pairs from SciFact mappings and generated negations, with more support than refute or insufficient-evidence cases (251 vs. 225 vs. 180; 467 train, 98 dev, 91 test).",
+      "quote": "All 251 225 180 656",
+      "page": 2,
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "link_reasons": {}
+    },
+    {
+      "id": "Q-Q1",
+      "type": "QUE",
+      "source_id": "Q1",
+      "title": "How accurately can LLMs check scientific claims against published evidence?",
+      "original_wording": "In this work, we investigate whether zero-shot scientific claim verification could be enabled using large language models (LLMs) and distant supervision examples taken directly from citation texts."
+    },
+    {
+      "id": "Q-Q2",
+      "type": "QUE",
+      "source_id": "Q2",
+      "title": "Do LLMs need expert-written claims to check scientific findings?",
+      "original_wording": "(i) whether expert-written claims are needed at all"
+    },
+    {
+      "id": "Q-Q3",
+      "type": "QUE",
+      "source_id": "Q3",
+      "title": "How accurately can LLMs judge whether an abstract supports or contradicts a scientific claim?",
+      "original_wording": "(ii) whether large language models (LLMs) can verify scientific claims in zero- or few-shot settings with no need for supervision labels or model finetuning."
+    },
+    {
+      "id": "Q-Q4",
+      "type": "QUE",
+      "source_id": "Q4",
+      "title": "Can citation sentences serve as examples for checking scientific claims?",
+      "original_wording": "Towards (i), we investigate whether citation sentences (“citances”) and citing relationships from the scientific literature could be used directly as noisy labeled data, without converting citances to claims."
+    },
+    {
+      "id": "C-C1",
+      "type": "CLM",
+      "source_id": "C1",
+      "statement": "LLMs prompted with citation examples can nearly match fine-tuned models at verifying scientific claims.",
+      "quote": "GPT-4, when prompted with ICL examples from SCitance, performs within 1-pt F1 of finetuned models that rely on manually curated claim-evidence pairs.",
+      "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q3", "Q-Q4"],
+      "supports": ["E-F6", "E-F12"],
+      "link_reasons": {
+        "Q-Q1": "The conclusion compares prompted claim verification with a supervised reference model.",
+        "Q-Q2": "Citation examples can substitute for expert-written claims in the prompt.",
+        "Q-Q3": "The conclusion shows how close few-shot abstract-based verification comes to supervised performance.",
+        "Q-Q4": "The conclusion shows that citation sentences can serve as useful prompt examples.",
+        "E-F6": "The citation-example prompt provides the few-shot result on the claim verification benchmark.",
+        "E-F12": "The supervised result provides the fine-tuned comparison on the same benchmark."
+      }
+    },
+    {
+      "id": "C-C2",
+      "type": "CLM",
+      "source_id": "C2",
+      "statement": "Citation sentences with generated counterexamples can reduce the need for hand-labeled verification data.",
+      "quote": "Thus, using citation sentences directly as noisy labeled data and prompting LLMs to produce small numbers of negations and counter-examples can serve as a potential alternative to manual data curation.",
+      "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q4"],
+      "supports": ["E-F1", "E-F6", "E-F7", "E-F12", "E-F15", "E-F16", "E-F17"],
+      "link_reasons": {
+        "Q-Q1": "The conclusion identifies a source of examples for checking scientific claims against evidence.",
+        "Q-Q2": "Citation sentences and generated counterexamples may replace some manually written claims.",
+        "Q-Q4": "The conclusion identifies a direct use for citations as labeled verification examples.",
+        "E-F1": "Zero-shot verification shows that the resulting citation pairs support a workable benchmark.",
+        "E-F6": "The claim verification result shows that citation pairs can serve as useful prompt examples.",
+        "E-F7": "The comparison with claim examples helps assess whether citation examples can substitute for them.",
+        "E-F12": "The supervised result provides a benchmark based on manually curated claim and evidence pairs.",
+        "E-F15": "The zero-shot score drop without abstracts shows that verification benefited from the evidence text.",
+        "E-F16": "The few-shot score drop without abstracts shows that verification benefited from the evidence text.",
+        "E-F17": "The perplexity test did not detect a wording difference between originals and generated negations."
+      }
+    },
+    {
+      "id": "C-C3",
+      "type": "CLM",
+      "source_id": "C3",
+      "statement": "LLMs can check citation sentences against evidence without rewriting them as single claims.",
+      "quote": "This indicates that GPT-4 is able to reason about citation-evidence relationships out-of-the-box and without modifying citances into atomic claims.",
+      "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q3", "Q-Q4"],
+      "supports": ["E-F1", "E-F2", "E-F5"],
+      "link_reasons": {
+        "Q-Q1": "The conclusion identifies a form of scientific claim that LLMs can check directly.",
+        "Q-Q2": "The conclusion shows that experts need not rewrite every citation sentence before verification.",
+        "Q-Q3": "The conclusion shows that prompted models can judge how abstracts relate to citation sentences.",
+        "Q-Q4": "The conclusion shows that citation sentences can be paired directly with evidence.",
+        "E-F1": "The zero-shot test checks citation sentences against abstracts without rewriting them.",
+        "E-F2": "The few-shot test checks citation sentences against abstracts without rewriting them.",
+        "E-F5": "The supervised baseline gives context for how well prompted verification handles citation sentences."
+      }
+    },
+    {
+      "id": "C-C4",
+      "type": "CLM",
+      "source_id": "C4",
+      "statement": "Citation sentences paired with abstracts can work about as well as rewritten claims as examples for LLMs.",
+      "quote": "Nonetheless, these results suggest that citance-abstract relationships may provide comparable in-context supervision to claim-abstract relationships (as shown in GPT-4 results), and claim rewriting may be unnecessary when generalizing these methods to other domains.",
+      "answers_QUE": ["Q-Q2", "Q-Q4"],
+      "supports": ["E-F6", "E-F7"],
+      "link_reasons": {
+        "Q-Q2": "Comparable results suggest experts may not need to rewrite citation sentences for use as examples.",
+        "Q-Q4": "The conclusion compares citation sentences with rewritten claims as prompt examples.",
+        "E-F6": "The result shows how the model performs when prompted with citation and abstract pairs.",
+        "E-F7": "The result provides the comparison using claim and abstract pairs as prompt examples."
+      }
+    },
+    {
+      "id": "C-C5",
+      "type": "CLM",
+      "source_id": "C5",
+      "statement": "Generated negations do not appear to give LLMs strong shortcuts for verifying citation sentences.",
+      "quote": "Low F1-scores associated with citance-only settings indicate that negation generation did not introduce significant biases into the data that can be exploited by LLMs for claim verification.",
+      "answers_QUE": ["Q-Q1", "Q-Q4"],
+      "supports": ["E-F13", "E-F14", "E-F15", "E-F16", "E-F17"],
+      "link_reasons": {
+        "Q-Q1": "The conclusion addresses whether verification scores reflect more than wording cues.",
+        "Q-Q4": "The conclusion addresses a potential source of bias in using citations as labeled examples.",
+        "E-F13": "The zero-shot result with abstracts sets the comparison for the shortcut test.",
+        "E-F14": "The few-shot result with abstracts sets the comparison for the shortcut test.",
+        "E-F15": "The zero-shot score fell when only the citation sentence was available.",
+        "E-F16": "The few-shot score fell when only the citation sentence was available.",
+        "E-F17": "The perplexity test did not detect a difference between generated negations and original sentences."
+      }
+    },
+    {
+      "id": "V-V1",
+      "type": "CVT",
+      "source_id": "V1",
+      "limitation": "Small changes to prompt wording could substantially change verification performance.",
+      "quote": "Prompt engineering was crucial for performance, yet minor changes in prompt instruction can lead to signficant changes in performance.",
+      "applies_to": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F6", "E-F7", "E-F8", "E-F9", "E-F10", "E-F11"],
+      "link_reasons": {
+        "E-F1": "The zero-shot citation score may not hold under different prompt wording.",
+        "E-F2": "The few-shot citation score may not hold under different prompt wording.",
+        "E-F3": "The citation verification result depends on the wording of the tested prompt.",
+        "E-F4": "The citation verification result depends on the wording of the tested prompt.",
+        "E-F6": "The score with citation examples may change if the instructions are reworded.",
+        "E-F7": "The score with claim examples may change if the instructions are reworded.",
+        "E-F8": "The claim verification result may not hold under different prompt wording.",
+        "E-F9": "The claim verification result may not hold under different prompt wording.",
+        "E-F10": "The claim verification result may not hold under different prompt wording.",
+        "E-F11": "The claim verification result may not hold under different prompt wording."
+      }
+    },
+    {
+      "id": "V-V2",
+      "type": "CVT",
+      "source_id": "V2",
+      "limitation": "Even the best prompts did not prevent errors on some naturally occurring citation sentences with complex structure.",
+      "quote": "Even with our best-performing prompts, the model would still fail in some cases to contend with the complex structure of naturally occurring citances.",
+      "applies_to": ["E-F1", "E-F2", "E-F3", "E-F4"],
+      "link_reasons": {
+        "E-F1": "The zero-shot score does not mean the model reliably handles complex citation sentences.",
+        "E-F2": "The few-shot score does not mean the model reliably handles complex citation sentences.",
+        "E-F3": "Complex citation sentences remain a source of errors in the verification task.",
+        "E-F4": "Complex citation sentences remain a source of errors in the verification task."
+      }
+    },
+    {
+      "id": "V-V3",
+      "type": "CVT",
+      "source_id": "V3",
+      "limitation": "Generating negations of complex citation sentences can change logical relationships that should stay intact.",
+      "quote": "Negating or generating variants of complex sentences while preserving logical internal relationships remains a challenge.",
+      "applies_to": ["E-F18", "E-F19"],
+      "link_reasons": {
+        "E-F18": "A prompt that produces negations can still alter relationships outside the main claim.",
+        "E-F19": "Generated refutations in the dataset may not preserve all relationships in the original sentences."
+      }
+    },
+    {
+      "id": "V-V4",
+      "type": "CVT",
+      "source_id": "V4",
+      "limitation": "The study did not assess whether models could explain their claim verification decisions.",
+      "quote": "Our study also does not address the important explainability aspect of claim verification.",
+      "applies_to": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F6", "E-F7", "E-F8", "E-F9", "E-F10", "E-F11"],
+      "link_reasons": {
+        "E-F1": "The zero-shot score measures labels rather than the quality of explanations.",
+        "E-F2": "The few-shot score measures labels rather than the quality of explanations.",
+        "E-F3": "The citation verification result does not show whether the model can justify its decisions.",
+        "E-F4": "The citation verification result does not show whether the model can justify its decisions.",
+        "E-F6": "The result with citation examples does not establish whether the model can explain its answers.",
+        "E-F7": "The result with claim examples does not establish whether the model can explain its answers.",
+        "E-F8": "The claim verification result does not assess the reasoning behind the assigned labels.",
+        "E-F9": "The claim verification result does not assess the reasoning behind the assigned labels.",
+        "E-F10": "The claim verification result does not assess the reasoning behind the assigned labels.",
+        "E-F11": "The claim verification result does not assess the reasoning behind the assigned labels."
+      }
+    },
+    {
+      "id": "V-V5",
+      "type": "CVT",
+      "source_id": "V5",
+      "limitation": "The study tested verification only on biomedical material from SciFact and its derived citation dataset.",
+      "quote": "Finally, the demonstrated effectiveness of LLMs is limited to one dataset in a single scientific subdomain, and the dataset used was not entirely free from manual curation since it is based on SciFact.",
+      "applies_to": ["E-F1", "E-F2", "E-F6", "E-F7", "E-F19"],
+      "link_reasons": {
+        "E-F1": "The zero-shot citation result does not establish performance outside the tested biomedical domain.",
+        "E-F2": "The few-shot citation result does not establish performance outside the tested biomedical domain.",
+        "E-F6": "The result with citation examples does not establish transfer to another field.",
+        "E-F7": "The result with claim examples does not establish transfer to another field.",
+        "E-F19": "The dataset counts describe a corpus derived from SciFact, not a cross-field sample."
+      }
+    },
+    {
+      "id": "V-V6",
+      "type": "CVT",
+      "source_id": "V6",
+      "limitation": "The retirement of text-davinci-003 makes the SCitance negation generation step harder to reproduce.",
+      "quote": "The model we used to generate negations in SCitance, text-davinci-003, has since been deprecated.",
+      "applies_to": ["E-F17", "E-F18", "E-F19"],
+      "link_reasons": {
+        "E-F17": "Repeating the comparison with newly generated negations would require the retired model.",
+        "E-F18": "The same generator is no longer available for repeating the prompt comparison.",
+        "E-F19": "The original negation generator is no longer available for rebuilding the dataset."
+      }
+    },
+    {
+      "id": "V-V7",
+      "type": "CVT",
+      "source_id": "V7",
+      "limitation": "MultiVerS was trained on single claims paired with abstracts but tested on citation sentences in SCitance.",
+      "quote": "For MultiVerS, this task variant represents a domain shift, and the model, having been trained on claim-abstract pairs, performs less well when given citances.",
+      "applies_to": ["E-F5"],
+      "link_reasons": {
+        "E-F5": "The baseline score reflects a change in input type from training to testing."
+      }
+    }
+  ],
+  "dropped_links": [
+    {
+      "node": "C-C4",
+      "link": "E-F12",
+      "reason": "The fine-tuned baseline does not directly compare the two kinds of prompt examples."
+    }
+  ]
+}

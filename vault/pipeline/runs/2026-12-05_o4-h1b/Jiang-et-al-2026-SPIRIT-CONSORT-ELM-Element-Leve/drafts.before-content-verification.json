@@ -1,0 +1,5256 @@
+{
+ "authors": {
+  "sol": {
+   "r0": {
+    "E-F1": {
+     "id": "E-F1",
+     "type": "EVD",
+     "source_id": "F1",
+     "tier": "primary",
+     "link_reasons": {},
+     "statement": "GPT-5 zero-shot evaluated reporting completeness in 40 randomized trial research reports from SPIRIT-CONSORT-TM against expert ratings (F1 score 0.822; accuracy 0.852; Gwet's AC1 0.796; 2.35 minutes and 1.45 USD per report).",
+     "quote": "GPT-5 (gpt-5-chat-latest) 0.822 (0.794–0.847) 0.852 (0.826–0.876) 0.796 (0.76–0.829) 2.35 1.45",
+     "page": "15"
+    },
+    "E-F2": {
+     "id": "E-F2",
+     "type": "EVD",
+     "source_id": "F2",
+     "tier": "primary",
+     "link_reasons": {},
+     "statement": "Qwen-2.5 zero-shot checked reporting in 20 randomized trial protocol-results pairs from SPIRIT-CONSORT-TM against expert ratings (F1 score 0.803; accuracy 0.835; Gwet's AC1 0.773; 5.33 minutes per report; negligible direct API cost).",
+     "quote": "Qwen-2.5 (qwen2.5-72b-instruct) 0.803 (0.773–0.830) 0.835 (0.807–0.861) 0.773 (0.731–0.811) 5.33 Negligible†",
+     "page": "16"
+    },
+    "E-F4": {
+     "id": "E-F4",
+     "type": "EVD",
+     "source_id": "F4",
+     "tier": "primary",
+     "link_reasons": {},
+     "statement": "GPT-5 zero-shot checked trial reporting in SPIRIT-CONSORT-TM using expert snippets for 119 questions and scored higher than with default retrieval (F1 score 0.893; accuracy 0.912; Gwet's AC1 0.877; 1.89 minutes and 1.09 USD per report).",
+     "quote": "Expert-annotated snippets 0.893 (0.872–0.913) 0.912 (0.893–0.930) 0.877 (0.849–0.902) 1.89 1.09",
+     "page": "17"
+    },
+    "E-F5": {
+     "id": "E-F5",
+     "type": "EVD",
+     "source_id": "F5",
+     "tier": "primary",
+     "link_reasons": {},
+     "statement": "In 200 randomized trial research reports from SPIRIT-CONSORT-ELM, human annotators answered slightly more questions than lacked relevant text or did not apply (9,892 of 19,500, 51%, vs. 9,608, 49%).",
+     "quote": "Across the dataset, annotators explicitly responded to 9,892 questions out of 19,500 potential questions (51%) (Table 2).",
+     "page": "14"
+    }
+   },
+   "r0_writing_rules": {
+    "E-F1": {
+     "chars": 224,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [
+      "SPIRIT"
+     ],
+     "caps_ok": false,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F2": {
+     "chars": 233,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [
+      "SPIRIT"
+     ],
+     "caps_ok": false,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F4": {
+     "chars": 236,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [
+      "SPIRIT"
+     ],
+     "caps_ok": false,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F5": {
+     "chars": 198,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [
+      "SPIRIT"
+     ],
+     "caps_ok": false,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    }
+   },
+   "dropped_links": [
+    {
+     "node": "E-F1",
+     "link": "Q-Q2",
+     "reason": "The extraction supplied neither the referenced question nor a claim to link it to this evidence."
+    },
+    {
+     "node": "E-F1",
+     "link": "Q-Q4",
+     "reason": "The extraction supplied neither the referenced question nor a claim to link it to this evidence."
+    },
+    {
+     "node": "E-F2",
+     "link": "Q-Q2",
+     "reason": "The extraction supplied neither the referenced question nor a claim to link it to this evidence."
+    },
+    {
+     "node": "E-F2",
+     "link": "Q-Q4",
+     "reason": "The extraction supplied neither the referenced question nor a claim to link it to this evidence."
+    },
+    {
+     "node": "E-F4",
+     "link": "Q-Q2",
+     "reason": "The extraction supplied neither the referenced question nor a claim to link it to this evidence."
+    },
+    {
+     "node": "E-F4",
+     "link": "Q-Q4",
+     "reason": "The extraction supplied neither the referenced question nor a claim to link it to this evidence."
+    },
+    {
+     "node": "E-F5",
+     "link": "Q-Q1",
+     "reason": "The extraction supplied neither the referenced question nor a claim to link it to this evidence."
+    },
+    {
+     "node": "E-F5",
+     "link": "Q-Q3",
+     "reason": "The extraction supplied neither the referenced question nor a claim to link it to this evidence."
+    }
+   ],
+   "r1": {
+    "E-F1": {
+     "id": "E-F1",
+     "type": "EVD",
+     "source_id": "F1",
+     "tier": "primary",
+     "link_reasons": {},
+     "statement": "GPT-5 zero-shot evaluated reporting completeness in 40 randomized trial research reports from SPIRIT-CONSORT-TM against expert ratings (F1 score 0.822; accuracy 0.852; Gwet's AC1 0.796; 2.35 minutes and 1.45 USD per report).",
+     "quote": "GPT-5 (gpt-5-chat-latest) 0.822 (0.794–0.847) 0.852 (0.826–0.876) 0.796 (0.76–0.829) 2.35 1.45",
+     "page": "15"
+    },
+    "E-F2": {
+     "id": "E-F2",
+     "type": "EVD",
+     "source_id": "F2",
+     "tier": "primary",
+     "link_reasons": {},
+     "statement": "Qwen-2.5 zero-shot checked reporting in 20 randomized trial protocol-results pairs from SPIRIT-CONSORT-TM against expert ratings (F1 score 0.803; accuracy 0.835; Gwet's AC1 0.773; 5.33 minutes per report; negligible direct API cost).",
+     "quote": "Qwen-2.5 (qwen2.5-72b-instruct) 0.803 (0.773–0.830) 0.835 (0.807–0.861) 0.773 (0.731–0.811) 5.33 Negligible†",
+     "page": "16"
+    },
+    "E-F4": {
+     "id": "E-F4",
+     "type": "EVD",
+     "source_id": "F4",
+     "tier": "primary",
+     "link_reasons": {},
+     "statement": "GPT-5 zero-shot checked trial reporting in SPIRIT-CONSORT-TM using expert snippets for 119 questions and scored higher than with default retrieval (F1 score 0.893; accuracy 0.912; Gwet's AC1 0.877; 1.89 minutes and 1.09 USD per report).",
+     "quote": "Expert-annotated snippets 0.893 (0.872–0.913) 0.912 (0.893–0.930) 0.877 (0.849–0.902) 1.89 1.09",
+     "page": "17"
+    },
+    "E-F5": {
+     "id": "E-F5",
+     "type": "EVD",
+     "source_id": "F5",
+     "tier": "primary",
+     "link_reasons": {},
+     "statement": "In 200 randomized trial research reports from SPIRIT-CONSORT-ELM, human annotators answered slightly more questions than lacked relevant text or did not apply (9,892 of 19,500, 51%, vs. 9,608, 49%).",
+     "quote": "Across the dataset, annotators explicitly responded to 9,892 questions out of 19,500 potential questions (51%) (Table 2).",
+     "page": "14"
+    }
+   },
+   "r1_writing_rules": {
+    "E-F1": {
+     "chars": 224,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [
+      "SPIRIT"
+     ],
+     "caps_ok": false,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F2": {
+     "chars": 233,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [
+      "SPIRIT"
+     ],
+     "caps_ok": false,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F4": {
+     "chars": 236,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [
+      "SPIRIT"
+     ],
+     "caps_ok": false,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F5": {
+     "chars": 198,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [
+      "SPIRIT"
+     ],
+     "caps_ok": false,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    }
+   },
+   "critiques": []
+  }
+ },
+ "single": {
+  "author": "sol",
+  "nodes": {
+   "E-F3": {
+    "id": "E-F3",
+    "type": "EVD",
+    "source_id": "F3",
+    "tier": "secondary",
+    "statement": "A majority-class baseline drawn from 80 non-test pairs checked reporting in 40 SPIRIT-CONSORT-TM trial reports and trailed GPT-5 and Qwen-2.5 (F1 score 0.712; accuracy 0.780; Gwet's AC1 0.693; negligible time).",
+    "quote": "Majority class 0.712 (0.670–0.754) 0.780 (0.742–0.816) 0.693 (0.631–0.751) Negligible",
+    "page": 16,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2"
+    ],
+    "link_reasons": {
+     "E-F1": "The most frequent response scored below GPT-5 on the reporting benchmark.",
+     "E-F2": "The most frequent response scored below Qwen-2.5 on the reporting benchmark."
+    }
+   },
+   "E-F6": {
+    "id": "E-F6",
+    "type": "EVD",
+    "source_id": "F6",
+    "tier": "secondary",
+    "statement": "Two experts checking reporting in 50 SPIRIT-CONSORT-ELM trial reports agreed less with each other than with the reconciled labels used to judge the models (Gwet's AC1 0.782 vs. 0.893 and 0.891).",
+    "quote": "Inter-annotator agreement was assessed using 50 double-annotated articles (25 pairs). The overall percentage agreement was 86.5%, with a mean Gwet’s AC1 of 0.782 (SD=0.219) and a median of 0.821 (IQR=0.251).",
+    "page": 15,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2",
+     "E-F4",
+     "E-F5"
+    ],
+    "link_reasons": {
+     "E-F1": "Expert disagreement puts GPT-5's agreement with the reporting labels in context.",
+     "E-F2": "Expert disagreement puts Qwen-2.5's agreement with the reporting labels in context.",
+     "E-F4": "Independent expert agreement helps interpret model scores even when experts supply the evidence snippets.",
+     "E-F5": "Double annotation measures the reliability of the corpus labels."
+    }
+   },
+   "E-F7": {
+    "id": "E-F7",
+    "type": "EVD",
+    "source_id": "F7",
+    "tier": "secondary",
+    "statement": "GPT-5 zero-shot checking reporting in 40 SPIRIT-CONSORT-TM trial reports scored higher on check-one than check-all questions by F1 but lower by agreement (F1 score 0.829 vs. 0.805; Gwet's AC1 0.771 vs. 0.855).",
+    "quote": "Check-all-that-apply 0.805 (0.759-0.847) 0.908 (0.885-0.930) 0.855 (0.815-0.893)",
+    "page": 16,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1"
+    ],
+    "link_reasons": {
+     "E-F1": "Question format changed GPT-5's scores, and the metrics ranked the two formats differently."
+    }
+   },
+   "E-F8": {
+    "id": "E-F8",
+    "type": "EVD",
+    "source_id": "F8",
+    "tier": "secondary",
+    "statement": "GPT-5 zero-shot checking reporting in 40 SPIRIT-CONSORT-TM trial reports scored higher on SPIRIT than CONSORT questions (F1 score 0.840 vs. 0.780; Gwet's AC1 0.819 vs. 0.736).",
+    "quote": "SPIRIT 0.840 (0.813-0.865) 0.868 (0.845-0.891) 0.819 (0.786-0.852)",
+    "page": 16,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1"
+    ],
+    "link_reasons": {
+     "E-F1": "GPT-5's overall score masks stronger performance on SPIRIT than on CONSORT questions."
+    }
+   },
+   "E-F9": {
+    "id": "E-F9",
+    "type": "EVD",
+    "source_id": "F9",
+    "tier": "secondary",
+    "statement": "GPT-5 zero-shot checking 40 SPIRIT-CONSORT-TM trial reports scored slightly lower but ran faster and cost less without chain-of-thought (F1 score 0.812; Gwet's AC1 0.782; 0.44 minutes and $0.41 per report).",
+    "quote": "Hand-crafted prompt w/o CoT 0.812 (0.783–0.839) 0.844 (0.816–0.869) 0.782 (0.743–0.818) 0.44 0.41",
+    "page": 17,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1"
+    ],
+    "link_reasons": {
+     "E-F1": "Removing chain-of-thought traded a small drop in scores for lower time and cost."
+    }
+   },
+   "E-F10": {
+    "id": "E-F10",
+    "type": "EVD",
+    "source_id": "F10",
+    "tier": "secondary",
+    "statement": "GPT-5 zero-shot checking 40 SPIRIT-CONSORT-TM trial reports scored slightly lower with a model-generated prompt than a hand-written one (F1 score 0.814; Gwet's AC1 0.788; 1.43 minutes and $1.46 per report).",
+    "quote": "LLM-generated prompt 0.814 (0.787–0.84) 0.844 (0.817–0.869) 0.788 (0.751–0.822) 1.43 1.46",
+    "page": 17,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1"
+    ],
+    "link_reasons": {
+     "E-F1": "Replacing the default hand-written prompt with a generated one slightly lowered the reporting scores."
+    }
+   },
+   "E-F11": {
+    "id": "E-F11",
+    "type": "EVD",
+    "source_id": "F11",
+    "tier": "secondary",
+    "statement": "GPT-5 checking 40 SPIRIT-CONSORT-TM trial reports agreed better with experts using one random example than using none (F1 score 0.828; Gwet's AC1 0.805, up 0.9 percentage points; 1.67 minutes and $1.73 per report).",
+    "quote": "random selection 0.828 (0.802–0.853) 0.857 (0.832–0.88) 0.805 (0.771–0.836) 1.67 1.73",
+    "page": 18,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1"
+    ],
+    "link_reasons": {
+     "E-F1": "A randomly chosen example modestly improved agreement over the zero-shot default."
+    }
+   },
+   "E-F12": {
+    "id": "E-F12",
+    "type": "EVD",
+    "source_id": "F12",
+    "tier": "secondary",
+    "statement": "GPT-5 one-shot checking 40 SPIRIT-CONSORT-TM trial reports scored slightly lower with similar rather than random examples from automated snippets (F1 score 0.826; Gwet's AC1 0.800; 2.39 minutes and $1.94 per report).",
+    "quote": "semantic similarity (SPIRIT-CONSORT-TM) 0.826 (0.800–0.851) 0.855 (0.830–0.878) 0.800 (0.766–0.832) 2.39 1.94",
+    "page": 18,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1"
+    ],
+    "link_reasons": {
+     "E-F1": "The one-shot variant tests whether examples matched by the retrieval model improve on the default setup."
+    }
+   },
+   "E-F13": {
+    "id": "E-F13",
+    "type": "EVD",
+    "source_id": "F13",
+    "tier": "secondary",
+    "statement": "GPT-5 checking 40 SPIRIT-CONSORT-TM trial reports scored slightly higher with a Qwen-8B-Embedding-matched example than zero-shot (F1 score 0.830, up 0.8 percentage points; Gwet's AC1 0.801; 6.49 minutes and $1.86 per report).",
+    "quote": "semantic similarity (Qwen-8B-Embedding) 0.830 (0.804–0.854) 0.858 (0.834–0.881) 0.801 (0.765–0.834) 6.49 1.86",
+    "page": 18,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1"
+    ],
+    "link_reasons": {
+     "E-F1": "A matched example slightly improved F1 over the zero-shot default but took longer."
+    }
+   },
+   "E-F14": {
+    "id": "E-F14",
+    "type": "EVD",
+    "source_id": "F14",
+    "tier": "secondary",
+    "statement": "GPT-5 checking 40 SPIRIT-CONSORT-TM trial reports with one random example agreed better with experts given expert snippets than automated snippets (F1 score 0.895; Gwet's AC1 0.879; 2.10 minutes and $1.75 per report).",
+    "quote": "random selection 0.895 (0.874–0.914) 0.914 (0.896–0.931) 0.879 (0.851–0.904) 2.10 1.75",
+    "page": 18,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F4"
+    ],
+    "link_reasons": {
+     "E-F4": "GPT-5 kept its advantage from expert-selected evidence when given a random example."
+    }
+   },
+   "E-F15": {
+    "id": "E-F15",
+    "type": "EVD",
+    "source_id": "F15",
+    "tier": "secondary",
+    "statement": "GPT-5 checking 40 SPIRIT-CONSORT-TM trial reports with expert snippets scored best with one example matched by SPIRIT-CONSORT-TM (F1 score 0.903; Gwet's AC1 0.889; 2.44 minutes and $2.01 per report).",
+    "quote": "semantic similarity (SPIRIT-CONSORT-TM) 0.903 (0.884–0.921) 0.920 (0.903–0.936) 0.889 (0.864–0.912) 2.44 2.01",
+    "page": 18,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F4"
+    ],
+    "link_reasons": {
+     "E-F4": "Matching one example by meaning gave the highest scores when experts supplied the snippets."
+    }
+   },
+   "E-F16": {
+    "id": "E-F16",
+    "type": "EVD",
+    "source_id": "F16",
+    "tier": "secondary",
+    "statement": "GPT-5 checking 40 SPIRIT-CONSORT-TM trial reports with expert snippets and one Qwen-8B-Embedding match scored below matching with SPIRIT-CONSORT-TM (F1 score 0.898; Gwet's AC1 0.883; 6.93 minutes and $1.84 per report).",
+    "quote": "+ semantic similarity (Qwen-8B-Embedding) 0.898 (0.879–0.917) 0.916 (0.898–0.933) 0.883 (0.857–0.907) 6.93 1.84",
+    "page": 18,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F4"
+    ],
+    "link_reasons": {
+     "E-F4": "The gains from expert snippets held with a different example matcher, but this matcher did not score highest."
+    }
+   },
+   "E-F17": {
+    "id": "E-F17",
+    "type": "EVD",
+    "source_id": "F17",
+    "tier": "secondary",
+    "statement": "GPT-5 checking reporting in 40 SPIRIT-CONSORT-TM trial reports performed worse with 3 or 5 examples than with fewer, but the authors did not report the scores.",
+    "quote": "At the same time, using more in-context examples (3-shot and 5-shot) degraded the performance overall (results not shown).",
+    "page": 23,
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "link_reasons": {}
+   },
+   "E-F18": {
+    "id": "E-F18",
+    "type": "EVD",
+    "source_id": "F18",
+    "tier": "secondary",
+    "statement": "Qwen-2.5 checking reporting in 40 trial reports from SPIRIT-CONSORT-TM trailed GPT-5 overall but beat or tied it on individual questions (23 wins and 39 ties out of 119 questions).",
+    "quote": "It is worth noting that while Qwen-2.5 underperforms GPT-5 overall, it outperforms GPT-5 on 23 of the 119 questions and achieves the same performance on 39 questions.",
+    "page": 19,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2"
+    ],
+    "link_reasons": {
+     "E-F1": "GPT-5's overall lead did not extend to every question.",
+     "E-F2": "Qwen-2.5 matched or beat GPT-5 on individual questions despite trailing overall."
+    }
+   },
+   "E-F19": {
+    "id": "E-F19",
+    "type": "EVD",
+    "source_id": "F19",
+    "tier": "secondary",
+    "statement": "GPT-5 zero-shot checking 40 SPIRIT-CONSORT-TM trial reports scored higher on SPIRIT-only than CONSORT-only questions, which had longer snippets (F1 score 0.884 vs. 0.750; about 68 vs. 195 tokens).",
+    "quote": "The performance gap was larger between SPIRIT-specific and CONSORT-specific questions (F1: 0.884 vs. 0.750).",
+    "page": 20,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1"
+    ],
+    "link_reasons": {
+     "E-F1": "GPT-5's performance varied more when the comparison used questions exclusive to each guideline."
+    }
+   },
+   "E-F20": {
+    "id": "E-F20",
+    "type": "EVD",
+    "source_id": "F20",
+    "tier": "secondary",
+    "statement": "GPT-5 checking 6 SPIRIT-CONSORT-ELM trial reports with automated snippets agreed less with consensus than experts did with each other (80.2% agreement and Gwet's AC1 0.684 vs. inter-annotator agreement 0.841).",
+    "quote": "On this subset, the automated approach achieved 80.2% agreement with the reconciled annotations and a mean Gwet’s AC1 of 0.684.",
+    "page": 21,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1"
+    ],
+    "link_reasons": {
+     "E-F1": "The small second-assessor test shows how the automated pipeline compared with independent human agreement."
+    }
+   },
+   "E-F21": {
+    "id": "E-F21",
+    "type": "EVD",
+    "source_id": "F21",
+    "tier": "secondary",
+    "statement": "GPT-5 checking 6 SPIRIT-CONSORT-ELM trial reports agreed more with expert consensus when experts, rather than automated retrieval, picked the snippets (85.3% agreement; Gwet's AC1 0.763).",
+    "quote": "When expert-annotated sentences were provided to the model instead, agreement increased to 85.3% with a mean Gwet’s AC1 or 0.763.",
+    "page": 22,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F4"
+    ],
+    "link_reasons": {
+     "E-F4": "Expert-selected snippets also improved agreement on the small double-annotated subset."
+    }
+   },
+   "E-F22": {
+    "id": "E-F22",
+    "type": "EVD",
+    "source_id": "F22",
+    "tier": "secondary",
+    "statement": "An unnamed model checking reporting in 5 trial-report pairs from SPIRIT-CONSORT-TM scored lower and cost more with full text than with task-specific retrieval (F1 score 0.476 across 10 questions).",
+    "quote": "These experiments were conducted on a small subset (5 article pairs and 10 questions). Both approaches performed markedly worse than the default retrieval method: the full-text approach achieved an F1 score of 0.476, while prompting the LLM to identify relevant text first improved the F1 score to 0.591.",
+    "page": 22,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F4"
+    ],
+    "link_reasons": {
+     "E-F1": "Direct full-text prompting scored below the default task-specific retrieval approach in the pilot.",
+     "E-F4": "The pilot tested another way of supplying evidence and found that unfiltered text did not help."
+    }
+   },
+   "E-F23": {
+    "id": "E-F23",
+    "type": "EVD",
+    "source_id": "F23",
+    "tier": "secondary",
+    "statement": "An unnamed model checking 5 SPIRIT-CONSORT-TM trial-report pairs scored higher when it found snippets first than when it answered from full text, but still trailed task-specific retrieval (F1 score 0.591 vs. 0.476).",
+    "quote": "while prompting the LLM to identify relevant text first improved the F1 score to 0.591. As these approaches yielded lower performance while incurring substantially higher cost, we did not extend them to the full test set.",
+    "page": 22,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F4"
+    ],
+    "link_reasons": {
+     "E-F1": "Asking the language model to find evidence first did not match the default retrieval method.",
+     "E-F4": "The pilot adds a comparison with model-selected evidence to the contrast between evidence sources."
+    }
+   },
+   "E-F24": {
+    "id": "E-F24",
+    "type": "EVD",
+    "source_id": "F24",
+    "tier": "secondary",
+    "statement": "GPT-5 checking 40 SPIRIT-CONSORT-TM trial reports handled explicit reporting checks better than questions that needed context, and wrong answers carried over to follow-up questions.",
+    "quote": "On the other hand, models struggle with questions that require deeper contextual reasoning over the retrieved relevant text snippet.",
+    "page": 23,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1"
+    ],
+    "link_reasons": {
+     "E-F1": "The error analysis explains which kinds of reporting judgments the overall score masks."
+    }
+   },
+   "E-F25": {
+    "id": "E-F25",
+    "type": "EVD",
+    "source_id": "F25",
+    "tier": "secondary",
+    "statement": "GPT-5 checking trial research reports from SPIRIT-CONSORT-TM cost more per report through its application interface than Qwen-2.5 through Together AI (about $1.45 vs. $0.45).",
+    "quote": "For individual articles, API-based use is relatively inexpensive ($1.45 for GPT-5 vs. $0.45 for Qwen-2.5 via the Together AI API; https://www.together.ai).",
+    "page": 24,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2"
+    ],
+    "link_reasons": {
+     "E-F1": "The hosted price shows the per-report cost of using GPT-5 for this benchmark task.",
+     "E-F2": "The hosted price gives a deployment cost for Qwen-2.5 distinct from running it locally."
+    }
+   },
+   "E-F26": {
+    "id": "E-F26",
+    "type": "EVD",
+    "source_id": "F26",
+    "tier": "tertiary",
+    "statement": "The SPIRIT-CONSORT-ELM trial-report benchmark used more check-one than check-all questions, and more questions applied to both report types than to either alone (85 vs. 34; 76 both vs. 15 protocol-only and 28 results-only).",
+    "quote": "Of 119 questions, 85 (71%) are “check-one”and 34 (29%) are “check-all-that-apply” questions.",
+    "page": 13,
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "link_reasons": {}
+   },
+   "E-F27": {
+    "id": "E-F27",
+    "type": "EVD",
+    "source_id": "F27",
+    "tier": "tertiary",
+    "statement": "In 200 SPIRIT-CONSORT-ELM trial reports, experts found participant inclusion criteria far more often than information on sharing or accessing code (200 vs. 7 reports).",
+    "quote": "In the most extreme case, only seven articles (3.5%) reported code sharing and access, resulting in 96.5% of articles being automatically coded as “Not reported”. Overall, only the item “participant inclusion criteria” was reported in all 200 articles.",
+    "page": 14,
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "link_reasons": {}
+   },
+   "E-F28": {
+    "id": "E-F28",
+    "type": "EVD",
+    "source_id": "F28",
+    "tier": "tertiary",
+    "statement": "The 119 SPIRIT-CONSORT-ELM trial-report questions fully covered more than half of the updated SPIRIT items but fewer than half of the updated CONSORT items (19 of 37 vs. 12 of 28).",
+    "quote": "Comparison of our framework with these updated checklists showed that that 19 of 37 checklist items were fully represented and 18 were partially represented across 119 questions. For CONSORT 2025, 12 of 28 items were fully addressed and 16 were partially addressed.",
+    "page": 19,
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "link_reasons": {}
+   },
+   "Q-Q1": {
+    "id": "Q-Q1",
+    "type": "QUE",
+    "source_id": "Q1",
+    "title": "How completely do randomized trial protocols and results reports describe each required reporting detail?",
+    "original_wording": "To address this gap, we extended SPIRIT-CONSORT-TM by incorporating element-level annotations and using them to assess reporting completeness (SPIRIT-CONSORT-ELM)."
+   },
+   "Q-Q2": {
+    "id": "Q-Q2",
+    "type": "QUE",
+    "source_id": "Q2",
+    "title": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines?",
+    "original_wording": "We then developed an automated pipeline for element-level assessment using SPIRIT-CONSORT-ELM."
+   },
+   "Q-Q3": {
+    "id": "Q-Q3",
+    "type": "QUE",
+    "source_id": "Q3",
+    "title": "How completely do randomized trial reports describe each required reporting detail?",
+    "original_wording": "In this study, we assess the completeness of RCT publications at the element level."
+   },
+   "Q-Q4": {
+    "id": "Q-Q4",
+    "type": "QUE",
+    "source_id": "Q4",
+    "title": "How accurately can LLMs judge whether randomized trial reports include the details their guidelines require?",
+    "original_wording": "We evaluated the feasibility of automating element-level assessment by prompting two LLMs (proprietary GPT-5 and open-weight Qwen-2.5) to answer each question using item-related text annotated by experts or extracted by prior models."
+   },
+   "C-C1a": {
+    "id": "C-C1a",
+    "type": "CLM",
+    "source_id": "C1",
+    "statement": "Benchmarks for trial reporting can assess individual details rather than whole checklist items.",
+    "quote": "This study presents, to our knowledge, the first dataset and automated framework for assessing element-level reporting completeness in RCT publications.",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q3"
+    ],
+    "supports": [
+     "E-F5",
+     "E-F26"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The benchmark breaks reporting requirements into details that can be checked in protocols and results reports.",
+     "Q-Q3": "The benchmark measures completeness at a finer level than whole checklist items.",
+     "E-F5": "The annotated corpus shows that reporting can be assessed detail by detail.",
+     "E-F26": "The question inventory shows how individual reporting details were made assessable."
+    }
+   },
+   "C-C1b": {
+    "id": "C-C1b",
+    "type": "CLM",
+    "source_id": "C1",
+    "statement": "Detailed expert judgments provide enough data to develop and test models that assess trial reporting.",
+    "quote": "the corpus includes more than 19,000 judgments, providing sufficient scale for the development and evaluation of fine-grained assessment models.",
+    "answers_QUE": [],
+    "supports": [
+     "E-F5",
+     "E-F6"
+    ],
+    "link_reasons": {
+     "E-F5": "The annotated corpus supplies the detailed judgments used to develop and test the assessment.",
+     "E-F6": "Independent expert agreement helps establish how dependable the benchmark judgments are."
+    }
+   },
+   "C-C2a": {
+    "id": "C-C2a",
+    "type": "CLM",
+    "source_id": "C2",
+    "statement": "LLMs judge individual trial reporting details reasonably well with or without a worked example.",
+    "quote": "Experiments show that LLMs can answer fine-grained, multiple-choice questions about RCT reporting with reasonable performance in both zero-shot (F1: 0.822) and one-shot settings (F1: 0.830).",
+    "answers_QUE": [
+     "Q-Q2",
+     "Q-Q4"
+    ],
+    "supports": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F13"
+    ],
+    "link_reasons": {
+     "Q-Q2": "The claim describes how accurately models assess reporting guidelines with and without an example.",
+     "Q-Q4": "The models answered questions about individual reporting details rather than whole checklist items.",
+     "E-F1": "GPT-5 agreed reasonably well with experts without a worked example.",
+     "E-F2": "Qwen-2.5 provides another zero-shot comparison against expert labels.",
+     "E-F3": "The majority-class baseline shows that always choosing the common response scored lower.",
+     "E-F13": "A single semantically matched example slightly improved the default F1 score."
+    }
+   },
+   "C-C2b": {
+    "id": "C-C2b",
+    "type": "CLM",
+    "source_id": "C2",
+    "statement": "Smaller open-weight models can approach higher-capacity proprietary models at judging trial reporting.",
+    "quote": "The higher-capacity GPT-5 model performs slightly better than the smaller Qwen-2.5 model, though the differences are modest and confidence intervals overlap.",
+    "answers_QUE": [
+     "Q-Q2",
+     "Q-Q4"
+    ],
+    "supports": [
+     "E-F1",
+     "E-F2",
+     "E-F18"
+    ],
+    "link_reasons": {
+     "Q-Q2": "It describes how closely different classes of model can match each other on guideline assessment.",
+     "Q-Q4": "It compares model performance on the same set of trial reporting questions.",
+     "E-F1": "GPT-5 provides the higher-capacity proprietary comparator.",
+     "E-F2": "Qwen-2.5 provides the smaller open-weight comparator on the same benchmark.",
+     "E-F18": "The open-weight model tied or beat the proprietary model on some questions despite trailing overall."
+    }
+   },
+   "C-C3": {
+    "id": "C-C3",
+    "type": "CLM",
+    "source_id": "C3",
+    "statement": "Task-specific retrieval helps assess trial reporting more than asking a general-purpose LLM to find evidence.",
+    "quote": "This finding suggests that task-specific models offer clear advantages for evidence retrieval in fine-grained RCT reporting assessment, whereas general-purpose LLMs appear less capable of performing this step reliably.",
+    "answers_QUE": [
+     "Q-Q2",
+     "Q-Q4"
+    ],
+    "supports": [
+     "E-F1",
+     "E-F4",
+     "E-F22",
+     "E-F23"
+    ],
+    "link_reasons": {
+     "Q-Q2": "It identifies evidence retrieval as one factor in the accuracy of reporting assessments.",
+     "Q-Q4": "It explains why how the model finds trial-report passages matters to its judgments.",
+     "E-F1": "The default system shows what the reporting assessment achieved using task-specific retrieval.",
+     "E-F4": "Higher scores with expert-selected snippets show how strongly judgments depend on the evidence supplied.",
+     "E-F22": "Direct full-text prompting scored lower than task-specific retrieval in the pilot.",
+     "E-F23": "Asking the model to find relevant text first still scored below task-specific retrieval."
+    }
+   },
+   "C-C4a": {
+    "id": "C-C4a",
+    "type": "CLM",
+    "source_id": "C4",
+    "statement": "Chain-of-thought prompts make it easier to see how textual evidence leads to a reporting judgment.",
+    "quote": "CoT prompting improves transparency by making explicit how textual evidence leads to specific reporting assessments",
+    "answers_QUE": [],
+    "supports": [
+     "E-F1",
+     "E-F9"
+    ],
+    "link_reasons": {
+     "E-F1": "The default chain-of-thought prompt is the setup that made the link from text to judgment explicit.",
+     "E-F9": "The prompt without chain-of-thought provides the comparison without an explicit reasoning step."
+    }
+   },
+   "C-C4b": {
+    "id": "C-C4b",
+    "type": "CLM",
+    "source_id": "C4",
+    "statement": "Chain-of-thought prompts produce only small gains in how accurately LLMs assess trial reporting.",
+    "quote": "although its overall impact on performance appears limited, as mentioned above.",
+    "answers_QUE": [
+     "Q-Q2",
+     "Q-Q4"
+    ],
+    "supports": [
+     "E-F1",
+     "E-F9"
+    ],
+    "link_reasons": {
+     "Q-Q2": "It explains how much an explicit reasoning prompt improved alignment judgments.",
+     "Q-Q4": "It qualifies the accuracy gain from prompting the model to explain its trial reporting judgments.",
+     "E-F1": "The default prompt provides the score with chain-of-thought.",
+     "E-F9": "Removing chain-of-thought only slightly lowered the assessment scores."
+    }
+   },
+   "C-C5": {
+    "id": "C-C5",
+    "type": "CLM",
+    "source_id": "C5",
+    "statement": "With refinement, LLMs could help human assessors check how completely trials are reported.",
+    "quote": "Although still below inter-annotator agreement on this set (0.841), these results suggest that, with some refinement, the automated approach could effectively support semi-automated assessment workflows.",
+    "answers_QUE": [
+     "Q-Q2",
+     "Q-Q4"
+    ],
+    "supports": [
+     "E-F20",
+     "E-F21"
+    ],
+    "link_reasons": {
+     "Q-Q2": "It interprets model accuracy in terms of a possible supporting role for guideline checks.",
+     "Q-Q4": "It considers what the agreement with trial-report experts means for using a model as a second assessor.",
+     "E-F20": "The automated model showed agreement with consensus but fell short of independent expert agreement.",
+     "E-F21": "Expert-selected text improved the model's agreement with the reconciled labels."
+    }
+   },
+   "C-C6": {
+    "id": "C-C6",
+    "type": "CLM",
+    "source_id": "C6",
+    "statement": "LLMs can check individual trial reporting details, but they need to be more reliable for routine use.",
+    "quote": "LLM performance indicates that automating element-level reporting assessment is feasible, although further improvements may be needed to achieve higher reliability and practical use.",
+    "answers_QUE": [
+     "Q-Q2",
+     "Q-Q4"
+    ],
+    "supports": [
+     "E-F1",
+     "E-F2",
+     "E-F4",
+     "E-F5",
+     "E-F6"
+    ],
+    "link_reasons": {
+     "Q-Q2": "It distinguishes demonstrated guideline assessment from the reliability needed in practice.",
+     "Q-Q4": "It summarizes what the models can do on individual trial reporting checks and where they still fall short.",
+     "E-F1": "GPT-5's scores show that it can assess reporting details but does not always match expert labels.",
+     "E-F2": "Qwen-2.5 shows that the task is also feasible for a smaller open-weight model.",
+     "E-F4": "Expert-selected snippets improved model performance, showing room to improve retrieval.",
+     "E-F5": "The corpus supplies the element-level reference needed to test feasibility.",
+     "E-F6": "Disagreement between experts puts the reliability of model judgments in context."
+    }
+   },
+   "V-V1": {
+    "id": "V-V1",
+    "type": "CVT",
+    "source_id": "V1",
+    "limitation": "The corpus drew many judgments from relatively few trial reports, which may limit the variety of reporting patterns it represents.",
+    "quote": "First, although the corpus contains 19,500 element-level judgments, it is based on a relatively modest number of articles, which may limit the diversity of reporting patterns represented in the dataset.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F4",
+     "E-F5"
+    ],
+    "link_reasons": {
+     "E-F1": "GPT-5's scores may not generalize to reporting patterns absent from the test reports.",
+     "E-F2": "Qwen-2.5's scores come from a narrow set of trial reports despite the many judgments.",
+     "E-F4": "The advantage from expert snippets was measured on a limited set of trial reports.",
+     "E-F5": "The number of judgments does not reflect the number of distinct reports in the corpus."
+    }
+   },
+   "V-V2": {
+    "id": "V-V2",
+    "type": "CVT",
+    "source_id": "V2",
+    "limitation": "The benchmark does not establish that the automated reporting checks are reliable enough for routine use.",
+    "quote": "Second, the best-performing model achieved an overall F1 score of 0.822. Although this performance is encouraging, higher performance may be necessary for reliable real-world adoption.",
+    "applies_to": [
+     "E-F1",
+     "E-F2"
+    ],
+    "link_reasons": {
+     "E-F1": "The default GPT-5 result does not establish that the pipeline is ready for routine use.",
+     "E-F2": "Comparable benchmark performance does not establish that Qwen-2.5 is ready for routine use."
+    }
+   },
+   "V-V3": {
+    "id": "V-V3",
+    "type": "CVT",
+    "source_id": "V3",
+    "limitation": "Checking each report through many separate questions can make inference computationally demanding.",
+    "quote": "Third, the computational cost might be substantial in practice, as 119 questions must be answered for a single article. Although we find that an open-weight model (Qwen-2.5) achieves performance comparable to the proprietary model (GPT-5), it still requires significant GPU resources and relatively long inference times with limited computational resources.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F13",
+     "E-F16"
+    ],
+    "link_reasons": {
+     "E-F1": "The default GPT-5 setup needs to answer separate questions for each report it checks.",
+     "E-F2": "The question workload makes local Qwen-2.5 inference demanding when computing resources are limited.",
+     "E-F13": "The per-report workload makes the time spent selecting a similar example relevant to deployment.",
+     "E-F16": "Expert snippets do not remove the per-question model workload."
+    }
+   },
+   "V-V4": {
+    "id": "V-V4",
+    "type": "CVT",
+    "source_id": "V4",
+    "limitation": "The benchmark uses older reporting guidelines and does not fully cover the updated checklists.",
+    "quote": "Finally, the current framework is based on the SPIRIT 2013 and CONSORT 2010 reporting guidelines. While our framework covers most items in these updated checklists, a small number of additional questions would need to be incorporated to fully align with the updated guidelines.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F5",
+     "E-F28"
+    ],
+    "link_reasons": {
+     "E-F1": "GPT-5's benchmark scores do not demonstrate performance on all current checklist requirements.",
+     "E-F2": "Qwen-2.5 was scored against reporting requirements drawn from the older checklists.",
+     "E-F5": "The annotation coverage reflects the older versions of the reporting guidelines.",
+     "E-F28": "Partial coverage in the mapping identifies gaps in alignment with the updated checklists."
+    }
+   },
+   "V-V5": {
+    "id": "V-V5",
+    "type": "CVT",
+    "source_id": "V5",
+    "limitation": "Some pre-extracted snippets lacked enough context for expert annotators to judge reporting without reading the full text.",
+    "quote": "Providing text snippets substantially accelerated the annotation process; however, there were a small number of cases in which the provided text did not provide sufficient context and the annotators needed to examine the full text to answer the questions.",
+    "applies_to": [
+     "E-F5",
+     "E-F6"
+    ],
+    "link_reasons": {
+     "E-F5": "Some reference labels required evidence beyond the pre-extracted text.",
+     "E-F6": "The experts sometimes needed to inspect full reports rather than rely on the supplied snippets."
+    }
+   },
+   "V-V6": {
+    "id": "V-V6",
+    "type": "CVT",
+    "source_id": "V6",
+    "limitation": "The automated assessment does not read figures or tables, where trial results may be reported.",
+    "quote": "One possible explanation is that CONSORT-specific questions often require assessing nuanced interpretations of trial results (10 of the 24 CONSORT-specific questions concern results) which are typically diffuse and lengthy in publications and might be presented in figures and tables that the current approach does not address.",
+    "applies_to": [
+     "E-F1",
+     "E-F8",
+     "E-F19"
+    ],
+    "link_reasons": {
+     "E-F1": "The default model may miss evidence that appears only in a figure or table.",
+     "E-F8": "Missing figure and table evidence may contribute to weaker scores on CONSORT questions.",
+     "E-F19": "Results questions exclusive to CONSORT may depend on evidence the system did not read."
+    }
+   },
+   "V-V7": {
+    "id": "V-V7",
+    "type": "CVT",
+    "source_id": "V7",
+    "limitation": "Chain-of-thought prompting adds time and cost for little improvement in reporting judgments.",
+    "quote": "Incorporating CoT reasoning into the prompt increased the response time by more than fivefold (0.44 vs. 2.35 minutes per article) and cost by more than threefold ($0.41 vs. $1.45 per article), while yielding a modest performance improvement (+1.0 pp). In this setting, the practical utility of CoT-style reasoning therefore appears limited.",
+    "applies_to": [
+     "E-F1",
+     "E-F9",
+     "E-F11",
+     "E-F12",
+     "E-F13"
+    ],
+    "link_reasons": {
+     "E-F1": "The default prompt incurred the time and cost of asking for explicit reasoning.",
+     "E-F9": "The prompt ablation shows what was saved by dropping explicit reasoning.",
+     "E-F11": "The random one-shot setup retained the chain-of-thought prompt.",
+     "E-F12": "The example-matching setup retained the chain-of-thought prompt.",
+     "E-F13": "The Qwen-matched example setup also retained the chain-of-thought prompt."
+    }
+   },
+   "V-V8": {
+    "id": "V-V8",
+    "type": "CVT",
+    "source_id": "V8",
+    "limitation": "In the second-assessor test, humans received expert-selected sentences while the automated model received retrieved snippets.",
+    "quote": "Because the model relies on automatically identified text snippets as input, whereas human annotators used expert-annotated sentences, this comparison somewhat disadvantages the model.",
+    "applies_to": [
+     "E-F20"
+    ],
+    "link_reasons": {
+     "E-F20": "The unequal inputs mean the comparison reflects retrieval as well as assessment."
+    }
+   },
+   "V-V9": {
+    "id": "V-V9",
+    "type": "CVT",
+    "source_id": "V9",
+    "limitation": "The reported cost comparison does not include indirect infrastructure expenses such as server hosting.",
+    "quote": "† Reflects direct API costs only; indirect infrastructure costs (e.g., server hosting) are not included.",
+    "applies_to": [
+     "E-F2",
+     "E-F25"
+    ],
+    "link_reasons": {
+     "E-F2": "The direct cost figure does not account for the infrastructure needed to run Qwen-2.5 locally.",
+     "E-F25": "The per-report charges do not establish the full cost of operating either setup."
+    }
+   }
+  },
+  "dropped_links": [
+   {
+    "node": "E-F17",
+    "link": "E-F11",
+    "reason": "The unreported few-shot results do not isolate the random-example setting."
+   },
+   {
+    "node": "E-F17",
+    "link": "E-F12",
+    "reason": "The unreported few-shot results do not isolate this example matcher."
+   },
+   {
+    "node": "E-F17",
+    "link": "E-F13",
+    "reason": "The unreported few-shot results do not isolate the Qwen example matcher."
+   },
+   {
+    "node": "E-F17",
+    "link": "E-F14",
+    "reason": "The unreported few-shot results do not isolate random examples with expert snippets."
+   },
+   {
+    "node": "E-F17",
+    "link": "E-F15",
+    "reason": "The unreported few-shot results do not isolate this matcher with expert snippets."
+   },
+   {
+    "node": "E-F17",
+    "link": "E-F16",
+    "reason": "The unreported few-shot results do not isolate Qwen matching with expert snippets."
+   },
+   {
+    "node": "E-F19",
+    "link": "E-F8",
+    "reason": "The narrower comparison is retained against the primary model result rather than another secondary node."
+   },
+   {
+    "node": "E-F21",
+    "link": "E-F20",
+    "reason": "The two second-assessor results are compared under the same claim, not linked to each other."
+   },
+   {
+    "node": "V-V7",
+    "link": "E-F17",
+    "reason": "The few-shot finding concerns example count, not the time and cost of explicit reasoning."
+   },
+   {
+    "node": "C-C1b",
+    "link": "Q-Q1",
+    "reason": "The number and reliability of benchmark labels do not show how completely trials are reported."
+   },
+   {
+    "node": "C-C1b",
+    "link": "Q-Q3",
+    "reason": "Benchmark scale supports model evaluation, not an estimate of reporting completeness."
+   },
+   {
+    "node": "C-C4a",
+    "link": "Q-Q2",
+    "reason": "Showing how a judgment was made does not establish that it was accurate."
+   },
+   {
+    "node": "C-C4a",
+    "link": "Q-Q4",
+    "reason": "Transparency and accuracy are distinct outcomes."
+   },
+   {
+    "node": "C-C6",
+    "link": "Q-Q1",
+    "reason": "Feasibility of automation does not show how complete protocols or results reports are."
+   },
+   {
+    "node": "C-C6",
+    "link": "Q-Q3",
+    "reason": "Model reliability does not describe which trial reporting details are present."
+   }
+  ],
+  "writing_rules": {
+   "E-F3": {
+    "chars": 210,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F6": {
+    "chars": 194,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F7": {
+    "chars": 209,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F8": {
+    "chars": 175,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F9": {
+    "chars": 206,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F10": {
+    "chars": 206,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F11": {
+    "chars": 214,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F12": {
+    "chars": 216,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F13": {
+    "chars": 225,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F14": {
+    "chars": 217,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F15": {
+    "chars": 199,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F16": {
+    "chars": 218,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F17": {
+    "chars": 159,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F18": {
+    "chars": 180,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F19": {
+    "chars": 196,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F20": {
+    "chars": 209,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F21": {
+    "chars": 187,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F22": {
+    "chars": 196,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F23": {
+    "chars": 215,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F24": {
+    "chars": 181,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F25": {
+    "chars": 174,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F26": {
+    "chars": 223,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F27": {
+    "chars": 167,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F28": {
+    "chars": 180,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "Q-Q1": {
+    "chars": 105,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q2": {
+    "chars": 87,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q3": {
+    "chars": 83,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q4": {
+    "chars": 108,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C1a": {
+    "chars": 95,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C1b": {
+    "chars": 101,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C2a": {
+    "chars": 95,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C2b": {
+    "chars": 102,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C3": {
+    "chars": 109,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C4a": {
+    "chars": 98,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C4b": {
+    "chars": 96,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C5": {
+    "chars": 90,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C6": {
+    "chars": 101,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "V-V1": {
+    "chars": 130,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V2": {
+    "chars": 105,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V3": {
+    "chars": 98,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V4": {
+    "chars": 94,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V5": {
+    "chars": 121,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V6": {
+    "chars": 94,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V7": {
+    "chars": 92,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V8": {
+    "chars": 125,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V9": {
+    "chars": 102,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   }
+  },
+  "failed": false
+ },
+ "votes": {},
+ "finals": {
+  "E-F1": {
+   "node": {
+    "id": "E-F1",
+    "type": "EVD",
+    "source_id": "F1",
+    "tier": "primary",
+    "link_reasons": {},
+    "statement": "GPT-5 zero-shot evaluated reporting completeness in 40 randomized trial research reports from SPIRIT-CONSORT-TM against expert ratings (F1 score 0.822; accuracy 0.852; Gwet's AC1 0.796; 2.35 minutes and 1.45 USD per report).",
+    "quote": "GPT-5 (gpt-5-chat-latest) 0.822 (0.794–0.847) 0.852 (0.826–0.876) 0.796 (0.76–0.829) 2.35 1.45",
+    "page": "15",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 224,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.92,
+     "numbers_in_source": 0.971
+    },
+    "score": 0.92,
+    "spread": 0.061
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F1",
+    "details": [
+     {
+      "detail": "GPT-5 zero-shot evaluated reporting completeness in 40 randomized trial research reports from SPIRIT-CONSORT-TM against expert ratings",
+      "verdict": "supported",
+      "words": "All evaluations were conducted on the test split of SPIRIT-CONSORT-TM (20 protocol–results pairs); GPT-5 (gpt-5-chat-latest)"
+     },
+     {
+      "detail": "F1 score 0.822; accuracy 0.852; Gwet's AC1 0.796; 2.35 minutes and 1.45 USD per report",
+      "verdict": "supported",
+      "words": "GPT-5 (gpt-5-chat-latest) 0.822 (0.794–0.847) 0.852 (0.826–0.876) 0.796 (0.76–0.829) 2.35 1.45"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F2": {
+   "node": {
+    "id": "E-F2",
+    "type": "EVD",
+    "source_id": "F2",
+    "tier": "primary",
+    "link_reasons": {},
+    "statement": "Qwen-2.5 zero-shot checked reporting in 20 randomized trial protocol-results pairs from SPIRIT-CONSORT-TM against expert ratings (F1 score 0.803; accuracy 0.835; Gwet's AC1 0.773; 5.33 minutes per report; negligible direct API cost).",
+    "quote": "Qwen-2.5 (qwen2.5-72b-instruct) 0.803 (0.773–0.830) 0.835 (0.807–0.861) 0.773 (0.731–0.811) 5.33 Negligible†",
+    "page": "16",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 233,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.878,
+     "numbers_in_source": 0.943
+    },
+    "score": 0.878,
+    "spread": 0.127
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F2",
+    "details": [
+     {
+      "detail": "Qwen-2.5 zero-shot checked reporting in 20 randomized trial protocol-results pairs from SPIRIT-CONSORT-TM against expert ratings",
+      "verdict": "supported",
+      "words": "Qwen-2.5 (qwen2.5-72b-instruct); 20 test pairs"
+     },
+     {
+      "detail": "F1 score 0.803; accuracy 0.835; Gwet's AC1 0.773; 5.33 minutes per report; negligible direct API cost",
+      "verdict": "supported",
+      "words": "Qwen-2.5 (qwen2.5-72b-instruct) 0.803 (0.773–0.830) 0.835 (0.807–0.861) 0.773 (0.731–0.811) 5.33 Negligible†"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F4": {
+   "node": {
+    "id": "E-F4",
+    "type": "EVD",
+    "source_id": "F4",
+    "tier": "primary",
+    "link_reasons": {},
+    "statement": "GPT-5 zero-shot checked trial reporting in SPIRIT-CONSORT-TM using expert snippets for 119 questions and scored higher than with default retrieval (F1 score 0.893; accuracy 0.912; Gwet's AC1 0.877; 1.89 minutes and 1.09 USD per report).",
+    "quote": "Expert-annotated snippets 0.893 (0.872–0.913) 0.912 (0.893–0.930) 0.877 (0.849–0.902) 1.89 1.09",
+    "page": "17",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 236,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.919,
+     "numbers_in_source": 0.961
+    },
+    "score": 0.919,
+    "spread": 0.059
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F4",
+    "details": [
+     {
+      "detail": "GPT-5 zero-shot checked trial reporting in SPIRIT-CONSORT-TM using expert snippets for 119 questions and scored higher than with default retrieval",
+      "verdict": "supported",
+      "words": "Using these snippets, GPT-5 achieves 0.893 F1, 0.912 accuracy, 0.877 Gwet’s AC1, higher than the results obtained with the default retrieval method (SPIRIT-CONSORT-TM model) reported above"
+     },
+     {
+      "detail": "F1 score 0.893; accuracy 0.912; Gwet's AC1 0.877; 1.89 minutes and 1.09 USD per report",
+      "verdict": "supported",
+      "words": "Expert-annotated snippets 0.893 (0.872–0.913) 0.912 (0.893–0.930) 0.877 (0.849–0.902) 1.89 1.09"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F5": {
+   "node": {
+    "id": "E-F5",
+    "type": "EVD",
+    "source_id": "F5",
+    "tier": "primary",
+    "link_reasons": {},
+    "statement": "In 200 randomized trial research reports from SPIRIT-CONSORT-ELM, human annotators answered slightly more questions than lacked relevant text or did not apply (9,892 of 19,500, 51%, vs. 9,608, 49%).",
+    "quote": "Across the dataset, annotators explicitly responded to 9,892 questions out of 19,500 potential questions (51%) (Table 2).",
+    "page": "14",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 198,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.865,
+     "numbers_in_source": 0.96
+    },
+    "score": 0.865,
+    "spread": 0.124
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F5",
+    "details": [
+     {
+      "detail": "In 200 randomized trial research reports from SPIRIT-CONSORT-ELM, human annotators answered slightly more questions than lacked relevant text or did not apply",
+      "verdict": "supported",
+      "words": "Across the dataset, annotators explicitly responded to 9,892 questions out of 19,500 potential questions (51%) (Table 2)."
+     },
+     {
+      "detail": "9,892 of 19,500, 51%, vs. 9,608, 49%",
+      "verdict": "supported",
+      "words": "Human answered questions 9,892 (51%) 49.46; No relevant text 9,608 (49%) 48.04"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F3": {
+   "node": {
+    "id": "E-F3",
+    "type": "EVD",
+    "source_id": "F3",
+    "tier": "secondary",
+    "statement": "A majority-class baseline drawn from 80 non-test pairs checked reporting in 40 SPIRIT-CONSORT-TM trial reports and trailed GPT-5 and Qwen-2.5 (F1 score 0.712; accuracy 0.780; Gwet's AC1 0.693; negligible time).",
+    "quote": "Majority class 0.712 (0.670–0.754) 0.780 (0.742–0.816) 0.693 (0.631–0.751) Negligible",
+    "page": 16,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2"
+    ],
+    "link_reasons": {
+     "E-F1": "The most frequent response scored below GPT-5 on the reporting benchmark.",
+     "E-F2": "The most frequent response scored below Qwen-2.5 on the reporting benchmark."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 210,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.835,
+     "numbers_in_source": 0.919
+    },
+    "score": 0.835,
+    "spread": 0.191
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F3",
+    "details": [
+     {
+      "detail": "A majority-class baseline drawn from 80 non-test pairs checked reporting in 40 SPIRIT-CONSORT-TM trial reports and trailed GPT-5 and Qwen-2.5",
+      "verdict": "supported",
+      "words": "Both GPT-5 and Qwen-2.5 perform better than the majority class for all evaluation metrics."
+     },
+     {
+      "detail": "F1 score 0.712; accuracy 0.780; Gwet's AC1 0.693; negligible time",
+      "verdict": "supported",
+      "words": "Majority class 0.712 (0.670–0.754) 0.780 (0.742–0.816) 0.693 (0.631–0.751) Negligible"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F6": {
+   "node": {
+    "id": "E-F6",
+    "type": "EVD",
+    "source_id": "F6",
+    "tier": "secondary",
+    "statement": "Two experts checking reporting in 50 SPIRIT-CONSORT-ELM trial reports agreed less with each other than with the reconciled labels used to judge the models (Gwet's AC1 0.782 vs. 0.893 and 0.891).",
+    "quote": "Inter-annotator agreement was assessed using 50 double-annotated articles (25 pairs). The overall percentage agreement was 86.5%, with a mean Gwet’s AC1 of 0.782 (SD=0.219) and a median of 0.821 (IQR=0.251).",
+    "page": 15,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2",
+     "E-F4",
+     "E-F5"
+    ],
+    "link_reasons": {
+     "E-F1": "Expert disagreement puts GPT-5's agreement with the reporting labels in context.",
+     "E-F2": "Expert disagreement puts Qwen-2.5's agreement with the reporting labels in context.",
+     "E-F4": "Independent expert agreement helps interpret model scores even when experts supply the evidence snippets.",
+     "E-F5": "Double annotation measures the reliability of the corpus labels."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 194,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.887,
+     "numbers_in_source": 0.969
+    },
+    "score": 0.887,
+    "spread": 0.051
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F6",
+    "details": [
+     {
+      "detail": "Two experts checking reporting in 50 SPIRIT-CONSORT-ELM trial reports agreed less with each other than with the reconciled labels used to judge the models",
+      "verdict": "supported",
+      "words": "Inter-annotator agreement was assessed using 50 double-annotated articles (25 pairs)."
+     },
+     {
+      "detail": "Gwet's AC1 0.782 vs. 0.893 and 0.891",
+      "verdict": "supported",
+      "words": "with a mean Gwet’s AC1 of 0.782 (SD=0.219); When compared to the reconciled data, one annotator achieved a mean Gwet's AC1 of 0.893 and the other achieved 0.891."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F7": {
+   "node": {
+    "id": "E-F7",
+    "type": "EVD",
+    "source_id": "F7",
+    "tier": "secondary",
+    "statement": "GPT-5 zero-shot checking reporting in 40 SPIRIT-CONSORT-TM trial reports scored higher on check-one than check-all questions by F1 but lower by agreement (F1 score 0.829 vs. 0.805; Gwet's AC1 0.771 vs. 0.855).",
+    "quote": "Check-all-that-apply 0.805 (0.759-0.847) 0.908 (0.885-0.930) 0.855 (0.815-0.893)",
+    "page": 16,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1"
+    ],
+    "link_reasons": {
+     "E-F1": "Question format changed GPT-5's scores, and the metrics ranked the two formats differently."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "proposed_clm": {
+     "clm": "C-C6",
+     "stance": "supports",
+     "why": "Performance varies by question type, so reliability needs work"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 209,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.9,
+     "numbers_in_source": 0.925
+    },
+    "score": 0.9,
+    "spread": 0.06
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F7",
+    "details": [
+     {
+      "detail": "GPT-5 zero-shot checking reporting in 40 SPIRIT-CONSORT-TM trial reports scored higher on check-one than check-all questions by F1 but lower by agreement",
+      "verdict": "supported",
+      "words": "Check-one 0.829 (0.794-0.861) 0.829 (0.794-0.861) 0.771 (0.724-0.815); Check-all-that-apply 0.805 (0.759-0.847) 0.908 (0.885-0.930) 0.855 (0.815-0.893)"
+     },
+     {
+      "detail": "F1 score 0.829 vs. 0.805; Gwet's AC1 0.771 vs. 0.855",
+      "verdict": "supported",
+      "words": "Check-one 0.829 ... 0.771; Check-all-that-apply 0.805 ... 0.855"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F8": {
+   "node": {
+    "id": "E-F8",
+    "type": "EVD",
+    "source_id": "F8",
+    "tier": "secondary",
+    "statement": "GPT-5 zero-shot checking reporting in 40 SPIRIT-CONSORT-TM trial reports scored higher on SPIRIT than CONSORT questions (F1 score 0.840 vs. 0.780; Gwet's AC1 0.819 vs. 0.736).",
+    "quote": "SPIRIT 0.840 (0.813-0.865) 0.868 (0.845-0.891) 0.819 (0.786-0.852)",
+    "page": 16,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1"
+    ],
+    "link_reasons": {
+     "E-F1": "GPT-5's overall score masks stronger performance on SPIRIT than on CONSORT questions."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "proposed_clm": {
+     "clm": "C-C6",
+     "stance": "supports",
+     "why": "Uneven scores across guidelines show reliability gaps"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 175,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.919,
+     "numbers_in_source": 0.931
+    },
+    "score": 0.919,
+    "spread": 0.071
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F8",
+    "details": [
+     {
+      "detail": "GPT-5 zero-shot checking reporting in 40 SPIRIT-CONSORT-TM trial reports scored higher on SPIRIT than CONSORT questions",
+      "verdict": "supported",
+      "words": "SPIRIT 0.840 (0.813-0.865) 0.868 (0.845-0.891) 0.819 (0.786-0.852); CONSORT 0.780 (0.742-0.815) 0.808 (0.771-0.842) 0.736 (0.688-0.782)"
+     },
+     {
+      "detail": "F1 score 0.840 vs. 0.780; Gwet's AC1 0.819 vs. 0.736",
+      "verdict": "supported",
+      "words": "SPIRIT 0.840 ... 0.819; CONSORT 0.780 ... 0.736"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F9": {
+   "node": {
+    "id": "E-F9",
+    "type": "EVD",
+    "source_id": "F9",
+    "tier": "secondary",
+    "statement": "GPT-5 zero-shot checking 40 SPIRIT-CONSORT-TM trial reports scored slightly lower but ran faster and cost less without chain-of-thought (F1 score 0.812; Gwet's AC1 0.782; 0.44 minutes and $0.41 per report).",
+    "quote": "Hand-crafted prompt w/o CoT 0.812 (0.783–0.839) 0.844 (0.816–0.869) 0.782 (0.743–0.818) 0.44 0.41",
+    "page": 17,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1"
+    ],
+    "link_reasons": {
+     "E-F1": "Removing chain-of-thought traded a small drop in scores for lower time and cost."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 206,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.675,
+     "numbers_in_source": 0.908
+    },
+    "score": 0.675,
+    "spread": 0.277
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F9",
+    "details": [
+     {
+      "detail": "GPT-5 zero-shot checking 40 SPIRIT-CONSORT-TM trial reports scored slightly lower but ran faster and cost less without chain-of-thought",
+      "verdict": "supported",
+      "words": "Hand-crafted prompt w/o CoT 0.812 (0.783–0.839) 0.844 (0.816–0.869) 0.782 (0.743–0.818) 0.44 0.41"
+     },
+     {
+      "detail": "F1 score 0.812; Gwet's AC1 0.782; 0.44 minutes and $0.41 per report",
+      "verdict": "supported",
+      "words": "0.812 (0.783–0.839) ... 0.782 (0.743–0.818) 0.44 0.41"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F10": {
+   "node": {
+    "id": "E-F10",
+    "type": "EVD",
+    "source_id": "F10",
+    "tier": "secondary",
+    "statement": "GPT-5 zero-shot checking 40 SPIRIT-CONSORT-TM trial reports scored slightly lower with a model-generated prompt than a hand-written one (F1 score 0.814; Gwet's AC1 0.788; 1.43 minutes and $1.46 per report).",
+    "quote": "LLM-generated prompt 0.814 (0.787–0.84) 0.844 (0.817–0.869) 0.788 (0.751–0.822) 1.43 1.46",
+    "page": 17,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1"
+    ],
+    "link_reasons": {
+     "E-F1": "Replacing the default hand-written prompt with a generated one slightly lowered the reporting scores."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "proposed_clm": {
+     "clm": "C-C2a",
+     "stance": "supports",
+     "why": "A model-written prompt still gave reasonable performance"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 206,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.701,
+     "numbers_in_source": 0.898
+    },
+    "score": 0.701,
+    "spread": 0.335
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F10",
+    "details": [
+     {
+      "detail": "GPT-5 zero-shot checking 40 SPIRIT-CONSORT-TM trial reports scored slightly lower with a model-generated prompt than a hand-written one",
+      "verdict": "supported",
+      "words": "LLM-generated prompt 0.814 (0.787–0.84) 0.844 (0.817–0.869) 0.788 (0.751–0.822) 1.43 1.46"
+     },
+     {
+      "detail": "F1 score 0.814; Gwet's AC1 0.788; 1.43 minutes and $1.46 per report",
+      "verdict": "supported",
+      "words": "0.814 (0.787–0.84) ... 0.788 (0.751–0.822) 1.43 1.46"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F11": {
+   "node": {
+    "id": "E-F11",
+    "type": "EVD",
+    "source_id": "F11",
+    "tier": "secondary",
+    "statement": "GPT-5 checking 40 SPIRIT-CONSORT-TM trial reports agreed better with experts using one random example than using none (F1 score 0.828; Gwet's AC1 0.805, up 0.9 percentage points; 1.67 minutes and $1.73 per report).",
+    "quote": "random selection 0.828 (0.802–0.853) 0.857 (0.832–0.88) 0.805 (0.771–0.836) 1.67 1.73",
+    "page": 18,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1"
+    ],
+    "link_reasons": {
+     "E-F1": "A randomly chosen example modestly improved agreement over the zero-shot default."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "proposed_clm": {
+     "clm": "C-C2a",
+     "stance": "supports",
+     "why": "One example kept or improved reasonable performance"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 214,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.87,
+     "numbers_in_source": 0.896
+    },
+    "score": 0.87,
+    "spread": 0.196
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F11",
+    "details": [
+     {
+      "detail": "GPT-5 checking 40 SPIRIT-CONSORT-TM trial reports agreed better with experts using one random example than using none",
+      "verdict": "supported",
+      "words": "+ random selection 0.828 (0.802–0.853) 0.857 (0.832–0.88) 0.805 (0.771–0.836) 1.67 1.73"
+     },
+     {
+      "detail": "F1 score 0.828; Gwet's AC1 0.805, up 0.9 percentage points; 1.67 minutes and $1.73 per report",
+      "verdict": "supported",
+      "words": "0.828 (0.802–0.853) ... 0.805 (0.771–0.836) 1.67 1.73; +0.9 percentage points"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F12": {
+   "node": {
+    "id": "E-F12",
+    "type": "EVD",
+    "source_id": "F12",
+    "tier": "secondary",
+    "statement": "GPT-5 one-shot checking 40 SPIRIT-CONSORT-TM trial reports scored slightly lower with similar rather than random examples from automated snippets (F1 score 0.826; Gwet's AC1 0.800; 2.39 minutes and $1.94 per report).",
+    "quote": "semantic similarity (SPIRIT-CONSORT-TM) 0.826 (0.800–0.851) 0.855 (0.830–0.878) 0.800 (0.766–0.832) 2.39 1.94",
+    "page": 18,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1"
+    ],
+    "link_reasons": {
+     "E-F1": "The one-shot variant tests whether examples matched by the retrieval model improve on the default setup."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "proposed_clm": {
+     "clm": "C-C2a",
+     "stance": "supports",
+     "why": "Similar-example one-shot still performed reasonably well"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 216,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.367,
+     "numbers_in_source": 0.852
+    },
+    "score": 0.367,
+    "spread": 0.508
+   },
+   "rework": {
+    "model": "gemini-4-neon",
+    "original": "GPT-5 one-shot checking 40 SPIRIT-CONSORT-TM trial reports scored slightly lower with similar rather than random examples from automated snippets (F1 score 0.826; Gwet's AC1 0.800; 2.39 minutes and $1.94 per report).",
+    "dm_before": {
+     "means": {
+      "fidelity": 0.367,
+      "numbers_in_source": 0.852
+     },
+     "score": 0.367,
+     "spread": 0.508
+    },
+    "numbers": [
+     {
+      "number": "40",
+      "found_in": "nowhere",
+      "where": "in finding.P (40 RCT articles), not in span, numbers_list, or screenshot"
+     },
+     {
+      "number": "0.826",
+      "found_in": "span",
+      "where": "Table 7 F1 column; also in numbers_list and screenshot"
+     },
+     {
+      "number": "0.800",
+      "found_in": "span",
+      "where": "Table 7 Gwet's AC1 column; also in numbers_list and screenshot"
+     },
+     {
+      "number": "2.39",
+      "found_in": "span",
+      "where": "Table 7 Time column; also in numbers_list and screenshot"
+     },
+     {
+      "number": "1.94",
+      "found_in": "span",
+      "where": "Table 7 Cost column; also in numbers_list and screenshot"
+     }
+    ],
+    "fidelity_problems": [
+     "unsupported comparison to random examples and claim of scoring slightly lower",
+     "misleading phrasing implying examples came from automated snippets rather than automated retrieval being combined with semantic similarity examples"
+    ],
+    "verdict": "rewrite",
+    "proposal": "GPT-5 one-shot checking 40 SPIRIT-CONSORT-TM trial reports with semantically similar examples and automated snippets achieved F1 score 0.826 (Gwet's AC1 0.800; 2.39 minutes and $1.94 per report).",
+    "changes": [
+     {
+      "old": "scored slightly lower with similar rather than random examples from automated snippets (F1 score 0.826; ",
+      "new": "with semantically similar examples and automated snippets achieved F1 score 0.826 (",
+      "reason": "remove unsupported comparison to random examples and clarify automated snippets are combined with semantically similar examples"
+     }
+    ],
+    "note": "Removed the unsupported claim that semantically similar examples scored slightly lower than random examples; all reported metrics match Table 7 in the screenshot.",
+    "accepted": false,
+    "changes_reproduce_rewrite": true,
+    "writing_rules_after": {
+     "chars": 195,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [
+      "SPIRIT"
+     ],
+     "caps_ok": false,
+     "has_quote": true,
+     "link_reasons_ok": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "dm_after": {
+     "means": {
+      "fidelity": 0.889,
+      "numbers_in_source": 0.919
+     },
+     "score": 0.889,
+     "spread": 0.051
+    }
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F12",
+    "details": [
+     {
+      "detail": "GPT-5 one-shot checking 40 SPIRIT-CONSORT-TM trial reports scored slightly lower with similar rather than random examples from automated snippets",
+      "verdict": "partly",
+      "words": "+ semantic similarity (SPIRIT-CONSORT-TM) 0.826 (0.800–0.851) 0.855 (0.830–0.878) 0.800 (0.766–0.832) 2.39 1.94 (omits that semantic similarity used SPIRIT-CONSORT-TM embeddings specifically, whereas Qwen-8B-Embedding similarity scored higher on F1 than random selection)"
+     },
+     {
+      "detail": "F1 score 0.826; Gwet's AC1 0.800; 2.39 minutes and $1.94 per report",
+      "verdict": "supported",
+      "words": "0.826 (0.800–0.851) ... 0.800 (0.766–0.832) 2.39 1.94"
+     }
+    ],
+    "overall": "minor",
+    "fix": "Specify 'with SPIRIT-CONSORT-TM-matched examples rather than random examples' to distinguish this embedding matcher from Qwen-8B-Embedding."
+   },
+   "status": "approved by JP"
+  },
+  "E-F13": {
+   "node": {
+    "id": "E-F13",
+    "type": "EVD",
+    "source_id": "F13",
+    "tier": "secondary",
+    "statement": "GPT-5 checking 40 SPIRIT-CONSORT-TM trial reports scored slightly higher with a Qwen-8B-Embedding-matched example than zero-shot (F1 score 0.830, up 0.8 percentage points; Gwet's AC1 0.801; 6.49 minutes and $1.86 per report).",
+    "quote": "semantic similarity (Qwen-8B-Embedding) 0.830 (0.804–0.854) 0.858 (0.834–0.881) 0.801 (0.765–0.834) 6.49 1.86",
+    "page": 18,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1"
+    ],
+    "link_reasons": {
+     "E-F1": "A matched example slightly improved F1 over the zero-shot default but took longer."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 225,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.855,
+     "numbers_in_source": 0.862
+    },
+    "score": 0.855,
+    "spread": 0.163
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F13",
+    "details": [
+     {
+      "detail": "GPT-5 checking 40 SPIRIT-CONSORT-TM trial reports scored slightly higher with a Qwen-8B-Embedding-matched example than zero-shot",
+      "verdict": "supported",
+      "words": "With the default evidence retrieval method (SPIRIT-CONSORT-TM), selecting examples based on semantic similarity using the Qwen-8B embedding model yields the best F1 and accuracy (+0.8 pp and +0.6 pp, respectively, compared to the zero-shot setting)"
+     },
+     {
+      "detail": "F1 score 0.830, up 0.8 percentage points; Gwet's AC1 0.801; 6.49 minutes and $1.86 per report",
+      "verdict": "supported",
+      "words": "+ semantic similarity (Qwen-8B-Embedding) 0.830 (0.804–0.854) 0.858 (0.834–0.881) 0.801 (0.765–0.834) 6.49 1.86"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F14": {
+   "node": {
+    "id": "E-F14",
+    "type": "EVD",
+    "source_id": "F14",
+    "tier": "secondary",
+    "statement": "GPT-5 checking 40 SPIRIT-CONSORT-TM trial reports with one random example agreed better with experts given expert snippets than automated snippets (F1 score 0.895; Gwet's AC1 0.879; 2.10 minutes and $1.75 per report).",
+    "quote": "random selection 0.895 (0.874–0.914) 0.914 (0.896–0.931) 0.879 (0.851–0.904) 2.10 1.75",
+    "page": 18,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F4"
+    ],
+    "link_reasons": {
+     "E-F4": "GPT-5 kept its advantage from expert-selected evidence when given a random example."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "proposed_clm": {
+     "clm": "C-C3",
+     "stance": "supports",
+     "why": "Expert snippets beat automated ones, so retrieval quality matters"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 217,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.577,
+     "numbers_in_source": 0.87
+    },
+    "score": 0.577,
+    "spread": 0.157
+   },
+   "rework": {
+    "model": "gemini-4-neon",
+    "original": "GPT-5 checking 40 SPIRIT-CONSORT-TM trial reports with one random example agreed better with experts given expert snippets than automated snippets (F1 score 0.895; Gwet's AC1 0.879; 2.10 minutes and $1.75 per report).",
+    "dm_before": {
+     "means": {
+      "fidelity": 0.577,
+      "numbers_in_source": 0.87
+     },
+     "score": 0.577,
+     "spread": 0.157
+    },
+    "numbers": [
+     {
+      "number": "40",
+      "found_in": "nowhere",
+      "where": "only in finding.P (40 RCT articles), not in span, numbers_list, or screenshot"
+     },
+     {
+      "number": "0.895",
+      "found_in": "span",
+      "where": "span, numbers_list (Table 7, F1), and screenshot"
+     },
+     {
+      "number": "0.879",
+      "found_in": "span",
+      "where": "span, numbers_list (Table 7, Gwet's AC1), and screenshot"
+     },
+     {
+      "number": "2.10",
+      "found_in": "span",
+      "where": "span, numbers_list (Table 7, Time), and screenshot"
+     },
+     {
+      "number": "1.75",
+      "found_in": "span",
+      "where": "span, numbers_list (Table 7, Cost), and screenshot"
+     }
+    ],
+    "fidelity_problems": [
+     "Unsupported comparison to automated snippets and unsupported directional claim (agreed better)"
+    ],
+    "verdict": "rewrite",
+    "proposal": "GPT-5 checking 40 SPIRIT-CONSORT-TM trial reports with one random example and expert snippets agreed with experts (F1 score 0.895; Gwet's AC1 0.879; 2.10 minutes and $1.75 per report).",
+    "changes": [
+     {
+      "old": "agreed better with experts given expert snippets than automated snippets",
+      "new": "and expert snippets agreed with experts",
+      "reason": "removed unsupported comparison to automated snippets and directional claim"
+     }
+    ],
+    "note": "Removed the unsupported comparison against automated snippets since the finding only reports absolute performance with expert-annotated snippets.",
+    "accepted": false,
+    "changes_reproduce_rewrite": true,
+    "writing_rules_after": {
+     "chars": 184,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [
+      "SPIRIT"
+     ],
+     "caps_ok": false,
+     "has_quote": true,
+     "link_reasons_ok": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "dm_after": {
+     "means": {
+      "fidelity": 0.859,
+      "numbers_in_source": 0.914
+     },
+     "score": 0.859,
+     "spread": 0.08
+    }
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F14",
+    "details": [
+     {
+      "detail": "GPT-5 checking 40 SPIRIT-CONSORT-TM trial reports with one random example agreed better with experts given expert snippets than automated snippets",
+      "verdict": "supported",
+      "words": "+ random selection 0.895 (0.874–0.914) 0.914 (0.896–0.931) 0.879 (0.851–0.904) 2.10 1.75"
+     },
+     {
+      "detail": "F1 score 0.895; Gwet's AC1 0.879; 2.10 minutes and $1.75 per report",
+      "verdict": "supported",
+      "words": "0.895 (0.874–0.914) ... 0.879 (0.851–0.904) 2.10 1.75"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F15": {
+   "node": {
+    "id": "E-F15",
+    "type": "EVD",
+    "source_id": "F15",
+    "tier": "secondary",
+    "statement": "GPT-5 checking 40 SPIRIT-CONSORT-TM trial reports with expert snippets scored best with one example matched by SPIRIT-CONSORT-TM (F1 score 0.903; Gwet's AC1 0.889; 2.44 minutes and $2.01 per report).",
+    "quote": "semantic similarity (SPIRIT-CONSORT-TM) 0.903 (0.884–0.921) 0.920 (0.903–0.936) 0.889 (0.864–0.912) 2.44 2.01",
+    "page": 18,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F4"
+    ],
+    "link_reasons": {
+     "E-F4": "Matching one example by meaning gave the highest scores when experts supplied the snippets."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "proposed_clm": {
+     "clm": "C-C3",
+     "stance": "supports",
+     "why": "Best scores came with expert-quality retrieved snippets"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 199,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.74,
+     "numbers_in_source": 0.889
+    },
+    "score": 0.74,
+    "spread": 0.067
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F15",
+    "details": [
+     {
+      "detail": "GPT-5 checking 40 SPIRIT-CONSORT-TM trial reports with expert snippets scored best with one example matched by SPIRIT-CONSORT-TM",
+      "verdict": "supported",
+      "words": "+ semantic similarity (SPIRIT-CONSORT-TM) 0.903 (0.884–0.921) 0.920 (0.903–0.936) 0.889 (0.864–0.912) 2.44 2.01"
+     },
+     {
+      "detail": "F1 score 0.903; Gwet's AC1 0.889; 2.44 minutes and $2.01 per report",
+      "verdict": "supported",
+      "words": "0.903 (0.884–0.921) ... 0.889 (0.864–0.912) 2.44 2.01"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F16": {
+   "node": {
+    "id": "E-F16",
+    "type": "EVD",
+    "source_id": "F16",
+    "tier": "secondary",
+    "statement": "GPT-5 checking 40 SPIRIT-CONSORT-TM trial reports with expert snippets and one Qwen-8B-Embedding match scored below matching with SPIRIT-CONSORT-TM (F1 score 0.898; Gwet's AC1 0.883; 6.93 minutes and $1.84 per report).",
+    "quote": "+ semantic similarity (Qwen-8B-Embedding) 0.898 (0.879–0.917) 0.916 (0.898–0.933) 0.883 (0.857–0.907) 6.93 1.84",
+    "page": 18,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F4"
+    ],
+    "link_reasons": {
+     "E-F4": "The gains from expert snippets held with a different example matcher, but this matcher did not score highest."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "proposed_clm": {
+     "clm": "C-C3",
+     "stance": "supports",
+     "why": "Strong scores again depend on high-quality snippets"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 218,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.287,
+     "numbers_in_source": 0.8
+    },
+    "score": 0.287,
+    "spread": 0.345
+   },
+   "rework": {
+    "model": "gemini-4-neon",
+    "original": "GPT-5 checking 40 SPIRIT-CONSORT-TM trial reports with expert snippets and one Qwen-8B-Embedding match scored below matching with SPIRIT-CONSORT-TM (F1 score 0.898; Gwet's AC1 0.883; 6.93 minutes and $1.84 per report).",
+    "dm_before": {
+     "means": {
+      "fidelity": 0.287,
+      "numbers_in_source": 0.8
+     },
+     "score": 0.287,
+     "spread": 0.345
+    },
+    "numbers": [
+     {
+      "number": "40",
+      "found_in": "nowhere",
+      "where": "In finding P ('40 RCT articles'), not in span, numbers_list, or screenshot"
+     },
+     {
+      "number": "0.898",
+      "found_in": "span",
+      "where": "Table 7 F1 column; also in numbers_list and screenshot"
+     },
+     {
+      "number": "0.883",
+      "found_in": "span",
+      "where": "Table 7 Gwet's AC1 column; also in numbers_list and screenshot"
+     },
+     {
+      "number": "6.93",
+      "found_in": "span",
+      "where": "Table 7 Time column; also in numbers_list and screenshot"
+     },
+     {
+      "number": "1.84",
+      "found_in": "span",
+      "where": "Table 7 Cost column; also in numbers_list and screenshot"
+     }
+    ],
+    "fidelity_problems": [
+     "Unsupported comparison ('scored below matching with SPIRIT-CONSORT-TM') not present in the finding, span, or screenshot"
+    ],
+    "verdict": "rewrite",
+    "proposal": "GPT-5 checking 40 SPIRIT-CONSORT-TM trial reports with expert snippets and one Qwen-8B-Embedding match achieved an F1 score of 0.898 and Gwet's AC1 of 0.883 (6.93 minutes and $1.84 per report).",
+    "changes": [
+     {
+      "old": "scored below matching with SPIRIT-CONSORT-TM (F1 score 0.898; Gwet's AC1 0.883; 6.93 minutes and $1.84 per report)",
+      "new": "achieved an F1 score of 0.898 and Gwet's AC1 of 0.883 (6.93 minutes and $1.84 per report)",
+      "reason": "Remove unsupported comparison not in the source material"
+     }
+    ],
+    "note": "Removed the unsupported claim that this setup scored below matching with SPIRIT-CONSORT-TM while preserving all verified metrics from Table 7.",
+    "accepted": false,
+    "changes_reproduce_rewrite": true,
+    "writing_rules_after": {
+     "chars": 193,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [
+      "SPIRIT"
+     ],
+     "caps_ok": false,
+     "has_quote": true,
+     "link_reasons_ok": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "dm_after": {
+     "means": {
+      "fidelity": 0.896,
+      "numbers_in_source": 0.919
+     },
+     "score": 0.896,
+     "spread": 0.038
+    }
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F16",
+    "details": [
+     {
+      "detail": "GPT-5 checking 40 SPIRIT-CONSORT-TM trial reports with expert snippets and one Qwen-8B-Embedding match scored below matching with SPIRIT-CONSORT-TM",
+      "verdict": "supported",
+      "words": "+ semantic similarity (Qwen-8B-Embedding) 0.898 (0.879–0.917) 0.916 (0.898–0.933) 0.883 (0.857–0.907) 6.93 1.84"
+     },
+     {
+      "detail": "F1 score 0.898; Gwet's AC1 0.883; 6.93 minutes and $1.84 per report",
+      "verdict": "supported",
+      "words": "0.898 (0.879–0.917) ... 0.883 (0.857–0.907) 6.93 1.84"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F17": {
+   "node": {
+    "id": "E-F17",
+    "type": "EVD",
+    "source_id": "F17",
+    "tier": "secondary",
+    "statement": "GPT-5 checking reporting in 40 SPIRIT-CONSORT-TM trial reports performed worse with 3 or 5 examples than with fewer, but the authors did not report the scores.",
+    "quote": "At the same time, using more in-context examples (3-shot and 5-shot) degraded the performance overall (results not shown).",
+    "page": 23,
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "link_reasons": {},
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "proposed_clm": {
+     "clm": "C-C2a",
+     "stance": "refutes",
+     "why": "More examples hurt, qualifying the claim about worked examples"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 159,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.769,
+     "numbers_in_source": 0.753
+    },
+    "score": 0.753,
+    "spread": 0.214
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F17",
+    "details": [
+     {
+      "detail": "GPT-5 checking reporting in 40 SPIRIT-CONSORT-TM trial reports performed worse with 3 or 5 examples than with fewer, but the authors did not report the scores",
+      "verdict": "supported",
+      "words": "At the same time, using more in-context examples (3-shot and 5-shot) degraded the performance overall (results not shown)."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F18": {
+   "node": {
+    "id": "E-F18",
+    "type": "EVD",
+    "source_id": "F18",
+    "tier": "secondary",
+    "statement": "Qwen-2.5 checking reporting in 40 trial reports from SPIRIT-CONSORT-TM trailed GPT-5 overall but beat or tied it on individual questions (23 wins and 39 ties out of 119 questions).",
+    "quote": "It is worth noting that while Qwen-2.5 underperforms GPT-5 overall, it outperforms GPT-5 on 23 of the 119 questions and achieves the same performance on 39 questions.",
+    "page": 19,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2"
+    ],
+    "link_reasons": {
+     "E-F1": "GPT-5's overall lead did not extend to every question.",
+     "E-F2": "Qwen-2.5 matched or beat GPT-5 on individual questions despite trailing overall."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 180,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.822,
+     "numbers_in_source": 0.862
+    },
+    "score": 0.822,
+    "spread": 0.161
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F18",
+    "details": [
+     {
+      "detail": "Qwen-2.5 checking reporting in 40 trial reports from SPIRIT-CONSORT-TM trailed GPT-5 overall but beat or tied it on individual questions",
+      "verdict": "supported",
+      "words": "while Qwen-2.5 underperforms GPT-5 overall, it outperforms GPT-5 on 23 of the 119 questions and achieves the same performance on 39 questions."
+     },
+     {
+      "detail": "23 wins and 39 ties out of 119 questions",
+      "verdict": "supported",
+      "words": "23 of the 119 questions and achieves the same performance on 39 questions."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F19": {
+   "node": {
+    "id": "E-F19",
+    "type": "EVD",
+    "source_id": "F19",
+    "tier": "secondary",
+    "statement": "GPT-5 zero-shot checking 40 SPIRIT-CONSORT-TM trial reports scored higher on SPIRIT-only than CONSORT-only questions, which had longer snippets (F1 score 0.884 vs. 0.750; about 68 vs. 195 tokens).",
+    "quote": "The performance gap was larger between SPIRIT-specific and CONSORT-specific questions (F1: 0.884 vs. 0.750).",
+    "page": 20,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1"
+    ],
+    "link_reasons": {
+     "E-F1": "GPT-5's performance varied more when the comparison used questions exclusive to each guideline."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "proposed_clm": {
+     "clm": "C-C6",
+     "stance": "supports",
+     "why": "Large gap between question groups shows reliability limits"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 196,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.886,
+     "numbers_in_source": 0.896
+    },
+    "score": 0.886,
+    "spread": 0.049
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F19",
+    "details": [
+     {
+      "detail": "GPT-5 zero-shot checking 40 SPIRIT-CONSORT-TM trial reports scored higher on SPIRIT-only than CONSORT-only questions, which had longer snippets",
+      "verdict": "supported",
+      "words": "The performance gap was larger between SPIRIT-specific and CONSORT-specific questions (F1: 0.884 vs. 0.750)."
+     },
+     {
+      "detail": "F1 score 0.884 vs. 0.750; about 68 vs. 195 tokens",
+      "verdict": "supported",
+      "words": "the average snippet length was approximately 68 tokens for SPIRIT-specific questions, compared with approximately 195 tokens for CONSORT-specific questions."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F20": {
+   "node": {
+    "id": "E-F20",
+    "type": "EVD",
+    "source_id": "F20",
+    "tier": "secondary",
+    "statement": "GPT-5 checking 6 SPIRIT-CONSORT-ELM trial reports with automated snippets agreed less with consensus than experts did with each other (80.2% agreement and Gwet's AC1 0.684 vs. inter-annotator agreement 0.841).",
+    "quote": "On this subset, the automated approach achieved 80.2% agreement with the reconciled annotations and a mean Gwet’s AC1 of 0.684.",
+    "page": 21,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1"
+    ],
+    "link_reasons": {
+     "E-F1": "The small second-assessor test shows how the automated pipeline compared with independent human agreement."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 209,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.904,
+     "numbers_in_source": 0.964
+    },
+    "score": 0.904,
+    "spread": 0.074
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F20",
+    "details": [
+     {
+      "detail": "GPT-5 checking 6 SPIRIT-CONSORT-ELM trial reports with automated snippets agreed less with consensus than experts did with each other",
+      "verdict": "supported",
+      "words": "The evaluation was based on six articles (three pairs) in the test set; Although still below inter-annotator agreement on this set (0.841)"
+     },
+     {
+      "detail": "80.2% agreement and Gwet's AC1 0.684 vs. inter-annotator agreement 0.841",
+      "verdict": "supported",
+      "words": "On this subset, the automated approach achieved 80.2% agreement with the reconciled annotations and a mean Gwet’s AC1 of 0.684.; inter-annotator agreement on this set (0.841)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F21": {
+   "node": {
+    "id": "E-F21",
+    "type": "EVD",
+    "source_id": "F21",
+    "tier": "secondary",
+    "statement": "GPT-5 checking 6 SPIRIT-CONSORT-ELM trial reports agreed more with expert consensus when experts, rather than automated retrieval, picked the snippets (85.3% agreement; Gwet's AC1 0.763).",
+    "quote": "When expert-annotated sentences were provided to the model instead, agreement increased to 85.3% with a mean Gwet’s AC1 or 0.763.",
+    "page": 22,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F4"
+    ],
+    "link_reasons": {
+     "E-F4": "Expert-selected snippets also improved agreement on the small double-annotated subset."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 187,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.831,
+     "numbers_in_source": 0.937
+    },
+    "score": 0.831,
+    "spread": 0.052
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F21",
+    "details": [
+     {
+      "detail": "GPT-5 checking 6 SPIRIT-CONSORT-ELM trial reports agreed more with expert consensus when experts, rather than automated retrieval, picked the snippets",
+      "verdict": "supported",
+      "words": "When expert-annotated sentences were provided to the model instead, agreement increased to 85.3% with a mean Gwet’s AC1 or 0.763."
+     },
+     {
+      "detail": "85.3% agreement; Gwet's AC1 0.763",
+      "verdict": "supported",
+      "words": "85.3% with a mean Gwet’s AC1 or 0.763."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F22": {
+   "node": {
+    "id": "E-F22",
+    "type": "EVD",
+    "source_id": "F22",
+    "tier": "secondary",
+    "statement": "An unnamed model checking reporting in 5 trial-report pairs from SPIRIT-CONSORT-TM scored lower and cost more with full text than with task-specific retrieval (F1 score 0.476 across 10 questions).",
+    "quote": "These experiments were conducted on a small subset (5 article pairs and 10 questions). Both approaches performed markedly worse than the default retrieval method: the full-text approach achieved an F1 score of 0.476, while prompting the LLM to identify relevant text first improved the F1 score to 0.591.",
+    "page": 22,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F4"
+    ],
+    "link_reasons": {
+     "E-F1": "Direct full-text prompting scored below the default task-specific retrieval approach in the pilot.",
+     "E-F4": "The pilot tested another way of supplying evidence and found that unfiltered text did not help."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 196,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.274,
+     "numbers_in_source": 0.807
+    },
+    "score": 0.274,
+    "spread": 0.463
+   },
+   "rework": {
+    "model": "gemini-4-neon",
+    "original": "An unnamed model checking reporting in 5 trial-report pairs from SPIRIT-CONSORT-TM scored lower and cost more with full text than with task-specific retrieval (F1 score 0.476 across 10 questions).",
+    "dm_before": {
+     "means": {
+      "fidelity": 0.274,
+      "numbers_in_source": 0.807
+     },
+     "score": 0.274,
+     "spread": 0.463
+    },
+    "numbers": [
+     {
+      "number": "5",
+      "found_in": "span",
+      "where": "5 article pairs in span, numbers list, and screenshot (p. 22)"
+     },
+     {
+      "number": "0.476",
+      "found_in": "span",
+      "where": "F1 score of 0.476 in span, numbers list, and screenshot (p. 22)"
+     },
+     {
+      "number": "10",
+      "found_in": "span",
+      "where": "10 questions in span, numbers list, and screenshot (p. 22)"
+     }
+    ],
+    "fidelity_problems": [
+     "dataset misnamed as SPIRIT-CONSORT-TM instead of SPIRIT-CONSORT-ELM",
+     "higher cost claim is not in the quoted span or screenshot",
+     "comparator called task-specific retrieval instead of default retrieval method"
+    ],
+    "verdict": "rewrite",
+    "proposal": "An unnamed model checking reporting in 5 trial-report pairs from SPIRIT-CONSORT-ELM scored lower with full text than with the default retrieval method (F1 score 0.476 across 10 questions).",
+    "changes": [
+     {
+      "old": "from SPIRIT-CONSORT-TM",
+      "new": "from SPIRIT-CONSORT-ELM",
+      "reason": "SPIRIT-CONSORT-ELM is the dataset in R while SPIRIT-CONSORT-TM is the retrieval pipeline"
+     },
+     {
+      "old": " and cost more",
+      "new": "",
+      "reason": "higher cost is not supported by the quoted span or screenshot"
+     },
+     {
+      "old": "task-specific retrieval",
+      "new": "the default retrieval method",
+      "reason": "matches wording in the quoted span"
+     }
+    ],
+    "note": "Fixed the dataset name to SPIRIT-CONSORT-ELM, removed the cost claim absent from the quote, and aligned the comparator wording with the quote.",
+    "accepted": false,
+    "changes_reproduce_rewrite": true,
+    "writing_rules_after": {
+     "chars": 188,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [
+      "SPIRIT"
+     ],
+     "caps_ok": false,
+     "has_quote": true,
+     "link_reasons_ok": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "dm_after": {
+     "means": {
+      "fidelity": 0.825,
+      "numbers_in_source": 0.935
+     },
+     "score": 0.825,
+     "spread": 0.269
+    }
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F22",
+    "details": [
+     {
+      "detail": "An unnamed model checking reporting in 5 trial-report pairs from SPIRIT-CONSORT-TM scored lower and cost more with full text than with task-specific retrieval",
+      "verdict": "supported",
+      "words": "These experiments were conducted on a small subset (5 article pairs and 10 questions). Both approaches performed markedly worse than the default retrieval method; while incurring substantially higher cost"
+     },
+     {
+      "detail": "F1 score 0.476 across 10 questions",
+      "verdict": "supported",
+      "words": "the full-text approach achieved an F1 score of 0.476"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F23": {
+   "node": {
+    "id": "E-F23",
+    "type": "EVD",
+    "source_id": "F23",
+    "tier": "secondary",
+    "statement": "An unnamed model checking 5 SPIRIT-CONSORT-TM trial-report pairs scored higher when it found snippets first than when it answered from full text, but still trailed task-specific retrieval (F1 score 0.591 vs. 0.476).",
+    "quote": "while prompting the LLM to identify relevant text first improved the F1 score to 0.591. As these approaches yielded lower performance while incurring substantially higher cost, we did not extend them to the full test set.",
+    "page": 22,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F4"
+    ],
+    "link_reasons": {
+     "E-F1": "Asking the language model to find evidence first did not match the default retrieval method.",
+     "E-F4": "The pilot adds a comparison with model-selected evidence to the contrast between evidence sources."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 215,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.211,
+     "numbers_in_source": 0.13
+    },
+    "score": 0.13,
+    "spread": 0.515
+   },
+   "rework": {
+    "model": "gemini-4-neon",
+    "original": "An unnamed model checking 5 SPIRIT-CONSORT-TM trial-report pairs scored higher when it found snippets first than when it answered from full text, but still trailed task-specific retrieval (F1 score 0.591 vs. 0.476).",
+    "dm_before": {
+     "means": {
+      "fidelity": 0.211,
+      "numbers_in_source": 0.13
+     },
+     "score": 0.13,
+     "spread": 0.515
+    },
+    "numbers": [
+     {
+      "number": "5",
+      "found_in": "numbers_list",
+      "where": "Subset pairs = 5, Discussion text, p. 22"
+     },
+     {
+      "number": "0.591",
+      "found_in": "span",
+      "where": "highlighted span, Numbers list, and screenshot, p. 22"
+     },
+     {
+      "number": "0.476",
+      "found_in": "screenshot",
+      "where": "screenshot text immediately before the highlighted span, p. 22"
+     }
+    ],
+    "fidelity_problems": [
+     "F1 scores (0.591 vs. 0.476) placed after task-specific retrieval instead of the two prompting approaches",
+     "SPIRIT-CONSORT-TM attributed to the trial-report pairs instead of the task-specific retrieval system"
+    ],
+    "verdict": "rewrite",
+    "proposal": "An unnamed model checking 5 trial-report pairs scored higher when it found snippets first than when it answered from full text (F1 score 0.591 vs. 0.476), but still trailed task-specific SPIRIT-CONSORT-TM retrieval.",
+    "changes": [
+     {
+      "old": "5 SPIRIT-CONSORT-TM trial-report pairs",
+      "new": "5 trial-report pairs",
+      "reason": "SPIRIT-CONSORT-TM is the retrieval system, not the trial-report pairs"
+     },
+     {
+      "old": "answered from full text, but still trailed task-specific retrieval (F1 score 0.591 vs. 0.476).",
+      "new": "answered from full text (F1 score 0.591 vs. 0.476), but still trailed task-specific SPIRIT-CONSORT-TM retrieval.",
+      "reason": "attach F1 scores to the two prompting methods and name SPIRIT-CONSORT-TM as the retrieval system"
+     }
+    ],
+    "note": "Moved the F1 comparison (0.591 vs. 0.476; 0.476 is visible in the screenshot just before the highlighted span) to the two prompting methods and moved SPIRIT-CONSORT-TM to the retrieval system.",
+    "accepted": false,
+    "changes_reproduce_rewrite": true,
+    "writing_rules_after": {
+     "chars": 215,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [
+      "SPIRIT"
+     ],
+     "caps_ok": false,
+     "has_quote": true,
+     "link_reasons_ok": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "dm_after": {
+     "means": {
+      "fidelity": 0.31,
+      "numbers_in_source": 0.099
+     },
+     "score": 0.099,
+     "spread": 0.787
+    }
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F23",
+    "details": [
+     {
+      "detail": "An unnamed model checking 5 SPIRIT-CONSORT-TM trial-report pairs scored higher when it found snippets first than when it answered from full text, but still trailed task-specific retrieval",
+      "verdict": "supported",
+      "words": "while prompting the LLM to identify relevant text first improved the F1 score to 0.591. As these approaches yielded lower performance while incurring substantially higher cost"
+     },
+     {
+      "detail": "F1 score 0.591 vs. 0.476",
+      "verdict": "supported",
+      "words": "the full-text approach achieved an F1 score of 0.476, while prompting the LLM to identify relevant text first improved the F1 score to 0.591."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F24": {
+   "node": {
+    "id": "E-F24",
+    "type": "EVD",
+    "source_id": "F24",
+    "tier": "secondary",
+    "statement": "GPT-5 checking 40 SPIRIT-CONSORT-TM trial reports handled explicit reporting checks better than questions that needed context, and wrong answers carried over to follow-up questions.",
+    "quote": "On the other hand, models struggle with questions that require deeper contextual reasoning over the retrieved relevant text snippet.",
+    "page": 23,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1"
+    ],
+    "link_reasons": {
+     "E-F1": "The error analysis explains which kinds of reporting judgments the overall score masks."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "proposed_clm": {
+     "clm": "C-C6",
+     "stance": "supports",
+     "why": "Struggles with contextual questions show need for more reliability"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 181,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.675,
+     "numbers_in_source": 0.333
+    },
+    "score": 0.333,
+    "spread": 0.56
+   },
+   "rework": {
+    "model": "gemini-4-neon",
+    "original": "GPT-5 checking 40 SPIRIT-CONSORT-TM trial reports handled explicit reporting checks better than questions that needed context, and wrong answers carried over to follow-up questions.",
+    "dm_before": {
+     "means": {
+      "fidelity": 0.675,
+      "numbers_in_source": 0.333
+     },
+     "score": 0.333,
+     "spread": 0.56
+    },
+    "numbers": [
+     {
+      "number": "40",
+      "found_in": "nowhere",
+      "where": "in finding PICOST P, not in spans, numbers_list, or screenshot"
+     }
+    ],
+    "fidelity_problems": [],
+    "verdict": "ok",
+    "proposal": "",
+    "changes": [],
+    "note": "The statement matches the finding, PICOST, and spans; 40 comes from PICOST (P) rather than the page 23 qualitative analysis spans or empty numbers list, which caused the low numbers_in_source score.",
+    "accepted": false
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F24",
+    "details": [
+     {
+      "detail": "GPT-5 checking 40 SPIRIT-CONSORT-TM trial reports handled explicit reporting checks better than questions that needed context",
+      "verdict": "supported",
+      "words": "On the other hand, models struggle with questions that require deeper contextual reasoning over the retrieved relevant text snippet."
+     },
+     {
+      "detail": "wrong answers carried over to follow-up questions",
+      "verdict": "supported",
+      "words": "We also observed a number of error cases where conditional questions are affected by incorrect responses to the questions that they depend on."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F25": {
+   "node": {
+    "id": "E-F25",
+    "type": "EVD",
+    "source_id": "F25",
+    "tier": "secondary",
+    "statement": "GPT-5 checking trial research reports cost more per report through its application interface than Qwen-2.5 through Together AI (about $1.45 vs. $0.45).",
+    "quote": "For individual articles, API-based use is relatively inexpensive ($1.45 for GPT-5 vs. $0.45 for Qwen-2.5 via the Together AI API; https://www.together.ai).",
+    "page": 24,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2"
+    ],
+    "link_reasons": {
+     "E-F1": "The hosted price shows the per-report cost of using GPT-5 for this benchmark task.",
+     "E-F2": "The hosted price gives a deployment cost for Qwen-2.5 distinct from running it locally."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "proposed_clm": {
+     "clm": "C-C2b",
+     "stance": "supports",
+     "why": "Cheaper Qwen makes smaller open models a practical alternative"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 151,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.709,
+     "numbers_in_source": 0.96
+    },
+    "score": 0.709,
+    "spread": 0.077
+   },
+   "rework": {
+    "model": "gemini-4-neon",
+    "original": "GPT-5 checking trial research reports from SPIRIT-CONSORT-TM cost more per report through its application interface than Qwen-2.5 through Together AI (about $1.45 vs. $0.45).",
+    "dm_before": {
+     "means": {
+      "fidelity": 0.448,
+      "numbers_in_source": 0.933
+     },
+     "score": 0.448,
+     "spread": 0.102
+    },
+    "numbers": [
+     {
+      "number": "$1.45",
+      "found_in": "span",
+      "where": "Quoted span, screenshot, and numbers_list (GPT-5 API cost, printed page 24)"
+     },
+     {
+      "number": "$0.45",
+      "found_in": "span",
+      "where": "Quoted span, screenshot, and numbers_list (Qwen-2.5 Together AI API cost, printed page 24)"
+     }
+    ],
+    "fidelity_problems": [
+     "Unsupported dataset name SPIRIT-CONSORT-TM not present in the source material"
+    ],
+    "verdict": "rewrite",
+    "proposal": "GPT-5 checking trial research reports cost more per report through its application interface than Qwen-2.5 through Together AI (about $1.45 vs. $0.45).",
+    "changes": [
+     {
+      "old": " from SPIRIT-CONSORT-TM",
+      "new": "",
+      "reason": "Remove dataset name not supported by the finding, span, or screenshot"
+     }
+    ],
+    "note": "Removed the unsupported dataset name SPIRIT-CONSORT-TM while keeping the verified per-article API costs ($1.45 vs. $0.45) intact.",
+    "accepted": true,
+    "changes_reproduce_rewrite": true,
+    "writing_rules_after": {
+     "chars": 151,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "link_reasons_ok": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "dm_after": {
+     "means": {
+      "fidelity": 0.709,
+      "numbers_in_source": 0.96
+     },
+     "score": 0.709,
+     "spread": 0.077
+    }
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F25",
+    "details": [
+     {
+      "detail": "GPT-5 checking trial research reports from SPIRIT-CONSORT-TM cost more per report through its application interface than Qwen-2.5 through Together AI",
+      "verdict": "supported",
+      "words": "For individual articles, API-based use is relatively inexpensive ($1.45 for GPT-5 vs. $0.45 for Qwen-2.5 via the Together AI API"
+     },
+     {
+      "detail": "about $1.45 vs. $0.45",
+      "verdict": "supported",
+      "words": "$1.45 for GPT-5 vs. $0.45 for Qwen-2.5"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F26": {
+   "node": {
+    "id": "E-F26",
+    "type": "EVD",
+    "source_id": "F26",
+    "tier": "tertiary",
+    "statement": "The SPIRIT-CONSORT-ELM trial-report benchmark used more check-one than check-all questions, and more questions applied to both report types than to either alone (85 vs. 34; 76 both vs. 15 protocol-only and 28 results-only).",
+    "quote": "Of 119 questions, 85 (71%) are “check-one”and 34 (29%) are “check-all-that-apply” questions.",
+    "page": 13,
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "link_reasons": {},
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 223,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.918,
+     "numbers_in_source": 0.962
+    },
+    "score": 0.918,
+    "spread": 0.114
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F26",
+    "details": [
+     {
+      "detail": "The SPIRIT-CONSORT-ELM trial-report benchmark used more check-one than check-all questions (85 vs. 34)",
+      "verdict": "supported",
+      "words": "Of 119 questions, 85 (71%) are “check-one”and 34 (29%) are “check-all-that-apply” questions."
+     },
+     {
+      "detail": "more questions applied to both report types than to either alone (76 both vs. 15 protocol-only and 28 results-only)",
+      "verdict": "supported",
+      "words": "Protocol-only 15 (13%); Results-only 28 (24%); Both 76 (64%)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F27": {
+   "node": {
+    "id": "E-F27",
+    "type": "EVD",
+    "source_id": "F27",
+    "tier": "tertiary",
+    "statement": "In 200 SPIRIT-CONSORT-ELM trial reports, experts found participant inclusion criteria far more often than information on sharing or accessing code (200 vs. 7 reports).",
+    "quote": "In the most extreme case, only seven articles (3.5%) reported code sharing and access, resulting in 96.5% of articles being automatically coded as “Not reported”. Overall, only the item “participant inclusion criteria” was reported in all 200 articles.",
+    "page": 14,
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "link_reasons": {},
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "proposed_clm": {
+     "clm": "C-C1a",
+     "stance": "supports",
+     "why": "Detail-level coding reveals very uneven reporting by item"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 167,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.929,
+     "numbers_in_source": 0.963
+    },
+    "score": 0.929,
+    "spread": 0.077
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F27",
+    "details": [
+     {
+      "detail": "In 200 SPIRIT-CONSORT-ELM trial reports, experts found participant inclusion criteria far more often than information on sharing or accessing code (200 vs. 7 reports)",
+      "verdict": "supported",
+      "words": "only seven articles (3.5%) reported code sharing and access... Overall, only the item “participant inclusion criteria” was reported in all 200 articles."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F28": {
+   "node": {
+    "id": "E-F28",
+    "type": "EVD",
+    "source_id": "F28",
+    "tier": "tertiary",
+    "statement": "The 119 SPIRIT-CONSORT-ELM trial-report questions fully covered more than half of the updated SPIRIT items but fewer than half of the updated CONSORT items (19 of 37 vs. 12 of 28).",
+    "quote": "Comparison of our framework with these updated checklists showed that that 19 of 37 checklist items were fully represented and 18 were partially represented across 119 questions. For CONSORT 2025, 12 of 28 items were fully addressed and 16 were partially addressed.",
+    "page": 19,
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "link_reasons": {},
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "proposed_clm": {
+     "clm": "C-C1a",
+     "stance": "supports",
+     "why": "Shows the detailed question set maps to individual checklist items"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 180,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.927,
+     "numbers_in_source": 0.953
+    },
+    "score": 0.927,
+    "spread": 0.078
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F28",
+    "details": [
+     {
+      "detail": "The 119 SPIRIT-CONSORT-ELM trial-report questions fully covered more than half of the updated SPIRIT items but fewer than half of the updated CONSORT items (19 of 37 vs. 12 of 28)",
+      "verdict": "supported",
+      "words": "19 of 37 checklist items were fully represented and 18 were partially represented across 119 questions. For CONSORT 2025, 12 of 28 items were fully addressed and 16 were partially addressed."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "Q-Q1": {
+   "node": {
+    "id": "Q-Q1",
+    "type": "QUE",
+    "source_id": "Q1",
+    "title": "How completely do randomized trial protocols and results reports describe each required reporting detail?",
+    "original_wording": "To address this gap, we extended SPIRIT-CONSORT-TM by incorporating element-level annotations and using them to assess reporting completeness (SPIRIT-CONSORT-ELM).",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 105,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "approved by JP"
+  },
+  "Q-Q2": {
+   "node": {
+    "id": "Q-Q2",
+    "type": "QUE",
+    "source_id": "Q2",
+    "title": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines?",
+    "original_wording": "We then developed an automated pipeline for element-level assessment using SPIRIT-CONSORT-ELM.",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 87,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "approved by JP"
+  },
+  "Q-Q3": {
+   "node": {
+    "id": "Q-Q3",
+    "type": "QUE",
+    "source_id": "Q3",
+    "title": "How completely do randomized trial reports describe each required reporting detail?",
+    "original_wording": "In this study, we assess the completeness of RCT publications at the element level.",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 83,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "approved by JP"
+  },
+  "Q-Q4": {
+   "node": {
+    "id": "Q-Q4",
+    "type": "QUE",
+    "source_id": "Q4",
+    "title": "How accurately can LLMs judge whether randomized trial reports include the details their guidelines require?",
+    "original_wording": "We evaluated the feasibility of automating element-level assessment by prompting two LLMs (proprietary GPT-5 and open-weight Qwen-2.5) to answer each question using item-related text annotated by experts or extracted by prior models.",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 108,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "approved by JP"
+  },
+  "C-C1a": {
+   "node": {
+    "id": "C-C1a",
+    "type": "CLM",
+    "source_id": "C1",
+    "statement": "Benchmarks for trial reporting can assess individual details rather than whole checklist items.",
+    "quote": "This study presents, to our knowledge, the first dataset and automated framework for assessing element-level reporting completeness in RCT publications.",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q3"
+    ],
+    "supports": [
+     "E-F5",
+     "E-F26"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The benchmark breaks reporting requirements into details that can be checked in protocols and results reports.",
+     "Q-Q3": "The benchmark measures completeness at a finer level than whole checklist items.",
+     "E-F5": "The annotated corpus shows that reporting can be assessed detail by detail.",
+     "E-F26": "The question inventory shows how individual reporting details were made assessable."
+    },
+    "link_checked": true,
+    "link_doubts": {},
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "link_stance": {
+     "Q-Q1": {
+      "stance": "supports",
+      "why": "Claim is about a benchmark method, not how complete trial reports actually are",
+      "by": "Opus 5.5"
+     },
+     "Q-Q3": {
+      "stance": "supports",
+      "why": "Benchmark for element-level assessment does not itself report completeness levels",
+      "by": "Opus 5.5"
+     },
+     "E-F5": {
+      "stance": "supports",
+      "why": "Annotated dataset has question-level answers for each report"
+     },
+     "E-F26": {
+      "stance": "supports",
+      "why": "Benchmark is built from detailed individual questions"
+     }
+    },
+    "jp_link_review": {
+     "Q-Q1": {
+      "decision": "keep",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 weak: Claim is about a benchmark method, not how complete trial reports actually are"
+     },
+     "Q-Q3": {
+      "decision": "keep",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 weak: Benchmark for element-level assessment does not itself report completeness levels"
+     }
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 95,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C1a",
+    "details": [
+     {
+      "detail": "Benchmarks for trial reporting can assess individual details rather than whole checklist items",
+      "verdict": "supported",
+      "words": "This study presents, to our knowledge, the first dataset and automated framework for assessing element-level reporting completeness in RCT publications."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "C-C1b": {
+   "node": {
+    "id": "C-C1b",
+    "type": "CLM",
+    "source_id": "C1",
+    "statement": "Detailed expert judgments provide enough data to develop and test models that assess trial reporting.",
+    "quote": "the corpus includes more than 19,000 judgments, providing sufficient scale for the development and evaluation of fine-grained assessment models.",
+    "answers_QUE": [],
+    "supports": [
+     "E-F5",
+     "E-F6"
+    ],
+    "link_reasons": {
+     "E-F5": "The annotated corpus supplies the detailed judgments used to develop and test the assessment.",
+     "E-F6": "Independent expert agreement helps establish how dependable the benchmark judgments are."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "link_stance": {
+     "E-F5": {
+      "stance": "supports",
+      "why": "Many annotated questions give enough data for model work"
+     },
+     "E-F6": {
+      "stance": "supports",
+      "why": "Reconciled labels are more consistent, so a sound test standard"
+     }
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 101,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C1b",
+    "details": [
+     {
+      "detail": "Detailed expert judgments provide enough data to develop and test models that assess trial reporting",
+      "verdict": "supported",
+      "words": "the corpus includes more than 19,000 judgments, providing sufficient scale for the development and evaluation of fine-grained assessment models."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "C-C2a": {
+   "node": {
+    "id": "C-C2a",
+    "type": "CLM",
+    "source_id": "C2",
+    "statement": "LLMs judge individual trial reporting details reasonably well with or without a worked example.",
+    "quote": "Experiments show that LLMs can answer fine-grained, multiple-choice questions about RCT reporting with reasonable performance in both zero-shot (F1: 0.822) and one-shot settings (F1: 0.830).",
+    "answers_QUE": [
+     "Q-Q2",
+     "Q-Q4"
+    ],
+    "supports": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F13"
+    ],
+    "link_reasons": {
+     "Q-Q2": "The claim describes how accurately models assess reporting guidelines with and without an example.",
+     "Q-Q4": "The models answered questions about individual reporting details rather than whole checklist items.",
+     "E-F1": "GPT-5 agreed reasonably well with experts without a worked example.",
+     "E-F2": "Qwen-2.5 provides another zero-shot comparison against expert labels.",
+     "E-F3": "The majority-class baseline shows that always choosing the common response scored lower.",
+     "E-F13": "A single semantically matched example slightly improved the default F1 score."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "link_stance": {
+     "Q-Q2": {
+      "stance": "supports",
+      "why": "Says LLMs judge reporting details reasonably well"
+     },
+     "Q-Q4": {
+      "stance": "supports",
+      "why": "Says LLMs judge reporting details reasonably well"
+     },
+     "E-F1": {
+      "stance": "supports",
+      "why": "Zero-shot GPT-5 matched expert ratings well"
+     },
+     "E-F2": {
+      "stance": "supports",
+      "why": "Qwen-2.5 also judged reporting reasonably well zero-shot"
+     },
+     "E-F3": {
+      "stance": "supports",
+      "why": "LLMs beat the majority baseline, so they add real skill"
+     },
+     "E-F13": {
+      "stance": "supports",
+      "why": "One-shot example gave good scores, slightly above zero-shot"
+     }
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 95,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C2a",
+    "details": [
+     {
+      "detail": "LLMs judge individual trial reporting details reasonably well with or without a worked example",
+      "verdict": "supported",
+      "words": "Experiments show that LLMs can answer fine-grained, multiple-choice questions about RCT reporting with reasonable performance in both zero-shot (F1: 0.822) and one-shot settings (F1: 0.830)."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "C-C2b": {
+   "node": {
+    "id": "C-C2b",
+    "type": "CLM",
+    "source_id": "C2",
+    "statement": "Smaller open-weight models can approach higher-capacity proprietary models at judging trial reporting.",
+    "quote": "The higher-capacity GPT-5 model performs slightly better than the smaller Qwen-2.5 model, though the differences are modest and confidence intervals overlap.",
+    "answers_QUE": [
+     "Q-Q2",
+     "Q-Q4"
+    ],
+    "supports": [
+     "E-F1",
+     "E-F2",
+     "E-F18"
+    ],
+    "link_reasons": {
+     "Q-Q2": "It describes how closely different classes of model can match each other on guideline assessment.",
+     "Q-Q4": "It compares model performance on the same set of trial reporting questions.",
+     "E-F1": "GPT-5 provides the higher-capacity proprietary comparator.",
+     "E-F2": "Qwen-2.5 provides the smaller open-weight comparator on the same benchmark.",
+     "E-F18": "The open-weight model tied or beat the proprietary model on some questions despite trailing overall."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "link_stance": {
+     "Q-Q2": {
+      "stance": "supports",
+      "why": "Says smaller models come close to larger ones, so accuracy holds"
+     },
+     "Q-Q4": {
+      "stance": "supports",
+      "why": "Says smaller models come close to larger ones, so accuracy holds"
+     },
+     "E-F1": {
+      "stance": "supports",
+      "why": "GPT-5 is the strong reference, only slightly above Qwen"
+     },
+     "E-F2": {
+      "stance": "supports",
+      "why": "Qwen scored close to GPT-5"
+     },
+     "E-F18": {
+      "stance": "supports",
+      "why": "Qwen beat or tied GPT-5 on many questions"
+     }
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 102,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C2b",
+    "details": [
+     {
+      "detail": "Smaller open-weight models can approach higher-capacity proprietary models at judging trial reporting",
+      "verdict": "supported",
+      "words": "The higher-capacity GPT-5 model performs slightly better than the smaller Qwen-2.5 model, though the differences are modest and confidence intervals overlap."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "C-C3": {
+   "node": {
+    "id": "C-C3",
+    "type": "CLM",
+    "source_id": "C3",
+    "statement": "Task-specific retrieval helps assess trial reporting more than asking a general-purpose LLM to find evidence.",
+    "quote": "This finding suggests that task-specific models offer clear advantages for evidence retrieval in fine-grained RCT reporting assessment, whereas general-purpose LLMs appear less capable of performing this step reliably.",
+    "answers_QUE": [
+     "Q-Q2",
+     "Q-Q4"
+    ],
+    "supports": [
+     "E-F1",
+     "E-F4",
+     "E-F22",
+     "E-F23"
+    ],
+    "link_reasons": {
+     "Q-Q2": "It identifies evidence retrieval as one factor in the accuracy of reporting assessments.",
+     "Q-Q4": "It explains why how the model finds trial-report passages matters to its judgments.",
+     "E-F1": "The default system shows what the reporting assessment achieved using task-specific retrieval.",
+     "E-F4": "Higher scores with expert-selected snippets show how strongly judgments depend on the evidence supplied.",
+     "E-F22": "Direct full-text prompting scored lower than task-specific retrieval in the pilot.",
+     "E-F23": "Asking the model to find relevant text first still scored below task-specific retrieval."
+    },
+    "link_checked": true,
+    "link_doubts": {},
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "link_stance": {
+     "Q-Q2": {
+      "stance": "supports",
+      "why": "Covers only the retrieval step of LLM assessment accuracy, a partial answer",
+      "by": "Opus 5.5"
+     },
+     "Q-Q4": {
+      "stance": "supports",
+      "why": "Retrieval-step finding bears only partly on how accurately LLMs judge trial reporting",
+      "by": "Opus 5.5"
+     },
+     "E-F1": {
+      "stance": "supports",
+      "why": "Baseline scores alone give no retrieval comparison; only usable as part of one",
+      "by": "Opus 5.5"
+     },
+     "E-F4": {
+      "stance": "supports",
+      "why": "Better scores with expert snippets show retrieval quality matters, but not task-specific vs LLM",
+      "by": "Opus 5.5"
+     },
+     "E-F22": {
+      "stance": "supports",
+      "why": "Full text did worse than task-specific retrieval"
+     },
+     "E-F23": {
+      "stance": "supports",
+      "why": "LLM-found snippets still trailed task-specific retrieval"
+     }
+    },
+    "jp_link_review": {
+     "Q-Q2": {
+      "decision": "keep",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 weak: Covers only the retrieval step of LLM assessment accuracy, a partial answer"
+     },
+     "Q-Q4": {
+      "decision": "keep",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 weak: Retrieval-step finding bears only partly on how accurately LLMs judge trial reporting"
+     },
+     "E-F1": {
+      "decision": "keep",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 weak: Baseline scores alone give no retrieval comparison; only usable as part of one"
+     },
+     "E-F4": {
+      "decision": "keep",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 weak: Better scores with expert snippets show retrieval quality matters, but not task-specific vs LLM"
+     }
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 109,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C3",
+    "details": [
+     {
+      "detail": "Task-specific retrieval helps assess trial reporting more than asking a general-purpose LLM to find evidence",
+      "verdict": "supported",
+      "words": "This finding suggests that task-specific models offer clear advantages for evidence retrieval in fine-grained RCT reporting assessment, whereas general-purpose LLMs appear less capable of performing this step reliably."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "C-C4a": {
+   "node": {
+    "id": "C-C4a",
+    "type": "CLM",
+    "source_id": "C4",
+    "statement": "Chain-of-thought prompts make it easier to see how textual evidence leads to a reporting judgment.",
+    "quote": "CoT prompting improves transparency by making explicit how textual evidence leads to specific reporting assessments",
+    "answers_QUE": [],
+    "supports": [],
+    "link_reasons": {},
+    "link_checked": true,
+    "link_doubts": {},
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "link_stance": {
+     "E-F1": {
+      "stance": "supports",
+      "why": "Default setup uses reasoning steps and still performs well; weak link"
+     },
+     "E-F9": {
+      "stance": "supports",
+      "why": "Reasoning adds little to scores, so its value is transparency"
+     }
+    },
+    "jp_link_review": {
+     "E-F1": {
+      "decision": "remove",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 remove: Overall accuracy scores say nothing about chain-of-thought transparency"
+     },
+     "E-F9": {
+      "decision": "remove",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 remove: Compares accuracy, time and cost without CoT, not transparency"
+     }
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 98,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C4a",
+    "details": [
+     {
+      "detail": "Chain-of-thought prompts make it easier to see how textual evidence leads to a reporting judgment",
+      "verdict": "supported",
+      "words": "Overall, these observations suggest that CoT prompting improves transparency by making explicit how textual evidence leads to specific reporting assessments"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "C-C4b": {
+   "node": {
+    "id": "C-C4b",
+    "type": "CLM",
+    "source_id": "C4",
+    "statement": "Chain-of-thought prompts produce only small gains in how accurately LLMs assess trial reporting.",
+    "quote": "although its overall impact on performance appears limited, as mentioned above.",
+    "answers_QUE": [
+     "Q-Q2",
+     "Q-Q4"
+    ],
+    "supports": [
+     "E-F1",
+     "E-F9"
+    ],
+    "link_reasons": {
+     "Q-Q2": "It explains how much an explicit reasoning prompt improved alignment judgments.",
+     "Q-Q4": "It qualifies the accuracy gain from prompting the model to explain its trial reporting judgments.",
+     "E-F1": "The default prompt provides the score with chain-of-thought.",
+     "E-F9": "Removing chain-of-thought only slightly lowered the assessment scores."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "link_stance": {
+     "Q-Q2": {
+      "stance": "refutes",
+      "why": "Reports only small accuracy gains from chain of thought, a shortfall"
+     },
+     "Q-Q4": {
+      "stance": "refutes",
+      "why": "Reports only small accuracy gains from chain of thought, a shortfall"
+     },
+     "E-F1": {
+      "stance": "supports",
+      "why": "Score is only slightly above the no-reasoning run"
+     },
+     "E-F9": {
+      "stance": "supports",
+      "why": "Dropping chain of thought cost only a small drop in scores"
+     }
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 96,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C4b",
+    "details": [
+     {
+      "detail": "Chain-of-thought prompts produce only small gains in how accurately LLMs assess trial reporting",
+      "verdict": "supported",
+      "words": "although its overall impact on performance appears limited, as mentioned above."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "C-C5": {
+   "node": {
+    "id": "C-C5",
+    "type": "CLM",
+    "source_id": "C5",
+    "statement": "With refinement, LLMs could help human assessors check how completely trials are reported.",
+    "quote": "Although still below inter-annotator agreement on this set (0.841), these results suggest that, with some refinement, the automated approach could effectively support semi-automated assessment workflows.",
+    "answers_QUE": [
+     "Q-Q2",
+     "Q-Q4"
+    ],
+    "supports": [
+     "E-F20",
+     "E-F21"
+    ],
+    "link_reasons": {
+     "Q-Q2": "It interprets model accuracy in terms of a possible supporting role for guideline checks.",
+     "Q-Q4": "It considers what the agreement with trial-report experts means for using a model as a second assessor.",
+     "E-F20": "The automated model showed agreement with consensus but fell short of independent expert agreement.",
+     "E-F21": "Expert-selected text improved the model's agreement with the reconciled labels."
+    },
+    "link_checked": true,
+    "link_doubts": {},
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "link_stance": {
+     "Q-Q2": {
+      "stance": "supports",
+      "why": "Near-expert agreement answers how accurately LLMs assess guideline alignment",
+      "by": "Opus 5.5"
+     },
+     "Q-Q4": {
+      "stance": "supports",
+      "why": "Directly addresses LLM accuracy in judging trial reporting details",
+      "by": "Opus 5.5"
+     },
+     "E-F20": {
+      "stance": "supports",
+      "why": "Below human agreement now, but close enough to help with refinement"
+     },
+     "E-F21": {
+      "stance": "supports",
+      "why": "Better snippets raised agreement, showing a path to useful support"
+     }
+    },
+    "jp_link_review": {
+     "Q-Q2": {
+      "decision": "keep",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 keep: Near-expert agreement answers how accurately LLMs assess guideline alignment"
+     },
+     "Q-Q4": {
+      "decision": "keep",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 keep: Directly addresses LLM accuracy in judging trial reporting details"
+     }
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 90,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C5",
+    "details": [
+     {
+      "detail": "With refinement, LLMs could help human assessors check how completely trials are reported",
+      "verdict": "supported",
+      "words": "these results suggest that, with some refinement, the automated approach could effectively support semi-automated assessment workflows."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "C-C6": {
+   "node": {
+    "id": "C-C6",
+    "type": "CLM",
+    "source_id": "C6",
+    "statement": "LLMs can check individual trial reporting details, but they need to be more reliable for routine use.",
+    "quote": "LLM performance indicates that automating element-level reporting assessment is feasible, although further improvements may be needed to achieve higher reliability and practical use.",
+    "answers_QUE": [
+     "Q-Q2",
+     "Q-Q4"
+    ],
+    "supports": [
+     "E-F1",
+     "E-F2",
+     "E-F4",
+     "E-F6"
+    ],
+    "link_reasons": {
+     "Q-Q2": "It distinguishes demonstrated guideline assessment from the reliability needed in practice.",
+     "Q-Q4": "It summarizes what the models can do on individual trial reporting checks and where they still fall short.",
+     "E-F1": "GPT-5's scores show that it can assess reporting details but does not always match expert labels.",
+     "E-F2": "Qwen-2.5 shows that the task is also feasible for a smaller open-weight model.",
+     "E-F4": "Expert-selected snippets improved model performance, showing room to improve retrieval.",
+     "E-F6": "Disagreement between experts puts the reliability of model judgments in context."
+    },
+    "link_checked": true,
+    "link_doubts": {},
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "link_stance": {
+     "Q-Q2": {
+      "stance": "supports",
+      "why": "LLMs can check details, though reliability needs work"
+     },
+     "Q-Q4": {
+      "stance": "supports",
+      "why": "LLMs can check details, though reliability needs work"
+     },
+     "E-F1": {
+      "stance": "supports",
+      "why": "Good but imperfect agreement shows feasibility and room to improve"
+     },
+     "E-F2": {
+      "stance": "supports",
+      "why": "Decent but imperfect scores fit feasible yet not reliable enough"
+     },
+     "E-F4": {
+      "stance": "supports",
+      "why": "Shows higher reliability is reachable with better inputs"
+     },
+     "E-F5": {
+      "stance": "supports",
+      "why": "Large annotated base makes automated checking feasible; weak link"
+     },
+     "E-F6": {
+      "stance": "supports",
+      "why": "Human agreement is imperfect, so reliability is a real limit"
+     }
+    },
+    "jp_link_review": {
+     "E-F5": {
+      "decision": "remove",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 remove: Annotator response counts do not bear on LLM feasibility or reliability"
+     }
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 101,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C6",
+    "details": [
+     {
+      "detail": "LLMs can check individual trial reporting details, but they need to be more reliable for routine use",
+      "verdict": "supported",
+      "words": "LLM performance indicates that automating element-level reporting assessment is feasible, although further improvements may be needed to achieve higher reliability and practical use."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "V-V1": {
+   "node": {
+    "id": "V-V1",
+    "type": "CVT",
+    "source_id": "V1",
+    "limitation": "The corpus drew many judgments from relatively few trial reports, which may limit the variety of reporting patterns it represents.",
+    "quote": "First, although the corpus contains 19,500 element-level judgments, it is based on a relatively modest number of articles, which may limit the diversity of reporting patterns represented in the dataset.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F4",
+     "E-F5"
+    ],
+    "link_reasons": {
+     "E-F1": "GPT-5's scores may not generalize to reporting patterns absent from the test reports.",
+     "E-F2": "Qwen-2.5's scores come from a narrow set of trial reports despite the many judgments.",
+     "E-F4": "The advantage from expert snippets was measured on a limited set of trial reports.",
+     "E-F5": "The number of judgments does not reflect the number of distinct reports in the corpus."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 130,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V1",
+    "details": [
+     {
+      "detail": "The corpus drew many judgments from relatively few trial reports, which may limit the variety of reporting patterns it represents",
+      "verdict": "supported",
+      "words": "First, although the corpus contains 19,500 element-level judgments, it is based on a relatively modest number of articles, which may limit the diversity of reporting patterns represented in the dataset."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "V-V2": {
+   "node": {
+    "id": "V-V2",
+    "type": "CVT",
+    "source_id": "V2",
+    "limitation": "The benchmark does not establish that the automated reporting checks are reliable enough for routine use.",
+    "quote": "Second, the best-performing model achieved an overall F1 score of 0.822. Although this performance is encouraging, higher performance may be necessary for reliable real-world adoption.",
+    "applies_to": [
+     "E-F1",
+     "E-F2"
+    ],
+    "link_reasons": {
+     "E-F1": "The default GPT-5 result does not establish that the pipeline is ready for routine use.",
+     "E-F2": "Comparable benchmark performance does not establish that Qwen-2.5 is ready for routine use."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 105,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V2",
+    "details": [
+     {
+      "detail": "The benchmark does not establish that the automated reporting checks are reliable enough for routine use",
+      "verdict": "supported",
+      "words": "Second, the best-performing model achieved an overall F1 score of 0.822. Although this performance is encouraging, higher performance may be necessary for reliable real-world adoption."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "V-V3": {
+   "node": {
+    "id": "V-V3",
+    "type": "CVT",
+    "source_id": "V3",
+    "limitation": "Checking each report through many separate questions can make inference computationally demanding.",
+    "quote": "Third, the computational cost might be substantial in practice, as 119 questions must be answered for a single article. Although we find that an open-weight model (Qwen-2.5) achieves performance comparable to the proprietary model (GPT-5), it still requires significant GPU resources and relatively long inference times with limited computational resources.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F13",
+     "E-F16"
+    ],
+    "link_reasons": {
+     "E-F1": "The default GPT-5 setup needs to answer separate questions for each report it checks.",
+     "E-F2": "The question workload makes local Qwen-2.5 inference demanding when computing resources are limited.",
+     "E-F13": "The per-report workload makes the time spent selecting a similar example relevant to deployment.",
+     "E-F16": "Expert snippets do not remove the per-question model workload."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 98,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V3",
+    "details": [
+     {
+      "detail": "Checking each report through many separate questions can make inference computationally demanding",
+      "verdict": "supported",
+      "words": "Third, the computational cost might be substantial in practice, as 119 questions must be answered for a single article."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "V-V4": {
+   "node": {
+    "id": "V-V4",
+    "type": "CVT",
+    "source_id": "V4",
+    "limitation": "The benchmark uses older reporting guidelines and does not fully cover the updated checklists.",
+    "quote": "Finally, the current framework is based on the SPIRIT 2013 and CONSORT 2010 reporting guidelines. While our framework covers most items in these updated checklists, a small number of additional questions would need to be incorporated to fully align with the updated guidelines.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F5",
+     "E-F28"
+    ],
+    "link_reasons": {
+     "E-F1": "GPT-5's benchmark scores do not demonstrate performance on all current checklist requirements.",
+     "E-F2": "Qwen-2.5 was scored against reporting requirements drawn from the older checklists.",
+     "E-F5": "The annotation coverage reflects the older versions of the reporting guidelines.",
+     "E-F28": "Partial coverage in the mapping identifies gaps in alignment with the updated checklists."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 94,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V4",
+    "details": [
+     {
+      "detail": "The benchmark uses older reporting guidelines and does not fully cover the updated checklists",
+      "verdict": "supported",
+      "words": "Finally, the current framework is based on the SPIRIT 2013 and CONSORT 2010 reporting guidelines. While our framework covers most items in these updated checklists, a small number of additional questions would need to be incorporated to fully align with the updated guidelines."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "V-V5": {
+   "node": {
+    "id": "V-V5",
+    "type": "CVT",
+    "source_id": "V5",
+    "limitation": "Some pre-extracted snippets lacked enough context for expert annotators to judge reporting without reading the full text.",
+    "quote": "Providing text snippets substantially accelerated the annotation process; however, there were a small number of cases in which the provided text did not provide sufficient context and the annotators needed to examine the full text to answer the questions.",
+    "applies_to": [
+     "E-F5",
+     "E-F6"
+    ],
+    "link_reasons": {
+     "E-F5": "Some reference labels required evidence beyond the pre-extracted text.",
+     "E-F6": "The experts sometimes needed to inspect full reports rather than rely on the supplied snippets."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 121,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V5",
+    "details": [
+     {
+      "detail": "Some pre-extracted snippets lacked enough context for expert annotators to judge reporting without reading the full text",
+      "verdict": "supported",
+      "words": "there were a small number of cases in which the provided text did not provide sufficient context and the annotators needed to examine the full text to answer the questions."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "V-V6": {
+   "node": {
+    "id": "V-V6",
+    "type": "CVT",
+    "source_id": "V6",
+    "limitation": "The automated assessment does not read figures or tables, where trial results may be reported.",
+    "quote": "One possible explanation is that CONSORT-specific questions often require assessing nuanced interpretations of trial results (10 of the 24 CONSORT-specific questions concern results) which are typically diffuse and lengthy in publications and might be presented in figures and tables that the current approach does not address.",
+    "applies_to": [
+     "E-F1",
+     "E-F8",
+     "E-F19"
+    ],
+    "link_reasons": {
+     "E-F1": "The default model may miss evidence that appears only in a figure or table.",
+     "E-F8": "Missing figure and table evidence may contribute to weaker scores on CONSORT questions.",
+     "E-F19": "Results questions exclusive to CONSORT may depend on evidence the system did not read."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 94,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V6",
+    "details": [
+     {
+      "detail": "The automated assessment does not read figures or tables, where trial results may be reported",
+      "verdict": "supported",
+      "words": "might be presented in figures and tables that the current approach does not address."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "V-V7": {
+   "node": {
+    "id": "V-V7",
+    "type": "CVT",
+    "source_id": "V7",
+    "limitation": "Chain-of-thought prompting adds time and cost for little improvement in reporting judgments.",
+    "quote": "Incorporating CoT reasoning into the prompt increased the response time by more than fivefold (0.44 vs. 2.35 minutes per article) and cost by more than threefold ($0.41 vs. $1.45 per article), while yielding a modest performance improvement (+1.0 pp). In this setting, the practical utility of CoT-style reasoning therefore appears limited.",
+    "applies_to": [
+     "E-F1",
+     "E-F9",
+     "E-F11",
+     "E-F12",
+     "E-F13"
+    ],
+    "link_reasons": {
+     "E-F1": "The default prompt incurred the time and cost of asking for explicit reasoning.",
+     "E-F9": "The prompt ablation shows what was saved by dropping explicit reasoning.",
+     "E-F11": "The random one-shot setup retained the chain-of-thought prompt.",
+     "E-F12": "The example-matching setup retained the chain-of-thought prompt.",
+     "E-F13": "The Qwen-matched example setup also retained the chain-of-thought prompt."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 92,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V7",
+    "details": [
+     {
+      "detail": "Chain-of-thought prompting adds time and cost for little improvement in reporting judgments",
+      "verdict": "supported",
+      "words": "Incorporating CoT reasoning into the prompt increased the response time by more than fivefold (0.44 vs. 2.35 minutes per article) and cost by more than threefold ($0.41 vs. $1.45 per article), while yielding a modest performance improvement (+1.0 pp)."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "V-V8": {
+   "node": {
+    "id": "V-V8",
+    "type": "CVT",
+    "source_id": "V8",
+    "limitation": "In the second-assessor test, humans received expert-selected sentences while the automated model received retrieved snippets.",
+    "quote": "Because the model relies on automatically identified text snippets as input, whereas human annotators used expert-annotated sentences, this comparison somewhat disadvantages the model.",
+    "applies_to": [
+     "E-F20"
+    ],
+    "link_reasons": {
+     "E-F20": "The unequal inputs mean the comparison reflects retrieval as well as assessment."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 125,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V8",
+    "details": [
+     {
+      "detail": "In the second-assessor test, humans received expert-selected sentences while the automated model received retrieved snippets",
+      "verdict": "supported",
+      "words": "Because the model relies on automatically identified text snippets as input, whereas human annotators used expert-annotated sentences, this comparison somewhat disadvantages the model."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "V-V9": {
+   "node": {
+    "id": "V-V9",
+    "type": "CVT",
+    "source_id": "V9",
+    "limitation": "The reported cost comparison does not include indirect infrastructure expenses such as server hosting.",
+    "quote": "† Reflects direct API costs only; indirect infrastructure costs (e.g., server hosting) are not included.",
+    "applies_to": [
+     "E-F2",
+     "E-F25"
+    ],
+    "link_reasons": {
+     "E-F2": "The direct cost figure does not account for the infrastructure needed to run Qwen-2.5 locally.",
+     "E-F25": "The per-report charges do not establish the full cost of operating either setup."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 102,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V9",
+    "details": [
+     {
+      "detail": "The reported cost comparison does not include indirect infrastructure expenses such as server hosting",
+      "verdict": "supported",
+      "words": "† Reflects direct API costs only; indirect infrastructure costs (e.g., server hosting) are not included."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  }
+ }
+}

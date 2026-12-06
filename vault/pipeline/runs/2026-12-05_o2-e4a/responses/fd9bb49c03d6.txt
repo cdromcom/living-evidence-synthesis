@@ -1,0 +1,67 @@
+{
+  "ratings": [
+    {
+      "signal": "train-dev-test",
+      "rating": "partial",
+      "page": 15,
+      "quote_start": "All classifiers are evaluated via 5-fold stratified",
+      "quote_end": "via 5-fold stratified cross-validation with random seed 42.",
+      "locator": "Appendix B.6, TF-IDF baselines",
+      "reason": "The paper reports stratified cross-validation for the supervised baselines and held-out few-shot examples for the LLMs, but does not describe a separate development split or an equivalent tuning procedure."
+    },
+    {
+      "signal": "confidence-intervals",
+      "rating": "addressed",
+      "page": 12,
+      "quote_start": "To quantify uncertainty in our reported metrics, we",
+      "quote_end": "resamples with replacement over the 1,000-abstract dataset.",
+      "locator": "Appendix B.2, Bootstrap Confidence Intervals; see Table B.3 on PDF page 13",
+      "reason": "The paper specifies the bootstrap procedure and reports 95% intervals for the key weighted F1 and false-positive-rate results under Basic prompting, although it does not tabulate intervals for all prompt comparisons."
+    },
+    {
+      "signal": "chance-corrected-metrics",
+      "rating": "not-addressed",
+      "page": 4,
+      "quote_start": "We use weighted F1 as the primary evaluation metric",
+      "quote_end": "while remaining sensitive to per-class precision and recall.",
+      "locator": "Section 4.1, Overall Model Performance",
+      "reason": "Weighted F1, macro F1, and accuracy are not chance-corrected, and Cohen’s kappa is reported only for annotator agreement, not model performance."
+    },
+    {
+      "signal": "data-leakage",
+      "rating": "partial",
+      "page": 17,
+      "quote_start": "The Few-Shot examples were constructed as illustrative cases",
+      "quote_end": "abstracts in our evaluation dataset, eliminating data leakage.",
+      "locator": "Appendix D, LLM Prompts for Causal Claim Classification",
+      "reason": "The authors checked whether the few-shot examples overlapped with the evaluation abstracts, but did not establish whether those abstracts appeared in the evaluated models’ training data."
+    },
+    {
+      "signal": "spin",
+      "rating": "partial",
+      "page": 9,
+      "quote_start": "Results show that all LLMs systematically produce",
+      "quote_end": "F1 is often associated with higher false-positive rate.",
+      "locator": "Section 7, Conclusion",
+      "reason": "The abstract’s main claims broadly match the results, but the conclusion generalizes a setting-dependent trade-off even though Gemini under Basic prompting has both the highest weighted F1 and the lowest false-positive rate among the Basic configurations."
+    },
+    {
+      "signal": "tripod-9b",
+      "rating": "partial",
+      "page": 17,
+      "quote_start": "The Few-Shot examples were constructed as illustrative cases",
+      "quote_end": "abstracts in our evaluation dataset, eliminating data leakage.",
+      "locator": "Appendix D, LLM Prompts for Causal Claim Classification",
+      "reason": "The paper describes the four few-shot examples at a high level and documents their separation from the benchmark, but does not fully describe their source or report what data, if any, were used to develop or tune the prompt templates."
+    },
+    {
+      "signal": "tripod-16c",
+      "rating": "not-reported",
+      "page": 12,
+      "quote_start": "Table A.1 reports the per-discipline distribution of",
+      "quote_end": "labelled causal and 26.0 % (n=260) non-causal.",
+      "locator": "Appendix A, Dataset Details, text preceding Table A.1",
+      "reason": "The paper reports the evaluation class distribution and the few-shot example counts separately, but does not compare development and evaluation distributions; stratified cross-validation is not such a comparison."
+    }
+  ]
+}

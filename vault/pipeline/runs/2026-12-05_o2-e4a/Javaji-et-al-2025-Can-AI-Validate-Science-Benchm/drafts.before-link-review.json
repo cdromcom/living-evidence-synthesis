@@ -1,0 +1,3107 @@
+{
+ "authors": {
+  "sol": {
+   "r0": {
+    "E-F1": {
+     "id": "E-F1",
+     "type": "EVD",
+     "source_id": "F1",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Claude 3.5 and Ministral-8B extracted claims from 100 AI and machine learning research reports, with Claude 3.5 matching human annotations better (best F1 score: 0.59 vs. 0.48).",
+     "quote": "Claude 3.5 0.59 0.62 0.60 0.42 0.33 0.66",
+     "page": 7
+    },
+    "E-F2": {
+     "id": "E-F2",
+     "type": "EVD",
+     "source_id": "F2",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "GPT-4-Turbo and Phi-3.5-MoE matched human annotations less well for evidence than for claims in AI and machine learning research reports (best F1 scores, evidence vs. claims: 0.47 vs. 0.56; 0.35 vs. 0.50).",
+     "quote": "GPT-4-Turbo 0.56 0.66 0.57 0.47 0.34 0.69",
+     "page": 7
+    },
+    "E-F3": {
+     "id": "E-F3",
+     "type": "EVD",
+     "source_id": "F3",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Closed-source models balanced finding more claims and evidence with avoiding extra passages better than open-source models on AI and machine learning research reports (most F1 scores below 0.7).",
+     "quote": "Comparing the precision-recall tradeoff trends between open- and closed-source models, we see that closed-source models balance precision and recall better.",
+     "page": 5
+    },
+    "E-F4": {
+     "id": "E-F4",
+     "type": "EVD",
+     "source_id": "F4",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Claude 3.5 and LLaMA-70B linked far-apart claims and evidence in AI and machine learning research reports (One-by-One maxima: 2230 and 2228 sentences; human median: 82 sentences).",
+     "quote": "Larger counts and wider gaps (e.g., Claude and LLaMA exceeding 2,200-sentence links in One-by-One) reflect broader retrieval, whereas smaller models such as Ministral keep distances short and variance low.",
+     "page": 25
+    },
+    "E-F5": {
+     "id": "E-F5",
+     "type": "EVD",
+     "source_id": "F5",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "LLaMA-70B and Claude 3.5 retrieved more claim and evidence pairs from AI and machine learning research reports with One-by-One than with Single-Pass, but Claude 3.5 retrieved fewer with Three-Pass (659 vs. 145; 639 vs. 250; 174 vs. 250).",
+     "quote": "Claude and LLaMA produce the highest counts (639 and 659 pairs, respectively), with substantial gaps (Claude: 119.4, LLaMA: 95.1) and high SD (Claude: 183.5, LLaMA: 185.0).",
+     "page": 7
+    },
+    "E-F6": {
+     "id": "E-F6",
+     "type": "EVD",
+     "source_id": "F6",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "LLaMA-70B's recall fell from small to large AI and machine learning research reports with Single-Pass but held steady with One-by-One (about 0.60 vs. 0.40 for Single-Pass; 0.76 vs. 0.78 for One-by-One).",
+     "quote": "Example: LLaMA’s recall plunges from about 0.60 in small papers to roughly 0.40 in ≥20 k-token papers under Single-Pass.",
+     "page": 21
+    },
+    "E-F7": {
+     "id": "E-F7",
+     "type": "EVD",
+     "source_id": "F7",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Claude 3.5 extracted a smaller share of methodological claims than human annotators did from AI and machine learning research reports (18.6-20.9% vs. 42.1%).",
+     "quote": "Human 42.1 (1) 24.2 (2) 23.6 (3) 7.5 (4) 2.5 (5)",
+     "page": 8
+    },
+    "E-F8": {
+     "id": "E-F8",
+     "type": "EVD",
+     "source_id": "F8",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Models from Claude 3.5 to Ministral-8B extracted a smaller share of expert evidence than human annotators did from AI and machine learning research reports (1.2-12.2% vs. 13.9%).",
+     "quote": "Claude 3-Pass 26.8 (2) 13.0 (4) 35.4 (1) 23.6 (3) 1.2 (5)",
+     "page": 23
+    }
+   },
+   "r0_writing_rules": {
+    "E-F1": {
+     "chars": 177,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F2": {
+     "chars": 205,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F3": {
+     "chars": 194,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F4": {
+     "chars": 179,
+     "length_ok": true,
+     "numbers_not_on_card": [
+      "82"
+     ],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F5": {
+     "chars": 237,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F6": {
+     "chars": 202,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F7": {
+     "chars": 157,
+     "length_ok": true,
+     "numbers_not_on_card": [
+      "-20.9"
+     ],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F8": {
+     "chars": 178,
+     "length_ok": true,
+     "numbers_not_on_card": [
+      "-12.2"
+     ],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    }
+   },
+   "dropped_links": [
+    {
+     "node": "E-F1",
+     "link": "Q-Q1",
+     "reason": "The extraction references Q1 but does not supply its wording."
+    },
+    {
+     "node": "E-F1",
+     "link": "Q-Q2",
+     "reason": "The extraction references Q2 but does not supply its wording."
+    },
+    {
+     "node": "E-F1",
+     "link": "Q-Q3",
+     "reason": "The extraction references Q3 but does not supply its wording."
+    },
+    {
+     "node": "E-F2",
+     "link": "Q-Q1",
+     "reason": "The extraction references Q1 but does not supply its wording."
+    },
+    {
+     "node": "E-F2",
+     "link": "Q-Q2",
+     "reason": "The extraction references Q2 but does not supply its wording."
+    },
+    {
+     "node": "E-F2",
+     "link": "Q-Q3",
+     "reason": "The extraction references Q3 but does not supply its wording."
+    },
+    {
+     "node": "E-F2",
+     "link": "Q-Q4",
+     "reason": "The extraction references Q4 but does not supply its wording."
+    },
+    {
+     "node": "E-F3",
+     "link": "Q-Q1",
+     "reason": "The extraction references Q1 but does not supply its wording."
+    },
+    {
+     "node": "E-F3",
+     "link": "Q-Q2",
+     "reason": "The extraction references Q2 but does not supply its wording."
+    },
+    {
+     "node": "E-F4",
+     "link": "Q-Q1",
+     "reason": "The extraction references Q1 but does not supply its wording."
+    },
+    {
+     "node": "E-F4",
+     "link": "Q-Q4",
+     "reason": "The extraction references Q4 but does not supply its wording."
+    },
+    {
+     "node": "E-F5",
+     "link": "Q-Q1",
+     "reason": "The extraction references Q1 but does not supply its wording."
+    },
+    {
+     "node": "E-F5",
+     "link": "Q-Q4",
+     "reason": "The extraction references Q4 but does not supply its wording."
+    },
+    {
+     "node": "E-F6",
+     "link": "Q-Q2",
+     "reason": "The extraction references Q2 but does not supply its wording."
+    },
+    {
+     "node": "E-F6",
+     "link": "Q-Q4",
+     "reason": "The extraction references Q4 but does not supply its wording."
+    },
+    {
+     "node": "E-F7",
+     "link": "Q-Q2",
+     "reason": "The extraction references Q2 but does not supply its wording."
+    },
+    {
+     "node": "E-F7",
+     "link": "Q-Q3",
+     "reason": "The extraction references Q3 but does not supply its wording."
+    },
+    {
+     "node": "E-F8",
+     "link": "Q-Q2",
+     "reason": "The extraction references Q2 but does not supply its wording."
+    },
+    {
+     "node": "E-F8",
+     "link": "Q-Q3",
+     "reason": "The extraction references Q3 but does not supply its wording."
+    }
+   ],
+   "r1": {
+    "E-F1": {
+     "id": "E-F1",
+     "type": "EVD",
+     "source_id": "F1",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Claude 3.5 and Ministral-8B extracted claims from 100 AI and machine learning research reports, with Claude 3.5 matching human annotations better (best F1 score: 0.59 vs. 0.48).",
+     "quote": "Claude 3.5 0.59 0.62 0.60 0.42 0.33 0.66",
+     "page": 7
+    },
+    "E-F2": {
+     "id": "E-F2",
+     "type": "EVD",
+     "source_id": "F2",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "GPT-4-Turbo and Phi-3.5-MoE matched human annotations less well for evidence than for claims in AI and machine learning research reports (best F1 scores, evidence vs. claims: 0.47 vs. 0.56; 0.35 vs. 0.50).",
+     "quote": "GPT-4-Turbo 0.56 0.66 0.57 0.47 0.34 0.69",
+     "page": 7
+    },
+    "E-F3": {
+     "id": "E-F3",
+     "type": "EVD",
+     "source_id": "F3",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Closed-source models balanced finding more claims and evidence with avoiding extra passages better than open-source models on AI and machine learning research reports (most F1 scores below 0.7).",
+     "quote": "Comparing the precision-recall tradeoff trends between open- and closed-source models, we see that closed-source models balance precision and recall better.",
+     "page": 5
+    },
+    "E-F4": {
+     "id": "E-F4",
+     "type": "EVD",
+     "source_id": "F4",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Claude 3.5 and LLaMA-70B linked far-apart claims and evidence in AI and machine learning research reports (One-by-One maxima: 2230 and 2228 sentences; human median: 82 sentences).",
+     "quote": "Larger counts and wider gaps (e.g., Claude and LLaMA exceeding 2,200-sentence links in One-by-One) reflect broader retrieval, whereas smaller models such as Ministral keep distances short and variance low.",
+     "page": 25
+    },
+    "E-F5": {
+     "id": "E-F5",
+     "type": "EVD",
+     "source_id": "F5",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "LLaMA-70B and Claude 3.5 retrieved more claim and evidence pairs from AI and machine learning research reports with One-by-One than with Single-Pass, but Claude 3.5 retrieved fewer with Three-Pass (659 vs. 145; 639 vs. 250; 174 vs. 250).",
+     "quote": "Claude and LLaMA produce the highest counts (639 and 659 pairs, respectively), with substantial gaps (Claude: 119.4, LLaMA: 95.1) and high SD (Claude: 183.5, LLaMA: 185.0).",
+     "page": 7
+    },
+    "E-F6": {
+     "id": "E-F6",
+     "type": "EVD",
+     "source_id": "F6",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "LLaMA-70B's recall fell from small to large AI and machine learning research reports with Single-Pass but held steady with One-by-One (about 0.60 vs. 0.40 for Single-Pass; 0.76 vs. 0.78 for One-by-One).",
+     "quote": "Example: LLaMA’s recall plunges from about 0.60 in small papers to roughly 0.40 in ≥20 k-token papers under Single-Pass.",
+     "page": 21
+    },
+    "E-F7": {
+     "id": "E-F7",
+     "type": "EVD",
+     "source_id": "F7",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Claude 3.5 extracted a smaller share of methodological claims than human annotators did from AI and machine learning research reports (18.6-20.9% vs. 42.1%).",
+     "quote": "Human 42.1 (1) 24.2 (2) 23.6 (3) 7.5 (4) 2.5 (5)",
+     "page": 8
+    },
+    "E-F8": {
+     "id": "E-F8",
+     "type": "EVD",
+     "source_id": "F8",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Models from Claude 3.5 to Ministral-8B extracted a smaller share of expert evidence than human annotators did from AI and machine learning research reports (1.2-12.2% vs. 13.9%).",
+     "quote": "Claude 3-Pass 26.8 (2) 13.0 (4) 35.4 (1) 23.6 (3) 1.2 (5)",
+     "page": 23
+    }
+   },
+   "r1_writing_rules": {
+    "E-F1": {
+     "chars": 177,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F2": {
+     "chars": 205,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F3": {
+     "chars": 194,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F4": {
+     "chars": 179,
+     "length_ok": true,
+     "numbers_not_on_card": [
+      "82"
+     ],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F5": {
+     "chars": 237,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F6": {
+     "chars": 202,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F7": {
+     "chars": 157,
+     "length_ok": true,
+     "numbers_not_on_card": [
+      "-20.9"
+     ],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F8": {
+     "chars": 178,
+     "length_ok": true,
+     "numbers_not_on_card": [
+      "-12.2"
+     ],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    }
+   },
+   "critiques": []
+  }
+ },
+ "single": {
+  "author": "sol",
+  "nodes": {
+   "E-F9": {
+    "id": "E-F9",
+    "type": "EVD",
+    "source_id": "F9",
+    "tier": "secondary",
+    "statement": "Four PhD students built the human reference for CLAIM-BENCH from 100 research reports in artificial intelligence and machine learning and annotated slightly more unique evidence passages than unique claims (335 vs. 331; 346 annotations total).",
+    "quote": "The dataset for this study was curated by 4 PhD students with research experience.",
+    "page": "3",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8"
+    ],
+    "link_reasons": {
+     "E-F1": "The dataset description gives the size and source of the human claim annotations.",
+     "E-F2": "The dataset description gives the size and source of the human evidence annotations.",
+     "E-F3": "The annotated reports define the reference set for comparing claim and evidence reasoning.",
+     "E-F4": "The annotated reports define the texts used to compare how far models looked for evidence.",
+     "E-F5": "The dataset description defines the reports used to compare prompting strategies.",
+     "E-F6": "The dataset description defines the common test set for the model and strategy comparisons.",
+     "E-F7": "The dataset description identifies the source of the human claims used for the type comparison.",
+     "E-F8": "The dataset description identifies the source of the human passages used for the evidence type comparison."
+    }
+   },
+   "E-F10": {
+    "id": "E-F10",
+    "type": "EVD",
+    "source_id": "F10",
+    "tier": "secondary",
+    "statement": "Using Gemini 2.5, the study found that human raters who set the reference for 30 CLAIM-BENCH research reports in artificial intelligence and machine learning agreed more on claims than on evidence (Cohen's kappa: 0.66 vs. 0.30).",
+    "quote": "The automated procedure was validated manually on a sample of 10 papers, confirming arithmetic accuracy. The results yielded κ = 0.66 (substantial agreement) for claims and κ = 0.30 (fair agreement) for evidence.",
+    "page": "18",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8"
+    ],
+    "link_reasons": {
+     "E-F1": "Human agreement on claim sentences shows how reliably the reference identifies claims.",
+     "E-F2": "Human agreement on evidence sentences shows how reliably the reference identifies supporting passages.",
+     "E-F3": "Agreement on claims and evidence qualifies the annotations used to check model links.",
+     "E-F4": "Disagreement about evidence locations qualifies comparisons of claim to evidence distance.",
+     "E-F5": "Uneven human agreement qualifies comparisons of prompting strategies against the same annotations.",
+     "E-F6": "Human disagreement limits how confidently model differences can be interpreted against the reference.",
+     "E-F7": "Claim agreement qualifies which sentences entered the human claim type comparison.",
+     "E-F8": "Evidence agreement qualifies which passages entered the human evidence type comparison."
+    }
+   },
+   "E-F11": {
+    "id": "E-F11",
+    "type": "EVD",
+    "source_id": "F11",
+    "tier": "secondary",
+    "statement": "Claude 3.5 Sonnet took less time than Gemini-Exp_1114 to extract and link claims and evidence in 100 CLAIM-BENCH research reports in artificial intelligence and machine learning (Single-Pass: 31 vs. 682 seconds; Three-Pass: 46 vs. 303 seconds).",
+    "quote": "Figure 7: Execution time comparison (box plots): Single-Pass (■) is fastest, One-by-One (■) is slowest. Models vary greatly in speed (e.g., Claude consistently fast; LLaMA/Phi often requiring >1000s).",
+    "page": "24",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2",
+     "E-F4",
+     "E-F5",
+     "E-F6"
+    ],
+    "link_reasons": {
+     "E-F1": "End-to-end runtime puts the claim extraction results in context without timing that step separately.",
+     "E-F2": "End-to-end runtime puts the evidence extraction results in context without timing that step separately.",
+     "E-F4": "Runtime adds an efficiency measure to comparisons of strategies for tracing distant evidence.",
+     "E-F5": "Timing differences show how much execution time can vary across prompting strategies.",
+     "E-F6": "The runtime comparison adds speed to the comparison of models and prompting strategies."
+    }
+   },
+   "Q-Q1": {
+    "id": "Q-Q1",
+    "type": "QUE",
+    "source_id": "Q1",
+    "title": "How well can LLMs trace claims to their supporting evidence in research reports?",
+    "original_wording": "To address this gap, we introduce CLAIM-BENCH, a new benchmark designed to jointly evaluate three critical skills in claim-evidence reasoning: claim extraction, evidence extraction, and claim-evidence link validation."
+   },
+   "Q-Q2": {
+    "id": "Q-Q2",
+    "type": "QUE",
+    "source_id": "Q2",
+    "title": "How well can LLMs follow the reasoning in research reports beyond matching words and phrases?",
+    "original_wording": "Behind these tasks, a fundamental question emerges: to what extent do these LLMs truly understand scientific papers beyond surface-level pattern recognition?"
+   },
+   "Q-Q3": {
+    "id": "Q-Q3",
+    "type": "QUE",
+    "source_id": "Q3",
+    "title": "How accurately can LLMs judge whether the evidence in a research report supports a claim?",
+    "original_wording": "While these benchmarks involve claims and evidences, they do not measure a finer-grained verification task: whether the evidence presented in a full scientific paper supports its claims. This claim-evidence reasoning capability is precisely what we target."
+   },
+   "Q-Q4": {
+    "id": "Q-Q4",
+    "type": "QUE",
+    "source_id": "Q4",
+    "title": "How well can LLMs find support for claims when the evidence is scattered across a research report?",
+    "original_wording": "It is specifically designed to test the challenging task of long-range scientific argument tracing, where claims must be validated against evidence dispersed throughout a document."
+   },
+   "C-C1a": {
+    "id": "C-C1a",
+    "type": "CLM",
+    "source_id": "C1",
+    "statement": "LLMs that find more evidence also propose plausible links that do not support the claim.",
+    "quote": "The first is over-generation of plausible but incorrect links, prevalent in high-recall models like LLaMA and Claude.",
+    "answers_QUE": [
+     "Q-Q2",
+     "Q-Q3"
+    ],
+    "supports": [
+     "E-F2",
+     "E-F3"
+    ],
+    "link_reasons": {
+     "Q-Q2": "Plausible but incorrect links show that a convincing match need not reflect sound reasoning.",
+     "Q-Q3": "The claim identifies false links as an error in judging whether evidence supports a claim.",
+     "E-F2": "The evidence extraction results show how broader coverage can come with more incorrect matches.",
+     "E-F3": "The link reasoning results bear directly on whether the proposed links are valid."
+    },
+    "link_stances": {
+     "Q-Q2": "refutes",
+     "Q-Q3": "refutes",
+     "E-F2": "supports",
+     "E-F3": "supports"
+    }
+   },
+   "C-C1b": {
+    "id": "C-C1b",
+    "type": "CLM",
+    "source_id": "C1",
+    "statement": "Smaller LLMs and single-pass prompts can miss evidence far from the claims it supports.",
+    "quote": "A closer look at the models’ errors reveals two primary failure modes.",
+    "answers_QUE": [
+     "Q-Q2",
+     "Q-Q4"
+    ],
+    "supports": [
+     "E-F4",
+     "E-F5"
+    ],
+    "link_reasons": {
+     "Q-Q2": "Missing distant context limits a model's ability to follow an argument across a report.",
+     "Q-Q4": "The claim identifies when models miss evidence that sits far from the claim.",
+     "E-F4": "The distance analysis shows how far models reach to find supporting evidence.",
+     "E-F5": "The prompting comparison bears on whether a single pass can recover distant support."
+    },
+    "link_stances": {
+     "Q-Q2": "refutes",
+     "Q-Q4": "refutes",
+     "E-F4": "supports",
+     "E-F5": "supports"
+    }
+   },
+   "C-C2a": {
+    "id": "C-C2a",
+    "type": "CLM",
+    "source_id": "C2",
+    "statement": "LLMs identify clearly stated claims more precisely than they identify supporting evidence.",
+    "quote": "Notably, models showed higher precision in extracting explicit claims",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2"
+    ],
+    "supports": [
+     "E-F1",
+     "E-F2"
+    ],
+    "link_reasons": {
+     "Q-Q1": "Finding the stated claim is one part of tracing it to supporting evidence.",
+     "Q-Q2": "The contrast shows that models are stronger at finding explicit statements than supporting passages.",
+     "E-F1": "The claim extraction results show how precisely models identify explicit claims.",
+     "E-F2": "The evidence extraction results supply the comparison with finding supporting passages."
+    },
+    "link_stances": {
+     "Q-Q1": "supports",
+     "Q-Q2": "refutes",
+     "E-F1": "supports",
+     "E-F2": "supports"
+    }
+   },
+   "C-C2b": {
+    "id": "C-C2b",
+    "type": "CLM",
+    "source_id": "C2",
+    "statement": "LLMs make more incorrect selections when they try to retrieve more scattered evidence.",
+    "quote": "extracting dispersed evidence proved challenging, yielding higher recall but lower precision and increased sentence gaps.",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2",
+     "Q-Q4"
+    ],
+    "supports": [
+     "E-F2",
+     "E-F4"
+    ],
+    "link_reasons": {
+     "Q-Q1": "Incorrect evidence selections limit how reliably models trace claims to their support.",
+     "Q-Q2": "The trade-off shows that finding more candidate passages does not ensure sound reasoning.",
+     "Q-Q4": "The claim explains what models lose when they try to cover more widely scattered evidence.",
+     "E-F2": "The evidence extraction results show the trade-off between coverage and correct selections.",
+     "E-F4": "Sentence gaps show how far models reach when selecting supporting passages."
+    },
+    "link_stances": {
+     "Q-Q1": "refutes",
+     "Q-Q2": "refutes",
+     "Q-Q4": "refutes",
+     "E-F2": "supports",
+     "E-F4": "supports"
+    }
+   },
+   "C-C3a": {
+    "id": "C-C3a",
+    "type": "CLM",
+    "source_id": "C3",
+    "statement": "Prompting strategies trade speed for output quality when LLMs trace claims to evidence.",
+    "quote": "Moreover, our comparative analysis across three strategies revealed substantial trade-offs between computational efficiency, precision, and coverage.",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q4"
+    ],
+    "supports": [
+     "E-F3",
+     "E-F5",
+     "E-F6",
+     "E-F11"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The speed and quality trade-off helps explain what different prompting strategies deliver when tracing claims.",
+     "Q-Q4": "The trade-off matters when choosing how thoroughly to look for evidence across a report.",
+     "E-F3": "The link reasoning results supply a quality measure for the strategy comparison.",
+     "E-F5": "The strategy comparison shows how prompting changes the evidence models recover.",
+     "E-F6": "The model and strategy comparison supplies performance results to read alongside runtime.",
+     "E-F11": "The runtime comparison shows the speed differences behind the trade-off."
+    },
+    "link_stances": {
+     "Q-Q1": "supports",
+     "Q-Q4": "supports",
+     "E-F3": "supports",
+     "E-F5": "supports",
+     "E-F6": "supports",
+     "E-F11": "supports"
+    }
+   },
+   "C-C3b": {
+    "id": "C-C3b",
+    "type": "CLM",
+    "source_id": "C3",
+    "statement": "Proprietary LLMs are generally more consistent than open-source LLMs at tracing claims to evidence.",
+    "quote": "Closed-source models generally displayed more stable performances, while open-source models offered broad yet inconsistent coverage.",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q4"
+    ],
+    "supports": [
+     "E-F3",
+     "E-F5",
+     "E-F6"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim distinguishes model groups by the stability of their claim tracing performance.",
+     "Q-Q4": "Uneven coverage makes retrieval of scattered evidence less dependable.",
+     "E-F3": "The link reasoning comparison helps show how performance varies across models.",
+     "E-F5": "The strategy comparison bears on whether retrieval performance holds up across prompting methods.",
+     "E-F6": "The cross-model results support the comparison of performance stability."
+    },
+    "link_stances": {
+     "Q-Q1": "supports",
+     "Q-Q4": "supports",
+     "E-F3": "supports",
+     "E-F5": "supports",
+     "E-F6": "supports"
+    }
+   },
+   "C-C4a": {
+    "id": "C-C4a",
+    "type": "CLM",
+    "source_id": "C4",
+    "statement": "LLMs can pull isolated facts from research reports.",
+    "quote": "they can extract isolated facts",
+    "answers_QUE": [
+     "Q-Q2"
+    ],
+    "supports": [
+     "E-F7",
+     "E-F8"
+    ],
+    "link_reasons": {
+     "Q-Q2": "Finding isolated facts establishes a basic capability but does not demonstrate deeper reasoning.",
+     "E-F7": "The claim type comparison shows what kinds of statements models extract.",
+     "E-F8": "The evidence type comparison shows what kinds of passages models retrieve."
+    },
+    "link_stances": {
+     "Q-Q2": "supports",
+     "E-F7": "supports",
+     "E-F8": "supports"
+    }
+   },
+   "C-C4b": {
+    "id": "C-C4b",
+    "type": "CLM",
+    "source_id": "C4",
+    "statement": "LLMs struggle to connect reported data to the conclusions that authors draw from them.",
+    "quote": "fail at the higher-order task of connecting data to an author’s conclusions, a core component of deep scientific comprehension.",
+    "answers_QUE": [
+     "Q-Q2",
+     "Q-Q3"
+    ],
+    "supports": [
+     "E-F8"
+    ],
+    "link_reasons": {
+     "Q-Q2": "Connecting data to a conclusion requires more than recognizing matching words.",
+     "Q-Q3": "The claim identifies a weakness in judging whether reported data support a conclusion.",
+     "E-F8": "The comparison shows that models identify expert evidence less often than human annotators do."
+    },
+    "link_stances": {
+     "Q-Q2": "refutes",
+     "Q-Q3": "refutes",
+     "E-F8": "supports"
+    }
+   },
+   "V-V1": {
+    "id": "V-V1",
+    "type": "CVT",
+    "source_id": "V1",
+    "limitation": "The benchmark mainly used recent, short reports in artificial intelligence and machine learning that were not math-intensive, limiting generalizability.",
+    "quote": "First, the benchmark primarily focuses on recent papers from select domains, which are after the LLMs’ knowledge cutoff but might limit the generalizability.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9"
+    ],
+    "link_reasons": {
+     "E-F1": "Claim extraction may differ in reports from other fields or with denser mathematics.",
+     "E-F2": "Evidence extraction may differ in reports that present support in other ways.",
+     "E-F3": "Link validation may be harder in reports that rely more heavily on mathematical arguments.",
+     "E-F4": "Short reports do not show how far models can trace evidence in much longer documents.",
+     "E-F5": "The strategy comparison may not transfer to longer or more math-intensive reports.",
+     "E-F6": "Model rankings may differ outside the narrow set of reports tested.",
+     "E-F7": "The mix of claim types may differ in other research fields.",
+     "E-F8": "The mix of evidence types may differ in other research fields.",
+     "E-F9": "The curated dataset represents a narrow slice of research reports."
+    }
+   },
+   "V-V2": {
+    "id": "V-V2",
+    "type": "CVT",
+    "source_id": "V2",
+    "limitation": "The study did not test architectures designed specifically for reasoning across long research reports.",
+    "quote": "Second, the evaluation relies on existing LLM architectures.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F11"
+    ],
+    "link_reasons": {
+     "E-F1": "The claim extraction results cover only the architectures tested.",
+     "E-F2": "The evidence extraction results do not cover architectures designed for long reports.",
+     "E-F3": "The link reasoning results do not test architectures built for that task.",
+     "E-F4": "The observed evidence distances do not establish what specialized architectures could reach.",
+     "E-F5": "Prompting strategies may behave differently on architectures designed for long reports.",
+     "E-F6": "The model comparison excludes architectures designed for long scientific arguments.",
+     "E-F7": "The observed mix of claim types may differ with specialized architectures.",
+     "E-F8": "The observed mix of evidence types may differ with specialized architectures.",
+     "E-F11": "The timing comparison does not cover architectures designed for long reports."
+    }
+   },
+   "V-V3": {
+    "id": "V-V3",
+    "type": "CVT",
+    "source_id": "V3",
+    "limitation": "Human raters often marked different supporting sentences, making the evidence reference less reliable.",
+    "quote": "The lower agreement for evidence was anticipated, given sparse and dispersed evidence sentences (<0.3% of total text). Minor boundary discrepancies or multiple valid evidence spans legitimately lowered agreement.",
+    "applies_to": [
+     "E-F2",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F8",
+     "E-F10"
+    ],
+    "link_reasons": {
+     "E-F2": "A model can find a valid passage that does not match the human annotation.",
+     "E-F4": "Different valid supporting passages can produce different distances from the same claim.",
+     "E-F5": "Some apparent strategy differences may depend on which valid passage humans marked.",
+     "E-F6": "Differences from the reference may reflect annotation choices as well as model mistakes.",
+     "E-F8": "Different human evidence selections can change which passages enter the type comparison.",
+     "E-F10": "Raters can disagree on sentence boundaries even when they identify the same underlying support."
+    }
+   },
+   "V-V4": {
+    "id": "V-V4",
+    "type": "CVT",
+    "source_id": "V4",
+    "limitation": "One of the evaluated models, Claude 3.5 Sonnet, also categorized the outputs used in the qualitative comparisons.",
+    "quote": "The categorization of the outputs themselves was automated using the claude-3-5-sonnet-20241022 model to ensure consistency.",
+    "applies_to": [
+     "E-F7",
+     "E-F8"
+    ],
+    "link_reasons": {
+     "E-F7": "The model that assigned claim types was also a source of outputs being compared.",
+     "E-F8": "The model that assigned evidence types was also a source of outputs being compared."
+    }
+   },
+   "V-V5": {
+    "id": "V-V5",
+    "type": "CVT",
+    "source_id": "V5",
+    "limitation": "Gemini's measured runtime included delays from the API and rate limiting.",
+    "quote": "The execution times recorded for Gemini exhibit some variability, which may partially stem from fluctuations in API response latency during our experiments, combined with the necessary sleep() intervals implemented for rate limiting.",
+    "applies_to": [
+     "E-F11"
+    ],
+    "link_reasons": {
+     "E-F11": "The measured time difference includes service delays as well as model processing time."
+    }
+   },
+   "V-V6": {
+    "id": "V-V6",
+    "type": "CVT",
+    "source_id": "V6",
+    "limitation": "The sentence distance analysis omitted One-by-One prompting for Gemini and Ministral.",
+    "quote": "“N/A” indicates the model-strategy combination was not executed.",
+    "applies_to": [
+     "E-F4",
+     "E-F5",
+     "E-F11"
+    ],
+    "link_reasons": {
+     "E-F4": "The missing runs leave the distance comparison incomplete for One-by-One prompting.",
+     "E-F5": "The distance analysis cannot compare every model under the same set of strategies.",
+     "E-F11": "The missing distance results prevent matching those One-by-One timing entries to distance results."
+    }
+   }
+  },
+  "dropped_links": [
+   {
+    "node": "C-C1a",
+    "link": "Q-Q4",
+    "reason": "The supplied quote does not tie the incorrect links to evidence distance."
+   },
+   {
+    "node": "C-C1a",
+    "link": "E-F1",
+    "reason": "Finding claims does not establish whether the proposed links are invalid."
+   },
+   {
+    "node": "C-C1a",
+    "link": "E-F4",
+    "reason": "Sentence distance alone does not show whether a link is logically valid."
+   },
+   {
+    "node": "C-C1a",
+    "link": "E-F5",
+    "reason": "The strategy comparison does not directly establish over-generation of invalid links."
+   },
+   {
+    "node": "C-C1b",
+    "link": "Q-Q3",
+    "reason": "Missing distant evidence is a retrieval failure, not a judgment about a given passage."
+   },
+   {
+    "node": "C-C1b",
+    "link": "E-F1",
+    "reason": "Finding claims does not show whether models miss their distant evidence."
+   },
+   {
+    "node": "C-C1b",
+    "link": "E-F2",
+    "reason": "Overall extraction results do not isolate evidence far from a claim."
+   },
+   {
+    "node": "C-C1b",
+    "link": "E-F3",
+    "reason": "The distance and prompting comparisons bear more directly on missed long-range context."
+   },
+   {
+    "node": "C-C2a",
+    "link": "Q-Q3",
+    "reason": "Extraction precision does not show whether the model can judge a proposed link."
+   },
+   {
+    "node": "C-C2a",
+    "link": "Q-Q4",
+    "reason": "The precision comparison does not isolate evidence scattered across the report."
+   },
+   {
+    "node": "C-C2a",
+    "link": "E-F4",
+    "reason": "Sentence distance does not measure the precision of explicit claim extraction."
+   },
+   {
+    "node": "C-C2b",
+    "link": "Q-Q3",
+    "reason": "Selecting the wrong passage is distinct from judging whether a given passage supports a claim."
+   },
+   {
+    "node": "C-C2b",
+    "link": "E-F1",
+    "reason": "Explicit claim extraction does not measure the coverage of scattered evidence."
+   },
+   {
+    "node": "C-C3b",
+    "link": "E-F11",
+    "reason": "Runtime does not show how consistently models trace claims to evidence."
+   },
+   {
+    "node": "C-C4a",
+    "link": "Q-Q3",
+    "reason": "Extracting a fact does not establish whether it supports a claim."
+   },
+   {
+    "node": "C-C4b",
+    "link": "E-F7",
+    "reason": "The types of claims extracted do not show whether models connect data to conclusions."
+   }
+  ],
+  "writing_rules": {
+   "E-F9": {
+    "chars": 243,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "BENCH",
+     "CLAIM"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F10": {
+    "chars": 228,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "BENCH",
+     "CLAIM"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F11": {
+    "chars": 244,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "BENCH",
+     "CLAIM"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "Q-Q1": {
+    "chars": 80,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q2": {
+    "chars": 93,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q3": {
+    "chars": 89,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q4": {
+    "chars": 98,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C1a": {
+    "chars": 88,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C1b": {
+    "chars": 87,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C2a": {
+    "chars": 90,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C2b": {
+    "chars": 86,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C3a": {
+    "chars": 87,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C3b": {
+    "chars": 99,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C4a": {
+    "chars": 51,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C4b": {
+    "chars": 86,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V1": {
+    "chars": 152,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V2": {
+    "chars": 102,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V3": {
+    "chars": 102,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V4": {
+    "chars": 113,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V5": {
+    "chars": 73,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V6": {
+    "chars": 85,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   }
+  },
+  "failed": false
+ },
+ "votes": {},
+ "finals": {
+  "E-F1": {
+   "node": {
+    "id": "E-F1",
+    "type": "EVD",
+    "source_id": "F1",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "Claude 3.5 and Ministral-8B extracted claims from 100 AI and machine learning research reports, with Claude 3.5 matching human annotations better (best F1 score: 0.59 vs. 0.48).",
+    "quote": "Claude 3.5 0.59 0.62 0.60 0.42 0.33 0.66",
+    "page": 7,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 177,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.862,
+     "numbers_in_source": 0.937
+    },
+    "score": 0.862,
+    "spread": 0.11
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F1",
+    "details": [
+     {
+      "detail": "Claude 3.5 and Ministral-8B extracted claims from 100 AI and machine learning research reports",
+      "verdict": "supported",
+      "words": "100 full-length, non-math-intensive AI/ML research papers; Claude 3.5; Ministral-8B"
+     },
+     {
+      "detail": "Claude 3.5 matched human annotations better than Ministral-8B (best F1 score: 0.59 vs. 0.48)",
+      "verdict": "supported",
+      "words": "Claude 3.5 0.59 0.62 0.60 0.42 0.33 0.66; Ministral-8B 0.48 0.39 0.61 0.39 0.31 0.52"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F2": {
+   "node": {
+    "id": "E-F2",
+    "type": "EVD",
+    "source_id": "F2",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "GPT-4-Turbo and Phi-3.5-MoE matched human annotations less well for evidence than for claims in AI and machine learning research reports (best F1 scores, evidence vs. claims: 0.47 vs. 0.56; 0.35 vs. 0.50).",
+    "quote": "GPT-4-Turbo 0.56 0.66 0.57 0.47 0.34 0.69",
+    "page": 7,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 205,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.378,
+     "numbers_in_source": 0.358
+    },
+    "score": 0.358,
+    "spread": 0.674
+   },
+   "rework": {
+    "model": "gemini-4-neon",
+    "original": "GPT-4-Turbo and Phi-3.5-MoE matched human annotations less well for evidence than for claims in AI and machine learning research reports (best F1 scores, evidence vs. claims: 0.47 vs. 0.56; 0.35 vs. 0.50).",
+    "dm_before": {
+     "means": {
+      "fidelity": 0.378,
+      "numbers_in_source": 0.358
+     },
+     "score": 0.358,
+     "spread": 0.674
+    },
+    "numbers": [
+     {
+      "number": "0.47",
+      "found_in": "span",
+      "where": "Table 2 span, Numbers list, and screenshot (GPT-4-Turbo Best E F1)"
+     },
+     {
+      "number": "0.56",
+      "found_in": "span",
+      "where": "Table 2 span and screenshot (GPT-4-Turbo Best C F1)"
+     },
+     {
+      "number": "0.35",
+      "found_in": "numbers_list",
+      "where": "Numbers list and Table 2 screenshot (Phi-3.5-MoE Best E F1)"
+     },
+     {
+      "number": "0.50",
+      "found_in": "screenshot",
+      "where": "Table 2 screenshot, Phi-3.5-MoE row, first column (Best C F1)"
+     }
+    ],
+    "fidelity_problems": [],
+    "verdict": "ok",
+    "proposal": "",
+    "changes": [],
+    "note": "All four F1 scores and the claim-versus-evidence comparison match Table 2 in the screenshot; the low score likely reflects that 0.50 appears only in the Table 2 image and not in the extracted spans or Numbers list.",
+    "accepted": false
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F2",
+    "details": [
+     {
+      "detail": "GPT-4-Turbo and Phi-3.5-MoE matched human annotations less well for evidence than for claims in AI and machine learning research reports",
+      "verdict": "supported",
+      "words": "Evidence extraction is consistently harder than claim extraction across all six LLMs; 100 full-length, non-math-intensive AI/ML research papers"
+     },
+     {
+      "detail": "best F1 scores, evidence vs. claims: 0.47 vs. 0.56 (GPT-4-Turbo) and 0.35 vs. 0.50 (Phi-3.5-MoE)",
+      "verdict": "supported",
+      "words": "GPT-4-Turbo 0.56 0.66 0.57 0.47 0.34 0.69; Phi-3.5-MoE 0.50 0.40 0.72 0.35 0.25 0.63"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F3": {
+   "node": {
+    "id": "E-F3",
+    "type": "EVD",
+    "source_id": "F3",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "Closed-source models balanced finding more claims and evidence with avoiding extra passages better than open-source models on AI and machine learning research reports (most F1 scores below 0.7).",
+    "quote": "Comparing the precision-recall tradeoff trends between open- and closed-source models, we see that closed-source models balance precision and recall better.",
+    "page": 5,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 194,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.805,
+     "numbers_in_source": 0.942
+    },
+    "score": 0.805,
+    "spread": 0.295
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F3",
+    "details": [
+     {
+      "detail": "Closed-source models balanced finding more claims and evidence with avoiding extra passages better than open-source models on AI and machine learning research reports",
+      "verdict": "supported",
+      "words": "Comparing the precision-recall tradeoff trends between open- and closed-source models, we see that closed-source models balance precision and recall better."
+     },
+     {
+      "detail": "most F1 scores below 0.7",
+      "verdict": "supported",
+      "words": "with most results below F1 = 0.7."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F4": {
+   "node": {
+    "id": "E-F4",
+    "type": "EVD",
+    "source_id": "F4",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "Claude 3.5 and LLaMA-70B linked far-apart claims and evidence in AI and machine learning research reports (One-by-One maxima: 2230 and 2228 sentences; human median: 82 sentences).",
+    "quote": "Larger counts and wider gaps (e.g., Claude and LLaMA exceeding 2,200-sentence links in One-by-One) reflect broader retrieval, whereas smaller models such as Ministral keep distances short and variance low.",
+    "page": 25,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 179,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "82"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.942,
+     "numbers_in_source": 0.968
+    },
+    "score": 0.942,
+    "spread": 0.055
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F4",
+    "details": [
+     {
+      "detail": "Claude 3.5 and LLaMA-70B linked far-apart claims and evidence in AI and machine learning research reports",
+      "verdict": "supported",
+      "words": "Larger counts and wider gaps (e.g., Claude and LLaMA exceeding 2,200-sentence links in One-by-One) reflect broader retrieval"
+     },
+     {
+      "detail": "One-by-One maxima: 2230 and 2228 sentences",
+      "verdict": "supported",
+      "words": "Claude 1-by-1 sentence_gap Max: 2230; LLaMA 1-by-1 sentence_gap Max: 2228"
+     },
+     {
+      "detail": "human median: 82 sentences",
+      "verdict": "supported",
+      "words": "Human baseline median sentence distance: 82.0 sentences"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F5": {
+   "node": {
+    "id": "E-F5",
+    "type": "EVD",
+    "source_id": "F5",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "LLaMA-70B and Claude 3.5 retrieved more claim and evidence pairs from AI and machine learning research reports with One-by-One than with Single-Pass, but Claude 3.5 retrieved fewer with Three-Pass (659 vs. 145; 639 vs. 250; 174 vs. 250).",
+    "quote": "Claude and LLaMA produce the highest counts (639 and 659 pairs, respectively), with substantial gaps (Claude: 119.4, LLaMA: 95.1) and high SD (Claude: 183.5, LLaMA: 185.0).",
+    "page": 7,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 237,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.923,
+     "numbers_in_source": 0.953
+    },
+    "score": 0.923,
+    "spread": 0.115
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F5",
+    "details": [
+     {
+      "detail": "LLaMA-70B and Claude 3.5 retrieved more claim and evidence pairs with One-by-One than with Single-Pass (659 vs. 145; 639 vs. 250)",
+      "verdict": "supported",
+      "words": "Claude and LLaMA produce the highest counts (639 and 659 pairs, respectively); LLaMA 1-pass pair count: 145; Claude 1-pass pair count: 250"
+     },
+     {
+      "detail": "Claude 3.5 retrieved fewer pairs with Three-Pass than Single-Pass (174 vs. 250)",
+      "verdict": "supported",
+      "words": "Claude 3-pass pair count: 174; Claude 1-pass pair count: 250"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F6": {
+   "node": {
+    "id": "E-F6",
+    "type": "EVD",
+    "source_id": "F6",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "LLaMA-70B's recall fell from small to large AI and machine learning research reports with Single-Pass but held steady with One-by-One (about 0.60 vs. 0.40 for Single-Pass; 0.76 vs. 0.78 for One-by-One).",
+    "quote": "Example: LLaMA’s recall plunges from about 0.60 in small papers to roughly 0.40 in ≥20 k-token papers under Single-Pass.",
+    "page": 21,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 202,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.821,
+     "numbers_in_source": 0.924
+    },
+    "score": 0.821,
+    "spread": 0.321
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F6",
+    "details": [
+     {
+      "detail": "LLaMA-70B's recall fell from small to large AI and machine learning research reports with Single-Pass (about 0.60 vs. 0.40)",
+      "verdict": "supported",
+      "words": "Example: LLaMA’s recall plunges from about 0.60 in small papers to roughly 0.40 in ≥20 k-token papers under Single-Pass."
+     },
+     {
+      "detail": "LLaMA-70B's recall held steady with One-by-One (0.76 vs. 0.78)",
+      "verdict": "supported",
+      "words": "LLaMA-70B One-by-One small-paper recall: ~0.76; LLaMA-70B One-by-One large-paper recall: ~0.78"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F7": {
+   "node": {
+    "id": "E-F7",
+    "type": "EVD",
+    "source_id": "F7",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "Claude 3.5 extracted a smaller share of methodological claims than human annotators did from AI and machine learning research reports (18.6-20.9% vs. 42.1%).",
+    "quote": "Human 42.1 (1) 24.2 (2) 23.6 (3) 7.5 (4) 2.5 (5)",
+    "page": 8,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 157,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-20.9"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.862,
+     "numbers_in_source": 0.965
+    },
+    "score": 0.862,
+    "spread": 0.152
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F7",
+    "details": [
+     {
+      "detail": "Claude 3.5 extracted a smaller share of methodological claims than human annotators did from AI and machine learning research reports (18.6-20.9% vs. 42.1%)",
+      "verdict": "supported",
+      "words": "Human 42.1 (1) 24.2 (2) 23.6 (3) 7.5 (4) 2.5 (5); Claude Methodological claims (min, Three-Pass): 18.6%; Claude Methodological claims (max, One-by-One): 20.9%"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F8": {
+   "node": {
+    "id": "E-F8",
+    "type": "EVD",
+    "source_id": "F8",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "Models from Claude 3.5 to Ministral-8B extracted a smaller share of expert evidence than human annotators did from AI and machine learning research reports (1.2-12.2% vs. 13.9%).",
+    "quote": "Claude 3-Pass 26.8 (2) 13.0 (4) 35.4 (1) 23.6 (3) 1.2 (5)",
+    "page": 23,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 178,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-12.2"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.686,
+     "numbers_in_source": 0.853
+    },
+    "score": 0.686,
+    "spread": 0.43
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F8",
+    "details": [
+     {
+      "detail": "Models from Claude 3.5 to Ministral-8B",
+      "verdict": "partly",
+      "words": "all six LLMs across all prompting strategies under-represent expert evidence (1.2%–12.2%); Lowest LLM Expert evidence (Claude 3-Pass): 1.2%; Highest LLM Expert evidence (Ministral 3-Pass): 12.2%"
+     },
+     {
+      "detail": "extracted a smaller share of expert evidence than human annotators did from AI and machine learning research reports (1.2-12.2% vs. 13.9%)",
+      "verdict": "supported",
+      "words": "Human Annotations 23.7 (2) 16.3 (4) 20.8 (3) 25.3 (1) 13.9 (5); Claude 3-Pass 26.8 (2) 13.0 (4) 35.4 (1) 23.6 (3) 1.2 (5); Ministral 3-Pass 22.9 (2) 31.1 (1) 19.7 (3) 14.2 (4) 12.2 (5)"
+     }
+    ],
+    "overall": "minor",
+    "fix": "Clarify that all six tested models fell in this range, e.g., 'All six tested models (ranging from Claude 3.5 at 1.2% to Ministral-8B at 12.2%) extracted a smaller share of expert evidence than human annotators did (13.9%).'"
+   },
+   "status": "approved by JP"
+  },
+  "E-F9": {
+   "node": {
+    "id": "E-F9",
+    "type": "EVD",
+    "source_id": "F9",
+    "tier": "secondary",
+    "statement": "Four PhD students built the human reference for CLAIM-BENCH from 100 research reports in artificial intelligence and machine learning and annotated slightly more unique evidence passages than unique claims (335 vs. 331; 346 annotations total).",
+    "quote": "The dataset for this study was curated by 4 PhD students with research experience.",
+    "page": "3",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8"
+    ],
+    "link_reasons": {
+     "E-F1": "The dataset description gives the size and source of the human claim annotations.",
+     "E-F2": "The dataset description gives the size and source of the human evidence annotations.",
+     "E-F3": "The annotated reports define the reference set for comparing claim and evidence reasoning.",
+     "E-F4": "The annotated reports define the texts used to compare how far models looked for evidence.",
+     "E-F5": "The dataset description defines the reports used to compare prompting strategies.",
+     "E-F6": "The dataset description defines the common test set for the model and strategy comparisons.",
+     "E-F7": "The dataset description identifies the source of the human claims used for the type comparison.",
+     "E-F8": "The dataset description identifies the source of the human passages used for the evidence type comparison."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "proposed_clm": {
+     "clm": null,
+     "stance": "",
+     "why": "Describes dataset building; no claim covers annotation setup"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 243,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "BENCH",
+     "CLAIM"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.879,
+     "numbers_in_source": 0.968
+    },
+    "score": 0.879,
+    "spread": 0.115
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F9",
+    "details": [
+     {
+      "detail": "Four PhD students built the human reference for CLAIM-BENCH from 100 research reports in artificial intelligence and machine learning",
+      "verdict": "supported",
+      "words": "The dataset for this study was curated by 4 PhD students with research experience.; Unique Papers 100; 100 recent (2024), non-math-intensive AI/ML research papers under 20 pages."
+     },
+     {
+      "detail": "annotated slightly more unique evidence passages than unique claims (335 vs. 331; 346 annotations total)",
+      "verdict": "supported",
+      "words": "Total Annotations 346; Unique claims: 331; Unique evidence passages: 335"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F10": {
+   "node": {
+    "id": "E-F10",
+    "type": "EVD",
+    "source_id": "F10",
+    "tier": "secondary",
+    "statement": "Using Gemini 2.5, the study found that human raters who set the reference for 30 CLAIM-BENCH research reports in artificial intelligence and machine learning agreed more on claims than on evidence (Cohen's kappa: 0.66 vs. 0.30).",
+    "quote": "The automated procedure was validated manually on a sample of 10 papers, confirming arithmetic accuracy. The results yielded κ = 0.66 (substantial agreement) for claims and κ = 0.30 (fair agreement) for evidence.",
+    "page": "18",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8"
+    ],
+    "link_reasons": {
+     "E-F1": "Human agreement on claim sentences shows how reliably the reference identifies claims.",
+     "E-F2": "Human agreement on evidence sentences shows how reliably the reference identifies supporting passages.",
+     "E-F3": "Agreement on claims and evidence qualifies the annotations used to check model links.",
+     "E-F4": "Disagreement about evidence locations qualifies comparisons of claim to evidence distance.",
+     "E-F5": "Uneven human agreement qualifies comparisons of prompting strategies against the same annotations.",
+     "E-F6": "Human disagreement limits how confidently model differences can be interpreted against the reference.",
+     "E-F7": "Claim agreement qualifies which sentences entered the human claim type comparison.",
+     "E-F8": "Evidence agreement qualifies which passages entered the human evidence type comparison."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "proposed_clm": {
+     "clm": null,
+     "stance": "",
+     "why": "Concerns human rater agreement, not LLM behavior; no claim fits"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 228,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "BENCH",
+     "CLAIM"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.614,
+     "numbers_in_source": 0.742
+    },
+    "score": 0.614,
+    "spread": 0.638
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F10",
+    "details": [
+     {
+      "detail": "Using Gemini 2.5, the study found that human raters who set the reference for 30 CLAIM-BENCH research reports in artificial intelligence and machine learning",
+      "verdict": "supported",
+      "words": "To evaluate CLAIM-BENCH annotation reliability, we calculated Inter-Annotator Agreement on a subset of 30 papers, each annotated by two different annotators.; Automated sentence-level Cohen's kappa calculation performed by Gemini 2.5"
+     },
+     {
+      "detail": "agreed more on claims than on evidence (Cohen's kappa: 0.66 vs. 0.30)",
+      "verdict": "supported",
+      "words": "The results yielded κ = 0.66 (substantial agreement) for claims and κ = 0.30 (fair agreement) for evidence."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F11": {
+   "node": {
+    "id": "E-F11",
+    "type": "EVD",
+    "source_id": "F11",
+    "tier": "secondary",
+    "statement": "Claude 3.5 Sonnet took less time than Gemini-Exp_1114 to extract and link claims and evidence in 100 CLAIM-BENCH research reports in artificial intelligence and machine learning (Single-Pass: 31 vs. 682 seconds; Three-Pass: 46 vs. 303 seconds).",
+    "quote": "Figure 7: Execution time comparison (box plots): Single-Pass (■) is fastest, One-by-One (■) is slowest. Models vary greatly in speed (e.g., Claude consistently fast; LLaMA/Phi often requiring >1000s).",
+    "page": "24",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2",
+     "E-F4",
+     "E-F5",
+     "E-F6"
+    ],
+    "link_reasons": {
+     "E-F1": "End-to-end runtime puts the claim extraction results in context without timing that step separately.",
+     "E-F2": "End-to-end runtime puts the evidence extraction results in context without timing that step separately.",
+     "E-F4": "Runtime adds an efficiency measure to comparisons of strategies for tracing distant evidence.",
+     "E-F5": "Timing differences show how much execution time can vary across prompting strategies.",
+     "E-F6": "The runtime comparison adds speed to the comparison of models and prompting strategies."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 244,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "BENCH",
+     "CLAIM"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.874,
+     "numbers_in_source": 0.956
+    },
+    "score": 0.874,
+    "spread": 0.077
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F11",
+    "details": [
+     {
+      "detail": "Claude 3.5 Sonnet took less time than Gemini-Exp_1114 to extract and link claims and evidence in 100 CLAIM-BENCH research reports in artificial intelligence and machine learning",
+      "verdict": "supported",
+      "words": "100 full-length 2024 AI/ML research papers in CLAIM-BENCH; Claude 3.5 Sonnet; Gemini-Exp_1114"
+     },
+     {
+      "detail": "Single-Pass: 31 vs. 682 seconds; Three-Pass: 46 vs. 303 seconds",
+      "verdict": "supported",
+      "words": "Claude 1-pass: 31 seconds; Gemini 1-pass: 682 seconds; Claude 3-pass: 46 seconds; Gemini 3-pass: 303 seconds"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "Q-Q1": {
+   "node": {
+    "id": "Q-Q1",
+    "type": "QUE",
+    "source_id": "Q1",
+    "title": "How well can LLMs trace claims to their supporting evidence in research reports?",
+    "original_wording": "To address this gap, we introduce CLAIM-BENCH, a new benchmark designed to jointly evaluate three critical skills in claim-evidence reasoning: claim extraction, evidence extraction, and claim-evidence link validation.",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 80,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "approved by JP"
+  },
+  "Q-Q2": {
+   "node": {
+    "id": "Q-Q2",
+    "type": "QUE",
+    "source_id": "Q2",
+    "title": "How well can LLMs follow the reasoning in research reports beyond matching words and phrases?",
+    "original_wording": "Behind these tasks, a fundamental question emerges: to what extent do these LLMs truly understand scientific papers beyond surface-level pattern recognition?",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 93,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "approved by JP"
+  },
+  "Q-Q3": {
+   "node": {
+    "id": "Q-Q3",
+    "type": "QUE",
+    "source_id": "Q3",
+    "title": "How accurately can LLMs judge whether the evidence in a research report supports a claim?",
+    "original_wording": "While these benchmarks involve claims and evidences, they do not measure a finer-grained verification task: whether the evidence presented in a full scientific paper supports its claims. This claim-evidence reasoning capability is precisely what we target.",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 89,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "approved by JP"
+  },
+  "Q-Q4": {
+   "node": {
+    "id": "Q-Q4",
+    "type": "QUE",
+    "source_id": "Q4",
+    "title": "How well can LLMs find support for claims when the evidence is scattered across a research report?",
+    "original_wording": "It is specifically designed to test the challenging task of long-range scientific argument tracing, where claims must be validated against evidence dispersed throughout a document.",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 98,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "approved by JP"
+  },
+  "C-C1a": {
+   "node": {
+    "id": "C-C1a",
+    "type": "CLM",
+    "source_id": "C1",
+    "statement": "LLMs that find more evidence also propose plausible links that do not support the claim.",
+    "quote": "The first is over-generation of plausible but incorrect links, prevalent in high-recall models like LLaMA and Claude.",
+    "answers_QUE": [
+     "Q-Q2",
+     "Q-Q3"
+    ],
+    "supports": [
+     "E-F2",
+     "E-F3"
+    ],
+    "link_reasons": {
+     "Q-Q2": "Plausible but incorrect links show that a convincing match need not reflect sound reasoning.",
+     "Q-Q3": "The claim identifies false links as an error in judging whether evidence supports a claim.",
+     "E-F2": "The evidence extraction results show how broader coverage can come with more incorrect matches.",
+     "E-F3": "The link reasoning results bear directly on whether the proposed links are valid."
+    },
+    "link_stances": {
+     "Q-Q2": "refutes",
+     "Q-Q3": "refutes",
+     "E-F2": "supports",
+     "E-F3": "supports"
+    },
+    "link_checked": true,
+    "link_doubts": {
+     "E-F2": "Loose match: E-F2 reports lower F1 for evidence than for claims, not over-generation of plausible but wrong links by high-recall models.",
+     "E-F3": "Loose match: E-F3 compares precision/recall balance between closed- and open-source models. It does not test whether proposed links are valid, and the reason's 'link reasoning results' does not describe it."
+    },
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "link_stance": {
+     "Q-Q2": {
+      "stance": "refutes",
+      "why": "Plausible but wrong links show shallow matching, not real reasoning"
+     },
+     "Q-Q3": {
+      "stance": "refutes",
+      "why": "Over-generating links that do not support the claim means poor support judgment"
+     },
+     "E-F2": {
+      "stance": "supports",
+      "why": "Weaker evidence matching fits extra, wrong passages being picked"
+     },
+     "E-F3": {
+      "stance": "supports",
+      "why": "Open models lose precision when they find more, so over-generate"
+     }
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 88,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C1a",
+    "details": [
+     {
+      "detail": "LLMs that find more evidence also propose plausible links that do not support the claim",
+      "verdict": "supported",
+      "words": "The first is over-generation of plausible but incorrect links, prevalent in high-recall models like LLaMA and Claude."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "C-C1b": {
+   "node": {
+    "id": "C-C1b",
+    "type": "CLM",
+    "source_id": "C1",
+    "statement": "Smaller LLMs and single-pass prompts can miss evidence far from the claims it supports.",
+    "quote": "A closer look at the models’ errors reveals two primary failure modes.",
+    "answers_QUE": [
+     "Q-Q2",
+     "Q-Q4"
+    ],
+    "supports": [
+     "E-F4",
+     "E-F5"
+    ],
+    "link_reasons": {
+     "Q-Q2": "Missing distant context limits a model's ability to follow an argument across a report.",
+     "Q-Q4": "The claim identifies when models miss evidence that sits far from the claim.",
+     "E-F4": "The distance analysis shows how far models reach to find supporting evidence.",
+     "E-F5": "The prompting comparison bears on whether a single pass can recover distant support."
+    },
+    "link_stances": {
+     "Q-Q2": "refutes",
+     "Q-Q4": "refutes",
+     "E-F4": "supports",
+     "E-F5": "supports"
+    },
+    "link_checked": true,
+    "link_doubts": {
+     "Q-Q2": "Loose match: the claim is about missing distant evidence, which fits Q4 better than the question about reasoning beyond matching words.",
+     "E-F4": "Only partial support: it shows large models linking far-apart sentences, with smaller models keeping distances short, but it does not show anything being missed."
+    },
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "link_stance": {
+     "Q-Q2": {
+      "stance": "refutes",
+      "why": "Missing distant evidence shows a shortfall in following the argument"
+     },
+     "Q-Q4": {
+      "stance": "refutes",
+      "why": "Small models and single-pass prompts miss scattered evidence"
+     },
+     "E-F4": {
+      "stance": "supports",
+      "why": "Smaller models keep distances short, so reach less distant evidence"
+     },
+     "E-F5": {
+      "stance": "supports",
+      "why": "One-by-One finds far more pairs than Single-Pass, so single-pass misses"
+     }
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 87,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C1b",
+    "details": [
+     {
+      "detail": "Smaller LLMs and single-pass prompts can miss evidence far from the claims it supports",
+      "verdict": "supported",
+      "words": "missed long-range context in smaller models (Ministral) or single-pass prompts."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "C-C2a": {
+   "node": {
+    "id": "C-C2a",
+    "type": "CLM",
+    "source_id": "C2",
+    "statement": "LLMs identify clearly stated claims more precisely than they identify supporting evidence.",
+    "quote": "Notably, models showed higher precision in extracting explicit claims",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2"
+    ],
+    "supports": [
+     "E-F1",
+     "E-F2"
+    ],
+    "link_reasons": {
+     "Q-Q1": "Finding the stated claim is one part of tracing it to supporting evidence.",
+     "Q-Q2": "The contrast shows that models are stronger at finding explicit statements than supporting passages.",
+     "E-F1": "The claim extraction results show how precisely models identify explicit claims.",
+     "E-F2": "The evidence extraction results supply the comparison with finding supporting passages."
+    },
+    "link_stances": {
+     "Q-Q1": "supports",
+     "Q-Q2": "refutes",
+     "E-F1": "supports",
+     "E-F2": "supports"
+    },
+    "link_checked": true,
+    "link_doubts": {
+     "Q-Q2": "Loose match: a precision contrast between claims and evidence says little about following reasoning beyond word matching."
+    },
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "link_stance": {
+     "Q-Q1": {
+      "stance": "refutes",
+      "why": "Evidence is found less precisely than claims, a shortfall in tracing"
+     },
+     "Q-Q2": {
+      "stance": "refutes",
+      "why": "Strength on explicit claims only suggests limited deeper reasoning"
+     },
+     "E-F1": {
+      "stance": "supports",
+      "why": "Models extract claims fairly well, in line with good claim precision"
+     },
+     "E-F2": {
+      "stance": "supports",
+      "why": "Evidence matched human annotations less well than claims"
+     }
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 90,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C2a",
+    "details": [
+     {
+      "detail": "LLMs identify clearly stated claims more precisely than they identify supporting evidence",
+      "verdict": "supported",
+      "words": "Notably, models showed higher precision in extracting explicit claims, whereas extracting dispersed evidence proved challenging, yielding higher recall but lower precision"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "C-C2b": {
+   "node": {
+    "id": "C-C2b",
+    "type": "CLM",
+    "source_id": "C2",
+    "statement": "LLMs make more incorrect selections when they try to retrieve more scattered evidence.",
+    "quote": "extracting dispersed evidence proved challenging, yielding higher recall but lower precision and increased sentence gaps.",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2",
+     "Q-Q4"
+    ],
+    "supports": [
+     "E-F2",
+     "E-F4"
+    ],
+    "link_reasons": {
+     "Q-Q1": "Incorrect evidence selections limit how reliably models trace claims to their support.",
+     "Q-Q2": "The trade-off shows that finding more candidate passages does not ensure sound reasoning.",
+     "Q-Q4": "The claim explains what models lose when they try to cover more widely scattered evidence.",
+     "E-F2": "The evidence extraction results show the trade-off between coverage and correct selections.",
+     "E-F4": "Sentence gaps show how far models reach when selecting supporting passages."
+    },
+    "link_stances": {
+     "Q-Q1": "refutes",
+     "Q-Q2": "refutes",
+     "Q-Q4": "refutes",
+     "E-F2": "supports",
+     "E-F4": "supports"
+    },
+    "link_checked": true,
+    "link_doubts": {
+     "Q-Q1": "Loose match: the claim is about errors under dispersed evidence, which fits Q4 better than general claim-to-evidence tracing.",
+     "Q-Q2": "Loose match: a precision/recall trade-off on scattered evidence is not about reasoning beyond matching words.",
+     "E-F2": "Loose match: E-F2 gives F1 for evidence versus claims, not a trade-off between recall and incorrect selections."
+    },
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "link_stance": {
+     "Q-Q1": {
+      "stance": "refutes",
+      "why": "Retrieving more evidence brings more wrong picks, hurting tracing"
+     },
+     "Q-Q2": {
+      "stance": "refutes",
+      "why": "More wrong selections point to weak reasoning across the report"
+     },
+     "Q-Q4": {
+      "stance": "refutes",
+      "why": "Scattered evidence is hard: higher recall but lower precision"
+     },
+     "E-F2": {
+      "stance": "supports",
+      "why": "Evidence retrieval is weaker, in line with more wrong selections"
+     },
+     "E-F4": {
+      "stance": "supports",
+      "why": "Wide-gap retrieval comes with broader but noisier retrieval"
+     }
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 86,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C2b",
+    "details": [
+     {
+      "detail": "LLMs make more incorrect selections when they try to retrieve more scattered evidence",
+      "verdict": "supported",
+      "words": "extracting dispersed evidence proved challenging, yielding higher recall but lower precision and increased sentence gaps."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "C-C3a": {
+   "node": {
+    "id": "C-C3a",
+    "type": "CLM",
+    "source_id": "C3",
+    "statement": "Prompting strategies trade speed for output quality when LLMs trace claims to evidence.",
+    "quote": "Moreover, our comparative analysis across three strategies revealed substantial trade-offs between computational efficiency, precision, and coverage.",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q4"
+    ],
+    "supports": [
+     "E-F3",
+     "E-F5",
+     "E-F6",
+     "E-F11"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The speed and quality trade-off helps explain what different prompting strategies deliver when tracing claims.",
+     "Q-Q4": "The trade-off matters when choosing how thoroughly to look for evidence across a report.",
+     "E-F3": "The link reasoning results supply a quality measure for the strategy comparison.",
+     "E-F5": "The strategy comparison shows how prompting changes the evidence models recover.",
+     "E-F6": "The model and strategy comparison supplies performance results to read alongside runtime.",
+     "E-F11": "The runtime comparison shows the speed differences behind the trade-off."
+    },
+    "link_stances": {
+     "Q-Q1": "supports",
+     "Q-Q4": "supports",
+     "E-F3": "supports",
+     "E-F5": "supports",
+     "E-F6": "supports",
+     "E-F11": "supports"
+    },
+    "link_checked": true,
+    "link_doubts": {
+     "Q-Q4": "Loose match: the speed/quality trade-off between prompting strategies is not specifically about scattered evidence.",
+     "E-F3": "Mismatch: E-F3 compares closed- and open-source models, not prompting strategies, so it does not bear on the speed/quality trade-off."
+    },
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "link_stance": {
+     "Q-Q1": {
+      "stance": "refutes",
+      "why": "Having to trade speed for quality shows no strategy traces well"
+     },
+     "Q-Q4": {
+      "stance": "refutes",
+      "why": "Trade-offs mean scattered support is not found well by any strategy"
+     },
+     "E-F3": {
+      "stance": "supports",
+      "why": "Models differ in how they balance coverage against precision"
+     },
+     "E-F5": {
+      "stance": "supports",
+      "why": "Pair counts shift sharply across prompting strategies"
+     },
+     "E-F6": {
+      "stance": "supports",
+      "why": "Recall holds only with the costlier One-by-One strategy"
+     },
+     "E-F11": {
+      "stance": "supports",
+      "why": "Run time varies strongly by strategy and model, showing trade-offs"
+     }
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 87,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C3a",
+    "details": [
+     {
+      "detail": "Prompting strategies trade speed for output quality when LLMs trace claims to evidence",
+      "verdict": "partly",
+      "words": "Moreover, our comparative analysis across three strategies revealed substantial trade-offs between computational efficiency, precision, and coverage."
+     }
+    ],
+    "overall": "minor",
+    "fix": "Separate precision and coverage instead of collapsing them into 'output quality', since slower iterative strategies increase coverage while often reducing precision (e.g., 'Prompting strategies entail trade-offs among speed, precision, and coverage when LLMs trace claims to evidence.')."
+   },
+   "status": "approved by JP"
+  },
+  "C-C3b": {
+   "node": {
+    "id": "C-C3b",
+    "type": "CLM",
+    "source_id": "C3",
+    "statement": "Proprietary LLMs are generally more consistent than open-source LLMs at tracing claims to evidence.",
+    "quote": "Closed-source models generally displayed more stable performances, while open-source models offered broad yet inconsistent coverage.",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q4"
+    ],
+    "supports": [
+     "E-F3",
+     "E-F5",
+     "E-F6"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim distinguishes model groups by the stability of their claim tracing performance.",
+     "Q-Q4": "Uneven coverage makes retrieval of scattered evidence less dependable.",
+     "E-F3": "The link reasoning comparison helps show how performance varies across models.",
+     "E-F5": "The strategy comparison bears on whether retrieval performance holds up across prompting methods.",
+     "E-F6": "The cross-model results support the comparison of performance stability."
+    },
+    "link_stances": {
+     "Q-Q1": "supports",
+     "Q-Q4": "supports",
+     "E-F3": "supports",
+     "E-F5": "supports",
+     "E-F6": "supports"
+    },
+    "link_checked": true,
+    "link_doubts": {
+     "Q-Q4": "Loose match: consistency of closed versus open models is not specifically about finding scattered evidence.",
+     "E-F5": "Mismatch: E-F5 compares prompting strategies for two models, not proprietary versus open-source consistency.",
+     "E-F6": "Weak support: E-F6 covers recall by paper size for one open model (LLaMA) and does not compare model groups."
+    },
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "link_stance": {
+     "Q-Q1": {
+      "stance": "supports",
+      "why": "Proprietary models trace more consistently, a positive result"
+     },
+     "Q-Q4": {
+      "stance": "supports",
+      "why": "Closed models stay steadier when support is spread out"
+     },
+     "E-F3": {
+      "stance": "supports",
+      "why": "Closed models balance precision and recall better than open ones"
+     },
+     "E-F5": {
+      "stance": "refutes",
+      "why": "Closed Claude swings across strategies as open LLaMA does"
+     },
+     "E-F6": {
+      "stance": "supports",
+      "why": "Open-source LLaMA is inconsistent across strategies and paper sizes"
+     }
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 99,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C3b",
+    "details": [
+     {
+      "detail": "Proprietary LLMs are generally more consistent than open-source LLMs at tracing claims to evidence",
+      "verdict": "supported",
+      "words": "Closed-source models generally displayed more stable performances, while open-source models offered broad yet inconsistent coverage."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "C-C4a": {
+   "node": {
+    "id": "C-C4a",
+    "type": "CLM",
+    "source_id": "C4",
+    "statement": "LLMs can pull isolated facts from research reports.",
+    "quote": "they can extract isolated facts",
+    "answers_QUE": [
+     "Q-Q2"
+    ],
+    "supports": [
+     "E-F7",
+     "E-F8"
+    ],
+    "link_reasons": {
+     "Q-Q2": "Finding isolated facts establishes a basic capability but does not demonstrate deeper reasoning.",
+     "E-F7": "The claim type comparison shows what kinds of statements models extract.",
+     "E-F8": "The evidence type comparison shows what kinds of passages models retrieve."
+    },
+    "link_stances": {
+     "Q-Q2": "supports",
+     "E-F7": "supports",
+     "E-F8": "supports"
+    },
+    "link_checked": true,
+    "link_doubts": {
+     "E-F7": "Weak support: a smaller share of methodological claims than humans does not show that models can extract isolated facts.",
+     "E-F8": "Weak support: a smaller share of expert evidence than humans does not show a capability to extract isolated facts."
+    },
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "link_stance": {
+     "Q-Q2": {
+      "stance": "refutes",
+      "why": "Only isolated facts are pulled, not reasoning beyond word matching"
+     },
+     "E-F7": {
+      "stance": "refutes",
+      "why": "Missing many method claims qualifies the ability to pull facts"
+     },
+     "E-F8": {
+      "stance": "refutes",
+      "why": "Models miss much expert evidence, limiting even simple extraction"
+     }
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 51,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C4a",
+    "details": [
+     {
+      "detail": "LLMs can pull isolated facts from research reports",
+      "verdict": "supported",
+      "words": "suggesting they can extract isolated facts"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "C-C4b": {
+   "node": {
+    "id": "C-C4b",
+    "type": "CLM",
+    "source_id": "C4",
+    "statement": "LLMs struggle to connect reported data to the conclusions that authors draw from them.",
+    "quote": "fail at the higher-order task of connecting data to an author’s conclusions, a core component of deep scientific comprehension.",
+    "answers_QUE": [
+     "Q-Q2",
+     "Q-Q3"
+    ],
+    "supports": [
+     "E-F8"
+    ],
+    "link_reasons": {
+     "Q-Q2": "Connecting data to a conclusion requires more than recognizing matching words.",
+     "Q-Q3": "The claim identifies a weakness in judging whether reported data support a conclusion.",
+     "E-F8": "The comparison shows that models identify expert evidence less often than human annotators do."
+    },
+    "link_stances": {
+     "Q-Q2": "refutes",
+     "Q-Q3": "refutes",
+     "E-F8": "supports"
+    },
+    "link_checked": true,
+    "link_doubts": {
+     "E-F8": "Loose match: the share of expert evidence extracted does not show a failure to connect data to author conclusions."
+    },
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "link_stance": {
+     "Q-Q2": {
+      "stance": "refutes",
+      "why": "Failing to link data to conclusions is a clear reasoning shortfall"
+     },
+     "Q-Q3": {
+      "stance": "refutes",
+      "why": "Struggling to connect data to conclusions means poor support judgment"
+     },
+     "E-F8": {
+      "stance": "supports",
+      "why": "Little expert evidence found fits trouble tying data to conclusions"
+     }
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 86,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C4b",
+    "details": [
+     {
+      "detail": "LLMs struggle to connect reported data to the conclusions that authors draw from them",
+      "verdict": "supported",
+      "words": "fail at the higher-order task of connecting data to an author’s conclusions, a core component of deep scientific comprehension."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "V-V1": {
+   "node": {
+    "id": "V-V1",
+    "type": "CVT",
+    "source_id": "V1",
+    "limitation": "The benchmark mainly used recent, short reports in artificial intelligence and machine learning that were not math-intensive, limiting generalizability.",
+    "quote": "First, the benchmark primarily focuses on recent papers from select domains, which are after the LLMs’ knowledge cutoff but might limit the generalizability.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9"
+    ],
+    "link_reasons": {
+     "E-F1": "Claim extraction may differ in reports from other fields or with denser mathematics.",
+     "E-F2": "Evidence extraction may differ in reports that present support in other ways.",
+     "E-F3": "Link validation may be harder in reports that rely more heavily on mathematical arguments.",
+     "E-F4": "Short reports do not show how far models can trace evidence in much longer documents.",
+     "E-F5": "The strategy comparison may not transfer to longer or more math-intensive reports.",
+     "E-F6": "Model rankings may differ outside the narrow set of reports tested.",
+     "E-F7": "The mix of claim types may differ in other research fields.",
+     "E-F8": "The mix of evidence types may differ in other research fields.",
+     "E-F9": "The curated dataset represents a narrow slice of research reports."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 152,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V1",
+    "details": [
+     {
+      "detail": "The benchmark mainly used recent, short reports in artificial intelligence and machine learning that were not math-intensive",
+      "verdict": "supported",
+      "words": "The benchmark focuses primarily on recent (2024), non-math-intensive AI/ML papers under 20 pages; First, the benchmark primarily focuses on recent papers from select domains"
+     },
+     {
+      "detail": "limiting generalizability",
+      "verdict": "partly",
+      "words": "which are after the LLMs’ knowledge cutoff but might limit the generalizability."
+     }
+    ],
+    "overall": "minor",
+    "fix": "Hedge slightly to match the extraction ('which may limit generalizability')."
+   },
+   "status": "approved by JP"
+  },
+  "V-V2": {
+   "node": {
+    "id": "V-V2",
+    "type": "CVT",
+    "source_id": "V2",
+    "limitation": "The study did not test architectures designed specifically for reasoning across long research reports.",
+    "quote": "Second, the evaluation relies on existing LLM architectures.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F11"
+    ],
+    "link_reasons": {
+     "E-F1": "The claim extraction results cover only the architectures tested.",
+     "E-F2": "The evidence extraction results do not cover architectures designed for long reports.",
+     "E-F3": "The link reasoning results do not test architectures built for that task.",
+     "E-F4": "The observed evidence distances do not establish what specialized architectures could reach.",
+     "E-F5": "Prompting strategies may behave differently on architectures designed for long reports.",
+     "E-F6": "The model comparison excludes architectures designed for long scientific arguments.",
+     "E-F7": "The observed mix of claim types may differ with specialized architectures.",
+     "E-F8": "The observed mix of evidence types may differ with specialized architectures.",
+     "E-F11": "The timing comparison does not cover architectures designed for long reports."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 102,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V2",
+    "details": [
+     {
+      "detail": "The study did not test architectures designed specifically for reasoning across long research reports",
+      "verdict": "supported",
+      "words": "Second, the evaluation relies on existing LLM architectures.; does not investigate novel architectures designed for long-context scientific reasoning."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "V-V3": {
+   "node": {
+    "id": "V-V3",
+    "type": "CVT",
+    "source_id": "V3",
+    "limitation": "Human raters often marked different supporting sentences, making the evidence reference less reliable.",
+    "quote": "The lower agreement for evidence was anticipated, given sparse and dispersed evidence sentences (<0.3% of total text). Minor boundary discrepancies or multiple valid evidence spans legitimately lowered agreement.",
+    "applies_to": [
+     "E-F2",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F8",
+     "E-F10"
+    ],
+    "link_reasons": {
+     "E-F2": "A model can find a valid passage that does not match the human annotation.",
+     "E-F4": "Different valid supporting passages can produce different distances from the same claim.",
+     "E-F5": "Some apparent strategy differences may depend on which valid passage humans marked.",
+     "E-F6": "Differences from the reference may reflect annotation choices as well as model mistakes.",
+     "E-F8": "Different human evidence selections can change which passages enter the type comparison.",
+     "E-F10": "Raters can disagree on sentence boundaries even when they identify the same underlying support."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 102,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V3",
+    "details": [
+     {
+      "detail": "Human raters often marked different supporting sentences, making the evidence reference less reliable",
+      "verdict": "supported",
+      "words": "Human inter-annotator agreement for evidence extraction was only fair (κ = 0.30); Minor boundary discrepancies or multiple valid evidence spans legitimately lowered agreement."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "V-V4": {
+   "node": {
+    "id": "V-V4",
+    "type": "CVT",
+    "source_id": "V4",
+    "limitation": "One of the evaluated models, Claude 3.5 Sonnet, also categorized the outputs used in the qualitative comparisons.",
+    "quote": "The categorization of the outputs themselves was automated using the claude-3-5-sonnet-20241022 model to ensure consistency.",
+    "applies_to": [
+     "E-F7",
+     "E-F8"
+    ],
+    "link_reasons": {
+     "E-F7": "The model that assigned claim types was also a source of outputs being compared.",
+     "E-F8": "The model that assigned evidence types was also a source of outputs being compared."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 113,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V4",
+    "details": [
+     {
+      "detail": "One of the evaluated models, Claude 3.5 Sonnet, also categorized the outputs used in the qualitative comparisons",
+      "verdict": "supported",
+      "words": "The categorization of the outputs themselves was automated using the claude-3-5-sonnet-20241022 model to ensure consistency.; which is itself one of the evaluated models."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "V-V5": {
+   "node": {
+    "id": "V-V5",
+    "type": "CVT",
+    "source_id": "V5",
+    "limitation": "Gemini's measured runtime included delays from the API and rate limiting.",
+    "quote": "The execution times recorded for Gemini exhibit some variability, which may partially stem from fluctuations in API response latency during our experiments, combined with the necessary sleep() intervals implemented for rate limiting.",
+    "applies_to": [
+     "E-F11"
+    ],
+    "link_reasons": {
+     "E-F11": "The measured time difference includes service delays as well as model processing time."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 73,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V5",
+    "details": [
+     {
+      "detail": "Gemini's measured runtime included delays from the API and rate limiting",
+      "verdict": "supported",
+      "words": "The execution times recorded for Gemini exhibit some variability, which may partially stem from fluctuations in API response latency during our experiments, combined with the necessary sleep() intervals implemented for rate limiting."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "V-V6": {
+   "node": {
+    "id": "V-V6",
+    "type": "CVT",
+    "source_id": "V6",
+    "limitation": "The sentence distance analysis omitted One-by-One prompting for Gemini and Ministral.",
+    "quote": "“N/A” indicates the model-strategy combination was not executed.",
+    "applies_to": [
+     "E-F4",
+     "E-F5",
+     "E-F11"
+    ],
+    "link_reasons": {
+     "E-F4": "The missing runs leave the distance comparison incomplete for One-by-One prompting.",
+     "E-F5": "The distance analysis cannot compare every model under the same set of strategies.",
+     "E-F11": "The missing distance results prevent matching those One-by-One timing entries to distance results."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 85,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V6",
+    "details": [
+     {
+      "detail": "The sentence distance analysis omitted One-by-One prompting for Gemini and Ministral",
+      "verdict": "supported",
+      "words": "One-by-One prompting was not executed for Gemini and Ministral in the sentence_gap analysis (marked N/A in Figure 8); “N/A” indicates the model-strategy combination was not executed."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  }
+ }
+}

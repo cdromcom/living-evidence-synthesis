@@ -1,0 +1,12 @@
+```json
+{"nodes": {
+"C-C1": {"link_reasons": {}, "doubts": {"Q-Q3": "The claim says all models overcall causality; it does not compare proprietary with open-weight models, so the match to this question is loose."}},
+"C-C2a": {"link_reasons": {}, "doubts": {"Q-Q3": "The claim is about supervised fine-tuning versus LLMs, not proprietary versus open-weight LLMs, so it looks like a different question."}},
+"C-C2b": {"link_reasons": {}, "doubts": {"Q-Q3": "The claim concerns false causal labels in a supervised classifier, not the proprietary versus open-weight comparison, so the link looks wrong."}},
+"C-C3": {"link_reasons": {}, "doubts": {"E-F18": "E-F18 is about few-shot prompting correcting persistent false positives; it only loosely shows the binary boundary is blurry."}},
+"C-C4": {"link_reasons": {}, "doubts": {"E-F7": "E-F7 compares false-positive and missed rates, not the link between overall F1 and false positives, so it is only loosely relevant to the trade-off."}},
+"C-C5": {"link_reasons": {}, "doubts": {"E-F10": "E-F10 is about self-refinement flipping predictions without net gain, not a trade-off between missed and false causal labels, so the stated reason does not match."}},
+"C-C6": {"link_reasons": {}, "doubts": {}},
+"C-C7": {"link_reasons": {}, "doubts": {"Q-Q3": "The claim is about choosing a setup by error tolerance, not about proprietary versus open-weight models, so the match is loose.", "E-F10": "E-F10 shows self-refinement doing worse than basic prompting; it does not show a trade-off between catching causal claims and avoiding false alarms.", "E-F21": "E-F21 reports specificity differences between fields, which does not bear on choosing a setup by tolerance for false positives versus false negatives."}}
+}}
+```

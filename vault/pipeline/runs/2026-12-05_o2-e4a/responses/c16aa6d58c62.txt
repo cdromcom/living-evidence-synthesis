@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F8",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The column headers and the remaining model and prompting-strategy rows are outside the crop, so the claim across all six LLMs is not independently verified here.",
+      "reason": "The three highlighted rows match the quotes and reported values, and every visible LLM row is below the human rate for expert evidence while most are above the human rate for comparative evidence."
+    }
+  ]
+}

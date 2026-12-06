@@ -1,0 +1,83 @@
+> [!success] **Summary**
+> NovBench asks how well large language models assess the novelty of research reports and how their assessments compare with human peer reviews. The authors gave general and review-tuned models novelty claims extracted from introductions, then scored their written assessments against the claims and reviewer comments. Models often restated contributions clearly but missed many points reviewers raised. Examples and retrieved literature changed some scores without consistently improving assessments. Some review-tuned models performed well, while others struggled to follow instructions. The benchmark uses excerpts rather than full reports, and available reviews mostly cover accepted work in natural language processing. Its scores measure alignment with the supplied texts, not whether a contribution is genuinely new.
+
+### ❓ Questions
+- [[Q-Q1]] How well can large language models assess what is new in research reports?
+- [[Q-Q4]] How do assessments from general-purpose and peer-review models compare with human novelty judgments?
+
+### 🔬 Methods
+- **Design.** NovBench tests whether a large language model (LLM) can turn authors’ novelty claims into concise positive, neutral, or negative assessments.
+- **Tools.**
+  - **GPT-5:** Identified sentences that state authors’ novelty claims, using nearby sentences for context (Section 3.1.1, p. 3).
+  - **GPT-4o-mini:** Identified reviewer comments about novelty (Section 3.1.2, p. 3).
+  - **GPT-4o:** Merged overlapping reviewer comments and sorted them by sentiment (Section 3.1.3, p. 4).
+  - **General-purpose models:** The benchmark tested 11 general models, including GPT-4o, GPT-5, and Gemini-2.5-flash (Section 4.1, p. 6).
+  - **Peer-review models:** The benchmark tested 8 models fine-tuned on reviews, including the SEA, CycleReviewer, and DeepReviewer models (Section 4.1, p. 6).
+  - **Relevance:** Averages the best information match for each source sentence, measuring how closely the assessment reflects the introduction’s claims.
+  - **Coverage:** Measures the share of reviewer points with a model comment above a semantic similarity threshold of 0.7 (Section 3.2, p. 5).
+  - **Correctness (DistAcc):** Compares the proportions of positive, neutral, and negative comments with reviewers’ proportions. It does not check whether individual judgments are true.
+  - **Clarity:** Combines source keyword use, sentence length, and fluency estimated by a language model.
+- **Sample.** The main benchmark used 1,684 EMNLP 2023 research reports, from a natural language processing (NLP) venue (Section 3.1.1, p. 3; Table 1, p. 4). The extraction pilot used 87 COLING 2020 reports from another NLP venue (Table 1, p. 4). The paper does not give a flow of exclusions before the final benchmark.
+- **Procedure.**
+  1. Hand-label introduction sentences in the pilot to test claim extraction.
+  2. Extract sentences that state novelty claims from the benchmark introductions.
+  3. Extract comments that assess novelty from human peer reviews.
+  4. Merge similar reviewer comments and label them positive, neutral, or negative.
+  5. Generate assessments without examples, with 2 examples, or with retrieval-augmented generation (RAG) using 5 related titles and abstracts (Appendix E, p. 16).
+  6. Score the generated assessments against the extracted claims and structured reviewer comments.
+  7. Ask NLP experts to compare pairs of model assessments to check the automatic metrics.
+
+**Table 1, p. 4.** Report counts and average numbers of novelty sentences and evaluations in the pilot and main benchmark.
+
+| Dataset | #Paper | Avg. Nov Desc | Avg. Nov Eval |
+| --- | --- | --- | --- |
+| COLING 2020 | 87 | 6.1 | - |
+| NovBench | 1,684 | 5.3 | 7.7 |
+
+### 📊 Findings
+- [[E-F1]] **GPT-4o led most zero-shot measures.** Primary evidence. Without examples, GPT-4o outscored GPT-5 on Relevance (3.6983 versus 3.2772) and Coverage (0.2332 versus 0.1591) (Table 2, p. 6). It also led GPT-5 on Clarity (0.6595 versus 0.6209) and Correctness (0.6979 versus 0.4830) (Table 2, p. 6). Qwen3-14B had the highest Clarity among the general models in this comparison, at 0.6634 (Table 2, p. 6).
+- [[E-F2]] **Examples helped coverage more than relevance.** Primary evidence. With examples, GPT-4o’s Coverage rose from 0.2332 to 0.2391, and Correctness rose from 0.6979 to 0.7091 (Table 2, p. 6). Its Relevance fell from 3.6983 to 3.5609 (Table 2, p. 6).
+- [[E-F3]] **Retrieval changed which general model led.** Primary evidence. With retrieval, Gemini-2.5-flash edged GPT-4o on Relevance (3.5089 versus 3.4481) and Coverage (0.2270 versus 0.2237) (Table 2, p. 6). Gemini-2.5-flash also scored slightly higher on Clarity (0.6682 versus 0.6668) but lower on Correctness (0.5923 versus 0.6965) (Table 2, p. 6). Across models, retrieval generally improved Clarity but reduced Relevance compared with the other prompts (Section 5.1, p. 7).
+- [[E-F4]] **Review-tuned models led on different measures.** Primary evidence. Without examples, SEA-S had higher Correctness than SEA-E (0.7162 versus 0.6834), but lower Coverage (0.2576 versus 0.2610) (Table 2, p. 6). SEA-E reached Coverage of 0.2712 with retrieval, the highest in the main comparison (Table 2, p. 6).
+- [[E-F5]] **Some review-tuned models struggled with instructions.** Primary evidence. Reviewer2’s Relevance fell from 1.8377 without examples to 0.1556 with retrieval, and Coverage fell from 0.0408 to 0.0000 (Table 2, p. 6). The paper shows repeated characters from Reviewer2 and empty assessments from DeepReviewer, rather than the requested novelty comments (Figure 3, p. 8; Appendix F, p. 17).
+- [[E-F6]] **Models tracked introductions more closely than reviewers.** Primary evidence. Human reviewers scored 2.7899 on Relevance, compared with 2.9475 for DeepSeek-R1-8B and 3.6983 for GPT-4o without examples (Table 2, p. 6). That metric rewards matching the introduction, not making a better novelty judgment.
+- [[E-F7]] **Models differed from reviewers in tone.** Primary evidence. Compared with reviewers, GPT-4o gave fewer negative and more neutral assessments, while SEA-S gave more negative and fewer positive assessments (Figure 4, p. 8). GPT-4o’s share of positive assessments was similar to reviewers’ share (Figure 4, p. 8).
+- **Automatic scores often matched expert preferences.** Primary evidence. Four NLP experts compared pairs of model assessments on 100 randomly selected samples (Section 4.3, p. 7). On that task, automatic scores and expert judgments had a Spearman rank correlation of 0.61, with p < 0.001 (Section 4.3, p. 7). The scores matched the experts’ majority preference in 78% of comparisons that had a strict majority (Section 4.3, p. 7; Appendix D, p. 16).
+- **Resource reports had higher coverage and relevance.** Primary evidence. SEA-S had Coverage of 0.3025 on resource reports and 0.2445 on methods reports, with Relevance of 3.6402 and 3.6270, respectively (Tables 6 and 7, pp. 19–20). Correctness favored resource reports for GPT-4o (0.7094 versus 0.6947), but methods reports for SEA-S (0.7194 versus 0.7048) (Tables 6 and 7, pp. 19–20).
+- **Model comments resembled higher-confidence reviews more.** Primary evidence, not yet confirmed by a human. All 10 reported model and prompt combinations were more similar to higher-confidence reviews than to lower-confidence reviews on reports with a reviewer confidence gap of at least 3 points (Appendix H.3, p. 20; Table 8, p. 20). The similarity differences ranged from 0.0141 for SEA-E without examples to 0.0429 for GPT-5 with retrieval (Table 8, p. 20).
+- **Experts showed agreement on paired assessments.** Secondary evidence. Fleiss’ kappa, which adjusts for chance agreement across raters, was 0.72 for experts’ choices between paired model-written novelty assessments (Section 4.3, p. 7).
+- **An earlier model remained competitive with examples.** Secondary evidence. On the main dataset, GPT-3.5 with examples scored 0.246 on Coverage and 0.731 on Correctness, above GPT-4o’s 0.240 and 0.709 in that comparison (Table 3, p. 19). This comparison does not rule out exposure to benchmark content in newer models.
+- **Reviewer alignment fell on the earlier dataset.** Secondary evidence. Without examples, GPT-4o’s Coverage was 0.111 on COLING 2020 versus 0.233 on EMNLP 2023, and Correctness was 0.583 versus 0.698 (Tables 3 and 4, p. 19). Relevance was similar at 3.762 versus 3.698 (Tables 3 and 4, p. 19).
+- **Continuation prompts did not show exact recall.** Secondary evidence. Instead of reproducing the original review continuations, models expressed uncertainty in every reported test. This does not establish that the models never saw the reviews.
+- **Removing input text reduced reviewer coverage.** Secondary evidence, not yet confirmed by a human. With retrieval, GPT-4o’s Coverage fell from 0.243 with unchanged claims to 0.168 after partial deletion, while Clarity changed from 0.665 to 0.668 (Table 5, p. 20).
+- [[E-F16]] **Context helped models find novelty claims.** Secondary evidence. Against manual sentence labels, GPT-5 with nearby context led tested models with accuracy of 0.89 and macro F1 of 0.84 (Appendix A, p. 14). Macro F1 averages class-level scores that balance precision and recall. Cohen’s kappa, which adjusts for chance agreement between raters, was 0.831 for the reviewers’ novelty-claim labels (Appendix A, p. 14).
+- **Two models led review comment extraction.** Secondary evidence. Against labeled review sentences, zero-shot GPT-4o-mini and GPT-5 led tested systems at identifying novelty comments, with accuracy and macro F1 both at 0.93 (Appendix B, p. 15).
+- **Local inference time varied by model.** Secondary evidence. Across locally run models of different sizes, total inference time for the benchmark ranged from 5 to 70 hours per model (Appendix E, p. 17).
+- **The benchmark paired claims with reviews.** Tertiary evidence, not yet confirmed by a human. NovBench averaged 5.3 extracted claim sentences per report versus 6.1 in the pilot, and averaged 7.7 novelty evaluations per report (Table 1, p. 4).
+
+### 💡 Claim supported
+- [[C-C1a]] Retrieved literature alone did not make models reliable novelty judges in the setup tested. Clarity often improved, but the assessments still missed many reviewer points.
+- [[C-C1b]] The tested prompts shifted which measures improved rather than improving them together. Results from these prompts do not establish what more advanced approaches could do.
+- [[C-C2]] Models often addressed different novelty points than human reviewers. Close alignment with author claims did not ensure coverage of what reviewers considered important.
+- [[C-C3]] Models can restate a contribution clearly without showing how it differs from earlier work. In practice, a clear restatement is not enough to verify originality.
+- [[C-C4a]] The authors suggest that general-purpose models give more favorable feedback than review-tuned models. The direct sentiment comparison illustrates this with one model of each type.
+- [[C-C5]] Some models fine-tuned on peer reviews struggled to follow the benchmark instructions. Their repetitive or empty outputs limited the usefulness of their assessments.
+
+### 🚧 Caveats
+- [[V-V1]] **Introductions omit evidence.** Models may lack details that a reviewer could use to judge a claim. "While the introduction contains the primary novelty claims, relying solely on this section, rather than the full paper text, may omit detailed content required to fully support the evaluation." (p. 9)
+- [[V-V2]] **Reviews mostly cover accepted work.** Results may differ for a sample that includes more rejected submissions. "the readily available peer review text predominantly corresponds to accepted papers, potentially introducing selection bias." (p. 9)
+- [[V-V3]] **The sample comes from NLP venues.** Other fields may apply different novelty standards and review formats. "our benchmark is constructed from a limited set of NLP venues, which may restrict its generalizability to broader research domains" (p. 9)
+- [[V-V4]] **The prompts were simple.** The study does not establish how more advanced prompting or multiple cooperating models would perform. "we employ relatively simple prompt engineering strategies and do not explore more advanced prompting techniques or multi-agent architectures." (p. 9)
+- [[V-V5]] **Main scores do not weight reviewer confidence.** The separate confidence comparison measures similarity, not which reviewers were right. "the credibility of reviewer comments remains an important concern, and we do not incorporate numerical scores (e.g., confidence scores) into the analysis." (p. 9)
+- [[V-V6]] **Report type is not novelty type.** Grouping reports by resource or methods focus does not isolate the type of novelty in each claim. "although EMNLP places greater emphasis on methodological novelty, our analysis does not distinguish between different types of novelty." (p. 9)
+
+### 📭 Not reported
+- Digital object identifier for the preprint.
+- Exact hosted model versions and dates of model runs and human evaluations.
+- Hosted model costs and token counts.
+- Per-report latency and inference times for individual models.
+- Exact sample sizes for the paper-type, input-change, memorization, and reviewer-confidence analyses.
+- Number of expert comparisons excluded because there was no strict majority.
+- Exact proportions of positive, neutral, and negative comments in the sentiment comparison.
+- Exact prompting strategy for the paper-type comparisons.
+- Statistical tests or confidence intervals for differences between models.

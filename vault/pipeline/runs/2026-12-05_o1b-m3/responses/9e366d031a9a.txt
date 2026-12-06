@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F20",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": false,
+      "direction_right": true,
+      "overall": "cannot_verify",
+      "unseen": "The BERT and dataset column headers and the 15% masking setting.",
+      "reason": "The highlighted Human Baseline row contains 68.93, 63.41, and 69.08 in the quoted order, but the crop omits the headers needed to verify which dataset each value belongs to."
+    }
+  ]
+}

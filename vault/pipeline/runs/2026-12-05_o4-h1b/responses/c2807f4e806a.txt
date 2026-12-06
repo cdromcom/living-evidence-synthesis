@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F10",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The sample of 10 RCT articles and the zero-shot baseline scores are not shown.",
+      "reason": "The one-shot row shows all four reported scores in order, and the highlighted text states that adding examples degraded GPT-4 performance."
+    }
+  ]
+}

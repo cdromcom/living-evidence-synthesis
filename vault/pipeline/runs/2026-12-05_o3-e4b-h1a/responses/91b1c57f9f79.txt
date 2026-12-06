@@ -1,0 +1,555 @@
+```json
+{
+  "checks": [
+    {
+      "node": "E-F1",
+      "details": [
+        {
+          "detail": "RoBERTa-large selected evidence sentences for 300 SciFact biomedical claims given gold abstracts",
+          "verdict": "supported",
+          "words": "On the SCIFACT dev set (300 claims) given gold abstracts, RoBERTa-large RATIONALESELECTION"
+        },
+        {
+          "detail": "did best with SciFact-only training (F1: 72.1)",
+          "verdict": "supported",
+          "words": "SCIFACT 73.7 70.5 72.1 75.7"
+        },
+        {
+          "detail": "vs. 69.7 with FEVER plus SciFact",
+          "verdict": "supported",
+          "words": "FEVER + SCIFACT 72.4 67.2 69.7 81.9"
+        },
+        {
+          "detail": "50.5 with UKP Snopes",
+          "verdict": "supported",
+          "words": "UKP Snopes 42.5 62.3 50.5 71.3"
+        },
+        {
+          "detail": "48.4 with FEVER",
+          "verdict": "supported",
+          "words": "FEVER 41.5 57.9 48.4 67.6"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F2",
+      "details": [
+        {
+          "detail": "RoBERTa-large classified evidence for 300 SciFact biomedical claims",
+          "verdict": "partly",
+          "words": "On the SCIFACT dev set (300 claims) given gold rationales from cited abstracts, RoBERTa-large LABELPREDICTION"
+        },
+        {
+          "detail": "did best with FEVER plus SciFact training (three-way accuracy: 81.9%)",
+          "verdict": "supported",
+          "words": "FEVER + SCIFACT 72.4 67.2 69.7 81.9"
+        },
+        {
+          "detail": "vs. 75.7% with SciFact",
+          "verdict": "supported",
+          "words": "SCIFACT 73.7 70.5 72.1 75.7"
+        },
+        {
+          "detail": "71.3% with UKP Snopes",
+          "verdict": "supported",
+          "words": "UKP Snopes 42.5 62.3 50.5 71.3"
+        },
+        {
+          "detail": "67.6% with FEVER",
+          "verdict": "supported",
+          "words": "FEVER 41.5 57.9 48.4 67.6"
+        }
+      ],
+      "overall": "minor",
+      "fix": "Specify 'given gold rationales' so the oracle-rationale input condition is clear."
+    },
+    {
+      "node": "E-F3",
+      "details": [
+        {
+          "detail": "SciBERT selected evidence sentences for 300 SciFact biomedical claims given gold abstracts (F1: 74.4)",
+          "verdict": "supported",
+          "words": "SCIBERT 74.5 74.3 74.4 69.2"
+        },
+        {
+          "detail": "outscored BioMedRoBERTa (72.5)",
+          "verdict": "supported",
+          "words": "BioMedRoBERTa 75.3 69.9 72.5 71.7"
+        },
+        {
+          "detail": "RoBERTa-large (72.1)",
+          "verdict": "supported",
+          "words": "RoBERTa-large 73.7 70.5 72.1 75.7"
+        },
+        {
+          "detail": "RoBERTa-base (70.8)",
+          "verdict": "supported",
+          "words": "RoBERTa-base 76.1 66.1 70.8 62.9"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F4",
+      "details": [
+        {
+          "detail": "RoBERTa-large classified evidence for 300 SciFact biomedical claims given gold rationales (three-way accuracy: 75.7%)",
+          "verdict": "supported",
+          "words": "RoBERTa-large 73.7 70.5 72.1 75.7"
+        },
+        {
+          "detail": "outscored BioMedRoBERTa (71.7%)",
+          "verdict": "supported",
+          "words": "BioMedRoBERTa 75.3 69.9 72.5 71.7"
+        },
+        {
+          "detail": "SciBERT (69.2%)",
+          "verdict": "supported",
+          "words": "SCIBERT 74.5 74.3 74.4 69.2"
+        },
+        {
+          "detail": "RoBERTa-base (62.9%)",
+          "verdict": "supported",
+          "words": "RoBERTa-base 76.1 66.1 70.8 62.9"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F5",
+      "details": [
+        {
+          "detail": "VERISCI checked 300 SciFact biomedical claims given gold abstracts (F1 label only: 74.7; label and rationale: 72.7)",
+          "verdict": "supported",
+          "words": "VERISCI 3 76.1 63.8 69.42.6 66.5 55.7 60.63.1 87.3 65.3 74.72.8 84.9 63.5 72.72.9"
+        },
+        {
+          "detail": "beating zero-shot FEVER (label only: 66.3; label and rationale: 51.8)",
+          "verdict": "supported",
+          "words": "Zero-shot 2 42.5 45.1 43.82.0 36.1 38.4 37.22.3 86.9 53.6 66.33.1 67.9 41.9 51.83.4"
+        },
+        {
+          "detail": "trailing oracle rationales (label only: 83.3; label and rationale: 83.3)",
+          "verdict": "supported",
+          "words": "Oracle rationale 1 100.0 80.5 89.22.1 89.6 72.2 79.93.0 90.1 77.5 83.32.4 90.1 77.5 83.32.4"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F6",
+      "details": [
+        {
+          "detail": "VERISCI selected evidence sentences for 300 SciFact biomedical claims given gold abstracts (F1 selection only: 69.4; with labels: 60.6)",
+          "verdict": "supported",
+          "words": "VERISCI 3 76.1 63.8 69.42.6 66.5 55.7 60.63.1 87.3 65.3 74.72.8 84.9 63.5 72.72.9"
+        },
+        {
+          "detail": "beating zero-shot FEVER (selection only: 43.8; with labels: 37.2)",
+          "verdict": "supported",
+          "words": "Zero-shot 2 42.5 45.1 43.82.0 36.1 38.4 37.22.3 86.9 53.6 66.33.1 67.9 41.9 51.83.4"
+        },
+        {
+          "detail": "trailing oracle rationales (selection only: 89.2; with labels: 79.9)",
+          "verdict": "supported",
+          "words": "Oracle rationale 1 100.0 80.5 89.22.1 89.6 72.2 79.93.0 90.1 77.5 83.32.4 90.1 77.5 83.32.4"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F7",
+      "details": [
+        {
+          "detail": "VERISCI checked 300 SciFact biomedical claims with open retrieval (F1 labels only: 47.4; with rationales: 46.5)",
+          "verdict": "supported",
+          "words": "VERISCI 6 45.0 47.3 46.13.0 38.6 40.5 39.53.0 47.5 47.3 47.43.1 46.6 46.4 46.53.1"
+        },
+        {
+          "detail": "trailing zero-shot FEVER on abstract labels alone (47.4 vs. 48.2)",
+          "verdict": "supported",
+          "words": "Zero-shot 5 28.7 37.6 32.52.3 23.7 31.1 26.92.3 56.0 42.3 48.23.3 42.3 32.0 36.43.3"
+        },
+        {
+          "detail": "beating zero-shot FEVER when rationales counted (46.5 vs. 36.4)",
+          "verdict": "supported",
+          "words": "Zero-shot 5 28.7 37.6 32.52.3 23.7 31.1 26.92.3 56.0 42.3 48.23.3 42.3 32.0 36.43.3"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F8",
+      "details": [
+        {
+          "detail": "VERISCI selected evidence sentences for 300 SciFact biomedical claims with open retrieval (F1 selection only: 46.1; with labels: 39.5)",
+          "verdict": "supported",
+          "words": "VERISCI 6 45.0 47.3 46.13.0 38.6 40.5 39.53.0 47.5 47.3 47.43.1 46.6 46.4 46.53.1"
+        },
+        {
+          "detail": "beating zero-shot FEVER (selection only: 32.5; with labels: 26.9)",
+          "verdict": "supported",
+          "words": "Zero-shot 5 28.7 37.6 32.52.3 23.7 31.1 26.92.3 56.0 42.3 48.23.3 42.3 32.0 36.43.3"
+        },
+        {
+          "detail": "trailing oracle rationales (selection only: 72.2; with labels: 63.2)",
+          "verdict": "supported",
+          "words": "Oracle rationale 4 100.0 56.5 72.23.3 87.6 49.5 63.23.7 88.9 54.1 67.23.2 88.9 54.1 67.23.2"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F9",
+      "details": [
+        {
+          "detail": "VERISCI checked 36 COVID-19 claims against CORD-19",
+          "verdict": "supported",
+          "words": "We tasked a medical student to write 36 COVID-related claims."
+        },
+        {
+          "detail": "a medical student judged responses plausible for most claims (23 of 36)",
+          "verdict": "supported",
+          "words": "For 23 / 36 claims, the response of VERISCI was deemed plausible by our annotator"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F10",
+      "details": [
+        {
+          "detail": "Human raters independently rechecked 232 biomedical claim-abstract pairs in SciFact",
+          "verdict": "supported",
+          "words": "We assign 232 claim-abstract pairs for independent re-annotation."
+        },
+        {
+          "detail": "agreed more on reference verdicts (Cohen's kappa: 0.75) than on evidence sentences (0.71)",
+          "verdict": "supported",
+          "words": "The label agreement is 0.75 Cohen’s κ ... The resulting Cohen’s κ is 0.71."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F11",
+      "details": [
+        {
+          "detail": "On 300 SciFact biomedical claims, RoBERTa-large predicted verdicts better with abstracts alone than with claims alone (accuracy: 53.3% vs. 44.5%)",
+          "verdict": "supported",
+          "words": "Claim-only - - - 44.5; Abstract-only 60.1 60.9 60.5 53.3"
+        },
+        {
+          "detail": "also selected evidence sentences with abstracts alone (F1: 60.5%)",
+          "verdict": "supported",
+          "words": "Abstract-only 60.1 60.9 60.5 53.3"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F12",
+      "details": [
+        {
+          "detail": "RoBERTa-large trained only on SciFact predicted no information in 36 of 44 claim-evidence pairs where it missed the verdict and FEVER + SciFact got it right",
+          "verdict": "supported",
+          "words": "In 36 / 44 of these cases, the SCIFACT-trained model predicts NOINFO."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F13",
+      "details": [
+        {
+          "detail": "FEVER-trained RoBERTa-large evidence selector matched a published baseline on Wikipedia claims in the FEVER test set (F1: 79.9% vs. 79.6%)",
+          "verdict": "supported",
+          "words": "Our FEVER-trained RATIONALESELECTION module achieves 79.9 sentence-level F1 on the FEVER test set, virtually identical to 79.6 reported in DeYoung et al. (2020a)."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F14",
+      "details": [
+        {
+          "detail": "Longformer predicted verdicts from full SciFact abstracts less well than VeriSci, which selected evidence sentences before predicting a verdict",
+          "verdict": "supported",
+          "words": "We experimented with a label prediction model which encodes entire abstracts via the Longformer (Beltagy et al., 2020) ... Performance was not competitive with our pipeline setup"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F15",
+      "details": [
+        {
+          "detail": "VeriSci scored higher with given abstracts than open retrieval on 300 claims per split",
+          "verdict": "supported",
+          "words": "Over 10,000 bootstrap resamples of the 300-claim test set ... 300-claim dev set"
+        },
+        {
+          "detail": "test bootstrap mean F1, sentence: 60.6 vs. 39.5",
+          "verdict": "supported",
+          "words": "VERISCI 3 ... 60.63.1; VERISCI 6 ... 39.53.0"
+        },
+        {
+          "detail": "test bootstrap mean F1, abstract: 72.6 vs. 46.4",
+          "verdict": "supported",
+          "words": "VERISCI 3 ... 72.62.9; VERISCI 6 ... 46.43.1"
+        },
+        {
+          "detail": "dev bootstrap mean F1, sentence: 60.8 vs. 42.6",
+          "verdict": "supported",
+          "words": "VERISCI 3 ... 60.83.3; VERISCI 6 ... 42.63.2"
+        },
+        {
+          "detail": "dev bootstrap mean F1, abstract: 72.5 vs. 48.5",
+          "verdict": "supported",
+          "words": "VERISCI 3 ... 72.53.1; VERISCI 6 ... 48.53.3"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F16",
+      "details": [
+        {
+          "detail": "After VeriSci retrieved the right SciFact abstract, manual checks of missed evidence sentences or wrong verdicts",
+          "verdict": "supported",
+          "words": "we conduct a manual analysis of test set predictions where an evidence abstract was correctly retrieved, but where the model failed to identify any relevant rationales or predicted an incorrect label."
+        },
+        {
+          "detail": "found gaps in science knowledge, direction of effects, numerical and causal reasoning, and resolving references",
+          "verdict": "supported",
+          "words": "identified five missing reasoning capabilities: science background, directionality, numerical reasoning, cause and effect, and coreference."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F17",
+      "details": [
+        {
+          "detail": "RoBERTa-large used default cutoff 0.5 after SciFact training, but needed tuned cutoffs after outside training (0.025 for FEVER, 0.75 for UKP Snopes)",
+          "verdict": "supported",
+          "words": "The best threshold was t = 0.025 when training on FEVER, and t = 0.75 when training on UKP Snopes."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F18",
+      "details": [
+        {
+          "detail": "RoBERTa-large trained on one Nvidia P100 took longest on FEVER for both evidence selection and verdict prediction",
+          "verdict": "supported",
+          "words": "All models are trained using a single Nvidia P100 GPU on Google Colabortoary Pro platform."
+        },
+        {
+          "detail": "selection minutes: FEVER 700, SciFact 150, UKP Snopes 120",
+          "verdict": "supported",
+          "words": "For the RATIONALESELECTION module, it takes about 150 minutes to train on SCIFACT for 20 epochs. 120 minutes on UKP Snopes for 5 epochs, and 700 minutes on FEVER for 3 epochs."
+        },
+        {
+          "detail": "prediction minutes: FEVER 640, SciFact 130, UKP Snopes 160",
+          "verdict": "supported",
+          "words": "For the LABELPREDICTION module, it takes about 130 minutes to train on SCIFACT for 20 epochs, 160 minutes on UKP Snopes for 5 epochs, and 640 minutes on FEVER for 3 epochs."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F19",
+      "details": [
+        {
+          "detail": "SciFact contained 1,409 biomedical claims (556 supports; 516 no information; 337 refutes) and a reported 5,183 abstracts",
+          "verdict": "supported",
+          "words": "All 556 516 337 1409; 5,183 abstracts"
+        },
+        {
+          "detail": "human raters found evidence in 63% of cited abstracts",
+          "verdict": "supported",
+          "words": "Overall, the annotators found evidence in 63% of cited abstracts."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C1",
+      "details": [
+        {
+          "detail": "Scientific fact-checking models can verify real-world COVID-19 claims with some success",
+          "verdict": "supported",
+          "words": "Our results indicate that it is possible to train models for scientific fact-checking and deploy them with reasonable efficacy on real-world claims related to COVID-19."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C2a",
+      "details": [
+        {
+          "detail": "Adding scientific training data improves sentence-level claim verification over general training alone",
+          "verdict": "supported",
+          "words": "leads to relative improvements of 47% on open SentenceSelection+Label ... over FEVER alone (Row 6 vs. Row 5)."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C2b",
+      "details": [
+        {
+          "detail": "Adding scientific training data improves abstract-level claim verification over general training alone",
+          "verdict": "partly",
+          "words": "28% on open AbstractLabel+Rationale over FEVER alone (Row 6 vs. Row 5)."
+        }
+      ],
+      "overall": "minor",
+      "fix": "Qualify that this improvement applies when rationales are required (Abstract Label+Rationale), as FEVER alone slightly exceeded VERISCI on abstract labels alone (48.2 vs. 47.4)."
+    },
+    {
+      "node": "C-C3",
+      "details": [
+        {
+          "detail": "Retrieving abstracts, selecting evidence, and predicting verdicts contribute similarly to verification errors",
+          "verdict": "supported",
+          "words": "The three pipeline components make similar contributions to the overall model error."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C4",
+      "details": [
+        {
+          "detail": "Poor verification from claims alone suggests that writing negated claims creates no obvious shortcuts",
+          "verdict": "supported",
+          "words": "The “claim-only” model exhibits very poor performance, which provides some reassurance that the claim negation procedure described in §3.2 does not introduce obvious statistical artifacts."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C5",
+      "details": [
+        {
+          "detail": "Differences between scientific claim verification models persist when benchmark claims are resampled",
+          "verdict": "supported",
+          "words": "The results indicate that the observed differences in model performance are statistically robust and cannot be attributed to random variation in the dataset."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V1",
+      "details": [
+        {
+          "detail": "VeriSci is a research prototype and should not be used to make medical decisions",
+          "verdict": "supported",
+          "words": "We emphasize that our model is a research prototype and should not be used to make any medical decisions whatsoever."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V2",
+      "details": [
+        {
+          "detail": "The benchmark checks whether individual abstracts support claims, not whether the claims hold across the research literature",
+          "verdict": "supported",
+          "words": "While SCIFACT claims are indeed verifiable assertions about scientific findings, accurately assigning a global truth label to a scientific claim (given a fixed scientific corpus) requires a systematic review by a team of experts."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V3",
+      "details": [
+        {
+          "detail": "SciFact uses expert-written negations to create refuted claims instead of drawing them from naturally occurring refutations",
+          "verdict": "supported",
+          "words": "To obtain examples where an abstract REFUTES a claim, an NLP expert wrote negations of existing claims"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V4",
+      "details": [
+        {
+          "detail": "SciFact contains no claims that one abstract supports and another refutes",
+          "verdict": "supported",
+          "words": "Although our task definition allows for a single claim to be both supported and refuted (by different abstracts) ... this never occurs in our dataset."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V5",
+      "details": [
+        {
+          "detail": "SciFact checks claims against abstracts, which can omit evidence available in full research reports",
+          "verdict": "supported",
+          "words": "SCIFACT claims are verified against abstracts rather than full articles since ... evidence is found in the abstract in more than 60% of cases"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V6",
+      "details": [
+        {
+          "detail": "SciFact tests open retrieval on a sampled set of abstracts rather than the full S2ORC research corpus",
+          "verdict": "supported",
+          "words": "The reason why we do not use the entirety of a large research corpus like S2ORC as our fact-checking corpus is that doing so would introduce many false negative retrievals"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V7",
+      "details": [
+        {
+          "detail": "The verification model does not reliably apply the scientific background knowledge needed to interpret evidence",
+          "verdict": "supported",
+          "words": "Scientific claim verification presents a number of promising avenues for research on models capable of incorporating background information"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    }
+  ]
+}
+```

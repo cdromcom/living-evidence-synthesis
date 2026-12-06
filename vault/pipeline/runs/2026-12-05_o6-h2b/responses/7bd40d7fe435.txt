@@ -1,0 +1,22 @@
+```json
+{"ratings": [
+{"signal": "construct-validity", "rating": "some-concerns", "page": 11, "quote_start": "Fifth, the study evaluated final item-level classification", "quote_end": "assess the validity or coherence of the model’s stated reasoning.", "locator": "Discussion, Limitations", "confidence": "medium"},
+{"signal": "internal-validity", "rating": "some-concerns", "page": 4, "quote_start": "We also varied the evaluation prompt by asking", "quote_end": "rather than the full text of the studies.", "locator": "Methods, Assessment Procedure", "confidence": "medium"},
+{"signal": "external-validity", "rating": "high-risk", "page": 11, "quote_start": "the sample may not fully capture the breadth", "quote_end": "variability observed across all pharmacoepidemiology studies.", "locator": "Discussion, Limitations", "confidence": "medium"},
+{"signal": "statistical-rigor", "rating": "some-concerns", "page": 5, "quote_start": "We applied bootstrapping approach to estimate 95% CIs", "quote_end": "for accuracy, precision, recall and F1 measures.", "locator": "Methods, Outcomes and Statistical Analysis", "confidence": "medium"},
+{"signal": "reproducibility", "rating": "some-concerns", "page": 11, "quote_start": "Sixth, the structured 3-layer prompting architecture, including the", "quote_end": "documented in Supplementary Appendix A, supporting direct replication", "locator": "Discussion, Strengths", "confidence": "medium"},
+{"signal": "baseline-adequacy", "rating": "partial", "page": 6, "quote_start": "Human assessors serve as reference (average 61.05 minutes/assessment;", "quote_end": "61.05 minutes/assessment; no numeric performance metrics reported).", "locator": "Results, Figure 1", "confidence": "medium"},
+{"signal": "human-baseline", "rating": "addressed", "page": 3, "quote_start": "Two independent reviewers with training in pharmacoepidemiology appraised", "quote_end": "at the item level using the framework.", "locator": "Methods, Human Reference Standard", "confidence": "medium"},
+{"signal": "train-dev-test", "rating": "not-addressed", "page": 0, "quote_start": "none", "quote_end": "", "locator": "Methods", "confidence": "medium"},
+{"signal": "ablation-experiments", "rating": "partial", "page": 11, "quote_start": "Lastly, because the study’s primary aim was to", "quote_end": "varying the prompting architecture were not conducted.", "locator": "Discussion, Limitations", "confidence": "medium"},
+{"signal": "confidence-intervals", "rating": "addressed", "page": 6, "quote_start": "Cell values: point estimate (%) with 95% bootstrapped", "quote_end": "with 95% bootstrapped CI in parentheses.", "locator": "Results, Figure 1", "confidence": "high"},
+{"signal": "chance-corrected-metrics", "rating": "partial", "page": 5, "quote_start": "Agreement was quantified using Cohen’s kappa statistic.", "quote_end": "Agreement was quantified using Cohen’s kappa statistic.", "locator": "Methods, Additional Analyses", "confidence": "medium"},
+{"signal": "multiple-comparisons", "rating": "not-addressed", "page": 0, "quote_start": "none", "quote_end": "", "locator": "Methods, Outcomes and Statistical Analysis", "confidence": "medium"},
+{"signal": "data-leakage", "rating": "not-addressed", "page": 0, "quote_start": "none", "quote_end": "", "locator": "Methods", "confidence": "high"},
+{"signal": "statistical-power", "rating": "not-justified", "page": 0, "quote_start": "none", "quote_end": "", "locator": "Methods, Selection of Real-World Evidence Studies", "confidence": "medium"},
+{"signal": "effect-size", "rating": "addressed", "page": 5, "quote_start": "Overall accuracy ranged from 12.9% to 66.1%.", "quote_end": "followed by o3 (65.4%) and Gemini-3.1-pro-preview (65.0%).", "locator": "Results, Accuracy", "confidence": "medium"},
+{"signal": "exact-p-values", "rating": "not-addressed", "page": 0, "quote_start": "none", "quote_end": "", "locator": "Results", "confidence": "high"},
+{"signal": "spin", "rating": "partial", "page": 5, "quote_start": "The substantial variability in performance observed across the", "quote_end": "volume of text they can process in a single pass.", "locator": "Discussion", "confidence": "medium"},
+{"signal": "study-type", "rating": "exploratory", "page": 1, "quote_start": "To compare the performance of LLMs from 6 major", "quote_end": "Appraisal of Potential Bias in Real-World Evidence Studies framework.", "locator": "Abstract, Objective", "confidence": "high"}
+]}
+```

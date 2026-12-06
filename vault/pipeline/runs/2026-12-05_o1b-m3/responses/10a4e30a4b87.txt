@@ -1,0 +1,11 @@
+{
+  "slots": {
+    "P": "yes",
+    "I": "unsure",
+    "R": "no",
+    "D": "yes",
+    "O": "yes",
+    "T": "yes"
+  },
+  "reason": "The Index test is only partly supported because the table identifies T5 11B but does not specify few-shot prompting or whether it was fine-tuned; the Reference test incorrectly treats random and permutation tests for statistical significance as tests of the ground-truth labels."
+}

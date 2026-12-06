@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F1",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The table headers, baseline rows, and w/o retrieval row are not shown, so the claim of better performance across all metrics is not independently verified by this crop.",
+      "reason": "The crop shows both quoted spans, the 500-paper held-out evaluation set, and all eight reported values in the full-framework row, with no visible evidence contradicting the finding."
+    }
+  ]
+}

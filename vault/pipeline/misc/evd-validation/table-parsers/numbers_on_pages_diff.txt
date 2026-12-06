@@ -1,0 +1,11 @@
+Minimal change for pipeline/scripts/numbers_on_pages.py, function check(M, ck, p) (the only place a page's numbers are matched; no other script under pipeline/scripts calls table_cells or find_tables).
+A statement number that is not in the page text is also looked up among the numbers of the table cells and the table captions and footnotes of the cited pages (pp.table_numbers). It runs only for numbers that are missing, so the cost (about 3 s per page) is paid rarely.
+
+-        toks = [t for t in NUM.findall(f.get('statement', ''))]; miss = []
+-        for t in toks:
+-            if not any(re.search(r'(?<![\d.])' + re.escape(v) + r'(?![\d])', text) for v in variants(t)): miss.append(t)
++        toks = [t for t in NUM.findall(f.get('statement', ''))]; miss = []; tn = None
++        for t in toks:
++            if any(re.search(r'(?<![\d.])' + re.escape(v) + r'(?![\d])', text) for v in variants(t)): continue
++            if tn is None: tn = set().union(*[pp.table_numbers(doc[i - 1]) for i in pgs if 1 <= i <= len(doc)])   # numbers in table cells and in table captions and footnotes of the cited pages
++            if not any(pp._number_set(v) & tn for v in variants(t)): miss.append(t)

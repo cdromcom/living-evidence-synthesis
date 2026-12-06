@@ -1,0 +1,442 @@
+{
+  "nodes": [
+    {
+      "id": "E-F7",
+      "type": "EVD",
+      "source_id": "F7",
+      "tier": "secondary",
+      "statement": "Pooling predictions for 279 claims across 500K S2ORC medicine and biology abstracts expanded the human reference set beyond SciFact-Orig (251 new evidence pairs vs. 209 original pairs; 460 total).",
+      "quote": "279 500K 209 251 460",
+      "page": 4,
+      "answers_QUE": [],
+      "supports_EVD": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5", "E-F6"],
+      "link_reasons": {
+        "E-F1": "The corpus size and expanded evidence set define the open-domain test.",
+        "E-F2": "The corpus size and expanded evidence set define the open-domain test.",
+        "E-F3": "The corpus size and expanded evidence set define the open-domain test.",
+        "E-F4": "The corpus size and expanded evidence set define the open-domain test.",
+        "E-F5": "The corpus size and expanded evidence set define the open-domain test.",
+        "E-F6": "The split between original and newly found evidence shows how pooling extended the reference set."
+      }
+    },
+    {
+      "id": "E-F8",
+      "type": "EVD",
+      "source_id": "F8",
+      "tier": "secondary",
+      "statement": "Human raters judging 732 pooled claim-abstract pairs found evidence more often in picks shared by multiple systems than in solo picks (34.3% overall; 29.2% for one system, 47.3% for two, 45.5% for three, 60.0% for four).",
+      "quote": "All 732 251 34.3",
+      "page": 4,
+      "answers_QUE": [],
+      "supports_EVD": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F6"],
+      "link_reasons": {
+        "E-F1": "The human judgments show how often overlapping predictions yielded evidence for the benchmark.",
+        "E-F2": "The human judgments show how often overlapping predictions yielded evidence for the benchmark.",
+        "E-F3": "The human judgments show how often overlapping predictions yielded evidence for the benchmark.",
+        "E-F4": "The human judgments show how often overlapping predictions yielded evidence for the benchmark.",
+        "E-F6": "The evidence rates show how much human-confirmed evidence the prediction pool yielded."
+      }
+    },
+    {
+      "id": "E-F9",
+      "type": "EVD",
+      "source_id": "F9",
+      "tier": "secondary",
+      "statement": "VERT5ERINI's top-50 search recovered more of the 209 known SciFact-Orig evidence pairs than the prediction pool would have sent for human annotation (187, or 89%, vs. 171, or 82%).",
+      "quote": "ECAPs 209 187 (89%) 171 (82%)",
+      "page": 4,
+      "answers_QUE": [],
+      "supports_EVD": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5"],
+      "link_reasons": {
+        "E-F1": "Recovery of known evidence shows what the retrieval and pooling steps could miss.",
+        "E-F2": "Recovery of known evidence shows what the retrieval and pooling steps could miss.",
+        "E-F3": "Recovery of known evidence shows what the retrieval and pooling steps could miss.",
+        "E-F4": "Recovery of known evidence shows what the retrieval and pooling steps could miss.",
+        "E-F5": "Recovery of known evidence shows what the retrieval and pooling steps could miss."
+      }
+    },
+    {
+      "id": "E-F10",
+      "type": "EVD",
+      "source_id": "F10",
+      "tier": "secondary",
+      "statement": "Human raters building the claim verification reference set found more evidence in each system's highest-confidence picks than in an equally deep extension of the pool (83 new pairs at depth 50 vs. 24 from depth 200 to 250).",
+      "quote": "Annotating the 50 most-confident CAPs per system leads to the discovery of 83 ECAPs, while increasing pool depth from 200 to 250 yields 24 new ECAPs—a more than three-fold decrease.",
+      "page": 7,
+      "answers_QUE": [],
+      "supports_EVD": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5"],
+      "link_reasons": {
+        "E-F1": "Diminishing returns from deeper annotation qualify the coverage of the scoring reference.",
+        "E-F2": "Diminishing returns from deeper annotation qualify the coverage of the scoring reference.",
+        "E-F3": "Diminishing returns from deeper annotation qualify the coverage of the scoring reference.",
+        "E-F4": "Diminishing returns from deeper annotation qualify the coverage of the scoring reference.",
+        "E-F5": "Diminishing returns from deeper annotation qualify the coverage of the scoring reference."
+      }
+    },
+    {
+      "id": "E-F11",
+      "type": "EVD",
+      "source_id": "F11",
+      "tier": "secondary",
+      "statement": "Five claim verification models scored similarly when human raters judged 250 predictions per system instead of 225 (each model's F1 score changed by less than 2%).",
+      "quote": "While F1 scores change initially, increasing the pool depth from d = 225 to d = 250 changes the F1 score of each model by less than 2% (see Appendix D for plots).",
+      "page": 7,
+      "answers_QUE": [],
+      "supports_EVD": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5"],
+      "link_reasons": {
+        "E-F1": "The depth check shows how little the model score changed when raters extended the pool.",
+        "E-F2": "The depth check shows how little the model score changed when raters extended the pool.",
+        "E-F3": "The depth check shows how little the model score changed when raters extended the pool.",
+        "E-F4": "The depth check shows how little the model score changed when raters extended the pool.",
+        "E-F5": "The depth check shows how little the model score changed when raters extended the pool."
+      }
+    },
+    {
+      "id": "E-F12",
+      "type": "EVD",
+      "source_id": "F12",
+      "tier": "secondary",
+      "statement": "VERT5ERINI and MULTIVERS remained sensitive to which predictions human raters judged, with the text reporting a change when four rather than three systems supplied the pool (10% relative change in F1 score for both).",
+      "quote": "Fig. 6b shows that F1 scores stabilize as system count increases, but not as completely as for pool depth; adding a fourth system still leads a 10% change in F1 score for VERT5ERINI and MULTIVERS (Appendix D).",
+      "page": 7,
+      "answers_QUE": [],
+      "supports_EVD": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5"],
+      "link_reasons": {
+        "E-F1": "Sensitivity to the number of contributors qualifies comparisons against the pooled reference.",
+        "E-F2": "Sensitivity to the number of contributors qualifies comparisons against the pooled reference.",
+        "E-F3": "Sensitivity to the number of contributors qualifies comparisons against the pooled reference.",
+        "E-F4": "Sensitivity to the number of contributors qualifies comparisons against the pooled reference.",
+        "E-F5": "Sensitivity to the number of contributors qualifies comparisons against the pooled reference."
+      }
+    },
+    {
+      "id": "E-F13",
+      "type": "EVD",
+      "source_id": "F13",
+      "tier": "secondary",
+      "statement": "Claim verifiers scored lower when their own picks left the human annotation pool (F1 score: VERT5ERINI 36.4 to 30.5; PARAGRAPHJOINT 50.3 to 42.3; MULTIVERS10 51.3 to 43.7; MULTIVERS 52.4 to 51.6; ARSJoint 41.4, never pooled).",
+      "quote": "VERT5ERINI 36.4 30.5 -16.3",
+      "page": 8,
+      "answers_QUE": [],
+      "supports_EVD": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5"],
+      "link_reasons": {
+        "E-F1": "The exclusion check shows how contributing predictions to the reference can affect a score.",
+        "E-F2": "The exclusion check shows how contributing predictions to the reference can affect a score.",
+        "E-F3": "The exclusion check shows how contributing predictions to the reference can affect a score.",
+        "E-F4": "The exclusion check shows how contributing predictions to the reference can affect a score.",
+        "E-F5": "The exclusion check gives a fairer basis for comparison with a model that did not contribute predictions."
+      }
+    },
+    {
+      "id": "E-F14",
+      "type": "EVD",
+      "source_id": "F14",
+      "tier": "secondary",
+      "statement": "VERT5ERINI retrieved 50 abstracts per claim for human review, and raters found more evidence pairs near the top than near the cutoff (159 in the top 10 vs. 11 at ranks 40-50).",
+      "quote": "Figure 7 confirms that this is indeed the case; the great majority of evidentiary abstracts have retrieval ranks of 20 or better, and very few have ranks worse than 40.",
+      "page": 11,
+      "answers_QUE": [],
+      "supports_EVD": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5", "E-F9"],
+      "link_reasons": {
+        "E-F1": "The rank distribution shows where the shared search found evidence used for scoring.",
+        "E-F2": "The rank distribution shows where the shared search found evidence used for scoring.",
+        "E-F3": "The rank distribution shows where the shared search found evidence used for scoring.",
+        "E-F4": "The rank distribution shows where the shared search found evidence used for scoring.",
+        "E-F5": "The rank distribution shows where the shared search found evidence used for scoring.",
+        "E-F9": "The ranks show why the study used the cutoff tested in the known-evidence coverage check."
+      }
+    },
+    {
+      "id": "E-F15",
+      "type": "EVD",
+      "source_id": "F15",
+      "tier": "secondary",
+      "statement": "Five claim verifiers more often missed or overcalled evidence than reversed human labels for support or refutation (6-21 reversals per direction per model; false support labels: VERT5ERINI 578 vs. MULTIVERS 33).",
+      "quote": "Models rarely confuse SUPPORTS with REFUTES; much more commonly, they either mistake irrelevant abstracts for evidence or fail to identify relevant abstracts.",
+      "page": 14,
+      "answers_QUE": [],
+      "supports_EVD": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5"],
+      "link_reasons": {
+        "E-F1": "The error breakdown shows that evidence selection was a bigger problem than reversing its meaning.",
+        "E-F2": "The error breakdown shows that evidence selection was a bigger problem than reversing its meaning.",
+        "E-F3": "The error breakdown shows that evidence selection was a bigger problem than reversing its meaning.",
+        "E-F4": "The error breakdown shows that evidence selection was a bigger problem than reversing its meaning.",
+        "E-F5": "The error breakdown shows that evidence selection was a bigger problem than reversing its meaning."
+      }
+    },
+    {
+      "id": "E-F16",
+      "type": "EVD",
+      "source_id": "F16",
+      "tier": "tertiary",
+      "statement": "Human annotations for 279 SciFact-Open claims concentrated half the evidence pairs in a small share of claims, and the pairs found by pooling were even more concentrated (34 claims for all evidence vs. 14 for pooled evidence alone).",
+      "quote": "We find that evidence is distributed unequally; half of all ECAPs are allocated to 34 highly-studied claims (12% of all claims in the dataset).",
+      "page": 4,
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "link_reasons": {}
+    },
+    {
+      "id": "E-F17",
+      "type": "EVD",
+      "source_id": "F17",
+      "tier": "tertiary",
+      "statement": "SciFact-Open claims with at least 4 pooled evidence pairs were shorter and named fewer, better-studied entities than claims with none (10.5 vs. 14.1 tokens; 1.7 vs. 2.3 entities per claim; median 198K vs. 49K PubMed documents).",
+      "quote": "Median PubMed results 49K 198K",
+      "page": 13,
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "link_reasons": {}
+    },
+    {
+      "id": "E-F18",
+      "type": "EVD",
+      "source_id": "F18",
+      "tier": "tertiary",
+      "statement": "Human raters found that the evidence matched the claim's scope in more of the 206 pooled SciFact-Open pairs than it mismatched (115 matches vs. 91 mismatches, or 44%; 53 more specific, 18 more general, 20 closely related).",
+      "quote": "We find that 91 / 206 (44%) of the examined CAPs exhibit some form of specificity mismatch.",
+      "page": 5,
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "link_reasons": {}
+    },
+    {
+      "id": "E-F19",
+      "type": "EVD",
+      "source_id": "F19",
+      "tier": "tertiary",
+      "statement": "Human raters in SciFact-Open found evidence broader than the claim more often for less-studied claims than for well-studied claims (15 vs. 3 evidence pairs).",
+      "quote": "Evidence more general than claim 3 15",
+      "page": 13,
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "link_reasons": {}
+    },
+    {
+      "id": "E-F20",
+      "type": "EVD",
+      "source_id": "F20",
+      "tier": "tertiary",
+      "statement": "Human raters found both supporting and refuting abstracts for a minority of SciFact-Open claims with at least 2 evidence pairs (16 of 81 claims, or 20%).",
+      "quote": "Of the 81 claims in SCIFACT-OPEN with at least 2 ECAPs, 16 of them (20%)",
+      "page": 5,
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "link_reasons": {}
+    },
+    {
+      "id": "E-F21",
+      "type": "EVD",
+      "source_id": "F21",
+      "tier": "tertiary",
+      "statement": "MULTIVERS10 led pooled models on well-studied SciFact-Open claims against human labels (F1 score: 49.4 vs. PARAGRAPHJOINT 46.8, VERT5ERINI 42.7, MULTIVERS 34.7; nonpooled ARSJOINT 28.1).",
+      "quote": "MULTIVERS10 59.3 42.3 49.4 38.6 44.8 63.5 52.6 52.7",
+      "page": 15,
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "link_reasons": {}
+    },
+    {
+      "id": "E-F22",
+      "type": "EVD",
+      "source_id": "F22",
+      "tier": "tertiary",
+      "statement": "MULTIVERS led pooled models on less-studied SciFact-Open claims against human labels (F1 score: 64.8 vs. PARAGRAPHJOINT 53.2, MULTIVERS10 52.6, VERT5ERINI 32.1; nonpooled ARSJOINT 51.7).",
+      "quote": "MULTIVERS 76.1 22.5 34.7 33.6 72.7 58.4 64.8 56.9",
+      "page": 15,
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "link_reasons": {}
+    },
+    {
+      "id": "Q-Q1",
+      "type": "QUE",
+      "source_id": "Q1",
+      "title": "How accurately can scientific claim verifiers find abstracts that support or refute a claim?",
+      "original_wording": "In this work, we present SCIFACT-OPEN, a new test collection designed to evaluate the performance of scientific claim verification systems on a corpus of 500K research abstracts."
+    },
+    {
+      "id": "Q-Q2",
+      "type": "QUE",
+      "source_id": "Q2",
+      "title": "How well do scientific claim verifiers perform when they search much larger collections of abstracts?",
+      "original_wording": "This gives rise to the question of the scalability of scientific claim verification systems to realistic, open-domain settings that involve verifying claims against corpora containing hundreds of thousands of documents."
+    },
+    {
+      "id": "C-C1a",
+      "type": "CLM",
+      "source_id": "C1",
+      "statement": "Scientific claim verifiers perform substantially worse when they search large, open-domain collections.",
+      "quote": "the performance of existing models declines substantially when evaluated on SCIFACT-OPEN",
+      "answers_QUE": ["Q-Q1", "Q-Q2"],
+      "supports": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5"],
+      "link_reasons": {
+        "Q-Q1": "The claim describes how verification accuracy changes when models look for evidence in a large corpus.",
+        "Q-Q2": "The claim gives the direction of the performance change when models scale up to a larger collection.",
+        "E-F1": "The model comparison contributes evidence on how verification holds up in a larger collection.",
+        "E-F2": "The model comparison contributes evidence on how verification holds up in a larger collection.",
+        "E-F3": "The model comparison contributes evidence on how verification holds up in a larger collection.",
+        "E-F4": "The model comparison contributes evidence on how verification holds up in a larger collection.",
+        "E-F5": "The evaluation adds evidence on how a verifier fares in the larger collection."
+      }
+    },
+    {
+      "id": "C-C1b",
+      "type": "CLM",
+      "source_id": "C1",
+      "statement": "Current scientific claim verifiers appear unready for use at scale.",
+      "quote": "suggesting that current claim verification systems are not yet ready for deployment at scale",
+      "answers_QUE": ["Q-Q1", "Q-Q2"],
+      "supports": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5"],
+      "link_reasons": {
+        "Q-Q1": "The claim interprets the observed accuracy as insufficient for use at scale.",
+        "Q-Q2": "The claim draws a deployment implication from performance in a large collection.",
+        "E-F1": "The open-domain test contributes to the judgment that verification is not ready for routine use at scale.",
+        "E-F2": "The open-domain test contributes to the judgment that verification is not ready for routine use at scale.",
+        "E-F3": "The open-domain test contributes to the judgment that verification is not ready for routine use at scale.",
+        "E-F4": "The open-domain test contributes to the judgment that verification is not ready for routine use at scale.",
+        "E-F5": "The additional model test helps show that the deployment concern is not confined to one verifier."
+      }
+    },
+    {
+      "id": "C-C2",
+      "type": "CLM",
+      "source_id": "C2",
+      "statement": "Claim verification benchmarks built from a small pool of systems can still reveal meaningful performance gaps.",
+      "quote": "our results suggest that though further improvements are possible, SCIFACT-OPEN is still useful as a test collection and is able to discern substantive performance differences across models.",
+      "answers_QUE": ["Q-Q1"],
+      "supports": ["E-F10", "E-F11", "E-F12", "E-F13"],
+      "link_reasons": {
+        "Q-Q1": "The claim addresses whether a pooled test can distinguish how accurately different verifiers find evidence.",
+        "E-F10": "The diminishing yield from deeper annotation helps explain why the pool can be useful without exhaustive labeling.",
+        "E-F11": "The small score changes at the deepest settings show that the scores were stable to further annotation.",
+        "E-F12": "The remaining score changes show that the result depends more on who contributes than on a small increase in pool depth.",
+        "E-F13": "The exclusion test shows how much pool membership can affect the observed gaps between models."
+      }
+    },
+    {
+      "id": "C-C3",
+      "type": "CLM",
+      "source_id": "C3",
+      "statement": "Training ratios of irrelevant to relevant examples can matter more than model design for open-domain claim verification.",
+      "quote": "The behavior of MULTIVERS10 is much more similar to PARAGRAPHJOINT than MULTIVERS, indicating that negative sampling has a larger impact on model generalization behavior than does model architecture.",
+      "answers_QUE": ["Q-Q2"],
+      "supports": ["E-F1", "E-F2", "E-F3", "E-F4"],
+      "link_reasons": {
+        "Q-Q2": "The claim identifies a training choice that can affect how well verifiers generalize to larger collections.",
+        "E-F1": "The result helps establish how the tested systems differ in open-domain behavior.",
+        "E-F2": "The result contributes to the comparison across model designs and training ratios.",
+        "E-F3": "The result contributes to the comparison across model designs and training ratios.",
+        "E-F4": "The result contributes to the comparison across model designs and training ratios."
+      }
+    },
+    {
+      "id": "C-C4",
+      "type": "CLM",
+      "source_id": "C4",
+      "statement": "New and existing claim verifiers are more fairly compared when neither contributes evidence to its own test.",
+      "quote": "Overall, for fair model comparisons, the performance of new models should be compared against the “Excluded” performance of models used for data collection.",
+      "answers_QUE": ["Q-Q1"],
+      "supports": ["E-F13"],
+      "link_reasons": {
+        "Q-Q1": "The claim explains which scores give a fairer comparison of verification accuracy.",
+        "E-F13": "Scores fell when the pool excluded a model's own predictions, showing the advantage of contributing to the reference."
+      }
+    },
+    {
+      "id": "V-V1",
+      "type": "CVT",
+      "source_id": "V1",
+      "limitation": "Pooling predictions from fewer systems than typical TREC evaluations may leave the human evidence reference incomplete.",
+      "quote": "We adopt TREC-style pooling in our setting with substantially fewer systems than what is typically pooled in TREC competitions, which may lead to greater uncertainty in our test collection.",
+      "applies_to": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5", "E-F11", "E-F12", "E-F13"],
+      "link_reasons": {
+        "E-F1": "An incomplete reference can count genuine evidence found by a model as a false positive.",
+        "E-F2": "An incomplete reference can count genuine evidence found by a model as a false positive.",
+        "E-F3": "An incomplete reference can count genuine evidence found by a model as a false positive.",
+        "E-F4": "An incomplete reference can count genuine evidence found by a model as a false positive.",
+        "E-F5": "A model outside the pool can find genuine evidence that the reference never labeled.",
+        "E-F11": "Stability across pool depths does not show what a wider range of systems might find.",
+        "E-F12": "The system-count check cannot show how scores would behave with more contributors than were available.",
+        "E-F13": "Removing one contributor from a small pool can leave some of that model's valid evidence unlabeled."
+      }
+    },
+    {
+      "id": "V-V2",
+      "type": "CVT",
+      "source_id": "V2",
+      "limitation": "The benchmark reused claims from the original SciFact test set and added no new claims.",
+      "quote": "In the context of this paper, we derive all claims from the original SCIFACT test collection, and do not provide additional claims.",
+      "applies_to": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5", "E-F16", "E-F17", "E-F21", "E-F22"],
+      "link_reasons": {
+        "E-F1": "The performance result shows how the verifier handled inherited claims, not newly sampled claims.",
+        "E-F2": "The performance result shows how the verifier handled inherited claims, not newly sampled claims.",
+        "E-F3": "The performance result shows how the verifier handled inherited claims, not newly sampled claims.",
+        "E-F4": "The performance result shows how the verifier handled inherited claims, not newly sampled claims.",
+        "E-F5": "The performance result shows how the verifier handled inherited claims, not newly sampled claims.",
+        "E-F16": "The concentration of evidence may reflect which claims the original test set included.",
+        "E-F17": "The reported differences in claim wording and literature volume come from the inherited claim set.",
+        "E-F21": "The well-studied subgroup ranking may not carry over to newly sampled claims.",
+        "E-F22": "The less-studied subgroup ranking may not carry over to newly sampled claims."
+      }
+    },
+    {
+      "id": "V-V3",
+      "type": "CVT",
+      "source_id": "V3",
+      "limitation": "A single retrieval system supplied all candidate abstracts for the annotation pool.",
+      "quote": "Finally, we rely on a single retrieval system to identify candidate abstracts.",
+      "applies_to": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5", "E-F9", "E-F14"],
+      "link_reasons": {
+        "E-F1": "The pooled gold labels may miss evidence another search system would have surfaced.",
+        "E-F2": "The pooled gold labels may miss evidence another search system would have surfaced.",
+        "E-F3": "The pooled gold labels may miss evidence another search system would have surfaced.",
+        "E-F4": "The pooled gold labels may miss evidence another search system would have surfaced.",
+        "E-F5": "The pooled gold labels may miss evidence another search system would have surfaced.",
+        "E-F9": "The known-evidence coverage check reflects one search system rather than several independent searches.",
+        "E-F14": "The observed evidence ranks describe this retriever and may differ for another search system."
+      }
+    },
+    {
+      "id": "V-V4",
+      "type": "CVT",
+      "source_id": "V4",
+      "limitation": "ARSJOINT did not contribute predictions to the human annotation pool, so its scores are not directly comparable to pooled models' scores.",
+      "quote": "The results for ARSJOINT are not comparable with the other systems, since ARSJOINT was not used for data collection.",
+      "applies_to": ["E-F5", "E-F13", "E-F21", "E-F22"],
+      "link_reasons": {
+        "E-F5": "The reference could miss valid evidence found only by ARSJOINT because its predictions did not shape the pool.",
+        "E-F13": "ARSJOINT has no included-pool score, so its score cannot show an effect of exclusion.",
+        "E-F21": "The well-studied subgroup scores compare pooled models with a model that did not help build the reference.",
+        "E-F22": "The less-studied subgroup scores compare pooled models with a model that did not help build the reference."
+      }
+    },
+    {
+      "id": "V-V5",
+      "type": "CVT",
+      "source_id": "V5",
+      "limitation": "The benchmark scored abstract-level labels without checking which sentences justified those labels.",
+      "quote": "Due to the expense of collecting rationale annotations, in this work we do not require rationales; we evaluate using the abstract-level label-only F1 metric described in Wadden et al. (2020).",
+      "applies_to": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5"],
+      "link_reasons": {
+        "E-F1": "The score measures abstract-level judgments, not whether the model identified the right supporting sentences.",
+        "E-F2": "The score measures abstract-level judgments, not whether the model identified the right supporting sentences.",
+        "E-F3": "The score measures abstract-level judgments, not whether the model identified the right supporting sentences.",
+        "E-F4": "The score measures abstract-level judgments, not whether the model identified the right supporting sentences.",
+        "E-F5": "The score measures abstract-level judgments, not whether the model identified the right supporting sentences."
+      }
+    },
+    {
+      "id": "V-V6",
+      "type": "CVT",
+      "source_id": "V6",
+      "limitation": "Missing S2ORC source metadata led the authors to exclude 21 original test claims.",
+      "quote": "As mentioned in §3, we removed 21 claims from the SCIFACT-ORIG test set when constructing SCIFACT-OPEN, leaving 279 claims.",
+      "applies_to": ["E-F7"],
+      "link_reasons": {
+        "E-F7": "The exclusions explain why the open benchmark contains fewer claims than the original test set."
+      }
+    }
+  ],
+  "dropped_links": []
+}

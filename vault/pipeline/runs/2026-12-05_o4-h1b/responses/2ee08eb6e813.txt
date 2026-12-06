@@ -1,0 +1,513 @@
+```json
+{
+  "checks": [
+    {
+      "node": "E-F1",
+      "details": [
+        {
+          "detail": "Ten LLMs checked 10 Suda et al. emergency medicine systematic reviews for PRISMA adherence",
+          "verdict": "supported",
+          "words": "10 randomly sampled Creative Commons-licensed emergency medicine systematic reviews (Suda et al.); 10 LLMs; PRISMA 2020 checklist adherence"
+        },
+        {
+          "detail": "scored higher with checklists than with manuscripts alone (accuracy 78.7-79.7% vs. 45.2%)",
+          "verdict": "supported",
+          "words": "Mean accuracy ranged from 78.7% to 79.7% for structured formats versus 45.2% for the control"
+        },
+        {
+          "detail": "sensitivity 86.4-88.0% vs. 55.3%",
+          "verdict": "supported",
+          "words": "Similar patterns emerged for sensitivity (structured: 86.4–88.0%; control: 55.3%)"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F2",
+      "details": [
+        {
+          "detail": "Ten LLMs checked 10 Suda et al. emergency medicine systematic reviews for PRISMA adherence",
+          "verdict": "supported",
+          "words": "10 randomly sampled Creative Commons-licensed emergency medicine systematic reviews (Suda et al.); 10 LLMs; PRISMA 2020 checklist adherence"
+        },
+        {
+          "detail": "scored higher with each checklist format than with manuscripts alone (p<0.01)",
+          "verdict": "supported",
+          "words": "Each structured format significantly outperformed the control (p<0.01)"
+        },
+        {
+          "detail": "no significant differences among checklist formats (p>0.9)",
+          "verdict": "supported",
+          "words": "whereas differences among structured formats were not statistically significant (p>0.9)."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F3",
+      "details": [
+        {
+          "detail": "GPT-4o, Grok-4-fast, and GPT-5 checked 10 Suda et al. emergency medicine systematic reviews for PRISMA adherence",
+          "verdict": "supported",
+          "words": "10 randomly sampled Creative Commons-licensed emergency medicine systematic reviews (Suda et al.); GPT-5, GPT-4o, ... Grok-4-fast; PRISMA 2020 checklist adherence"
+        },
+        {
+          "detail": "GPT-4o was less accurate than Grok-4-fast (70.6% vs. 82.8%)",
+          "verdict": "supported",
+          "words": "Accuracy varied across models, ranging from 70.6% (GPT-4o) to 82.8% (Grok-4-fast)"
+        },
+        {
+          "detail": "GPT-4o was less specific than GPT-5 (33.9% vs. 85.7%)",
+          "verdict": "supported",
+          "words": "while specificity ranged from 33.9% (GPT-4o) to 85.7% (GPT-5)."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F4",
+      "details": [
+        {
+          "detail": "GPT-4o checked 10 Suda et al. emergency medicine systematic reviews for PRISMA adherence",
+          "verdict": "supported",
+          "words": "10 randomly sampled Creative Commons-licensed emergency medicine systematic reviews (Suda et al.); 10 LLMs; PRISMA 2020 checklist adherence"
+        },
+        {
+          "detail": "lower accuracy than GPT-5 (adjusted p=0.018)",
+          "verdict": "supported",
+          "words": "Post-hoc testing identified GPT-4o as having significantly lower accuracy versus GPT-5 (adjusted p=0.018)"
+        },
+        {
+          "detail": "higher sensitivity than GPT-5 (adjusted p<0.05)",
+          "verdict": "supported",
+          "words": "higher sensitivity than GPT-5 (adjusted p<0.05)"
+        },
+        {
+          "detail": "lower specificity than GPT-5 (adjusted p at most 0.001)",
+          "verdict": "supported",
+          "words": "and lower specificity than GPT-5 (adjusted p≤0.001)."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F5",
+      "details": [
+        {
+          "detail": "Grok-4 Fast and GPT-4o checked 10 Tsuge et al. rehabilitation systematic reviews for PRISMA adherence",
+          "verdict": "supported",
+          "words": "10 randomly sampled Creative Commons-licensed rehabilitation systematic reviews (Tsuge et al.); 12 LLMs; PRISMA 2020 checklist adherence"
+        },
+        {
+          "detail": "Grok-4 Fast scored highest and GPT-4o lowest among 12 models (accuracy 83.0% vs. 68.5%)",
+          "verdict": "supported",
+          "words": "Accuracy ranged from 68.5% (95% CI 64.4–72.3%) for GPT-4o to 83.0% for Grok-4 Fast."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F6",
+      "details": [
+        {
+          "detail": "Qwen3-Max checked 120 Tsuge et al. rehabilitation systematic reviews for PRISMA adherence",
+          "verdict": "supported",
+          "words": "Complete Tsuge et al. rehabilitation dataset (n=120 systematic reviews); Alibaba Qwen3-Max; PRISMA 2020 checklist adherence"
+        },
+        {
+          "detail": "matched human ratings more often on main-body items than on abstract items (accuracy 80.1% vs. 71.8%)",
+          "verdict": "supported",
+          "words": "Main-body items achieved 80.1% accuracy, while abstract items showed 71.8% accuracy."
+        },
+        {
+          "detail": "78.2% overall",
+          "verdict": "supported",
+          "words": "Overall performance on the full dataset showed 78.2% accuracy"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F7",
+      "details": [
+        {
+          "detail": "Qwen3-Max checked 120 Tsuge et al. rehabilitation systematic reviews for PRISMA adherence",
+          "verdict": "supported",
+          "words": "Complete Tsuge et al. rehabilitation dataset (n=120 systematic reviews); Alibaba Qwen3-Max; PRISMA 2020 checklist adherence"
+        },
+        {
+          "detail": "missed protocol amendments more often than data availability when humans rated the items as reported (false negatives 86.2% vs. 60.4%)",
+          "verdict": "supported",
+          "words": "main 24c (Registration and protocol – amendments) 8 50 58 86.2%; main 27 (Availability of data) 36 55 91 60.4%"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F8",
+      "details": [
+        {
+          "detail": "Qwen3-Max checked 120 Tsuge et al. rehabilitation systematic reviews for PRISMA adherence",
+          "verdict": "supported",
+          "words": "Complete Tsuge et al. rehabilitation dataset (n=120 systematic reviews); Alibaba Qwen3-Max; PRISMA 2020 checklist adherence"
+        },
+        {
+          "detail": "marked every case humans rated as nonadherent as adherent for 14 checklist items (false positives 100%)",
+          "verdict": "supported",
+          "words": "Fourteen items showed 100% FP proportions."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F9",
+      "details": [
+        {
+          "detail": "Claude Opus 4.1 checked PRISMA adherence on 5 Suda emergency medicine reviews",
+          "verdict": "supported",
+          "words": "5 randomly sampled Creative Commons-licensed emergency medicine systematic reviews (Suda et al.); Anthropic Claude Opus 4.1; PRISMA 2020 checklist adherence"
+        },
+        {
+          "detail": "similar accuracy for checklist-first vs. manuscript-first prompts (accuracy 80.4% vs. 79.6%; sensitivity 91.7% vs. 88.1%; specificity 50.0% vs. 56.9%)",
+          "verdict": "supported",
+          "words": "Reversing the order produced minimal change in overall accuracy (80.4% vs 79.6%), sensitivity (91.7% vs 88.1%), and specificity (50.0% vs 56.9%)."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F10",
+      "details": [
+        {
+          "detail": "Claude Opus 4.1 checked PRISMA adherence on 5 Suda emergency medicine reviews",
+          "verdict": "supported",
+          "words": "5 randomly sampled Creative Commons-licensed emergency medicine systematic reviews (Suda et al.); Anthropic Claude Opus 4.1; PRISMA 2020 checklist adherence"
+        },
+        {
+          "detail": "without steady accuracy gains as the thinking budget rose (79.0%, 82.9%, 76.1% and 80.5% at 24,000, 28,000, 30,000 and 31,000 tokens, respectively)",
+          "verdict": "supported",
+          "words": "At 24 000 tokens, accuracy was 79.0% ... At 28 000 tokens, accuracy was 82.9% ... At 30 000 tokens, accuracy was 76.1% ... At 31 000 tokens, accuracy was 80.5%"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F11",
+      "details": [
+        {
+          "detail": "GPT-5 checking PRISMA adherence on 5 Suda emergency medicine systematic reviews",
+          "verdict": "supported",
+          "words": "5 randomly sampled Creative Commons-licensed emergency medicine systematic reviews (Suda et al.); OpenAI GPT-5; PRISMA 2020 adherence output"
+        },
+        {
+          "detail": "returned complete structured results at high reasoning effort, but not at minimal or medium effort",
+          "verdict": "supported",
+          "words": "For GPT-5, we evaluated three reasoning effort levels (minimal, medium, and high). Minimal and medium settings failed to return complete structured outputs. (F11 statement: whereas high reasoning succeeded)"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F12",
+      "details": [
+        {
+          "detail": "GPT-4o checked PRISMA adherence on 10 Suda emergency medicine systematic reviews faster than GPT-5 with a Markdown checklist",
+          "verdict": "supported",
+          "words": "10 randomly sampled Creative Commons-licensed emergency medicine systematic reviews (Suda et al.); Markdown PRISMA 2020 checklist; Processing time per SR varied, ranging from 31.71 s (GPT-4o) to 282.4 s (GPT-5)."
+        },
+        {
+          "detail": "mean time per review: 31.7 vs. 282.4 seconds",
+          "verdict": "supported",
+          "words": "GPT-4o 31.7 0.047; GPT-5 282.4 0.179"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F13",
+      "details": [
+        {
+          "detail": "GPT-OSS-120B checked PRISMA adherence on 10 Suda emergency medicine systematic reviews at lower cost than Claude Opus 4.1 with a Markdown checklist",
+          "verdict": "supported",
+          "words": "10 randomly sampled Creative Commons-licensed emergency medicine systematic reviews (Suda et al.); Markdown PRISMA 2020 checklist; Mean API cost per review ranged from $0.002 (GPT-OSS-120B) to $0.60 (Claude Opus 4.1)"
+        },
+        {
+          "detail": "mean API cost per review: $0.002 vs. $0.598",
+          "verdict": "supported",
+          "words": "GPT-OSS-120B 45.0 0.002; Claude Opus 4.1 101.3 0.598"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F14",
+      "details": [
+        {
+          "detail": "Grok-4 Fast checked PRISMA adherence on 10 Tsuge rehabilitation systematic reviews faster than Claude Sonnet 4.5 with a Markdown checklist",
+          "verdict": "supported",
+          "words": "10 randomly sampled Creative Commons-licensed rehabilitation systematic reviews (Tsuge et al.); Markdown checklist; Processing time per SR varied, ranging from 27.0 s (Grok-4 Fast) to 207.8 s (Claude Sonnet 4.5)."
+        },
+        {
+          "detail": "mean time per review: 27.0 vs. 207.8 seconds",
+          "verdict": "supported",
+          "words": "Grok-4 Fast 27.0 0.005; Claude Sonnet 4.5 207.8 0.163"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F15",
+      "details": [
+        {
+          "detail": "GPT-OSS-120B checked PRISMA adherence on 10 Tsuge rehabilitation systematic reviews at lower cost than Claude Opus 4.1 with a Markdown checklist",
+          "verdict": "supported",
+          "words": "10 randomly sampled Creative Commons-licensed rehabilitation systematic reviews (Tsuge et al.); Markdown checklist; Mean API cost per review ranged from $0.002 (GPT-OSS-120B) to $0.562 (Claude Opus 4.1) (Table 3)."
+        },
+        {
+          "detail": "mean API cost per review: $0.002 vs. $0.562",
+          "verdict": "supported",
+          "words": "GPT-OSS-120B 42.8 0.002; Claude Opus 4.1 122.4 0.562"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F16",
+      "details": [
+        {
+          "detail": "Qwen3-Max had similar PRISMA results on 68 Creative Commons-licensed vs. 52 unlicensed Tsuge rehabilitation reviews",
+          "verdict": "supported",
+          "words": "Alibaba Qwen3-Max; Performance was comparable between Creative Commons-licensed articles (n=68; ...) and non-licensed articles (n=52; ...)."
+        },
+        {
+          "detail": "accuracy 78.1% vs. 78.5%; sensitivity 95.1% for both; specificity 49.0% vs. 50.0%",
+          "verdict": "supported",
+          "words": "accuracy 78.1%, sensitivity 95.1%, specificity 49.0%) and non-licensed articles (n=52; accuracy 78.5%, sensitivity 95.1%, specificity 50.0%)."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F17",
+      "details": [
+        {
+          "detail": "Benchmark screening found Creative Commons licenses more often in Tsuge rehabilitation reviews than in Suda emergency medicine reviews",
+          "verdict": "supported",
+          "words": "From two source datasets—Suda et al. (emergency medicine; 137 records) (3) and Tsuge et al. (rehabilitation; 120 records) (4)—we identified 40 articles (29.2%) and 68 articles (56.7%), respectively, with Creative Commons licenses eligible for public release"
+        },
+        {
+          "detail": "68 of 120, 56.7%, vs. 40 of 137, 29.2%; 108 eligible reviews",
+          "verdict": "supported",
+          "words": "137 records ... 120 records ... 40 articles (29.2%) and 68 articles (56.7%), respectively ... totaling 108 SRs."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F18",
+      "details": [
+        {
+          "detail": "Human raters found fewer PRISMA items met in abstracts than in main bodies of 108 Suda emergency medicine and Tsuge rehabilitation reviews (median 5 of 12 vs. 28 of 41)",
+          "verdict": "supported",
+          "words": "108 Creative Commons-licensed systematic reviews (40 emergency medicine, 68 rehabilitation); Abstract checklist adherence had a median of 5 of 12 items ... Main body checklist adherence had a median of 28 of 41 items"
+        },
+        {
+          "detail": "abstracts were shorter (median 264 vs. 4,674 words)",
+          "verdict": "supported",
+          "words": "abstracts contained a median of 264 words ... and main bodies contained a median of 4,674 words"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C1a",
+      "details": [
+        {
+          "detail": "LLMs check reporting adherence more accurately with a structured checklist than with the report alone",
+          "verdict": "supported",
+          "words": "Providing structured checklists—regardless of specific format (Markdown, JSON, XML, or plain text)—substantially improved evaluation performance compared with manuscript-only input without checklist guidance."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C1b",
+      "details": [
+        {
+          "detail": "LLMs check reporting adherence with similar accuracy across structured checklist formats",
+          "verdict": "supported",
+          "words": "Providing structured checklists—regardless of specific format (Markdown, JSON, XML, or plain text)—substantially improved evaluation performance; minimal performance differences across Markdown, JSON, XML, and plain text."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C2",
+      "details": [
+        {
+          "detail": "LLMs differ in how well they detect reported and missing checklist items",
+          "verdict": "supported",
+          "words": "Model-level performance varied considerably, with distinct sensitivity-specificity trade-offs."
+        },
+        {
+          "detail": "even across clinical fields",
+          "verdict": "supported",
+          "words": "These performance patterns persisted in a different clinical domain in the validation phase."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C3a",
+      "details": [
+        {
+          "detail": "LLMs often miss reported details such as funding sources and data availability",
+          "verdict": "supported",
+          "words": "Item-level error analysis revealed systematic misclassification patterns, with false negatives concentrated in metadata items such as data availability and funding sources"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C3b",
+      "details": [
+        {
+          "detail": "LLMs can mistakenly credit research reports with describing methods they did not report",
+          "verdict": "supported",
+          "words": "and false positives distributed across methodological detail items including process descriptions and analysis methods."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C4",
+      "details": [
+        {
+          "detail": "LLMs can assist human reviewers with reporting checklist assessments",
+          "verdict": "supported",
+          "words": "our findings suggest that LLMs can effectively assist PRISMA 2020 compliance evaluation within a human-in-the-loop framework(7)."
+        },
+        {
+          "detail": "but cannot replace them",
+          "verdict": "partly",
+          "words": "While current performance remains insufficient for fully automated human replacement (omits the 'current performance' qualifier)"
+        }
+      ],
+      "overall": "minor",
+      "fix": "Qualify 'cannot replace them' with current performance, e.g., 'LLMs can assist human reviewers with reporting checklist assessments, but current performance is insufficient to replace them.'"
+    },
+    {
+      "node": "C-C5",
+      "details": [
+        {
+          "detail": "Readable, machine-readable checklists such as Markdown serve both human reviewers and LLMs",
+          "verdict": "supported",
+          "words": "Given comparable LLM performance across structured formats, Markdown offers particular advantages as the single format that maintains both human readability for manual verification and machine parseability for automated evaluation (19)."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V1",
+      "details": [
+        {
+          "detail": "The benchmark covered only emergency medicine and rehabilitation systematic reviews",
+          "verdict": "supported",
+          "words": "First, our domain scope is limited to emergency medicine and rehabilitation"
+        },
+        {
+          "detail": "so results may not generalize to other specialties",
+          "verdict": "supported",
+          "words": "which may affect generalizability to other medical specialties."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V2",
+      "details": [
+        {
+          "detail": "Human reference labels may still contain inconsistencies that affect measured model performance",
+          "verdict": "supported",
+          "words": "Second, human reference labels may retain residual inconsistencies despite standardized annotation protocols, potentially affecting the accuracy of performance metrics."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V3",
+      "details": [
+        {
+          "detail": "Model performance is not reliable enough to check PRISMA adherence without human oversight",
+          "verdict": "supported",
+          "words": "Third, current performance remains insufficient for fully automated evaluation."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V4",
+      "details": [
+        {
+          "detail": "False positives make expert verification necessary before model judgments inform editorial or review decisions",
+          "verdict": "supported",
+          "words": "However, given the observed proportion of false positives, human expert review remains essential for verification of flagged items before making decisions."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V5",
+      "details": [
+        {
+          "detail": "Models can miss reported data availability, funding and information sources, so reviewers should check those items carefully",
+          "verdict": "supported",
+          "words": "The identified false negative-prone items (data availability, funding sources, information sources) warrant particular human attention during review."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V6",
+      "details": [
+        {
+          "detail": "Running the benchmark workflow can be difficult for users without API or coding experience",
+          "verdict": "supported",
+          "words": "ployment poses challenges for users lacking API or coding expertise."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    }
+  ]
+}
+```

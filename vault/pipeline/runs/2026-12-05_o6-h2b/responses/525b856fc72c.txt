@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F18",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The column header identifying the maximal prompt, the ChatGPT-4 and Cochrane reviewer labels, and the header defining the statistic as weighted kappa with a 95% confidence interval.",
+      "reason": "The full quoted row is visible and matches, and its rightmost entry of 0.21 (0.04, 0.37) supports the reported fair agreement based on the point estimate."
+    }
+  ]
+}

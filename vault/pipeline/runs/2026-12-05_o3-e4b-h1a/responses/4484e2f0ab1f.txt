@@ -1,0 +1,11 @@
+{
+  "slots": {
+    "P": "yes",
+    "I": "yes",
+    "R": "no",
+    "D": "yes",
+    "O": "unsure",
+    "T": "yes"
+  },
+  "reason": "R is not supported as written because PubMedBERT is a comparator, not the gold-standard reference, and its fine-tuning is not stated; O is only partially verifiable because page 12 supports the listed accuracy, precision, and recall values, but page 13 is not provided to verify the F1 values."
+}

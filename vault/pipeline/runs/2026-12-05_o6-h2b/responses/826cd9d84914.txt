@@ -1,0 +1,370 @@
+{
+  "findings": [
+    {
+      "id": "F2",
+      "found": true,
+      "P": "Full-text psychology and psychiatry articles reporting mediation analyses",
+      "I": "Average performance of GPT-5 and GPT-o3",
+      "R": "Average performance of individual human reviewers before reconciliation, scored against expert consensus",
+      "D": "Agreement in relative performance across the methodological criteria",
+      "T": "Article publication window: 2013–2018 (PDF page 3)",
+      "context": "Results, Figure 2",
+      "statement": "Across the methodological criteria, average reasoning-model and human-reviewer scores were positively correlated. Figure 2 reports a Pearson correlation of 0.71 for accuracy and 0.95 for F1.",
+      "metrics": [
+        {"outcome": "consistency", "measure": "Pearson correlation (accuracy)", "value": "0.71", "unit": "none", "pdf_page": 7, "table_or_figure": "Figure 2", "row": "Accuracy", "column": "Left panel: Pearson r"},
+        {"outcome": "consistency", "measure": "Pearson correlation (F1)", "value": "0.95", "unit": "none", "pdf_page": 7, "table_or_figure": "Figure 2", "row": "F1", "column": "Right panel: Pearson r"}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text": "Both panels show a strong Pearson\ncorrelation between human and LLM performance.", "pdf_page": 7}
+      ],
+      "notes": "The abstract (PDF page 1) and Discussion (PDF page 10) report 0.97 for F1. The plotted annotation on PDF page 7 is 0.95 and is used here. These correlations are across criteria, not agreement on individual article labels."
+    },
+    {
+      "id": "F3",
+      "found": true,
+      "P": "Full-text psychology and psychiatry articles reporting mediation analyses",
+      "I": "GPT-4o-mini, GPT-4o, GPT-o3, and GPT-5 under basic and detailed prompting",
+      "R": "Expert consensus labels; best-human benchmark for comparison",
+      "D": "Whether the exposure analyzed in the study was randomized",
+      "T": "Article publication window: 2013–2018 (PDF page 3)",
+      "context": "Results, Randomization; Figures 3 and 4",
+      "statement": "The GPT models identified randomized exposure with 0.95–0.97 accuracy and 0.91–0.94 F1. The best-human benchmark was 0.98 accuracy.",
+      "metrics": [
+        {"outcome": "accuracy", "measure": "Accuracy range (all GPT models)", "value": "0.95–0.97", "unit": "proportion", "pdf_page": 8, "table_or_figure": "Not applicable", "row": "Randomization", "column": "Results prose"},
+        {"outcome": "accuracy", "measure": "Accuracy (best human reviewer)", "value": "0.98", "unit": "proportion", "pdf_page": 12, "table_or_figure": "Figure 3", "row": "Random Exposure", "column": "Human, both panels"},
+        {"outcome": "accuracy", "measure": "F1 range (all GPT models)", "value": "0.91–0.94", "unit": "proportion", "pdf_page": 13, "table_or_figure": "Figure 4", "row": "Random Exposure", "column": "All GPT models, both panels"},
+        {"outcome": "accuracy", "measure": "F1 (best human reviewer)", "value": "0.96", "unit": "proportion", "pdf_page": 13, "table_or_figure": "Figure 4", "row": "Random Exposure", "column": "Human, both panels"}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text": "All models achieved near-\nhuman accuracy (0.95–0.97) on identifying whether the exposure was randomized, with minimal\nbenefit from detailed prompting.", "pdf_page": 8},
+        {"text": "Even GPT-4o-mini attained an F1 of 0.91–0.92, approaching\nthe human benchmark (1.00).", "pdf_page": 8}
+      ],
+      "notes": "The prose on PDF page 8 gives the human F1 as 1.00, but Figure 4 shows 0.96 in both panels. The figure value is used."
+    },
+    {
+      "id": "F5",
+      "found": true,
+      "P": "Full-text psychology and psychiatry articles reporting mediation analyses",
+      "I": "GPT-5, GPT-o3, and GPT-4o under basic and detailed prompting",
+      "R": "Expert consensus labels; best-human benchmark for comparison",
+      "D": "Whether the analysis adjusted for baseline measures of the mediator or the outcome",
+      "T": "Article publication window: 2013–2018 (PDF page 3)",
+      "context": "Results, Confounder Control; Figure 3",
+      "statement": "For the two baseline-adjustment criteria, GPT-5 and GPT-o3 achieved 0.94–0.97 accuracy, compared with 0.98–0.99 for the best-human benchmark and 0.89–0.93 for GPT-4o.",
+      "metrics": [
+        {"outcome": "accuracy", "measure": "Accuracy range (GPT-5 and GPT-o3)", "value": "0.94–0.97", "unit": "proportion", "pdf_page": 8, "table_or_figure": "Not applicable", "row": "Confounder Control", "column": "Results prose"},
+        {"outcome": "accuracy", "measure": "Accuracy range (best human reviewer)", "value": "0.98–0.99", "unit": "proportion", "pdf_page": 12, "table_or_figure": "Figure 3", "row": "Baseline Mediator; Baseline Outcome", "column": "Human, both panels"},
+        {"outcome": "accuracy", "measure": "Accuracy range (GPT-4o)", "value": "0.89–0.93", "unit": "proportion", "pdf_page": 12, "table_or_figure": "Figure 3", "row": "Baseline Mediator; Baseline Outcome", "column": "GPT-4o, both panels"}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text": "Determining whether the model adjusted\nfor baseline measures of the mediator or outcome generally showed high but model-dependent\nperformance", "pdf_page": 8},
+        {"text": "GPT-5 and GPT-o3 closely approaching human accuracy (0.94–0.97)", "pdf_page": 8}
+      ],
+      "notes": "Each range spans both baseline criteria. The model ranges also span both prompt conditions."
+    },
+    {
+      "id": "F6",
+      "found": true,
+      "P": "Full-text psychology and psychiatry articles reporting mediation analyses",
+      "I": "GPT-5 and GPT-o3 under basic and detailed prompting",
+      "R": "Expert consensus labels; best-human benchmark for comparison",
+      "D": "Whether covariates were included in the exposure–mediator, exposure–outcome, and mediator–outcome models",
+      "T": "Article publication window: 2013–2018 (PDF page 3)",
+      "context": "Results, Confounder Control; Table 1 defines the criteria and Figures 3–4 report the performance values",
+      "statement": "Across the three covariate-inclusion criteria, GPT-5 and GPT-o3 achieved 0.77–0.82 accuracy and 0.81–0.84 F1, below the best-human benchmark.",
+      "metrics": [
+        {"outcome": "accuracy", "measure": "Accuracy range (GPT-5 and GPT-o3)", "value": "0.77–0.82", "unit": "proportion", "pdf_page": 12, "table_or_figure": "Figure 3", "row": "Cov Exp-Med; Cov Exp-Out; Cov Med-Out", "column": "GPT-5 and O3, both panels"},
+        {"outcome": "accuracy", "measure": "F1 range (GPT-5 and GPT-o3)", "value": "0.81–0.84", "unit": "proportion", "pdf_page": 13, "table_or_figure": "Figure 4", "row": "Cov Exp-Med; Cov Exp-Out; Cov Med-Out", "column": "GPT-5 and O3, both panels"},
+        {"outcome": "accuracy", "measure": "Accuracy range (best human reviewer)", "value": "0.95–0.97", "unit": "proportion", "pdf_page": 12, "table_or_figure": "Figure 3", "row": "Cov Exp-Med; Cov Exp-Out; Cov Med-Out", "column": "Human, both panels"},
+        {"outcome": "accuracy", "measure": "F1 range (best human reviewer)", "value": "0.96–0.98", "unit": "proportion", "pdf_page": 13, "table_or_figure": "Figure 4", "row": "Cov Exp-Med; Cov Exp-Out; Cov Med-Out", "column": "Human, both panels"}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text": "Covariate-inclusion checks were the most\nconsistent across models.", "pdf_page": 17}
+      ],
+      "notes": "The requested ranges are not found on the indicated PDF pages 5, 8, 17, or 18. They are read from the main Results figures on PDF pages 12–13."
+    },
+    {
+      "id": "F7",
+      "found": true,
+      "P": "Full-text psychology and psychiatry articles reporting mediation analyses",
+      "I": "GPT-4o-mini, GPT-4o, GPT-o3, and GPT-5 under basic and detailed prompting",
+      "R": "Expert consensus labels; best-human benchmark for comparison",
+      "D": "Whether the analysis controlled for other post-exposure variables",
+      "T": "Article publication window: 2013–2018 (PDF page 3)",
+      "context": "Results, Confounder Control; Figure 4 and Appendix A1",
+      "statement": "For post-exposure control, GPT-model F1 ranged from 0.23 to 0.37 and precision from 0.15 to 0.37. The best-human benchmark was 0.89 for both measures.",
+      "metrics": [
+        {"outcome": "accuracy", "measure": "F1 range (all GPT models)", "value": "0.23–0.37", "unit": "proportion", "pdf_page": 13, "table_or_figure": "Figure 4", "row": "Post-Exp Control", "column": "All GPT models, both panels"},
+        {"outcome": "accuracy", "measure": "F1 (best human reviewer)", "value": "0.89", "unit": "proportion", "pdf_page": 13, "table_or_figure": "Figure 4", "row": "Post-Exp Control", "column": "Human, both panels"},
+        {"outcome": "accuracy", "measure": "Precision range (all GPT models)", "value": "0.15–0.37", "unit": "proportion", "pdf_page": 22, "table_or_figure": "Figure S4", "row": "Post-Exp Control", "column": "All GPT models, both panels"},
+        {"outcome": "accuracy", "measure": "Precision (best human reviewer)", "value": "0.89", "unit": "proportion", "pdf_page": 22, "table_or_figure": "Figure S4", "row": "Post-Exp Control", "column": "Human, both panels"}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text": "Post-exposure control remained the most challenging criterion. Despite moderate AUC (0.48–\n0.73), precision was low across models (0.15–0.37) relative to the best human reviewer (0.89).", "pdf_page": 18}
+      ],
+      "notes": "The Results prose on PDF page 8 gives a narrower precision range of 0.15–0.30 and describes F1 as <0.37. Figures S4 and 4 show values of 0.37; Appendix A1 on PDF page 18 confirms the precision range."
+    },
+    {
+      "id": "F8",
+      "found": true,
+      "P": "Full-text psychology and psychiatry articles reporting mediation analyses",
+      "I": "GPT-4o-mini, GPT-4o, GPT-o3, and GPT-5 under basic and detailed prompting",
+      "R": "Expert consensus labels; best-human benchmark for comparison",
+      "D": "Whether the mediator–outcome functional form was assessed for linearity under the Baron & Kenny approach",
+      "T": "Article publication window: 2013–2018 (PDF page 3)",
+      "context": "Results, Interaction and Linearity Assessments; Figure 4",
+      "statement": "F1 for detecting mediator–outcome linearity assessments was low: 0.00–0.16 across all GPT models, 0.00–0.03 for GPT-5 and GPT-o3, and 0.17 for the best-human benchmark.",
+      "metrics": [
+        {"outcome": "accuracy", "measure": "F1 range (all GPT models)", "value": "0.00–0.16", "unit": "proportion", "pdf_page": 13, "table_or_figure": "Figure 4", "row": "Linearity Tests", "column": "All GPT models, both panels"},
+        {"outcome": "accuracy", "measure": "F1 range (GPT-5 and GPT-o3)", "value": "0.00–0.03", "unit": "proportion", "pdf_page": 13, "table_or_figure": "Figure 4", "row": "Linearity Tests", "column": "GPT-5 and O3, both panels"},
+        {"outcome": "accuracy", "measure": "F1 (best human reviewer)", "value": "0.17", "unit": "proportion", "pdf_page": 13, "table_or_figure": "Figure 4", "row": "Linearity Tests", "column": "Human, both panels"}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text": "Linearity showed clear limitations across models.", "pdf_page": 18},
+        {"text": "PR-AUC remained low (0.07–0.16), consistent with\nsparse positives; human recall was also low (0.10).", "pdf_page": 18}
+      ],
+      "notes": "The full F1 ranges are not found on PDF pages 8, 12, or 18; Figure 4 is on neighboring PDF page 13. The PDF page 8 prose states F1 <0.10 for LLMs, but the basic-prompt GPT-4o bar is 0.16."
+    },
+    {
+      "id": "F9",
+      "found": true,
+      "P": "Full-text psychology and psychiatry articles reporting mediation analyses",
+      "I": "GPT-5 and GPT-o3 under basic and detailed prompting",
+      "R": "Expert consensus labels; best-human benchmark for comparison",
+      "D": "Whether the study examined an exposure-by-mediator interaction on the outcome under the Baron & Kenny approach",
+      "T": "Article publication window: 2013–2018 (PDF page 3)",
+      "context": "Results, Interaction and Linearity Assessments; Figures 3 and 4",
+      "statement": "For exposure–mediator interaction assessments, GPT-5 and GPT-o3 achieved 0.96–0.97 accuracy but 0.53–0.59 F1, versus a best-human F1 of 0.89.",
+      "metrics": [
+        {"outcome": "accuracy", "measure": "F1 range (GPT-5 and GPT-o3)", "value": "0.53–0.59", "unit": "proportion", "pdf_page": 13, "table_or_figure": "Figure 4", "row": "Interaction Effects", "column": "GPT-5 and O3, both panels"},
+        {"outcome": "accuracy", "measure": "Accuracy range (GPT-5 and GPT-o3)", "value": "0.96–0.97", "unit": "proportion", "pdf_page": 12, "table_or_figure": "Figure 3", "row": "Interaction Effects", "column": "GPT-5 and O3, both panels"},
+        {"outcome": "accuracy", "measure": "F1 (best human reviewer)", "value": "0.89", "unit": "proportion", "pdf_page": 13, "table_or_figure": "Figure 4", "row": "Interaction Effects", "column": "Human, both panels"}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text": "reaching moderate F1 scores (0.50–0.60 compared to 0.89 for the best human\nreviewer)", "pdf_page": 8}
+      ],
+      "notes": "The exact model ranges are not found on the indicated PDF pages 8, 17, and 18. PDF page 8 gives an approximate F1 range; the exact displayed ranges come from PDF pages 12–13."
+    },
+    {
+      "id": "F10",
+      "found": true,
+      "P": "Full-text psychology and psychiatry articles reporting mediation analyses",
+      "I": "GPT-5 with basic versus detailed prompting",
+      "R": "Expert consensus labels",
+      "D": "Whether the study used formal causal mediation methods",
+      "T": "Article publication window: 2013–2018 (PDF page 3)",
+      "context": "Results, Methodological Rigor; Figure 4",
+      "statement": "Detailed prompting raised GPT-5's F1 for identifying causal mediation methods from 0.48 to 0.78, a gain of 0.30.",
+      "metrics": [
+        {"outcome": "accuracy", "measure": "F1 gain with detailed prompt (GPT-5)", "value": "+0.30", "unit": "proportion", "pdf_page": 8, "table_or_figure": "Not applicable", "row": "Methodological Rigor", "column": "Results prose"},
+        {"outcome": "accuracy", "measure": "F1 (GPT-5, basic)", "value": "0.48", "unit": "proportion", "pdf_page": 13, "table_or_figure": "Figure 4", "row": "Causal Mediation", "column": "GPT-5, Basic Prompts"},
+        {"outcome": "accuracy", "measure": "F1 (GPT-5, detailed)", "value": "0.78", "unit": "proportion", "pdf_page": 13, "table_or_figure": "Figure 4", "row": "Causal Mediation", "column": "GPT-5, Detailed Prompts"}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text": "Specifically, detailed prompting\nsignificantly improved performance in identifying studies that explicitly used causal mediation\nmethods (GPT-5: F1 +0.30; GPT-o3: F1 +0.35), alongside notable accuracy improvements.", "pdf_page": 8}
+      ],
+      "notes": "The reported GPT-5 gain matches the difference between the two displayed F1 scores."
+    },
+    {
+      "id": "F11",
+      "found": true,
+      "P": "Full-text psychology and psychiatry articles reporting mediation analyses",
+      "I": "GPT-4o-mini, GPT-4o, GPT-o3, and GPT-5 under basic and detailed prompting",
+      "R": "Expert consensus labels; best-human benchmark for comparison",
+      "D": "Whether the article discussed mediation assumptions or performed sensitivity analysis targeting those assumptions",
+      "T": "Article publication window: 2013–2018 (PDF page 3)",
+      "context": "Results, Methodological Rigor; Figure 4",
+      "statement": "GPT-model F1 was 0.44–0.54 for assumption discussion and 0.08–0.41 for sensitivity analysis, below the best-human benchmarks of 0.98 and 0.89, respectively.",
+      "metrics": [
+        {"outcome": "accuracy", "measure": "F1 range on Assumption Discussion (all GPT models)", "value": "0.44–0.54", "unit": "proportion", "pdf_page": 13, "table_or_figure": "Figure 4", "row": "Assumption Discussion", "column": "All GPT models, both panels"},
+        {"outcome": "accuracy", "measure": "F1 on Assumption Discussion (best human reviewer)", "value": "0.98", "unit": "proportion", "pdf_page": 13, "table_or_figure": "Figure 4", "row": "Assumption Discussion", "column": "Human, both panels"},
+        {"outcome": "accuracy", "measure": "F1 range on Sensitivity Analysis (all GPT models)", "value": "0.08–0.41", "unit": "proportion", "pdf_page": 13, "table_or_figure": "Figure 4", "row": "Sensitivity Analysis", "column": "All GPT models, both panels"},
+        {"outcome": "accuracy", "measure": "F1 on Sensitivity Analysis (best human reviewer)", "value": "0.89", "unit": "proportion", "pdf_page": 13, "table_or_figure": "Figure 4", "row": "Sensitivity Analysis", "column": "Human, both panels"}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text": "However, detailed prompts had minimal impact on whether studies discussed underlying\nassumptions or performed sensitivity analyses, with only GPT-o3 showing modest improvement\n(+0.10 F1).", "pdf_page": 8}
+      ],
+      "notes": "Figure 4 does not show the +0.10 GPT-o3 F1 gain mentioned on PDF page 8: its assumption-discussion F1 is 0.49 basic and 0.44 detailed, and its sensitivity-analysis F1 is 0.39 basic and 0.41 detailed."
+    },
+    {
+      "id": "F12",
+      "found": true,
+      "P": "Full-text psychology and psychiatry articles reporting mediation analyses",
+      "I": "Claude Sonnet 4 and Gemini 2.5 under basic and detailed prompting",
+      "R": "Expert consensus labels; GPT-family model results for comparison",
+      "D": "Whether the GPT-family performance patterns also appeared in non-GPT models",
+      "T": "Article publication window: 2013–2018 (PDF page 3)",
+      "context": "Appendix A3, Additional Models",
+      "statement": "Claude Sonnet 4 and Gemini 2.5 showed broadly similar patterns to the GPT-family models, with accuracy described as close to GPT-5 and GPT-o3 on most criteria.",
+      "metrics": [],
+      "numbers": [],
+      "spans": [
+        {"text": "Both models demonstrated\nperformance patterns broadly similar to the GPT family, with accuracies closely matching those\nof GPT-5 and o3 across most criteria.", "pdf_page": 26}
+      ],
+      "notes": "A single aggregate comparison metric is Not reported. Criterion-level accuracy and F1 are plotted in Figures S9 and S10 on PDF pages 27 and 28, respectively."
+    },
+    {
+      "id": "F13",
+      "found": true,
+      "P": "Mediation-analysis articles examined during qualitative model-error inspection",
+      "I": "GPT-family predictions inspected by human reviewers",
+      "R": "Expert consensus labels and the study designs and analyses described in the articles",
+      "D": "Misclassifications caused by reliance on superficial linguistic cues",
+      "T": "Article publication window: 2013–2018 (PDF page 3)",
+      "context": "Results, Paper Characteristics and Model Error Analysis",
+      "statement": "Models sometimes treated keywords as evidence that a method was actually used. Examples included inferring randomization from an experiment or a parent trial, inferring temporal ordering from language describing a limitation, and crediting alternative cutoff checks as sensitivity analyses of causal assumptions.",
+      "metrics": [],
+      "numbers": [],
+      "spans": [
+        {"text": "most of its mistakes involve\noverinterpreting weak or misleading linguistic cues.", "pdf_page": 9},
+        {"text": "LLMs equate the presence of longitudinal language in literature reviews\nor limitation sections with an actual longitudinal design implemented in the reported analyses.", "pdf_page": 10},
+        {"text": "the mentioning of “sensitivity analysis” was frequently over-credited as rigorous causal\nstress-testing.", "pdf_page": 10}
+      ],
+      "notes": "Frequencies for the individual error types are Not reported; the paper provides qualitative examples."
+    },
+    {
+      "id": "F14",
+      "found": true,
+      "P": "Full-text psychology and psychiatry articles reporting mediation analyses",
+      "I": "Initial assessments by the top-performing human reviewer",
+      "R": "Expert consensus labels after reconciliation",
+      "D": "Top human reviewer performance across criteria and on the linearity criterion",
+      "T": "Article publication window: 2013–2018 (PDF page 3)",
+      "context": "Results, human reviewer benchmark; reviewer variation discussed in Appendix A2",
+      "statement": "The paper reports average accuracy of 97.7% and average F1 of 89.3% for the top-performing human reviewer, with F1 of 0.17 for linearity tests.",
+      "metrics": [
+        {"outcome": "accuracy", "measure": "Average accuracy (top-performing human reviewer)", "value": "97.7", "unit": "%", "pdf_page": 7, "table_or_figure": "Not applicable", "row": "Top-performing reviewer", "column": "Results prose"},
+        {"outcome": "accuracy", "measure": "Average F1 (top-performing human reviewer)", "value": "89.3", "unit": "%", "pdf_page": 7, "table_or_figure": "Not applicable", "row": "Top-performing reviewer", "column": "Results prose"},
+        {"outcome": "accuracy", "measure": "Linearity tests F1 (top-performing human reviewer)", "value": "0.17", "unit": "proportion", "pdf_page": 7, "table_or_figure": "Not applicable", "row": "Linearity tests", "column": "Results prose"}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text": "the top-performing reviewer achieved near-perfect performance on almost all criteria,\nwith an average accuracy of 97.7% and F1 of 89.3%, except for linearity tests, where the F1 fell\nto 0.17.", "pdf_page": 7},
+        {"text": "Each reviewer was assigned a different number and set of papers.", "pdf_page": 23}
+      ],
+      "notes": "This is the top overall reviewer benchmark reported in the Results, not the maximum F1 obtained by any reviewer specifically on linearity. Reviewers were assigned different paper sets."
+    },
+    {
+      "id": "F15",
+      "found": true,
+      "P": "Full-text psychology and psychiatry articles reporting mediation analyses",
+      "I": "GPT-family models under detailed versus basic prompting",
+      "R": "Expert consensus labels",
+      "D": "Changes in performance for causal mediation and temporal-ordering criteria",
+      "T": "Article publication window: 2013–2018 (PDF page 3)",
+      "context": "Results, Temporal Ordering, Methodological Rigor, and Summary of Cross-Domain Patterns",
+      "statement": "Detailed prompts produced much larger F1 gains for identifying causal mediation with GPT-5 and GPT-o3 than for checking temporal ordering. Some temporal-ordering scores did not change at the figures' displayed precision.",
+      "metrics": [
+        {"outcome": "accuracy", "measure": "Causal mediation F1 gain (GPT-5 and GPT-o3)", "value": "+0.30 to +0.35", "unit": "proportion", "pdf_page": 8, "table_or_figure": "Not applicable", "row": "Methodological Rigor", "column": "Results prose"},
+        {"outcome": "accuracy", "measure": "Temporal ordering F1 gain (reported prose summary)", "value": "~0.01–0.03", "unit": "proportion", "pdf_page": 8, "table_or_figure": "Not applicable", "row": "Temporal Ordering", "column": "Results prose"},
+        {"outcome": "accuracy", "measure": "Temporal ordering accuracy gain (reported prose summary)", "value": "~0.01–0.06", "unit": "proportion", "pdf_page": 8, "table_or_figure": "Not applicable", "row": "Temporal Ordering", "column": "Results prose"},
+        {"outcome": "accuracy", "measure": "Temporal ordering F1 change (range from displayed model scores)", "value": "0.00–0.03", "unit": "proportion", "pdf_page": 13, "table_or_figure": "Figure 4", "row": "Temporal Exp→Med; Temporal Med→Out", "column": "All GPT models, Detailed minus Basic"},
+        {"outcome": "accuracy", "measure": "Temporal ordering accuracy change (range from displayed model scores)", "value": "0.00–0.06", "unit": "proportion", "pdf_page": 12, "table_or_figure": "Figure 3", "row": "Temporal Exp→Med; Temporal Med→Out", "column": "All GPT models, Detailed minus Basic"}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text": "Prompt\nengineering provided only modest improvements (F1 gains: ~0.01–0.03; accuracy gains: ~0.01–\n0.06).", "pdf_page": 8},
+        {"text": "methods (GPT-5: F1 +0.30; GPT-o3: F1 +0.35), alongside notable accuracy improvements.", "pdf_page": 8}
+      ],
+      "notes": "The prose gives approximate gains. The full figure-derived ranges include unchanged values, so their lower bounds are 0.00."
+    },
+    {
+      "id": "F16",
+      "found": true,
+      "P": "Full-text psychology and psychiatry articles grouped by article-level model accuracy",
+      "I": "LLM methodological assessments in relation to extracted full-text word count",
+      "R": "Expert consensus labels used to score article-level accuracy",
+      "D": "Association between article length and model accuracy",
+      "T": "Article publication window: 2013–2018 (PDF page 3)",
+      "context": "Results, Paper Characteristics and Model Error Analysis",
+      "statement": "Articles in the highest model-accuracy quintile averaged 623 words, versus 3,089 words in the lowest quintile. The word-count difference was statistically significant.",
+      "metrics": [],
+      "numbers": [
+        {"label": "Mean word count, highest accuracy quintile", "value": "623", "unit": "words", "pdf_page": 9, "table_or_figure": "Not applicable", "row": "Top accuracy quintile", "column": "Results prose"},
+        {"label": "Mean word count, lowest accuracy quintile", "value": "3,089", "unit": "words", "pdf_page": 9, "table_or_figure": "Not applicable", "row": "Bottom accuracy quintile", "column": "Results prose"},
+        {"label": "Two-sample t-test for the difference in mean word count", "value": "<0.001", "unit": "none", "pdf_page": 9, "table_or_figure": "Not applicable", "row": "Top versus bottom accuracy quintile", "column": "Results prose, p-value"}
+      ],
+      "spans": [
+        {"text": "Articles in the top accuracy quintile (highest 20%) averaged only 623 words,\nwhereas those in the bottom accuracy quintile (lowest 20%) averaged significantly longer at\n3,089 words (two-sample t-test; p<0.001).", "pdf_page": 9}
+      ],
+      "notes": "The reported numbers describe word count by accuracy quintile. An effect estimate for accuracy per additional word is Not reported in this Results passage."
+    },
+    {
+      "id": "F17",
+      "found": true,
+      "P": "Full-text psychology and psychiatry articles reporting mediation analyses",
+      "I": "LLM methodological assessments in relation to publication year and the presence of an explicit Methods section",
+      "R": "Expert consensus labels used to score article-level accuracy",
+      "D": "Whether publication year or an explicit Methods section was associated with model performance",
+      "T": "Article publication window: 2013–2018 (PDF page 3)",
+      "context": "Results, Paper Characteristics and Model Error Analysis; Abstract",
+      "statement": "The abstract reports no significant publication-year effect. The Results also report no significant difference between articles with and without an explicit Methods section.",
+      "metrics": [],
+      "numbers": [
+        {"label": "Comparison of performance with versus without an explicit Methods section", "value": "0.8", "unit": "none", "pdf_page": 9, "table_or_figure": "Not applicable", "row": "Explicit Methods section", "column": "Results prose, p-value"}
+      ],
+      "spans": [
+        {"text": "Longer documents yielded lower model\naccuracy, whereas publication year showed no significant effect.", "pdf_page": 1},
+        {"text": "LLM performance did not differ significantly between papers\nwith and without an explicit Methods section (p=0.8)", "pdf_page": 9}
+      ],
+      "notes": "The publication-year result is not found in the PDF page 9 Results passage; it is stated in the abstract on PDF page 1. Its effect estimate and p-value are Not reported on the indicated pages."
+    },
+    {
+      "id": "F18",
+      "found": true,
+      "P": "Full-text psychology and psychiatry articles reporting mediation analyses",
+      "I": "GPT-4o-mini, GPT-4o, GPT-o3, and GPT-5 labels and confidence scores under basic and detailed prompting",
+      "R": "Expert consensus labels",
+      "D": "Identification of randomized exposure",
+      "T": "Article publication window: 2013–2018 (PDF page 3)",
+      "context": "Appendix A1, Randomization; Figures S1–S4",
+      "statement": "Randomization recall and precision were high at the models' binary operating points, while the reported confidence-score ROC AUC and PR-AUC were lower.",
+      "metrics": [
+        {"outcome": "accuracy", "measure": "Randomization recall range (all GPT models)", "value": "0.89–0.99", "unit": "proportion", "pdf_page": 17, "table_or_figure": "Not applicable", "row": "Randomization", "column": "Appendix A1 prose"},
+        {"outcome": "accuracy", "measure": "Randomization precision range (all GPT models)", "value": "0.84–0.98", "unit": "proportion", "pdf_page": 17, "table_or_figure": "Not applicable", "row": "Randomization", "column": "Appendix A1 prose"},
+        {"outcome": "accuracy", "measure": "Randomization ROC AUC range (all GPT models)", "value": "0.22–0.62", "unit": "proportion", "pdf_page": 19, "table_or_figure": "Figure S1", "row": "Random Exposure", "column": "All GPT models, both panels"},
+        {"outcome": "accuracy", "measure": "Randomization PR-AUC range (all GPT models)", "value": "0.19–0.40", "unit": "proportion", "pdf_page": 17, "table_or_figure": "Not applicable", "row": "Randomization", "column": "Appendix A1 prose"}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text": "All models achieved strong classification performance (recall 0.89–0.99, precision 0.84–0.98),\nwith detailed prompting showing minimal impact on these metrics.", "pdf_page": 17},
+        {"text": "GPT-4o exhibited higher\ndiscrimination under basic prompting (AUC 0.62) than other models (0.22–0.36)", "pdf_page": 17},
+        {"text": "PR-AUC values were\nmodest across models (0.19–0.40)", "pdf_page": 17}
+      ],
+      "notes": "The ranges span both prompt conditions. Human ROC AUC and PR-AUC were not computed because the reviewers did not provide confidence scores (PDF page 6)."
+    },
+    {
+      "id": "F19",
+      "found": true,
+      "P": "Full-text mediation-analysis articles from high-impact psychiatry and psychology journals",
+      "I": "LLM binary classification of each article on each methodological criterion",
+      "R": "Final consensus from two independent expert reviewers per article, with disagreements resolved through structured reconciliation",
+      "D": "Presence or absence of methodological features of mediation analysis",
+      "T": "Article publication window: 2013–2018 (PDF page 3)",
+      "context": "Methods, Dataset Construction and Evaluation Framework; Appendix A1 discusses class imbalance",
+      "statement": "The benchmark used expert consensus labels for 14 binary criteria across 180 articles, giving 2,520 classifications per model run. Positive-label prevalence varied across criteria.",
+      "metrics": [],
+      "numbers": [
+        {"label": "Articles", "value": "180", "unit": "articles", "pdf_page": 3, "table_or_figure": "Not applicable", "row": "Dataset Construction", "column": "Methods prose"},
+        {"label": "Expert reviewers assigned per article", "value": "2", "unit": "reviewers", "pdf_page": 3, "table_or_figure": "Not applicable", "row": "Dataset Construction", "column": "Methods prose"},
+        {"label": "Binary methodological criteria", "value": "14", "unit": "criteria", "pdf_page": 5, "table_or_figure": "Table 1", "row": "Mediation Analysis Quality Assessment Criteria", "column": "Table caption"},
+        {"label": "Binary classifications per model run", "value": "2,520", "unit": "classifications", "pdf_page": 5, "table_or_figure": "Not applicable", "row": "Evaluation Framework", "column": "Methods prose"}
+      ],
+      "spans": [
+        {"text": "We considered 14 binary categories across\nthe 180 articles and used the documented final consensus as our gold standard labels.", "pdf_page": 3},
+        {"text": "Each criterion required a binary assessment (Yes/No), yielding 2,520\ntotal binary classifications per model run.", "pdf_page": 5},
+        {"text": "the prevalence of studies meeting each methodological criterion varied widely across\nthe 14 categories", "pdf_page": 7}
+      ],
+      "notes": "A complete table of positive and negative label counts by criterion is Not reported on the indicated pages. The 2,520 figure is the number of classification decisions per run, not a count of positive labels."
+    }
+  ]
+}

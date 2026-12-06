@@ -1,0 +1,422 @@
+{
+  "nodes": [
+    {
+      "id": "E-F10",
+      "type": "EVD",
+      "source_id": "F10",
+      "tier": "secondary",
+      "statement": "Human raters independently rechecked 232 biomedical claim-abstract pairs in SciFact and agreed more on the reference verdicts than on which sentences served as evidence (Cohen's kappa: 0.75 vs. 0.71).",
+      "quote": "The label agreement is 0.75 Cohen’s κ, comparable with the 0.68 Fleiss’ κ reported in Thorne et al. (2018), and 0.70 Cohen’s κ reported in Hanselowski et al. (2019).",
+      "page": 4,
+      "answers_QUE": [],
+      "supports_EVD": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5", "E-F6", "E-F7", "E-F8"],
+      "link_reasons": {
+        "E-F1": "Agreement between annotators puts the reference rationale scores in context.",
+        "E-F2": "Agreement between annotators puts the reference verdict scores in context.",
+        "E-F3": "Independent reannotation shows how reproducible the reference judgments were.",
+        "E-F4": "Independent reannotation shows how reproducible the reference judgments were.",
+        "E-F5": "Human agreement on evidence sentences helps interpret the sentence-level scores.",
+        "E-F6": "Human agreement on verdicts and rationales helps interpret the abstract-level scores.",
+        "E-F7": "Agreement on rationale sentences helps interpret open retrieval scores that require sentence selection.",
+        "E-F8": "Agreement on verdicts and rationales helps interpret open retrieval scores that require both."
+      }
+    },
+    {
+      "id": "E-F11",
+      "type": "EVD",
+      "source_id": "F11",
+      "tier": "secondary",
+      "statement": "On 300 SciFact biomedical claims, RoBERTa-large predicted reference verdicts better with abstracts alone than with claims alone and also selected evidence sentences (accuracy: 53.3% vs. 44.5%; abstract-only F1 score: 60.5%).",
+      "quote": "Abstract-only 60.1 60.9 60.5 53.3",
+      "page": 6,
+      "answers_QUE": [],
+      "supports_EVD": ["E-F1", "E-F2", "E-F3", "E-F4"],
+      "link_reasons": {
+        "E-F1": "The abstract-only score shows how much rationale selection was possible without the claim.",
+        "E-F2": "The partial-input scores show how much verdict prediction was possible without seeing both inputs.",
+        "E-F3": "The partial-input models provide a check for shortcuts in the benchmark.",
+        "E-F4": "The partial-input models show what could be predicted without matching claims to abstracts."
+      }
+    },
+    {
+      "id": "E-F12",
+      "type": "EVD",
+      "source_id": "F12",
+      "tier": "secondary",
+      "statement": "RoBERTa-large trained only on SciFact predicted no information in 36 of 44 biomedical claim-evidence pairs where it missed the reference verdict and the model trained on both FEVER and SciFact got it right.",
+      "quote": "In 36 / 44 of these cases, the SCIFACT-trained model predicts NOINFO.",
+      "page": 7,
+      "answers_QUE": [],
+      "supports_EVD": ["E-F2"],
+      "link_reasons": {
+        "E-F2": "The disagreement analysis shows that FEVER training helped avoid some false no-information verdicts."
+      }
+    },
+    {
+      "id": "E-F13",
+      "type": "EVD",
+      "source_id": "F13",
+      "tier": "secondary",
+      "statement": "The FEVER-trained RoBERTa-large evidence selector matched a published baseline when identifying reference evidence sentences for Wikipedia claims on the FEVER test set (F1 score: 79.9% vs. 79.6%).",
+      "quote": "Our FEVER-trained RATIONALESELECTION module achieves 79.9 sentence-level F1 on the FEVER test set, virtually identical to 79.6 reported in DeYoung et al. (2020a).",
+      "page": 6,
+      "answers_QUE": [],
+      "supports_EVD": ["E-F1", "E-F5", "E-F6", "E-F7", "E-F8"],
+      "link_reasons": {
+        "E-F1": "The FEVER result checks the implementation of the evidence selector on its source benchmark.",
+        "E-F5": "The published FEVER score provides a check on the selector used for sentence-level verification.",
+        "E-F6": "The FEVER check validates the selector implementation, not its abstract-level performance on SciFact.",
+        "E-F7": "The FEVER comparison checks the selector separately from open scientific abstract retrieval.",
+        "E-F8": "The FEVER comparison checks the selector separately from open abstract-level verification."
+      }
+    },
+    {
+      "id": "E-F14",
+      "type": "EVD",
+      "source_id": "F14",
+      "tier": "secondary",
+      "statement": "Longformer predicted biomedical claim verdicts from full SciFact abstracts less well than bespoke VeriSci, which selected evidence sentences before predicting a verdict.",
+      "quote": "Performance was not competitive with our pipeline setup, likely because the label predictor struggles to identify relevant information when given full abstracts.",
+      "page": 6,
+      "answers_QUE": [],
+      "supports_EVD": ["E-F2", "E-F5", "E-F7"],
+      "link_reasons": {
+        "E-F2": "The comparison favors selecting evidence sentences before predicting a verdict over using the full abstract.",
+        "E-F5": "The full-abstract alternative puts the rationale-first approach used for sentence-level verification in context.",
+        "E-F7": "The comparison qualifies the rationale-first approach used after retrieval without measuring retrieval itself."
+      }
+    },
+    {
+      "id": "E-F15",
+      "type": "EVD",
+      "source_id": "F15",
+      "tier": "secondary",
+      "statement": "Bespoke VeriSci scored higher with given abstracts than with open retrieval on 300 claims per SciFact split (bootstrap mean F1 score, sentence then abstract: test 60.6 vs. 39.5 and 72.6 vs. 46.4; dev 60.8 vs. 42.6 and 72.5 vs. 48.5).",
+      "quote": "VERISCI 3 76.22.9 63.93.6 69.42.6 66.53.4 55.73.7 60.63.1",
+      "page": 13,
+      "answers_QUE": [],
+      "supports_EVD": ["E-F5", "E-F6", "E-F7", "E-F8"],
+      "link_reasons": {
+        "E-F5": "Bootstrap resampling shows how the sentence-level score varied when the evidence abstracts were given.",
+        "E-F6": "Bootstrap resampling shows how the abstract-level score varied when the evidence abstracts were given.",
+        "E-F7": "Bootstrap resampling shows how the sentence-level score varied under open retrieval.",
+        "E-F8": "Bootstrap resampling shows how the abstract-level score varied under open retrieval."
+      }
+    },
+    {
+      "id": "E-F16",
+      "type": "EVD",
+      "source_id": "F16",
+      "tier": "secondary",
+      "statement": "After bespoke VeriSci retrieved the right SciFact abstract, manual checks of missed evidence sentences or wrong verdicts found gaps in science knowledge, direction of effects, numerical and causal reasoning, and resolving references.",
+      "quote": "To better understand the errors made by VERISCI, we conduct a manual analysis of test set predictions where an evidence abstract was correctly retrieved, but where the model failed to identify any relevant rationales or predicted an incorrect label.",
+      "page": 8,
+      "answers_QUE": [],
+      "supports_EVD": ["E-F5", "E-F6", "E-F7", "E-F8"],
+      "link_reasons": {
+        "E-F5": "The error analysis shows why the right abstract did not guarantee the right evidence sentence and verdict.",
+        "E-F6": "The reasoning gaps help explain missed rationales or wrong verdicts despite access to the right abstract.",
+        "E-F7": "The analysis identifies sentence-level errors that persisted after successful retrieval.",
+        "E-F8": "The analysis identifies abstract-level verification errors that retrieval alone could not explain."
+      }
+    },
+    {
+      "id": "E-F17",
+      "type": "EVD",
+      "source_id": "F17",
+      "tier": "secondary",
+      "statement": "RoBERTa-large selected reference evidence sentences on SciFact with the default cutoff after SciFact training, but needed tuned cutoffs after outside training (0.5 for SciFact vs. 0.025 for FEVER and 0.75 for UKP Snopes).",
+      "quote": "The best threshold was t = 0.025 when training on FEVER, and t = 0.75 when training on UKP Snopes.",
+      "page": 12,
+      "answers_QUE": [],
+      "supports_EVD": ["E-F1", "E-F5", "E-F6", "E-F7", "E-F8"],
+      "link_reasons": {
+        "E-F1": "The cutoff comparison shows that the evidence selector needed different settings after outside training.",
+        "E-F5": "The cutoff determines which evidence sentences qualify for scoring when abstracts are given.",
+        "E-F6": "The cutoff affects which rationales the model supplies for scoring when abstracts are given.",
+        "E-F7": "The cutoff affects which sentences the model selects from retrieved abstracts.",
+        "E-F8": "The cutoff affects whether retrieved abstracts receive a rationale."
+      }
+    },
+    {
+      "id": "E-F18",
+      "type": "EVD",
+      "source_id": "F18",
+      "tier": "secondary",
+      "statement": "RoBERTa-large took longest to train on FEVER for both evidence selection and verdict prediction on one Nvidia P100 (minutes for selection and prediction: FEVER 700 and 640; SciFact 150 and 130; UKP Snopes 120 and 160).",
+      "quote": "For the RATIONALESELECTION module, it takes about 150 minutes to train on SCIFACT for 20 epochs. 120 minutes on UKP Snopes for 5 epochs, and 700 minutes on FEVER for 3 epochs.",
+      "page": 12,
+      "answers_QUE": [],
+      "supports_EVD": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5", "E-F6", "E-F7", "E-F8"],
+      "link_reasons": {
+        "E-F1": "The training times describe the compute needed to fit the evidence selectors.",
+        "E-F2": "The training times describe the compute needed to fit the verdict predictors.",
+        "E-F3": "The timings describe model training effort, not the speed of checking claims.",
+        "E-F4": "The timings describe model training effort, not the speed of checking claims.",
+        "E-F5": "The timings cover the trained components used for sentence-level verification, not per-claim speed.",
+        "E-F6": "The timings cover the trained components used for abstract-level verification, not per-claim speed.",
+        "E-F7": "The timings cover the trained components, not the speed of the open retrieval pipeline.",
+        "E-F8": "The timings cover training, not the time needed to retrieve and verify an abstract."
+      }
+    },
+    {
+      "id": "E-F19",
+      "type": "EVD",
+      "source_id": "F19",
+      "tier": "tertiary",
+      "statement": "SciFact contained 1,409 biomedical claims and a reported 5,183 abstracts, but human raters found evidence in only 63% of cited abstracts (556 supports; 516 no information; 337 refutes).",
+      "quote": "Overall, the annotators found evidence in 63% of cited abstracts.",
+      "page": 4,
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "link_reasons": {}
+    },
+    {
+      "id": "Q-Q1",
+      "type": "QUE",
+      "source_id": "Q1",
+      "title": "How accurately do models verify SciFact claims after training on scientific versus general claims?",
+      "original_wording": "We develop baseline models for SCIFACT, and demonstrate that simple domain adaptation techniques substantially improve performance compared to models trained on Wikipedia or political news."
+    },
+    {
+      "id": "Q-Q2",
+      "type": "QUE",
+      "source_id": "Q2",
+      "title": "How well can models check COVID-19 claims against the CORD-19 research literature?",
+      "original_wording": "We show that our system is able to verify claims related to COVID-19 by identifying evidence from the CORD-19 corpus."
+    },
+    {
+      "id": "Q-Q3",
+      "type": "QUE",
+      "source_id": "Q3",
+      "title": "How accurately can models verify scientific claims against abstracts in SciFact?",
+      "original_wording": "We establish performance baselines on SCIFACT with an approach similar to DeYoung et al. (2020a), which achieves strong performance on the FEVER claim verification dataset (Thorne et al., 2018)."
+    },
+    {
+      "id": "Q-Q4",
+      "type": "QUE",
+      "source_id": "Q4",
+      "title": "Does training on Wikipedia or political claims improve models' ability to verify scientific claims?",
+      "original_wording": "We demonstrate that our baseline can benefit from training on claims from domains including Wikipedia articles and politics."
+    },
+    {
+      "id": "Q-Q5",
+      "type": "QUE",
+      "source_id": "Q5",
+      "title": "How well can models verify expert-written COVID-19 claims against the CORD-19 research literature?",
+      "original_wording": "We showcase the ability of our model to verify expert-written claims concerning the novel coronavirus COVID-19 against the newly-released CORD-19 corpus (Wang et al., 2020)."
+    },
+    {
+      "id": "C-C1",
+      "type": "CLM",
+      "source_id": "C1",
+      "statement": "Scientific fact-checking models can verify real-world COVID-19 claims with some success.",
+      "quote": "Our results indicate that it is possible to train models for scientific fact-checking and deploy them with reasonable efficacy on real-world claims related to COVID-19.",
+      "answers_QUE": ["Q-Q2", "Q-Q5"],
+      "supports": ["E-F9"],
+      "link_reasons": {
+        "Q-Q2": "The claim reports some success at checking COVID-19 claims against research evidence.",
+        "Q-Q5": "The claim describes what the model could do with expert-written claims in the demonstration.",
+        "E-F9": "The COVID-19 demonstration provides the evidence for this conclusion."
+      }
+    },
+    {
+      "id": "C-C2a",
+      "type": "CLM",
+      "source_id": "C2",
+      "statement": "Adding scientific training data improves sentence-level claim verification over general training alone.",
+      "quote": "leads to relative improvements of 47% on open SentenceSelection+Label",
+      "answers_QUE": ["Q-Q1"],
+      "supports": ["E-F7"],
+      "link_reasons": {
+        "Q-Q1": "The claim identifies a sentence-level gain from adding scientific training data.",
+        "E-F7": "The sentence-level open retrieval comparison shows the gain over training on FEVER alone."
+      }
+    },
+    {
+      "id": "C-C2b",
+      "type": "CLM",
+      "source_id": "C2",
+      "statement": "Adding scientific training data improves abstract-level claim verification over general training alone.",
+      "quote": "28% on open AbstractLabel+Rationale over FEVER alone (Row 6 vs. Row 5).",
+      "answers_QUE": ["Q-Q1"],
+      "supports": ["E-F8"],
+      "link_reasons": {
+        "Q-Q1": "The claim identifies an abstract-level gain from adding scientific training data.",
+        "E-F8": "The abstract-level open retrieval comparison shows the gain over training on FEVER alone."
+      }
+    },
+    {
+      "id": "C-C3",
+      "type": "CLM",
+      "source_id": "C3",
+      "statement": "Retrieving abstracts, selecting evidence, and predicting verdicts contribute similarly to verification errors.",
+      "quote": "The three pipeline components make similar contributions to the overall model error.",
+      "answers_QUE": ["Q-Q3"],
+      "supports": ["E-F6", "E-F8"],
+      "link_reasons": {
+        "Q-Q3": "The claim explains where errors in the claim verification baseline arise.",
+        "E-F6": "Scores with the evidence abstract supplied help separate retrieval errors from later errors.",
+        "E-F8": "Scores under open retrieval show the errors of the full pipeline."
+      }
+    },
+    {
+      "id": "C-C4",
+      "type": "CLM",
+      "source_id": "C4",
+      "statement": "Poor verification from claims alone suggests that writing negated claims creates no obvious shortcuts.",
+      "quote": "The “claim-only” model exhibits very poor performance, which provides some reassurance that the claim negation procedure described in §3.2 does not introduce obvious statistical artifacts.",
+      "answers_QUE": ["Q-Q3"],
+      "supports": ["E-F11"],
+      "link_reasons": {
+        "Q-Q3": "The claim helps interpret whether the benchmark rewards verification rather than guessing from wording alone.",
+        "E-F11": "The claim-only model performed poorly without access to evidence."
+      }
+    },
+    {
+      "id": "C-C5",
+      "type": "CLM",
+      "source_id": "C5",
+      "statement": "Differences between scientific claim verification models persist when benchmark claims are resampled.",
+      "quote": "The results indicate that the observed differences in model performance are statistically robust and cannot be attributed to random variation in the dataset.",
+      "answers_QUE": ["Q-Q1", "Q-Q4"],
+      "supports": ["E-F5", "E-F6", "E-F7", "E-F8", "E-F15"],
+      "link_reasons": {
+        "Q-Q1": "The claim addresses whether performance differences depend on the particular claims sampled.",
+        "Q-Q4": "The claim qualifies how sensitive the training comparisons are to which claims are sampled.",
+        "E-F5": "The sentence-level scores with abstracts supplied provide point estimates for the resampling comparison.",
+        "E-F6": "The abstract-level scores with abstracts supplied provide point estimates for the resampling comparison.",
+        "E-F7": "The open sentence-level scores provide point estimates for the resampling comparison.",
+        "E-F8": "The open abstract-level scores provide point estimates for the resampling comparison.",
+        "E-F15": "The bootstrap results quantify how scores vary when benchmark claims are resampled."
+      }
+    },
+    {
+      "id": "V-V1",
+      "type": "CVT",
+      "source_id": "V1",
+      "limitation": "VeriSci is a research prototype and should not be used to make medical decisions.",
+      "quote": "We emphasize that our model is a research prototype and should not be used to make any medical decisions whatsoever.",
+      "applies_to": ["E-F5", "E-F6", "E-F7", "E-F8", "E-F9"],
+      "link_reasons": {
+        "E-F5": "Sentence-level benchmark performance does not establish fitness for medical decisions.",
+        "E-F6": "Abstract-level benchmark performance does not establish fitness for medical decisions.",
+        "E-F7": "Success at finding and labeling evidence sentences does not establish clinical usefulness.",
+        "E-F8": "Success at finding and labeling abstracts does not establish clinical usefulness.",
+        "E-F9": "The COVID-19 demonstration does not validate the prototype for medical decisions."
+      }
+    },
+    {
+      "id": "V-V2",
+      "type": "CVT",
+      "source_id": "V2",
+      "limitation": "The benchmark checks whether individual abstracts support claims, not whether the claims hold across the research literature.",
+      "quote": "While SCIFACT claims are indeed verifiable assertions about scientific findings, accurately assigning a global truth label to a scientific claim (given a fixed scientific corpus) requires a systematic review by a team of experts.",
+      "applies_to": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5", "E-F6", "E-F7", "E-F8", "E-F9"],
+      "link_reasons": {
+        "E-F1": "Extracting a rationale from an abstract does not establish the overall truth of a claim.",
+        "E-F2": "A reference verdict describes a claim's relationship to an abstract, not its overall truth.",
+        "E-F3": "The benchmark scores judgments against individual abstracts, not the full body of research.",
+        "E-F4": "The benchmark does not score whether a claim holds across the research literature.",
+        "E-F5": "A correctly labeled sentence does not substitute for a systematic review.",
+        "E-F6": "An abstract with a correct label and rationale does not settle whether the claim is true.",
+        "E-F7": "Retrieving and labeling evidence sentences does not establish truth across the literature.",
+        "E-F8": "Finding supporting or refuting abstracts does not establish an overall scientific verdict.",
+        "E-F9": "The COVID-19 demonstration identifies relevant evidence rather than establishing overall truth."
+      }
+    },
+    {
+      "id": "V-V3",
+      "type": "CVT",
+      "source_id": "V3",
+      "limitation": "SciFact uses expert-written negations to create refuted claims instead of drawing them from naturally occurring refutations.",
+      "quote": "To obtain examples where an abstract REFUTES a claim, an NLP expert wrote negations of existing claims, taking precautions not to bias the negations by using obvious keywords like “not” (Schuster et al., 2019; Gururangan et al., 2018).",
+      "applies_to": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5", "E-F6", "E-F7", "E-F8"],
+      "link_reasons": {
+        "E-F1": "Refuting rationales are evaluated against constructed negations.",
+        "E-F2": "The verdict benchmark uses constructed rather than naturally occurring refuted claims.",
+        "E-F3": "Performance on constructed refutations may not carry over to naturally occurring refutations.",
+        "E-F4": "The synthetic examples limit how well the benchmark represents naturally occurring refutations.",
+        "E-F5": "Sentence-level scores include cases where the claim was deliberately negated.",
+        "E-F6": "Abstract-level scores include cases where the claim was deliberately negated.",
+        "E-F7": "Open sentence-level scores do not show how well the model handles naturally occurring refutations.",
+        "E-F8": "Open abstract-level scores do not show how well the model handles naturally occurring refutations."
+      }
+    },
+    {
+      "id": "V-V4",
+      "type": "CVT",
+      "source_id": "V4",
+      "limitation": "SciFact contains no claims that one abstract supports and another refutes.",
+      "quote": "Although our task definition allows for a single claim to be both supported and refuted (by different abstracts) – an occurrence we observe on real-world COVID-19 claims (§6.3) – this never occurs in our dataset.",
+      "applies_to": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5", "E-F6", "E-F7", "E-F8"],
+      "link_reasons": {
+        "E-F1": "The benchmark does not test rationale selection for claims with opposing evidence in different abstracts.",
+        "E-F2": "The benchmark does not test verdict prediction for claims with opposing evidence in different abstracts.",
+        "E-F3": "The scores do not show performance on claims with conflicting evidence across abstracts.",
+        "E-F4": "The scores do not show performance on claims with conflicting evidence across abstracts.",
+        "E-F5": "The sentence-level scores do not cover claims with both supporting and refuting abstracts.",
+        "E-F6": "The abstract-level scores do not cover claims with both supporting and refuting abstracts.",
+        "E-F7": "Open sentence retrieval is not tested on claims with opposing evidence across abstracts.",
+        "E-F8": "Open abstract retrieval is not tested on claims with opposing evidence across abstracts."
+      }
+    },
+    {
+      "id": "V-V5",
+      "type": "CVT",
+      "source_id": "V5",
+      "limitation": "SciFact checks claims against abstracts, which can omit evidence available in full research reports.",
+      "quote": "SCIFACT claims are verified against abstracts rather than full articles since (1) abstracts can be annotated more scalably, (2) evidence is found in the abstract in more than 60% of cases, and (3) previous attempts at full-document annotation suffered from low annotator agreement (§7).",
+      "applies_to": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5", "E-F6", "E-F7", "E-F8", "E-F19"],
+      "link_reasons": {
+        "E-F1": "Rationale selection covers only sentences that appear in abstracts.",
+        "E-F2": "The verdict reference cannot account for evidence found only in the full report.",
+        "E-F3": "The scores do not establish how well the model handles full research reports.",
+        "E-F4": "The scores do not establish how well the model handles full research reports.",
+        "E-F5": "Sentence-level scores exclude evidence sentences found only in the full report.",
+        "E-F6": "Abstract-level scores do not measure verification using full research reports.",
+        "E-F7": "Open retrieval cannot recover evidence sentences omitted from abstracts.",
+        "E-F8": "Open retrieval does not test whether the model can verify claims from full reports.",
+        "E-F19": "The evidence count reflects what annotators found in abstracts, not in full reports."
+      }
+    },
+    {
+      "id": "V-V6",
+      "type": "CVT",
+      "source_id": "V6",
+      "limitation": "SciFact tests open retrieval on a sampled set of abstracts rather than the full S2ORC research corpus.",
+      "quote": "The reason why we do not use the entirety of a large research corpus like S2ORC as our fact-checking corpus is that doing so would introduce many false negative retrievals: abstracts containing evidence relevant to a given claim, but not mentioned in the claim’s source citance.",
+      "applies_to": ["E-F7", "E-F8"],
+      "link_reasons": {
+        "E-F7": "The open sentence-level result reflects retrieval from a restricted pool of abstracts.",
+        "E-F8": "The open abstract-level result does not measure retrieval across the full research corpus."
+      }
+    },
+    {
+      "id": "V-V7",
+      "type": "CVT",
+      "source_id": "V7",
+      "limitation": "The verification model does not reliably apply the scientific background knowledge needed to interpret evidence.",
+      "quote": "Scientific claim verification presents a number of promising avenues for research on models capable of incorporating background information, reasoning about scientific processes, and assessing the strength and provenance of various evidence sources.",
+      "applies_to": ["E-F5", "E-F6", "E-F7", "E-F8", "E-F9", "E-F16"],
+      "link_reasons": {
+        "E-F5": "Even with the right abstract, missing background knowledge can lead to sentence-level errors.",
+        "E-F6": "Providing the abstract does not resolve gaps in the knowledge needed to interpret it.",
+        "E-F7": "Successful retrieval does not ensure correct interpretation of evidence sentences.",
+        "E-F8": "Finding a relevant abstract does not ensure the model can interpret its evidence.",
+        "E-F9": "The COVID-19 examples do not establish that the model can reliably apply domain knowledge.",
+        "E-F16": "The manual error analysis identifies missing scientific background as one source of error."
+      }
+    }
+  ],
+  "dropped_links": [
+    {"node": "C-C1", "link": "Q-Q1", "reason": "The COVID-19 conclusion does not compare training domains on SciFact."},
+    {"node": "C-C1", "link": "Q-Q3", "reason": "The COVID-19 conclusion does not report accuracy on SciFact."},
+    {"node": "C-C1", "link": "E-F5", "reason": "The SciFact sentence-level result does not test COVID-19 claims."},
+    {"node": "C-C1", "link": "E-F6", "reason": "The SciFact abstract-level result does not test COVID-19 claims."},
+    {"node": "C-C1", "link": "E-F7", "reason": "The SciFact open sentence-level result does not test COVID-19 claims."},
+    {"node": "C-C1", "link": "E-F8", "reason": "The SciFact open abstract-level result does not test COVID-19 claims."},
+    {"node": "C-C2a", "link": "Q-Q4", "reason": "The comparison isolates the benefit of adding scientific data, not the benefit of adding outside data."},
+    {"node": "C-C2b", "link": "Q-Q4", "reason": "The comparison isolates the benefit of adding scientific data, not the benefit of adding outside data."}
+  ]
+}

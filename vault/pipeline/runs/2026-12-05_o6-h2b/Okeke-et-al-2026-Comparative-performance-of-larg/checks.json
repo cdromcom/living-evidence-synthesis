@@ -1,0 +1,927 @@
+[
+ {
+  "ck": "Okeke-et-al-2026-Comparative-performance-of-larg",
+  "id": "F1",
+  "tier": "primary",
+  "statement": "Across 280 APPRAISE item-level assessments per model (10 studies × 28 items), overall accuracy across all 40 LLMs ranged from 12.9% (GPT-4o mini, 95% CI 8.9–16.8) to 66.1% (Claude-Sonnet-4.6, 95% CI 60.7–71.4), with a median of 52.0%; o3 ranked second (65.4%, 95% CI 60.0–70.4), Gemini-3.1-pro-preview ranked third (65.0%, 95% CI 59.6–70.7), and GROK-4.2 FNR was second lowest (13.6%, 95% CI 9.3–17.5).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9957160858377059,
+    "fidelity": 0.7931306750967194,
+    "numbers_in_source": 0.9486630147999734,
+    "table_cell_matches": 0.8242509320953108,
+    "_tokens": 1844
+   },
+   "liquid": {
+    "relevancy": 0.9604745693263321,
+    "fidelity": 0.9040090912803838,
+    "numbers_in_source": 0.9672957491115113,
+    "table_cell_matches": 0.7455568385508018,
+    "_tokens": 1694
+   },
+   "baseten": {
+    "relevancy": 0.9996646498695336,
+    "fidelity": 0.9399133498259924,
+    "numbers_in_source": 0.8933094060543487,
+    "table_cell_matches": 0.7549149868676283,
+    "_tokens": 2036
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.985,
+    "fidelity": 0.879,
+    "numbers_in_source": 0.936,
+    "table_cell_matches": 0.775
+   },
+   "score": 0.775,
+   "spread": 0.147
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Okeke-et-al-2026-Comparative-performance-of-larg/crops/F1.png",
+  "sol": {
+   "id": "F1",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "28 APPRAISE items per study, 40 evaluated models, the 52.0% median accuracy, and all reported 95% confidence intervals.",
+   "reason": "The complete highlighted quote matches the supplied spans and confirms the assessment count, accuracy range, and ordering of the highest- and lowest-performing models."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Okeke-et-al-2026-Comparative-performance-of-larg",
+  "id": "F2",
+  "tier": "primary",
+  "statement": "Across 260 APPRAISE item-level assessments per model (items 3–28 across 10 studies), macro-averaged F1 across all 40 LLMs ranged from 30.9% (GPT-4o mini, 95% CI 25.8–43.4) to 66.9% (o3, 95% CI 58.7–78.5), followed by GROK-4 (65.5%, 95% CI 59.0–78.0), Gemini-3.1-pro-preview (65.4%, 95% CI 63.2–74.8), and Claude-Sonnet-4.6 (63.3%, 95% CI 57.7–77.0), while 6 models scored below 35.0% (including GROK-4.2 FNR at 31.0%, GPT-5.4-nano at 32.4%, GROK-4.2 FR at 33.1%, Claude-Haiku-4.5 at 33.4%, and GROK-3-beta at 33.8%).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9923240019990984,
+    "fidelity": 0.8745824129229849,
+    "numbers_in_source": 0.9775827951080011,
+    "table_cell_matches": 0.9192517192802442,
+    "_tokens": 2361
+   },
+   "liquid": {
+    "relevancy": 0.9595874911224447,
+    "fidelity": 0.9419087648454394,
+    "numbers_in_source": 0.9876434450475623,
+    "table_cell_matches": 0.840854549451033,
+    "_tokens": 2179
+   },
+   "baseten": {
+    "relevancy": 0.9991959140643708,
+    "fidelity": 0.9399133498259924,
+    "numbers_in_source": 0.8670357598021706,
+    "table_cell_matches": 0.7772998611746911,
+    "_tokens": 2536
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.984,
+    "fidelity": 0.919,
+    "numbers_in_source": 0.944,
+    "table_cell_matches": 0.846
+   },
+   "score": 0.846,
+   "spread": 0.142
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Okeke-et-al-2026-Comparative-performance-of-larg/crops/F2.png",
+  "sol": {
+   "id": "F2",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The 260 assessments per model, APPRAISE items 3–28, 10 studies, 40 models, macro-averaging, 95% confidence intervals, the exact count of six models below 35.0%, and the individual F1 scores of the five other models listed below 35.0%. The crop also does not name GPT-5.4-nano or Claude-Haiku-4.5.",
+   "reason": "The full highlighted quote matches and confirms the F1 range, the four leading models in order, GPT-4o mini as the lowest-scoring model, and three named models below 35.0%."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Okeke-et-al-2026-Comparative-performance-of-larg",
+  "id": "F3",
+  "tier": "primary",
+  "statement": "Across all 40 LLMs (260 assessments per model), macro-averaged precision ranged from 25.0% (GPT-4o mini, 95% CI 14.0–31.1) to 68.1% (Gemini-3.1-pro-preview, 95% CI 50.5–77.3) with a median of 52.5%, while macro-averaged recall ranged from 22.9% (Llama-3.1-8B, 95% CI 15.7–23.0) to 61.3% (GROK-4, 95% CI 42.7–63.8) with a median of 43.8%.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9815134207925938,
+    "fidelity": 0.28788354354517914,
+    "numbers_in_source": 0.6366827563879289,
+    "table_cell_matches": 0.6289105572096142,
+    "_tokens": 1613
+   },
+   "liquid": {
+    "relevancy": 0.9366369869058946,
+    "fidelity": 0.899921025547098,
+    "numbers_in_source": 0.9700981326920957,
+    "table_cell_matches": 0.7584888740439935,
+    "_tokens": 1484
+   },
+   "baseten": {
+    "relevancy": 0.999620015485248,
+    "fidelity": 0.7981867777396212,
+    "numbers_in_source": 0.7981867777396212,
+    "table_cell_matches": 0.8670357598021706,
+    "_tokens": 1791
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.973,
+    "fidelity": 0.662,
+    "numbers_in_source": 0.802,
+    "table_cell_matches": 0.751
+   },
+   "score": 0.662,
+   "spread": 0.612
+  },
+  "why_vision": [
+   "checks disagree",
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Okeke-et-al-2026-Comparative-performance-of-larg/crops/F3.png",
+  "sol": {
+   "id": "F3",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": true,
+   "overall": "fail",
+   "unseen": "The crop does not show the 260 assessments per model, the macro-averaging method, the model names associated with the extrema, or the 95% confidence intervals.",
+   "reason": "The crop reports a maximum recall of 61.4%, but the finding states 61.3%."
+  },
+  "dispute": false,
+  "final": "fail"
+ },
+ {
+  "ck": "Okeke-et-al-2026-Comparative-performance-of-larg",
+  "id": "F4",
+  "tier": "primary",
+  "statement": "Among the 7 Anthropic models, overall accuracy ranged from 24.3% (Claude-haiku-4.5) to 66.1% (Claude-sonnet-4.6) and macro-averaged F1 ranged from 33.4% to 63.3%, with Claude-opus-4.6 (62.9% accuracy, 60.7% F1), Claude-opus-4.5 (62.1% accuracy, 54.9% F1), Claude-sonnet-4.5 (55.7% accuracy, 53.5% F1), Claude-opus-4.1 (53.9% accuracy, 58.1% F1), and Claude-sonnet-4 (51.1% accuracy, 51.7% F1) falling in between.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9899024521414629,
+    "fidelity": 0.9289640995565507,
+    "numbers_in_source": 0.9852112578615179,
+    "table_cell_matches": 0.8291364243739098,
+    "_tokens": 1770
+   },
+   "liquid": {
+    "relevancy": 0.930174804866846,
+    "fidelity": 0.9538516722919252,
+    "numbers_in_source": 0.9621930485627085,
+    "table_cell_matches": 0.8988750644761276,
+    "_tokens": 1640
+   },
+   "baseten": {
+    "relevancy": 0.9980732653366725,
+    "fidelity": 0.9706877692486436,
+    "numbers_in_source": 0.9149009549929797,
+    "table_cell_matches": 0.9046505351008906,
+    "_tokens": 1945
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.973,
+    "fidelity": 0.951,
+    "numbers_in_source": 0.954,
+    "table_cell_matches": 0.878
+   },
+   "score": 0.878,
+   "spread": 0.076
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Okeke-et-al-2026-Comparative-performance-of-larg/crops/F4.png",
+  "sol": {
+   "id": "F4",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": true,
+   "overall": "cannot_verify",
+   "unseen": "The Claude-opus-4.5 and Claude-opus-4.6 accuracy and F1 values, and the seven-model count from Figure 3.",
+   "reason": "All quoted spans and visible values match, and the visible rows support the stated direction, but the two missing Opus rows prevent verification of all Figure 1 values and the full ranking."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Okeke-et-al-2026-Comparative-performance-of-larg",
+  "id": "F5",
+  "tier": "primary",
+  "statement": "Among the 14 OpenAI models, overall accuracy ranged from 12.9% (GPT-4o mini) to 65.4% (o3) and macro-averaged F1 ranged from 30.9% (GPT-4o mini) to 66.9% (o3), with GPT-5.1 (61.8% accuracy, 61.6% F1), o4-mini (61.4% accuracy, 59.8% F1), GPT-5.4 (61.4% accuracy, 57.5% F1), o3-mini (59.3% accuracy, 58.0% F1), and GPT-4.1 (58.2% accuracy, 58.4% F1) as the next highest performers and GPT-5.4-nano (23.6% accuracy, 32.4% F1) and GPT-4o (33.2% accuracy, 38.0% F1) among the lowest.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9905648200212025,
+    "fidelity": 0.9146550129256389,
+    "numbers_in_source": 0.9848395267926306,
+    "table_cell_matches": 0.8680155880078164,
+    "_tokens": 1947
+   },
+   "liquid": {
+    "relevancy": 0.9386642107304028,
+    "fidelity": 0.9069765896220852,
+    "numbers_in_source": 0.9595874911224447,
+    "table_cell_matches": 0.8484375970874274,
+    "_tokens": 1807
+   },
+   "baseten": {
+    "relevancy": 0.9988304897349445,
+    "fidelity": 0.9324533088603709,
+    "numbers_in_source": 0.9046505351008906,
+    "table_cell_matches": 0.8807970779778823,
+    "_tokens": 2084
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.976,
+    "fidelity": 0.918,
+    "numbers_in_source": 0.95,
+    "table_cell_matches": 0.866
+   },
+   "score": 0.866,
+   "spread": 0.08
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Okeke-et-al-2026-Comparative-performance-of-larg/crops/F5.png",
+  "sol": {
+   "id": "F5",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": false,
+   "overall": "cannot_verify",
+   "unseen": "The 14-model count from Figure 3 and the Figure 1 rows for o4-mini, o3-mini, GPT-4.1, and GPT-4o.",
+   "reason": "The highlighted values match and o3 leads the visible rows on both metrics, but the omitted Figure 1 rows prevent verification of all reported scores and the rankings across all 14 models."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Okeke-et-al-2026-Comparative-performance-of-larg",
+  "id": "F6",
+  "tier": "primary",
+  "statement": "Among the 6 Google Gemini models, overall accuracy ranged from 39.6% (Gemini-2.5-flash-lite) to 65.0% (Gemini-3.1-pro-preview) and macro-averaged F1 ranged from 42.2% to 65.4%, with Gemini-2.5-pro (55.4% accuracy, 58.8% F1), Gemini-2.5-flash (54.6% accuracy, 54.4% F1), Gemini-3.1-flashlite-preview (51.8% accuracy, 51.3% F1), and Gemini-3-flash-preview (49.3% accuracy, 53.9% F1) intermediate.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9874325367216957,
+    "fidelity": 0.9027814920431532,
+    "numbers_in_source": 0.9789739928968372,
+    "table_cell_matches": 0.8596756005671534,
+    "_tokens": 1570
+   },
+   "liquid": {
+    "relevancy": 0.9214505697180045,
+    "fidelity": 0.9431609156332196,
+    "numbers_in_source": 0.9617702796708202,
+    "table_cell_matches": 0.8484375517236786,
+    "_tokens": 1545
+   },
+   "baseten": {
+    "relevancy": 0.9982992775885648,
+    "fidelity": 0.9706877692486436,
+    "numbers_in_source": 0.9525741268224334,
+    "table_cell_matches": 0.8933094060543487,
+    "_tokens": 1826
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.969,
+    "fidelity": 0.939,
+    "numbers_in_source": 0.964,
+    "table_cell_matches": 0.867
+   },
+   "score": 0.867,
+   "spread": 0.077
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Okeke-et-al-2026-Comparative-performance-of-larg/crops/F6.png",
+  "sol": {
+   "id": "F6",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": true,
+   "overall": "cannot_verify",
+   "unseen": "The Gemini-2.5-flash row (54.6% accuracy and 54.4% macro-averaged F1) and the Figure 3 panel title confirming the count of six Google models.",
+   "reason": "All quoted spans and visible scores match, and the five visible rows support the stated ordering, but the Gemini-2.5-flash row is cut off and its scores cannot be verified."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Okeke-et-al-2026-Comparative-performance-of-larg",
+  "id": "F7",
+  "tier": "primary",
+  "statement": "Among the 8 xAI Grok models, overall accuracy ranged from 13.6% (GROK-4.2 FNR) to 61.8% (GROK-4) and macro-averaged F1 ranged from 31.0% to 65.5%, followed by GROK-code-fast 1 (56.4% accuracy, 58.5% F1), GROK-3 mini-beta (48.6% accuracy, 53.0% F1), GROK-4.1 FR (41.1% accuracy, 46.9% F1), GROK-4.1 FNR (40.7% accuracy, 47.1% F1), GROK-3-beta (25.0% accuracy, 33.8% F1), and GROK-4.2 FR (14.3% accuracy, 33.1% F1).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9848501453947127,
+    "fidelity": 0.8780013909634192,
+    "numbers_in_source": 0.9471067285033776,
+    "table_cell_matches": 0.852163059056721,
+    "_tokens": 1891
+   },
+   "liquid": {
+    "relevancy": 0.9162814258085274,
+    "fidelity": 0.927111237942399,
+    "numbers_in_source": 0.9600333820725033,
+    "table_cell_matches": 0.8745753728572262,
+    "_tokens": 1744
+   },
+   "baseten": {
+    "relevancy": 0.9989677689632452,
+    "fidelity": 0.9525741268224334,
+    "numbers_in_source": 0.9149009549929797,
+    "table_cell_matches": 0.9046505351008906,
+    "_tokens": 2078
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.967,
+    "fidelity": 0.919,
+    "numbers_in_source": 0.941,
+    "table_cell_matches": 0.877
+   },
+   "score": 0.877,
+   "spread": 0.083
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Okeke-et-al-2026-Comparative-performance-of-larg/crops/F7.png",
+  "sol": {
+   "id": "F7",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": false,
+   "overall": "cannot_verify",
+   "unseen": "The eight-model count and the accuracy and F1 rows for GROK-code-fast 1, GROK-3 mini-beta, GROK-3-beta, and GROK-4.2 FR.",
+   "reason": "All three quoted spans and the metrics for the four visible models match, but the missing rows prevent verification of the ranges and ranking across all eight models."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Okeke-et-al-2026-Comparative-performance-of-larg",
+  "id": "F8",
+  "tier": "primary",
+  "statement": "Among the 3 Meta Llama models, Llama-4 Scout achieved the highest accuracy (55.7%, F1 54.9%), Llama-3.1-8B achieved the highest F1 (55.8%, accuracy 51.4%) despite having the lowest recall overall (22.9%), and Llama-3.3-70B scored lowest (45.7% accuracy, 43.3% F1).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9864586949700995,
+    "fidelity": 0.6502196070369579,
+    "numbers_in_source": 0.9038344334045979,
+    "table_cell_matches": 0.6741898050532831,
+    "_tokens": 1210
+   },
+   "liquid": {
+    "relevancy": 0.9069765896220852,
+    "fidelity": 0.7433578545587356,
+    "numbers_in_source": 0.9059966961082704,
+    "table_cell_matches": 0.8484375517236786,
+    "_tokens": 1087
+   },
+   "baseten": {
+    "relevancy": 0.991422514586288,
+    "fidelity": 0.8175744761936437,
+    "numbers_in_source": 0.9399133498259924,
+    "table_cell_matches": 0.8354835371034369,
+    "_tokens": 1389
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.962,
+    "fidelity": 0.737,
+    "numbers_in_source": 0.917,
+    "table_cell_matches": 0.786
+   },
+   "score": 0.737,
+   "spread": 0.174
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Okeke-et-al-2026-Comparative-performance-of-larg/crops/F8.png",
+  "sol": {
+   "id": "F8",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The Figure 3 Meta panel title and recall values for models outside the three shown.",
+   "reason": "All quoted values are visible and match, and the three rows support the stated accuracy and F1 rankings and show that Llama-3.1-8B has the lowest recall among the displayed models."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Okeke-et-al-2026-Comparative-performance-of-larg",
+  "id": "F9",
+  "tier": "primary",
+  "statement": "Between the 2 DeepSeek models, Deepseek-chat achieved 52.1% accuracy (95% CI 46.8–57.9), 52.9% precision, 49.4% recall, and 51.4% F1 (95% CI 48.7–70.1), while Deepseek-reasoner achieved 51.8% accuracy (95% CI 46.1–57.1), 47.4% precision, 39.7% recall, and 47.7% F1 (95% CI 41.8–61.4).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9934773182981418,
+    "fidelity": 0.9639974359100159,
+    "numbers_in_source": 0.994075671535275,
+    "table_cell_matches": 0.9044183861547378,
+    "_tokens": 1540
+   },
+   "liquid": {
+    "relevancy": 0.9345474328551134,
+    "fidelity": 0.9735742187191581,
+    "numbers_in_source": 0.9908216569279195,
+    "table_cell_matches": 0.8843731882883168,
+    "_tokens": 1458
+   },
+   "baseten": {
+    "relevancy": 0.9947798743064417,
+    "fidelity": 0.9669140216112958,
+    "numbers_in_source": 0.9465966702001757,
+    "table_cell_matches": 0.8807970779778823,
+    "_tokens": 1739
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.974,
+    "fidelity": 0.968,
+    "numbers_in_source": 0.977,
+    "table_cell_matches": 0.89
+   },
+   "score": 0.89,
+   "spread": 0.06
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Okeke-et-al-2026-Comparative-performance-of-larg/crops/F9.png",
+  "sol": {
+   "id": "F9",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The Figure 1 column headers and the separate Figure 3 panel title identifying the two-model group.",
+   "reason": "All three quoted spans and all reported metric values and interval endpoints match the two visible rows, with Deepseek-chat numerically higher on all four metrics."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Okeke-et-al-2026-Comparative-performance-of-larg",
+  "id": "F10",
+  "tier": "primary",
+  "statement": "Human reviewers required an average of 61.05 minutes per study across the 10 studies, whereas all 40 LLMs completed assessments faster, averaging 0.80 to 17.22 minutes per study with an overall median of 5.0 minutes.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.41002753574943823,
+    "fidelity": 0.9092451550810631,
+    "numbers_in_source": 0.9746018854978924,
+    "table_cell_matches": 0.8581479135031623,
+    "_tokens": 927
+   },
+   "liquid": {
+    "relevancy": 0.2588538062964953,
+    "fidelity": 0.9496057429756803,
+    "numbers_in_source": 0.9791511615184875,
+    "table_cell_matches": 0.7709654286125295,
+    "_tokens": 814
+   },
+   "baseten": {
+    "relevancy": 0.37754066879814546,
+    "fidelity": 0.9465966702001757,
+    "numbers_in_source": 0.9324533088603709,
+    "table_cell_matches": 0.7057850278370112,
+    "_tokens": 1103
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.349,
+    "fidelity": 0.935,
+    "numbers_in_source": 0.962,
+    "table_cell_matches": 0.778
+   },
+   "score": 0.349,
+   "spread": 0.152
+  },
+  "why_vision": [
+   "low check score",
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Okeke-et-al-2026-Comparative-performance-of-larg/crops/F10.png",
+  "sol": {
+   "id": "F10",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The count of 10 included studies.",
+   "reason": "The crop shows both quoted spans and confirms that all 40 models were faster than human reviewers, with mean times of 0.80–17.22 minutes versus 61.05 minutes and an overall model median of 5.0 minutes."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F10",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The count of 10 studies is not in the crop. Neither is the confirmation that the 40 models are the same as 'all evaluated LLMs'; the caption's N = 40 models makes this reasonable.",
+   "reason": "The crop shows both highlighted spans in full: 61.05 min for human reviewers, 0.80 to 17.22 min for the LLMs, which were all significantly faster, N = 40 models, and an overall median time of 5.0 min."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Okeke-et-al-2026-Comparative-performance-of-larg",
+  "id": "F11",
+  "tier": "secondary",
+  "statement": "Among the 40 LLMs, GROK-4 was slowest at an average of 17.22 minutes per study, whereas Llama-4 Scout, Llama-3.1-8B, Gemini-2.5-flash-lite, and GPT-4.1 nano were fastest at 0.80 to 1.57 minutes; GPT-5.4-nano, GPT-5.4-mini, GPT-4.1, and GPT-4o averaged 1.57 to 2.44 minutes, and Claude-Opus-4.5 and Claude-Haiku-4.5 averaged 5.32 to 5.58 minutes.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9695397990805008,
+    "fidelity": 0.8859270145862027,
+    "numbers_in_source": 0.9702077813470459,
+    "table_cell_matches": 0.6655292381924819,
+    "_tokens": 1320
+   },
+   "liquid": {
+    "relevancy": 0.8654268653938394,
+    "fidelity": 0.959136823467185,
+    "numbers_in_source": 0.9707615360197982,
+    "table_cell_matches": 0.5914375064477252,
+    "_tokens": 1205
+   },
+   "baseten": {
+    "relevancy": 0.9796676466573412,
+    "fidelity": 0.9706877692486436,
+    "numbers_in_source": 0.9149009549929797,
+    "table_cell_matches": 0.6513548646660542,
+    "_tokens": 1494
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.938,
+    "fidelity": 0.939,
+    "numbers_in_source": 0.952,
+    "table_cell_matches": 0.636
+   },
+   "score": 0.636,
+   "spread": 0.114
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Okeke-et-al-2026-Comparative-performance-of-larg/crops/F11.png",
+  "sol": {
+   "id": "F11",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The total of 40 evaluated LLMs, reported in the Figure 4 footnote.",
+   "reason": "The highlighted passage contains both quoted spans in full and confirms all reported assessment times and the fastest and slowest comparisons."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Okeke-et-al-2026-Comparative-performance-of-larg",
+  "id": "F12",
+  "tier": "secondary",
+  "statement": "Prior to adjudication, interrater agreement between the 2 primary human reviewers across the 280 APPRAISE item-level assessments was Cohen's kappa = 0.67 (95% CI 0.60–0.74), indicating substantial agreement.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.721153304596273,
+    "fidelity": 0.938028286099716,
+    "numbers_in_source": 0.9762221850955728,
+    "_tokens": 764
+   },
+   "liquid": {
+    "relevancy": 0.45962904341445415,
+    "fidelity": 0.9206097969372273,
+    "numbers_in_source": 0.9774336319307262,
+    "_tokens": 682
+   },
+   "baseten": {
+    "relevancy": 0.5926665999540697,
+    "fidelity": 0.9875683491468141,
+    "numbers_in_source": 0.9399133498259924,
+    "_tokens": 918
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.591,
+    "fidelity": 0.949,
+    "numbers_in_source": 0.965
+   },
+   "score": 0.591,
+   "spread": 0.262
+  },
+  "why_vision": [
+   "low check score"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Okeke-et-al-2026-Comparative-performance-of-larg/crops/F12.png",
+  "sol": {
+   "id": "F12",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The 280 APPRAISE item-level assessments, the designation of the reviewers as primary, and the specification that kappa was Cohen’s.",
+   "reason": "The full highlighted quote reports substantial pre-adjudication agreement between two human reviewers, with kappa = 0.67 (95% CI 0.60–0.74)."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F12",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not show that the agreement was Cohen's kappa specifically, that the reviewers were the 2 primary reviewers, or that it covers 280 APPRAISE item-level assessments.",
+   "reason": "The highlighted text reads 'Interrater agreement between the 2 human reviewers prior to adjudication was kappa = 0.67 (95% CI = 0.60-0.74), indicating substantial agreement (Supplementary Appendix C, Figure C1)', matching the quote and the statement's kappa, CI and 'substantial agreement' interpretation."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Okeke-et-al-2026-Comparative-performance-of-larg",
+  "id": "F13",
+  "tier": "secondary",
+  "statement": "Plotted by release date across 40 models, the closed-source accuracy frontier rose from GPT-4 turbo (39.3%) to GPT-4.1 (58.2%), o3 (65.4%), and Claude-Sonnet-4.6 (66.1%), while the open-source frontier remained lower, rising from Llama-3.1-8B (51.4%) and deepseek-chat (52.1%) to Llama-4 Scout (55.7%).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.962381180505848,
+    "fidelity": 0.9307872398624591,
+    "numbers_in_source": 0.9927062422260321,
+    "table_cell_matches": 0.6597548369775611,
+    "_tokens": 1140
+   },
+   "liquid": {
+    "relevancy": 0.7276191439707721,
+    "fidelity": 0.6744238867295138,
+    "numbers_in_source": 0.8179863558632687,
+    "table_cell_matches": 0.5717496038533334,
+    "_tokens": 1052
+   },
+   "baseten": {
+    "relevancy": 0.9740426428022031,
+    "fidelity": 0.9324533088603709,
+    "numbers_in_source": 0.9324533088603709,
+    "table_cell_matches": 0.6513548646660542,
+    "_tokens": 1332
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.888,
+    "fidelity": 0.846,
+    "numbers_in_source": 0.914,
+    "table_cell_matches": 0.628
+   },
+   "score": 0.628,
+   "spread": 0.258
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Okeke-et-al-2026-Comparative-performance-of-larg/crops/F13.png",
+  "sol": {
+   "id": "F13",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": false,
+   "overall": "cannot_verify",
+   "unseen": "The plotted frontier steps, model release dates, and model-specific accuracy values.",
+   "reason": "Both quotes match and the crop confirms the count of 40 models, but it does not show the plot needed to verify the frontier increases or the closed- versus open-source comparison."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Okeke-et-al-2026-Comparative-performance-of-larg",
+  "id": "F14",
+  "tier": "secondary",
+  "statement": "Across the 39 models reported in bias domain-stratified analyses, accuracy and macro F1 ranged from 10.71% to 69.29% and 31.19% to 76.08% for study design bias, 1.67% to 73.33% and 40.00% to 86.65% for misclassification bias, and 25.00% to 72.50% and 49.24% to 78.23% for confounding bias, with authors reporting performance largely consistent across domains.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9361988172590672,
+    "fidelity": 0.7416175475590011,
+    "numbers_in_source": 0.8637126546462719,
+    "table_cell_matches": 0.5344449994850455,
+    "_tokens": 1885
+   },
+   "liquid": {
+    "relevancy": 0.8901535247331227,
+    "fidelity": 0.9735742005671556,
+    "numbers_in_source": 0.9755781410999596,
+    "table_cell_matches": 0.8092223929156146,
+    "_tokens": 1741
+   },
+   "baseten": {
+    "relevancy": 0.9626731126558706,
+    "fidelity": 0.9399133498259924,
+    "numbers_in_source": 0.9324533088603709,
+    "table_cell_matches": 0.8175744761936437,
+    "_tokens": 2056
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.93,
+    "fidelity": 0.885,
+    "numbers_in_source": 0.924,
+    "table_cell_matches": 0.72
+   },
+   "score": 0.72,
+   "spread": 0.283
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Okeke-et-al-2026-Comparative-performance-of-larg/crops/F14.png",
+  "sol": {
+   "id": "F14",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": true,
+   "overall": "cannot_verify",
+   "unseen": "The 39-model count, the table headers, and the rows needed to verify the accuracy and macro F1 ranges across all three bias domains.",
+   "reason": "The highlighted paragraph supports the authors’ conclusion that performance was largely consistent across domains, but the crop shows only one model row without headers, so the reported ranges cannot be verified."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Okeke-et-al-2026-Comparative-performance-of-larg",
+  "id": "F15",
+  "tier": "secondary",
+  "statement": "In article-level analyses across all 40 LLMs and 10 studies, individual study accuracy ranged from 0.00% (GPT-4o mini, Article 1) to 92.86% (o3, Article 1) and numeric macro F1 ranged from 9.09% (GPT-5.4-nano, Article 1) to 90.00% (Claude-opus-4.6, Article 4); Claude-Sonnet-4.6 accuracy ranged from 46.43% to 82.14% and o3 accuracy ranged from 42.86% to 92.86% across studies.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9755555641294756,
+    "fidelity": 0.9402910310165774,
+    "numbers_in_source": 0.9777106764501902,
+    "table_cell_matches": 0.7371411625033235,
+    "_tokens": 1541
+   },
+   "liquid": {
+    "relevancy": 0.8770895363978456,
+    "fidelity": 0.9613429731809897,
+    "numbers_in_source": 0.9880595860449021,
+    "table_cell_matches": 0.8484375970874274,
+    "_tokens": 1363
+   },
+   "baseten": {
+    "relevancy": 0.9796676466573412,
+    "fidelity": 0.7981867777396212,
+    "numbers_in_source": 0.9465966702001757,
+    "table_cell_matches": 0.8519528019683106,
+    "_tokens": 1718
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.944,
+    "fidelity": 0.9,
+    "numbers_in_source": 0.971,
+    "table_cell_matches": 0.813
+   },
+   "score": 0.813,
+   "spread": 0.163
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Okeke-et-al-2026-Comparative-performance-of-larg/crops/F15.png",
+  "sol": {
+   "id": "F15",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The full 40-model set, GPT-4o mini’s 0.00% accuracy for Article 1, confirmation that o3’s 92.86% is the overall accuracy maximum, and both numeric macro F1 extrema.",
+   "reason": "The highlighted sentence and both quoted rows match, and the visible values support the reported accuracy ranges of 42.86%–92.86% for o3 and 46.43%–82.14% for Claude-Sonnet-4.6."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Okeke-et-al-2026-Comparative-performance-of-larg",
+  "id": "F16",
+  "tier": "tertiary",
+  "statement": "The 10 purposively sampled RWE studies (published 2016–2025) comprised 9 retrospective cohort studies (including 3 target trial emulations) and 1 retrospective medical record review, with sample sizes ranging from 104 to 2,025,691.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.5017652438254115,
+    "fidelity": 0.8238486906174081,
+    "numbers_in_source": 0.9595607065626747,
+    "table_cell_matches": 0.6218033411092804,
+    "_tokens": 955
+   },
+   "liquid": {
+    "relevancy": 0.27698692203131847,
+    "fidelity": 0.9707615460328056,
+    "numbers_in_source": 0.9897084845756065,
+    "table_cell_matches": 0.8571425216729663,
+    "_tokens": 844
+   },
+   "baseten": {
+    "relevancy": 0.4073334000459302,
+    "fidelity": 0.9669140216112958,
+    "numbers_in_source": 0.9324533088603709,
+    "table_cell_matches": 0.8519528019683106,
+    "_tokens": 1125
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.395,
+    "fidelity": 0.921,
+    "numbers_in_source": 0.961,
+    "table_cell_matches": 0.777
+   },
+   "score": 0.395,
+   "spread": 0.235
+  },
+  "why_vision": [
+   "low check score",
+   "flagged: number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Okeke-et-al-2026-Comparative-performance-of-larg/crops/F16.png",
+  "sol": {
+   "id": "F16",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Table 1 rows 6–10 are not visible, so the full 2016–2025 publication range, the totals of nine retrospective cohorts and three target trial emulations, and the sample-size extrema across all 10 studies cannot be independently verified from this crop.",
+   "reason": "All three quoted spans are visible and match, and the crop confirms the total of 10 studies and the reported sample sizes of 104 for Edwards et al. and 2,025,691 for Yonis et al., which are the smallest and largest values in the visible rows."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F16",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Rows 6-10 of Table 1 are cut off, so the crop cannot confirm that 104 and 2,025,691 are the smallest and largest sample sizes. It also does not show the 9 retrospective cohort / 1 medical record review split, the count of 3 target trial emulations (only Inoue 2025 is visible), or the 2016-2025 publication span (visible years are 2022-2025).",
+   "reason": "All three quoted spans are fully shown and match: ten studies, 2,025,691 for Yonis 2024, and 104 for Edwards 2022 (a retrospective medical record review). The other visible sample sizes (87,751; 14,295; 12,472) fall within the stated range, so nothing contradicts the statement."
+  },
+  "final": "pass"
+ }
+]

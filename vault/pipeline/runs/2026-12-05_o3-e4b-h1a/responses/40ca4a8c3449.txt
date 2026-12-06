@@ -1,0 +1,323 @@
+{
+  "nodes": [
+    {
+      "id": "E-F1",
+      "type": "EVD",
+      "source_id": "F1",
+      "tier": "secondary",
+      "statement": "gpt-o3-mini and gpt-4o-mini checked 20 SPIRIT-CONSORT-TM trial reports for CONSORT: zero-shot was non-inferior to few-shot; no retrieval beat BM25S and hybrid and matched contextual for gpt-o3-mini, with no accuracy gap for gpt-4o-mini.",
+      "quote": "For the reasoning LLM, no retrieval outperformed BM25S and hybrid retrieval but was comparable to contextual retrieval (Figure 1B), whereas the generalist LLM showed no differences in accuracy (Figure 1C).",
+      "page": 4,
+      "answers_QUE": [],
+      "supports_EVD": ["E-F4", "E-F6"],
+      "link_reasons": {
+        "E-F4": "The CONSORT validation results show how prompting and retrieval affected accuracy before the test comparison.",
+        "E-F6": "The CONSORT validation results explain why the SPIRIT test used zero-shot prompting without retrieval."
+      }
+    },
+    {
+      "id": "E-F2",
+      "type": "EVD",
+      "source_id": "F2",
+      "tier": "secondary",
+      "statement": "gpt-o3-mini and gpt-4o-mini zero-shot checked 20 SPIRIT-CONSORT-TM trial reports for CONSORT: no retrieval cost most but ran fastest for gpt-o3-mini; contextual and hybrid used more resources than no retrieval or BM25S for gpt-4o-mini.",
+      "quote": "The reasoning LLM with no retrieval had the highest cost but the lowest run time, while for the generalist LLM, contextual and hybrid retrieval were more resource-intensive than no retrieval or BM25S (Figure 1F).",
+      "page": 4,
+      "answers_QUE": [],
+      "supports_EVD": ["E-F4", "E-F6"],
+      "link_reasons": {
+        "E-F4": "The validation comparison describes the cost and speed trade-off of the setup used for CONSORT testing.",
+        "E-F6": "The validation comparison describes the cost and speed trade-off of the setup later used for SPIRIT testing."
+      }
+    },
+    {
+      "id": "E-F3",
+      "type": "EVD",
+      "source_id": "F3",
+      "tier": "secondary",
+      "statement": "gpt-4o-mini and gpt-o3-mini scored similarly when checking CONSORT on two sets of 20 SPIRIT-CONSORT-TM trial reports, and zero-shot was non-inferior to few-shot for CONSORT reports and SPIRIT protocols.",
+      "quote": "Evaluation of AutoReporter on the CONSORT Validate (n=20) and Test (n=20) datasets showed no differences in accuracy, precision, or recall between the generalist and reasoning LLMs, confirming generalizability on hold-out data (Supplementary Figure 3).",
+      "page": 4,
+      "answers_QUE": [],
+      "supports_EVD": ["E-F4", "E-F6"],
+      "link_reasons": {
+        "E-F4": "The held-out CONSORT test checks whether the validation result for zero-shot prompting persists.",
+        "E-F6": "The SPIRIT test checks whether zero-shot prompting remains non-inferior to few-shot on trial protocols."
+      }
+    },
+    {
+      "id": "E-F5",
+      "type": "EVD",
+      "source_id": "F5",
+      "tier": "secondary",
+      "statement": "GPT-4o-mini, GPT-4o, o3-mini and o1 zero-shot checked 20 SPIRIT-CONSORT-TM trial reports for CONSORT; GPT-4o-mini was fastest and cheapest (seconds and USD: 349.822 and 0.308; 405.529 and 1.217; 617.259 and 0.676; 868.741 and 5.721).",
+      "quote": "Time (seconds) 405.529 (318.383 - 492.675) 349.822 (267.194 - 432.450) 868.741 (725.497 - 1011.985) 617.259 (499.517 - 735.000) N.R.",
+      "page": 12,
+      "answers_QUE": [],
+      "supports_EVD": ["E-F4"],
+      "link_reasons": {
+        "E-F4": "The time and cost comparison puts the CONSORT classification results in context."
+      }
+    },
+    {
+      "id": "E-F7",
+      "type": "EVD",
+      "source_id": "F7",
+      "tier": "secondary",
+      "statement": "GPT-4o-mini, GPT-4o, o3-mini and o1 zero-shot checked 20 SPIRIT-CONSORT-TM trial protocols for SPIRIT; GPT-4o-mini was fastest and cheapest (seconds and USD: 335.157 and 0.306; 391.346 and 1.164; 544.512 and 0.653; 884.151 and 5.710).",
+      "quote": "Time (seconds) 391.346 (333.110 - 449.582) 335.157 (285.157 - 385.157) 884.151 (793.774 - 974.528) 544.512 (484.523 - 604.500) N.R.",
+      "page": 13,
+      "answers_QUE": [],
+      "supports_EVD": ["E-F6"],
+      "link_reasons": {
+        "E-F6": "The time and cost comparison puts the SPIRIT classification results in context."
+      }
+    },
+    {
+      "id": "E-F10",
+      "type": "EVD",
+      "source_id": "F10",
+      "tier": "secondary",
+      "statement": "o3-mini zero-shot checked biomedical research reports from 10 BenchReport reviews for guideline adherence; mean time and cost per report varied across reviews (62.785-596.373 seconds; 0.020-0.505 USD).",
+      "quote": "Time (seconds) 235.723 (208.403 - 263.044) 596.373 (549.995 - 642.750) 332.939 (314.704 - 351.174) 161.617 (138.127 - 185.107) 82.747 (78.929 - 86.565) 62.785 (60.853 - 64.716) 171.716 (147.568 - 195.865) 125.084 (119.118 - 131.051) 186.723 (166.927 - 206.519) 234.863 (208.154 - 261.572)",
+      "page": 14,
+      "answers_QUE": [],
+      "supports_EVD": ["E-F8", "E-F9"],
+      "link_reasons": {
+        "E-F8": "The range shows how much time and cost varied across the reviews used to test reporting assessment.",
+        "E-F9": "The range puts the BenchReport results in context by showing variation in resource use across reviews."
+      }
+    },
+    {
+      "id": "Q-Q1",
+      "type": "QUE",
+      "source_id": "Q1",
+      "title": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines?",
+      "original_wording": "To address this task, we created AutoReporter, a large language model–based system that automates item-wise assessment of reporting guideline adherence."
+    },
+    {
+      "id": "Q-Q2",
+      "type": "QUE",
+      "source_id": "Q2",
+      "title": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines?",
+      "original_wording": "We developed AutoReporter, a generalizable LLM system that automates reporting guideline adherence of manuscripts, delivering real-time feedback for authors and scalable bulk screening of reporting completeness for journal editorial teams."
+    },
+    {
+      "id": "C-C1a",
+      "type": "CLM",
+      "source_id": "C1",
+      "statement": "Zero-shot LLMs can match few-shot LLMs when checking adherence to reporting guidelines.",
+      "quote": "a zero-shot, no RAG retrieval strategy paired with the reasoning gpt-o3-mini LLM delivers the optimal balance of classification performance, cost, and runtime.",
+      "answers_QUE": ["Q-Q1", "Q-Q2"],
+      "supports": ["E-F1", "E-F3"],
+      "link_reasons": {
+        "Q-Q1": "The claim says that examples in the prompt need not improve the accuracy of reporting checks.",
+        "Q-Q2": "The claim says that LLMs can assess manuscript reporting just as well without examples in the prompt.",
+        "E-F1": "Zero-shot prompting was non-inferior to few-shot prompting on the CONSORT validation set.",
+        "E-F3": "The zero-shot comparison also held on the CONSORT and SPIRIT test sets."
+      }
+    },
+    {
+      "id": "C-C1b",
+      "type": "CLM",
+      "source_id": "C1",
+      "statement": "Reasoning LLMs can check reporting adherence as accurately without retrieval as with it.",
+      "quote": "a zero-shot, no RAG retrieval strategy paired with the reasoning gpt-o3-mini LLM delivers the optimal balance of classification performance, cost, and runtime.",
+      "answers_QUE": ["Q-Q1", "Q-Q2"],
+      "supports": ["E-F1"],
+      "link_reasons": {
+        "Q-Q1": "The claim identifies a setup that can preserve the accuracy of reporting checks without retrieval.",
+        "Q-Q2": "The claim says that retrieval need not improve the accuracy of manuscript reporting checks.",
+        "E-F1": "No retrieval beat BM25S and hybrid retrieval and was comparable to contextual retrieval for the reasoning model."
+      }
+    },
+    {
+      "id": "C-C1c",
+      "type": "CLM",
+      "source_id": "C1",
+      "statement": "Compact reasoning LLMs can check reporting guidelines faster than other reasoning models.",
+      "quote": "a zero-shot, no RAG retrieval strategy paired with the reasoning gpt-o3-mini LLM delivers the optimal balance of classification performance, cost, and runtime.",
+      "answers_QUE": [],
+      "supports": ["E-F5", "E-F7"],
+      "link_reasons": {
+        "E-F5": "The mini reasoning model processed CONSORT reports faster than o1.",
+        "E-F7": "The mini reasoning model processed SPIRIT protocols faster than o1."
+      }
+    },
+    {
+      "id": "C-C1d",
+      "type": "CLM",
+      "source_id": "C1",
+      "statement": "Compact reasoning LLMs can check reporting guidelines at lower cost than other reasoning models.",
+      "quote": "a zero-shot, no RAG retrieval strategy paired with the reasoning gpt-o3-mini LLM delivers the optimal balance of classification performance, cost, and runtime.",
+      "answers_QUE": [],
+      "supports": ["E-F5", "E-F7"],
+      "link_reasons": {
+        "E-F5": "The mini reasoning model cost less per CONSORT report than o1.",
+        "E-F7": "The mini reasoning model cost less per SPIRIT protocol than o1."
+      }
+    },
+    {
+      "id": "C-C2",
+      "type": "CLM",
+      "source_id": "C2",
+      "statement": "LLMs without fine-tuning can match fine-tuned models at checking reporting adherence.",
+      "quote": "In both the CONSORT and SPIRIT test sets, our prompt strategy outperformed more complex fewshot and RAG techniques and matched—or exceeded—the stateoftheart PubMedBERT finetuned approach 21, while foregoing the need for large annotated data or resourceintensive training.",
+      "answers_QUE": ["Q-Q1", "Q-Q2"],
+      "supports": ["E-F4", "E-F6"],
+      "link_reasons": {
+        "Q-Q1": "The claim compares reporting assessment performance with that of a fine-tuned model.",
+        "Q-Q2": "The claim says LLMs can match a fine-tuned model at assessing manuscript reporting.",
+        "E-F4": "The CONSORT comparison tests the LLM against fine-tuned PubMedBERT on trial reports.",
+        "E-F6": "The SPIRIT comparison tests the LLM against fine-tuned PubMedBERT on trial protocols."
+      }
+    },
+    {
+      "id": "C-C3",
+      "type": "CLM",
+      "source_id": "C3",
+      "statement": "LLMs can assess reporting adherence accurately across biomedical guidelines, fields, and article types.",
+      "quote": "Applied to the BenchReport corpus, AutoReporter reliably achieved high classification performance across diverse reporting guidelines, clinical domains, and article types, underscoring the system’s generalizability in real-world biomedical literature.",
+      "answers_QUE": ["Q-Q1", "Q-Q2"],
+      "supports": ["E-F8", "E-F9"],
+      "link_reasons": {
+        "Q-Q1": "The claim says that accurate reporting checks can extend beyond a single guideline or article type.",
+        "Q-Q2": "The claim describes how broadly LLMs can assess manuscript reporting in biomedical literature.",
+        "E-F8": "The BenchReport classification results test performance across reporting guidelines and article types.",
+        "E-F9": "The BenchReport results add evidence about reporting assessment across biomedical research settings."
+      }
+    },
+    {
+      "id": "C-C4",
+      "type": "CLM",
+      "source_id": "C4",
+      "statement": "LLMs can automate checks of reporting completeness without fine-tuning or retrieval.",
+      "quote": "AutoReporter’s strong performance across multiple guidelines and article types, without finetuning or retrieval, offers an automated, generalizable solution for authors, reviewers, and journal editors to assess the completeness of scientific research reporting.",
+      "answers_QUE": ["Q-Q1", "Q-Q2"],
+      "supports": ["E-F4", "E-F6", "E-F8"],
+      "link_reasons": {
+        "Q-Q1": "The claim identifies a setup that can assess guideline adherence without fine-tuning or retrieval.",
+        "Q-Q2": "The claim describes how LLMs can screen manuscripts for missing reporting items.",
+        "E-F4": "The CONSORT benchmark tests reporting completeness checks on trial reports.",
+        "E-F6": "The SPIRIT benchmark tests reporting completeness checks on trial protocols.",
+        "E-F8": "The BenchReport benchmark tests automated reporting assessment across multiple guidelines."
+      }
+    },
+    {
+      "id": "V-V1",
+      "type": "CVT",
+      "source_id": "V1",
+      "limitation": "The evaluations used only English text, so they do not establish performance in other languages.",
+      "quote": "Our evaluations used Englishonly text motivating future evaluation of multilingual competency.",
+      "applies_to": ["E-F4", "E-F6", "E-F8", "E-F9", "E-F11"],
+      "link_reasons": {
+        "E-F4": "The CONSORT results do not establish performance on trial reports in other languages.",
+        "E-F6": "The SPIRIT results do not establish performance on trial protocols in other languages.",
+        "E-F8": "Coverage across reporting guidelines does not establish coverage across languages.",
+        "E-F9": "The BenchReport evaluation cannot show whether the results transfer to non-English articles.",
+        "E-F11": "The evaluations do not establish that the tool works on non-English manuscripts."
+      }
+    },
+    {
+      "id": "V-V2",
+      "type": "CVT",
+      "source_id": "V2",
+      "limitation": "Zero-shot checks rely on the model's biomedical language knowledge, so retrieval or fine-tuning may still help in specialized fields.",
+      "quote": "The zeroshot approach relies on the LLM’s implicit understanding of biomedical language, but finetuning or RAG may still improve performance in technical fields.",
+      "applies_to": ["E-F1", "E-F4", "E-F6", "E-F8"],
+      "link_reasons": {
+        "E-F1": "The CONSORT retrieval comparison does not rule out gains from retrieval in specialized fields.",
+        "E-F4": "The trial report benchmark does not show whether specialized fields benefit from extra training or retrieval.",
+        "E-F6": "The trial protocol benchmark does not show whether specialized fields benefit from extra training or retrieval.",
+        "E-F8": "Performance across BenchReport guidelines does not rule out gains from specialized training or retrieval."
+      }
+    },
+    {
+      "id": "V-V3",
+      "type": "CVT",
+      "source_id": "V3",
+      "limitation": "Quoting supporting text does not verify the reasoning behind each reporting judgment.",
+      "quote": "Although AutoReporter quotes supporting text, verifying the logical rationale behind each decision or adding self-verification through agentic workflows could increase interpretability.",
+      "applies_to": ["E-F4", "E-F6", "E-F8", "E-F11"],
+      "link_reasons": {
+        "E-F4": "The CONSORT scores do not show whether the reasoning behind individual judgments was sound.",
+        "E-F6": "The SPIRIT scores do not show whether the reasoning behind individual judgments was sound.",
+        "E-F8": "The BenchReport scores do not show whether quoted passages justify each judgment.",
+        "E-F11": "Readers cannot assume that quoted passages verify the reasoning behind the tool's decisions."
+      }
+    },
+    {
+      "id": "V-V4",
+      "type": "CVT",
+      "source_id": "V4",
+      "limitation": "Without prospective editorial trials, it remains unclear whether users will adopt the tool or whether it improves manuscript quality.",
+      "quote": "Finally, prospective trials embedded in editorial workflows are needed to quantify user acceptance and the realworld impact on manuscript quality.",
+      "applies_to": ["E-F11"],
+      "link_reasons": {
+        "E-F11": "The study does not establish whether editorial teams will adopt the tool or whether manuscripts will improve."
+      }
+    }
+  ],
+  "dropped_links": [
+    {
+      "node": "C-C1c",
+      "link": "Q-Q1",
+      "reason": "Runtime does not answer a question about accuracy."
+    },
+    {
+      "node": "C-C1c",
+      "link": "Q-Q2",
+      "reason": "Runtime does not establish how accurately LLMs check reporting."
+    },
+    {
+      "node": "C-C1d",
+      "link": "Q-Q1",
+      "reason": "API cost does not answer a question about accuracy."
+    },
+    {
+      "node": "C-C1d",
+      "link": "Q-Q2",
+      "reason": "API cost does not establish how accurately LLMs check reporting."
+    },
+    {
+      "node": "C-C1",
+      "link": "E-F2",
+      "reason": "The retrieval comparison measures a separate trade-off: for the reasoning model, no retrieval was faster but cost more."
+    },
+    {
+      "node": "C-C1",
+      "link": "E-F4",
+      "reason": "The supplied extraction does not show how this result supports the prompting, retrieval, speed, or cost comparisons."
+    },
+    {
+      "node": "C-C1",
+      "link": "E-F6",
+      "reason": "The supplied extraction does not show how this result supports the prompting, retrieval, speed, or cost comparisons."
+    },
+    {
+      "node": "C-C3",
+      "link": "E-F10",
+      "reason": "Variation in time and cost does not establish accurate classification across guidelines."
+    },
+    {
+      "node": "C-C4",
+      "link": "E-F5",
+      "reason": "The CONSORT time and cost figures do not establish how well automated checks assess completeness."
+    },
+    {
+      "node": "C-C4",
+      "link": "E-F7",
+      "reason": "The SPIRIT time and cost figures do not establish how well automated checks assess completeness."
+    },
+    {
+      "node": "C-C4",
+      "link": "E-F10",
+      "reason": "The BenchReport resource figures do not establish how well automated checks assess completeness."
+    },
+    {
+      "node": "C-C4",
+      "link": "E-F11",
+      "reason": "The finding is not included in the extraction, so its support for this claim cannot be checked."
+    }
+  ]
+}

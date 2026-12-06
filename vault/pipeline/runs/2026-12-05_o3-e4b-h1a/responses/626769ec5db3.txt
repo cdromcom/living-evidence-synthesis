@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F9",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The caption and column headers are not visible, so the crop does not independently confirm the BenchReport and AutoReporter labels or the review names assigned to the columns.",
+      "reason": "Both quoted rows match, and the ten visible data columns confirm the stated ranges for accuracy, macro F1, and Cohen's kappa, with only 0.821 and 0.878 below 0.90 accuracy."
+    }
+  ]
+}

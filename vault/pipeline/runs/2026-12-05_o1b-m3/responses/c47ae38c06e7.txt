@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F24",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The crop does not show the column headers identifying BERT paraphrases, the three datasets, or the F1-macro metric.",
+      "reason": "The full highlighted RoBERTa row matches the quote and shows 70.41, 68.99, and 72.18 in the stated order."
+    }
+  ]
+}

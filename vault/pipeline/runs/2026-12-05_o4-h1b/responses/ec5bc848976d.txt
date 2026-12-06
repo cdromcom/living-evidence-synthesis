@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F12",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": false,
+      "direction_right": true,
+      "overall": "cannot_verify",
+      "unseen": "The table headers identifying the sentence-level F1 column.",
+      "reason": "The highlighted prose confirms the counts and thresholds, and both named rows display 0.00, but without the column headers the crop does not establish that those values are sentence-level F1 scores."
+    }
+  ]
+}

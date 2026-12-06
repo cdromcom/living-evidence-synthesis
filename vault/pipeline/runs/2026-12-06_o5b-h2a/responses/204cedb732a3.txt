@@ -1,0 +1,194 @@
+{
+  "findings": [
+    {
+      "id": "F1",
+      "found": true,
+      "P": "13 orthopedic randomized controlled trials (RCTs) from two journals.",
+      "I": "ChatGPT (CGPT) and DeepSeek (DS), assessed alongside an experienced human reviewer (R1) and a less experienced human reviewer (R2).",
+      "R": "No single reference for this metric; all four raters had to give the same rating.",
+      "D": "Risk of bias assessed with the revised JBI checklist for RCTs.",
+      "T": "Trials published from January 2023 to March 2025.",
+      "context": "Exact agreement across all four raters, calculated separately for each checklist item.",
+      "statement": "All four raters agreed on 100% of ratings for Q8 (consistent outcome measurement) and Q9 (reliable outcome measurement), and 92.30% for Q6 (identical treatment apart from the intervention).",
+      "metrics": [
+        {"outcome": "consistency", "measure": "Four-rater exact agreement (Q8)", "value": "100", "unit": "%", "pdf_page": 4, "table_or_figure": "Table 2", "row": "Q8", "column": "Agreement (%)"},
+        {"outcome": "consistency", "measure": "Four-rater exact agreement (Q9)", "value": "100", "unit": "%", "pdf_page": 4, "table_or_figure": "Table 2", "row": "Q9", "column": "Agreement (%)"},
+        {"outcome": "consistency", "measure": "Four-rater exact agreement (Q6)", "value": "92.30", "unit": "%", "pdf_page": 4, "table_or_figure": "Table 2", "row": "Q6", "column": "Agreement (%)"}
+      ],
+      "numbers": [
+        {"label": "Included trials", "value": "13", "unit": "RCTs", "pdf_page": 2, "table_or_figure": "", "row": "", "column": ""},
+        {"label": "Source journals", "value": "2", "unit": "journals", "pdf_page": 2, "table_or_figure": "", "row": "", "column": ""},
+        {"label": "Trial publication period", "value": "January 2023 to March 2025", "unit": "", "pdf_page": 2, "table_or_figure": "", "row": "", "column": ""}
+      ],
+      "spans": [
+        {"text": "Perfect agreement (100%) was observed for Q8\n(“Were outcomes measured in the same way for treatment\ngroups?”) and Q9 (“Were outcomes measured reliably?”).", "pdf_page": 3},
+        {"text": "Q6              12                     13               92.30", "pdf_page": 4}
+      ],
+      "notes": "Table 2 displays Q6 as 92.30%; the Results prose on PDF page 3 gives 92.3%."
+    },
+    {
+      "id": "F2",
+      "found": true,
+      "P": "13 orthopedic RCTs.",
+      "I": "CGPT and DS, assessed alongside R1 and R2.",
+      "R": "No single reference for this metric; all four raters had to give the same rating.",
+      "D": "Risk of bias assessed with the revised JBI checklist for RCTs.",
+      "T": "Trials published from January 2023 to March 2025.",
+      "context": "The three checklist items with the lowest exact agreement across all four raters.",
+      "statement": "Four-rater exact agreement was lowest for Q13 (trial design adequacy), at 38.46%, followed by Q7 (outcome assessor blinding), at 46.15%, and Q3 (baseline comparability), at 53.80%.",
+      "metrics": [
+        {"outcome": "consistency", "measure": "Four-rater exact agreement (Q13)", "value": "38.46", "unit": "%", "pdf_page": 4, "table_or_figure": "Table 2", "row": "Q13", "column": "Agreement (%)"},
+        {"outcome": "consistency", "measure": "Four-rater exact agreement (Q7)", "value": "46.15", "unit": "%", "pdf_page": 4, "table_or_figure": "Table 2", "row": "Q7", "column": "Agreement (%)"},
+        {"outcome": "consistency", "measure": "Four-rater exact agreement (Q3)", "value": "53.80", "unit": "%", "pdf_page": 4, "table_or_figure": "Table 2", "row": "Q3", "column": "Agreement (%)"}
+      ],
+      "numbers": [
+        {"label": "Included trials", "value": "13", "unit": "RCTs", "pdf_page": 2, "table_or_figure": "", "row": "", "column": ""},
+        {"label": "Trial publication period", "value": "January 2023 to March 2025", "unit": "", "pdf_page": 2, "table_or_figure": "", "row": "", "column": ""}
+      ],
+      "spans": [
+        {"text": "the lowest levels of agreement were observed for Q13 (trial\ndesign adequacy; 38.5%), Q7 (blinding of outcome asses-\nsors; 46.2%), and Q3 (baseline comparability; 53.8%).", "pdf_page": 3},
+        {"text": "Q13               5                     13               38.46", "pdf_page": 4},
+        {"text": "Q7               6                     13               46.15", "pdf_page": 4},
+        {"text": "Q3               7                     13               53.80", "pdf_page": 4}
+      ],
+      "notes": "The Results prose on PDF page 3 gives 38.5%, 46.2%, and 53.8%, respectively. The extraction preserves the values displayed in Table 2."
+    },
+    {
+      "id": "F6",
+      "found": true,
+      "P": "13 orthopedic RCTs.",
+      "I": "CGPT risk-of-bias ratings.",
+      "R": "DS ratings as the pairwise comparator; no expert reference was used for this comparison.",
+      "D": "Risk of bias assessed with the revised JBI checklist for RCTs.",
+      "T": "Trials published from January 2023 to March 2025.",
+      "context": "Exact agreement between the two AI models across the full trial-by-item matrix and for individual checklist items.",
+      "statement": "CGPT and DS agreed on 91.12% of ratings overall, 100% for Q1 (randomization), and 84.60% for Q2 (allocation concealment).",
+      "metrics": [
+        {"outcome": "consistency", "measure": "Pairwise agreement CGPT vs DS (overall)", "value": "91.12", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 4", "row": "Overall", "column": "CGPT–DS [%]"},
+        {"outcome": "consistency", "measure": "Pairwise agreement CGPT vs DS (Q1)", "value": "100", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 4", "row": "Q1", "column": "CGPT–DS [%]"},
+        {"outcome": "consistency", "measure": "Pairwise agreement CGPT vs DS (Q2)", "value": "84.60", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 4", "row": "Q2", "column": "CGPT–DS [%]"}
+      ],
+      "numbers": [
+        {"label": "Included trials", "value": "13", "unit": "RCTs", "pdf_page": 2, "table_or_figure": "", "row": "", "column": ""},
+        {"label": "Trial publication period", "value": "January 2023 to March 2025", "unit": "", "pdf_page": 2, "table_or_figure": "", "row": "", "column": ""},
+        {"label": "Matching ratings out of all ratings", "value": "154/169", "unit": "", "pdf_page": 5, "table_or_figure": "Table 4", "row": "Overall", "column": "CGPT = DS (n/13)"}
+      ],
+      "spans": [
+        {"text": "DS agreed on 91.1% of ratings overall.", "pdf_page": 4},
+        {"text": "Q1             11          84.60                 13            100", "pdf_page": 5},
+        {"text": "Q2             10          76.90                 11            84.60", "pdf_page": 5},
+        {"text": "Overall     151/169          89.34             154/169           91.12", "pdf_page": 5}
+      ],
+      "notes": "Table 4 gives overall agreement as 91.12%; the Results prose on PDF page 4 rounds it to 91.1%."
+    },
+    {
+      "id": "F7",
+      "found": true,
+      "P": "13 orthopedic RCTs.",
+      "I": "Risk-of-bias ratings by the less experienced human reviewer (R2).",
+      "R": "Ratings by the experienced human reviewer (R1), the study reference.",
+      "D": "Risk of bias assessed with the revised JBI checklist for RCTs.",
+      "T": "Trials published from January 2023 to March 2025.",
+      "context": "Exact agreement between the two human reviewers across the full trial-by-item matrix and for individual checklist items.",
+      "statement": "R2 and R1 agreed on 89.34% of ratings overall, 84.60% for Q1 (randomization), and 76.90% for Q2 (allocation concealment).",
+      "metrics": [
+        {"outcome": "consistency", "measure": "Pairwise agreement R2 vs R1 (overall)", "value": "89.34", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 4", "row": "Overall", "column": "R2–R1 [%]"},
+        {"outcome": "consistency", "measure": "Pairwise agreement R2 vs R1 (Q1)", "value": "84.60", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 4", "row": "Q1", "column": "R2–R1 [%]"},
+        {"outcome": "consistency", "measure": "Pairwise agreement R2 vs R1 (Q2)", "value": "76.90", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 4", "row": "Q2", "column": "R2–R1 [%]"}
+      ],
+      "numbers": [
+        {"label": "Included trials", "value": "13", "unit": "RCTs", "pdf_page": 2, "table_or_figure": "", "row": "", "column": ""},
+        {"label": "Trial publication period", "value": "January 2023 to March 2025", "unit": "", "pdf_page": 2, "table_or_figure": "", "row": "", "column": ""},
+        {"label": "Matching ratings out of all ratings", "value": "151/169", "unit": "", "pdf_page": 5, "table_or_figure": "Table 4", "row": "Overall", "column": "R2 = R1 (n/13)"}
+      ],
+      "spans": [
+        {"text": "Agreement between the human reviewers (R1 and R2)\nwas also high (89.3%)", "pdf_page": 4},
+        {"text": "Q1             11          84.60                 13            100", "pdf_page": 5},
+        {"text": "Q2             10          76.90                 11            84.60", "pdf_page": 5},
+        {"text": "Overall     151/169          89.34             154/169           91.12", "pdf_page": 5}
+      ],
+      "notes": "Table 4 gives overall agreement as 89.34%; the Results prose on PDF page 4 rounds it to 89.3%."
+    },
+    {
+      "id": "F8",
+      "found": true,
+      "P": "13 orthopedic RCTs.",
+      "I": "Numerically coded ratings from CGPT, DS, R1, and R2.",
+      "R": "R1 was the study reference for deviation analyses; the correlations also compare pairs that do not include R1.",
+      "D": "Risk of bias assessed with the revised JBI checklist for RCTs.",
+      "T": "Trials published from January 2023 to March 2025.",
+      "context": "Kendall’s tau for pairs of raters, calculated from the coded trial-by-item ratings.",
+      "statement": "All reported Kendall’s tau coefficients were positive. The largest was for R2–R1 (0.792), followed by CGPT–DS (0.787).",
+      "metrics": [
+        {"outcome": "consistency", "measure": "Kendall's tau (R2–R1)", "value": "0.792", "unit": "none", "pdf_page": 4, "table_or_figure": "", "row": "", "column": ""},
+        {"outcome": "consistency", "measure": "Kendall's tau (CGPT–DS)", "value": "0.787", "unit": "none", "pdf_page": 4, "table_or_figure": "", "row": "", "column": ""},
+        {"outcome": "consistency", "measure": "Kendall's tau (DS–R2)", "value": "0.706", "unit": "none", "pdf_page": 4, "table_or_figure": "", "row": "", "column": ""},
+        {"outcome": "consistency", "measure": "Kendall's tau (DS–R1)", "value": "0.684", "unit": "none", "pdf_page": 4, "table_or_figure": "", "row": "", "column": ""},
+        {"outcome": "consistency", "measure": "Kendall's tau (CGPT–R2)", "value": "0.627", "unit": "none", "pdf_page": 4, "table_or_figure": "", "row": "", "column": ""},
+        {"outcome": "consistency", "measure": "Kendall's tau (CGPT–R1)", "value": "0.612", "unit": "none", "pdf_page": 4, "table_or_figure": "", "row": "", "column": ""}
+      ],
+      "numbers": [
+        {"label": "Included trials", "value": "13", "unit": "RCTs", "pdf_page": 2, "table_or_figure": "", "row": "", "column": ""},
+        {"label": "Trial publication period", "value": "January 2023 to March 2025", "unit": "", "pdf_page": 2, "table_or_figure": "", "row": "", "column": ""}
+      ],
+      "spans": [
+        {"text": "The highest agreement was observed between CGPT and\nDS (τ = 0.787), followed by DS and R2 (τ = 0.706), DS and\nR1 (τ = 0.684), CGPT and R2 (τ = 0.627), and CGPT and\nR1 (τ = 0.612).", "pdf_page": 4},
+        {"text": "The strongest concordance overall was ob-\nserved between R2 and R1 (τ = 0.792).", "pdf_page": 4}
+      ],
+      "notes": "The prose calls CGPT–DS the highest before identifying R2–R1 as the strongest overall. The reported coefficients place R2–R1 first."
+    },
+    {
+      "id": "F9",
+      "found": true,
+      "P": "13 orthopedic RCTs.",
+      "I": "Numerically coded ratings from CGPT, DS, R1, and R2.",
+      "R": "R1 was the study reference for deviation analyses; the correlations also compare pairs that do not include R1.",
+      "D": "Risk of bias assessed with the revised JBI checklist for RCTs.",
+      "T": "Trials published from January 2023 to March 2025.",
+      "context": "Pearson correlations between pairs of raters, not percentages of identical ratings.",
+      "statement": "Pearson’s r was highest for CGPT–DS (0.91), followed by R2–R1 (0.89) and DS–R2 (0.76). It was lowest for CGPT–R1 (0.64).",
+      "metrics": [
+        {"outcome": "consistency", "measure": "Pearson's r (CGPT–DS)", "value": "0.91", "unit": "none", "pdf_page": 5, "table_or_figure": "Table 5", "row": "", "column": "CGPT–DS"},
+        {"outcome": "consistency", "measure": "Pearson's r (R2–R1)", "value": "0.89", "unit": "none", "pdf_page": 5, "table_or_figure": "Table 5", "row": "", "column": "R2-R1"},
+        {"outcome": "consistency", "measure": "Pearson's r (DS–R2)", "value": "0.76", "unit": "none", "pdf_page": 5, "table_or_figure": "Table 5", "row": "", "column": "DS-R2"},
+        {"outcome": "consistency", "measure": "Pearson's r (DS–R1)", "value": "0.68", "unit": "none", "pdf_page": 5, "table_or_figure": "Table 5", "row": "", "column": "DS-R1"},
+        {"outcome": "consistency", "measure": "Pearson's r (CGPT–R2)", "value": "0.67", "unit": "none", "pdf_page": 5, "table_or_figure": "Table 5", "row": "", "column": "CGPT–R2"},
+        {"outcome": "consistency", "measure": "Pearson's r (CGPT–R1)", "value": "0.64", "unit": "none", "pdf_page": 5, "table_or_figure": "Table 5", "row": "", "column": "CGPT–R1"}
+      ],
+      "numbers": [
+        {"label": "Included trials", "value": "13", "unit": "RCTs", "pdf_page": 2, "table_or_figure": "", "row": "", "column": ""},
+        {"label": "Trial publication period", "value": "January 2023 to March 2025", "unit": "", "pdf_page": 2, "table_or_figure": "", "row": "", "column": ""}
+      ],
+      "spans": [
+        {"text": "Table 5. Inter-rater correlation (Pearson’s correlation coefficient)", "pdf_page": 5},
+        {"text": "0.91                         0.67                      0.64                    0.76                 0.68                  0.89", "pdf_page": 5}
+      ],
+      "notes": "Table 5 has a single data row with no row label."
+    },
+    {
+      "id": "F12",
+      "found": true,
+      "P": "13 English-language, full-text orthopedic RCTs with clearly reported randomization and blinding procedures.",
+      "I": "CGPT and DS assessments of uploaded full-text PDFs using the same appraisal prompt.",
+      "R": "The experienced human reviewer (R1) served as the reference; the less experienced reviewer (R2) also assessed the trials independently.",
+      "D": "Risk of bias assessed with the revised JBI checklist for RCTs.",
+      "T": "Trials published from January 2023 to March 2025. The duration of the assessments was not reported.",
+      "context": "Retrospective comparative methodological study. Reviewers were blinded to each other’s assessments. The Methods describe the planned agreement and correlation analyses rather than reporting their results.",
+      "statement": "The Methods report the trial selection, independent appraisals, PDF-based AI workflow, and descriptive analysis plan. Metrics: Not reported for this methods finding.",
+      "metrics": [],
+      "numbers": [
+        {"label": "Included trials", "value": "13", "unit": "RCTs", "pdf_page": 2, "table_or_figure": "", "row": "", "column": ""},
+        {"label": "Trial publication period", "value": "January 2023 to March 2025", "unit": "", "pdf_page": 2, "table_or_figure": "", "row": "", "column": ""}
+      ],
+      "spans": [
+        {"text": "No plain text con-\nversions or copy-paste operations were performed.", "pdf_page": 2},
+        {"text": "systems, all deep reasoning functionalities (i.e., Chain-of-\nThought in CGPT and DeepThink in DS) were enabled.", "pdf_page": 3},
+        {"text": "“Please as-\nsess the attached manuscript using the revised JBI critical\nappraisal tool for RoB in randomized controlled trials.”", "pdf_page": 3},
+        {"text": "Reviewers had no\naccess to each other’s evaluations or to those generated\nby the AI models.", "pdf_page": 3},
+        {"text": "Analyses were descriptive.", "pdf_page": 3},
+        {"text": "Prompt flag to deactivate all DeepThink modules", "pdf_page": 3}
+      ],
+      "notes": "The Methods prose says reasoning functionality was enabled in both models. Table 1 lists a flag to deactivate DeepThink but does not say whether the flag was used. No quantitative outcome is specified for F12."
+    }
+  ]
+}

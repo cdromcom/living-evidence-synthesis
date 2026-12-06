@@ -1,0 +1,740 @@
+```json
+{
+  "checks": [
+    {
+      "node": "E-F1",
+      "details": [
+        {
+          "detail": "PubMedBERT checked individual sentences from 50 biomedical trial reports in CONSORT-TM for reporting items against human labels",
+          "verdict": "supported",
+          "words": "Baseline PubMedBERT [A]"
+        },
+        {
+          "detail": "overall F1 score: 0.65; mean across items: 0.59; AUC: 0.94",
+          "verdict": "supported",
+          "words": "Baseline PubMedBERT [A] 0.66 (0.03) 0.64 ( 0.04) 0.65 (0.03) 0.59 (0.02) 0.94(0.01)"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F2",
+      "details": [
+        {
+          "detail": "PubMedBERT beat the sentence-only baseline when given the innermost section header",
+          "verdict": "supported",
+          "words": "(A) + innermost section headers prepended *"
+        },
+        {
+          "detail": "overall F1 score: 0.68; mean across items: 0.60; AUC: 0.95",
+          "verdict": "supported",
+          "words": "(A) + innermost section headers prepended * 0.69 (0.03) 0.66 (0.04) 0.68 (0.03) 0.60 (0.02) 0.95 (0.01)"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F3",
+      "details": [
+        {
+          "detail": "PubMedBERT beat the sentence-only baseline when given the outermost section header",
+          "verdict": "supported",
+          "words": "(A) + outermost section headers prepended*"
+        },
+        {
+          "detail": "overall F1 score: 0.69; mean across items: 0.62; AUC: 0.95",
+          "verdict": "supported",
+          "words": "(A) + outermost section headers prepended* 0.70 (0.04) 0.67 (0.04) 0.69 (0.04) 0.62 (0.01) 0.95 (0.01)"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F4",
+      "details": [
+        {
+          "detail": "PubMedBERT scored higher with all section headers than with one header or none",
+          "verdict": "supported",
+          "words": "(A) + all section headers prepended [B] * 0.71 (0.02) 0.69 (0.04) 0.70 (0.03) 0.63 (0.03) 0.96 (0.00)"
+        },
+        {
+          "detail": "overall F1 score: 0.70; mean across items: 0.63; AUC: 0.96",
+          "verdict": "supported",
+          "words": "0.70 (0.03) 0.63 (0.03) 0.96 (0.00)"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F5",
+      "details": [
+        {
+          "detail": "PubMedBERT had mixed results when it added absolute sentence position to section headers",
+          "verdict": "supported",
+          "words": "Incorporating positional information does not improve results."
+        },
+        {
+          "detail": "overall F1 score: 0.71; mean across items: 0.62; AUC: 0.95",
+          "verdict": "supported",
+          "words": "(B) + absolute sentence position * 0.72 (0.03) 0.69 (0.03) 0.71 (0.03) 0.62 (0.03) 0.95 (0.00)"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F6",
+      "details": [
+        {
+          "detail": "PubMedBERT beat the sentence-only baseline with section headers and relative sentence position",
+          "verdict": "supported",
+          "words": "(B) + relative sentence position *"
+        },
+        {
+          "detail": "overall F1 score: 0.70; mean across items: 0.63; AUC: 0.95",
+          "verdict": "supported",
+          "words": "(B) + relative sentence position * 0.71 (0.02) 0.69 0.03) 0.70 (0.02) 0.63 (0.01) 0.95 (0.01)"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F7",
+      "details": [
+        {
+          "detail": "PubMedBERT beat the sentence-only baseline with all section headers and nearby sentences",
+          "verdict": "supported",
+          "words": "(B) + contextual information *"
+        },
+        {
+          "detail": "overall F1 score: 0.71; mean across items: 0.64; AUC: 0.96",
+          "verdict": "supported",
+          "words": "(B) + contextual information * 0.72 (0.02) 0.71 (0.03) 0.71 (0.02) 0.64 (0.02) 0.96 (0.01)"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F8",
+      "details": [
+        {
+          "detail": "BioGPT beat sentence-only PubMedBERT overall but scored lower across items and trailed PubMedBERT with more context",
+          "verdict": "supported",
+          "words": "BioGPT fine-tuning yields modest improvement over the baseline PubMedBERT model; however, it is outperformed by PubMedBERT models which use richer input representations."
+        },
+        {
+          "detail": "F1 score: 0.68 overall; 0.55 across items",
+          "verdict": "supported",
+          "words": "BioGPT * 0.68 0.68 0.68 0.55 -"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F9",
+      "details": [
+        {
+          "detail": "GPT-4 zero-shot checked sentences from 10 biomedical trial reports in CONSORT-TM",
+          "verdict": "supported",
+          "words": "To evaluate in-context learning with GPT-4, we randomly sampled 10 articles as the test set"
+        },
+        {
+          "detail": "scored below the reported fine-tuned model results (overall F1 score: 0.51; mean across items: 0.49)",
+          "verdict": "supported",
+          "words": "GPT-4 (zero-shot) 0.48 0.54 0.51 0.49 -"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F10",
+      "details": [
+        {
+          "detail": "GPT-4 one-shot checked sentences from 10 biomedical trial reports and scored lower than with zero-shot prompting",
+          "verdict": "supported",
+          "words": "Surprisingly, providing example sentences (one-shot and five-shot) degraded the GPT-4 performance further."
+        },
+        {
+          "detail": "F1 score: 0.48 both overall and across items",
+          "verdict": "supported",
+          "words": "GPT-4 (one-shot) 0.50 0.45 0.48 0.48 -"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F11",
+      "details": [
+        {
+          "detail": "GPT-4 five-shot checked sentences from 10 biomedical trial reports and scored below the zero-shot and one-shot versions",
+          "verdict": "supported",
+          "words": "GPT-4 (five-shot) 0.50 0.42 0.46 0.47 -"
+        },
+        {
+          "detail": "overall F1 score: 0.46; mean across items: 0.47",
+          "verdict": "supported",
+          "words": "GPT-4 (five-shot) 0.50 0.42 0.46 0.47 -"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F12",
+      "details": [
+        {
+          "detail": "PubMedBERT F1 score above 0.8 for 8 of 34 reporting items",
+          "verdict": "supported",
+          "words": "The best-performing PubMedBERT model yields over 0.8 F1 score for 8 items at the sentence level (out of 34)"
+        },
+        {
+          "detail": "below 0.5 for 9 items",
+          "verdict": "supported",
+          "words": "F1 score remains under 0.5 for another 9 items"
+        },
+        {
+          "detail": "0.00 for changes to trial design and changes to outcomes",
+          "verdict": "supported",
+          "words": "Changes to Trial Design (3b) 0.00 (0.00) 0.00 (0.00) 0.00 (0.00) 0.00 (0.00); Changes to Outcomes (6b) 0.00 (0.00) 0.00 (0.00) 0.00 (0.00) 0.00 (0.00)"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F13",
+      "details": [
+        {
+          "detail": "F1 score: 0.89 for objectives; 0.75 for methods; 0.62 for results",
+          "verdict": "supported",
+          "words": "The performance is highest for items related to Introduction (0.89 F1 for 2b (Objectives)), followed by Methods sections (0.75 F1). It is lowest for Results-related items (0.62 F1)."
+        },
+        {
+          "detail": "0.88 for registration; 0.83 for protocol access; 0.79 for funding",
+          "verdict": "supported",
+          "words": "Funding (25) 0.77 (0.10) 0.83 (0.16) 0.79 (0.08) 0.99 (0.02)"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F14",
+      "details": [
+        {
+          "detail": "PubMedBERT plus rules checked whether CONSORT-TM biomedical trial reports mentioned reporting items anywhere",
+          "verdict": "supported",
+          "words": "The article-level classification results combine both the best-performing PubMedBERT model (2b to 25) and the rule-based method (1a and 1b)"
+        },
+        {
+          "detail": "overall F1 score: 0.95; mean across items: 0.79",
+          "verdict": "supported",
+          "words": "MICRO 0.72 (0.02) 0.71 (0.03) 0.71 (0.02) 0.95 (0.01); MACRO 0.68 (0.04) 0.63 (0.03) 0.64 (0.02) 0.79 (0.03)"
+        },
+        {
+          "detail": "at least 0.8 for 26 of 36 items",
+          "verdict": "supported",
+          "words": "26 out of 36 items are recognized with F1 score of 0.8 or higher"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F15",
+      "details": [
+        {
+          "detail": "Bespoke rules checked 50 CONSORT-TM biomedical trial reports for titles that identified randomization and for structured abstracts",
+          "verdict": "supported",
+          "words": "Both items 1a and 1b are recognized accurately, showing that the simple rules are sufficient for these items."
+        },
+        {
+          "detail": "F1 score: 1.00 for each item",
+          "verdict": "supported",
+          "words": "Title Randomized (1a) - - - 1.00; Structured Abstract (1b) - - - 1.00"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F16",
+      "details": [
+        {
+          "detail": "BioGPT F1 score: 0.55 across items",
+          "verdict": "supported",
+          "words": "MACRO 0.59 0.55 0.55"
+        },
+        {
+          "detail": "0.95 for data collection setting; 0.91 for registration; 0.90 each for eligibility and sample size; 0.00 for 6 items",
+          "verdict": "supported",
+          "words": "Data Collection Setting (4b) 1.00 0.91 0.95; Sample Size Determination (7a) 0.88 0.92 0.90"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F17",
+      "details": [
+        {
+          "detail": "GPT-4 zero-shot checked sentences from 10 CONSORT-TM biomedical trials and beat reported PubMedBERT scores on two rare items",
+          "verdict": "supported",
+          "words": "GPT-4 showed improved recognition of some rare items, such as 7b (Interim Analysis/Stopping Guidelines), 9 (Allocation Concealment)"
+        },
+        {
+          "detail": "F1 score: 1.00 vs. 0.48 for stopping guidelines; 0.74 vs. 0.40 for allocation concealment",
+          "verdict": "supported",
+          "words": "Interim Analyses/ Stopping Guidelines (7b) 1.00 1.00 1.00; Allocation Concealment (9) 0.64 0.88 0.74"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F18",
+      "details": [
+        {
+          "detail": "PubMedBERT gained no overall improvement from GPT-4-generated training examples",
+          "verdict": "supported",
+          "words": "Original 0.65 0.64 0.64 0.59 0.72 0.71 0.71 0.64; + GPT-4 generative 0.65 0.63 0.64 0.59 0.71 0.71 0.71 0.63"
+        },
+        {
+          "detail": "F1 score with and without examples: 0.64 overall; 0.59 across items",
+          "verdict": "supported",
+          "words": "0.64 0.59"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F19",
+      "details": [
+        {
+          "detail": "PubMedBERT did not significantly beat its baseline after training on GPT-4 rephrasings",
+          "verdict": "supported",
+          "words": "+ GPT-4 rephrasing 0.66 0.64 0.65 0.59 0.72 0.70 0.71 0.62"
+        },
+        {
+          "detail": "overall F1 score: 0.65; mean across items: 0.59",
+          "verdict": "supported",
+          "words": "+ GPT-4 rephrasing 0.66 0.64 0.65 0.59"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F20",
+      "details": [
+        {
+          "detail": "PubMedBERT did not significantly beat its baseline after training on EDA examples",
+          "verdict": "supported",
+          "words": "+ EDA 0.66 0.64 0.65 0.59 0.73 0.70 0.71 0.64"
+        },
+        {
+          "detail": "overall F1 score: 0.65; mean across items: 0.59",
+          "verdict": "supported",
+          "words": "+ EDA 0.66 0.64 0.65 0.59"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F21",
+      "details": [
+        {
+          "detail": "PubMedBERT gained most with UMLS-EDA examples, though not significantly over baseline",
+          "verdict": "supported",
+          "words": "For the baseline model (sentence text only), UMLS-EDA improves the results most (2 percentage points)."
+        },
+        {
+          "detail": "overall F1 score: 0.66, up 2 percentage points; mean across items: 0.60",
+          "verdict": "supported",
+          "words": "+ UMLS-EDA 0.67 0.65 0.66 0.60 0.72 0.71 0.71 0.66"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F22",
+      "details": [
+        {
+          "detail": "PubMedBERT with context had no significant change with GPT-4-generated examples",
+          "verdict": "supported",
+          "words": "The performance differences between the data augmentation method and the original models are not statistically significant."
+        },
+        {
+          "detail": "overall F1 score: 0.71 either way; mean across items: 0.63 vs. 0.64 without examples",
+          "verdict": "supported",
+          "words": "+ GPT-4 generative 0.65 0.63 0.64 0.59 0.71 0.71 0.71 0.63"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F23",
+      "details": [
+        {
+          "detail": "PubMedBERT with context did not differ significantly from its unaugmented version after training on GPT-4 rephrasings",
+          "verdict": "supported",
+          "words": "+ GPT-4 rephrasing 0.66 0.64 0.65 0.59 0.72 0.70 0.71 0.62"
+        },
+        {
+          "detail": "overall F1 score: 0.71; mean across items: 0.62",
+          "verdict": "supported",
+          "words": "0.72 0.70 0.71 0.62"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F24",
+      "details": [
+        {
+          "detail": "PubMedBERT with context did not differ significantly from its unaugmented version after training on EDA examples",
+          "verdict": "supported",
+          "words": "+ EDA 0.66 0.64 0.65 0.59 0.73 0.70 0.71 0.64"
+        },
+        {
+          "detail": "overall F1 score: 0.71; mean across items: 0.64",
+          "verdict": "supported",
+          "words": "0.73 0.70 0.71 0.64"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F25",
+      "details": [
+        {
+          "detail": "PubMedBERT with context scored higher across items with UMLS-EDA than with GPT-4 examples, but did not significantly beat the original",
+          "verdict": "supported",
+          "words": "+ UMLS-EDA 0.67 0.65 0.66 0.60 0.72 0.71 0.71 0.66"
+        },
+        {
+          "detail": "overall F1 score: 0.71; mean across items: 0.66",
+          "verdict": "supported",
+          "words": "0.72 0.71 0.71 0.66"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F26",
+      "details": [
+        {
+          "detail": "PubMedBERT trained on methods beat full-report training overall but scored lower across reporting items",
+          "verdict": "supported",
+          "words": "Methods 0.79 0.78 0.79 0.61 0.71 0.78 0.75 0.63"
+        },
+        {
+          "detail": "overall F1 score: 0.79 vs. 0.75; mean across items: 0.61 vs. 0.63",
+          "verdict": "supported",
+          "words": "Methods 0.79 0.78 0.79 0.61 0.71 0.78 0.75 0.63"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F27",
+      "details": [
+        {
+          "detail": "PubMedBERT trained on results beat full-report training overall but scored lower across reporting items",
+          "verdict": "supported",
+          "words": "Results 0.64 0.62 0.63 0.59 0.59 0.65 0.62 0.64"
+        },
+        {
+          "detail": "overall F1 score: 0.63 vs. 0.62; mean across items: 0.59 vs. 0.64",
+          "verdict": "supported",
+          "words": "Results 0.64 0.62 0.63 0.59 0.59 0.65 0.62 0.64"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F28",
+      "details": [
+        {
+          "detail": "PubMedBERT scored higher overall with section-only than full-report training on discussion items, but lower across items",
+          "verdict": "supported",
+          "words": "Discussion 0.70 0.67 0.68 0.57 0.64 0.68 0.67 0.60"
+        },
+        {
+          "detail": "overall F1 score: 0.68 vs. 0.67; mean across items: 0.57 vs. 0.60",
+          "verdict": "supported",
+          "words": "Discussion 0.70 0.67 0.68 0.57 0.64 0.68 0.67 0.60"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F29",
+      "details": [
+        {
+          "detail": "Human raters labeled 4,845 of 10,709 sentences in 50 biomedical trial reports in CONSORT-TM",
+          "verdict": "supported",
+          "words": "The CONSORT-TM corpus21 consists of 50 RCT publications annotated at the sentence level with 37 CONSORT checklist items. It contains a total of 10,709 sentences, 4,845 (45%) of which are annotated with 5,246 labels"
+        },
+        {
+          "detail": "reference for 36 of the 37 annotated checklist items after Background was excluded",
+          "verdict": "supported",
+          "words": "37 CONSORT checklist items"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F30",
+      "details": [
+        {
+          "detail": "GPT-4 generated coherent training sentences for rare CONSORT items and mostly kept the original meaning when rephrasing",
+          "verdict": "supported",
+          "words": "GPT-4 is able to generate to coherent sentences in \"generative\" setting from the item descriptions. Using GPT-4 for rephrasing also seem to largely preserve the semantic content of the sentence."
+        },
+        {
+          "detail": "EDA and UMLS-EDA changed the meaning in examples the authors checked",
+          "verdict": "supported",
+          "words": "On the other hand, EDA and UMLS-EDA methods do not preserve meaning."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F31",
+      "details": [
+        {
+          "detail": "PubMedBERT most often erred by assigning a different item (37.2%, including 15.7% with partial overlap)",
+          "verdict": "supported",
+          "words": "Most error cases involved sentences predicted to report a CONSORT item different from the original label (37.2% of errors). These types of overlaps, accounting for 15.7% of the total number of errors"
+        },
+        {
+          "detail": "29.3% labeled unmarked sentences; 33.5% missed marked sentences entirely",
+          "verdict": "supported",
+          "words": "About 29.3% of the errors involved negative sentences that were predicted to report a CONSORT item, and the rest (33.5%) were those labeled with a CONSORT item but for which no CONSORT label was predicted."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F32",
+      "details": [
+        {
+          "detail": "PubMedBERT most often confused outcome results with binary outcome results or ancillary analyses",
+          "verdict": "supported",
+          "words": "The most confusion occurred between Outcome Results (17a) and related items Binary Outcome Results (17b) and Ancillary Analyses (18)."
+        },
+        {
+          "detail": "most often missed or falsely flagged interpretation",
+          "verdict": "supported",
+          "words": "The label that was most often completely missed or incorrectly predicted was Interpretation (22)"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C1",
+      "details": [
+        {
+          "detail": "Fine-tuned text classifiers can recognize commonly reported checklist items in trial reports",
+          "verdict": "supported",
+          "words": "For common items such as Eligibility Criteria (4a), Outcomes (6a), Sample Size Determination (7a), and Registration (23), its performance is over 0.8 F1 score, indicating that the model could be used for recognizing such items in practice."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C2",
+      "details": [
+        {
+          "detail": "Text classifiers can help screen trial reports for whether they report specific checklist items",
+          "verdict": "supported",
+          "words": "they can facilitate automatic screening by pointing out whether or not a publications reports a specific item."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C3",
+      "details": [
+        {
+          "detail": "Surrounding sentences and section headings together slightly improve checklist item recognition",
+          "verdict": "partly",
+          "words": "The impact of incorporating longer context versus document structure is similar and they act synergistically to further improve the performance, although this additional improvement is small."
+        }
+      ],
+      "overall": "minor",
+      "fix": "Clarify that the small improvement is the additional gain from combining both features over using either alone (e.g., 'Combining surrounding sentences and section headings provides a small additional improvement in checklist item recognition.')."
+    },
+    {
+      "node": "C-C4a",
+      "details": [
+        {
+          "detail": "Fine-tuned generative models show no clear advantage over fine-tuned text classifiers at recognizing checklist items",
+          "verdict": "supported",
+          "words": "We did not observe significant benefits from using LLMs for data augmentation or in-context learning, or fine-tuning them."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C4b",
+      "details": [
+        {
+          "detail": "Prompted generative models show no clear advantage over fine-tuned classifiers at recognizing checklist items",
+          "verdict": "supported",
+          "words": "We did not observe significant benefits from using LLMs for data augmentation or in-context learning"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C4c",
+      "details": [
+        {
+          "detail": "LLM-generated training examples offer no clear gains for text classifiers that recognize reporting checklist items",
+          "verdict": "supported",
+          "words": "We did not observe significant benefits from using LLMs for data augmentation"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C5",
+      "details": [
+        {
+          "detail": "Extra training examples help checklist item recognition more when models see only the target sentence",
+          "verdict": "supported",
+          "words": "Data augmentation had a more pronounced effect when it is used to enhance the baseline PubMedBERT model, in contrast to the best-performing model that uses longer contexts."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C6",
+      "details": [
+        {
+          "detail": "Section-specific classifiers offer little advantage over a single model for recognizing reporting checklist items",
+          "verdict": "supported",
+          "words": "However, because the differences are minor, it seems more efficient to train and perform predictions using a single full model."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V1",
+      "details": [
+        {
+          "detail": "The small training set contained few examples of infrequently reported checklist items",
+          "verdict": "supported",
+          "words": "A limitation of our study is the limited training data size, especially for the infrequently reported CONSORT checklist items."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V2",
+      "details": [
+        {
+          "detail": "The study tested few prompting strategies for generative models",
+          "verdict": "supported",
+          "words": "Our exploration of generative models was limited. A more systematic exploration of prompting strategies is needed in future work."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V3",
+      "details": [
+        {
+          "detail": "The models detected whether reports mentioned checklist items, not whether the reporting or methods were adequate",
+          "verdict": "supported",
+          "words": "We have focused on recognizing sentences reporting CONSORT checklist items, a first step toward assessing adherence (e.g., whether the statistical methods used are appropriate), which we have not attempted in this study."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V4",
+      "details": [
+        {
+          "detail": "The study tested GPT-4 in-context learning on only 10 randomly sampled trial reports rather than the full corpus",
+          "verdict": "supported",
+          "words": "To evaluate in-context learning with GPT-4, we randomly sampled 10 articles as the test set"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V5",
+      "details": [
+        {
+          "detail": "BioGPT saw only the target sentence during fine-tuning, without the surrounding text that could help it classify the sentence",
+          "verdict": "supported",
+          "words": "BioGPT fine-tuning involved only the target sentence, and adding surrounding sentence could possibly improve performance"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V6",
+      "details": [
+        {
+          "detail": "GPT-4 invented neighboring sentences for the target sentence, so the added context might not fit",
+          "verdict": "partly",
+          "words": "In GPT-4-based augmentation, we only provide the target sentence for rephrasing and let GPT-4 generate corresponding preceding and trailing sentences. This may have led to inconsistencies between the sentences generated"
+        }
+      ],
+      "overall": "minor",
+      "fix": "Specify that this occurred during GPT-4-based data augmentation (e.g., 'During GPT-4-based data augmentation, GPT-4 invented neighboring sentences for the target sentence, so the added context might not fit.')."
+    },
+    {
+      "node": "V-V7",
+      "details": [
+        {
+          "detail": "Human annotators agreed less on closely related checklist items, making those labels a less certain reference",
+          "verdict": "supported",
+          "words": "We note that inter-annotator agreement for these labels was lower, as annotators often confused them as well2."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    }
+  ]
+}
+```

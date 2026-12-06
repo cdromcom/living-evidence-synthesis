@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F2",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": false,
+      "direction_right": true,
+      "overall": "cannot_verify",
+      "unseen": "The 250-trial oncology RCT sample, the 95% confidence level, and the four confusion-matrix counts and percentages.",
+      "reason": "Both quoted spans and all four metric estimates and interval bounds match, but the crop shows only the Figure 1 caption, not the matrix cells needed to verify the reported counts and percentages."
+    }
+  ]
+}

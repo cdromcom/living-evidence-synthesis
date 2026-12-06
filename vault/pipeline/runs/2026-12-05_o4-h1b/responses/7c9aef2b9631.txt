@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F22",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The crop does not identify the default retrieval method by its SPIRIT-CONSORT-TM name or show the cost comparison.",
+      "reason": "The full highlighted quote matches and confirms the subset of 5 article pairs and 10 questions and the full-text F1 score of 0.476, which it describes as markedly worse than the default retrieval method."
+    }
+  ]
+}

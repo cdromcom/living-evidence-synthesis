@@ -1,0 +1,1 @@
+{"verdict":"yes","reason":"Article-level cross-validation prevents sentences from the same article from appearing in both the fine-tuning and test sets within a fold, but the passage does not rule out leakage through pretraining or prompts."}

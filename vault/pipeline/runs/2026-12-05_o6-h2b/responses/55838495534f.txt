@@ -1,0 +1,50 @@
+```json
+{
+  "nodes": {
+    "C-C1": {
+      "link_reasons": {},
+      "doubts": {}
+    },
+    "C-C2": {
+      "link_reasons": {},
+      "doubts": {}
+    },
+    "C-C3": {
+      "link_reasons": {},
+      "doubts": {}
+    },
+    "C-C4": {
+      "link_reasons": {},
+      "doubts": {
+        "Q-Q1": "Loose match: the claim is a speculative suggestion for improvement, not an answer to how well LLMs judge bias.",
+        "Q-Q2": "Loose match: the claim is a speculative suggestion for improvement, not an answer to how well LLMs judge bias.",
+        "E-F24": "Loose match: the error review only motivates the training idea, and the study did not test whether training helps."
+      }
+    },
+    "C-C5": {
+      "link_reasons": {},
+      "doubts": {
+        "Q-Q1": "The question is about randomized trials, but the claim concerns observational and diagnostic studies that were not tested.",
+        "Q-Q2": "The question is about randomized trials, but the claim concerns observational and diagnostic studies that were not tested.",
+        "E-F1": "Agreement on randomized trials says nothing direct about observational or diagnostic studies, so the support is only speculative.",
+        "E-F2": "Agreement on randomized trials says nothing direct about observational or diagnostic studies, so the support is only speculative.",
+        "E-F3": "Agreement on randomized trials says nothing direct about observational or diagnostic studies, so the support is only speculative."
+      }
+    },
+    "C-C6": {
+      "link_reasons": {},
+      "doubts": {}
+    },
+    "C-C7": {
+      "link_reasons": {},
+      "doubts": {
+        "Q-Q1": "Loose match: the claim proposes an alternative tool and does not answer how well LLMs judge bias.",
+        "Q-Q2": "Loose match: the claim proposes an alternative tool and does not answer how well LLMs judge bias.",
+        "E-F1": "Weak LLM agreement does not show that a specialized tool would do better, so the link is only motivational.",
+        "E-F2": "Weak LLM agreement does not show that a specialized tool would do better, so the link is only motivational.",
+        "E-F3": "Weak LLM agreement does not show that a specialized tool would do better, so the link is only motivational."
+      }
+    }
+  }
+}
+```

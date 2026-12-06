@@ -1,0 +1,168 @@
+```json
+{
+  "ratings": [
+    {
+      "signal": "construct-validity",
+      "rating": "some-concerns",
+      "page": 19,
+      "quote_start": "Second, human reference labels may retain residual inconsistencies",
+      "quote_end": "potentially affecting the accuracy of performance metrics.",
+      "locator": "Discussion",
+      "confidence": "medium"
+    },
+    {
+      "signal": "internal-validity",
+      "rating": "some-concerns",
+      "page": 24,
+      "quote_start": "We compared performance metrics across the five input",
+      "quote_end": "models using one-way analysis of variance (ANOVA).",
+      "locator": "Methods, Statistical analysis",
+      "confidence": "medium"
+    },
+    {
+      "signal": "external-validity",
+      "rating": "some-concerns",
+      "page": 19,
+      "quote_start": "First, our domain scope is limited to emergency",
+      "quote_end": "which may affect generalizability to other medical specialties.",
+      "locator": "Discussion",
+      "confidence": "high"
+    },
+    {
+      "signal": "statistical-rigor",
+      "rating": "some-concerns",
+      "page": 24,
+      "quote_start": "We compared performance metrics across the five input",
+      "quote_end": "Welch’s t-test with Bonferroni correction for multiple testing.",
+      "locator": "Methods, Statistical analysis",
+      "confidence": "medium"
+    },
+    {
+      "signal": "reproducibility",
+      "rating": "low-risk",
+      "page": 24,
+      "quote_start": "Datasets are available at Zenodo (https://doi.org/10.5281/zenodo.17547700).",
+      "quote_end": "Source codes are available at GitHub (https://github.com/youkiti/PRISMA-AI-Share).",
+      "locator": "Data and code availability",
+      "confidence": "medium"
+    },
+    {
+      "signal": "baseline-adequacy",
+      "rating": "addressed",
+      "page": 5,
+      "quote_start": "We evaluated five representations—Markdown, JSON, XML, plain text,",
+      "quote_end": "all ten LLM models using the locked parameter settings.",
+      "locator": "Results, Format comparison",
+      "confidence": "medium"
+    },
+    {
+      "signal": "human-baseline",
+      "rating": "partial",
+      "page": 21,
+      "quote_start": "As the reference standard, we used PRISMA 2020 checklist",
+      "quote_end": "discussion, with a third reviewer consulted when necessary.",
+      "locator": "Methods, Reference standard",
+      "confidence": "high"
+    },
+    {
+      "signal": "train-dev-test",
+      "rating": "addressed",
+      "page": 4,
+      "quote_start": "From the Suda et al. dataset, we randomly sampled",
+      "quote_end": "sampled 10 SRs for validation across clinical domains.",
+      "locator": "Results, Dataset characteristics",
+      "confidence": "high"
+    },
+    {
+      "signal": "ablation-experiments",
+      "rating": "addressed",
+      "page": 22,
+      "quote_start": "Using Claude Opus 4.1 with simple Markdown checklist format,",
+      "quote_end": "to determine stable configurations for structured output generation.",
+      "locator": "Methods, Parameter optimization",
+      "confidence": "high"
+    },
+    {
+      "signal": "confidence-intervals",
+      "rating": "addressed",
+      "page": 24,
+      "quote_start": "For proportions (accuracy, sensitivity, specificity), 95% confidence",
+      "quote_end": "were calculated using the Wilson score interval.",
+      "locator": "Methods, Statistical analysis",
+      "confidence": "high"
+    },
+    {
+      "signal": "chance-corrected-metrics",
+      "rating": "not-addressed",
+      "page": 23,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Methods, Statistical analysis",
+      "confidence": "high"
+    },
+    {
+      "signal": "multiple-comparisons",
+      "rating": "addressed",
+      "page": 24,
+      "quote_start": "For format comparison, pairwise comparisons between each structured format",
+      "quote_end": "pairwise comparisons used Welch’s t-test with Bonferroni correction.",
+      "locator": "Methods, Statistical analysis",
+      "confidence": "high"
+    },
+    {
+      "signal": "data-leakage",
+      "rating": "unresolved",
+      "page": 19,
+      "quote_start": "To advance the field, researchers should release human-annotated datasets",
+      "quote_end": "to prevent benchmark contamination in future model training(20).",
+      "locator": "Discussion",
+      "confidence": "medium"
+    },
+    {
+      "signal": "statistical-power",
+      "rating": "justified",
+      "page": 23,
+      "quote_start": "We set the sample size at ten",
+      "quote_end": "following precedent from prior studies (24,25).",
+      "locator": "Methods, Format and model comparison",
+      "confidence": "high"
+    },
+    {
+      "signal": "effect-size",
+      "rating": "partial",
+      "page": 5,
+      "quote_start": "Mean accuracy ranged from 78.7% to 79.7% for",
+      "quote_end": "the control (Markdown: 79.2%, 95% CI 77.0–81.3).",
+      "locator": "Results, Format comparison",
+      "confidence": "medium"
+    },
+    {
+      "signal": "exact-p-values",
+      "rating": "partial",
+      "page": 5,
+      "quote_start": "Statistical analysis revealed between-model differences in all metrics",
+      "quote_end": "and lower specificity than GPT-5 (adjusted p≤0.001).",
+      "locator": "Results, Model comparison",
+      "confidence": "high"
+    },
+    {
+      "signal": "spin",
+      "rating": "addressed",
+      "page": 20,
+      "quote_start": "In conclusion, our findings demonstrate that researchers, peer reviewers,",
+      "quote_end": "for verification of flagged items before making decisions.",
+      "locator": "Discussion",
+      "confidence": "high"
+    },
+    {
+      "signal": "study-type",
+      "rating": "exploratory",
+      "page": 39,
+      "quote_start": "Indicate where the study protocol can be accessed",
+      "quote_end": "was not prepared. N/A (protocol not pre-registered)",
+      "locator": "Supplemental Material, Supplemental Table 1",
+      "confidence": "high"
+    }
+  ]
+}
+```

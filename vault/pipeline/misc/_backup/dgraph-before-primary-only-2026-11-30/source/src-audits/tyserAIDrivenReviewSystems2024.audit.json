@@ -1,0 +1,2352 @@
+{
+ "status": "test, not validated",
+ "citekey": "tyserAIDrivenReviewSystems2024",
+ "citekey_resolution": {
+  "citekey": "tyserAIDrivenReviewSystems2024",
+  "how": "generated",
+  "doi": "10.48550/arxiv.2408.10365",
+  "evidence": "new to the vault; made from openalex metadata",
+  "meta": {
+   "doi": "10.48550/arxiv.2408.10365",
+   "arxiv_id": "2408.10365",
+   "first_author": "tyser",
+   "title": "AI-Driven Review Systems: Evaluating LLMs in Scalable and Bias-Aware Academic Reviews",
+   "year": "2024"
+  }
+ },
+ "run_id": "2026-11-27_batch04",
+ "paper_folder": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+ "source_pdf": {
+  "file": "sysrev/dgraph/source/pdfs/Tyser et al. - 2024 - AI-Driven Review Systems Evaluating LLMs in Scalable and Bias-Aware Academic Reviews.pdf",
+  "sha256": "e8158f0261f02227e3c2baeec2458b95d063893be330d8701e19ba80c94f374a"
+ },
+ "model": {
+  "id": "gpt-6.2-sol",
+  "display": "GPT-6.2 Sol",
+  "effort": "medium",
+  "mode": "batch"
+ },
+ "prompt": {
+  "id": "src-write-v3",
+  "file": "pipeline/prompts/src-write-v3.md",
+  "sha256": "726a61368cafcb4f1adf5425780b40a528c5ee112e9c57c6ad0d7963847e5992",
+  "saved_answer": false
+ },
+ "judge": {
+  "id": "gemini-4-neon",
+  "display": "Gemini 4 Neon",
+  "effort": "medium",
+  "mode": "batch",
+  "prompt": "src-judge-v1",
+  "verdicts": {
+   "supported": 17,
+   "partly": 1
+  }
+ },
+ "cost": {
+  "tokens_in": 46110,
+  "tokens_out": 3449,
+  "usd_batch_price": 0.0634,
+  "judge_usd_batch_price": 0.0894,
+  "seconds_submit_to_answer": null
+ },
+ "date_utc": "2026-11-30T05:28:36+00:00",
+ "summary": {
+  "flags_for_human_examination": 42,
+  "numbers": {
+   "found_in_paper": 57,
+   "not_found": 1,
+   "found_in_extraction_only": 10
+  },
+  "quotes": {
+   "located": 10
+  },
+  "quote_page_mismatch": 0,
+  "unknown_node_ids": [
+   "C-C1",
+   "C-C5"
+  ],
+  "nodes_not_linked": [
+   "C-C1a",
+   "C-C1b"
+  ],
+  "tables": [
+   {
+    "line": 40,
+    "status": "checked",
+    "matched": 10,
+    "cells": 10
+   }
+  ],
+  "style_flags": 1,
+  "cited_numbers": {
+   "uncited": 26
+  },
+  "copied_tables": 1,
+  "summary_words": 115,
+  "writing_rules_pass": true,
+  "embeds": {
+   "resolved": 8
+  }
+ },
+ "flags_for_human_examination": [
+  {
+   "kind": "link",
+   "what": "node link [[E-F1]] outside the Question, Evidence, Claims and Caveats lists was removed"
+  },
+  {
+   "kind": "link",
+   "what": "node id [[C-C1]] does not exist in the run"
+  },
+  {
+   "kind": "link",
+   "what": "node id [[C-C5]] does not exist in the run"
+  },
+  {
+   "kind": "number",
+   "what": "73 not found in the paper text or tables",
+   "context": "- [[E-F2]] **Experts preferred human reviews head-to-head.** Primary evidence, not yet confirmed by a human. In direct comparisons, experts chose human reviews 73% of the"
+  },
+  {
+   "kind": "number",
+   "what": "5.56 found only in the extraction (supplement or derived), not in the PDF text",
+   "context": "- [[E-F5]] **Venue documents moved scores toward human ratings.** Primary evidence, not yet confirmed by a human. The paper and review form yielded a model mean recommend"
+  },
+  {
+   "kind": "number",
+   "what": "5.58 found only in the extraction (supplement or derived), not in the PDF text",
+   "context": "- [[E-F7]] **Model recommendations were lower, but confidence higher.** Primary evidence. With all venue documents, the model's mean recommendation was 5.58 versus 5.92 f"
+  },
+  {
+   "kind": "number",
+   "what": "5.92 found only in the extraction (supplement or derived), not in the PDF text",
+   "context": "- [[E-F7]] **Model recommendations were lower, but confidence higher.** Primary evidence. With all venue documents, the model's mean recommendation was 5.58 versus 5.92 f"
+  },
+  {
+   "kind": "number",
+   "what": "3.85 found only in the extraction (supplement or derived), not in the PDF text",
+   "context": "- [[E-F7]] **Model recommendations were lower, but confidence higher.** Primary evidence. With all venue documents, the model's mean recommendation was 5.58 versus 5.92 f"
+  },
+  {
+   "kind": "number",
+   "what": "2.83 found only in the extraction (supplement or derived), not in the PDF text",
+   "context": "- [[E-F8]] **The fully prompted model rated novelty higher.** Secondary evidence, not yet confirmed by a human. Technical novelty and significance averaged 2.83 for the m"
+  },
+  {
+   "kind": "number",
+   "what": "2.64 found only in the extraction (supplement or derived), not in the PDF text",
+   "context": "- [[E-F8]] **The fully prompted model rated novelty higher.** Secondary evidence, not yet confirmed by a human. Technical novelty and significance averaged 2.83 for the m"
+  },
+  {
+   "kind": "number",
+   "what": "2.86 found only in the extraction (supplement or derived), not in the PDF text",
+   "context": "- [[E-F8]] **The fully prompted model rated novelty higher.** Secondary evidence, not yet confirmed by a human. Technical novelty and significance averaged 2.83 for the m"
+  },
+  {
+   "kind": "number",
+   "what": "2.67 found only in the extraction (supplement or derived), not in the PDF text",
+   "context": "- [[E-F8]] **The fully prompted model rated novelty higher.** Secondary evidence, not yet confirmed by a human. Technical novelty and significance averaged 2.83 for the m"
+  },
+  {
+   "kind": "number",
+   "what": "2.81 found only in the extraction (supplement or derived), not in the PDF text",
+   "context": "- [[E-F8]] **The fully prompted model rated novelty higher.** Secondary evidence, not yet confirmed by a human. Technical novelty and significance averaged 2.83 for the m"
+  },
+  {
+   "kind": "number",
+   "what": "3.22 found only in the extraction (supplement or derived), not in the PDF text",
+   "context": "- [[E-F8]] **The fully prompted model rated novelty higher.** Secondary evidence, not yet confirmed by a human. Technical novelty and significance averaged 2.83 for the m"
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['1', '2,'] has no table, figure or page citation",
+   "context": "**GPT-4 Turbo.** Wrote reviews and judged pairs of reviews (Tables 1 and 2, p. 5)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['1,'] has no table, figure or page citation",
+   "context": "**Claude 3 Opus.** Wrote comparison reviews (Table 1, p. 5)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['150', '3,'] has no table, figure or page citation",
+   "context": "**Sample.** Five experts received 150 reports with two anonymous reviews per report (Section 3, p. 4)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['0.558', '0.501', '0.277', '1,'] has no table, figure or page citation",
+   "context": "Bradley-Terry scores from expert preferences were 0.558 for GPT-4 Turbo, 0.501 for humans, and 0.277 for Command R+ (Table 1, p. 5)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['0.000', '-0.522', '1,'] has no table, figure or page citation",
+   "context": "Claude 3 Opus was the reference at 0.000, and Gemini Pro scored -0.522 (Table 1, p. 5)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['73', '27', '4,'] has no table, figure or page citation",
+   "context": "In direct comparisons, experts chose human reviews 73% of the time and GPT-4 Turbo reviews 27% (Figure 4, p. 4)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['1', '2,'] has no table, figure or page citation",
+   "context": "GPT-4 Turbo and humans ranked first and second with both judges, but Command R+ moved from third with experts to last with the model (Tables 1 and 2, p. 5)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['60', '40', '5,'] has no table, figure or page citation",
+   "context": "In direct comparisons, GPT-4 Turbo chose human reviews 60% of the time and its own reviews 40% (Figure 5, p. 5)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['7.21', '5.88', '14,'] has no table, figure or page citation",
+   "context": "The paper and review form yielded a model mean recommendation of 7.21, compared with 5.88 for humans (Figure 14, p. 13)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['4.61', '5.56', '14,'] has no table, figure or page citation",
+   "context": "Adding area chair guidelines lowered the model mean to 4.61, and adding prior conference statistics brought it to 5.56 (Figure 14, p. 13)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['5.58', '5.92', '31,'] has no table, figure or page citation",
+   "context": "With all venue documents, the model's mean recommendation was 5.58 versus 5.92 for humans (Figure 31, p. 36)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['3.85', '3.67', '31,'] has no table, figure or page citation",
+   "context": "Its mean confidence was 3.85 versus 3.67 for humans (Figure 31, p. 36)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['0', '5', '4.76', '4.80', '5,'] has no table, figure or page citation",
+   "context": "On the 0 to 5 scale, experts rated model reviews 4.76 and human reviews 4.80 for explaining scores (Table 5, p. 14)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['4.65', '4.27', '5,'] has no table, figure or page citation",
+   "context": "The model judge rated model reviews 4.65 and human reviews 4.27 on the same task (Table 5, p. 14)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['4.79', '4.66', '5,'] has no table, figure or page citation",
+   "context": "Experts rated model reviews 4.79 and human reviews 4.66 for guiding revisions (Table 5, p. 14)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['4.27', '4.14', '5,'] has no table, figure or page citation",
+   "context": "The model judge rated model reviews 4.27 and human reviews 4.14 on the same task (Table 5, p. 14)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['4.68', '4.53', '5,'] has no table, figure or page citation",
+   "context": "Experts rated model reviews 4.68 and human reviews 4.53 for report-specific content (Table 5, p. 14)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['4.95', '4.97', '5,'] has no table, figure or page citation",
+   "context": "The model judge rated model reviews 4.95 and human reviews 4.97 on the same task (Table 5, p. 14)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['4', '1', '3', '7'] has no table, figure or page citation",
+   "context": "Against mean human ratings, the model had 4 false rejections versus 1 false acceptance at thresholds of at most 3 and at least 7 (Appendix E, p. 14)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['4', '6,', '22', '8'] has no table, figure or page citation",
+   "context": "At thresholds of at most 4 and at least 6, it had 22 false rejections versus 8 false acceptances (Appendix E, p. 14)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['3.67', '3.05'] has no table, figure or page citation",
+   "context": "The model matched an average of 3.67 points between model and human reviews, compared with 3.05 between human reviews (Appendix I, p. 29)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['5', '7', '1', '7', '10,'] has no table, figure or page citation",
+   "context": "Users gave model reviews scores of 5 to 7 on a scale of 1 to 7 (Figure 10, p. 11)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['2.83', '2.64', '2.86', '2.67', '30,'] has no table, figure or page citation",
+   "context": "Technical novelty and significance averaged 2.83 for the model versus 2.64 for humans, and empirical novelty averaged 2.86 versus 2.67 (Figure 30, p. 36)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['2.81', '3.22', '30,'] has no table, figure or page citation",
+   "context": "Correctness went the other way, at 2.81 versus 3.22 (Figure 30, p. 36)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['7,', '5,', '3'] has no table, figure or page citation",
+   "context": "For one report, the model gave the original 7, the version with changed equations 5, and the version with overclaiming 3 (Appendix G, p. 15)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['0.214'] has no table, figure or page citation",
+   "context": "Weighted Jaccard similarity, which compares shared points with all points while weighting match strength, averaged 0.214 across pairs of overlap sets (Appendix I, p. unnu"
+  },
+  {
+   "kind": "judge",
+   "what": "E-F5: judged partly",
+   "reason": "The bullet states \"Venue documents moved scores toward human ratings\" and jumps from 7.21 to \"Adding area chair guidelines lowered the model mean to 4.61\", omitting intermediate prompts P2 (7.58) and P3 (7.62) that the finding reports as moving scores further above the 5.88 human mean before P4.",
+   "bullet": "- [[E-F5]] **Venue documents moved scores toward human ratings.** Primary evidence, not yet confirmed by a human. The paper and review form yielded a model mean"
+  },
+  {
+   "kind": "screenshot",
+   "what": "table 3: crop not made (no table box found next to the caption)"
+  }
+ ],
+ "validation": {
+  "writing_rules": {
+   "no_emdash": true,
+   "all_caps_words": [],
+   "pass": true
+  },
+  "links": {
+   "used": [
+    "C-C2",
+    "C-C3",
+    "C-C4",
+    "E-F1",
+    "E-F10",
+    "E-F11",
+    "E-F12",
+    "E-F13",
+    "E-F14",
+    "E-F15",
+    "E-F16",
+    "E-F17",
+    "E-F18",
+    "E-F2",
+    "E-F3",
+    "E-F4",
+    "E-F5",
+    "E-F6",
+    "E-F7",
+    "E-F8",
+    "E-F9",
+    "Q-Q1",
+    "Q-Q2",
+    "Q-Q3",
+    "Q-Q4",
+    "Q-Q5",
+    "Q-Q6",
+    "Q-Q7",
+    "V-V1",
+    "V-V2",
+    "V-V3",
+    "V-V4",
+    "V-V5",
+    "V-V6",
+    "V-V7",
+    "V-V8"
+   ],
+   "unknown_ids": [
+    "C-C1",
+    "C-C5"
+   ],
+   "not_linked": [
+    "C-C1a",
+    "C-C1b"
+   ],
+   "removed_outside_node_lists": [
+    "E-F1"
+   ]
+  },
+  "numbers": [
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     4,
+     5,
+     6,
+     7,
+     10,
+     12,
+     13,
+     14,
+     15,
+     17,
+     18,
+     30,
+     31,
+     33,
+     34,
+     35,
+     36,
+     38,
+     40,
+     41
+    ],
+    "context": "- **GPT-4 Turbo.** Wrote reviews and judged pairs of reviews (Tables 1 and 2, p. 5)."
+   },
+   {
+    "number": "1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     8,
+     9,
+     17,
+     33,
+     34,
+     35,
+     38,
+     40,
+     41
+    ],
+    "context": "- **GPT-4 Turbo.** Wrote reviews and judged pairs of reviews (Tables 1 and 2, p. 5)."
+   },
+   {
+    "number": "2,",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     8,
+     33,
+     34,
+     35,
+     38,
+     40,
+     41
+    ],
+    "context": "- **GPT-4 Turbo.** Wrote reviews and judged pairs of reviews (Tables 1 and 2, p. 5)."
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     8,
+     9,
+     10,
+     12,
+     14,
+     15,
+     17,
+     24,
+     33,
+     34,
+     35,
+     38,
+     40,
+     41
+    ],
+    "context": "- **Claude 3 Opus.** Wrote comparison reviews (Table 1, p. 5)."
+   },
+   {
+    "number": "150",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4
+    ],
+    "context": "- **Sample.** Five experts received 150 reports with two anonymous reviews per report (Section 3, p. 4). The paper does not give the initial pool size or exclusi"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     4,
+     5,
+     6,
+     7,
+     10,
+     12,
+     13,
+     14,
+     15,
+     17,
+     18,
+     30,
+     31,
+     33,
+     34,
+     35,
+     36,
+     38,
+     40,
+     41
+    ],
+    "context": "- [[E-F1]] **Experts ranked GPT-4 Turbo first overall.** Primary evidence. Bradley-Terry scores from expert preferences were 0.558 for GPT-4 Turbo, 0.501 for humans, and "
+   },
+   {
+    "number": "0.558",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- [[E-F1]] **Experts ranked GPT-4 Turbo first overall.** Primary evidence. Bradley-Terry scores from expert preferences were 0.558 for GPT-4 Turbo, 0.501 for humans, and "
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     4,
+     5,
+     6,
+     7,
+     10,
+     12,
+     13,
+     14,
+     15,
+     17,
+     18,
+     30,
+     31,
+     33,
+     34,
+     35,
+     36,
+     38,
+     40,
+     41
+    ],
+    "context": "- [[E-F1]] **Experts ranked GPT-4 Turbo first overall.** Primary evidence. Bradley-Terry scores from expert preferences were 0.558 for GPT-4 Turbo, 0.501 for humans, and "
+   },
+   {
+    "number": "0.501",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- [[E-F1]] **Experts ranked GPT-4 Turbo first overall.** Primary evidence. Bradley-Terry scores from expert preferences were 0.558 for GPT-4 Turbo, 0.501 for humans, and "
+   },
+   {
+    "number": "0.277",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- [[E-F1]] **Experts ranked GPT-4 Turbo first overall.** Primary evidence. Bradley-Terry scores from expert preferences were 0.558 for GPT-4 Turbo, 0.501 for humans, and "
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     8,
+     9,
+     10,
+     12,
+     14,
+     15,
+     17,
+     24,
+     33,
+     34,
+     35,
+     38,
+     40,
+     41
+    ],
+    "context": "- [[E-F1]] **Experts ranked GPT-4 Turbo first overall.** Primary evidence. Bradley-Terry scores from expert preferences were 0.558 for GPT-4 Turbo, 0.501 for humans, and "
+   },
+   {
+    "number": "0.000",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     6,
+     14,
+     38,
+     40,
+     41
+    ],
+    "context": "- [[E-F1]] **Experts ranked GPT-4 Turbo first overall.** Primary evidence. Bradley-Terry scores from expert preferences were 0.558 for GPT-4 Turbo, 0.501 for humans, and "
+   },
+   {
+    "number": "-0.522",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- [[E-F1]] **Experts ranked GPT-4 Turbo first overall.** Primary evidence. Bradley-Terry scores from expert preferences were 0.558 for GPT-4 Turbo, 0.501 for humans, and "
+   },
+   {
+    "number": "73",
+    "status": "not_found",
+    "pdf_pages": [],
+    "context": "- [[E-F2]] **Experts preferred human reviews head-to-head.** Primary evidence, not yet confirmed by a human. In direct comparisons, experts chose human reviews 73% of the"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     4,
+     5,
+     6,
+     7,
+     10,
+     12,
+     13,
+     14,
+     15,
+     17,
+     18,
+     30,
+     31,
+     33,
+     34,
+     35,
+     36,
+     38,
+     40,
+     41
+    ],
+    "context": "- [[E-F2]] **Experts preferred human reviews head-to-head.** Primary evidence, not yet confirmed by a human. In direct comparisons, experts chose human reviews 73% of the"
+   },
+   {
+    "number": "27",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     29
+    ],
+    "context": "- [[E-F2]] **Experts preferred human reviews head-to-head.** Primary evidence, not yet confirmed by a human. In direct comparisons, experts chose human reviews 73% of the"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     4,
+     5,
+     6,
+     7,
+     10,
+     12,
+     13,
+     14,
+     15,
+     17,
+     18,
+     30,
+     31,
+     33,
+     34,
+     35,
+     36,
+     38,
+     40,
+     41
+    ],
+    "context": "- [[E-F3]] **The model judge matched the top ranks.** Primary evidence. GPT-4 Turbo and humans ranked first and second with both judges, but Command R+ moved from third w"
+   },
+   {
+    "number": "1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     8,
+     9,
+     17,
+     33,
+     34,
+     35,
+     38,
+     40,
+     41
+    ],
+    "context": "- [[E-F3]] **The model judge matched the top ranks.** Primary evidence. GPT-4 Turbo and humans ranked first and second with both judges, but Command R+ moved from third w"
+   },
+   {
+    "number": "2,",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     8,
+     33,
+     34,
+     35,
+     38,
+     40,
+     41
+    ],
+    "context": "- [[E-F3]] **The model judge matched the top ranks.** Primary evidence. GPT-4 Turbo and humans ranked first and second with both judges, but Command R+ moved from third w"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     4,
+     5,
+     6,
+     7,
+     10,
+     12,
+     13,
+     14,
+     15,
+     17,
+     18,
+     30,
+     31,
+     33,
+     34,
+     35,
+     36,
+     38,
+     40,
+     41
+    ],
+    "context": "- [[E-F4]] **The model judge also preferred human reviews head-to-head.** Primary evidence, not yet confirmed by a human. In direct comparisons, GPT-4 Turbo chose human r"
+   },
+   {
+    "number": "60",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2
+    ],
+    "context": "- [[E-F4]] **The model judge also preferred human reviews head-to-head.** Primary evidence, not yet confirmed by a human. In direct comparisons, GPT-4 Turbo chose human r"
+   },
+   {
+    "number": "40",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     33
+    ],
+    "context": "- [[E-F4]] **The model judge also preferred human reviews head-to-head.** Primary evidence, not yet confirmed by a human. In direct comparisons, GPT-4 Turbo chose human r"
+   },
+   {
+    "number": "7.21",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     13
+    ],
+    "context": "- [[E-F5]] **Venue documents moved scores toward human ratings.** Primary evidence, not yet confirmed by a human. The paper and review form yielded a model mean recommend"
+   },
+   {
+    "number": "5.88",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     13
+    ],
+    "context": "- [[E-F5]] **Venue documents moved scores toward human ratings.** Primary evidence, not yet confirmed by a human. The paper and review form yielded a model mean recommend"
+   },
+   {
+    "number": "4.61",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     13
+    ],
+    "context": "- [[E-F5]] **Venue documents moved scores toward human ratings.** Primary evidence, not yet confirmed by a human. The paper and review form yielded a model mean recommend"
+   },
+   {
+    "number": "5.56",
+    "status": "found_in_extraction_only",
+    "pdf_pages": [],
+    "context": "- [[E-F5]] **Venue documents moved scores toward human ratings.** Primary evidence, not yet confirmed by a human. The paper and review form yielded a model mean recommend"
+   },
+   {
+    "number": "5.58",
+    "status": "found_in_extraction_only",
+    "pdf_pages": [],
+    "context": "- [[E-F7]] **Model recommendations were lower, but confidence higher.** Primary evidence. With all venue documents, the model's mean recommendation was 5.58 versus 5.92 f"
+   },
+   {
+    "number": "5.92",
+    "status": "found_in_extraction_only",
+    "pdf_pages": [],
+    "context": "- [[E-F7]] **Model recommendations were lower, but confidence higher.** Primary evidence. With all venue documents, the model's mean recommendation was 5.58 versus 5.92 f"
+   },
+   {
+    "number": "3.85",
+    "status": "found_in_extraction_only",
+    "pdf_pages": [],
+    "context": "- [[E-F7]] **Model recommendations were lower, but confidence higher.** Primary evidence. With all venue documents, the model's mean recommendation was 5.58 versus 5.92 f"
+   },
+   {
+    "number": "3.67",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     29
+    ],
+    "context": "- [[E-F7]] **Model recommendations were lower, but confidence higher.** Primary evidence. With all venue documents, the model's mean recommendation was 5.58 versus 5.92 f"
+   },
+   {
+    "number": "0",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     6,
+     14,
+     38,
+     40,
+     41
+    ],
+    "context": "- [[E-F9]] **Judges differed on which reviews explained scores better.** Primary evidence, not yet confirmed by a human. On the 0 to 5 scale, experts rated model reviews "
+   },
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     5,
+     6,
+     7,
+     8,
+     9,
+     11,
+     12,
+     14,
+     15,
+     17,
+     33,
+     34,
+     35,
+     40,
+     41
+    ],
+    "context": "- [[E-F9]] **Judges differed on which reviews explained scores better.** Primary evidence, not yet confirmed by a human. On the 0 to 5 scale, experts rated model reviews "
+   },
+   {
+    "number": "4.76",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     14
+    ],
+    "context": "- [[E-F9]] **Judges differed on which reviews explained scores better.** Primary evidence, not yet confirmed by a human. On the 0 to 5 scale, experts rated model reviews "
+   },
+   {
+    "number": "4.80",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     14
+    ],
+    "context": "- [[E-F9]] **Judges differed on which reviews explained scores better.** Primary evidence, not yet confirmed by a human. On the 0 to 5 scale, experts rated model reviews "
+   },
+   {
+    "number": "4.65",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     14
+    ],
+    "context": "- [[E-F9]] **Judges differed on which reviews explained scores better.** Primary evidence, not yet confirmed by a human. On the 0 to 5 scale, experts rated model reviews "
+   },
+   {
+    "number": "4.27",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     14
+    ],
+    "context": "- [[E-F9]] **Judges differed on which reviews explained scores better.** Primary evidence, not yet confirmed by a human. On the 0 to 5 scale, experts rated model reviews "
+   },
+   {
+    "number": "4.79",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     14
+    ],
+    "context": "- [[E-F10]] **Both judges rated model revision guidance higher.** Primary evidence, not yet confirmed by a human. Experts rated model reviews 4.79 and human reviews 4.66 "
+   },
+   {
+    "number": "4.66",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     14
+    ],
+    "context": "- [[E-F10]] **Both judges rated model revision guidance higher.** Primary evidence, not yet confirmed by a human. Experts rated model reviews 4.79 and human reviews 4.66 "
+   },
+   {
+    "number": "4.27",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     14
+    ],
+    "context": "- [[E-F10]] **Both judges rated model revision guidance higher.** Primary evidence, not yet confirmed by a human. Experts rated model reviews 4.79 and human reviews 4.66 "
+   },
+   {
+    "number": "4.14",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     14
+    ],
+    "context": "- [[E-F10]] **Both judges rated model revision guidance higher.** Primary evidence, not yet confirmed by a human. Experts rated model reviews 4.79 and human reviews 4.66 "
+   },
+   {
+    "number": "4.68",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     14
+    ],
+    "context": "- [[E-F11]] **Judges differed on which reviews were more specific.** Primary evidence, not yet confirmed by a human. Experts rated model reviews 4.68 and human reviews 4."
+   },
+   {
+    "number": "4.53",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     14
+    ],
+    "context": "- [[E-F11]] **Judges differed on which reviews were more specific.** Primary evidence, not yet confirmed by a human. Experts rated model reviews 4.68 and human reviews 4."
+   },
+   {
+    "number": "4.95",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     14
+    ],
+    "context": "- [[E-F11]] **Judges differed on which reviews were more specific.** Primary evidence, not yet confirmed by a human. Experts rated model reviews 4.68 and human reviews 4."
+   },
+   {
+    "number": "4.97",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     14
+    ],
+    "context": "- [[E-F11]] **Judges differed on which reviews were more specific.** Primary evidence, not yet confirmed by a human. Experts rated model reviews 4.68 and human reviews 4."
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     4,
+     5,
+     6,
+     7,
+     10,
+     12,
+     13,
+     14,
+     15,
+     17,
+     18,
+     30,
+     31,
+     33,
+     34,
+     35,
+     36,
+     38,
+     40,
+     41
+    ],
+    "context": "- [[E-F12]] **Model scores disagreed more often toward rejection.** Primary evidence. Against mean human ratings, the model had 4 false rejections versus 1 false acceptan"
+   },
+   {
+    "number": "1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     8,
+     9,
+     17,
+     33,
+     34,
+     35,
+     38,
+     40,
+     41
+    ],
+    "context": "- [[E-F12]] **Model scores disagreed more often toward rejection.** Primary evidence. Against mean human ratings, the model had 4 false rejections versus 1 false acceptan"
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     8,
+     9,
+     10,
+     12,
+     14,
+     15,
+     17,
+     24,
+     33,
+     34,
+     35,
+     38,
+     40,
+     41
+    ],
+    "context": "- [[E-F12]] **Model scores disagreed more often toward rejection.** Primary evidence. Against mean human ratings, the model had 4 false rejections versus 1 false acceptan"
+   },
+   {
+    "number": "7",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     9,
+     11,
+     12,
+     14,
+     15,
+     17,
+     19,
+     23,
+     24,
+     33,
+     34,
+     35,
+     40,
+     41
+    ],
+    "context": "- [[E-F12]] **Model scores disagreed more often toward rejection.** Primary evidence. Against mean human ratings, the model had 4 false rejections versus 1 false acceptan"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     4,
+     5,
+     6,
+     7,
+     10,
+     12,
+     13,
+     14,
+     15,
+     17,
+     18,
+     30,
+     31,
+     33,
+     34,
+     35,
+     36,
+     38,
+     40,
+     41
+    ],
+    "context": "- [[E-F12]] **Model scores disagreed more often toward rejection.** Primary evidence. Against mean human ratings, the model had 4 false rejections versus 1 false acceptan"
+   },
+   {
+    "number": "6,",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     8,
+     12,
+     14,
+     15,
+     18,
+     29,
+     33,
+     34,
+     35,
+     38,
+     40,
+     41
+    ],
+    "context": "- [[E-F12]] **Model scores disagreed more often toward rejection.** Primary evidence. Against mean human ratings, the model had 4 false rejections versus 1 false acceptan"
+   },
+   {
+    "number": "22",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     14,
+     15,
+     17,
+     24,
+     40
+    ],
+    "context": "- [[E-F12]] **Model scores disagreed more often toward rejection.** Primary evidence. Against mean human ratings, the model had 4 false rejections versus 1 false acceptan"
+   },
+   {
+    "number": "8",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     8,
+     9,
+     23,
+     24,
+     30,
+     31,
+     33,
+     34,
+     35,
+     38,
+     40,
+     41
+    ],
+    "context": "- [[E-F12]] **Model scores disagreed more often toward rejection.** Primary evidence. Against mean human ratings, the model had 4 false rejections versus 1 false acceptan"
+   },
+   {
+    "number": "3.67",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     29
+    ],
+    "context": "- [[E-F15]] **The model found more shared points with humans.** Primary evidence. The model matched an average of 3.67 points between model and human reviews, compared wi"
+   },
+   {
+    "number": "3.05",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     29
+    ],
+    "context": "- [[E-F15]] **The model found more shared points with humans.** Primary evidence. The model matched an average of 3.67 points between model and human reviews, compared wi"
+   },
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     5,
+     6,
+     7,
+     8,
+     9,
+     11,
+     12,
+     14,
+     15,
+     17,
+     33,
+     34,
+     35,
+     40,
+     41
+    ],
+    "context": "- [[E-F17]] **Submitted user ratings were all high.** Primary evidence, not yet confirmed by a human. Users gave model reviews scores of 5 to 7 on a scale of 1 to 7 (Figu"
+   },
+   {
+    "number": "7",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     9,
+     11,
+     12,
+     14,
+     15,
+     17,
+     19,
+     23,
+     24,
+     33,
+     34,
+     35,
+     40,
+     41
+    ],
+    "context": "- [[E-F17]] **Submitted user ratings were all high.** Primary evidence, not yet confirmed by a human. Users gave model reviews scores of 5 to 7 on a scale of 1 to 7 (Figu"
+   },
+   {
+    "number": "1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     8,
+     9,
+     17,
+     33,
+     34,
+     35,
+     38,
+     40,
+     41
+    ],
+    "context": "- [[E-F17]] **Submitted user ratings were all high.** Primary evidence, not yet confirmed by a human. Users gave model reviews scores of 5 to 7 on a scale of 1 to 7 (Figu"
+   },
+   {
+    "number": "7",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     9,
+     11,
+     12,
+     14,
+     15,
+     17,
+     19,
+     23,
+     24,
+     33,
+     34,
+     35,
+     40,
+     41
+    ],
+    "context": "- [[E-F17]] **Submitted user ratings were all high.** Primary evidence, not yet confirmed by a human. Users gave model reviews scores of 5 to 7 on a scale of 1 to 7 (Figu"
+   },
+   {
+    "number": "2.83",
+    "status": "found_in_extraction_only",
+    "pdf_pages": [],
+    "context": "- [[E-F8]] **The fully prompted model rated novelty higher.** Secondary evidence, not yet confirmed by a human. Technical novelty and significance averaged 2.83 for the m"
+   },
+   {
+    "number": "2.64",
+    "status": "found_in_extraction_only",
+    "pdf_pages": [],
+    "context": "- [[E-F8]] **The fully prompted model rated novelty higher.** Secondary evidence, not yet confirmed by a human. Technical novelty and significance averaged 2.83 for the m"
+   },
+   {
+    "number": "2.86",
+    "status": "found_in_extraction_only",
+    "pdf_pages": [],
+    "context": "- [[E-F8]] **The fully prompted model rated novelty higher.** Secondary evidence, not yet confirmed by a human. Technical novelty and significance averaged 2.83 for the m"
+   },
+   {
+    "number": "2.67",
+    "status": "found_in_extraction_only",
+    "pdf_pages": [],
+    "context": "- [[E-F8]] **The fully prompted model rated novelty higher.** Secondary evidence, not yet confirmed by a human. Technical novelty and significance averaged 2.83 for the m"
+   },
+   {
+    "number": "2.81",
+    "status": "found_in_extraction_only",
+    "pdf_pages": [],
+    "context": "- [[E-F8]] **The fully prompted model rated novelty higher.** Secondary evidence, not yet confirmed by a human. Technical novelty and significance averaged 2.83 for the m"
+   },
+   {
+    "number": "3.22",
+    "status": "found_in_extraction_only",
+    "pdf_pages": [],
+    "context": "- [[E-F8]] **The fully prompted model rated novelty higher.** Secondary evidence, not yet confirmed by a human. Technical novelty and significance averaged 2.83 for the m"
+   },
+   {
+    "number": "7,",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     9,
+     11,
+     12,
+     14,
+     15,
+     17,
+     19,
+     23,
+     24,
+     33,
+     34,
+     35,
+     40,
+     41
+    ],
+    "context": "- [[E-F14]] **The model spotted a flipped inequality.** Secondary evidence. For one report, the model gave the original 7, the version with changed equations 5, and the v"
+   },
+   {
+    "number": "5,",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     5,
+     6,
+     7,
+     8,
+     9,
+     11,
+     12,
+     14,
+     15,
+     17,
+     33,
+     34,
+     35,
+     40,
+     41
+    ],
+    "context": "- [[E-F14]] **The model spotted a flipped inequality.** Secondary evidence. For one report, the model gave the original 7, the version with changed equations 5, and the v"
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     8,
+     9,
+     10,
+     12,
+     14,
+     15,
+     17,
+     24,
+     33,
+     34,
+     35,
+     38,
+     40,
+     41
+    ],
+    "context": "- [[E-F14]] **The model spotted a flipped inequality.** Secondary evidence. For one report, the model gave the original 7, the version with changed equations 5, and the v"
+   },
+   {
+    "number": "0.214",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     29
+    ],
+    "context": "- [[E-F16]] **Review overlap sets had limited similarity.** Secondary evidence, not yet confirmed by a human. Weighted Jaccard similarity, which compares shared points wi"
+   }
+  ],
+  "quotes": [
+   {
+    "quote": "however, they require yearly updates.",
+    "found": true,
+    "pdf_pages": [
+     7
+    ],
+    "printed_pages": [
+     null
+    ],
+    "cited_printed": null,
+    "page_ok": null
+   },
+   {
+    "quote": "These venue-dependent documents result in our review score distributions being similar to human distributions and yielding quality reviews u",
+    "found": true,
+    "pdf_pages": [
+     7
+    ],
+    "printed_pages": [
+     null
+    ],
+    "cited_printed": null,
+    "page_ok": null
+   },
+   {
+    "quote": "different people may prefer different reviews",
+    "found": true,
+    "pdf_pages": [
+     7
+    ],
+    "printed_pages": [
+     null
+    ],
+    "cited_printed": null,
+    "page_ok": null
+   },
+   {
+    "quote": "A problem with applying the prediction of human preferences to reviews is that different people may prefer different reviews.",
+    "found": true,
+    "pdf_pages": [
+     7
+    ],
+    "printed_pages": [
+     null
+    ],
+    "cited_printed": null,
+    "page_ok": null
+   },
+   {
+    "quote": "longer, more detailed responses are preferred irrespective of quality",
+    "found": true,
+    "pdf_pages": [
+     5
+    ],
+    "printed_pages": [
+     null
+    ],
+    "cited_printed": null,
+    "page_ok": null
+   },
+   {
+    "quote": "The ability of the LLM also varies for different papers.",
+    "found": true,
+    "pdf_pages": [
+     15
+    ],
+    "printed_pages": [
+     null
+    ],
+    "cited_printed": null,
+    "page_ok": null
+   },
+   {
+    "quote": "however, they were skewed to higher values compared with the human distributions for confidence.",
+    "found": true,
+    "pdf_pages": [
+     13
+    ],
+    "printed_pages": [
+     null
+    ],
+    "cited_printed": null,
+    "page_ok": null
+   },
+   {
+    "quote": "A few responses suggest that certain sections, such as correctness, could benefit from more detailed explanations or elaboration.",
+    "found": true,
+    "pdf_pages": [
+     11
+    ],
+    "printed_pages": [
+     null
+    ],
+    "cited_printed": null,
+    "page_ok": null
+   },
+   {
+    "quote": "the risk of LLMs favoring results from similar LLMs",
+    "found": true,
+    "pdf_pages": [
+     42
+    ],
+    "printed_pages": [
+     null
+    ],
+    "cited_printed": null,
+    "page_ok": null
+   },
+   {
+    "quote": "detecting cases in which the authors needed to follow expected norms.",
+    "found": true,
+    "pdf_pages": [
+     7
+    ],
+    "printed_pages": [
+     null
+    ],
+    "cited_printed": null,
+    "page_ok": null
+   }
+  ],
+  "embeds": [],
+  "summary": {
+   "present": true,
+   "words": 115,
+   "in_range": true,
+   "citations": 0,
+   "ok": true
+  },
+  "tables": [
+   {
+    "line": 40,
+    "status": "checked",
+    "table": "3",
+    "pdf_page": 10,
+    "printed_page": null,
+    "cells": 10,
+    "matched": 10,
+    "by_result": {
+     "exact": 10
+    },
+    "mismatches": [],
+    "parser_used": "mineru",
+    "error": null
+   }
+  ],
+  "style": [
+   {
+    "rule": "heading_missing",
+    "detail": "### ❓ Questions"
+   }
+  ],
+  "cited_numbers": [
+   {
+    "status": "uncited",
+    "numbers": [
+     "1",
+     "2,"
+    ],
+    "sentence": "**GPT-4 Turbo.** Wrote reviews and judged pairs of reviews (Tables 1 and 2, p. 5)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "1,"
+    ],
+    "sentence": "**Claude 3 Opus.** Wrote comparison reviews (Table 1, p. 5)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "150",
+     "3,"
+    ],
+    "sentence": "**Sample.** Five experts received 150 reports with two anonymous reviews per report (Section 3, p. 4)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "0.558",
+     "0.501",
+     "0.277",
+     "1,"
+    ],
+    "sentence": "Bradley-Terry scores from expert preferences were 0.558 for GPT-4 Turbo, 0.501 for humans, and 0.277 for Command R+ (Table 1, p. 5)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "0.000",
+     "-0.522",
+     "1,"
+    ],
+    "sentence": "Claude 3 Opus was the reference at 0.000, and Gemini Pro scored -0.522 (Table 1, p. 5)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "73",
+     "27",
+     "4,"
+    ],
+    "sentence": "In direct comparisons, experts chose human reviews 73% of the time and GPT-4 Turbo reviews 27% (Figure 4, p. 4)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "1",
+     "2,"
+    ],
+    "sentence": "GPT-4 Turbo and humans ranked first and second with both judges, but Command R+ moved from third with experts to last with the model (Tables 1 and 2, p. 5)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "60",
+     "40",
+     "5,"
+    ],
+    "sentence": "In direct comparisons, GPT-4 Turbo chose human reviews 60% of the time and its own reviews 40% (Figure 5, p. 5)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "7.21",
+     "5.88",
+     "14,"
+    ],
+    "sentence": "The paper and review form yielded a model mean recommendation of 7.21, compared with 5.88 for humans (Figure 14, p. 13)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "4.61",
+     "5.56",
+     "14,"
+    ],
+    "sentence": "Adding area chair guidelines lowered the model mean to 4.61, and adding prior conference statistics brought it to 5.56 (Figure 14, p. 13)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "5.58",
+     "5.92",
+     "31,"
+    ],
+    "sentence": "With all venue documents, the model's mean recommendation was 5.58 versus 5.92 for humans (Figure 31, p. 36)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "3.85",
+     "3.67",
+     "31,"
+    ],
+    "sentence": "Its mean confidence was 3.85 versus 3.67 for humans (Figure 31, p. 36)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "0",
+     "5",
+     "4.76",
+     "4.80",
+     "5,"
+    ],
+    "sentence": "On the 0 to 5 scale, experts rated model reviews 4.76 and human reviews 4.80 for explaining scores (Table 5, p. 14)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "4.65",
+     "4.27",
+     "5,"
+    ],
+    "sentence": "The model judge rated model reviews 4.65 and human reviews 4.27 on the same task (Table 5, p. 14)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "4.79",
+     "4.66",
+     "5,"
+    ],
+    "sentence": "Experts rated model reviews 4.79 and human reviews 4.66 for guiding revisions (Table 5, p. 14)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "4.27",
+     "4.14",
+     "5,"
+    ],
+    "sentence": "The model judge rated model reviews 4.27 and human reviews 4.14 on the same task (Table 5, p. 14)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "4.68",
+     "4.53",
+     "5,"
+    ],
+    "sentence": "Experts rated model reviews 4.68 and human reviews 4.53 for report-specific content (Table 5, p. 14)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "4.95",
+     "4.97",
+     "5,"
+    ],
+    "sentence": "The model judge rated model reviews 4.95 and human reviews 4.97 on the same task (Table 5, p. 14)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "4",
+     "1",
+     "3",
+     "7"
+    ],
+    "sentence": "Against mean human ratings, the model had 4 false rejections versus 1 false acceptance at thresholds of at most 3 and at least 7 (Appendix E, p. 14)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "4",
+     "6,",
+     "22",
+     "8"
+    ],
+    "sentence": "At thresholds of at most 4 and at least 6, it had 22 false rejections versus 8 false acceptances (Appendix E, p. 14)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "3.67",
+     "3.05"
+    ],
+    "sentence": "The model matched an average of 3.67 points between model and human reviews, compared with 3.05 between human reviews (Appendix I, p. 29)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "5",
+     "7",
+     "1",
+     "7",
+     "10,"
+    ],
+    "sentence": "Users gave model reviews scores of 5 to 7 on a scale of 1 to 7 (Figure 10, p. 11)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "2.83",
+     "2.64",
+     "2.86",
+     "2.67",
+     "30,"
+    ],
+    "sentence": "Technical novelty and significance averaged 2.83 for the model versus 2.64 for humans, and empirical novelty averaged 2.86 versus 2.67 (Figure 30, p. 36)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "2.81",
+     "3.22",
+     "30,"
+    ],
+    "sentence": "Correctness went the other way, at 2.81 versus 3.22 (Figure 30, p. 36)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "7,",
+     "5,",
+     "3"
+    ],
+    "sentence": "For one report, the model gave the original 7, the version with changed equations 5, and the version with overclaiming 3 (Appendix G, p. 15)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "0.214"
+    ],
+    "sentence": "Weighted Jaccard similarity, which compares shared points with all points while weighting match strength, averaged 0.214 across pairs of overlap sets (Appendix I, p. unnu"
+   }
+  ],
+  "table_count": {
+   "tables": 1,
+   "ok": true
+  },
+  "judge": {
+   "model": "gemini-4-neon",
+   "prompt": "src-judge-v1",
+   "verdicts": {
+    "E-F1": {
+     "id": "E-F1",
+     "verdict": "supported",
+     "reason": "All five Bradley-Terry scores, rankings, and Claude 3 Opus as the 0.000 reference match Table 1 in the node, numbers list, and spans."
+    },
+    "E-F2": {
+     "id": "E-F2",
+     "verdict": "supported",
+     "reason": "The 73% human versus 27% GPT-4 Turbo head-to-head expert preference win rates match Figure 4 in the node and numbers list."
+    },
+    "E-F3": {
+     "id": "E-F3",
+     "verdict": "supported",
+     "reason": "The matching top two ranks for GPT-4 Turbo and humans and Command R+ dropping from third under experts to last under the model judge match Tables 1 and 2 in the material."
+    },
+    "E-F4": {
+     "id": "E-F4",
+     "verdict": "supported",
+     "reason": "The 60% human versus 40% own-review head-to-head preference rates for GPT-4 Turbo as judge match Figure 5 in the node and numbers list."
+    },
+    "E-F5": {
+     "id": "E-F5",
+     "verdict": "partly",
+     "reason": "The bullet states \"Venue documents moved scores toward human ratings\" and jumps from 7.21 to \"Adding area chair guidelines lowered the model mean to 4.61\", omitting intermediate prompts P2 (7.58) and P3 (7.62) that the finding reports as moving scores further above the 5.88 human mean before P4."
+    },
+    "E-F7": {
+     "id": "E-F7",
+     "verdict": "supported",
+     "reason": "The mean recommendation scores (5.58 vs. 5.92) and confidence scores (3.85 vs. 3.67) for GPT-4 with all venue documents versus humans match Figure 31 in the node and numbers list."
+    },
+    "E-F9": {
+     "id": "E-F9",
+     "verdict": "supported",
+     "reason": "The 0 to 5 scale ratings for explaining scores from experts (4.76 vs. 4.80) and the model judge (4.65 vs. 4.27) match Table 5 in the node, numbers list, and spans."
+    },
+    "E-F10": {
+     "id": "E-F10",
+     "verdict": "supported",
+     "reason": "The ratings for guiding revisions from experts (4.79 vs. 4.66) and the model judge (4.27 vs. 4.14) match Table 5 in the node, numbers list, and spans."
+    },
+    "E-F11": {
+     "id": "E-F11",
+     "verdict": "supported",
+     "reason": "The ratings for report-specific content from experts (4.68 vs. 4.53) and the model judge (4.95 vs. 4.97) match Table 5 in the node, numbers list, and spans."
+    },
+    "E-F12": {
+     "id": "E-F12",
+     "verdict": "supported",
+     "reason": "Both threshold comparisons against mean human ratings (4 false rejections vs. 1 false acceptance at <=3 and >=7; 22 vs. 8 at <=4 and >=6) match the node, numbers list, and spans."
+    },
+    "E-F13": {
+     "id": "E-F13",
+     "verdict": "supported",
+     "reason": "The relative penalty ranking for overclaiming versus technical edits and the note that some edits left scores unchanged or raised them match the node and finding."
+    },
+    "E-F15": {
+     "id": "E-F15",
+     "verdict": "supported",
+     "reason": "The mean matched points (3.67 human-model vs. 3.05 human-human) and the note that the same model generated and judged the reviews match the node, numbers list, and notes."
+    },
+    "E-F17": {
+     "id": "E-F17",
+     "verdict": "supported",
+     "reason": "The observed user rating range of 5 to 7 on a 1 to 7 scale and the absence of a human-review comparison match Figure 10 in the node, numbers list, and spans."
+    },
+    "E-F6": {
+     "id": "E-F6",
+     "verdict": "supported",
+     "reason": "Higher model confidence and lower report correctness relative to human reviewers across the venue prompts match the node and finding."
+    },
+    "E-F8": {
+     "id": "E-F8",
+     "verdict": "supported",
+     "reason": "The Figure 30 means for technical novelty and significance (2.83 vs. 2.64), empirical novelty (2.86 vs. 2.67), and correctness (2.81 vs. 3.22) match the node and numbers list."
+    },
+    "E-F14": {
+     "id": "E-F14",
+     "verdict": "supported",
+     "reason": "The scores for the original report (7), modified equations (5), and overclaiming (3), as well as the detection of the flipped inequality in the proof, match the node, numbers list, and spans."
+    },
+    "E-F16": {
+     "id": "E-F16",
+     "verdict": "supported",
+     "reason": "The average weighted Jaccard similarity of 0.214 across human-only and human-model overlap-set pairs matches the node, numbers list, and spans."
+    },
+    "E-F18": {
+     "id": "E-F18",
+     "verdict": "supported",
+     "reason": "Each listed NeurIPS year (12,345 and 10,411) exceeding each listed ICLR year (7,404 and 4,955) as corpus counts matches Table 3 in the node, numbers list, and spans."
+    }
+   },
+   "run": true
+  }
+ },
+ "page_parts": {
+  "quality_export": true,
+  "node_notes": {
+   "Q-Q1": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How do LLM-generated peer reviews compare to human-generated peer reviews in quality",
+    "label": "QUE Q-Q1 - How do LLM-generated peer reviews compare to human-generated peer reviews in quality",
+    "prose": "How does the quality of model-written peer reviews compare with that of human-written reviews?"
+   },
+   "Q-Q2": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How closely do LLMs agree with human evaluators when ranking peer reviews",
+    "label": "QUE Q-Q2 - How closely do LLMs agree with human evaluators when ranking peer reviews",
+    "prose": "How closely do model judges and human judges agree when they rank peer reviews?"
+   },
+   "Q-Q3": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How well can LLMs predict which of two LLM-generated reviews people will prefer",
+    "label": "QUE Q-Q3 - How well can LLMs predict which of two LLM-generated reviews people will prefer",
+    "prose": "How well can a model predict which of two model-written reviews people will prefer?"
+   },
+   "Q-Q4": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How well can LLMs identify errors in research reports",
+    "label": "QUE Q-Q4 - How well can LLMs identify errors in research reports",
+    "prose": "Which errors and omissions in research reports can models identify?"
+   },
+   "Q-Q5": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How closely do LLM review scores match human review scores",
+    "label": "QUE Q-Q5 - How closely do LLM review scores match human review scores",
+    "prose": "How closely do model review scores match human review scores?"
+   },
+   "Q-Q6": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How well can LLMs review research reports",
+    "label": "QUE Q-Q6 - How well can LLMs review research reports",
+    "prose": "How well can models review research reports?"
+   },
+   "Q-Q7": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How do users rate LLM-generated peer reviews",
+    "label": "QUE Q-Q7 - How do users rate LLM-generated peer reviews",
+    "prose": "How do users rate model-written peer reviews?"
+   },
+   "E-F1": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Experts ranked GPT-4 Turbo first overall",
+    "label": "EVD E-F1 - In blind review comparisons for 150 OpenReview research reports, experts ranked GPT-4 Turbo ahead of humans, Command R+, Claude 3 Opus, and Gemini Pro (Bard) (Bradley-Terry scores 0.558 vs. 0.501, 0.277, 0.000, and -0.522).",
+    "headline": "Experts ranked GPT-4 Turbo first overall",
+    "level": "Primary evidence",
+    "result": "Bradley-Terry scores from expert preferences were 0.558 for GPT-4 Turbo, 0.501 for humans, and 0.277 for Command R+ (Table 1, p. 5). Claude 3 Opus was the reference at 0.000, and Gemini Pro scored -0.522 (Table 1, p. 5)."
+   },
+   "E-F2": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Experts preferred human reviews head-to-head",
+    "label": "EVD E-F2 - GPT-4 Turbo reviews ranked first overall but lost to human reviews when experts compared the two head-to-head (win rates 27% vs. 73%).",
+    "headline": "Experts preferred human reviews head-to-head",
+    "level": "Primary evidence, not yet confirmed by a human",
+    "result": "In direct comparisons, experts chose human reviews 73% of the time and GPT-4 Turbo reviews 27% (Figure 4, p. 4)."
+   },
+   "E-F3": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - The model judge matched the top ranks",
+    "label": "EVD E-F3 - GPT-4 Turbo judging reviews of 150 OpenReview research reports ranked itself above humans, Claude 3 Opus, Gemini Pro (Bard), and Command R+ (Bradley-Terry scores 0.179, 0.119, 0.000, -0.819, and -1.267).",
+    "headline": "The model judge matched the top ranks",
+    "level": "Primary evidence",
+    "result": "GPT-4 Turbo and humans ranked first and second with both judges, but Command R+ moved from third with experts to last with the model (Tables 1 and 2, p. 5)."
+   },
+   "E-F4": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - The model judge also preferred human reviews head-to-head",
+    "label": "EVD E-F4 - GPT-4 Turbo judging reviews of 150 OpenReview research reports preferred human reviews to its own, but preferred its own to Claude 3 Opus, Command R+, and Gemini Pro (Bard) (own win rates 40% vs. humans; 67%, 73%, and 80% vs. the models).",
+    "headline": "The model judge also preferred human reviews head-to-head",
+    "level": "Primary evidence, not yet confirmed by a human",
+    "result": "In direct comparisons, GPT-4 Turbo chose human reviews 60% of the time and its own reviews 40% (Figure 5, p. 5)."
+   },
+   "E-F5": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Venue documents moved scores toward human ratings",
+    "label": "EVD E-F5 - GPT-4 reviewing conference research reports scored them above humans with the first prompts, below humans after adding area chair guidelines, and closest with prior conference statistics (means 7.21, 7.58, 7.62, 4.61, and 5.56 vs. 5.88).",
+    "headline": "Venue documents moved scores toward human ratings",
+    "level": "Primary evidence, not yet confirmed by a human",
+    "result": "The paper and review form yielded a model mean recommendation of 7.21, compared with 5.88 for humans (Figure 14, p. 13). Adding area chair guidelines lowered the model mean to 4.61, and adding prior conference statistics brought it to 5.56 (Figure 14, p. 13)."
+   },
+   "E-F7": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Model recommendations were lower, but confidence higher",
+    "label": "EVD E-F7 - GPT-4 reviewing conference research reports with all venue documents gave slightly lower recommendations but higher confidence scores than humans (mean recommendation 5.58 vs. 5.92; confidence 3.85 vs. 3.67).",
+    "headline": "Model recommendations were lower, but confidence higher",
+    "level": "Primary evidence",
+    "result": "With all venue documents, the model's mean recommendation was 5.58 versus 5.92 for humans (Figure 31, p. 36). Its mean confidence was 3.85 versus 3.67 for humans (Figure 31, p. 36)."
+   },
+   "E-F9": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Judges differed on which reviews explained scores better",
+    "label": "EVD E-F9 - GPT-4 reviews of a random 5% of conference research reports explained scores slightly less well than human reviews to experts but better to GPT-4 (mean ratings on a 0-5 scale 4.76 vs. 4.80 from experts; 4.65 vs. 4.27 from GPT-4).",
+    "headline": "Judges differed on which reviews explained scores better",
+    "level": "Primary evidence, not yet confirmed by a human",
+    "result": "On the 0 to 5 scale, experts rated model reviews 4.76 and human reviews 4.80 for explaining scores (Table 5, p. 14). The model judge rated model reviews 4.65 and human reviews 4.27 on the same task (Table 5, p. 14)."
+   },
+   "E-F10": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Both judges rated model revision guidance higher",
+    "label": "EVD E-F10 - GPT-4 reviews of a random 5% of conference research reports scored slightly higher than human reviews for guiding revisions with both judges (mean ratings on a 0-5 scale 4.79 vs. 4.66 from experts; 4.27 vs. 4.14 from GPT-4).",
+    "headline": "Both judges rated model revision guidance higher",
+    "level": "Primary evidence, not yet confirmed by a human",
+    "result": "Experts rated model reviews 4.79 and human reviews 4.66 for guiding revisions (Table 5, p. 14). The model judge rated model reviews 4.27 and human reviews 4.14 on the same task (Table 5, p. 14)."
+   },
+   "E-F11": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Judges differed on which reviews were more specific",
+    "label": "EVD E-F11 - GPT-4 reviews of a random 5% of conference research reports scored higher than human reviews for paper-specific content with experts but lower with GPT-4 (means on a 0-5 scale 4.68 vs. 4.53 from experts; 4.95 vs. 4.97 from GPT-4).",
+    "headline": "Judges differed on which reviews were more specific",
+    "level": "Primary evidence, not yet confirmed by a human",
+    "result": "Experts rated model reviews 4.68 and human reviews 4.53 for report-specific content (Table 5, p. 14). The model judge rated model reviews 4.95 and human reviews 4.97 on the same task (Table 5, p. 14)."
+   },
+   "E-F12": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Model scores disagreed more often toward rejection",
+    "label": "EVD E-F12 - GPT-4 reviewing conference research reports made more false rejections than false acceptances against mean human ratings (4 vs. 1 with accept at 7 or higher and reject at 3 or lower; 22 vs. 8 with accept at 6 or higher and reject at 4 or lower).",
+    "headline": "Model scores disagreed more often toward rejection",
+    "level": "Primary evidence",
+    "result": "Against mean human ratings, the model had 4 false rejections versus 1 false acceptance at thresholds of at most 3 and at least 7 (Appendix E, p. 14). At thresholds of at most 4 and at least 6, it had 22 false rejections versus 8 false acceptances (Appendix E, p. 14)."
+   },
+   "E-F13": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Overclaiming drew larger penalties than technical errors",
+    "label": "EVD E-F13 - The model reviewing edited research reports penalized overclaiming most and technical errors least relative to the originals, though some edits left scores unchanged or raised them (mean changes about -3.4 vs. -1.7 points).",
+    "headline": "Overclaiming drew larger penalties than technical errors",
+    "level": "Primary evidence, not yet confirmed by a human",
+    "result": "Compared with original reports, edits adding overclaiming drew the largest mean score penalty, while technical edits drew the smallest. Some edits left scores unchanged or increased them."
+   },
+   "E-F15": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - The model found more shared points with humans",
+    "label": "EVD E-F15 - GPT-4 matching summary points in reviews of research reports found more overlap between its own reviews and human reviews than between human reviews (means 3.67 vs. 3.05 points; standard deviations 1.58 vs. 1.56).",
+    "headline": "The model found more shared points with humans",
+    "level": "Primary evidence",
+    "result": "The model matched an average of 3.67 points between model and human reviews, compared with 3.05 between human reviews (Appendix I, p. 29). The same model wrote the automated reviews and judged which points matched."
+   },
+   "E-F17": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Submitted user ratings were all high",
+    "label": "EVD E-F17 - OpenReviewer reviews scored at the high end of the user feedback scale on Papers with Reviews, with no human review comparison (observed scores 5-7 on a 1-7 scale).",
+    "headline": "Submitted user ratings were all high",
+    "level": "Primary evidence, not yet confirmed by a human",
+    "result": "Users gave model reviews scores of 5 to 7 on a scale of 1 to 7 (Figure 10, p. 11). The survey included no comparison with human-written reviews."
+   },
+   "E-F6": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Prompt changes did not remove higher model confidence",
+    "label": "EVD E-F6 - GPT-4 reviewing research reports across P1-P5 scored correctness lower and confidence higher than humans, and scored both novelty measures higher except at P4 (correctness 2.74-3.07 vs. 3.18; confidence 3.80-3.86 vs. 3.67).",
+    "headline": "Prompt changes did not remove higher model confidence",
+    "level": "Secondary evidence, not yet confirmed by a human",
+    "result": "Across the venue prompts, the model rated its confidence higher and report correctness lower than human reviewers did."
+   },
+   "E-F8": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - The fully prompted model rated novelty higher",
+    "label": "EVD E-F8 - GPT-4 reviewing conference research reports with all venue documents scored correctness lower and novelty higher than humans (mean correctness 2.81 vs. 3.22; technical novelty 2.83 vs. 2.64; empirical novelty 2.86 vs. 2.67).",
+    "headline": "The fully prompted model rated novelty higher",
+    "level": "Secondary evidence, not yet confirmed by a human",
+    "result": "Technical novelty and significance averaged 2.83 for the model versus 2.64 for humans, and empirical novelty averaged 2.86 versus 2.67 (Figure 30, p. 36). Correctness went the other way, at 2.81 versus 3.22 (Figure 30, p. 36)."
+   },
+   "E-F14": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - The model spotted a flipped inequality",
+    "label": "EVD E-F14 - GPT-4 reviewing one research report flagged a flipped inequality and scored edits below the original (7 vs. 5 for deleting related work, removing citations or changing equations; 4 for removing baseline comparisons; 3 for overclaiming).",
+    "headline": "The model spotted a flipped inequality",
+    "level": "Secondary evidence",
+    "result": "For one report, the model gave the original 7, the version with changed equations 5, and the version with overclaiming 3 (Appendix G, p. 15). The review flagged the reversed inequality in the changed proof."
+   },
+   "E-F16": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Review overlap sets had limited similarity",
+    "label": "EVD E-F16 - GPT-4 matched review summary points to compare what human reviewer pairs had in common with what human and model reviewer pairs had in common (weighted Jaccard similarity across all overlap-set pairs mean 0.214, range 0.17-0.26).",
+    "headline": "Review overlap sets had limited similarity",
+    "level": "Secondary evidence, not yet confirmed by a human",
+    "result": "Weighted Jaccard similarity, which compares shared points with all points while weighting match strength, averaged 0.214 across pairs of overlap sets (Appendix I, p. 29). These sets came from human-only and human–model comparisons."
+   },
+   "E-F18": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - The NeurIPS collections were larger than ICLR's",
+    "label": "EVD E-F18 - The open-review dataset contained more research reports per NeurIPS year than per ICLR year (NeurIPS 2023 12,345; NeurIPS 2022 10,411; ICLR 2024 7,404; ICLR 2023 4,955).",
+    "headline": "The NeurIPS collections were larger than ICLR's",
+    "level": "Tertiary evidence",
+    "result": "Each listed NeurIPS year contributed more reports than either listed ICLR year. These are corpus counts, not the number of reports in the preference experiment."
+   },
+   "C-C2": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - When the LLM had information about past editorial decisions, its review scores broadly resembled those of human",
+    "label": "CLM C-C2 - When the LLM had information about past editorial decisions, its review scores broadly resembled those of human reviewers.",
+    "prose": "Past conference statistics and venue guidance brought the model's average recommendation closer to the human average. Similar averages did not mean the model agreed with humans on individual reports."
+   },
+   "C-C3": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - LLM reviewers detect some problems, such as overclaiming, better than others",
+    "label": "CLM C-C3 - LLM reviewers detect some problems, such as overclaiming, better than others.",
+    "prose": "The model responded more consistently to overclaiming than to technical mistakes or departures from expected research norms."
+   },
+   "C-C4": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - Users who gave feedback generally rated OpenReviewer reviews as very good to exceptional",
+    "label": "CLM C-C4 - Users who gave feedback generally rated OpenReviewer reviews as very good to exceptional.",
+    "prose": "Users who submitted feedback rated the automated reviews from very good to exceptional. The paper does not establish how representative those users were."
+   },
+   "V-V1": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Venue guidance needs upkeep",
+    "label": "CVT V-V1 - The venue documents used to bring LLM review scores closer to human scores need yearly updates.",
+    "quote": "\"These venue-dependent documents result in our review score distributions being similar to human distributions and yielding quality reviews using the full range of scores; however, they require yearly updates.\" (p. 7)",
+    "headline": "Venue guidance needs upkeep",
+    "prose": "The documents used to align reviews with venue standards need yearly updates. \"however, they require yearly updates.\" is part of the authors' longer observation:"
+   },
+   "V-V2": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Preferences depend on the judge",
+    "label": "CVT V-V2 - Predictions of which review people will prefer may not generalize because different people can prefer different reviews.",
+    "quote": "\"A problem with applying the prediction of human preferences to reviews is that different people may prefer different reviews.\" (p. 7)",
+    "headline": "Preferences depend on the judge",
+    "prose": "A prediction trained on one set of preferences may not transfer to another readership. \"different people may prefer different reviews\" appears in the authors' statement:"
+   },
+   "V-V3": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Order and length can sway judges",
+    "label": "CVT V-V3 - LLM evaluators can favor the first option or a longer review regardless of quality.",
+    "quote": "\"longer, more detailed responses are preferred irrespective of quality\" (p. 5)",
+    "headline": "Order and length can sway judges",
+    "prose": "A model judge can favor a review for how it is presented rather than what it says."
+   },
+   "V-V4": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Error detection varied by report",
+    "label": "CVT V-V4 - GPT-4 often gave high confidence scores despite uneven error detection across papers and a tendency to miss ethical concerns and technical errors.",
+    "quote": "\"The ability of the LLM also varies for different papers.\" (p. 15)",
+    "headline": "Error detection varied by report",
+    "prose": "High stated confidence did not establish that the model had checked technical or ethical issues."
+   },
+   "V-V5": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Calibration did not fix confidence",
+    "label": "CVT V-V5 - Even with all venue documents, GPT-4 gave higher confidence ratings more often than human reviewers did.",
+    "quote": "\"however, they were skewed to higher values compared with the human distributions for confidence.\" (p. 13)",
+    "headline": "Calibration did not fix confidence",
+    "prose": "Even with all the venue documents, model confidence ratings remained higher than human confidence ratings."
+   },
+   "V-V6": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Some users wanted fuller explanations",
+    "label": "CVT V-V6 - Some users wanted more detailed explanations in review sections such as correctness.",
+    "quote": "\"A few responses suggest that certain sections, such as correctness, could benefit from more detailed explanations or elaboration.\" (p. 11)",
+    "headline": "Some users wanted fuller explanations",
+    "prose": "Positive overall ratings did not rule out requests for clearer reasoning about correctness."
+   },
+   "V-V7": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Model-only review introduces further risks",
+    "label": "CVT V-V7 - Relying on LLMs alone for peer review risks bias against some user groups, favoritism toward outputs from similar models, and false or fabricated information.",
+    "quote": "\"the risk of LLMs favoring results from similar LLMs\" (p. 42)",
+    "headline": "Model-only review introduces further risks",
+    "prose": "The authors warn about false information and favoritism when models review without human oversight."
+   },
+   "V-V8": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Missing research norms were harder to spot",
+    "label": "CVT V-V8 - GPT-4 struggled to identify when authors had not followed expected scientific norms.",
+    "quote": "\"detecting cases in which the authors needed to follow expected norms.\" (p. 7)",
+    "headline": "Missing research norms were harder to spot",
+    "prose": "A review that flags exaggerated claims may still miss departures from expected practice."
+   }
+  },
+  "grounding": [
+   {
+    "cited": "table 1",
+    "file": "tyserAIDrivenReviewSystems2024-src-table1-p5.png",
+    "pdf_page": 5,
+    "bbox": [
+     69.6,
+     48.1,
+     276.9,
+     148.5
+    ],
+    "caption": "Table 1: Human preference ranking of reviewers.",
+    "method": "text blocks after the caption (no table box found), plus footnote lines",
+    "pixels": [
+     577,
+     280
+    ]
+   },
+   {
+    "cited": "table 3",
+    "error": "no table box found next to the caption"
+   },
+   {
+    "cited": "table 5",
+    "file": "tyserAIDrivenReviewSystems2024-src-table5-p14.png",
+    "pdf_page": 14,
+    "bbox": [
+     48.0,
+     108.1,
+     564.0,
+     240.3
+    ],
+    "caption": "Table 5: The human review evaluator evaluates human and P5 written reviews of papers. The human review writer is an ICLR 2023 reviewer. The LLM is GPT-4 with context P5. The evaluation is on a scale of 0-5 (0 being the worst, five the best). For the third question, a score of 0 indicates a content-free review.",
+    "method": "text blocks after the caption (no table box found), plus footnote lines",
+    "pixels": [
+     1434,
+     368
+    ]
+   },
+   {
+    "cited": "figure 4",
+    "file": "tyserAIDrivenReviewSystems2024-src-figure4-p4.png",
+    "pdf_page": 4,
+    "bbox": [
+     313.5,
+     411.8,
+     564.0,
+     637.5
+    ],
+    "caption": "Figure 4: Win rates between five reviewers (three closed LLMs, an open LLM, and a human reviewer) based on hu- man preferences.",
+    "method": "images and drawings next to the caption",
+    "pixels": [
+     697,
+     628
+    ]
+   },
+   {
+    "cited": "figure 5",
+    "file": "tyserAIDrivenReviewSystems2024-src-figure5-p5.png",
+    "pdf_page": 5,
+    "bbox": [
+     313.5,
+     48.0,
+     564.0,
+     273.7
+    ],
+    "caption": "Figure 5: Win rates between five reviewers (three closed LLMs, an open LLM, and a human reviewer) based on GPT 4 Turbo preferences.",
+    "method": "images and drawings next to the caption",
+    "pixels": [
+     697,
+     628
+    ]
+   },
+   {
+    "cited": "figure 10",
+    "file": "tyserAIDrivenReviewSystems2024-src-figure10-p11.png",
+    "pdf_page": 11,
+    "bbox": [
+     124.6,
+     350.0,
+     487.4,
+     545.6
+    ],
+    "caption": "Figure 10: User feedback: Histogram of the scores for the overall quality of the reviews.",
+    "method": "images and drawings next to the caption",
+    "pixels": [
+     1008,
+     544
+    ]
+   },
+   {
+    "cited": "figure 14",
+    "file": "tyserAIDrivenReviewSystems2024-src-figure14-p13.png",
+    "pdf_page": 13,
+    "bbox": [
+     48.0,
+     129.9,
+     564.0,
+     473.0
+    ],
+    "caption": "Figure 14: Ablation of in-context LLM review scores: Average and standard deviation scores of the human reviewers and LLM review for paper correctness, technical novelty and significance, empirical novelty and significance, overall recommendation score, and confidence. P1, P2, P3, P4, P5 ablate the increasing documents used in the GPT-4 context prompt. P1 includes the full paper text (P) and conference review form (RF). P2 adds the reviewer guide (RG). P3 adds the code of ethics (CE) and code of conduct (CC). P4 adds guidelines for the area chair (AC). P5 adds the statistics of the previous year’s conference.",
+    "method": "images and drawings next to the caption",
+    "pixels": [
+     1434,
+     955
+    ]
+   },
+   {
+    "cited": "figure 30",
+    "file": "tyserAIDrivenReviewSystems2024-src-figure30-p36.png",
+    "pdf_page": 36,
+    "bbox": [
+     48.0,
+     105.9,
+     564.0,
+     273.0
+    ],
+    "caption": "Figure 30: Comparison of score distributions of human reviews and GPT-4 with all documents (P5) for correctness, technical and empirical novelty, and significance.",
+    "method": "images and drawings next to the caption",
+    "pixels": [
+     1434,
+     465
+    ]
+   },
+   {
+    "cited": "figure 31",
+    "file": "tyserAIDrivenReviewSystems2024-src-figure31-p36.png",
+    "pdf_page": 36,
+    "bbox": [
+     48.0,
+     285.8,
+     564.0,
+     494.6
+    ],
+    "caption": "Figure 31: Comparison of score distributions of human reviews and GPT-4 with all documents (P5) for overall recommendation and confidence.",
+    "method": "images and drawings next to the caption",
+    "pixels": [
+     1434,
+     581
+    ]
+   }
+  ],
+  "grounding_placed": [
+   "table 1",
+   "table 5",
+   "figure 4",
+   "figure 5",
+   "figure 10",
+   "figure 14",
+   "figure 30",
+   "figure 31"
+  ],
+  "quality": {
+   "rows": 65,
+   "keys": [
+    "S-01",
+    "S-02",
+    "S-03",
+    "S-04",
+    "S-05",
+    "S-06",
+    "S-07",
+    "S-08",
+    "S-09",
+    "S-10",
+    "S-11",
+    "S-12",
+    "S-13",
+    "S-14",
+    "S-15",
+    "S-16",
+    "S-17",
+    "S-18",
+    "S-19",
+    "S-20",
+    "S-21",
+    "S-22",
+    "S-23",
+    "S-24",
+    "S-25",
+    "S-26",
+    "S-27",
+    "S-28",
+    "S-29",
+    "S-30",
+    "S-31",
+    "S-32",
+    "S-33",
+    "S-34",
+    "S-35",
+    "S-36",
+    "S-37",
+    "S-38",
+    "S-39",
+    "S-40",
+    "S-41",
+    "S-42",
+    "S-43",
+    "S-44",
+    "S-45",
+    "S-46",
+    "S-47",
+    "S-48",
+    "S-49",
+    "S-50",
+    "S-51",
+    "S-52",
+    "S-53",
+    "S-54",
+    "S-55",
+    "S-56",
+    "S-57",
+    "S-58",
+    "S-59",
+    "S-60",
+    "S-61",
+    "S-62",
+    "S-63",
+    "S-64",
+    "S-65"
+   ],
+   "quotes_not_located": []
+  },
+  "embeds_resolved": [
+   {
+    "embed": "tyserAIDrivenReviewSystems2024-src-table1-p5.png",
+    "found": true
+   },
+   {
+    "embed": "tyserAIDrivenReviewSystems2024-src-figure4-p4.png",
+    "found": true
+   },
+   {
+    "embed": "tyserAIDrivenReviewSystems2024-src-figure5-p5.png",
+    "found": true
+   },
+   {
+    "embed": "tyserAIDrivenReviewSystems2024-src-figure14-p13.png",
+    "found": true
+   },
+   {
+    "embed": "tyserAIDrivenReviewSystems2024-src-figure31-p36.png",
+    "found": true
+   },
+   {
+    "embed": "tyserAIDrivenReviewSystems2024-src-table5-p14.png",
+    "found": true
+   },
+   {
+    "embed": "tyserAIDrivenReviewSystems2024-src-figure10-p11.png",
+    "found": true
+   },
+   {
+    "embed": "tyserAIDrivenReviewSystems2024-src-figure30-p36.png",
+    "found": true
+   }
+  ]
+ },
+ "timing_seconds": {
+  "src_write_wait": 0.0,
+  "src_judge_wait": 0.0,
+  "src_local": 24.1,
+  "src_paper": 24.1
+ }
+}

@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "signal": "human-baseline",
+      "rating": "partial",
+      "page": 9,
+      "quote_start": "As shown in Table 2, IAA improved across stages:",
+      "quote_end": "and from 0.566 to 0.662 at the sentence level.",
+      "locator": "Technical Validation, Inter-annotator agreement",
+      "reason": "The paper describes the four experts and quantifies their agreement on 30 trial pairs, but does not report a separate human benchmark evaluated on the same test set under the same scoring procedure as the models."
+    },
+    {
+      "signal": "spin",
+      "rating": "addressed",
+      "page": 13,
+      "quote_start": "Our baseline models show reasonable performance,",
+      "quote_end": "although there is room for improvement.",
+      "locator": "Strengths and Limitations",
+      "reason": "The abstract reports the measured scores, and the discussion presents the models as baselines that need external validation rather than as proven tools for judging guideline adherence."
+    },
+    {
+      "signal": "tripod-5e",
+      "rating": "partial",
+      "page": 11,
+      "quote_start": "We excluded term mentions with disjoint spans",
+      "quote_end": "are incompatible with a span prediction formulation for NER.",
+      "locator": "Technical Validation, Term-level prediction model",
+      "reason": "The paper explains span exclusions and negative sampling and acknowledges rare checklist labels, but does not describe how the imbalance among checklist labels was handled in sentence classification."
+    },
+    {
+      "signal": "tripod-6c",
+      "rating": "partial",
+      "page": 9,
+      "quote_start": "The input text consists of three sentences",
+      "quote_end": "prepended to the start of each sentence.",
+      "locator": "Technical Validation, Sentence-level prediction model",
+      "reason": "The paper reports the input format and five train-and-evaluate runs, but does not state the inference threshold used to turn sigmoid scores into checklist labels."
+    },
+    {
+      "signal": "tripod-7d",
+      "rating": "fully",
+      "page": 6,
+      "quote_start": "For the first 30 pairs of articles,",
+      "quote_end": "and any disagreements were resolved through discussion.",
+      "locator": "Methods, Data annotation and curation",
+      "reason": "The paper explains how expert judgments used as evaluation ground truth were guided, independently checked and reconciled for the first 30 pairs, and made by a single annotator for the remaining 70."
+    },
+    {
+      "signal": "tripod-14c",
+      "rating": "not-reported",
+      "page": 3,
+      "quote_start": "Detailed inclusion and exclusion criteria, along with",
+      "quote_end": "the search strategy, are located at https://osf.io/8rg4h/.",
+      "locator": "Methods, Trial selection",
+      "reason": "The paper links to search, screening, and annotation materials but does not identify an available protocol for this corpus and model evaluation study or state that no protocol exists."
+    }
+  ]
+}

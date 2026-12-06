@@ -1,0 +1,9 @@
+**Decision: cannot_verify.** This is not a pass, and the finding is probably wrong.
+
+```json
+{"checks": [{"id": "F13", "whole_quote": true, "quote_matches": true, "numbers_match": false, "direction_right": false, "overall": "cannot_verify", "unseen": "Column headers, which would show whether 4.8 is percent agreement or percent disagreement; the other JBI items' agreement values, which the 'lowest' ranking needs.", "reason": "The row reads 1 | .00 | 95.2 | .00 | 4.8, but the crop has no headers, so it cannot show which column is agreement. Because 95.2 + 4.8 = 100, 4.8 is probably the disagreement percentage and 95.2 the agreement (kappa .00 with 95.2% agreement is a known kappa paradox), which would make the finding's 'lowest crude agreement' claim wrong. Re-crop with the header row and the other items before accepting or rejecting."}]}
+```
+
+The GPT-6.2 Sol pass overlooked that the crop cannot show which column is agreement. It also noted that the rank across items is not visible, and the finding depends on that rank.
+
+I did not mark it `fail` because the crop does not show the headers, and the rules reserve `fail` for cases where the crop itself shows the finding is wrong. The low automatic score of 0.64 and the wide spread of 0.45 fit this doubt. If a wider crop confirms that 4.8 is the disagreement column, the finding should be rewritten to say 95.2% agreement with kappa .00, and the "lowest" claim dropped.

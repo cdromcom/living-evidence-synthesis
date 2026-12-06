@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F18",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The crop does not identify the citances as coming from SCitance, explicitly describe GPT-3.5's tendency to flip word meanings, or say that the minimal-edit prompt performed best.",
+      "reason": "Both highlighted quotes are complete and match, and they confirm the six prompts, twenty citances, and GPT-4's tendency to insert negation words rather than flip word meanings."
+    }
+  ]
+}

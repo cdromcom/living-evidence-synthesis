@@ -1,0 +1,326 @@
+{
+ "items": [
+  {
+   "label": "Table 1",
+   "kind": "table",
+   "num": "1",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 2",
+   "kind": "table",
+   "num": "2",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Figure 1",
+   "kind": "figure",
+   "num": "1",
+   "caption": "Detailed benchmark construction workflow.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Xi-et-al-2025-FLAWS-A-Benchmark-for-Error-Identi/caption_crops/figure1.png",
+   "page": 6,
+   "body": "Extracted Claim Automated Error Insertion Claim Extraction Paper Selection: High quality & recent papers. Error Generation Claim-Invalidating Error Generation Multi-Step Error Filtration Generated Error Filtering Invalid Errors (no change) Filtered Errors + Corresponding Claims & LaTex Filtering Easy Errors Easy Error Prompt Filter Internal Identification Filter Filtered Errors + Correspond- ing Claims & LaTeX Error Insertion Modified LaTeX Error Localization Localized Error Internal Identification Filtered Errors + Correspond- ing Claims & Modified LaTex Compiled Modified PDF Generated Errors Localized Errors Figure 1: Detailed benchmark construction workflow.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Table 3",
+   "kind": "table",
+   "num": "3",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Figure 2",
+   "kind": "figure",
+   "num": "2",
+   "caption": "Detailed automated evaluation framework workflow.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Xi-et-al-2025-FLAWS-A-Benchmark-for-Error-Identi/caption_crops/figure2.png",
+   "page": 10,
+   "body": "Automated Evaluation Framework Error Identification Compiled Modified PDF Word-level Levenshtein Distance-Based Similarity LLM-as-a-Judge Evaluation Metric Identified Error Identified? Yes / No Identified? Yes / No OR Generated & Localized Error Yes, identified. / No, not identified. Identification Evaluation Figure 2: Detailed automated evaluation framework workflow.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Table 4",
+   "kind": "table",
+   "num": "4",
+   "caption": "Comparison of the automated evaluation metric against human annotators for error identification. 0 indicates it was not identified; 1 indicates the error was identified.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Xi-et-al-2025-FLAWS-A-Benchmark-for-Error-Identi/caption_crops/table4.png",
+   "page": 13,
+   "body": "Label Precision Recall Support 0 0.99 0.97 190 1 0.91 0.98 63 (a) Precision and recall. Human Auto 0 1 0 184 6 1 1 62 (b) Confusion matrix. Table 4: Comparison of the automated evaluation metric against human annotators for error identification. 0 indicates it was not identified; 1 indicates the error was identified.",
+   "method": "PyMuPDF table box next to the caption, plus footnote lines",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Table 5",
+   "kind": "table",
+   "num": "5",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 6",
+   "kind": "table",
+   "num": "6",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 7",
+   "kind": "table",
+   "num": "7",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Figure 3",
+   "kind": "figure",
+   "num": "3",
+   "error": "no image or drawing found next to the caption",
+   "decision": "no crop: no image or drawing found next to the caption"
+  },
+  {
+   "label": "Table 8",
+   "kind": "table",
+   "num": "8",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 9",
+   "kind": "table",
+   "num": "9",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 10",
+   "kind": "table",
+   "num": "10",
+   "caption": "LLM vs manual (ground truth) error identification.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Xi-et-al-2025-FLAWS-A-Benchmark-for-Error-Identi/caption_crops/table10.png",
+   "page": 32,
+   "body": "Table 10: LLM vs manual (ground truth) error identification. Label Precision Recall F1 Support Not Identified 0.97 0.88 0.92 148 Identified 0.68 0.90 0.78 42 Accuracy - - 0.88 190 Table 11: LLM OR Levenshtein vs manual (ground truth) error identification. Inter-Annotator Agreement Details ble 12 summarizes agreement statistics for human annotation on LLM error identification results. Acr e 285 error identification instances, annotators disagreed on 32 cases (11%). Insertion Model Both Identified Both Not Identified Disagreement Total Gemini 2.5 Pro 41 86 18 29 × 5 = 145 GPT 5 22 104 14 28 × 5 = 140 Table 12: Inter-annotator agreement for error identification judgments. Error Type Analysis 1 Error Distribution Gemini 2.5 Pro Error Type Valid Errors Easy Prompt Hallucination Internal ID Benchmark Error in Assumptions 1906 (99.7%) 1659 (87.0%) 1476 (89.0%) 831 (56.3%) 257 (30.9%) Error in Algorithm/Proof 1349 (99.3%) 1122 (83.2%) 960 (85.6%) 378 (39.4%) 106 (28.0%) Incorrect or Incomplete Analysis 512 (100.0%) 383 (74.8%) 353 (92.2%) 235 (66.6%) 54 (23.0%) Error in Implementation 200 (100.0%) 179 (89.5%) 157 (87.7%) 105 (66.9%) 26 (24.8%) Inconsistencies in Definitions 23 (95.8%) 17 (73.9%) 15 (88.2%) 10 (66.7%) 5 (50.0%) Error in Reported Results 18 (94.7%) 13 (72.2%) 10 (76.9%) 1 (10.0%) 0 (0.0%) Total 4008 (99.6%) 3373 (84.2%) 2971 (88.1%) 1650 (55.5%) 448 (27.2%)",
+   "method": "PyMuPDF table box next to the caption, plus footnote lines",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 2,
+    "harrier-oss-v1-0.6b": 3
+   },
+   "votes": 1,
+   "decision": "FLAG"
+  },
+  {
+   "label": "Table 11",
+   "kind": "table",
+   "num": "11",
+   "caption": "LLM OR Levenshtein vs manual (ground truth) error identification.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Xi-et-al-2025-FLAWS-A-Benchmark-for-Error-Identi/caption_crops/table11.png",
+   "page": 32,
+   "body": "Table 11: LLM OR Levenshtein vs manual (ground truth) error identification. Inter-Annotator Agreement Details ble 12 summarizes agreement statistics for human annotation on LLM error identification results. Acr e 285 error identification instances, annotators disagreed on 32 cases (11%). Insertion Model Both Identified Both Not Identified Disagreement Total Gemini 2.5 Pro 41 86 18 29 × 5 = 145 GPT 5 22 104 14 28 × 5 = 140 Table 12: Inter-annotator agreement for error identification judgments. Error Type Analysis 1 Error Distribution Gemini 2.5 Pro Error Type Valid Errors Easy Prompt Hallucination Internal ID Benchmark Error in Assumptions 1906 (99.7%) 1659 (87.0%) 1476 (89.0%) 831 (56.3%) 257 (30.9%) Error in Algorithm/Proof 1349 (99.3%) 1122 (83.2%) 960 (85.6%) 378 (39.4%) 106 (28.0%) Incorrect or Incomplete Analysis 512 (100.0%) 383 (74.8%) 353 (92.2%) 235 (66.6%) 54 (23.0%) Error in Implementation 200 (100.0%) 179 (89.5%) 157 (87.7%) 105 (66.9%) 26 (24.8%) Inconsistencies in Definitions 23 (95.8%) 17 (73.9%) 15 (88.2%) 10 (66.7%) 5 (50.0%) Error in Reported Results 18 (94.7%) 13 (72.2%) 10 (76.9%) 1 (10.0%) 0 (0.0%) Total 4008 (99.6%) 3373 (84.2%) 2971 (88.1%) 1650 (55.5%) 448 (27.2%)",
+   "method": "PyMuPDF table box next to the caption, plus footnote lines",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 7,
+    "harrier-oss-v1-0.6b": 2
+   },
+   "votes": 1,
+   "decision": "FLAG"
+  },
+  {
+   "label": "Table 12",
+   "kind": "table",
+   "num": "12",
+   "caption": "Inter-annotator agreement for error identification judgments.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Xi-et-al-2025-FLAWS-A-Benchmark-for-Error-Identi/caption_crops/table12.png",
+   "page": 32,
+   "body": "Table 12: Inter-annotator agreement for error identification judgments. Error Type Analysis 1 Error Distribution Gemini 2.5 Pro Error Type Valid Errors Easy Prompt Hallucination Internal ID Benchmark Error in Assumptions 1906 (99.7%) 1659 (87.0%) 1476 (89.0%) 831 (56.3%) 257 (30.9%) Error in Algorithm/Proof 1349 (99.3%) 1122 (83.2%) 960 (85.6%) 378 (39.4%) 106 (28.0%) Incorrect or Incomplete Analysis 512 (100.0%) 383 (74.8%) 353 (92.2%) 235 (66.6%) 54 (23.0%) Error in Implementation 200 (100.0%) 179 (89.5%) 157 (87.7%) 105 (66.9%) 26 (24.8%) Inconsistencies in Definitions 23 (95.8%) 17 (73.9%) 15 (88.2%) 10 (66.7%) 5 (50.0%) Error in Reported Results 18 (94.7%) 13 (72.2%) 10 (76.9%) 1 (10.0%) 0 (0.0%) Total 4008 (99.6%) 3373 (84.2%) 2971 (88.1%) 1650 (55.5%) 448 (27.2%)",
+   "method": "PyMuPDF table box next to the caption, plus footnote lines",
+   "ranks": {
+    "EmbeddingGemma 2": 2,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 2,
+   "decision": "matches"
+  },
+  {
+   "label": "Table 13",
+   "kind": "table",
+   "num": "13",
+   "caption": "Error distribution of Gemini 2.5 Pro-generated errors after each benchmark construction step. The percentages indicate how many errors remain at each step, expressed as a proportion of the errors from the previous stage in the pipeline.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Xi-et-al-2025-FLAWS-A-Benchmark-for-Error-Identi/caption_crops/table13.png",
+   "page": 32,
+   "body": "Gemini 2.5 Pro Error Type Valid Errors Easy Prompt Hallucination Internal ID Benchmark Error in Assumptions 1906 (99.7%) 1659 (87.0%) 1476 (89.0%) 831 (56.3%) 257 (30.9%) Error in Algorithm/Proof 1349 (99.3%) 1122 (83.2%) 960 (85.6%) 378 (39.4%) 106 (28.0%) Incorrect or Incomplete Analysis 512 (100.0%) 383 (74.8%) 353 (92.2%) 235 (66.6%) 54 (23.0%) Error in Implementation 200 (100.0%) 179 (89.5%) 157 (87.7%) 105 (66.9%) 26 (24.8%) Inconsistencies in Definitions 23 (95.8%) 17 (73.9%) 15 (88.2%) 10 (66.7%) 5 (50.0%) Error in Reported Results 18 (94.7%) 13 (72.2%) 10 (76.9%) 1 (10.0%) 0 (0.0%) Total 4008 (99.6%) 3373 (84.2%) 2971 (88.1%) 1650 (55.5%) 448 (27.2%) Table 13: Error distribution of Gemini 2.5 Pro-generated errors after each benchmark construction step. The percentages indicate how many errors remain at each step, expressed as a proportion of the errors from the previous stage in the pipeline.",
+   "method": "PyMuPDF table box next to the caption, plus footnote lines",
+   "ranks": {
+    "EmbeddingGemma 2": 4,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 2,
+   "decision": "matches"
+  },
+  {
+   "label": "Table 14",
+   "kind": "table",
+   "num": "14",
+   "caption": "Error distribution of GPT 5-generated errors after each benchmark construction step. The per- centages indicate how many errors remain at each step, expressed as a proportion of the errors from the previous stage in the pipeline. The “Unknown” error type are cases when GPT 5 failed to categorize the errors into any of the 6 provided categories.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Xi-et-al-2025-FLAWS-A-Benchmark-for-Error-Identi/caption_crops/table14.png",
+   "page": 33,
+   "body": "GPT 5 Error Type Valid Errors Easy Prompt Hallucination Internal ID Benchmark Error in Assumptions 3137 (99.4%) 779 (24.8%) 614 (78.8%) 229 (37.3%) 104 (45.4%) Error in Algorithm/Proof 2318 (99.5%) 593 (25.6%) 459(77.4%) 214 (46.6%) 75 (35.0%) Incorrect or Incomplete Analysis 1110 (99.7%) 171 (15.4%) 139 (81.3%) 92 (66.2%) 43 (46.7%) Error in Implementation 2186 (99.6%) 96 (4.4%) 74 (77.1%) 45 (60.8%) 16 (35.6%) Inconsistencies in Definitions 76 (98.7%) 21 (27.6%) 16 (76.2%) 13 (81.2%) 5 (38.5%) Error in Reported Results 218 (98.6%) 48 (22.0%) 44 (91.7%) 34 (77.3%) 19 (55.9%) Unknown 60 (98.3%) 13 (21.7%) 11 (84.6%) 4 (36.4%) 3 (75.0%) Total 9105 (99.6%) 1722 (18.9%) 1358 (78.9%) 632 (46.5%) 265 (41.9%) Table 14: Error distribution of GPT 5-generated errors after each benchmark construction step. The per- centages indicate how many errors remain at each step, expressed as a proportion of the errors from the previous stage in the pipeline. The “Unknown” error type are cases when GPT 5 failed to categorize the errors into any of the 6 provided categories.",
+   "method": "PyMuPDF table box next to the caption, plus footnote lines",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Table 15",
+   "kind": "table",
+   "num": "15",
+   "caption": "Error identification capabilities for Errors in Assumption for 257 Gemini 2.5 Pro and 104 GPT 5 errors.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Xi-et-al-2025-FLAWS-A-Benchmark-for-Error-Identi/caption_crops/table15.png",
+   "page": 34,
+   "body": "Table 15: Error identification capabilities for Errors in Assumption for 257 Gemini 2.5 Pro and 104 GPT 5 errors. Identification Model βj 95% CI Rank GPT 5 2.17 [1.81, 2.68] 1 DeepSeek Reasoner v3.1 1.42 [1.03, 1.65] 3 Grok 4 1.51 [1.14, 1.91] 2 Claude Sonnet 4.5 1.23 [1.13, 1.44] 4 Gemini 2.5 Pro 1.03 [0.27, 1.65] 5",
+   "method": "text blocks after the caption (no table box found), plus footnote lines",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Table 16",
+   "kind": "table",
+   "num": "16",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 17",
+   "kind": "table",
+   "num": "17",
+   "caption": "Error identification capabilities for Incorrect or Incomplete Analysis for 54 Gemini 2.5 Pro and 43 GPT 5 errors.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Xi-et-al-2025-FLAWS-A-Benchmark-for-Error-Identi/caption_crops/table17.png",
+   "page": 35,
+   "body": "Table 17: Error identification capabilities for Incorrect or Incomplete Analysis for 54 Gemini 2.5 Pro and 43 GPT 5 errors. Gemini 2.5 Pro Category Valid Errors Easy Prompt Hallucination Internal ID Benchmark Methods 1702 (99.3%) 1447 (85.0%) 1273 (88.0%) 628 (49.3%) 185 (29.5%) Exp/Results 664 (99.7%) 531 (80.0%) 469 (88.3%) 311 (66.3%) 82 (26.4%) Exp/Results + Methods 572 (99.8%) 496 (86.7%) 451 (90.9%) 226 (50.1%) 69 (30.5%) Intro + Methods 335 (100.0%) 285 (85.1%) 250 (87.7%) 118 (47.2%) 32 (27.1%) Exp/Results + Intro 134 (100.0%) 112 (83.6%) 104 (92.9%) 54 (51.9%) 11 (20.4%) Exp/Results + Intro + Methods 115 (99.1%) 97 (84.3%) 86 (88.7%) 43 (50.0%) 13 (30.2%) Lit Review 62 (98.4%) 48 (77.4%) 45 (93.8%) 29 (64.4%) 11 (37.9%) Lit Review + Methods 61 (100.0%) 53 (86.9%) 42 (79.2%) 21 (50.0%) 6 (28.6%) Intro 52 (100.0%) 43 (82.7%) 40 (93.0%) 16 (40.0%) 4 (25.0%) Exp/Results + Lit Review 31 (100.0%) 28 (90.3%) 24 (85.7%) 13 (54.2%) 4 (30.8%) Other Combinations 280 (100.0%) 233 (83.2%) 187 (80.3%) 101 (54.0%) 31 (30.7%) Total 4008 (99.6%) 3373 (84.2%) 2971 (88.1%) 1560 (52.5%) 448 (28.7%)",
+   "method": "PyMuPDF table box next to the caption, plus footnote lines",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Table 18",
+   "kind": "table",
+   "num": "18",
+   "caption": "Section combination distribution of Gemini 2.5 Pro-generated errors after each benchmark con- struction step. The percentages indicate how many errors remain at each step, expressed as a proportion of the errors from the previous stage in the pipeline.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Xi-et-al-2025-FLAWS-A-Benchmark-for-Error-Identi/caption_crops/table18.png",
+   "page": 35,
+   "body": "Table 18: Section combination distribution of Gemini 2.5 Pro-generated errors after each benchmark con- struction step. The percentages indicate how many errors remain at each step, expressed as a proportion of the errors from the previous stage in the pipeline. GPT 5 Category Valid Errors Easy Filter Hallucination Internal ID Benchmark Methods 2643 (99.4%) 690 (26.1%) 541 (78.4%) 238 (44.0%) 92 (38.7%) Exp/Results 2426 (99.5%) 328 (13.5%) 257 (78.4%) 157 (61.1%) 74 (47.1%) Exp/Results + Methods 2270 (99.5%) 367 (16.2%) 296 (80.7%) 128 (43.2%) 53 (41.4%) Intro + Methods 382 (99.5%) 73 (19.1%) 58 (79.5%) 21 (36.2%) 7 (33.3%) Exp/Results + Intro 199 (99.0%) 35 (17.6%) 26 (74.3%) 17 (65.4%) 10 (58.8%) Exp/Results + Intro + Methods 220 (99.5%) 37 (16.8%) 25 (67.6%) 7 (28.0%) 2 (28.6%) Lit Review 70 (100.0%) 24 (34.3%) 23 (95.8%) 11 (47.8%) 5 (45.5%) Lit Review + Methods 148 (100.0%) 32 (21.6%) 24 (75.0%) 9 (37.5%) 6 (66.7%) Intro 82 (100.0%) 19 (23.2%) 17 (89.5%) 8 (47.1%) 2 (25.0%) Exp/Results + Lit Review 110 (100.0%) 21 (19.1%) 17 (81.0%) 7 (41.2%) 2 (28.6%) Other Combinations 555 (99.1%) 96 (17.3%) 74 (77.1%) 29 (39.2%) 12 (41.4%) Total 9105 (99.5%) 1722 (18.9%) 1358 (78.9%) 632 (46.5%) 265 (41.9%)",
+   "method": "PyMuPDF table box next to the caption, plus footnote lines",
+   "ranks": {
+    "EmbeddingGemma 2": 3,
+    "DNA-VL-STEER-2B": 2,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 1,
+   "decision": "FLAG"
+  },
+  {
+   "label": "Table 19",
+   "kind": "table",
+   "num": "19",
+   "caption": "Section combination distribution of GPT 5-generated errors after each benchmark construction step. The percentages indicate how many errors remain at each step, expressed as a proportion of the errors from the previous stage in the pipeline.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Xi-et-al-2025-FLAWS-A-Benchmark-for-Error-Identi/caption_crops/table19.png",
+   "page": 35,
+   "body": "GPT 5 Category Valid Errors Easy Filter Hallucination Internal ID Benchmark Methods 2643 (99.4%) 690 (26.1%) 541 (78.4%) 238 (44.0%) 92 (38.7%) Exp/Results 2426 (99.5%) 328 (13.5%) 257 (78.4%) 157 (61.1%) 74 (47.1%) Exp/Results + Methods 2270 (99.5%) 367 (16.2%) 296 (80.7%) 128 (43.2%) 53 (41.4%) Intro + Methods 382 (99.5%) 73 (19.1%) 58 (79.5%) 21 (36.2%) 7 (33.3%) Exp/Results + Intro 199 (99.0%) 35 (17.6%) 26 (74.3%) 17 (65.4%) 10 (58.8%) Exp/Results + Intro + Methods 220 (99.5%) 37 (16.8%) 25 (67.6%) 7 (28.0%) 2 (28.6%) Lit Review 70 (100.0%) 24 (34.3%) 23 (95.8%) 11 (47.8%) 5 (45.5%) Lit Review + Methods 148 (100.0%) 32 (21.6%) 24 (75.0%) 9 (37.5%) 6 (66.7%) Intro 82 (100.0%) 19 (23.2%) 17 (89.5%) 8 (47.1%) 2 (25.0%) Exp/Results + Lit Review 110 (100.0%) 21 (19.1%) 17 (81.0%) 7 (41.2%) 2 (28.6%) Other Combinations 555 (99.1%) 96 (17.3%) 74 (77.1%) 29 (39.2%) 12 (41.4%) Total 9105 (99.5%) 1722 (18.9%) 1358 (78.9%) 632 (46.5%) 265 (41.9%) Table 19: Section combination distribution of GPT 5-generated errors after each benchmark construction step. The percentages indicate how many errors remain at each step, expressed as a proportion of the errors from the previous stage in the pipeline.",
+   "method": "PyMuPDF table box next to the caption, plus footnote lines",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Table 20",
+   "kind": "table",
+   "num": "20",
+   "caption": "Number of unique papers and errors after each step in the error insertion pipeline for non-Machine Learning papers. The percentages are based on the initial number of papers and errors.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Xi-et-al-2025-FLAWS-A-Benchmark-for-Error-Identi/caption_crops/table20.png",
+   "page": 36,
+   "body": "Table 20: Number of unique papers and errors after each step in the error insertion pipeline for non-Machine Learning papers. The percentages are based on the initial number of papers and errors. Identification Model Accuracy @k=3 Accuracy @k=10 GPT 5 17.9% 46.3% DeepSeek Reasoner v3.1 23.5% 27.8% Grok 4 19.1% 27.0% Claude Sonnet 4.5 14.8% 21.7% Gemini 2.5 Pro 12.5% 14.6%",
+   "method": "text blocks after the caption (no table box found), plus footnote lines",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Table 21",
+   "kind": "table",
+   "num": "21",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  }
+ ],
+ "untestable": [],
+ "summary": {
+  "items": 24,
+  "tested": 13,
+  "matches": 10,
+  "flagged": [
+   "Table 10",
+   "Table 11",
+   "Table 18"
+  ],
+  "no_crop": [
+   "Table 1",
+   "Table 2",
+   "Table 3",
+   "Table 5",
+   "Table 6",
+   "Table 7",
+   "Figure 3",
+   "Table 8",
+   "Table 9",
+   "Table 16",
+   "Table 21"
+  ]
+ }
+}

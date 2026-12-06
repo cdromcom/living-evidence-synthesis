@@ -1,0 +1,536 @@
+```json
+{
+  "checks": [
+    {
+      "node": "E-F1",
+      "details": [
+        {
+          "detail": "GPT-4o zero-shot assessed novelty in 1,684 NovBench NLP research reports",
+          "verdict": "supported",
+          "words": "1,684 EMNLP 2023 NLP paper–review pairs in NovBench; GPT-4o 3.6983 0.2332 0.6595 0.6979"
+        },
+        {
+          "detail": "outscored GPT-5 across all four metrics (relevance 3.6983 vs. 3.2772; coverage 0.2332 vs. 0.1591; clarity 0.6595 vs. 0.6209; correctness 0.6979 vs. 0.4830)",
+          "verdict": "supported",
+          "words": "GPT-4o 3.6983 0.2332 0.6595 0.6979; GPT-5 3.2772 0.1591 0.6209 0.4830"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F2",
+      "details": [
+        {
+          "detail": "GPT-4o assessed novelty in 1,684 NovBench NLP research reports with few-shot prompting",
+          "verdict": "supported",
+          "words": "1,684 EMNLP 2023 NLP paper–review pairs in NovBench; 11 general-purpose LLMs with 2-shot prompting"
+        },
+        {
+          "detail": "gaining coverage (0.2391 vs. 0.2332) and correctness (0.7091 vs. 0.6979) but losing relevance (3.5609 vs. 3.6983) versus zero-shot",
+          "verdict": "supported",
+          "words": "GPT-4o 3.6983 0.2332 0.6595 0.6979 3.5609 0.2391 0.6587 0.7091"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F3",
+      "details": [
+        {
+          "detail": "Gemini-2.5-flash assessed novelty in 1,684 NovBench NLP research reports with retrieval",
+          "verdict": "supported",
+          "words": "1,684 EMNLP 2023 NLP paper–review pairs in NovBench; RAG prompting"
+        },
+        {
+          "detail": "beating GPT-4o on relevance (3.5089 vs. 3.4481), coverage (0.2270 vs. 0.2237), and clarity (0.6682 vs. 0.6668) but losing on correctness (0.5923 vs. 0.6965)",
+          "verdict": "supported",
+          "words": "Gemini-2.5-flash ... 3.5089 0.2270 0.6682 0.5923; GPT-4o ... 3.4481 0.2237 0.6668 0.6965"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F4",
+      "details": [
+        {
+          "detail": "SEA-S and SEA-E assessed novelty in 1,684 NovBench NLP research reports",
+          "verdict": "supported",
+          "words": "1,684 EMNLP 2023 NLP paper–review pairs in NovBench; SEA-S; SEA-E"
+        },
+        {
+          "detail": "SEA-S beating SEA-E on zero-shot correctness (0.7162 vs. 0.6834) but trailing it on coverage (0.2576 vs. 0.2610)",
+          "verdict": "supported",
+          "words": "SEA-S 3.6304 0.2576 0.6630 0.7162; SEA-E 3.4259 0.2610 0.6497 0.6834"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F5",
+      "details": [
+        {
+          "detail": "Reviewer2 assessed novelty in 1,684 NovBench NLP research reports",
+          "verdict": "supported",
+          "words": "1,684 EMNLP 2023 NLP paper–review pairs in NovBench; Reviewer2"
+        },
+        {
+          "detail": "scored worse with retrieval than with zero-shot prompting (relevance 0.1556 vs. 1.8377; coverage 0.0000 vs. 0.0408; correctness 0.0709 vs. 0.4517)",
+          "verdict": "supported",
+          "words": "Reviewer2 1.8377 0.0408 0.4496 0.4517 0.9993 0.0013 0.3402 0.4083 0.1556 0.0000 0.0184 0.0709"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F6",
+      "details": [
+        {
+          "detail": "GPT-4o and DeepSeek-R1-8B zero-shot assessed novelty in 1,684 NovBench NLP research reports",
+          "verdict": "supported",
+          "words": "1,684 EMNLP 2023 NLP paper–review pairs in NovBench; Highest zero-shot general LLM Relevance (GPT-4o): 3.6983; Lowest zero-shot general LLM Relevance (DeepSeek-R1-8B): 2.9475"
+        },
+        {
+          "detail": "matching the introductions' novelty descriptions better than human reviewers did (relevance 3.6983 and 2.9475 vs. 2.7899)",
+          "verdict": "supported",
+          "words": "Alignment of novelty evaluations with introduction novelty descriptions (Relevance); Human 2.7899; we observe that Human achieves relatively lower scores on the Relevance metric"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F7",
+      "details": [
+        {
+          "detail": "GPT-4o and SEA-S assessed novelty in 1,684 NovBench NLP research reports",
+          "verdict": "supported",
+          "words": "1,684 EMNLP 2023 NLP paper–review pairs in NovBench; GPT-4o; SEA-S"
+        },
+        {
+          "detail": "compared with human reviewers, GPT-4o gave fewer negative and more neutral assessments",
+          "verdict": "supported",
+          "words": "GPT-4o exhibits a distribution similar to humans for positive evaluations, but produces fewer negative evaluations and more neutral ones."
+        },
+        {
+          "detail": "SEA-S gave more negative and fewer positive assessments",
+          "verdict": "supported",
+          "words": "In contrast, SEA-S displays the opposite trend: it produces substantially more negative and fewer positive evaluations."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F8",
+      "details": [
+        {
+          "detail": "Automatic metrics ranked paired novelty assessments for 100 NovBench NLP research reports",
+          "verdict": "supported",
+          "words": "we randomly selected 100 samples for human evaluation; Pairwise identification of the higher-quality LLM-generated novelty evaluation"
+        },
+        {
+          "detail": "agreed with 4 experts' majority preferences when there was a strict majority (78% agreement; Spearman rank correlation 0.61)",
+          "verdict": "supported",
+          "words": "Majority-voted pairwise quality preferences from 4 NLP experts; samples without strict majority excluded from agreement; Spearman ρ is 0.61, with p < 0.001; consistent with human preference (Agreement = 78%)"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F14",
+      "details": [
+        {
+          "detail": "GPT-4o and SEA-S assessed novelty in NovBench NLP research reports",
+          "verdict": "supported",
+          "words": "NovBench EMNLP 2023 papers classified by GPT-4o into resource and methodological subsets; SEA-S; GPT-4o"
+        },
+        {
+          "detail": "covered more reviewer points on resource than method reports (coverage 0.2668 vs. 0.2233 and 0.3025 vs. 0.2445, respectively)",
+          "verdict": "supported",
+          "words": "GPT-4o 3.7266 0.2668 0.6582 0.7094; GPT-4o 3.6899 0.2233 0.6599 0.6947; SEA-S 3.6402 0.3025 0.6656 0.7048; SEA-S 3.6270 0.2445 0.6622 0.7194"
+        },
+        {
+          "detail": "only GPT-4o was more correct on resource than method reports",
+          "verdict": "supported",
+          "words": "Correctness was higher on resource papers for GPT-4o (0.7094 vs. 0.6947) ... but slightly higher on methodological papers for SEA-S (0.7194 vs. 0.7048)"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F15",
+      "details": [
+        {
+          "detail": "Across 10 model and prompt combinations, novelty assessments of NovBench NLP research reports with reviewer disagreement",
+          "verdict": "supported",
+          "words": "5 LLMs across 10 model–prompt configurations; We select samples with substantial disagreement (confidence gap ≥ 3)"
+        },
+        {
+          "detail": "were closer to high-confidence than low-confidence reviews (cosine similarity gaps 0.0141-0.0429)",
+          "verdict": "supported",
+          "words": "SEA-E Zero 0.6597 0.6456 0.0141; GPT-5 RAG 0.6537 0.6108 0.0429; unit: cosine similarity"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F9",
+      "details": [
+        {
+          "detail": "Four NLP experts, the reference for NovBench's automatic metrics, agreed substantially with one another",
+          "verdict": "supported",
+          "words": "4 NLP experts; Human validation of NovBench automatic evaluation metrics; indicating substantial agreement"
+        },
+        {
+          "detail": "when judging 100 pairs of model-written novelty evaluations (Fleiss' kappa: 0.72)",
+          "verdict": "supported",
+          "words": "100 randomly sampled EMNLP 2023 paper novelty evaluations; The inter-annotator agreement, measured by Fleiss’ κ, reached 0.72"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F10",
+      "details": [
+        {
+          "detail": "GPT-3.5 assessed novelty in 1,684 EMNLP 2023 NLP research reports, keeping pace with GPT-4o and Gemini-2.5-flash",
+          "verdict": "supported",
+          "words": "1,684 EMNLP 2023 NLP paper–review pairs in NovBench; GPT-3.5 ... performed competitively with GPT-4o and Gemini-2.5-flash on EMNLP 2023"
+        },
+        {
+          "detail": "beating both in few-shot coverage and correctness (coverage: 0.246; correctness: 0.731)",
+          "verdict": "supported",
+          "words": "GPT-3.5 Few 3.505 0.246 0.660 0.731; GPT-3.5 Few actually surpassed GPT-4o Few (0.709) and Gemini-2.5-flash Few (0.659) in DistAcc and Coverage (0.246 vs. 0.240 and 0.236)"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F11",
+      "details": [
+        {
+          "detail": "GPT-3.5 and GPT-4o assessed novelty zero-shot and few-shot in 87 COLING 2020 NLP research reports",
+          "verdict": "supported",
+          "words": "COLING 2020 NLP papers (87 papers in NLPeer subset); GPT-3.5 and GPT-4o under zero-shot and few-shot prompting"
+        },
+        {
+          "detail": "with lower coverage and correctness than on EMNLP 2023 (coverage: 0.098-0.152; correctness: 0.555-0.623)",
+          "verdict": "supported",
+          "words": "GPT-3.5 Zero 3.611 0.098 0.664 0.578; GPT-3.5 Few 3.580 0.152 0.661 0.623; GPT-4o Zero 3.762 0.111 0.659 0.583; GPT-4o Few 3.580 0.118 0.658 0.555"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F12",
+      "details": [
+        {
+          "detail": "LLMs asked to finish NovBench peer review sentences verbatim always reported uncertainty rather than demonstrating exact recall of the human-written text",
+          "verdict": "supported",
+          "words": "Third, we test for verbatim memorization by prompting models to continue review sentences. In all cases, models respond that they are not certain about the continuation, suggesting the absence of exact recall."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F13",
+      "details": [
+        {
+          "detail": "GPT-4o assessed novelty in EMNLP 2023 NLP research reports with and without input edits",
+          "verdict": "supported",
+          "words": "NovBench EMNLP 2023 novelty descriptions; GPT-4o under zero-shot, few-shot, and RAG prompting with paraphrased ('change') and partially deleted ('del') inputs"
+        },
+        {
+          "detail": "partial deletion cut coverage with retrieval but barely changed correctness (coverage: 0.168 vs. 0.243; correctness: 0.687 vs. 0.684)",
+          "verdict": "supported",
+          "words": "GPT-4o RAG 3.460 0.243 0.665 0.684; GPT-4o RAG (del) 3.392 0.168 0.668 0.687"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F16",
+      "details": [
+        {
+          "detail": "GPT-5 used context prompts to find novelty claims in 87 COLING 2020 NLP research report introductions from NLPeer, leading tested models against reviewer labels",
+          "verdict": "supported",
+          "words": "introductions of the COLING 2020 papers sourced from NLPeer (Dycke et al., 2023), covering 87 papers; the context prompt strategy yielded the best performance across all models, with GPT-5 achieving the highest"
+        },
+        {
+          "detail": "accuracy: 0.89; reviewers' Cohen's kappa: 0.831",
+          "verdict": "supported",
+          "words": "achieving the highest Accuracy (0.89); achieving a Cohen’s κ inter-rater agreement of 0.831"
+        },
+        {
+          "detail": "F1 score: 0.84",
+          "verdict": "partly",
+          "words": "and Macro F1 score (0.84) — omits the 'Macro' qualifier"
+        }
+      ],
+      "overall": "minor",
+      "fix": "Specify 'Macro F1 score: 0.84' instead of 'F1 score: 0.84'."
+    },
+    {
+      "node": "E-F17",
+      "details": [
+        {
+          "detail": "GPT-4o-mini and GPT-5 zero-shot identified novelty judgments in 993 labeled peer review comments, beating Yuan et al.'s classifier and retrieval prompts",
+          "verdict": "supported",
+          "words": "493 comments ... 500 instances of non-novelty evaluations; GPT-4o-mini and GPT-5 achieved the best performance under the zero-shot prompting strategy; outperforming Yuan et al.'s deep learning baseline and RAG prompting"
+        },
+        {
+          "detail": "accuracy: 0.93",
+          "verdict": "supported",
+          "words": "registering the highest combined Accuracy (0.93)"
+        },
+        {
+          "detail": "F1 score: 0.93",
+          "verdict": "partly",
+          "words": "and Macro F1 score (0.93) — omits the 'Macro' qualifier"
+        }
+      ],
+      "overall": "minor",
+      "fix": "Specify 'Macro F1 score: 0.93' instead of 'F1 score: 0.93'."
+    },
+    {
+      "node": "E-F18",
+      "details": [
+        {
+          "detail": "Locally run open-source and specialized LLMs assessing novelty in 1,684 EMNLP 2023 NLP research reports",
+          "verdict": "supported",
+          "words": "1,684 EMNLP 2023 NLP paper–review pairs in NovBench; 16 locally run open-source and specialized LLMs"
+        },
+        {
+          "detail": "varied in total runtime across model sizes and hardware setups (5-70 hours per model)",
+          "verdict": "supported",
+          "words": "The total inference time per model, contingent upon its parameter size, ranged from 5 to 70 hours."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F19",
+      "details": [
+        {
+          "detail": "NovBench's 1,684 EMNLP 2023 NLP research reports had fewer novelty-description sentences per report than the 87 COLING 2020 reports (average sentences: 5.3 vs. 6.1; NovBench novelty evaluations per report: 7.7)",
+          "verdict": "supported",
+          "words": "COLING 2020 87 6.1 -; NovBench 1,684 5.3 7.7"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C1a",
+      "details": [
+        {
+          "detail": "Giving LLMs retrieved material alone does not make them reliable judges of research novelty",
+          "verdict": "supported",
+          "words": "These results indicate that retrieval augmentation or advanced prompting alone is insufficient to support genuine novelty understanding"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C1b",
+      "details": [
+        {
+          "detail": "The prompting strategies tested do not by themselves make LLMs reliable judges of research novelty",
+          "verdict": "supported",
+          "words": "These results indicate that retrieval augmentation or advanced prompting alone is insufficient to support genuine novelty understanding"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C2",
+      "details": [
+        {
+          "detail": "LLMs often focus on different novelty claims than human reviewers do",
+          "verdict": "supported",
+          "words": "Even when restricted to novelty descriptions from the introduction, LLMs emphasize points that diverge from those identified by human reviewers."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C3",
+      "details": [
+        {
+          "detail": "LLMs can clearly restate novelty claims without showing that they understand what makes the work new",
+          "verdict": "supported",
+          "words": "LLMs perform well on Clarity, effectively identifying key term and major contributions in novelty descriptions, largely due to strong information extraction capabilities rather than a deeper understanding of novelty."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C4a",
+      "details": [
+        {
+          "detail": "General-purpose LLMs give more favorable novelty feedback than LLMs fine-tuned on peer reviews",
+          "verdict": "partly",
+          "words": "general-purpose models tend to accommodate user expectations by generating more favorable feedback, whereas models fine-tuned on peer review data adopt a more critical stance — omits the hedging 'tend to'"
+        }
+      ],
+      "overall": "minor",
+      "fix": "Add hedging such as 'tend to give more favorable novelty feedback'."
+    },
+    {
+      "node": "C-C4b",
+      "details": [
+        {
+          "detail": "LLMs fine-tuned on peer reviews may invent criticisms when judging novelty",
+          "verdict": "supported",
+          "words": "models fine-tuned on peer review data adopt a more critical stance, sometimes excessively so, potentially leading them to overemphasize or even fabricate negative points."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C5",
+      "details": [
+        {
+          "detail": "Some LLMs fine-tuned on peer reviews struggle to follow novelty assessment instructions",
+          "verdict": "supported",
+          "words": "we observe that some models fine-tuned on peer review data exhibit severe instruction-following issues"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C6",
+      "details": [
+        {
+          "detail": "The contamination checks suggest that novelty scores do not mainly reflect prior exposure to the benchmark",
+          "verdict": "supported",
+          "words": "Results show that model performance is largely consistent across model generations and publication years, and remains stable under controlled input perturbations, suggesting that performance is not driven by memorization or temporal leakage."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C7",
+      "details": [
+        {
+          "detail": "NovBench's automatic metrics usually favor the same model-written novelty evaluations as human experts",
+          "verdict": "supported",
+          "words": "This result confirms that our metrics are capable of correctly identifying superior model-generated evaluation, consistent with human preference (Agreement = 78%)."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V1",
+      "details": [
+        {
+          "detail": "Using only research report introductions can leave out methods and results needed to judge novelty",
+          "verdict": "supported",
+          "words": "relying solely on this section, rather than the full paper text, may omit detailed content required to fully support the evaluation."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V2",
+      "details": [
+        {
+          "detail": "The available COLING and EMNLP peer reviews mostly cover accepted research reports, which can skew the benchmark",
+          "verdict": "supported",
+          "words": "sourced from COLING and EMNLP proceedings, where the readily available peer review text predominantly corresponds to accepted papers, potentially introducing selection bias."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V3",
+      "details": [
+        {
+          "detail": "A benchmark drawn from a few NLP conferences may not generalize to venues with different review criteria",
+          "verdict": "supported",
+          "words": "our benchmark is constructed from a limited set of NLP venues, which may restrict its generalizability to broader research domains, as conferences such as ICLR and NeurIPS adopt different review formats, scoring rubrics, and cover broader interdisciplinary areas."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V4",
+      "details": [
+        {
+          "detail": "The benchmark tests simple prompts, not advanced prompting or multi-agent review",
+          "verdict": "supported",
+          "words": "we employ relatively simple prompt engineering strategies and do not explore more advanced prompting techniques or multi-agent architectures."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V5",
+      "details": [
+        {
+          "detail": "The benchmark uses human review comments without accounting for how confident reviewers are in their judgments",
+          "verdict": "supported",
+          "words": "the credibility of reviewer comments remains an important concern, and we do not incorporate numerical scores (e.g., confidence scores) into the analysis."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V6",
+      "details": [
+        {
+          "detail": "The analysis pools different kinds of novelty",
+          "verdict": "supported",
+          "words": "our analysis does not distinguish between different types of novelty."
+        },
+        {
+          "detail": "so it cannot show how well models judge methodological novelty on its own",
+          "verdict": "partly",
+          "words": "although EMNLP places greater emphasis on methodological novelty, our analysis does not distinguish between different types of novelty — the span states EMNLP emphasizes methodological novelty as context rather than specifically claiming methodological novelty cannot be isolated (and Appendix H.2 / F14 separates methodological vs. resource papers)"
+        }
+      ],
+      "overall": "minor",
+      "fix": "Reframe as: The main analysis does not distinguish between different types of novelty, even though EMNLP places greater emphasis on methodological novelty."
+    },
+    {
+      "node": "V-V7",
+      "details": [
+        {
+          "detail": "Agreement with expert preferences does not establish that the automatic metrics are robust beyond the validation sample",
+          "verdict": "partly",
+          "words": "Finally, despite the effectiveness of our proposed metrics, further research is needed to develop more robust evaluation methods. — the span calls for more robust evaluation methods without specifically framing this as generalizability beyond the validation sample"
+        }
+      ],
+      "overall": "minor",
+      "fix": "State that despite validation against human preference, further research is needed to develop more robust automatic evaluation methods."
+    }
+  ]
+}
+```

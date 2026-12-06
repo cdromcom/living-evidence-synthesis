@@ -1,0 +1,30 @@
+```json
+{
+  "id": "E-F3",
+  "numbers": [
+    {
+      "number": "91",
+      "found_in": "numbers_list",
+      "where": "Table 1, Test / All (p. 270) and finding P"
+    },
+    {
+      "number": "44.2",
+      "found_in": "span",
+      "where": "Table 2 row (p. 271), text span (p. 272), numbers list, and screenshot"
+    }
+  ],
+  "fidelity_problems": [
+    "Comparator 'zero-shot GPT-4' is not supported by the finding, spans, or screenshot"
+  ],
+  "verdict": "corrected",
+  "corrected_statement": "GPT-3.5 zero-shot checked 91 biomedical citation sentences against their paired SCitance abstracts for support, contradiction, or insufficient evidence and achieved an F1 score of 44.2.",
+  "changes": [
+    {
+      "old": "scored below zero-shot GPT-4 (F1 score = 44.2)",
+      "new": "achieved an F1 score of 44.2",
+      "reason": "Remove unsupported comparison to zero-shot GPT-4"
+    }
+  ],
+  "note": "Removed the unsupported claim that GPT-3.5 scored below zero-shot GPT-4, since the provided spans, finding, and screenshot do not name zero-shot GPT-4 as the comparator."
+}
+```

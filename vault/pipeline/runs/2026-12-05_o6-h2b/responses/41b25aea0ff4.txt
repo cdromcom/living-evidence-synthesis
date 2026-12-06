@@ -1,0 +1,74 @@
+> [!success] **Summary**
+> Can large language models judge how well researchers report and apply mediation analysis? The study asks where their judgments match expert reviewers and where they go wrong.
+>
+> The authors compared model judgments on full-text research reports with expert consensus and with individual reviewers’ initial ratings.
+>
+> The models came close to average reviewers on straightforward checks, such as whether the exposure was randomized. They struggled with judgments that required more interpretation, including whether sensitivity analyses addressed mediation assumptions.
+>
+> The benchmark covered only mediation research in psychiatry and psychology and scored only yes-or-no answers. The reviewers who supplied the initial ratings also helped set the reference labels.
+
+### ❓ Questions
+- [[Q-Q1]] How accurately can large language models (LLMs) assess the methods described in full-text research reports?
+- [[Q-Q2]] Which checks on mediation analysis can an automated system make as accurately as expert reviewers?
+
+### 🔬 Methods
+- **Design.** The authors tested models on full-text mediation reports with existing expert labels and compared model decisions with reviewers’ initial decisions.
+- **Tools.** GPT-4o-mini, a smaller OpenAI model (Model Implementation, p. -22).
+- **Tools.** GPT-4o, an OpenAI model tested alongside its smaller counterpart (Model Implementation, p. -22).
+- **Tools.** GPT-o3, an OpenAI reasoning model (Model Implementation, p. -22).
+- **Tools.** GPT-5, an OpenAI reasoning model tested through preview access (Model Implementation, p. -22).
+- **Tools.** Claude Sonnet 4, a non-GPT model used to check whether the results extended beyond the main model family (Model Implementation, p. -22).
+- **Tools.** Gemini 2.5, another non-GPT model used for that check (Model Implementation, p. -22).
+- **Tools.** Basic and detailed prompts, both requesting yes-or-no labels and confidence scores; the detailed version added guidance and examples.
+- **Tools.** Mediation assessment checklist from Stuart and colleagues, covering study design, timing, adjustment, model checks, and causal methods.
+- **Sample.** The authors reused all 180 reports from the earlier review, drawn from 15 high-impact psychiatry and psychology journals for 2013–2018 (Dataset Construction, p. -25). The paper reports no further exclusions.
+- **Procedure.**
+  1. Use the final labels from paired expert reviewers who first assessed each report independently and then reconciled disagreements.
+  2. Convert article files into text, including tables but excluding reference lists.
+  3. Run each prompt on the same reports, asking the models to judge each methodological criterion.
+  4. Score model labels and reviewers’ initial labels against the reconciled labels. Accuracy is the share of labels that match; F1 balances precision, the share of positive calls that are correct, and recall, the share of positives found.
+  5. Compare performance by criterion and report characteristics, then inspect examples of model errors.
+
+**Table 1, p. -23.** Mediation assessment checklist, selected rows.
+
+| Full Question | Domain Each Belongs to |
+| --- | --- |
+| Were covariates included in the exposure - mediator model? | Confounder Control |
+| Whether the model adjusted for included baseline measures of the mediator? | Confounder Control |
+| Was there temporal ordering of mediators before the outcome? | Temporal Ordering |
+| Were mediation assumptions discussed? | Methodological Rigor |
+| Was sensitivity analysis to assumptions performed? | Methodological Rigor |
+| Does model control for other post-exposure variables? | Confounder Control |
+
+### 📊 Findings
+- [[E-F1]] **Overall scores depended on the metric.** Primary evidence. Across 14 mediation checks, GPT-5 and GPT-o3 averaged 87.5% accuracy versus 88.8% for individual reviewers before reconciliation (Results, p. -21). On those same checks, model F1 was 64.0% versus 57.1% for the reviewers, with both groups scored against expert consensus (Results, p. -21).
+- **Model and human scores tracked across criteria.** Primary evidence. The abstract reports a correlation of 0.71 for accuracy and 0.97 for F1 between models and reviewers across mediation criteria (Abstract, p. -27). The extracted figure value for F1 differs from the abstract and is not yet confirmed by a human (Figure 2, p. -21). These correlations compare scores across criteria, not agreement on individual reports.
+- [[E-F3]] **Models came close on exposure randomization.** Primary evidence. Across both prompts, the four main models scored 0.95–0.97 in accuracy on randomized exposure, versus 0.98 for the top reviewer (Figure 3, p. -16). Detailed instructions added little compared with the basic prompt on this check.
+- [[E-F4]] **Reasoning models did better on timing.** Primary evidence. For exposure-before-mediator and mediator-before-outcome checks, GPT-5 and GPT-o3 scored 0.85–0.88 in F1, versus 0.61–0.76 for GPT-4o (Performance by Methodological Domain, p. -20). The top reviewer scored 0.97–0.98 in F1 on those checks (Figure 4, p. -15).
+- [[E-F5]] **Baseline adjustment was easier to identify.** Primary evidence. For baseline mediator and outcome adjustment, GPT-5 and GPT-o3 reached 0.94–0.97 accuracy versus 0.98–0.99 for the top reviewer (Figure 3, p. -16). On the same checks, GPT-4o reached 0.89–0.93 and GPT-4o-mini reached 0.73–0.78 (Figure 3, p. -16).
+- **Covariate checks still showed a gap.** Primary evidence. On covariate inclusion in the exposure–mediator, exposure–outcome, and mediator–outcome models, GPT-5 and GPT-o3 reached 0.77–0.82 accuracy (Figure 3, p. -16). The top reviewer reached 0.95–0.97 accuracy on those same checks (Figure 3, p. -16).
+- [[E-F7]] **Models overcalled adjustment for post-exposure variables.** Primary evidence, with figure-derived ranges not yet confirmed by a human. The extracted figures put the main models at 0.74–0.93 accuracy versus 0.99 for the top reviewer on this check (Figure 3, p. -16). Model F1 was 0.23–0.37 versus 0.89 for the top reviewer (Figure 4, p. -15). The results text gives a narrower account of model accuracy on this check (Performance by Methodological Domain, p. -20).
+- [[E-F8]] **High accuracy hid missed linearity tests.** Primary evidence, with the exact figure-derived F1 range not yet confirmed by a human. On mediator–outcome linearity checks, GPT-5 and GPT-o3 reached 0.91–0.92 accuracy versus 0.93 for the top reviewer (Figure 3, p. -16). Their F1 was 0.00–0.03 versus 0.17 for that reviewer, so both struggled to detect the rare tests (Figure 4, p. -15).
+- [[E-F9]] **Interaction checks favored the top reviewer.** Primary evidence. For treatment-by-mediator interaction tests on the outcome, GPT-5 and GPT-o3 reached 0.53–0.59 F1 versus 0.89 for the top reviewer (Figure 4, p. -15). On the same task, GPT-4o reached 0.22–0.26 and GPT-4o-mini reached 0.03–0.04 in F1 (Figure 4, p. -15).
+- **Detailed prompts helped identify causal methods.** Primary evidence. For detecting use of formal causal mediation methods, the detailed prompt raised F1 from 0.48 to 0.78 for GPT-5 (Figure 4, p. -15). It raised F1 from 0.19 to 0.54 for GPT-o3 on the same task, versus 1.00 for the top reviewer (Figure 4, p. -15).
+- [[E-F11]] **Assumption and sensitivity checks remained difficult.** Primary evidence. For detecting discussion of mediation assumptions, the main models scored 0.44–0.54 in F1 versus 0.98 for the top reviewer (Figure 4, p. -15). For sensitivity analyses that addressed mediation assumptions, model F1 was 0.08–0.41 versus 0.89 for the top reviewer (Figure 4, p. -15). Detailed prompting generally did little to close these gaps.
+- **Other model families showed similar patterns.** Primary evidence. Claude Sonnet 4 and Gemini 2.5 showed accuracy close to GPT-5 and GPT-o3 on most mediation checks using the same reports and reference labels (Appendix A3, p. -2).
+- **Keywords sometimes outweighed the study design.** Primary evidence from examples. Models credited temporal ordering where a report said the measures were taken together, and credited causal sensitivity analysis where authors only changed subgroup cutoffs. The inspection did not report how often each error occurred.
+- [[E-F14]] **Human performance varied across assigned reports.** Secondary evidence. The top reviewer averaged 97.7% accuracy and 89.3% F1 across mediation checks, versus 88.8% accuracy and 57.1% F1 for individual reviewers on average (Results, p. -21). Reviewers assessed different sets and numbers of reports.
+- **Longer reports appeared among lower scores.** Secondary evidence. The highest-accuracy fifth averaged 623 words, versus 3,089 words in the lowest-accuracy fifth, with p < 0.001 (Paper Characteristics and Model Error Analysis, p. -19). This comparison shows an association, not that length caused the errors.
+- [[E-F18]] **Confidence rankings lagged binary randomization judgments.** Secondary evidence. AUC measures how well scores rank positives above negatives; PR-AUC summarizes the trade-off between precision and recall across score thresholds. On randomized-exposure checks, model AUC ranged from 0.22–0.62 with basic prompts and 0.33–0.49 with detailed prompts (Appendix A1, p. -11). PR-AUC was 0.19–0.40, while the binary judgments achieved 0.84–0.98 precision and 0.89–0.99 recall against consensus (Appendix A1, p. -11).
+
+### 💡 Claim supported
+- [[C-C1]] On this benchmark, models came close to human reviewers on straightforward extraction, especially identifying whether the exposure was randomized. The comparison does not establish equal performance across methods checks.
+- [[C-C2]] Even the strongest tested models trailed the top reviewer on nuanced checks, including interaction tests and sensitivity analyses. These judgments are better candidates for expert review than for unattended extraction.
+- [[C-C4]] Accuracy alone can hide weak detection of rare methods features, as the linearity check illustrates. Precision and recall show whether a model finds the positive cases and how often its positive calls are right.
+
+### 🚧 Caveats
+- [[V-V1]] **Narrow research domain.** The corpus covered mediation analysis in high-impact psychiatry and psychology journals, not a broad sample of methods reviews. "our findings might not translate directly to other methodological domains." (p. -18)
+- [[V-V2]] **Binary labels are not full appraisals.** A matching label does not show whether a model can justify its decision, handle ambiguity, or write a useful critique. "our evaluation relied on binary labels, whereas more nuanced, open-ended assessments could enhance the applicability of our findings to broader methodological synthesis." (p. -18)
+- [[V-V3]] **Expert consensus may be hard to obtain.** A review team may not have reconciled labels to check whether benchmark results hold in its own field. "comparative evaluations of this nature depend heavily on gold-standard reference labels, which are seldom accessible in practice." (p. -18)
+- [[V-V4]] **Rare positives can inflate accuracy.** A system can score well by predicting the common label while missing most reports that used a rare method. "a naïve classifier that always predicts one class could achieve deceptively high accuracy." (p. -18)
+- [[V-V5]] **Unequal repetition across models.** A single run does not show whether a model’s scores or prompt gains would recur. "Results for GPT-4o, GPT-4o-mini, and GPT-o3 are all averaged over 5 runs; GPT-5 used single runs due to preview access limitations." (p. -22)
+- [[V-V6]] **No human confidence rankings.** The paper could not compare how humans and models ranked cases by confidence. "continuous confidence scores, which were not provided by reviewers in the initial study." (p. -22)
+- [[V-V7]] **The human comparison was not independent.** The initial reviewers helped form the consensus used to score them. Reconciliation could not necessarily catch a problem both reviewers missed. "under the assumption that at least one reviewer would have identified any methodological error or oversight." (p. -25)
+- [[V-V8]] **Model comparisons do not isolate reasoning.** The stronger results for reasoning models do not show which differences between models account for the gap. "future studies could systematically investigate whether reasoning models inherently outperform others on such tasks" (p. -17)

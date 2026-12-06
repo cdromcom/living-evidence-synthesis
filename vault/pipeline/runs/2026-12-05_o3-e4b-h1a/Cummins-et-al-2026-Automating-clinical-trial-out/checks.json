@@ -1,0 +1,730 @@
+[
+ {
+  "ck": "Cummins-et-al-2026-Automating-clinical-trial-out",
+  "id": "F1",
+  "tier": "primary",
+  "statement": "Relative to the COMPare Trials reference standard, RegCheck achieved 91.2% (95% CI 86.8% to 94.9%) outcome extraction recall across 59 clinical trials, identifying 1,195 of 1,311 outcomes and missing 116.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9770046714367471,
+    "fidelity": 0.9149179567961742,
+    "numbers_in_source": 0.9818263697775835,
+    "table_cell_matches": 0.9426170049223734,
+    "_tokens": 1024
+   },
+   "liquid": {
+    "relevancy": 0.9386642310409512,
+    "fidelity": 0.9793858482593202,
+    "numbers_in_source": 0.9910295377310708,
+    "table_cell_matches": 0.9632304198478786,
+    "_tokens": 893
+   },
+   "baseten": {
+    "relevancy": 0.9820137900379085,
+    "fidelity": 0.9399133498259924,
+    "numbers_in_source": 0.9626731126558706,
+    "table_cell_matches": 0.8175744761936437,
+    "_tokens": 1197
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.966,
+    "fidelity": 0.945,
+    "numbers_in_source": 0.979,
+    "table_cell_matches": 0.908
+   },
+   "score": 0.908,
+   "spread": 0.146
+  },
+  "why_vision": [
+   "flagged: multi_page,quote_differs_from_print"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Cummins-et-al-2026-Automating-clinical-trial-out/crops/F1.png",
+  "sol": {
+   "id": "F1",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The sample size of 59 clinical trials is not shown in the crop.",
+   "reason": "The highlighted text and table row support 91.2% recall against the COMPare reference standard (95% CI 86.8% to 94.9%), with 1,195 of 1,311 outcomes identified and 116 missed."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Cummins-et-al-2026-Automating-clinical-trial-out",
+  "id": "F2",
+  "tier": "primary",
+  "statement": "Among 1,195 mutually identified outcomes across 59 clinical trials, RegCheck achieved 83.6% (95% CI 73.8% to 93.0%) overall classification accuracy (999/1,195) for categorising outcomes as primary, secondary, or non-prespecified.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9836624698890518,
+    "fidelity": 0.9576891678356827,
+    "numbers_in_source": 0.9897205755489588,
+    "table_cell_matches": 0.9339975640699034,
+    "_tokens": 974
+   },
+   "liquid": {
+    "relevancy": 0.9665563954376202,
+    "fidelity": 0.9900557799152594,
+    "numbers_in_source": 0.9921823596737591,
+    "table_cell_matches": 0.9773057923723519,
+    "_tokens": 843
+   },
+   "baseten": {
+    "relevancy": 0.9820137900379085,
+    "fidelity": 0.9820137900379085,
+    "numbers_in_source": 0.9626731126558706,
+    "table_cell_matches": 0.8519528019683106,
+    "_tokens": 1165
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.977,
+    "fidelity": 0.977,
+    "numbers_in_source": 0.982,
+    "table_cell_matches": 0.921
+   },
+   "score": 0.921,
+   "spread": 0.125
+  },
+  "why_vision": [
+   "flagged: multi_page,quote_differs_from_print"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Cummins-et-al-2026-Automating-clinical-trial-out/crops/F2.png",
+  "sol": {
+   "id": "F2",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The total of 59 clinical trials is not shown in this crop.",
+   "reason": "The highlighted text and table row agree that RegCheck correctly classified 999 of 1,195 mutually identified outcomes into the three stated categories, for 83.6% overall accuracy (95% CI 73.8% to 93.0%)."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Cummins-et-al-2026-Automating-clinical-trial-out",
+  "id": "F3",
+  "tier": "primary",
+  "statement": "For primary outcomes in COMPare, RegCheck achieved 93.3% (95% CI 84.3% to 100.0%) classification accuracy, correctly classifying 83 of 89 outcomes.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9930116681191888,
+    "fidelity": 0.9890043180564345,
+    "numbers_in_source": 0.9954359122331736,
+    "table_cell_matches": 0.9434988588521328,
+    "_tokens": 712
+   },
+   "liquid": {
+    "relevancy": 0.9126654941503798,
+    "fidelity": 0.983571003573371,
+    "numbers_in_source": 0.9932658061959512,
+    "table_cell_matches": 0.9373195613309968,
+    "_tokens": 614
+   },
+   "baseten": {
+    "relevancy": 0.9924227587321393,
+    "fidelity": 0.9924227587321393,
+    "numbers_in_source": 0.9796676466573412,
+    "table_cell_matches": 0.8807970779778823,
+    "_tokens": 904
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.966,
+    "fidelity": 0.988,
+    "numbers_in_source": 0.989,
+    "table_cell_matches": 0.921
+   },
+   "score": 0.921,
+   "spread": 0.08
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Cummins-et-al-2026-Automating-clinical-trial-out/crops/F3.png",
+  "sol": {
+   "id": "F3",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The RegCheck and COMPare names, column headers, and the 95% confidence level are not visible.",
+   "reason": "The full highlighted Primary row matches the quote and shows 83 of 89, consistent with 93.3% accuracy and the interval bounds of 84.3 to 100.0."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Cummins-et-al-2026-Automating-clinical-trial-out",
+  "id": "F4",
+  "tier": "primary",
+  "statement": "For secondary outcomes in COMPare, RegCheck achieved 77.6% (95% CI 64.4% to 92.5%) classification accuracy, correctly classifying 589 of 759 outcomes.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9925504814463931,
+    "fidelity": 0.9885176747654553,
+    "numbers_in_source": 0.996262488833209,
+    "table_cell_matches": 0.9699715506567801,
+    "_tokens": 716
+   },
+   "liquid": {
+    "relevancy": 0.8912787497148876,
+    "fidelity": 0.9862289190876071,
+    "numbers_in_source": 0.9936049735031725,
+    "table_cell_matches": 0.9108050410931221,
+    "_tokens": 615
+   },
+   "baseten": {
+    "relevancy": 0.9890130573694068,
+    "fidelity": 0.9840936082881853,
+    "numbers_in_source": 0.9796676466573412,
+    "table_cell_matches": 0.8670357598021706,
+    "_tokens": 908
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.958,
+    "fidelity": 0.986,
+    "numbers_in_source": 0.99,
+    "table_cell_matches": 0.916
+   },
+   "score": 0.916,
+   "spread": 0.103
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Cummins-et-al-2026-Automating-clinical-trial-out/crops/F4.png",
+  "sol": {
+   "id": "F4",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The RegCheck and COMPare names and the column headers, including the 95% CI label.",
+   "reason": "The complete highlighted Secondary row matches the quote and shows 589 of 759, 77.6%, and an interval of 64.4 to 92.5."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Cummins-et-al-2026-Automating-clinical-trial-out",
+  "id": "F5",
+  "tier": "primary",
+  "statement": "For non-prespecified outcomes in COMPare, RegCheck achieved 94.2% (95% CI 89.5% to 97.7%) classification accuracy, correctly classifying 327 of 347 outcomes.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9909964052974347,
+    "fidelity": 0.9890847020488587,
+    "numbers_in_source": 0.9967460474282211,
+    "table_cell_matches": 0.9506080553639217,
+    "_tokens": 748
+   },
+   "liquid": {
+    "relevancy": 0.9144907845780351,
+    "fidelity": 0.9848286725661068,
+    "numbers_in_source": 0.9937860062529768,
+    "table_cell_matches": 0.9582210137695713,
+    "_tokens": 646
+   },
+   "baseten": {
+    "relevancy": 0.9902915235185259,
+    "fidelity": 0.9890130573694068,
+    "numbers_in_source": 0.9740426428022031,
+    "table_cell_matches": 0.8519528019683106,
+    "_tokens": 970
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.965,
+    "fidelity": 0.988,
+    "numbers_in_source": 0.988,
+    "table_cell_matches": 0.92
+   },
+   "score": 0.92,
+   "spread": 0.106
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Cummins-et-al-2026-Automating-clinical-trial-out/crops/F5.png",
+  "sol": {
+   "id": "F5",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not show the RegCheck or COMPare labels or the column headers, including the 95% confidence level.",
+   "reason": "The full highlighted row matches the quote and shows 327 of 347, consistent with 94.2% accuracy, with interval bounds of 89.5% and 97.7%."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Cummins-et-al-2026-Automating-clinical-trial-out",
+  "id": "F6",
+  "tier": "secondary",
+  "statement": "In the outcome classification confusion matrix across 1,195 outcomes, the dominant error was RegCheck classifying 161 COMPare secondary outcomes as non-prespecified (plus 9 as primary), while misclassifying 2 primary outcomes as secondary and 4 as non-prespecified, and 4 non-prespecified outcomes as primary and 16 as secondary.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9224241523548787,
+    "fidelity": 0.9621431247113168,
+    "numbers_in_source": 0.9848225731018578,
+    "table_cell_matches": 0.9784351314067082,
+    "_tokens": 890
+   },
+   "liquid": {
+    "relevancy": 0.6325813711339364,
+    "fidelity": 0.9538516878205946,
+    "numbers_in_source": 0.9856684835063338,
+    "table_cell_matches": 0.9626113366499682,
+    "_tokens": 793
+   },
+   "baseten": {
+    "relevancy": 0.8175744761936437,
+    "fidelity": 0.9706877692486436,
+    "numbers_in_source": 0.9399133498259924,
+    "table_cell_matches": 0.9324533088603709,
+    "_tokens": 1099
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.791,
+    "fidelity": 0.962,
+    "numbers_in_source": 0.97,
+    "table_cell_matches": 0.958
+   },
+   "score": 0.791,
+   "spread": 0.29
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Cummins-et-al-2026-Automating-clinical-trial-out/crops/F6.png",
+  "sol": {
+   "id": "F6",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The RegCheck column headers and the separately stated total of 1,195 are not visible, though the displayed cells sum to 1,195.",
+   "reason": "All three quoted rows and their counts match, and 161 is the largest off-diagonal count."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Cummins-et-al-2026-Automating-clinical-trial-out",
+  "id": "F7",
+  "tier": "secondary",
+  "statement": "RegCheck's outcome classification accuracy was substantially higher for trial registrations at 95.3% (95% CI 91.4% to 98.1%) across 40 trials than for trial protocols at 69.0% (95% CI 54.5% to 86.8%) across 19 trials.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.8904296798352836,
+    "fidelity": 0.959546641812325,
+    "numbers_in_source": 0.9941151080722245,
+    "_tokens": 1001
+   },
+   "liquid": {
+    "relevancy": 0.5632380144183797,
+    "fidelity": 0.8667674698539626,
+    "numbers_in_source": 0.9763909012544021,
+    "_tokens": 893
+   },
+   "baseten": {
+    "relevancy": 0.9046505351008906,
+    "fidelity": 0.9740426428022031,
+    "numbers_in_source": 0.9579122720843811,
+    "_tokens": 1157
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.786,
+    "fidelity": 0.933,
+    "numbers_in_source": 0.976
+   },
+   "score": 0.786,
+   "spread": 0.341
+  },
+  "why_vision": [
+   "flagged: multi_page,quote_differs_from_print"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Cummins-et-al-2026-Automating-clinical-trial-out/crops/F7.png",
+  "sol": {
+   "id": "F7",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop gives counts of trial reports but does not establish that each report represents a distinct trial.",
+   "reason": "The highlighted text gives both accuracy estimates, their 95% confidence intervals, and the counts of 40 registration-based and 19 protocol-based reports, supporting the higher accuracy for registrations."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Cummins-et-al-2026-Automating-clinical-trial-out",
+  "id": "F8",
+  "tier": "secondary",
+  "statement": "Low protocol classification accuracy originated from 3 specific protocols where RegCheck achieved 37.1% accuracy across 197 outcomes, compared with 87.8% accuracy across 335 outcomes in the remaining 16 protocols.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.8901950797677004,
+    "fidelity": 0.9681133059630637,
+    "numbers_in_source": 0.9841989108895346,
+    "_tokens": 917
+   },
+   "liquid": {
+    "relevancy": 0.6163179214898264,
+    "fidelity": 0.9222832153518835,
+    "numbers_in_source": 0.9802989648603274,
+    "_tokens": 805
+   },
+   "baseten": {
+    "relevancy": 0.8354835371034369,
+    "fidelity": 0.9740426428022031,
+    "numbers_in_source": 0.9626731126558706,
+    "_tokens": 1074
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.781,
+    "fidelity": 0.955,
+    "numbers_in_source": 0.976
+   },
+   "score": 0.781,
+   "spread": 0.274
+  },
+  "why_vision": [
+   "flagged: quote_differs_from_print"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Cummins-et-al-2026-Automating-clinical-trial-out/crops/F8.png",
+  "sol": {
+   "id": "F8",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "",
+   "reason": "The full quote is visible and reports lower accuracy across 197 outcomes in three protocols (37.1%) than across 335 outcomes in the remaining sixteen protocols (87.8%)."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Cummins-et-al-2026-Automating-clinical-trial-out",
+  "id": "F9",
+  "tier": "primary",
+  "statement": "Across 999 correctly extracted and classified outcomes, RegCheck achieved 85.6% (95% CI 81.6% to 89.2%; 855/999) overall accuracy, 90.6% (95% CI 85.3% to 94.7%; 481/531) sensitivity, and 79.9% (95% CI 73.7% to 85.5%; 374/468) specificity for detecting outcome misreporting relative to COMPare, with 481 true positives, 94 false positives, 374 true negatives, and 50 false negatives.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9907839967060958,
+    "fidelity": 0.9497676449857507,
+    "numbers_in_source": 0.9821369619840705,
+    "table_cell_matches": 0.9157604493482455,
+    "_tokens": 1584
+   },
+   "liquid": {
+    "relevancy": 0.9393264018497585,
+    "fidelity": 0.9189035669525095,
+    "numbers_in_source": 0.9786739319887404,
+    "table_cell_matches": 0.8945938778758218,
+    "_tokens": 1359
+   },
+   "baseten": {
+    "relevancy": 0.9947798743064417,
+    "fidelity": 0.9046505351008906,
+    "numbers_in_source": 0.8933094060543487,
+    "table_cell_matches": 0.8807970779778823,
+    "_tokens": 1724
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.975,
+    "fidelity": 0.924,
+    "numbers_in_source": 0.951,
+    "table_cell_matches": 0.897
+   },
+   "score": 0.897,
+   "spread": 0.089
+  },
+  "why_vision": [
+   "flagged: multi_page,quote_differs_from_print"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Cummins-et-al-2026-Automating-clinical-trial-out/crops/F9.png",
+  "sol": {
+   "id": "F9",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not state that all 999 outcomes were correctly extracted and classified.",
+   "reason": "The crop shows the quoted accuracy, sensitivity, specificity, confidence intervals, and confusion-matrix counts relative to COMPare; the counts yield the stated sensitivity denominator of 531 and specificity denominator of 468."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Cummins-et-al-2026-Automating-clinical-trial-out",
+  "id": "F10",
+  "tier": "secondary",
+  "statement": "Upon manual adjudication of 134 discrepancies between RegCheck and COMPare misreporting judgments, 92 (68.7%) favoured RegCheck and 42 favoured the original human COMPare judgments.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9581896091766395,
+    "fidelity": 0.9566861577743645,
+    "numbers_in_source": 0.9895961346987169,
+    "table_cell_matches": 0.8872894090693877,
+    "_tokens": 877
+   },
+   "liquid": {
+    "relevancy": 0.8197010993033061,
+    "fidelity": 0.9735742005671558,
+    "numbers_in_source": 0.986917833193194,
+    "table_cell_matches": 0.9135825304317968,
+    "_tokens": 787
+   },
+   "baseten": {
+    "relevancy": 0.9046505351008906,
+    "fidelity": 0.9579122720843811,
+    "numbers_in_source": 0.9324533088603709,
+    "table_cell_matches": 0.7772998611746911,
+    "_tokens": 1044
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.894,
+    "fidelity": 0.963,
+    "numbers_in_source": 0.97,
+    "table_cell_matches": 0.859
+   },
+   "score": 0.859,
+   "spread": 0.138
+  },
+  "why_vision": [
+   "flagged: multi_page,quote_differs_from_print"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Cummins-et-al-2026-Automating-clinical-trial-out/crops/F10.png",
+  "sol": {
+   "id": "F10",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "",
+   "reason": "The crop distinguishes the 144 total discrepancies from the 134 manually adjudicated and confirms that 92 (68.7%) favoured RegCheck and 42 favoured the original human judgments."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Cummins-et-al-2026-Automating-clinical-trial-out",
+  "id": "F11",
+  "tier": "primary",
+  "statement": "After updating misreporting judgments for manually adjudicated discrepancies, RegCheck's revised performance across 999 outcomes was 94.8% (95% CI 92.5% to 96.8%; 947/999) overall accuracy, 97.3% (95% CI 94.7% to 99.3%; 538/553) sensitivity, and 91.7% (95% CI 88.0% to 95.1%; 409/446) specificity.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.994941389010234,
+    "fidelity": 0.9705702098501832,
+    "numbers_in_source": 0.9732095538922868,
+    "table_cell_matches": 0.9714707065269169,
+    "_tokens": 1520
+   },
+   "liquid": {
+    "relevancy": 0.9553544005013258,
+    "fidelity": 0.9846549800904782,
+    "numbers_in_source": 0.9889774967342561,
+    "table_cell_matches": 0.9501560467526153,
+    "_tokens": 1302
+   },
+   "baseten": {
+    "relevancy": 0.9991959140643708,
+    "fidelity": 0.9626731126558706,
+    "numbers_in_source": 0.9241418199787566,
+    "table_cell_matches": 0.9046505351008906,
+    "_tokens": 1661
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.983,
+    "fidelity": 0.973,
+    "numbers_in_source": 0.962,
+    "table_cell_matches": 0.942
+   },
+   "score": 0.942,
+   "spread": 0.067
+  },
+  "why_vision": [
+   "flagged: multi_page,quote_differs_from_print"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Cummins-et-al-2026-Automating-clinical-trial-out/crops/F11.png",
+  "sol": {
+   "id": "F11",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "",
+   "reason": "The highlighted text and table rows match the quoted spans and support all three revised performance estimates, their confidence intervals, and their counts."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Cummins-et-al-2026-Automating-clinical-trial-out",
+  "id": "F12",
+  "tier": "primary",
+  "statement": "Running the RegCheck workflow across the 59 analysed clinical trials cost 351.55 USD in total (187.59 USD for LLM-related costs and 163.96 USD for protocol document-parsing costs), averaging 5.94 USD per paper.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9893329660105582,
+    "fidelity": 0.9430520075486474,
+    "numbers_in_source": 0.9742469312618505,
+    "table_cell_matches": 0.9001890154184808,
+    "_tokens": 942
+   },
+   "liquid": {
+    "relevancy": 0.9690756112744667,
+    "fidelity": 0.9553543854546441,
+    "numbers_in_source": 0.9729728381616807,
+    "table_cell_matches": 0.9707615360197982,
+    "_tokens": 811
+   },
+   "baseten": {
+    "relevancy": 0.991422514586288,
+    "fidelity": 0.9399133498259924,
+    "numbers_in_source": 0.9525741268224334,
+    "table_cell_matches": 0.8175744761936437,
+    "_tokens": 1133
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.983,
+    "fidelity": 0.946,
+    "numbers_in_source": 0.967,
+    "table_cell_matches": 0.896
+   },
+   "score": 0.896,
+   "spread": 0.153
+  },
+  "why_vision": [
+   "flagged: multi_page,quote_differs_from_print"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Cummins-et-al-2026-Automating-clinical-trial-out/crops/F12.png",
+  "sol": {
+   "id": "F12",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop identifies 59 papers but does not establish whether they represent 59 distinct clinical trials.",
+   "reason": "The highlighted text reports $187.59 in LLM costs and $163.96 in protocol-parsing costs, totaling $351.55, and the table confirms a mean of $5.94 per paper across 59 papers."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Cummins-et-al-2026-Automating-clinical-trial-out",
+  "id": "F13",
+  "tier": "secondary",
+  "statement": "Of 67 original COMPare trials, 5 were used for development and 62 entered validation; workflow or eligibility issues affected 4 validation trials (2 excluded for post-recruitment registration, 1 excluded due to GROBID failure on a Letter-format paper, and 1 partially excluded for a protocol ingestion failure), leaving 59 analysed trials (40 registration-based and 19 protocol-based).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.4417028729916908,
+    "fidelity": 0.5387870040870262,
+    "numbers_in_source": 0.8776740224240553,
+    "_tokens": 977
+   },
+   "liquid": {
+    "relevancy": 0.18374098726071844,
+    "fidelity": 0.8867163566529692,
+    "numbers_in_source": 0.9755781495049691,
+    "_tokens": 881
+   },
+   "baseten": {
+    "relevancy": 0.32082130082460697,
+    "fidelity": 0.9149009549929797,
+    "numbers_in_source": 0.8933094060543487,
+    "_tokens": 1135
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.315,
+    "fidelity": 0.78,
+    "numbers_in_source": 0.916
+   },
+   "score": 0.315,
+   "spread": 0.376
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree",
+   "flagged: multi_page,quote_differs_from_print"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Cummins-et-al-2026-Automating-clinical-trial-out/crops/F13.png",
+  "sol": {
+   "id": "F13",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not verify the full breakdown of the four affected trials: two excluded for post-recruitment registration, one excluded after GROBID failed to process a Letter-format paper, and one partially excluded after a protocol ingestion failure.",
+   "reason": "The quoted spans are visible and support the progression from 67 original trials to 62 validation trials after five were used for development, with issues affecting four validation trials and 59 trials ultimately analysed (40 registration-based and 19 protocol-based)."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F13",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The reasons for the four validation-trial issues are not in the crop: 2 excluded for post-recruitment registration, 1 for GROBID failure on a Letter-format paper, and 1 partially excluded for a protocol ingestion failure. The crop shows only 'Study 1 from Trial 12 was removed' and 'two trials' from the analyses, with surrounding lines cut. Which trial IDs these refer to is also not shown.",
+   "reason": "The crop shows 67 original trials, 5 used for development, 62 in validation, four trials with issues, 59 analysed, and the 40 registration-based and 19 protocol-based reports, all matching the statement."
+  },
+  "final": "pass"
+ }
+]

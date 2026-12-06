@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F10",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The caption and column headers are not shown; the crop does not establish that the sample consisted of 50 randomly sampled ICLR 2026 submissions.",
+      "reason": "All three quoted rows are fully visible and match the reported values: PaperAudit has a lower first score and higher scores in the other three columns than both comparators."
+    }
+  ]
+}

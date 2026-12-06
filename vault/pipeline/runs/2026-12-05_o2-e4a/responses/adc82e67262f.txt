@@ -1,0 +1,366 @@
+```json
+{
+  "checks": [
+    {
+      "node": "E-F1",
+      "details": [
+        {
+          "detail": "Claude 3.5 and Ministral-8B extracted claims from 100 AI and machine learning research reports",
+          "verdict": "supported",
+          "words": "100 full-length, non-math-intensive AI/ML research papers; Claude 3.5; Ministral-8B"
+        },
+        {
+          "detail": "Claude 3.5 matched human annotations better than Ministral-8B (best F1 score: 0.59 vs. 0.48)",
+          "verdict": "supported",
+          "words": "Claude 3.5 0.59 0.62 0.60 0.42 0.33 0.66; Ministral-8B 0.48 0.39 0.61 0.39 0.31 0.52"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F2",
+      "details": [
+        {
+          "detail": "GPT-4-Turbo and Phi-3.5-MoE matched human annotations less well for evidence than for claims in AI and machine learning research reports",
+          "verdict": "supported",
+          "words": "Evidence extraction is consistently harder than claim extraction across all six LLMs; 100 full-length, non-math-intensive AI/ML research papers"
+        },
+        {
+          "detail": "best F1 scores, evidence vs. claims: 0.47 vs. 0.56 (GPT-4-Turbo) and 0.35 vs. 0.50 (Phi-3.5-MoE)",
+          "verdict": "supported",
+          "words": "GPT-4-Turbo 0.56 0.66 0.57 0.47 0.34 0.69; Phi-3.5-MoE 0.50 0.40 0.72 0.35 0.25 0.63"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F3",
+      "details": [
+        {
+          "detail": "Closed-source models balanced finding more claims and evidence with avoiding extra passages better than open-source models on AI and machine learning research reports",
+          "verdict": "supported",
+          "words": "Comparing the precision-recall tradeoff trends between open- and closed-source models, we see that closed-source models balance precision and recall better."
+        },
+        {
+          "detail": "most F1 scores below 0.7",
+          "verdict": "supported",
+          "words": "with most results below F1 = 0.7."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F4",
+      "details": [
+        {
+          "detail": "Claude 3.5 and LLaMA-70B linked far-apart claims and evidence in AI and machine learning research reports",
+          "verdict": "supported",
+          "words": "Larger counts and wider gaps (e.g., Claude and LLaMA exceeding 2,200-sentence links in One-by-One) reflect broader retrieval"
+        },
+        {
+          "detail": "One-by-One maxima: 2230 and 2228 sentences",
+          "verdict": "supported",
+          "words": "Claude 1-by-1 sentence_gap Max: 2230; LLaMA 1-by-1 sentence_gap Max: 2228"
+        },
+        {
+          "detail": "human median: 82 sentences",
+          "verdict": "supported",
+          "words": "Human baseline median sentence distance: 82.0 sentences"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F5",
+      "details": [
+        {
+          "detail": "LLaMA-70B and Claude 3.5 retrieved more claim and evidence pairs with One-by-One than with Single-Pass (659 vs. 145; 639 vs. 250)",
+          "verdict": "supported",
+          "words": "Claude and LLaMA produce the highest counts (639 and 659 pairs, respectively); LLaMA 1-pass pair count: 145; Claude 1-pass pair count: 250"
+        },
+        {
+          "detail": "Claude 3.5 retrieved fewer pairs with Three-Pass than Single-Pass (174 vs. 250)",
+          "verdict": "supported",
+          "words": "Claude 3-pass pair count: 174; Claude 1-pass pair count: 250"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F6",
+      "details": [
+        {
+          "detail": "LLaMA-70B's recall fell from small to large AI and machine learning research reports with Single-Pass (about 0.60 vs. 0.40)",
+          "verdict": "supported",
+          "words": "Example: LLaMA’s recall plunges from about 0.60 in small papers to roughly 0.40 in ≥20 k-token papers under Single-Pass."
+        },
+        {
+          "detail": "LLaMA-70B's recall held steady with One-by-One (0.76 vs. 0.78)",
+          "verdict": "supported",
+          "words": "LLaMA-70B One-by-One small-paper recall: ~0.76; LLaMA-70B One-by-One large-paper recall: ~0.78"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F7",
+      "details": [
+        {
+          "detail": "Claude 3.5 extracted a smaller share of methodological claims than human annotators did from AI and machine learning research reports (18.6-20.9% vs. 42.1%)",
+          "verdict": "supported",
+          "words": "Human 42.1 (1) 24.2 (2) 23.6 (3) 7.5 (4) 2.5 (5); Claude Methodological claims (min, Three-Pass): 18.6%; Claude Methodological claims (max, One-by-One): 20.9%"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F8",
+      "details": [
+        {
+          "detail": "Models from Claude 3.5 to Ministral-8B",
+          "verdict": "partly",
+          "words": "all six LLMs across all prompting strategies under-represent expert evidence (1.2%–12.2%); Lowest LLM Expert evidence (Claude 3-Pass): 1.2%; Highest LLM Expert evidence (Ministral 3-Pass): 12.2%"
+        },
+        {
+          "detail": "extracted a smaller share of expert evidence than human annotators did from AI and machine learning research reports (1.2-12.2% vs. 13.9%)",
+          "verdict": "supported",
+          "words": "Human Annotations 23.7 (2) 16.3 (4) 20.8 (3) 25.3 (1) 13.9 (5); Claude 3-Pass 26.8 (2) 13.0 (4) 35.4 (1) 23.6 (3) 1.2 (5); Ministral 3-Pass 22.9 (2) 31.1 (1) 19.7 (3) 14.2 (4) 12.2 (5)"
+        }
+      ],
+      "overall": "minor",
+      "fix": "Clarify that all six tested models fell in this range, e.g., 'All six tested models (ranging from Claude 3.5 at 1.2% to Ministral-8B at 12.2%) extracted a smaller share of expert evidence than human annotators did (13.9%).'"
+    },
+    {
+      "node": "E-F9",
+      "details": [
+        {
+          "detail": "Four PhD students built the human reference for CLAIM-BENCH from 100 research reports in artificial intelligence and machine learning",
+          "verdict": "supported",
+          "words": "The dataset for this study was curated by 4 PhD students with research experience.; Unique Papers 100; 100 recent (2024), non-math-intensive AI/ML research papers under 20 pages."
+        },
+        {
+          "detail": "annotated slightly more unique evidence passages than unique claims (335 vs. 331; 346 annotations total)",
+          "verdict": "supported",
+          "words": "Total Annotations 346; Unique claims: 331; Unique evidence passages: 335"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F10",
+      "details": [
+        {
+          "detail": "Using Gemini 2.5, the study found that human raters who set the reference for 30 CLAIM-BENCH research reports in artificial intelligence and machine learning",
+          "verdict": "supported",
+          "words": "To evaluate CLAIM-BENCH annotation reliability, we calculated Inter-Annotator Agreement on a subset of 30 papers, each annotated by two different annotators.; Automated sentence-level Cohen's kappa calculation performed by Gemini 2.5"
+        },
+        {
+          "detail": "agreed more on claims than on evidence (Cohen's kappa: 0.66 vs. 0.30)",
+          "verdict": "supported",
+          "words": "The results yielded κ = 0.66 (substantial agreement) for claims and κ = 0.30 (fair agreement) for evidence."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F11",
+      "details": [
+        {
+          "detail": "Claude 3.5 Sonnet took less time than Gemini-Exp_1114 to extract and link claims and evidence in 100 CLAIM-BENCH research reports in artificial intelligence and machine learning",
+          "verdict": "supported",
+          "words": "100 full-length 2024 AI/ML research papers in CLAIM-BENCH; Claude 3.5 Sonnet; Gemini-Exp_1114"
+        },
+        {
+          "detail": "Single-Pass: 31 vs. 682 seconds; Three-Pass: 46 vs. 303 seconds",
+          "verdict": "supported",
+          "words": "Claude 1-pass: 31 seconds; Gemini 1-pass: 682 seconds; Claude 3-pass: 46 seconds; Gemini 3-pass: 303 seconds"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C1a",
+      "details": [
+        {
+          "detail": "LLMs that find more evidence also propose plausible links that do not support the claim",
+          "verdict": "supported",
+          "words": "The first is over-generation of plausible but incorrect links, prevalent in high-recall models like LLaMA and Claude."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C1b",
+      "details": [
+        {
+          "detail": "Smaller LLMs and single-pass prompts can miss evidence far from the claims it supports",
+          "verdict": "supported",
+          "words": "missed long-range context in smaller models (Ministral) or single-pass prompts."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C2a",
+      "details": [
+        {
+          "detail": "LLMs identify clearly stated claims more precisely than they identify supporting evidence",
+          "verdict": "supported",
+          "words": "Notably, models showed higher precision in extracting explicit claims, whereas extracting dispersed evidence proved challenging, yielding higher recall but lower precision"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C2b",
+      "details": [
+        {
+          "detail": "LLMs make more incorrect selections when they try to retrieve more scattered evidence",
+          "verdict": "supported",
+          "words": "extracting dispersed evidence proved challenging, yielding higher recall but lower precision and increased sentence gaps."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C3a",
+      "details": [
+        {
+          "detail": "Prompting strategies trade speed for output quality when LLMs trace claims to evidence",
+          "verdict": "partly",
+          "words": "Moreover, our comparative analysis across three strategies revealed substantial trade-offs between computational efficiency, precision, and coverage."
+        }
+      ],
+      "overall": "minor",
+      "fix": "Separate precision and coverage instead of collapsing them into 'output quality', since slower iterative strategies increase coverage while often reducing precision (e.g., 'Prompting strategies entail trade-offs among speed, precision, and coverage when LLMs trace claims to evidence.')."
+    },
+    {
+      "node": "C-C3b",
+      "details": [
+        {
+          "detail": "Proprietary LLMs are generally more consistent than open-source LLMs at tracing claims to evidence",
+          "verdict": "supported",
+          "words": "Closed-source models generally displayed more stable performances, while open-source models offered broad yet inconsistent coverage."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C4a",
+      "details": [
+        {
+          "detail": "LLMs can pull isolated facts from research reports",
+          "verdict": "supported",
+          "words": "suggesting they can extract isolated facts"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C4b",
+      "details": [
+        {
+          "detail": "LLMs struggle to connect reported data to the conclusions that authors draw from them",
+          "verdict": "supported",
+          "words": "fail at the higher-order task of connecting data to an author’s conclusions, a core component of deep scientific comprehension."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V1",
+      "details": [
+        {
+          "detail": "The benchmark mainly used recent, short reports in artificial intelligence and machine learning that were not math-intensive",
+          "verdict": "supported",
+          "words": "The benchmark focuses primarily on recent (2024), non-math-intensive AI/ML papers under 20 pages; First, the benchmark primarily focuses on recent papers from select domains"
+        },
+        {
+          "detail": "limiting generalizability",
+          "verdict": "partly",
+          "words": "which are after the LLMs’ knowledge cutoff but might limit the generalizability."
+        }
+      ],
+      "overall": "minor",
+      "fix": "Hedge slightly to match the extraction ('which may limit generalizability')."
+    },
+    {
+      "node": "V-V2",
+      "details": [
+        {
+          "detail": "The study did not test architectures designed specifically for reasoning across long research reports",
+          "verdict": "supported",
+          "words": "Second, the evaluation relies on existing LLM architectures.; does not investigate novel architectures designed for long-context scientific reasoning."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V3",
+      "details": [
+        {
+          "detail": "Human raters often marked different supporting sentences, making the evidence reference less reliable",
+          "verdict": "supported",
+          "words": "Human inter-annotator agreement for evidence extraction was only fair (κ = 0.30); Minor boundary discrepancies or multiple valid evidence spans legitimately lowered agreement."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V4",
+      "details": [
+        {
+          "detail": "One of the evaluated models, Claude 3.5 Sonnet, also categorized the outputs used in the qualitative comparisons",
+          "verdict": "supported",
+          "words": "The categorization of the outputs themselves was automated using the claude-3-5-sonnet-20241022 model to ensure consistency.; which is itself one of the evaluated models."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V5",
+      "details": [
+        {
+          "detail": "Gemini's measured runtime included delays from the API and rate limiting",
+          "verdict": "supported",
+          "words": "The execution times recorded for Gemini exhibit some variability, which may partially stem from fluctuations in API response latency during our experiments, combined with the necessary sleep() intervals implemented for rate limiting."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V6",
+      "details": [
+        {
+          "detail": "The sentence distance analysis omitted One-by-One prompting for Gemini and Ministral",
+          "verdict": "supported",
+          "words": "One-by-One prompting was not executed for Gemini and Ministral in the sentence_gap analysis (marked N/A in Figure 8); “N/A” indicates the model-strategy combination was not executed."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    }
+  ]
+}
+```

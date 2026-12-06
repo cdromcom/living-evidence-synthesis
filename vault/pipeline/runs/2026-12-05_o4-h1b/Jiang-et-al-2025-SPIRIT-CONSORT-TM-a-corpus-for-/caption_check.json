@@ -1,0 +1,66 @@
+{
+ "items": [
+  {
+   "label": "Figure 1",
+   "kind": "figure",
+   "num": "1",
+   "error": "no image or drawing found next to the caption",
+   "decision": "no crop: no image or drawing found next to the caption"
+  },
+  {
+   "label": "Figure 2",
+   "kind": "figure",
+   "num": "2",
+   "error": "no image or drawing found next to the caption",
+   "decision": "no crop: no image or drawing found next to the caption"
+  },
+  {
+   "label": "Table 1",
+   "kind": "table",
+   "num": "1",
+   "error": "caption not found in the PDF text",
+   "decision": "no crop: caption not found in the PDF text"
+  },
+  {
+   "label": "Table 2",
+   "kind": "table",
+   "num": "2",
+   "caption": "IAA calculated at different levels of the corpus. 30 trials (60 publications) are included in IAA calculation. For the term-level dataset, we calculated IAA using F1 score42, treating one annotator’s labels as ground truth and the other’s as predictions. Both exact and approximate matching (allowing term overlaps) were considered. In stage 1 annotation (articles 001-005), IAA averaged 0.3 (exact) and 0.5 (approximate). In stage 2 (articles 006-019), IAA improved to 0.548 (exact) and 0.741 (approximate). In stage 3 (articles 020-030), IAA further increased to 0.599 (exact) and 0.76 (approximate). NLP models and evaluation We used the annotated sentence-level and term-level datasets to train NLP models that predict the reporting of checklist items. In this subsection, we describe the NLP methods used, evaluation metrics, and report performance of the models. We did not train a separate article-level model; article-level binary predictions were simply derived from sentence-level predictions. Sentence-level prediction model For sentence-level predictions, we retrained the multi-label text classification model that yielded best performance in our prior work34. The model encodes the input text using the PubMedBERT pre-trained encoder43 and feeds the resulting [CLS] token representation into a sigmoid-activated classification head for final prediction. The input text consists of three sentences (preceding, target, and trailing sentences) separated by [SEP] tokens and prepended by the [CLS] token. The corresponding section headers are also prepended to the start of each sentence. We refer the reader to Jiang et al.34 for further details on the model. To make the most efficient use of the annotated data, we trained a single model using 82 items. For the remaining item (2_Abstract_structured), which is an article-level item only and indicates whether the article includes a structured abstract, we integrated a rule-based method developed in previous work34. Despite developing a single comprehensive model, our evaluation considers SPIRIT and CONSORT subsets of the checklist items on protocol and results publications, respectively. This is because a user of this model is most likely to assess a protocol using SPIRIT items or a final report using CONSORT items, rather than using all 83 items for assessing adherence. For the experiments,",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2025-SPIRIT-CONSORT-TM-a-corpus-for-/caption_crops/table2.png",
+   "page": 9,
+   "body": "9 (exact/approximate) Table 2. IAA calculated at different levels of the corpus. 30 trials (60 publications) are included in IAA calculation. For the term-level dataset, we calculated IAA using F1 score42, treating one annotator’s labels as ground truth and the other’s as predictions. Both exact and approximate matching (allowing term overlaps) were considered. In stage 1 annotation (articles 001-005), IAA averaged 0.3 (exact) and 0.5 (approximate). In stage 2 (articles 006-019), IAA improved to 0.548 (exact) and 0.741 (approximate). In stage 3 (articles 020-030), IAA further increased to 0.599 (exact) and 0.76 (approximate). NLP models and evaluation We used the annotated sentence-level and term-level datasets to train NLP models that predict the reporting of checklist items. In this subsection, we describe the NLP methods used, evaluation metrics, and report performance of the models. We did not train a separate article-level model; article-level binary predictions were simply derived from sentence-level predictions. Sentence-level prediction model For sentence-level predictions, we retrained the multi-label text classification model that yielded best performance in our prior work34. The model encodes the input text using the PubMedBERT pre-trained encoder43 and feeds the resulting [CLS] token representation into a sigmoid-activated classification head for final prediction. The input text consists of three sentences (preceding, target, and trailing sentences) separated by [",
+   "method": "text blocks after the caption (no table box found), plus footnote lines",
+   "decision": "not tested (only one table)"
+  },
+  {
+   "label": "Table 3",
+   "kind": "table",
+   "num": "3",
+   "error": "caption not found in the PDF text",
+   "decision": "no crop: caption not found in the PDF text"
+  },
+  {
+   "label": "Table 4",
+   "kind": "table",
+   "num": "4",
+   "error": "caption not found in the PDF text",
+   "decision": "no crop: caption not found in the PDF text"
+  }
+ ],
+ "untestable": [
+  "table"
+ ],
+ "summary": {
+  "items": 6,
+  "tested": 0,
+  "matches": 0,
+  "flagged": [],
+  "no_crop": [
+   "Figure 1",
+   "Figure 2",
+   "Table 1",
+   "Table 3",
+   "Table 4"
+  ]
+ }
+}

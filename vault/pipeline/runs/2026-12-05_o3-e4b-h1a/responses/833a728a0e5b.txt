@@ -1,0 +1,64 @@
+> [!success] **Summary**
+> How well can models verify scientific claims when they must search a large collection of research abstracts rather than a small, curated set?
+>
+> The authors reused claims from the original benchmark, expanded the search collection, and had human reviewers judge the most confident predictions from several models.
+>
+> Every model scored substantially lower in the larger collection. The authors concluded that the systems they tested were not yet ready for use at scale.
+>
+> The benchmark used a single search system and a small pool of models to find evidence for review. It reused existing claims and did not check which sentences justified each label.
+
+### ❓ Questions
+- [[Q-Q1]] How accurately can models find research abstracts that support or refute a scientific claim, and how does accuracy change in a much larger collection?
+
+### 🔬 Methods
+- **Design.** The authors compared abstract-level evidence retrieval and labeling on the original SciFact benchmark and the expanded SciFact-Open benchmark.
+- **Tools.**
+  - **BM25 and a neural reranker.** Shared search system that found abstracts by matching words, then reordered them with a trained model (Appendix A.4, p. 20).
+  - **VerT5erini.** Selects evidence sentences and then uses a separate model to label the abstract.
+  - **ParagraphJoint.** Uses RoBERTa, a text encoder, to select evidence sentences and predict a label.
+  - **MultiVerS.** Uses Longformer, a text encoder that handles long abstracts, to predict evidence sentences and labels together.
+  - **MultiVerS10.** Uses the same architecture as MultiVerS but trains with fewer irrelevant claim and abstract pairs (Appendix A.4, p. 20).
+  - **ARSJoint.** Uses RoBERTa to select evidence sentences and predict a label. It took part in evaluation but not in building the annotation pool.
+- **Sample.** The authors started with 300 original test claims and excluded 21 that lacked source citation metadata (Section 3, p. 3).
+  - The final benchmark contained 279 claims and 500K research abstracts (Table 2a, p. 4).
+- **Procedure.**
+  1. Sample medicine and biology abstracts from the Semantic Scholar Open Research Corpus, keeping the original SciFact abstracts in the collection.
+  2. Retrieve 50 candidate abstracts per claim using the shared search system (Section 3.1, p. 4).
+  3. Rank claim and abstract pairs by each model’s confidence that they contain supporting or refuting evidence.
+  4. Merge the top 250 pairs across claims from each of the four pooling systems, removing duplicates (Section 3.1, p. 4).
+  5. Have trained annotators label pairs as supports, refutes, or not enough information. Have a second annotator check pairs that might contain evidence.
+  6. Combine the new labels with the original evidence labels. Treat unannotated pairs as not enough information.
+  7. Score evidence retrieval and labeling using precision, the share of predictions that are correct, and recall, the share of annotated evidence correctly found. Use F1 to summarize their balance.
+
+**Table 2a, p. 4.** Benchmark size and counts of claim and abstract pairs containing evidence, by source.
+
+| Claims | Corpus | SCIFACT-ORIG | Pooling | Total |
+| --- | --- | --- | --- | --- |
+| 279 | 500K | 209 | 251 | 460 |
+
+### 📊 Findings
+- [[E-F1]] **VerT5erini lost much more precision than recall.** Primary result. Abstract-level verification F1 fell from 68.2 on SciFact-Orig to 36.4 on SciFact-Open (Table 5, p. 6). Precision fell from 64.0% to 25.0%, while recall fell from 73.0% to 67.2% (Table 5, p. 6).
+- [[E-F2]] **ParagraphJoint lost both precision and recall.** Primary result. Abstract-level verification F1 fell from 69.1 on SciFact-Orig to 50.3 on SciFact-Open (Table 5, p. 6). Precision fell from 75.8% to 54.7%, and recall fell from 63.5% to 46.5% (Table 5, p. 6).
+- [[E-F3]] **MultiVerS led the open benchmark but scored lower.** Primary result. Its abstract-level verification F1 of 52.4 was the highest on SciFact-Open, but below its SciFact-Orig score of 72.5 (Table 5, p. 6). Precision barely changed, from 73.8% to 73.6%, but recall fell from 71.2% to 40.7% (Table 5, p. 6).
+- [[E-F4]] **Fewer negative examples shifted the precision and recall balance.** Primary result. MultiVerS10 scored 51.3 F1 on SciFact-Open, compared with 67.6 on SciFact-Orig (Table 5, p. 6). On SciFact-Open, it had lower precision than MultiVerS, 49.6% versus 73.6%, but higher recall, 53.0% versus 40.7% (Table 5, p. 6).
+- [[E-F5]] **ARSJoint scored lower without contributing to pooling.** Primary result. Its abstract-level verification F1 fell from 71.2 on SciFact-Orig to 41.4 on SciFact-Open (Table 5, p. 6). Precision fell from 72.2% to 46.1%, and recall fell from 70.3% to 37.6% (Table 5, p. 6).
+- **Models agreed less on newly added abstracts.** Primary result. Jaccard similarity measures the share of two models’ combined evidence predictions that both made. Pairwise overlap on predicted evidence pairs ranged from 0.51 to 0.77 on original abstracts and from 0.04 to 0.20 on added abstracts (Figure 4, p. 6).
+- [[E-F10]] **Deeper annotation found fewer new evidence pairs.** Secondary result. Reviewing the top 50 predictions per system found 83 evidence pairs; extending the pool from 200 to 250 found 24 more (Figure 5, p. 7).
+- [[E-F11]] **A deeper pool barely changed model scores.** Secondary result. Each model’s abstract-level verification F1 changed by less than 2% when annotation depth increased from 225 to 250 predictions per system (Section 5.1, p. 7).
+- [[E-F12]] **Adding another system changed some scores more.** Secondary result. The text reports a 10% relative verification F1 change for VerT5erini and MultiVerS when the pool grew from three to four systems (Section 5.2, p. 7).
+- [[E-F13]] **Models scored lower without their own contributions.** Secondary result. Removing each model’s own picks lowered verification F1 from 36.4 to 30.5 for VerT5erini and from 50.3 to 42.3 for ParagraphJoint (Table 6, p. 2). MultiVerS10 fell from 51.3 to 43.7, while MultiVerS changed from 52.4 to 51.6 (Table 6, p. 2). ARSJoint scored 41.4 and had no included-pool score (Table 6, p. 2).
+- **Evidence often differed in scope from claims.** Tertiary result. Of 206 examined claim and abstract pairs, 115 matched in scope, while 91 differed (Table 4a, p. 2). The evidence was more specific in 53 pairs, more general in 18, and closely related in 20 (Table 4a, p. 2).
+- **Some claims had evidence on both sides.** Tertiary result. Among 81 claims with at least two evidence abstracts, 16 had both supporting and refuting evidence (Section 3.3, p. 2).
+
+### 💡 Claim supported
+- [[C-C1a]] The tested scientific claim verifiers performed substantially worse on the large, open collection than on the original benchmark.
+- [[C-C1b]] The authors interpret the lower scores as evidence that the tested systems are not ready for deployment at scale.
+- [[C-C2]] A benchmark built from a small pool can still reveal substantial performance gaps. Scores were stable to deeper annotation but remained sensitive to which systems contributed.
+- [[C-C4]] The authors recommend comparing a new verifier with baseline scores calculated after removing each baseline’s own contributions to the annotation pool.
+
+### 🚧 Caveats
+- [[V-V1]] **The evidence reference may miss relevant abstracts.** A small pool can leave genuine evidence unlabeled, so a model can get penalized for finding it. The authors pooled predictions from "substantially fewer systems than what is typically pooled in TREC competitions" (p. 9).
+- [[V-V2]] **The claims came from an existing test set.** The study tested a broader search collection, not a newly sampled set of claims. The authors write, "we derive all claims from the original SCIFACT test collection, and do not provide additional claims." (p. 9)
+- [[V-V3]] **One search system supplied all candidates.** Another search method might have surfaced evidence the annotators never saw. The authors write, "we rely on a single retrieval system to identify candidate abstracts." (p. 9)
+- [[V-V4]] **ARSJoint did not help build the reference.** Its score is not directly comparable with those of models whose predictions guided annotation. The paper explains: "since ARSJOINT was not used for data collection." (p. 6)
+- [[V-V5]] **The scores do not test sentence-level justifications.** A correct abstract label does not show that the model picked the right evidence sentences. The authors write, "in this work we do not require rationales; we evaluate using the abstract-level label-only F1 metric" (p. 2).

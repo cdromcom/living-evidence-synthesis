@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F8",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": false,
+      "direction_right": true,
+      "overall": "fail",
+      "unseen": "The GPT-5 and GPT-o3 F1 range (0.00–0.03), the attribution of 0.91–0.92 accuracy specifically to those models, and the best human reviewer's accuracy (0.93).",
+      "reason": "The highlighted text supports the contrast between low F1 and PR-AUC and high accuracy, but reports LLM F1 scores below 0.10 rather than the finding's upper bound of 0.16."
+    }
+  ]
+}

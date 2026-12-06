@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F15",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The full 40-model set, GPT-4o mini’s 0.00% accuracy for Article 1, confirmation that o3’s 92.86% is the overall accuracy maximum, and both numeric macro F1 extrema.",
+      "reason": "The highlighted sentence and both quoted rows match, and the visible values support the reported accuracy ranges of 42.86%–92.86% for o3 and 46.43%–82.14% for Claude-Sonnet-4.6."
+    }
+  ]
+}

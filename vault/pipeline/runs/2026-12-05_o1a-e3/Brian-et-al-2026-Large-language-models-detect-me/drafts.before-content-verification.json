@@ -1,0 +1,4040 @@
+{
+ "authors": {
+  "sol": {
+   "r0": {
+    "E-F4": {
+     "id": "E-F4",
+     "type": "EVD",
+     "source_id": "F4",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Haiku 4.5 and Opus 5.5 reviewed 3 original clinical trial research reports for inserted major errors and scored higher than historical human reviewers (mean score out of 9: 4.73 and 8.65 vs. 2.40).",
+     "quote": "mean major-error scores ranged from 4.73 (95% CI 3.75 to 5.62; Haiku 4.5) to 8.65 (8.15 to 9.00; Opus 5.5) out of 9 points, and ten of the 15 models scored between 6 and 8.",
+     "page": "4"
+    },
+    "E-F5": {
+     "id": "E-F5",
+     "type": "EVD",
+     "source_id": "F5",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Haiku 4.5 and Fable 5 reviewed 3 original clinical trial research reports for inserted minor errors and scored higher than historical human reviewers (mean score out of 5: 1.40 and 4.17 vs. 0.89).",
+     "quote": "Minor-error scores ranged from 1.40 (Haiku 4.5) to 4.17 (Fable 5) out of 5 points, against 0.89.",
+     "page": "4"
+    },
+    "E-F6": {
+     "id": "E-F6",
+     "type": "EVD",
+     "source_id": "F6",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Sonnet 5, Opus 5, and Fable 5 reviewed 3 original clinical trial research reports and detected more inserted errors than Haiku 4.5 or Sonnet 5 (Sonnet 5 vs. Haiku 4.5: 4.29 more; Opus 5 and Fable 5 vs. Sonnet 5: 2.19 and 1.96 more).",
+     "quote": "Sonnet found 4.29 more of the 14 errors than Haiku (P < 0.0001), and Opus 5 and Fable found 2.19 and 1.96 more than Sonnet (both P = 0.0001).",
+     "page": "4"
+    },
+    "E-F7": {
+     "id": "E-F7",
+     "type": "EVD",
+     "source_id": "F7",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "gpt-oss-120b and Kimi K3 reviewed 3 original clinical trial research reports for inserted errors, and Kimi K3 scored about as well as GPT-5.5 (mean score out of 14: 8.65 for gpt-oss-120b and 10.56 for Kimi K3).",
+     "quote": "Open-weight scores ranged from 8.65 (gpt-oss-120b) to 10.56 (Kimi K3) of 14. The best-performing open-weight model, Kimi K3, scored comparably to GPT-5.5 but below the leading proprietary models (Fig. 1b; Supplementary Table 2).",
+     "page": "5"
+    },
+    "E-F10": {
+     "id": "E-F10",
+     "type": "EVD",
+     "source_id": "F10",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Haiku 4.5 and GPT-6.1 Sol reviewed 58 clinical trial research reports for inserted major errors and outscored historical human reviewers on different reports (mean score out of 9: 5.19 and 8.50 vs. 2.40).",
+     "quote": "Across the 58 trials, mean major-error scores ranged from 5.19 (95% CI 4.93 to 5.45; Haiku 4.5) to 8.50 (8.38 to 8.61; GPT-6.1 Sol) out of 9 points, and Opus 5, Fable 5 and Opus 5.5 scored 8.69 to 8.92 on the subset of three trials, against 2.40 for the human reviewers in the original inserted-error study on different manuscripts with the same error types (Fig. 2a, Supplementary Table 2).",
+     "page": "7"
+    },
+    "E-F11": {
+     "id": "E-F11",
+     "type": "EVD",
+     "source_id": "F11",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "GPT-6.1 Sol and Haiku 4.5 reviewed 58 clinical trial research reports for inserted major and minor errors, and GPT-6.1 Sol detected a larger share (sensitivity: 90.2% vs. 45.8%).",
+     "quote": "The percentage of inserted errors detected (sensitivity) ranged from 45.8% (41.5 to 50.0) for Haiku 4.5 to 90.2% (87.8 to 92.4) for GPT-6.1 Sol and 92.9% for Opus 5.5, against about 27% for the human reviewers on the original trial manuscripts (Supplementary Methods); the open-weight models reached 55.2% (gpt-oss-120b) to 81.0% (Kimi K3).",
+     "page": "7"
+    },
+    "E-F12": {
+     "id": "E-F12",
+     "type": "EVD",
+     "source_id": "F12",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "GPT-6.1 Sol reviewed 58 clinical trial research reports for inserted errors and found more than GPT-5.5 and Kimi K3 (mean differences: 1.12 and 1.40 errors).",
+     "quote": "Across the 58 trials, GPT-6.1 Sol found 1.12 more errors than GPT-5.5 (P < 0.0001), and Kimi K3, the best open-weight model, found 1.40 fewer than GPT-6.1 Sol (P < 0.0001).",
+     "page": "7"
+    },
+    "E-F14": {
+     "id": "E-F14",
+     "type": "EVD",
+     "source_id": "F14",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "GPT-6.1 Sol reviewed 58 clinical trial research reports, and Opus 5, Opus 5.5, and Fable 5 reviewed 3; all four detected cross-checking errors more consistently than other models (detection: 100% vs. 2-100%).",
+     "quote": "On the 2026 trials, Opus 5, Opus 5.5, Fable 5 and GPT-6.1 Sol detected all four cross-checking errors in every review. Among the other models, detection scores ranged from 2 to 100%, with text–table discrepancies least frequently detected (2 to 90%).",
+     "page": "9"
+    },
+    "E-F15": {
+     "id": "E-F15",
+     "type": "EVD",
+     "source_id": "F15",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "GPT-6.1 Sol, GPT-5.5, and Sonnet 5 reviewed 58 clinical trial research reports and detected missing study justifications less often than Opus 5, Fable 5, and Opus 5.5 did on 3 reports (detection: 46-52% vs. 69%, 81%, and 92%).",
+     "quote": "Detection scores for the removed study justification were highest for Opus 5 (69%), Fable 5 (81%) and Opus 5.5 (92%), compared with 46 to 52% for GPT-5.5, GPT-6.1 Sol and Sonnet 5 and 26% or less for the other models.",
+     "page": "9"
+    },
+    "E-F16": {
+     "id": "E-F16",
+     "type": "EVD",
+     "source_id": "F16",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "GPT-6.1 Sol and Sonnet 5 checked 58 unmodified clinical trial research reports for the benchmark's error types, and GPT-6.1 Sol had lower specificity than Sonnet 5 (specificity: 74.8% vs. 86.2%; overall: 82.4%).",
+     "quote": "Across the 58 trials, specificity ranged from 74.8% (95% CI 70.9 to 78.3) for GPT-6.1 Sol to 86.2% (83.2 to 89.0) for Sonnet 5, and it was 71.4 to 78.6% for Opus 5.5, Fable 5 and Opus 5 on the subset of three trials (Fig. 2d, Supplementary Table 2).",
+     "page": "10"
+    }
+   },
+   "r0_writing_rules": {
+    "E-F4": {
+     "chars": 197,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F5": {
+     "chars": 196,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F6": {
+     "chars": 232,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F7": {
+     "chars": 210,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F10": {
+     "chars": 204,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F11": {
+     "chars": 178,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F12": {
+     "chars": 157,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F14": {
+     "chars": 208,
+     "length_ok": true,
+     "numbers_not_on_card": [
+      "-100"
+     ],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F15": {
+     "chars": 226,
+     "length_ok": true,
+     "numbers_not_on_card": [
+      "-52"
+     ],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F16": {
+     "chars": 211,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    }
+   },
+   "dropped_links": [
+    {
+     "node": "E-F4",
+     "link": "Q-Q1",
+     "reason": "No question or claim item was supplied, and evidence cannot link directly to questions."
+    },
+    {
+     "node": "E-F4",
+     "link": "Q-Q2",
+     "reason": "No question or claim item was supplied, and evidence cannot link directly to questions."
+    },
+    {
+     "node": "E-F5",
+     "link": "Q-Q1",
+     "reason": "No question or claim item was supplied, and evidence cannot link directly to questions."
+    },
+    {
+     "node": "E-F5",
+     "link": "Q-Q2",
+     "reason": "No question or claim item was supplied, and evidence cannot link directly to questions."
+    },
+    {
+     "node": "E-F6",
+     "link": "Q-Q1",
+     "reason": "No question or claim item was supplied, and evidence cannot link directly to questions."
+    },
+    {
+     "node": "E-F6",
+     "link": "Q-Q2",
+     "reason": "No question or claim item was supplied, and evidence cannot link directly to questions."
+    },
+    {
+     "node": "E-F7",
+     "link": "Q-Q1",
+     "reason": "No question or claim item was supplied, and evidence cannot link directly to questions."
+    },
+    {
+     "node": "E-F7",
+     "link": "Q-Q2",
+     "reason": "No question or claim item was supplied, and evidence cannot link directly to questions."
+    },
+    {
+     "node": "E-F10",
+     "link": "Q-Q1",
+     "reason": "No question or claim item was supplied, and evidence cannot link directly to questions."
+    },
+    {
+     "node": "E-F10",
+     "link": "Q-Q2",
+     "reason": "No question or claim item was supplied, and evidence cannot link directly to questions."
+    },
+    {
+     "node": "E-F10",
+     "link": "Q-Q3",
+     "reason": "No question or claim item was supplied, and evidence cannot link directly to questions."
+    },
+    {
+     "node": "E-F11",
+     "link": "Q-Q1",
+     "reason": "No question or claim item was supplied, and evidence cannot link directly to questions."
+    },
+    {
+     "node": "E-F11",
+     "link": "Q-Q2",
+     "reason": "No question or claim item was supplied, and evidence cannot link directly to questions."
+    },
+    {
+     "node": "E-F11",
+     "link": "Q-Q3",
+     "reason": "No question or claim item was supplied, and evidence cannot link directly to questions."
+    },
+    {
+     "node": "E-F12",
+     "link": "Q-Q1",
+     "reason": "No question or claim item was supplied, and evidence cannot link directly to questions."
+    },
+    {
+     "node": "E-F12",
+     "link": "Q-Q2",
+     "reason": "No question or claim item was supplied, and evidence cannot link directly to questions."
+    },
+    {
+     "node": "E-F14",
+     "link": "Q-Q1",
+     "reason": "No question or claim item was supplied, and evidence cannot link directly to questions."
+    },
+    {
+     "node": "E-F14",
+     "link": "Q-Q2",
+     "reason": "No question or claim item was supplied, and evidence cannot link directly to questions."
+    },
+    {
+     "node": "E-F15",
+     "link": "Q-Q1",
+     "reason": "No question or claim item was supplied, and evidence cannot link directly to questions."
+    },
+    {
+     "node": "E-F15",
+     "link": "Q-Q2",
+     "reason": "No question or claim item was supplied, and evidence cannot link directly to questions."
+    },
+    {
+     "node": "E-F16",
+     "link": "Q-Q3",
+     "reason": "No question or claim item was supplied, and evidence cannot link directly to questions."
+    }
+   ],
+   "r1": {
+    "E-F4": {
+     "id": "E-F4",
+     "type": "EVD",
+     "source_id": "F4",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Haiku 4.5 and Opus 5.5 reviewed 3 original clinical trial research reports for inserted major errors and scored higher than historical human reviewers (mean score out of 9: 4.73 and 8.65 vs. 2.40).",
+     "quote": "mean major-error scores ranged from 4.73 (95% CI 3.75 to 5.62; Haiku 4.5) to 8.65 (8.15 to 9.00; Opus 5.5) out of 9 points, and ten of the 15 models scored between 6 and 8.",
+     "page": "4"
+    },
+    "E-F5": {
+     "id": "E-F5",
+     "type": "EVD",
+     "source_id": "F5",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Haiku 4.5 and Fable 5 reviewed 3 original clinical trial research reports for inserted minor errors and scored higher than historical human reviewers (mean score out of 5: 1.40 and 4.17 vs. 0.89).",
+     "quote": "Minor-error scores ranged from 1.40 (Haiku 4.5) to 4.17 (Fable 5) out of 5 points, against 0.89.",
+     "page": "4"
+    },
+    "E-F6": {
+     "id": "E-F6",
+     "type": "EVD",
+     "source_id": "F6",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Sonnet 5, Opus 5, and Fable 5 reviewed 3 original clinical trial research reports and detected more inserted errors than Haiku 4.5 or Sonnet 5 (Sonnet 5 vs. Haiku 4.5: 4.29 more; Opus 5 and Fable 5 vs. Sonnet 5: 2.19 and 1.96 more).",
+     "quote": "Sonnet found 4.29 more of the 14 errors than Haiku (P < 0.0001), and Opus 5 and Fable found 2.19 and 1.96 more than Sonnet (both P = 0.0001).",
+     "page": "4"
+    },
+    "E-F7": {
+     "id": "E-F7",
+     "type": "EVD",
+     "source_id": "F7",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "gpt-oss-120b and Kimi K3 reviewed 3 original clinical trial research reports for inserted errors, and Kimi K3 scored about as well as GPT-5.5 (mean score out of 14: 8.65 for gpt-oss-120b and 10.56 for Kimi K3).",
+     "quote": "Open-weight scores ranged from 8.65 (gpt-oss-120b) to 10.56 (Kimi K3) of 14. The best-performing open-weight model, Kimi K3, scored comparably to GPT-5.5 but below the leading proprietary models (Fig. 1b; Supplementary Table 2).",
+     "page": "5"
+    },
+    "E-F10": {
+     "id": "E-F10",
+     "type": "EVD",
+     "source_id": "F10",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Haiku 4.5 and GPT-6.1 Sol reviewed 58 clinical trial research reports for inserted major errors and outscored historical human reviewers on different reports (mean score out of 9: 5.19 and 8.50 vs. 2.40).",
+     "quote": "Across the 58 trials, mean major-error scores ranged from 5.19 (95% CI 4.93 to 5.45; Haiku 4.5) to 8.50 (8.38 to 8.61; GPT-6.1 Sol) out of 9 points, and Opus 5, Fable 5 and Opus 5.5 scored 8.69 to 8.92 on the subset of three trials, against 2.40 for the human reviewers in the original inserted-error study on different manuscripts with the same error types (Fig. 2a, Supplementary Table 2).",
+     "page": "7"
+    },
+    "E-F11": {
+     "id": "E-F11",
+     "type": "EVD",
+     "source_id": "F11",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "GPT-6.1 Sol and Haiku 4.5 reviewed 58 clinical trial research reports for inserted major and minor errors, and GPT-6.1 Sol detected a larger share (sensitivity: 90.2% vs. 45.8%).",
+     "quote": "The percentage of inserted errors detected (sensitivity) ranged from 45.8% (41.5 to 50.0) for Haiku 4.5 to 90.2% (87.8 to 92.4) for GPT-6.1 Sol and 92.9% for Opus 5.5, against about 27% for the human reviewers on the original trial manuscripts (Supplementary Methods); the open-weight models reached 55.2% (gpt-oss-120b) to 81.0% (Kimi K3).",
+     "page": "7"
+    },
+    "E-F12": {
+     "id": "E-F12",
+     "type": "EVD",
+     "source_id": "F12",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "GPT-6.1 Sol reviewed 58 clinical trial research reports for inserted errors and found more than GPT-5.5 and Kimi K3 (mean differences: 1.12 and 1.40 errors).",
+     "quote": "Across the 58 trials, GPT-6.1 Sol found 1.12 more errors than GPT-5.5 (P < 0.0001), and Kimi K3, the best open-weight model, found 1.40 fewer than GPT-6.1 Sol (P < 0.0001).",
+     "page": "7"
+    },
+    "E-F14": {
+     "id": "E-F14",
+     "type": "EVD",
+     "source_id": "F14",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "GPT-6.1 Sol reviewed 58 clinical trial research reports, and Opus 5, Opus 5.5, and Fable 5 reviewed 3; all four detected cross-checking errors more consistently than other models (detection: 100% vs. 2-100%).",
+     "quote": "On the 2026 trials, Opus 5, Opus 5.5, Fable 5 and GPT-6.1 Sol detected all four cross-checking errors in every review. Among the other models, detection scores ranged from 2 to 100%, with text–table discrepancies least frequently detected (2 to 90%).",
+     "page": "9"
+    },
+    "E-F15": {
+     "id": "E-F15",
+     "type": "EVD",
+     "source_id": "F15",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "GPT-6.1 Sol, GPT-5.5, and Sonnet 5 reviewed 58 clinical trial research reports and detected missing study justifications less often than Opus 5, Fable 5, and Opus 5.5 did on 3 reports (detection: 46-52% vs. 69%, 81%, and 92%).",
+     "quote": "Detection scores for the removed study justification were highest for Opus 5 (69%), Fable 5 (81%) and Opus 5.5 (92%), compared with 46 to 52% for GPT-5.5, GPT-6.1 Sol and Sonnet 5 and 26% or less for the other models.",
+     "page": "9"
+    },
+    "E-F16": {
+     "id": "E-F16",
+     "type": "EVD",
+     "source_id": "F16",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "GPT-6.1 Sol and Sonnet 5 checked 58 unmodified clinical trial research reports for the benchmark's error types, and GPT-6.1 Sol had lower specificity than Sonnet 5 (specificity: 74.8% vs. 86.2%; overall: 82.4%).",
+     "quote": "Across the 58 trials, specificity ranged from 74.8% (95% CI 70.9 to 78.3) for GPT-6.1 Sol to 86.2% (83.2 to 89.0) for Sonnet 5, and it was 71.4 to 78.6% for Opus 5.5, Fable 5 and Opus 5 on the subset of three trials (Fig. 2d, Supplementary Table 2).",
+     "page": "10"
+    }
+   },
+   "r1_writing_rules": {
+    "E-F4": {
+     "chars": 197,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F5": {
+     "chars": 196,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F6": {
+     "chars": 232,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F7": {
+     "chars": 210,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F10": {
+     "chars": 204,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F11": {
+     "chars": 178,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F12": {
+     "chars": 157,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F14": {
+     "chars": 208,
+     "length_ok": true,
+     "numbers_not_on_card": [
+      "-100"
+     ],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F15": {
+     "chars": 226,
+     "length_ok": true,
+     "numbers_not_on_card": [
+      "-52"
+     ],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F16": {
+     "chars": 211,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    }
+   },
+   "critiques": []
+  }
+ },
+ "single": {
+  "author": "sol",
+  "nodes": {
+   "E-F1": {
+    "id": "E-F1",
+    "type": "EVD",
+    "source_id": "F1",
+    "tier": "secondary",
+    "statement": "Fable 5 and Opus 5 scored 1,796 clinical trial reviews for inserted-error detection and agreed slightly less on original reports than on 2026 reports (94.4% vs. 95.3-97.9%; Cohen's kappa 0.93 vs. 0.94-0.97).",
+    "quote": "Scoring was highly consistent between judges, with 94.4% agreement on the original trial manuscripts and 95.3 to 97.9% on the 2026 trials (Cohen's κ 0.93 and 0.94 to 0.97).",
+    "page": "4",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F10",
+     "E-F11",
+     "E-F12",
+     "E-F14",
+     "E-F15",
+     "E-F16"
+    ],
+    "link_reasons": {
+     "E-F4": "Judge agreement shows how consistently the original benchmark reviews were scored.",
+     "E-F5": "Judge agreement qualifies the model scores used in the historical human comparison.",
+     "E-F6": "Judge agreement shows how consistently reviewers received credit for detecting inserted errors.",
+     "E-F7": "Judge agreement checks the scoring behind differences among model reviews.",
+     "E-F10": "Agreement on the recent trials checks the consistency of the detection scores.",
+     "E-F11": "Agreement on the recent trials checks the scoring used to estimate sensitivity.",
+     "E-F12": "Agreement on the recent trials qualifies comparisons based on their review scores.",
+     "E-F14": "Item scoring agreement qualifies the reported detection of individual error types.",
+     "E-F15": "Item scoring agreement qualifies comparisons based on which errors the reviews detected.",
+     "E-F16": "Agreement on the recent trials qualifies the scoring of flags on unmodified reports."
+    }
+   },
+   "E-F2": {
+    "id": "E-F2",
+    "type": "EVD",
+    "source_id": "F2",
+    "tier": "secondary",
+    "statement": "Kimi K3 and GPT-6.1 Sol rescored 405 clinical trial reviews for inserted-error detection and ranked models almost identically to Fable 5 and Opus 5 (Spearman correlation 0.992-0.996).",
+    "quote": "Both produced similar scores and nearly identical model rankings to the original judges (Spearman ρ = 0.992 to 0.996; Supplementary Fig. 1a–c).",
+    "page": "4",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F10",
+     "E-F11",
+     "E-F12"
+    ],
+    "link_reasons": {
+     "E-F4": "Rescoring the original trial reviews tested whether model rankings depended on the judges.",
+     "E-F5": "Independent rescoring checked the model side of the historical comparison, not the human reviews.",
+     "E-F6": "The alternative judges checked whether inserted-error scores depended on the original judges.",
+     "E-F7": "The near-identical rankings show that the choice of judge did not substantially change model ordering.",
+     "E-F10": "Rescoring a subset of recent trial reviews tested how much detection results depended on the judges.",
+     "E-F11": "The judge check corroborated rankings on the recent subset, not on the full trial set.",
+     "E-F12": "The alternative judges checked whether relative model performance held on the recent subset."
+    }
+   },
+   "E-F3": {
+    "id": "E-F3",
+    "type": "EVD",
+    "source_id": "F3",
+    "tier": "secondary",
+    "statement": "Kimi K3 rescored inserted-error detection in clinical trial reviews with reworded instructions and rarely differed from its scores under the original wording (93.5% of item scores identical).",
+    "quote": "Rewording the scoring instructions also changed few Kimi K3 scores (93.5% identical item scores; Supplementary Fig. 1d).",
+    "page": "4",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F4",
+     "E-F10"
+    ],
+    "link_reasons": {
+     "E-F4": "The rewording check tested whether small instruction changes altered the original benchmark scores.",
+     "E-F10": "The rewording check tested whether detection scores depended on the exact scoring instructions."
+    }
+   },
+   "E-F8": {
+    "id": "E-F8",
+    "type": "EVD",
+    "source_id": "F8",
+    "tier": "secondary",
+    "statement": "Haiku 4.5, Sonnet 5, Opus 5, Fable 5 and Opus 5.5 could not name the 3 original clinical trial reports, locate inserted errors or recall an answer key in memory probes, but some listed known error types without a report (7-11 of 14).",
+    "quote": "None of the models could name the three test papers, identify where any error had been inserted or recall an answer key for any of them.",
+    "page": "5",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7"
+    ],
+    "link_reasons": {
+     "E-F4": "Failure to recall the answer key makes direct memorization less likely on the original reports.",
+     "E-F5": "The probes test whether scores in the historical comparison could reflect recall of the original benchmark.",
+     "E-F6": "Failure to recall inserted locations weighs against memorization as the source of item detections.",
+     "E-F7": "Partial recall of error types leaves some prior exposure possible when comparing models."
+    }
+   },
+   "E-F9": {
+    "id": "E-F9",
+    "type": "EVD",
+    "source_id": "F9",
+    "tier": "secondary",
+    "statement": "Memory probes on 3 recent clinical trial reports found no recall of result values or of both journal and year, though Fable 5, Opus 5 and Opus 5.5 recognized some previously registered or described trials (2-3 of 3).",
+    "quote": "No review named a trial, site or sponsor. In memory probes with the error-inserted versions, no model named the journal and year in which these trials were published or recalled any of their result values, although Fable 5, Opus 5 and Opus 5.5 recognized two or three of the trials, which had been registered or described before publication (Supplementary Fig. 3).",
+    "page": "7",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F10",
+     "E-F11",
+     "E-F12"
+    ],
+    "link_reasons": {
+     "E-F10": "Failure to recall published results weighs against direct memorization on the recent subset.",
+     "E-F11": "The probes checked for prior exposure on a subset, not across the full sensitivity benchmark.",
+     "E-F12": "Recognition of some trials leaves prior familiarity possible despite no recall of their published results."
+    }
+   },
+   "E-F13": {
+    "id": "E-F13",
+    "type": "EVD",
+    "source_id": "F13",
+    "tier": "secondary",
+    "statement": "Models reviewing clinical trial reports generally found similar numbers of inserted errors on recent and original reports (12 of 15 within about 1 error per review; Gemini 3.8 Flash, Qwen3.8-27B and gpt-oss-120b found 1.1-1.4 fewer of 14).",
+    "quote": "For 12 models, the result was within about one error per review of that on the original trial manuscripts; Gemini 3.8 Flash, Qwen3.8-27B and gpt-oss-120b found 1.1 to 1.4 fewer of the 14 errors on the 2026 trials, mostly minor ones.",
+    "page": "7",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F4",
+     "E-F10",
+     "E-F11"
+    ],
+    "link_reasons": {
+     "E-F4": "Similar scores on recent reports show that detection generally carried over beyond the original benchmark.",
+     "E-F10": "The cross-corpus comparison shows how closely recent trial scores matched the original scores.",
+     "E-F11": "The comparison shows that detection held up across corpora for most models, but not equally for all."
+    }
+   },
+   "E-F17": {
+    "id": "E-F17",
+    "type": "EVD",
+    "source_id": "F17",
+    "tier": "secondary",
+    "statement": "Models that found more inserted errors in 58 clinical trial reports flagged more error types on unmodified reports, less clearly among models tested on all trials (Spearman correlation -0.76, p = 0.001 for 15 vs. -0.55, p = 0.067 for 12).",
+    "quote": "Models that detected more inserted errors also flagged more error types on control manuscripts; sensitivity and specificity were inversely related across the 15 models (Spearman ρ = −0.76, P = 0.001), although less clearly among the 12 models tested on all trials (ρ = −0.55, P = 0.067).",
+    "page": "10",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F11",
+     "E-F16"
+    ],
+    "link_reasons": {
+     "E-F11": "Greater sensitivity tended to come with more flags on unmodified reports.",
+     "E-F16": "Lower measured specificity tended to accompany higher sensitivity, less clearly on the full trial set."
+    }
+   },
+   "E-F18": {
+    "id": "E-F18",
+    "type": "EVD",
+    "source_id": "F18",
+    "tier": "secondary",
+    "statement": "Models reviewing unmodified clinical trial reports flagged unsupported conclusions far more often than abstract-results discrepancies, text-table discrepancies or reversed comparisons (576 of 704 reviews vs. 3 or fewer each).",
+    "quote": "Five error types accounted for 1,557 of the 1,737 flagged items (Fig. 2c). Models most often flagged conclusions unsupported by the results (576 of 704 reviews), missing reasons for non-enrolment (447), the Hawthorne effect (189), poor response rates (175) and exclusions from intention-to-treat analyses (170).",
+    "page": "10",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F16",
+     "E-F17"
+    ],
+    "link_reasons": {
+     "E-F16": "The breakdown shows which error types the models flagged most often on unmodified reports.",
+     "E-F17": "The breakdown shows which kinds of flags contributed most to measured losses in specificity."
+    }
+   },
+   "E-F19": {
+    "id": "E-F19",
+    "type": "EVD",
+    "source_id": "F19",
+    "tier": "secondary",
+    "statement": "Gemini 3.8 Flash and Opus 5.5 set the fastest and slowest mean review times among 12 models checking clinical trial reports, both below published human self-reports (1.4-16.3 minutes vs. 5-8.5 hours).",
+    "quote": "Human reviewers report spending 5 to 8.5 hours on a review4. A model review took 1.4 minutes (Gemini 3.8 Flash) to 16.3 minutes (Opus 5.5) for the 12 models we timed (Supplementary Table 4).",
+    "page": "12",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F4",
+     "E-F10",
+     "E-F11"
+    ],
+    "link_reasons": {
+     "E-F4": "The timing adds a speed comparison from the literature, not a timing test on the original reports.",
+     "E-F10": "The timing shows how long models took to produce the recent trial reviews.",
+     "E-F11": "The timing gives practical context for detection performance without measuring human review time on the same reports."
+    }
+   },
+   "E-F20": {
+    "id": "E-F20",
+    "type": "EVD",
+    "source_id": "F20",
+    "tier": "secondary",
+    "statement": "Across 12 models checking clinical trial reports for inserted errors, gpt-oss-120b cost the least per review and Opus 5.5 the most at list prices, while GPT-6 Luna cost the least per score point (0.005-2.24 USD per review; under 0.001-0.17 USD per point).",
+    "quote": "We estimated the cost of a review at the developers' list prices from the text the model read (about 10,000 tokens) and its total output, including reasoning tokens, which ranged from 6,000 tokens (gpt-oss-120b) to 110,000 (Opus 5.5) among the 12 models whose token counts were recorded. A review cost an estimated $0.005 (gpt-oss-120b) to $2.24 (Opus 5.5) (Supplementary Table 4, Supplementary Fig. 7a).",
+    "page": "12",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F10",
+     "E-F11"
+    ],
+    "link_reasons": {
+     "E-F10": "Estimated costs show how much models charged at list prices for different detection scores on the trial subset.",
+     "E-F11": "Cost per score point adds an efficiency comparison, but it was not measured on the full set of trials."
+    }
+   },
+   "E-F21": {
+    "id": "E-F21",
+    "type": "EVD",
+    "source_id": "F21",
+    "tier": "secondary",
+    "statement": "Across 15 models checking clinical trial reports, longer reviews tracked higher inserted-error scores more closely on original than on recent reports, but rarely within models (Spearman correlation 0.60 vs. 0.49).",
+    "quote": "On the original trial manuscripts, the correlation across models was stronger (ρ = 0.60, P = 0.018), again without statistically significant correlations within 14 of the 15 models.",
+    "page": "12",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F4",
+     "E-F10",
+     "E-F11"
+    ],
+    "link_reasons": {
+     "E-F4": "Review length tracked detection across models on the original reports, but rarely within a model.",
+     "E-F10": "The recent-trial subset shows whether longer reviews generally accompanied higher detection scores.",
+     "E-F11": "The subset analysis checks review length as a possible explanation for differences in detection."
+    }
+   },
+   "Q-Q1": {
+    "id": "Q-Q1",
+    "type": "QUE",
+    "source_id": "Q1",
+    "title": "How well can LLMs identify errors in research reports?",
+    "original_wording": "We tested whether 15 large language models (LLMs), including four open-weight models, detect the same errors."
+   },
+   "Q-Q2": {
+    "id": "Q-Q2",
+    "type": "QUE",
+    "source_id": "Q2",
+    "title": "How well can LLMs identify methodological errors in research reports?",
+    "original_wording": "We therefore repeated the largest inserted-error experiment with 15 current language models from six developers, including four open-weight models that can run locally."
+   },
+   "Q-Q3": {
+    "id": "Q-Q3",
+    "type": "QUE",
+    "source_id": "Q3",
+    "title": "How accurately can LLMs flag inserted methodological errors without flagging the same error types in unmodified reports?",
+    "original_wording": "For each model we report sensitivity, the proportion of inserted errors found, and specificity, the proportion of error types not flagged on the unmodified manuscripts."
+   },
+   "C-C1a": {
+    "id": "C-C1a",
+    "type": "CLM",
+    "source_id": "C1",
+    "statement": "LLMs can find methodological errors in clinical trial reports that human reviewers miss.",
+    "quote": "Our findings suggest that LLMs can identify methodological errors in reports of randomized clinical trials that human peer review may miss.",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2"
+    ],
+    "supports": [
+     "E-F4",
+     "E-F5",
+     "E-F10",
+     "E-F11"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim identifies a kind of research report error that models can detect.",
+     "Q-Q2": "The claim describes what models can add to human detection of trial methods errors.",
+     "E-F4": "The original inserted-error benchmark measured model detection on reports used in the historical experiment.",
+     "E-F5": "The historical comparison tested model detection against what human reviewers found.",
+     "E-F10": "The recent trial subset shows that models also detected inserted errors outside the historical benchmark.",
+     "E-F11": "The expanded trial set tested model detection on a broader sample of recent reports."
+    }
+   },
+   "C-C1b": {
+    "id": "C-C1b",
+    "type": "CLM",
+    "source_id": "C1",
+    "statement": "Memorization of the original reports is unlikely to explain LLM error detection on clinical trial benchmarks.",
+    "quote": "This pattern was observed both in the manuscripts used in the original inserted-error study7 and in 58 recently published trials, making memorization of the original test papers an unlikely explanation.",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2"
+    ],
+    "supports": [
+     "E-F8",
+     "E-F9",
+     "E-F10",
+     "E-F11",
+     "E-F13"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim addresses whether benchmark detection reflects recall of the original reports.",
+     "Q-Q2": "The claim addresses whether detection of methods errors carries over beyond familiar reports.",
+     "E-F8": "The original-report probes found no recall of the answer keys or inserted error locations.",
+     "E-F9": "The recent-report probes found some trial recognition but no recall of published result values.",
+     "E-F10": "Detection on newly published trials shows that performance was not confined to the original reports.",
+     "E-F11": "Detection across the expanded recent set makes recall of the original reports less plausible as an explanation.",
+     "E-F13": "Most models had similar detection scores on the original and recent trial reports."
+    }
+   },
+   "C-C2": {
+    "id": "C-C2",
+    "type": "CLM",
+    "source_id": "C2",
+    "statement": "Leading LLMs can find nearly all tested methodological errors that are visible in trial reports.",
+    "quote": "In this study, the models could not execute code or access anything beyond the manuscript, yet the leading models detected nearly all errors that were detectable in principle.",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2",
+     "Q-Q3"
+    ],
+    "supports": [
+     "E-F10",
+     "E-F11",
+     "E-F14"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim gives the level of detection leading models can reach on visible errors.",
+     "Q-Q2": "The claim bounds strong detection to the methodological errors tested in the trial text.",
+     "Q-Q3": "The claim addresses detection of inserted errors, not how often models flag unmodified reports.",
+     "E-F10": "The recent subset measured how many of the inserted errors the leading models could find.",
+     "E-F11": "The expanded benchmark measured sensitivity to predefined errors visible in trial reports.",
+     "E-F14": "The breakdown by error type shows what models could detect from the report text."
+    }
+   },
+   "C-C3": {
+    "id": "C-C3",
+    "type": "CLM",
+    "source_id": "C3",
+    "statement": "Validated AI-assisted methods checks should become routine at preprint submission.",
+    "quote": "Building on these efforts, we argue that validated AI-assisted methodological checks should become a routine part of preprint submission.",
+    "answers_QUE": [],
+    "supports": [
+     "E-F10",
+     "E-F11",
+     "E-F19",
+     "E-F20"
+    ],
+    "link_reasons": {
+     "E-F10": "Detection on the recent trial subset helps motivate validated checks before submission.",
+     "E-F11": "Detection on a wider set of trial reports supports the case for routine methods checks.",
+     "E-F19": "Model review times show that a methods check can be produced in minutes.",
+     "E-F20": "Estimated review costs help assess whether routine checks are financially practical."
+    }
+   },
+   "C-C4": {
+    "id": "C-C4",
+    "type": "CLM",
+    "source_id": "C4",
+    "statement": "AI-assisted methodological checks can complement human peer review of clinical trial reports.",
+    "quote": "How best to combine human and AI review remains to be established, but these findings support AI-assisted methodological checks as a complement to human peer review.",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2",
+     "Q-Q3"
+    ],
+    "supports": [
+     "E-F4",
+     "E-F10",
+     "E-F11",
+     "E-F16",
+     "E-F19",
+     "E-F20"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim places model error detection alongside human review rather than in its place.",
+     "Q-Q2": "The claim identifies a supporting role for model checks of trial methods.",
+     "Q-Q3": "The claim frames model flags as a check for human review, not a stand-alone verdict.",
+     "E-F4": "Detection on the original benchmark shows what a model check could add to human review.",
+     "E-F10": "Detection on the recent trial subset shows that a model check can find errors in newer reports.",
+     "E-F11": "Sensitivity on the expanded trial set shows the potential reach of a supplementary check.",
+     "E-F16": "Flags on unmodified reports show why model comments may still need human judgment.",
+     "E-F19": "Short model review times make a supplementary check practical to run.",
+     "E-F20": "Low estimated costs for some models make a supplementary check practical to run."
+    }
+   },
+   "V-V1": {
+    "id": "V-V1",
+    "type": "CVT",
+    "source_id": "V1",
+    "limitation": "Models saw only the trial reports, so they could not check underlying data, analysis code or undisclosed protocol deviations.",
+    "quote": "Every error tested here is visible in the text, whereas errors in data handling or analysis code, undisclosed deviations from the registered protocol23 and fabricated data24 are not.",
+    "applies_to": [
+     "E-F4",
+     "E-F10",
+     "E-F11",
+     "E-F14",
+     "E-F15"
+    ],
+    "link_reasons": {
+     "E-F4": "The original benchmark measured detection only of errors visible in the reports.",
+     "E-F10": "Performance on the recent subset does not establish that models can audit data or code.",
+     "E-F11": "Measured sensitivity applies only to errors that can be identified from the report text.",
+     "E-F14": "The error-type results exclude problems that require access to data or code.",
+     "E-F15": "The item comparisons do not cover deviations or fabrication hidden from the reviewer."
+    }
+   },
+   "V-V2": {
+    "id": "V-V2",
+    "type": "CVT",
+    "source_id": "V2",
+    "limitation": "Flags on unmodified reports could identify real limitations, so treating all flags as false positives can understate specificity.",
+    "quote": "However, a comment on a control manuscript is not necessarily incorrect, as it may identify a genuine limitation of the published trial.",
+    "applies_to": [
+     "E-F16",
+     "E-F17",
+     "E-F18"
+    ],
+    "link_reasons": {
+     "E-F16": "The specificity estimate can count genuine limitations as false alarms.",
+     "E-F17": "The trade-off uses specificity that may treat valid criticisms as false alarms.",
+     "E-F18": "The flag counts do not separate genuine limitations from mistaken criticisms."
+    }
+   },
+   "V-V3": {
+    "id": "V-V3",
+    "type": "CVT",
+    "source_id": "V3",
+    "limitation": "The benchmark tested predefined errors in randomized trial reports, not other study designs or other aspects of peer review.",
+    "quote": "We assessed predefined methodological errors in reports of randomized clinical trials, and the findings may not generalize to other study designs or broader aspects of peer review.",
+    "applies_to": [
+     "E-F4",
+     "E-F5",
+     "E-F10",
+     "E-F11",
+     "E-F14",
+     "E-F15"
+    ],
+    "link_reasons": {
+     "E-F4": "The original benchmark does not establish detection performance beyond the tested trial errors.",
+     "E-F5": "The human comparison covers a narrow detection task, not overall peer review quality.",
+     "E-F10": "The recent subset does not show whether detection carries over to other study designs.",
+     "E-F11": "The sensitivity estimates apply to predefined errors in randomized trial reports.",
+     "E-F14": "The error-type breakdown covers only the predefined categories.",
+     "E-F15": "The item-level results do not establish performance on other peer review tasks."
+    }
+   },
+   "V-V4": {
+    "id": "V-V4",
+    "type": "CVT",
+    "source_id": "V4",
+    "limitation": "Human reviews were historical, with no independent human check of the modified reports or model scores.",
+    "quote": "The human comparison used historical reviews, and we did not recruit human reviewers to assess the 2026 manuscripts. We used the same error types as the original study but did not independently validate the modified manuscripts or model scores with human assessors.",
+    "applies_to": [
+     "E-F4",
+     "E-F5",
+     "E-F10",
+     "E-F11",
+     "E-F16"
+    ],
+    "link_reasons": {
+     "E-F4": "The original benchmark model scores were not independently checked by human assessors.",
+     "E-F5": "The study used historical human reviews rather than recruiting a new comparison group.",
+     "E-F10": "No human reviewers independently assessed the recent modified reports or model scores.",
+     "E-F11": "Sensitivity on the recent trials was not measured against newly recruited human reviewers.",
+     "E-F16": "Human assessors did not independently check the scoring behind specificity."
+    }
+   },
+   "V-V5": {
+    "id": "V-V5",
+    "type": "CVT",
+    "source_id": "V5",
+    "limitation": "The additional trial reports were prepared and checked by language-model agents, and only a subset of models reviewed them, once each.",
+    "quote": "The 55 further trials were prepared and checked by language-model agents and reviewed once by 12 of the 15 models.",
+    "applies_to": [
+     "E-F10",
+     "E-F11",
+     "E-F12",
+     "E-F16"
+    ],
+    "link_reasons": {
+     "E-F10": "The additional reports do not independently replicate the subset results for models that reviewed only the subset.",
+     "E-F11": "Sensitivity on the additional reports rests on one review per participating model.",
+     "E-F12": "Not all models were tested on the expanded set, limiting comparisons across models.",
+     "E-F16": "Specificity comparisons span different numbers of reports for models with and without full coverage."
+    }
+   },
+   "V-V6": {
+    "id": "V-V6",
+    "type": "CVT",
+    "source_id": "V6",
+    "limitation": "Model judges can agree while sharing biases, such as favoring reviews that resemble their own.",
+    "quote": "Agreement across model judges cannot exclude shared biases, including a preference for outputs resembling their own38.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F10",
+     "E-F11"
+    ],
+    "link_reasons": {
+     "E-F1": "High agreement between the original judges does not rule out a shared bias.",
+     "E-F2": "Similar rankings across developers do not establish that all judges scored without bias.",
+     "E-F3": "Stable scores after rewording do not rule out bias under either version.",
+     "E-F4": "Shared scoring preferences could affect detection scores on the original benchmark.",
+     "E-F10": "Shared scoring preferences could affect which detections received credit on the recent subset.",
+     "E-F11": "Sensitivity estimates depend on model judges that may share scoring biases."
+    }
+   },
+   "V-V7": {
+    "id": "V-V7",
+    "type": "CVT",
+    "source_id": "V7",
+    "limitation": "Earlier summaries could expose models to trial findings even when the full reports appeared after their stated training cutoffs.",
+    "quote": "Prior exposure to trial findings cannot be fully excluded, even when publication followed a reported training cutoff, because earlier summaries may have been available39.",
+    "applies_to": [
+     "E-F8",
+     "E-F9",
+     "E-F10",
+     "E-F11",
+     "E-F13"
+    ],
+    "link_reasons": {
+     "E-F8": "Failure to recall the original reports does not exclude exposure to descriptions of the benchmark.",
+     "E-F9": "Failure to recall publication details or result values does not exclude exposure to earlier summaries.",
+     "E-F10": "Recent publication dates do not guarantee that models had no prior knowledge of the trials.",
+     "E-F11": "The expanded recent set may still include trials whose findings circulated before publication.",
+     "E-F13": "Similar detection across older and newer reports does not prove all newer trials were unfamiliar."
+    }
+   }
+  },
+  "dropped_links": [
+   {
+    "node": "E-F3",
+    "link": "E-F1",
+    "reason": "Rewording instructions for one alternative judge did not test agreement between the original judges."
+   },
+   {
+    "node": "E-F3",
+    "link": "E-F2",
+    "reason": "The rewording check measured item agreement within one judge, not model rankings across judges."
+   },
+   {
+    "node": "C-C2",
+    "link": "E-F16",
+    "reason": "Flags on unmodified reports do not show how many inserted errors leading models detected."
+   },
+   {
+    "node": "C-C3",
+    "link": "Q-Q1",
+    "reason": "A recommendation about preprint submission does not answer how well models detect errors."
+   },
+   {
+    "node": "C-C3",
+    "link": "Q-Q2",
+    "reason": "A recommendation about when to run checks does not establish their methodological detection performance."
+   }
+  ],
+  "writing_rules": {
+   "E-F1": {
+    "chars": 207,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-0.97",
+     "-97.9"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F2": {
+    "chars": 183,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-0.996"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F3": {
+    "chars": 191,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F8": {
+    "chars": 233,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-11"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F9": {
+    "chars": 216,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-3"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F13": {
+    "chars": 239,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-1.4"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F17": {
+    "chars": 238,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F18": {
+    "chars": 225,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F19": {
+    "chars": 200,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-16.3",
+     "-8.5"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F20": {
+    "chars": 255,
+    "length_ok": false,
+    "numbers_not_on_card": [
+     "-0.17",
+     "-2.24"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F21": {
+    "chars": 213,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q1": {
+    "chars": 54,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q2": {
+    "chars": 69,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q3": {
+    "chars": 120,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C1a": {
+    "chars": 88,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C1b": {
+    "chars": 109,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C2": {
+    "chars": 96,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C3": {
+    "chars": 82,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C4": {
+    "chars": 93,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V1": {
+    "chars": 125,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V2": {
+    "chars": 129,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V3": {
+    "chars": 124,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V4": {
+    "chars": 103,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V5": {
+    "chars": 134,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V6": {
+    "chars": 94,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V7": {
+    "chars": 128,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   }
+  },
+  "failed": false
+ },
+ "votes": {},
+ "finals": {
+  "E-F4": {
+   "node": {
+    "id": "E-F4",
+    "type": "EVD",
+    "source_id": "F4",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "Haiku 4.5 and Opus 5.5 reviewed 3 original clinical trial research reports for inserted major errors and scored higher than historical human reviewers (mean score out of 9: 4.73 and 8.65 vs. 2.40).",
+    "quote": "mean major-error scores ranged from 4.73 (95% CI 3.75 to 5.62; Haiku 4.5) to 8.65 (8.15 to 9.00; Opus 5.5) out of 9 points, and ten of the 15 models scored between 6 and 8.",
+    "page": "4",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 197,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.847,
+     "numbers_in_source": 0.869
+    },
+    "score": 0.847,
+    "spread": 0.173
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F4",
+    "details": [
+     {
+      "detail": "Haiku 4.5 and Opus 5.5 reviewed 3 original clinical trial research reports for inserted major errors",
+      "verdict": "supported",
+      "words": "3 original randomized clinical trial manuscripts; mean major-error scores ranged from 4.73 (95% CI 3.75 to 5.62; Haiku 4.5) to 8.65 (8.15 to 9.00; Opus 5.5) out of 9 points"
+     },
+     {
+      "detail": "scored higher than historical human reviewers (mean score out of 9: 4.73 and 8.65 vs. 2.40)",
+      "verdict": "supported",
+      "words": "4.73 (95% CI 3.75 to 5.62; Haiku 4.5) to 8.65 (8.15 to 9.00; Opus 5.5) out of 9 points; The 491 human reviews scored 2.40."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F5": {
+   "node": {
+    "id": "E-F5",
+    "type": "EVD",
+    "source_id": "F5",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "Haiku 4.5 and Fable 5 reviewed 3 original clinical trial research reports for inserted minor errors and scored higher than historical human reviewers (mean score out of 5: 1.40 and 4.17 vs. 0.89).",
+    "quote": "Minor-error scores ranged from 1.40 (Haiku 4.5) to 4.17 (Fable 5) out of 5 points, against 0.89.",
+    "page": "4",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 196,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.876,
+     "numbers_in_source": 0.94
+    },
+    "score": 0.876,
+    "spread": 0.026
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F5",
+    "details": [
+     {
+      "detail": "Haiku 4.5 and Fable 5 reviewed 3 original clinical trial research reports for inserted minor errors",
+      "verdict": "supported",
+      "words": "3 original randomized clinical trial manuscripts; Minor-error scores ranged from 1.40 (Haiku 4.5) to 4.17 (Fable 5) out of 5 points"
+     },
+     {
+      "detail": "scored higher than historical human reviewers (mean score out of 5: 1.40 and 4.17 vs. 0.89)",
+      "verdict": "supported",
+      "words": "Minor-error scores ranged from 1.40 (Haiku 4.5) to 4.17 (Fable 5) out of 5 points, against 0.89."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F6": {
+   "node": {
+    "id": "E-F6",
+    "type": "EVD",
+    "source_id": "F6",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "Sonnet 5, Opus 5, and Fable 5 reviewed 3 original clinical trial research reports and detected more inserted errors than less advanced models (Sonnet 5 vs. Haiku 4.5: 4.29 more; Opus 5 and Fable 5 vs. Sonnet 5: 2.19 and 1.96 more).",
+    "quote": "Sonnet found 4.29 more of the 14 errors than Haiku (P < 0.0001), and Opus 5 and Fable found 2.19 and 1.96 more than Sonnet (both P = 0.0001).",
+    "page": "4",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "proposed_clm": {
+     "clm": "C-C2",
+     "stance": "supports",
+     "why": "Newer, more advanced models detect far more errors."
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 231,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.751,
+     "numbers_in_source": 0.915
+    },
+    "score": 0.751,
+    "spread": 0.246
+   },
+   "rework": {
+    "model": "gemini-4-neon",
+    "original": "Sonnet 5, Opus 5, and Fable 5 reviewed 3 original clinical trial research reports and detected more inserted errors than Haiku 4.5 or Sonnet 5 (Sonnet 5 vs. Haiku 4.5: 4.29 more; Opus 5 and Fable 5 vs. Sonnet 5: 2.19 and 1.96 more).",
+    "dm_before": {
+     "means": {
+      "fidelity": 0.496,
+      "numbers_in_source": 0.88
+     },
+     "score": 0.496,
+     "spread": 0.104
+    },
+    "numbers": [
+     {
+      "number": "3",
+      "found_in": "nowhere",
+      "where": "in finding PICOST P ('3 original randomized clinical trial manuscripts'), not in span, numbers_list, or screenshot"
+     },
+     {
+      "number": "4.29",
+      "found_in": "span",
+      "where": "span 1, numbers_list, and screenshot"
+     },
+     {
+      "number": "2.19",
+      "found_in": "span",
+      "where": "span 1, numbers_list, and screenshot"
+     },
+     {
+      "number": "1.96",
+      "found_in": "span",
+      "where": "span 1, numbers_list, and screenshot"
+     }
+    ],
+    "fidelity_problems": [
+     "Grouped Sonnet 5 on both sides of the comparison, awkwardly implying Sonnet 5 detected more errors than Sonnet 5"
+    ],
+    "verdict": "rewrite",
+    "proposal": "Sonnet 5, Opus 5, and Fable 5 reviewed 3 original clinical trial research reports and detected more inserted errors than less advanced models (Sonnet 5 vs. Haiku 4.5: 4.29 more; Opus 5 and Fable 5 vs. Sonnet 5: 2.19 and 1.96 more).",
+    "changes": [
+     {
+      "old": "Haiku 4.5 or Sonnet 5",
+      "new": "less advanced models",
+      "reason": "avoid comparing Sonnet 5 against itself while matching the source's within-developer framing"
+     }
+    ],
+    "note": "Replaced the awkward self-referential comparator phrase while keeping all verified numbers and pairwise comparisons intact; note that '3' and the model version suffixes come from the finding PICOST rather than the quoted span.",
+    "accepted": true,
+    "changes_reproduce_rewrite": true,
+    "writing_rules_after": {
+     "chars": 231,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "dm_after": {
+     "means": {
+      "fidelity": 0.751,
+      "numbers_in_source": 0.915
+     },
+     "score": 0.751,
+     "spread": 0.246
+    }
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F6",
+    "details": [
+     {
+      "detail": "Sonnet 5, Opus 5, and Fable 5 reviewed 3 original clinical trial research reports",
+      "verdict": "supported",
+      "words": "3 original randomized clinical trial manuscripts; Proprietary LLMs (Haiku 4.5, Sonnet 5, Opus 5, Fable 5, ...)"
+     },
+     {
+      "detail": "Sonnet 5 detected 4.29 more inserted errors than Haiku 4.5",
+      "verdict": "supported",
+      "words": "Sonnet found 4.29 more of the 14 errors than Haiku (P < 0.0001)"
+     },
+     {
+      "detail": "Opus 5 and Fable 5 detected 2.19 and 1.96 more inserted errors than Sonnet 5",
+      "verdict": "supported",
+      "words": "and Opus 5 and Fable found 2.19 and 1.96 more than Sonnet (both P = 0.0001)."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F7": {
+   "node": {
+    "id": "E-F7",
+    "type": "EVD",
+    "source_id": "F7",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "gpt-oss-120b and Kimi K3 reviewed 3 original clinical trial research reports for inserted errors, and Kimi K3 scored about as well as GPT-5.5 (mean score out of 14: 8.65 for gpt-oss-120b and 10.56 for Kimi K3).",
+    "quote": "Open-weight scores ranged from 8.65 (gpt-oss-120b) to 10.56 (Kimi K3) of 14. The best-performing open-weight model, Kimi K3, scored comparably to GPT-5.5 but below the leading proprietary models (Fig. 1b; Supplementary Table 2).",
+    "page": "5",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "proposed_clm": {
+     "clm": "C-C1a",
+     "stance": "supports",
+     "why": "Open-weight models also detect errors, one near GPT-5.5."
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 210,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.883,
+     "numbers_in_source": 0.863
+    },
+    "score": 0.863,
+    "spread": 0.235
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F7",
+    "details": [
+     {
+      "detail": "gpt-oss-120b and Kimi K3 reviewed 3 original clinical trial research reports for inserted errors",
+      "verdict": "supported",
+      "words": "3 original randomized clinical trial manuscripts; Open-weight scores ranged from 8.65 (gpt-oss-120b) to 10.56 (Kimi K3) of 14."
+     },
+     {
+      "detail": "Kimi K3 scored about as well as GPT-5.5",
+      "verdict": "supported",
+      "words": "The best-performing open-weight model, Kimi K3, scored comparably to GPT-5.5"
+     },
+     {
+      "detail": "mean score out of 14: 8.65 for gpt-oss-120b and 10.56 for Kimi K3",
+      "verdict": "supported",
+      "words": "Open-weight scores ranged from 8.65 (gpt-oss-120b) to 10.56 (Kimi K3) of 14."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F10": {
+   "node": {
+    "id": "E-F10",
+    "type": "EVD",
+    "source_id": "F10",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "Haiku 4.5 and GPT-6.1 Sol reviewed 58 clinical trial research reports for inserted major errors and outscored historical human reviewers on different reports (mean score out of 9: 5.19 and 8.50 vs. 2.40).",
+    "quote": "Across the 58 trials, mean major-error scores ranged from 5.19 (95% CI 4.93 to 5.45; Haiku 4.5) to 8.50 (8.38 to 8.61; GPT-6.1 Sol) out of 9 points, and Opus 5, Fable 5 and Opus 5.5 scored 8.69 to 8.92 on the subset of three trials, against 2.40 for the human reviewers in the original inserted-error study on different manuscripts with the same error types (Fig. 2a, Supplementary Table 2).",
+    "page": "7",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 204,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.761,
+     "numbers_in_source": 0.872
+    },
+    "score": 0.761,
+    "spread": 0.471
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F10",
+    "details": [
+     {
+      "detail": "Haiku 4.5 and GPT-6.1 Sol reviewed 58 clinical trial research reports for inserted major errors",
+      "verdict": "supported",
+      "words": "Across the 58 trials, mean major-error scores ranged from 5.19 (95% CI 4.93 to 5.45; Haiku 4.5) to 8.50 (8.38 to 8.61; GPT-6.1 Sol) out of 9 points"
+     },
+     {
+      "detail": "outscored historical human reviewers on different reports (mean score out of 9: 5.19 and 8.50 vs. 2.40)",
+      "verdict": "supported",
+      "words": "against 2.40 for the human reviewers in the original inserted-error study on different manuscripts with the same error types"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F11": {
+   "node": {
+    "id": "E-F11",
+    "type": "EVD",
+    "source_id": "F11",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "GPT-6.1 Sol and Haiku 4.5 reviewed 58 clinical trial research reports for inserted major and minor errors, and GPT-6.1 Sol detected a larger share (sensitivity: 90.2% vs. 45.8%).",
+    "quote": "The percentage of inserted errors detected (sensitivity) ranged from 45.8% (41.5 to 50.0) for Haiku 4.5 to 90.2% (87.8 to 92.4) for GPT-6.1 Sol and 92.9% for Opus 5.5, against about 27% for the human reviewers on the original trial manuscripts (Supplementary Methods); the open-weight models reached 55.2% (gpt-oss-120b) to 81.0% (Kimi K3).",
+    "page": "7",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 178,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.761,
+     "numbers_in_source": 0.839
+    },
+    "score": 0.761,
+    "spread": 0.387
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F11",
+    "details": [
+     {
+      "detail": "GPT-6.1 Sol and Haiku 4.5 reviewed 58 clinical trial research reports for inserted major and minor errors",
+      "verdict": "supported",
+      "words": "12 other models on all 58 trials; 14 inserted methodological errors (9 major, 5 minor)"
+     },
+     {
+      "detail": "GPT-6.1 Sol detected a larger share than Haiku 4.5 (sensitivity: 90.2% vs. 45.8%)",
+      "verdict": "supported",
+      "words": "The percentage of inserted errors detected (sensitivity) ranged from 45.8% (41.5 to 50.0) for Haiku 4.5 to 90.2% (87.8 to 92.4) for GPT-6.1 Sol"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F12": {
+   "node": {
+    "id": "E-F12",
+    "type": "EVD",
+    "source_id": "F12",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "GPT-6.1 Sol reviewed 58 clinical trial research reports for inserted errors and found more than GPT-5.5 and Kimi K3 (mean differences: 1.12 and 1.40 errors).",
+    "quote": "Across the 58 trials, GPT-6.1 Sol found 1.12 more errors than GPT-5.5 (P < 0.0001), and Kimi K3, the best open-weight model, found 1.40 fewer than GPT-6.1 Sol (P < 0.0001).",
+    "page": "7",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "proposed_clm": {
+     "clm": "C-C2",
+     "stance": "supports",
+     "why": "Leading model outperforms other strong models in detection."
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 157,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.836,
+     "numbers_in_source": 0.93
+    },
+    "score": 0.836,
+    "spread": 0.205
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F12",
+    "details": [
+     {
+      "detail": "GPT-6.1 Sol reviewed 58 clinical trial research reports for inserted errors",
+      "verdict": "supported",
+      "words": "Across the 58 trials, GPT-6.1 Sol found 1.12 more errors than GPT-5.5"
+     },
+     {
+      "detail": "found more than GPT-5.5 and Kimi K3 (mean differences: 1.12 and 1.40 errors)",
+      "verdict": "supported",
+      "words": "GPT-6.1 Sol found 1.12 more errors than GPT-5.5 (P < 0.0001), and Kimi K3, the best open-weight model, found 1.40 fewer than GPT-6.1 Sol (P < 0.0001)."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F14": {
+   "node": {
+    "id": "E-F14",
+    "type": "EVD",
+    "source_id": "F14",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "GPT-6.1 Sol reviewed 58 clinical trial research reports, and Opus 5, Opus 5.5, and Fable 5 reviewed 3; all four detected cross-checking errors more consistently than other models (detection: 100% vs. 2-100%).",
+    "quote": "On the 2026 trials, Opus 5, Opus 5.5, Fable 5 and GPT-6.1 Sol detected all four cross-checking errors in every review. Among the other models, detection scores ranged from 2 to 100%, with text–table discrepancies least frequently detected (2 to 90%).",
+    "page": "9",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 208,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-100"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.214,
+     "numbers_in_source": 0.335
+    },
+    "score": 0.214,
+    "spread": 0.314
+   },
+   "rework": {
+    "model": "gemini-4-neon",
+    "original": "GPT-6.1 Sol reviewed 58 clinical trial research reports, and Opus 5, Opus 5.5, and Fable 5 reviewed 3; all four detected cross-checking errors more consistently than other models (detection: 100% vs. 2-100%).",
+    "dm_before": {
+     "means": {
+      "fidelity": 0.214,
+      "numbers_in_source": 0.335
+     },
+     "score": 0.214,
+     "spread": 0.314
+    },
+    "numbers": [
+     {
+      "number": "58",
+      "found_in": "nowhere",
+      "where": "in finding.P (58 randomized clinical trials published in 2026), not in span, numbers_list, or screenshot"
+     },
+     {
+      "number": "3",
+      "found_in": "nowhere",
+      "where": "not present anywhere in the provided material"
+     },
+     {
+      "number": "100%",
+      "found_in": "numbers_list",
+      "where": "numbers_list ('Top 4 models detection on cross-checking errors: 100%'); span and screenshot say 'in every review'"
+     },
+     {
+      "number": "2-100%",
+      "found_in": "span",
+      "where": "span, numbers_list, and screenshot ('ranged from 2 to 100%')"
+     }
+    ],
+    "fidelity_problems": [
+     "unsupported claim that Opus 5, Opus 5.5, and Fable 5 reviewed only 3 reports while GPT-6.1 Sol reviewed 58"
+    ],
+    "verdict": "rewrite",
+    "proposal": "Opus 5, Opus 5.5, Fable 5, and GPT-6.1 Sol reviewed 58 clinical trial research reports and detected cross-checking errors more consistently than other models (detection: 100% vs. 2-100%).",
+    "changes": [
+     {
+      "old": "GPT-6.1 Sol reviewed 58 clinical trial research reports, and Opus 5, Opus 5.5, and Fable 5 reviewed 3; all four",
+      "new": "Opus 5, Opus 5.5, Fable 5, and GPT-6.1 Sol reviewed 58 clinical trial research reports and",
+      "reason": "remove unsupported split claiming three models reviewed only 3 reports"
+     }
+    ],
+    "note": "Removed the unsupported claim that Opus 5, Opus 5.5, and Fable 5 reviewed only 3 reports; note that '58' comes from finding.P rather than the quoted span.",
+    "accepted": false,
+    "changes_reproduce_rewrite": true,
+    "writing_rules_after": {
+     "chars": 187,
+     "length_ok": true,
+     "numbers_not_on_card": [
+      "-100"
+     ],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "dm_after": {
+     "means": {
+      "fidelity": 0.725,
+      "numbers_in_source": 0.823
+     },
+     "score": 0.725,
+     "spread": 0.336
+    }
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F14",
+    "details": [
+     {
+      "detail": "GPT-6.1 Sol reviewed 58 clinical trial research reports, and Opus 5, Opus 5.5, and Fable 5 reviewed 3",
+      "verdict": "supported",
+      "words": "12 models on all 58; Opus 5, Fable 5, Opus 5.5 on subset of 3 trials"
+     },
+     {
+      "detail": "all four detected cross-checking errors more consistently than other models (detection: 100% vs. 2-100%)",
+      "verdict": "supported",
+      "words": "On the 2026 trials, Opus 5, Opus 5.5, Fable 5 and GPT-6.1 Sol detected all four cross-checking errors in every review. Among the other models, detection scores ranged from 2 to 100%, with text–table discrepancies least frequently detected (2 to 90%)."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F15": {
+   "node": {
+    "id": "E-F15",
+    "type": "EVD",
+    "source_id": "F15",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "GPT-6.1 Sol, GPT-5.5, and Sonnet 5 reviewed 58 clinical trial research reports and detected missing study justifications less often than Opus 5, Fable 5, and Opus 5.5 did on 3 reports (detection: 46-52% vs. 69%, 81%, and 92%).",
+    "quote": "Detection scores for the removed study justification were highest for Opus 5 (69%), Fable 5 (81%) and Opus 5.5 (92%), compared with 46 to 52% for GPT-5.5, GPT-6.1 Sol and Sonnet 5 and 26% or less for the other models.",
+    "page": "9",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "proposed_clm": {
+     "clm": "C-C2",
+     "stance": "refutes",
+     "why": "Missing justifications were often missed, so not nearly all found."
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 226,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-52"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.326,
+     "numbers_in_source": 0.626
+    },
+    "score": 0.326,
+    "spread": 0.351
+   },
+   "rework": {
+    "model": "gemini-4-neon",
+    "original": "GPT-6.1 Sol, GPT-5.5, and Sonnet 5 reviewed 58 clinical trial research reports and detected missing study justifications less often than Opus 5, Fable 5, and Opus 5.5 did on 3 reports (detection: 46-52% vs. 69%, 81%, and 92%).",
+    "dm_before": {
+     "means": {
+      "fidelity": 0.326,
+      "numbers_in_source": 0.626
+     },
+     "score": 0.326,
+     "spread": 0.351
+    },
+    "numbers": [
+     {
+      "number": "58",
+      "found_in": "nowhere",
+      "where": "finding P (PICOST) only: 58 randomized clinical trials published in 2026"
+     },
+     {
+      "number": "3",
+      "found_in": "nowhere",
+      "where": "finding P (PICOST) only: refers to 3 original 2004 manuscripts, not the 2026 trials compared here"
+     },
+     {
+      "number": "46-52%",
+      "found_in": "span",
+      "where": "span 3, numbers_list, and screenshot: 46 to 52% for GPT-5.5, GPT-6.1 Sol and Sonnet 5"
+     },
+     {
+      "number": "69%",
+      "found_in": "span",
+      "where": "span 3, numbers_list, and screenshot: Opus 5 (69%)"
+     },
+     {
+      "number": "81%",
+      "found_in": "span",
+      "where": "span 3, numbers_list, and screenshot: Fable 5 (81%)"
+     },
+     {
+      "number": "92%",
+      "found_in": "span",
+      "where": "span 3, numbers_list, and screenshot: Opus 5.5 (92%)"
+     }
+    ],
+    "fidelity_problems": [
+     "wrongly states Opus 5, Fable 5, and Opus 5.5 were evaluated on 3 reports instead of the same 58 2026 trials"
+    ],
+    "verdict": "rewrite",
+    "proposal": "GPT-6.1 Sol, GPT-5.5, and Sonnet 5 reviewed 58 clinical trial research reports and detected missing study justifications less often than Opus 5, Fable 5, and Opus 5.5 did (detection: 46-52% vs. 69%, 81%, and 92%).",
+    "changes": [
+     {
+      "old": "did on 3 reports",
+      "new": "did",
+      "reason": "all compared models were evaluated on the same 58 2026 trials, not 3 reports"
+     }
+    ],
+    "note": "Removed 'on 3 reports' because both model groups were evaluated on the 2026 trials (58 reports), not the 3 original 2004 manuscripts.",
+    "accepted": false,
+    "changes_reproduce_rewrite": true,
+    "writing_rules_after": {
+     "chars": 213,
+     "length_ok": true,
+     "numbers_not_on_card": [
+      "-52"
+     ],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "dm_after": {
+     "means": {
+      "fidelity": 0.807,
+      "numbers_in_source": 0.85
+     },
+     "score": 0.807,
+     "spread": 0.25
+    }
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F15",
+    "details": [
+     {
+      "detail": "GPT-6.1 Sol, GPT-5.5, and Sonnet 5 reviewed 58 clinical trial research reports",
+      "verdict": "supported",
+      "words": "12 models on all 58; 46 to 52% for GPT-5.5, GPT-6.1 Sol and Sonnet 5"
+     },
+     {
+      "detail": "detected missing study justifications less often than Opus 5, Fable 5, and Opus 5.5 did on 3 reports (detection: 46-52% vs. 69%, 81%, and 92%)",
+      "verdict": "supported",
+      "words": "Detection scores for the removed study justification were highest for Opus 5 (69%), Fable 5 (81%) and Opus 5.5 (92%), compared with 46 to 52% for GPT-5.5, GPT-6.1 Sol and Sonnet 5"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F16": {
+   "node": {
+    "id": "E-F16",
+    "type": "EVD",
+    "source_id": "F16",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "GPT-6.1 Sol and Sonnet 5 checked 58 unmodified clinical trial research reports for the benchmark's error types, and GPT-6.1 Sol had lower specificity than Sonnet 5 (specificity: 74.8% vs. 86.2%; overall: 82.4%).",
+    "quote": "Across the 58 trials, specificity ranged from 74.8% (95% CI 70.9 to 78.3) for GPT-6.1 Sol to 86.2% (83.2 to 89.0) for Sonnet 5, and it was 71.4 to 78.6% for Opus 5.5, Fable 5 and Opus 5 on the subset of three trials (Fig. 2d, Supplementary Table 2).",
+    "page": "10",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 211,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.719,
+     "numbers_in_source": 0.886
+    },
+    "score": 0.719,
+    "spread": 0.207
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F16",
+    "details": [
+     {
+      "detail": "GPT-6.1 Sol and Sonnet 5 checked 58 unmodified clinical trial research reports for the benchmark's error types",
+      "verdict": "supported",
+      "words": "Across the 58 trials, specificity ranged from 74.8% (95% CI 70.9 to 78.3) for GPT-6.1 Sol to 86.2% (83.2 to 89.0) for Sonnet 5"
+     },
+     {
+      "detail": "GPT-6.1 Sol had lower specificity than Sonnet 5 (specificity: 74.8% vs. 86.2%)",
+      "verdict": "supported",
+      "words": "specificity ranged from 74.8% (95% CI 70.9 to 78.3) for GPT-6.1 Sol to 86.2% (83.2 to 89.0) for Sonnet 5"
+     },
+     {
+      "detail": "overall: 82.4%",
+      "verdict": "partly",
+      "words": "On the control manuscripts, models left most of the 14 error types unflagged, with an overall specificity of 82.4% (1,737 of 9,856 items flagged)."
+     }
+    ],
+    "overall": "minor",
+    "fix": "Clarify that 82.4% is overall specificity across all 15 models (704 control reviews), not just GPT-6.1 Sol and Sonnet 5."
+   },
+   "status": "approved by JP"
+  },
+  "E-F1": {
+   "node": {
+    "id": "E-F1",
+    "type": "EVD",
+    "source_id": "F1",
+    "tier": "secondary",
+    "statement": "Fable 5 and Opus 5 scored 1,796 clinical trial reviews for inserted-error detection and agreed slightly less on original reports than on 2026 reports (94.4% vs. 95.3-97.9%; Cohen's kappa 0.93 vs. 0.94-0.97).",
+    "quote": "Scoring was highly consistent between judges, with 94.4% agreement on the original trial manuscripts and 95.3 to 97.9% on the 2026 trials (Cohen's κ 0.93 and 0.94 to 0.97).",
+    "page": "4",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F10",
+     "E-F11",
+     "E-F12",
+     "E-F14",
+     "E-F15",
+     "E-F16"
+    ],
+    "link_reasons": {
+     "E-F4": "Judge agreement shows how consistently the original benchmark reviews were scored.",
+     "E-F5": "Judge agreement qualifies the model scores used in the historical human comparison.",
+     "E-F6": "Judge agreement shows how consistently reviewers received credit for detecting inserted errors.",
+     "E-F7": "Judge agreement checks the scoring behind differences among model reviews.",
+     "E-F10": "Agreement on the recent trials checks the consistency of the detection scores.",
+     "E-F11": "Agreement on the recent trials checks the scoring used to estimate sensitivity.",
+     "E-F12": "Agreement on the recent trials qualifies comparisons based on their review scores.",
+     "E-F14": "Item scoring agreement qualifies the reported detection of individual error types.",
+     "E-F15": "Item scoring agreement qualifies comparisons based on which errors the reviews detected.",
+     "E-F16": "Agreement on the recent trials qualifies the scoring of flags on unmodified reports."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "proposed_clm": {
+     "clm": "C-C1a",
+     "stance": "supports",
+     "why": "Judges agreed closely, so detection scores are reliable."
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 207,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-0.97",
+     "-97.9"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.751,
+     "numbers_in_source": 0.914
+    },
+    "score": 0.751,
+    "spread": 0.237
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F1",
+    "details": [
+     {
+      "detail": "Fable 5 and Opus 5 scored 1,796 clinical trial reviews for inserted-error detection",
+      "verdict": "supported",
+      "words": "Two blinded LLM judges (Fable 5 and Opus 5); in total, the models wrote 1,796 reviews."
+     },
+     {
+      "detail": "agreed slightly less on original reports than on 2026 reports (94.4% vs. 95.3-97.9%; Cohen's kappa 0.93 vs. 0.94-0.97)",
+      "verdict": "supported",
+      "words": "Scoring was highly consistent between judges, with 94.4% agreement on the original trial manuscripts and 95.3 to 97.9% on the 2026 trials (Cohen's κ 0.93 and 0.94 to 0.97)."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F2": {
+   "node": {
+    "id": "E-F2",
+    "type": "EVD",
+    "source_id": "F2",
+    "tier": "secondary",
+    "statement": "Kimi K3 and GPT-6.1 Sol rescored 405 clinical trial reviews for inserted-error detection and ranked models almost identically to Fable 5 and Opus 5 (Spearman correlation 0.992-0.996).",
+    "quote": "Both produced similar scores and nearly identical model rankings to the original judges (Spearman ρ = 0.992 to 0.996; Supplementary Fig. 1a–c).",
+    "page": "4",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F10",
+     "E-F11",
+     "E-F12"
+    ],
+    "link_reasons": {
+     "E-F4": "Rescoring the original trial reviews tested whether model rankings depended on the judges.",
+     "E-F5": "Independent rescoring checked the model side of the historical comparison, not the human reviews.",
+     "E-F6": "The alternative judges checked whether inserted-error scores depended on the original judges.",
+     "E-F7": "The near-identical rankings show that the choice of judge did not substantially change model ordering.",
+     "E-F10": "Rescoring a subset of recent trial reviews tested how much detection results depended on the judges.",
+     "E-F11": "The judge check corroborated rankings on the recent subset, not on the full trial set.",
+     "E-F12": "The alternative judges checked whether relative model performance held on the recent subset."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "proposed_clm": {
+     "clm": "C-C1a",
+     "stance": "supports",
+     "why": "Other judges gave same rankings, backing the scores."
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 183,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-0.996"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.848,
+     "numbers_in_source": 0.923
+    },
+    "score": 0.848,
+    "spread": 0.124
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F2",
+    "details": [
+     {
+      "detail": "Kimi K3 and GPT-6.1 Sol rescored 405 clinical trial reviews for inserted-error detection",
+      "verdict": "supported",
+      "words": "Kimi K3 and GPT-6.1 Sol, from two other developers, scored the 405 reviews of the original manuscripts and the subset of three 2026 trials using the same answer key."
+     },
+     {
+      "detail": "ranked models almost identically to Fable 5 and Opus 5 (Spearman correlation 0.992-0.996)",
+      "verdict": "supported",
+      "words": "Both produced similar scores and nearly identical model rankings to the original judges (Spearman ρ = 0.992 to 0.996; Supplementary Fig. 1a–c)."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F3": {
+   "node": {
+    "id": "E-F3",
+    "type": "EVD",
+    "source_id": "F3",
+    "tier": "secondary",
+    "statement": "Kimi K3 rescored inserted-error detection in clinical trial reviews with reworded instructions and rarely differed from its scores under the original wording (93.5% of item scores identical).",
+    "quote": "Rewording the scoring instructions also changed few Kimi K3 scores (93.5% identical item scores; Supplementary Fig. 1d).",
+    "page": "4",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F4",
+     "E-F10"
+    ],
+    "link_reasons": {
+     "E-F4": "The rewording check tested whether small instruction changes altered the original benchmark scores.",
+     "E-F10": "The rewording check tested whether detection scores depended on the exact scoring instructions."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "proposed_clm": {
+     "clm": "C-C1a",
+     "stance": "supports",
+     "why": "Rewording barely changed scores, so results are robust."
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 191,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.888,
+     "numbers_in_source": 0.964
+    },
+    "score": 0.888,
+    "spread": 0.129
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F3",
+    "details": [
+     {
+      "detail": "Kimi K3 rescored inserted-error detection in clinical trial reviews with reworded instructions",
+      "verdict": "supported",
+      "words": "Rewording the scoring instructions also changed few Kimi K3 scores"
+     },
+     {
+      "detail": "rarely differed from its scores under the original wording (93.5% of item scores identical)",
+      "verdict": "supported",
+      "words": "changed few Kimi K3 scores (93.5% identical item scores; Supplementary Fig. 1d)."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F8": {
+   "node": {
+    "id": "E-F8",
+    "type": "EVD",
+    "source_id": "F8",
+    "tier": "secondary",
+    "statement": "Haiku 4.5, Sonnet 5, Opus 5, Fable 5 and Opus 5.5 could not name the 3 original clinical trial reports, locate inserted errors or recall an answer key in memory probes, but some listed known error types without a report (7-11 of 14).",
+    "quote": "None of the models could name the three test papers, identify where any error had been inserted or recall an answer key for any of them.",
+    "page": "5",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7"
+    ],
+    "link_reasons": {
+     "E-F4": "Failure to recall the answer key makes direct memorization less likely on the original reports.",
+     "E-F5": "The probes test whether scores in the historical comparison could reflect recall of the original benchmark.",
+     "E-F6": "Failure to recall inserted locations weighs against memorization as the source of item detections.",
+     "E-F7": "Partial recall of error types leaves some prior exposure possible when comparing models."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 233,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-11"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.872,
+     "numbers_in_source": 0.898
+    },
+    "score": 0.872,
+    "spread": 0.091
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F8",
+    "details": [
+     {
+      "detail": "Haiku 4.5, Sonnet 5, Opus 5, Fable 5 and Opus 5.5 could not name the 3 original clinical trial reports, locate inserted errors or recall an answer key in memory probes",
+      "verdict": "supported",
+      "words": "None of the models could name the three test papers, identify where any error had been inserted or recall an answer key for any of them."
+     },
+     {
+      "detail": "some listed known error types without a report (7-11 of 14)",
+      "verdict": "supported",
+      "words": "Without a test paper, Fable 5 and Opus 5 listed 7 and Opus 5.5 listed 11 of the 14 error types, which are described in the reports of the original study."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F9": {
+   "node": {
+    "id": "E-F9",
+    "type": "EVD",
+    "source_id": "F9",
+    "tier": "secondary",
+    "statement": "Memory probes on 3 recent clinical trial reports found no recall of result values or of both journal and year, though Fable 5, Opus 5 and Opus 5.5 recognized some previously registered or described trials (2-3 of 3).",
+    "quote": "No review named a trial, site or sponsor. In memory probes with the error-inserted versions, no model named the journal and year in which these trials were published or recalled any of their result values, although Fable 5, Opus 5 and Opus 5.5 recognized two or three of the trials, which had been registered or described before publication (Supplementary Fig. 3).",
+    "page": "7",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F10",
+     "E-F11",
+     "E-F12"
+    ],
+    "link_reasons": {
+     "E-F10": "Failure to recall published results weighs against direct memorization on the recent subset.",
+     "E-F11": "The probes checked for prior exposure on a subset, not across the full sensitivity benchmark.",
+     "E-F12": "Recognition of some trials leaves prior familiarity possible despite no recall of their published results."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 216,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-3"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.868,
+     "numbers_in_source": 0.917
+    },
+    "score": 0.868,
+    "spread": 0.099
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F9",
+    "details": [
+     {
+      "detail": "Memory probes on 3 recent clinical trial reports found no recall of result values or of both journal and year",
+      "verdict": "supported",
+      "words": "In memory probes with the error-inserted versions, no model named the journal and year in which these trials were published or recalled any of their result values"
+     },
+     {
+      "detail": "Fable 5, Opus 5 and Opus 5.5 recognized some previously registered or described trials (2-3 of 3)",
+      "verdict": "supported",
+      "words": "although Fable 5, Opus 5 and Opus 5.5 recognized two or three of the trials, which had been registered or described before publication"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F13": {
+   "node": {
+    "id": "E-F13",
+    "type": "EVD",
+    "source_id": "F13",
+    "tier": "secondary",
+    "statement": "Models reviewing clinical trial reports generally found similar numbers of inserted errors on recent and original reports (12 of 15 within about 1 error per review; Gemini 3.8 Flash, Qwen3.8-27B and gpt-oss-120b found 1.1-1.4 fewer of 14).",
+    "quote": "For 12 models, the result was within about one error per review of that on the original trial manuscripts; Gemini 3.8 Flash, Qwen3.8-27B and gpt-oss-120b found 1.1 to 1.4 fewer of the 14 errors on the 2026 trials, mostly minor ones.",
+    "page": "7",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F4",
+     "E-F10",
+     "E-F11"
+    ],
+    "link_reasons": {
+     "E-F4": "Similar scores on recent reports show that detection generally carried over beyond the original benchmark.",
+     "E-F10": "The cross-corpus comparison shows how closely recent trial scores matched the original scores.",
+     "E-F11": "The comparison shows that detection held up across corpora for most models, but not equally for all."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 239,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-1.4"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.92,
+     "numbers_in_source": 0.96
+    },
+    "score": 0.92,
+    "spread": 0.074
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F13",
+    "details": [
+     {
+      "detail": "Models reviewing clinical trial reports generally found similar numbers of inserted errors on recent and original reports (12 of 15 within about 1 error per review)",
+      "verdict": "supported",
+      "words": "For 12 models, the result was within about one error per review of that on the original trial manuscripts"
+     },
+     {
+      "detail": "Gemini 3.8 Flash, Qwen3.8-27B and gpt-oss-120b found 1.1-1.4 fewer of 14",
+      "verdict": "supported",
+      "words": "Gemini 3.8 Flash, Qwen3.8-27B and gpt-oss-120b found 1.1 to 1.4 fewer of the 14 errors on the 2026 trials, mostly minor ones."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F17": {
+   "node": {
+    "id": "E-F17",
+    "type": "EVD",
+    "source_id": "F17",
+    "tier": "secondary",
+    "statement": "Models that found more inserted errors in 58 clinical trial reports flagged more error types on unmodified reports, less clearly among models tested on all trials (Spearman correlation -0.76, p = 0.001 for 15 vs. -0.55, p = 0.067 for 12).",
+    "quote": "Models that detected more inserted errors also flagged more error types on control manuscripts; sensitivity and specificity were inversely related across the 15 models (Spearman ρ = −0.76, P = 0.001), although less clearly among the 12 models tested on all trials (ρ = −0.55, P = 0.067).",
+    "page": "10",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F11",
+     "E-F16"
+    ],
+    "link_reasons": {
+     "E-F11": "Greater sensitivity tended to come with more flags on unmodified reports.",
+     "E-F16": "Lower measured specificity tended to accompany higher sensitivity, less clearly on the full trial set."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "proposed_clm": {
+     "clm": "C-C4",
+     "stance": "refutes",
+     "why": "Finding more errors came with more false flags, a trade-off."
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 238,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.811,
+     "numbers_in_source": 0.91
+    },
+    "score": 0.811,
+    "spread": 0.192
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F17",
+    "details": [
+     {
+      "detail": "Models that found more inserted errors in 58 clinical trial reports flagged more error types on unmodified reports",
+      "verdict": "supported",
+      "words": "Models that detected more inserted errors also flagged more error types on control manuscripts"
+     },
+     {
+      "detail": "less clearly among models tested on all trials (Spearman correlation -0.76, p = 0.001 for 15 vs. -0.55, p = 0.067 for 12)",
+      "verdict": "partly",
+      "words": "sensitivity and specificity were inversely related across the 15 models (Spearman ρ = −0.76, P = 0.001), although less clearly among the 12 models tested on all trials (ρ = −0.55, P = 0.067)."
+     }
+    ],
+    "overall": "minor",
+    "fix": "Specify that the negative Spearman correlations (-0.76 and -0.55) are between sensitivity and specificity (not between errors found and error types flagged)."
+   },
+   "status": "approved by JP"
+  },
+  "E-F18": {
+   "node": {
+    "id": "E-F18",
+    "type": "EVD",
+    "source_id": "F18",
+    "tier": "secondary",
+    "statement": "Models reviewing unmodified clinical trial reports flagged unsupported conclusions far more often than abstract-results discrepancies, text-table discrepancies or reversed comparisons (576 of 704 reviews vs. 3 or fewer each).",
+    "quote": "Five error types accounted for 1,557 of the 1,737 flagged items (Fig. 2c). Models most often flagged conclusions unsupported by the results (576 of 704 reviews), missing reasons for non-enrolment (447), the Hawthorne effect (189), poor response rates (175) and exclusions from intention-to-treat analyses (170).",
+    "page": "10",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F16",
+     "E-F17"
+    ],
+    "link_reasons": {
+     "E-F16": "The breakdown shows which error types the models flagged most often on unmodified reports.",
+     "E-F17": "The breakdown shows which kinds of flags contributed most to measured losses in specificity."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "proposed_clm": {
+     "clm": "C-C4",
+     "stance": "refutes",
+     "why": "Many false flags on clean reports add burden for reviewers."
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 225,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.962,
+     "numbers_in_source": 0.969
+    },
+    "score": 0.962,
+    "spread": 0.073
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F18",
+    "details": [
+     {
+      "detail": "Models reviewing unmodified clinical trial reports flagged unsupported conclusions far more often than abstract-results discrepancies, text-table discrepancies or reversed comparisons",
+      "verdict": "supported",
+      "words": "Models most often flagged conclusions unsupported by the results (576 of 704 reviews); Abstract–results discrepancies, text–table discrepancies and reversed comparisons were each flagged in three or fewer reviews of control manuscripts."
+     },
+     {
+      "detail": "576 of 704 reviews vs. 3 or fewer each",
+      "verdict": "supported",
+      "words": "(576 of 704 reviews); each flagged in three or fewer reviews of control manuscripts."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F19": {
+   "node": {
+    "id": "E-F19",
+    "type": "EVD",
+    "source_id": "F19",
+    "tier": "secondary",
+    "statement": "Gemini 3.8 Flash and Opus 5.5 set the fastest and slowest mean review times among 12 models checking clinical trial reports, both below published human self-reports (1.4-16.3 minutes vs. 5-8.5 hours).",
+    "quote": "Human reviewers report spending 5 to 8.5 hours on a review4. A model review took 1.4 minutes (Gemini 3.8 Flash) to 16.3 minutes (Opus 5.5) for the 12 models we timed (Supplementary Table 4).",
+    "page": "12",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F4",
+     "E-F10",
+     "E-F11"
+    ],
+    "link_reasons": {
+     "E-F4": "The timing adds a speed comparison from the literature, not a timing test on the original reports.",
+     "E-F10": "The timing shows how long models took to produce the recent trial reviews.",
+     "E-F11": "The timing gives practical context for detection performance without measuring human review time on the same reports."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 200,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-16.3",
+     "-8.5"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.792,
+     "numbers_in_source": 0.939
+    },
+    "score": 0.792,
+    "spread": 0.195
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F19",
+    "details": [
+     {
+      "detail": "Gemini 3.8 Flash and Opus 5.5 set the fastest and slowest mean review times among 12 models checking clinical trial reports",
+      "verdict": "supported",
+      "words": "A model review took 1.4 minutes (Gemini 3.8 Flash) to 16.3 minutes (Opus 5.5) for the 12 models we timed (Supplementary Table 4)."
+     },
+     {
+      "detail": "both below published human self-reports (1.4-16.3 minutes vs. 5-8.5 hours)",
+      "verdict": "supported",
+      "words": "Human reviewers report spending 5 to 8.5 hours on a review4. A model review took 1.4 minutes (Gemini 3.8 Flash) to 16.3 minutes (Opus 5.5)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F20": {
+   "node": {
+    "id": "E-F20",
+    "type": "EVD",
+    "source_id": "F20",
+    "tier": "secondary",
+    "statement": "Across 12 models checking clinical trial reports for inserted errors, gpt-oss-120b cost the least per review and Opus 5.5 the most at list prices, while GPT-6 Luna cost the least per score point (0.005-2.24 USD per review; under 0.001-0.17 USD per point).",
+    "quote": "We estimated the cost of a review at the developers' list prices from the text the model read (about 10,000 tokens) and its total output, including reasoning tokens, which ranged from 6,000 tokens (gpt-oss-120b) to 110,000 (Opus 5.5) among the 12 models whose token counts were recorded. A review cost an estimated $0.005 (gpt-oss-120b) to $2.24 (Opus 5.5) (Supplementary Table 4, Supplementary Fig. 7a).",
+    "page": "12",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F10",
+     "E-F11"
+    ],
+    "link_reasons": {
+     "E-F10": "Estimated costs show how much models charged at list prices for different detection scores on the trial subset.",
+     "E-F11": "Cost per score point adds an efficiency comparison, but it was not measured on the full set of trials."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 255,
+    "length_ok": false,
+    "numbers_not_on_card": [
+     "-0.17",
+     "-2.24"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.827,
+     "numbers_in_source": 0.936
+    },
+    "score": 0.827,
+    "spread": 0.327
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F20",
+    "details": [
+     {
+      "detail": "Across 12 models checking clinical trial reports for inserted errors, gpt-oss-120b cost the least per review and Opus 5.5 the most at list prices (0.005-2.24 USD per review)",
+      "verdict": "supported",
+      "words": "We estimated the cost of a review at the developers' list prices ... among the 12 models whose token counts were recorded. A review cost an estimated $0.005 (gpt-oss-120b) to $2.24 (Opus 5.5)"
+     },
+     {
+      "detail": "GPT-6 Luna cost the least per score point (under 0.001-0.17 USD per point)",
+      "verdict": "supported",
+      "words": "The cost per score point ranged from less than a tenth of a cent (GPT-6 Luna) to 17 cents (Opus 5.5)."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F21": {
+   "node": {
+    "id": "E-F21",
+    "type": "EVD",
+    "source_id": "F21",
+    "tier": "secondary",
+    "statement": "Across 15 models checking clinical trial reports, longer reviews tracked higher inserted-error scores more closely on original than on recent reports, but rarely within models (Spearman correlation 0.60 vs. 0.49).",
+    "quote": "On the original trial manuscripts, the correlation across models was stronger (ρ = 0.60, P = 0.018), again without statistically significant correlations within 14 of the 15 models.",
+    "page": "12",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F4",
+     "E-F10",
+     "E-F11"
+    ],
+    "link_reasons": {
+     "E-F4": "Review length tracked detection across models on the original reports, but rarely within a model.",
+     "E-F10": "The recent-trial subset shows whether longer reviews generally accompanied higher detection scores.",
+     "E-F11": "The subset analysis checks review length as a possible explanation for differences in detection."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "proposed_clm": {
+     "clm": null,
+     "stance": "",
+     "why": "Review length versus score fits no claim in this paper"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 213,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.828,
+     "numbers_in_source": 0.918
+    },
+    "score": 0.828,
+    "spread": 0.18
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F21",
+    "details": [
+     {
+      "detail": "Across 15 models checking clinical trial reports, longer reviews tracked higher inserted-error scores more closely on original than on recent reports (Spearman correlation 0.60 vs. 0.49)",
+      "verdict": "supported",
+      "words": "Across the 15 models, mean review length was moderately correlated with mean detection (Spearman ρ = 0.49, P = 0.066; Supplementary Fig. 7b); On the original trial manuscripts, the correlation across models was stronger (ρ = 0.60, P = 0.018)"
+     },
+     {
+      "detail": "rarely within models",
+      "verdict": "supported",
+      "words": "within 14 of the 15 models the correlations were not statistically significant (all P ≥ 0.12; Gemini 3.8 Flash ρ = 0.69, P = 0.014); again without statistically significant correlations within 14 of the 15 models."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "Q-Q1": {
+   "node": {
+    "id": "Q-Q1",
+    "type": "QUE",
+    "source_id": "Q1",
+    "title": "How well can LLMs identify errors in research reports?",
+    "original_wording": "We tested whether 15 large language models (LLMs), including four open-weight models, detect the same errors.",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 54,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "approved by JP"
+  },
+  "Q-Q2": {
+   "node": {
+    "id": "Q-Q2",
+    "type": "QUE",
+    "source_id": "Q2",
+    "title": "How well can LLMs identify methodological errors in research reports?",
+    "original_wording": "We therefore repeated the largest inserted-error experiment with 15 current language models from six developers, including four open-weight models that can run locally.",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 69,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "approved by JP"
+  },
+  "Q-Q3": {
+   "node": {
+    "id": "Q-Q3",
+    "type": "QUE",
+    "source_id": "Q3",
+    "title": "How well can LLMs identify methodological errors in research reports?",
+    "original_wording": "For each model we report sensitivity, the proportion of inserted errors found, and specificity, the proportion of error types not flagged on the unmodified manuscripts.",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 120,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "approved by JP"
+  },
+  "C-C1a": {
+   "node": {
+    "id": "C-C1a",
+    "type": "CLM",
+    "source_id": "C1",
+    "statement": "LLMs can find methodological errors in clinical trial reports that human reviewers miss.",
+    "quote": "Our findings suggest that LLMs can identify methodological errors in reports of randomized clinical trials that human peer review may miss.",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2"
+    ],
+    "supports": [
+     "E-F4",
+     "E-F5",
+     "E-F10",
+     "E-F11"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim identifies a kind of research report error that models can detect.",
+     "Q-Q2": "The claim describes what models can add to human detection of trial methods errors.",
+     "E-F4": "The original inserted-error benchmark measured model detection on reports used in the historical experiment.",
+     "E-F5": "The historical comparison tested model detection against what human reviewers found.",
+     "E-F10": "The recent trial subset shows that models also detected inserted errors outside the historical benchmark.",
+     "E-F11": "The expanded trial set tested model detection on a broader sample of recent reports."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "link_stance": {
+     "Q-Q1": {
+      "stance": "supports",
+      "why": "Says LLMs can find errors humans miss, a positive answer."
+     },
+     "Q-Q2": {
+      "stance": "supports",
+      "why": "Says LLMs can find methodological errors, a positive answer."
+     },
+     "E-F4": {
+      "stance": "supports",
+      "why": "Models scored well above human reviewers on major errors."
+     },
+     "E-F5": {
+      "stance": "supports",
+      "why": "Models beat humans on minor errors as well."
+     },
+     "E-F10": {
+      "stance": "supports",
+      "why": "Models far outscored human reviewers on major errors."
+     },
+     "E-F11": {
+      "stance": "supports",
+      "why": "Top models caught far more errors than humans did."
+     }
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 88,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C1a",
+    "details": [
+     {
+      "detail": "LLMs can find methodological errors in clinical trial reports",
+      "verdict": "partly",
+      "words": "Our findings suggest that LLMs can identify methodological errors in reports of randomized clinical trials"
+     },
+     {
+      "detail": "that human reviewers miss",
+      "verdict": "partly",
+      "words": "that human peer review may miss."
+     }
+    ],
+    "overall": "minor",
+    "fix": "Specify 'randomized clinical trial reports' and keep the hedging 'may miss': 'LLMs can find methodological errors in randomized clinical trial reports that human peer review may miss.'"
+   },
+   "status": "approved by JP"
+  },
+  "C-C1b": {
+   "node": {
+    "id": "C-C1b",
+    "type": "CLM",
+    "source_id": "C1",
+    "statement": "Memorization of the original reports is unlikely to explain LLM error detection on clinical trial benchmarks.",
+    "quote": "This pattern was observed both in the manuscripts used in the original inserted-error study7 and in 58 recently published trials, making memorization of the original test papers an unlikely explanation.",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2"
+    ],
+    "supports": [
+     "E-F8",
+     "E-F9",
+     "E-F10",
+     "E-F11",
+     "E-F13"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim addresses whether benchmark detection reflects recall of the original reports.",
+     "Q-Q2": "The claim addresses whether detection of methods errors carries over beyond familiar reports.",
+     "E-F8": "The original-report probes found no recall of the answer keys or inserted error locations.",
+     "E-F9": "The recent-report probes found some trial recognition but no recall of published result values.",
+     "E-F10": "Detection on newly published trials shows that performance was not confined to the original reports.",
+     "E-F11": "Detection across the expanded recent set makes recall of the original reports less plausible as an explanation.",
+     "E-F13": "Most models had similar detection scores on the original and recent trial reports."
+    },
+    "link_checked": true,
+    "link_doubts": {},
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "link_stance": {
+     "Q-Q1": {
+      "stance": "supports",
+      "why": "Ruling out memorization backs the validity of detection results, but does not itself say how well LLMs detect errors",
+      "by": "Opus 5.5"
+     },
+     "Q-Q2": {
+      "stance": "supports",
+      "why": "Indirectly supports that the error-detection ability is genuine; not a direct answer on performance",
+      "by": "Opus 5.5"
+     },
+     "E-F10": {
+      "stance": "supports",
+      "why": "High scores held on 58 recent trials, not just original papers."
+     },
+     "E-F11": {
+      "stance": "supports",
+      "why": "High detection on 58 recently published trials is the pattern the claim cites against memorization",
+      "by": "Opus 5.5"
+     },
+     "E-F8": {
+      "stance": "supports",
+      "why": "Models could not recall papers, errors or answer keys."
+     },
+     "E-F9": {
+      "stance": "supports",
+      "why": "Probes found no recall of journal, year or results, so memorization is unlikely despite some trial recognition",
+      "by": "Opus 5.5"
+     },
+     "E-F13": {
+      "stance": "supports",
+      "why": "Similar scores on recent and original reports undercut memorization."
+     }
+    },
+    "jp_link_review": {
+     "Q-Q1": {
+      "decision": "keep",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 weak: Ruling out memorization backs the validity of detection results, but does not itself say how well LLMs detect errors"
+     },
+     "Q-Q2": {
+      "decision": "keep",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 weak: Indirectly supports that the error-detection ability is genuine; not a direct answer on performance"
+     },
+     "E-F9": {
+      "decision": "keep",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 keep: Probes found no recall of journal, year or results, so memorization is unlikely despite some trial recognition"
+     },
+     "E-F11": {
+      "decision": "keep",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 keep: High detection on 58 recently published trials is the pattern the claim cites against memorization"
+     }
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 109,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C1b",
+    "details": [
+     {
+      "detail": "Memorization of the original reports is unlikely to explain LLM error detection on clinical trial benchmarks",
+      "verdict": "supported",
+      "words": "This pattern was observed both in the manuscripts used in the original inserted-error study7 and in 58 recently published trials, making memorization of the original test papers an unlikely explanation."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "C-C2": {
+   "node": {
+    "id": "C-C2",
+    "type": "CLM",
+    "source_id": "C2",
+    "statement": "Leading LLMs can find nearly all tested methodological errors that are visible in trial reports.",
+    "quote": "In this study, the models could not execute code or access anything beyond the manuscript, yet the leading models detected nearly all errors that were detectable in principle.",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2",
+     "Q-Q3"
+    ],
+    "supports": [
+     "E-F10",
+     "E-F11",
+     "E-F14"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim gives the level of detection leading models can reach on visible errors.",
+     "Q-Q2": "The claim bounds strong detection to the methodological errors tested in the trial text.",
+     "Q-Q3": "The claim addresses detection of inserted errors, not how often models flag unmodified reports.",
+     "E-F10": "The recent subset measured how many of the inserted errors the leading models could find.",
+     "E-F11": "The expanded benchmark measured sensitivity to predefined errors visible in trial reports.",
+     "E-F14": "The breakdown by error type shows what models could detect from the report text."
+    },
+    "link_checked": true,
+    "link_doubts": {},
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "link_stance": {
+     "Q-Q1": {
+      "stance": "supports",
+      "why": "Leading models find nearly all detectable errors: a strong answer."
+     },
+     "Q-Q2": {
+      "stance": "supports",
+      "why": "Near-complete detection of methodological errors is positive."
+     },
+     "Q-Q3": {
+      "stance": "supports",
+      "why": "Directly answers the question: leading models found nearly all detectable methodological errors",
+      "by": "Opus 5.5"
+     },
+     "E-F10": {
+      "stance": "supports",
+      "why": "Leading models scored near the top of the major-error scale."
+     },
+     "E-F11": {
+      "stance": "supports",
+      "why": "Top models detected over 90% of inserted errors."
+     },
+     "E-F14": {
+      "stance": "supports",
+      "why": "Leading models caught every cross-checking error each time."
+     }
+    },
+    "jp_link_review": {
+     "Q-Q3": {
+      "decision": "keep",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 keep: Directly answers the question: leading models found nearly all detectable methodological errors"
+     }
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 96,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C2",
+    "details": [
+     {
+      "detail": "Leading LLMs can find nearly all tested methodological errors that are visible in trial reports",
+      "verdict": "supported",
+      "words": "In this study, the models could not execute code or access anything beyond the manuscript, yet the leading models detected nearly all errors that were detectable in principle."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "C-C3": {
+   "node": {
+    "id": "C-C3",
+    "type": "CLM",
+    "source_id": "C3",
+    "statement": "Validated AI-assisted methods checks should become routine at preprint submission.",
+    "quote": "Building on these efforts, we argue that validated AI-assisted methodological checks should become a routine part of preprint submission.",
+    "answers_QUE": [],
+    "supports": [
+     "E-F10",
+     "E-F11",
+     "E-F19",
+     "E-F20"
+    ],
+    "link_reasons": {
+     "E-F10": "Detection on the recent trial subset helps motivate validated checks before submission.",
+     "E-F11": "Detection on a wider set of trial reports supports the case for routine methods checks.",
+     "E-F19": "Model review times show that a methods check can be produced in minutes.",
+     "E-F20": "Estimated review costs help assess whether routine checks are financially practical."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "link_stance": {
+     "E-F10": {
+      "stance": "supports",
+      "why": "Strong, broad performance supports routine use of checks."
+     },
+     "E-F11": {
+      "stance": "supports",
+      "why": "High sensitivity backs routine AI checks."
+     },
+     "E-F19": {
+      "stance": "supports",
+      "why": "Reviews took minutes, so routine checks are feasible."
+     },
+     "E-F20": {
+      "stance": "supports",
+      "why": "Low cost per review makes routine use affordable."
+     }
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 82,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C3",
+    "details": [
+     {
+      "detail": "Validated AI-assisted methods checks should become routine at preprint submission",
+      "verdict": "supported",
+      "words": "Building on these efforts, we argue that validated AI-assisted methodological checks should become a routine part of preprint submission."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "C-C4": {
+   "node": {
+    "id": "C-C4",
+    "type": "CLM",
+    "source_id": "C4",
+    "statement": "AI-assisted methodological checks can complement human peer review of clinical trial reports.",
+    "quote": "How best to combine human and AI review remains to be established, but these findings support AI-assisted methodological checks as a complement to human peer review.",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2",
+     "Q-Q3"
+    ],
+    "supports": [
+     "E-F4",
+     "E-F10",
+     "E-F11",
+     "E-F16",
+     "E-F19",
+     "E-F20"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim places model error detection alongside human review rather than in its place.",
+     "Q-Q2": "The claim identifies a supporting role for model checks of trial methods.",
+     "Q-Q3": "The claim frames model flags as a check for human review, not a stand-alone verdict.",
+     "E-F4": "Detection on the original benchmark shows what a model check could add to human review.",
+     "E-F10": "Detection on the recent trial subset shows that a model check can find errors in newer reports.",
+     "E-F11": "Sensitivity on the expanded trial set shows the potential reach of a supplementary check.",
+     "E-F16": "Flags on unmodified reports show why model comments may still need human judgment.",
+     "E-F19": "Short model review times make a supplementary check practical to run.",
+     "E-F20": "Low estimated costs for some models make a supplementary check practical to run."
+    },
+    "link_checked": true,
+    "link_doubts": {},
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "link_stance": {
+     "Q-Q1": {
+      "stance": "supports",
+      "why": "A practical implication of good detection, not a direct measure of how well LLMs find errors",
+      "by": "Opus 5.5"
+     },
+     "Q-Q2": {
+      "stance": "supports",
+      "why": "Complementing human review implies useful methodological detection."
+     },
+     "Q-Q3": {
+      "stance": "supports",
+      "why": "Recommends AI checks as a complement to review, which implies useful ability but is loosely tied to the question",
+      "by": "Opus 5.5"
+     },
+     "E-F4": {
+      "stance": "supports",
+      "why": "Strong model scores show AI can add to human review."
+     },
+     "E-F10": {
+      "stance": "supports",
+      "why": "Large gains over humans show AI can complement review."
+     },
+     "E-F11": {
+      "stance": "supports",
+      "why": "Detection well above humans supports a complementary role."
+     },
+     "E-F16": {
+      "stance": "refutes",
+      "why": "Lower specificity means false flags, qualifying the benefit."
+     },
+     "E-F19": {
+      "stance": "supports",
+      "why": "Far faster than humans, so a practical complement."
+     },
+     "E-F20": {
+      "stance": "supports",
+      "why": "Cheap reviews make AI a practical add-on to peer review."
+     }
+    },
+    "jp_link_review": {
+     "Q-Q1": {
+      "decision": "keep",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 weak: A practical implication of good detection, not a direct measure of how well LLMs find errors"
+     },
+     "Q-Q3": {
+      "decision": "keep",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 weak: Recommends AI checks as a complement to review, which implies useful ability but is loosely tied to the question"
+     }
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 93,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C4",
+    "details": [
+     {
+      "detail": "AI-assisted methodological checks can complement human peer review of clinical trial reports",
+      "verdict": "supported",
+      "words": "How best to combine human and AI review remains to be established, but these findings support AI-assisted methodological checks as a complement to human peer review."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "V-V1": {
+   "node": {
+    "id": "V-V1",
+    "type": "CVT",
+    "source_id": "V1",
+    "limitation": "Models saw only the trial reports, so they could not check underlying data, analysis code or undisclosed protocol deviations.",
+    "quote": "Every error tested here is visible in the text, whereas errors in data handling or analysis code, undisclosed deviations from the registered protocol23 and fabricated data24 are not.",
+    "applies_to": [
+     "E-F4",
+     "E-F10",
+     "E-F11",
+     "E-F14",
+     "E-F15"
+    ],
+    "link_reasons": {
+     "E-F4": "The original benchmark measured detection only of errors visible in the reports.",
+     "E-F10": "Performance on the recent subset does not establish that models can audit data or code.",
+     "E-F11": "Measured sensitivity applies only to errors that can be identified from the report text.",
+     "E-F14": "The error-type results exclude problems that require access to data or code.",
+     "E-F15": "The item comparisons do not cover deviations or fabrication hidden from the reviewer."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 125,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V1",
+    "details": [
+     {
+      "detail": "Models saw only the trial reports, so they could not check underlying data, analysis code or undisclosed protocol deviations",
+      "verdict": "supported",
+      "words": "Every error tested here is visible in the text, whereas errors in data handling or analysis code, undisclosed deviations from the registered protocol23 and fabricated data24 are not."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "V-V2": {
+   "node": {
+    "id": "V-V2",
+    "type": "CVT",
+    "source_id": "V2",
+    "limitation": "Flags on unmodified reports could identify real limitations, so treating all flags as false positives can understate specificity.",
+    "quote": "However, a comment on a control manuscript is not necessarily incorrect, as it may identify a genuine limitation of the published trial.",
+    "applies_to": [
+     "E-F16",
+     "E-F17",
+     "E-F18"
+    ],
+    "link_reasons": {
+     "E-F16": "The specificity estimate can count genuine limitations as false alarms.",
+     "E-F17": "The trade-off uses specificity that may treat valid criticisms as false alarms.",
+     "E-F18": "The flag counts do not separate genuine limitations from mistaken criticisms."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 129,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V2",
+    "details": [
+     {
+      "detail": "Flags on unmodified reports could identify real limitations, so treating all flags as false positives can understate specificity",
+      "verdict": "supported",
+      "words": "However, a comment on a control manuscript is not necessarily incorrect, as it may identify a genuine limitation of the published trial."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "V-V3": {
+   "node": {
+    "id": "V-V3",
+    "type": "CVT",
+    "source_id": "V3",
+    "limitation": "The benchmark tested predefined errors in randomized trial reports, not other study designs or other aspects of peer review.",
+    "quote": "We assessed predefined methodological errors in reports of randomized clinical trials, and the findings may not generalize to other study designs or broader aspects of peer review.",
+    "applies_to": [
+     "E-F4",
+     "E-F5",
+     "E-F10",
+     "E-F11",
+     "E-F14",
+     "E-F15"
+    ],
+    "link_reasons": {
+     "E-F4": "The original benchmark does not establish detection performance beyond the tested trial errors.",
+     "E-F5": "The human comparison covers a narrow detection task, not overall peer review quality.",
+     "E-F10": "The recent subset does not show whether detection carries over to other study designs.",
+     "E-F11": "The sensitivity estimates apply to predefined errors in randomized trial reports.",
+     "E-F14": "The error-type breakdown covers only the predefined categories.",
+     "E-F15": "The item-level results do not establish performance on other peer review tasks."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 124,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V3",
+    "details": [
+     {
+      "detail": "The benchmark tested predefined errors in randomized trial reports, not other study designs or other aspects of peer review",
+      "verdict": "supported",
+      "words": "We assessed predefined methodological errors in reports of randomized clinical trials, and the findings may not generalize to other study designs or broader aspects of peer review."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "V-V4": {
+   "node": {
+    "id": "V-V4",
+    "type": "CVT",
+    "source_id": "V4",
+    "limitation": "Human reviews were historical, with no independent human check of the modified reports or model scores.",
+    "quote": "The human comparison used historical reviews, and we did not recruit human reviewers to assess the 2026 manuscripts. We used the same error types as the original study but did not independently validate the modified manuscripts or model scores with human assessors.",
+    "applies_to": [
+     "E-F4",
+     "E-F5",
+     "E-F10",
+     "E-F11",
+     "E-F16"
+    ],
+    "link_reasons": {
+     "E-F4": "The original benchmark model scores were not independently checked by human assessors.",
+     "E-F5": "The study used historical human reviews rather than recruiting a new comparison group.",
+     "E-F10": "No human reviewers independently assessed the recent modified reports or model scores.",
+     "E-F11": "Sensitivity on the recent trials was not measured against newly recruited human reviewers.",
+     "E-F16": "Human assessors did not independently check the scoring behind specificity."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 103,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V4",
+    "details": [
+     {
+      "detail": "Human reviews were historical, with no independent human check of the modified reports or model scores",
+      "verdict": "supported",
+      "words": "The human comparison used historical reviews, and we did not recruit human reviewers to assess the 2026 manuscripts. We used the same error types as the original study but did not independently validate the modified manuscripts or model scores with human assessors."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "V-V5": {
+   "node": {
+    "id": "V-V5",
+    "type": "CVT",
+    "source_id": "V5",
+    "limitation": "The additional trial reports were prepared and checked by language-model agents, and only a subset of models reviewed them, once each.",
+    "quote": "The 55 further trials were prepared and checked by language-model agents and reviewed once by 12 of the 15 models.",
+    "applies_to": [
+     "E-F10",
+     "E-F11",
+     "E-F12",
+     "E-F16"
+    ],
+    "link_reasons": {
+     "E-F10": "The additional reports do not independently replicate the subset results for models that reviewed only the subset.",
+     "E-F11": "Sensitivity on the additional reports rests on one review per participating model.",
+     "E-F12": "Not all models were tested on the expanded set, limiting comparisons across models.",
+     "E-F16": "Specificity comparisons span different numbers of reports for models with and without full coverage."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 134,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V5",
+    "details": [
+     {
+      "detail": "The additional trial reports were prepared and checked by language-model agents, and only a subset of models reviewed them, once each",
+      "verdict": "supported",
+      "words": "The 55 further trials were prepared and checked by language-model agents and reviewed once by 12 of the 15 models."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "V-V6": {
+   "node": {
+    "id": "V-V6",
+    "type": "CVT",
+    "source_id": "V6",
+    "limitation": "Model judges can agree while sharing biases, such as favoring reviews that resemble their own.",
+    "quote": "Agreement across model judges cannot exclude shared biases, including a preference for outputs resembling their own38.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F10",
+     "E-F11"
+    ],
+    "link_reasons": {
+     "E-F1": "High agreement between the original judges does not rule out a shared bias.",
+     "E-F2": "Similar rankings across developers do not establish that all judges scored without bias.",
+     "E-F3": "Stable scores after rewording do not rule out bias under either version.",
+     "E-F4": "Shared scoring preferences could affect detection scores on the original benchmark.",
+     "E-F10": "Shared scoring preferences could affect which detections received credit on the recent subset.",
+     "E-F11": "Sensitivity estimates depend on model judges that may share scoring biases."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 94,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V6",
+    "details": [
+     {
+      "detail": "Model judges can agree while sharing biases, such as favoring reviews that resemble their own",
+      "verdict": "supported",
+      "words": "Agreement across model judges cannot exclude shared biases, including a preference for outputs resembling their own38."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "V-V7": {
+   "node": {
+    "id": "V-V7",
+    "type": "CVT",
+    "source_id": "V7",
+    "limitation": "Earlier summaries could expose models to trial findings even when the full reports appeared after their stated training cutoffs.",
+    "quote": "Prior exposure to trial findings cannot be fully excluded, even when publication followed a reported training cutoff, because earlier summaries may have been available39.",
+    "applies_to": [
+     "E-F8",
+     "E-F9",
+     "E-F10",
+     "E-F11",
+     "E-F13"
+    ],
+    "link_reasons": {
+     "E-F8": "Failure to recall the original reports does not exclude exposure to descriptions of the benchmark.",
+     "E-F9": "Failure to recall publication details or result values does not exclude exposure to earlier summaries.",
+     "E-F10": "Recent publication dates do not guarantee that models had no prior knowledge of the trials.",
+     "E-F11": "The expanded recent set may still include trials whose findings circulated before publication.",
+     "E-F13": "Similar detection across older and newer reports does not prove all newer trials were unfamiliar."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 128,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V7",
+    "details": [
+     {
+      "detail": "Earlier summaries could expose models to trial findings even when the full reports appeared after their stated training cutoffs",
+      "verdict": "supported",
+      "words": "Prior exposure to trial findings cannot be fully excluded, even when publication followed a reported training cutoff, because earlier summaries may have been available39."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  }
+ }
+}

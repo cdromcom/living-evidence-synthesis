@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "signal": "baseline-adequacy",
+      "rating": "addressed",
+      "page": 5,
+      "quote_start": "We evaluated five representations—Markdown, JSON, XML, plain",
+      "quote_end": "no PRISMA checklist supplied (manuscript-only input).",
+      "locator": "Results, Format comparison",
+      "reason": "The manuscript-only control directly tests the value of supplying the checklist, and the study compares ten models against human reference labels."
+    },
+    {
+      "signal": "data-leakage",
+      "rating": "unresolved",
+      "page": 19,
+      "quote_start": "To advance the field, researchers should release",
+      "quote_end": "prevent benchmark contamination in future model training(20).",
+      "locator": "Discussion, limitations",
+      "reason": "The authors acknowledge the risk of future benchmark contamination but do not establish whether the evaluated models encountered the test articles or reference annotations during pretraining."
+    },
+    {
+      "signal": "spin",
+      "rating": "partial",
+      "page": 20,
+      "quote_start": "In conclusion, our findings demonstrate that researchers, peer reviewers,",
+      "quote_end": "essential for verification of flagged items before making decisions.",
+      "locator": "Discussion, concluding paragraph",
+      "reason": "The conclusion appropriately requires human oversight, but verifying only flagged omissions would miss many genuinely unreported items because low specificity means the model often incorrectly marks them as reported."
+    },
+    {
+      "signal": "tripod-1",
+      "rating": "partial",
+      "page": 1,
+      "quote_start": "Large language models for automated PRISMA",
+      "quote_end": "for automated PRISMA 2020 adherence checking",
+      "locator": "Title",
+      "reason": "The title names large language models and the adherence-checking task but does not identify the study as a performance evaluation."
+    },
+    {
+      "signal": "tripod-9a",
+      "rating": "fully",
+      "page": 22,
+      "quote_start": "Based on these experiments, we locked parameter settings",
+      "quote_end": "as “Yes” or “No” with a brief rationale.",
+      "locator": "Methods, Parameter optimization",
+      "reason": "The Methods describe how the authors tested and selected the prompt order, what inputs the final prompt supplied, and what decisions and rationales it requested."
+    },
+    {
+      "signal": "tripod-18",
+      "rating": "not-applicable",
+      "page": 42,
+      "quote_start": "If applicable, report the results of any",
+      "quote_end": "performance. N/A (no model updating was performed)",
+      "locator": "Supplemental Table 1, item 18",
+      "reason": "The authors explicitly state that no model updating was performed; the two newly released models were evaluated as separate comparators, not as replacements for models already under evaluation."
+    }
+  ]
+}

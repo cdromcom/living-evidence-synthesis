@@ -1,0 +1,18 @@
+{"links": [
+{"i": 0, "verdict": "weak", "stance": "supports", "why": "Lower evidence F1 hints at wrong links, but it does not show high-recall models over-generating."},
+{"i": 1, "verdict": "weak", "stance": "supports", "why": "A precision-recall imbalance fits over-generation, but the split is open vs closed source, not recall level."},
+{"i": 2, "verdict": "keep", "stance": "refutes", "why": "Missing distant evidence shows limits in following reasoning across a report."},
+{"i": 3, "verdict": "keep", "stance": "supports", "why": "Smaller models keep link distances short while larger ones reach far apart pairs."},
+{"i": 4, "verdict": "weak", "stance": "refutes", "why": "Weaker precision on implicit evidence than on explicit claims suggests reliance on surface statements."},
+{"i": 5, "verdict": "keep", "stance": "refutes", "why": "More wrong picks when retrieving scattered evidence limits how well claims are traced to evidence."},
+{"i": 6, "verdict": "weak", "stance": "refutes", "why": "Struggling with dispersed evidence loosely indicates limited reasoning beyond surface matching."},
+{"i": 7, "verdict": "weak", "stance": "supports", "why": "Lower evidence F1 is consistent with the claim but shows no recall-precision link to dispersion."},
+{"i": 8, "verdict": "remove", "stance": "supports", "why": "Speed versus quality across prompts is not about finding scattered evidence."},
+{"i": 9, "verdict": "remove", "stance": "supports", "why": "The open vs closed model comparison does not address prompting strategy trade-offs."},
+{"i": 10, "verdict": "weak", "stance": "supports", "why": "Model consistency is only loosely tied to finding scattered evidence."},
+{"i": 11, "verdict": "weak", "stance": "refutes", "why": "Claude, a closed model, varies a lot across strategies, like open-source LLaMA."},
+{"i": 12, "verdict": "weak", "stance": "supports", "why": "Shows an open model is inconsistent but gives no closed-source comparison."},
+{"i": 13, "verdict": "remove", "stance": "supports", "why": "The share of methodological claims does not test whether isolated facts can be extracted."},
+{"i": 14, "verdict": "remove", "stance": "supports", "why": "The share of expert evidence is unrelated to extracting isolated facts."},
+{"i": 15, "verdict": "weak", "stance": "supports", "why": "Under-extracting expert evidence only loosely reflects trouble linking data to conclusions."}
+]}

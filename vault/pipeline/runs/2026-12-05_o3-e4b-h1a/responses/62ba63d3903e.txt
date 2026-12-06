@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F11",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The Appendix D plots, including Figure 10b, are not shown.",
+      "reason": "Both highlighted spans match the supplied quotes, and the crop confirms that increasing pool depth from 225 to 250 changes every model’s F1 by less than 2%, with MULTIVERS declining and VERT5ERINI improving as depth increases and the same trends holding for average precision."
+    }
+  ]
+}

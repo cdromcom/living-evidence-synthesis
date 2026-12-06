@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F40",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": "not applicable",
+      "direction_right": false,
+      "overall": "fail",
+      "unseen": "The crop does not specify tokens as the unit of length or explicitly name introductions.",
+      "reason": "The quote supports the average-length comparison and the GPT-2 exceptions, but reports less length variation for most generators, not across all generators as the finding implies."
+    }
+  ]
+}

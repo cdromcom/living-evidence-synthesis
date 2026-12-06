@@ -1,0 +1,4144 @@
+{
+ "authors": {
+  "sol": {
+   "r0": {
+    "E-F1": {
+     "id": "E-F1",
+     "type": "EVD",
+     "source_id": "F1",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "GPT-4 zero-shot checked 91 biomedical citation sentences against their paired SCitance abstracts for support, contradiction, or insufficient evidence and outperformed all tested models (F1 score = 80.1).",
+     "quote": "Yes Citance-abstract pairs Zero-shot GPT-4 80.1 79.1",
+     "page": 3
+    },
+    "E-F2": {
+     "id": "E-F2",
+     "type": "EVD",
+     "source_id": "F2",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "GPT-4 few-shot checked 91 biomedical citation sentences against their paired SCitance abstracts for support, contradiction, or insufficient evidence and scored below zero-shot GPT-4 (F1 score = 75.4).",
+     "quote": "Yes Citance-abstract pairs Few-shot GPT-4 75.4 73.3",
+     "page": 3
+    },
+    "E-F3": {
+     "id": "E-F3",
+     "type": "EVD",
+     "source_id": "F3",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "GPT-3.5 zero-shot checked 91 biomedical citation sentences against their paired SCitance abstracts for support, contradiction, or insufficient evidence and scored below zero-shot GPT-4 (F1 score = 44.2).",
+     "quote": "Yes Citance-abstract pairs Zero-shot GPT-3.5 44.2 34.5",
+     "page": 3
+    },
+    "E-F4": {
+     "id": "E-F4",
+     "type": "EVD",
+     "source_id": "F4",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "GPT-3.5 few-shot checked 91 biomedical citation sentences against their paired SCitance abstracts for support, contradiction, or insufficient evidence and scored below few-shot GPT-4 (F1 score = 43.7).",
+     "quote": "Yes Citance-abstract pairs Few-shot GPT-3.5 43.7 36.5",
+     "page": 3
+    },
+    "E-F6": {
+     "id": "E-F6",
+     "type": "EVD",
+     "source_id": "F6",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "GPT-4 few-shot checked SciFact biomedical claims against the top 3 retrieved abstracts using SCitance citation examples and scored just below supervised MultiVerS (F1 score = 71.7).",
+     "quote": "Few-shot (ICL w/ citances) 71.7",
+     "page": 4
+    },
+    "E-F7": {
+     "id": "E-F7",
+     "type": "EVD",
+     "source_id": "F7",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "GPT-4 few-shot checked SciFact biomedical claims against the top 3 retrieved abstracts and scored slightly higher with SciFact claim examples than with SCitance citation examples (F1 score = 72.2).",
+     "quote": "Few-shot (ICL w/ claims) 72.2",
+     "page": 4
+    },
+    "E-F8": {
+     "id": "E-F8",
+     "type": "EVD",
+     "source_id": "F8",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "GPT-4 zero-shot checked SciFact biomedical claims against the top 3 retrieved abstracts and scored below few-shot GPT-4 (F1 score = 68.6).",
+     "quote": "Zero-shot 68.6",
+     "page": 4
+    },
+    "E-F9": {
+     "id": "E-F9",
+     "type": "EVD",
+     "source_id": "F9",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "GPT-3.5 few-shot checked SciFact biomedical claims against the top 3 retrieved abstracts using SCitance citation examples and scored below GPT-4 with the same example source (F1 score = 39.0).",
+     "quote": "Few-shot (ICL w/ citances) 39.0",
+     "page": 4
+    },
+    "E-F10": {
+     "id": "E-F10",
+     "type": "EVD",
+     "source_id": "F10",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "GPT-3.5 few-shot checked SciFact biomedical claims against the top 3 retrieved abstracts using SciFact claim examples and scored below GPT-4 with the same example source (F1 score = 39.9).",
+     "quote": "Few-shot (ICL w/ claims) 39.9",
+     "page": 4
+    },
+    "E-F11": {
+     "id": "E-F11",
+     "type": "EVD",
+     "source_id": "F11",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "GPT-3.5 zero-shot checked SciFact biomedical claims against the top 3 retrieved abstracts and scored below zero-shot GPT-4 (F1 score = 35.0).",
+     "quote": "Zero-shot 35.0",
+     "page": 4
+    }
+   },
+   "r0_writing_rules": {
+    "E-F1": {
+     "chars": 203,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F2": {
+     "chars": 200,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F3": {
+     "chars": 203,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F4": {
+     "chars": 201,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F6": {
+     "chars": 181,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F7": {
+     "chars": 197,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F8": {
+     "chars": 138,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F9": {
+     "chars": 192,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F10": {
+     "chars": 188,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F11": {
+     "chars": 141,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    }
+   },
+   "dropped_links": [
+    {
+     "node": "E-F1",
+     "link": "Q-Q1",
+     "reason": "The extraction gives no wording for this question."
+    },
+    {
+     "node": "E-F1",
+     "link": "Q-Q2",
+     "reason": "The extraction gives no wording for this question."
+    },
+    {
+     "node": "E-F1",
+     "link": "Q-Q3",
+     "reason": "The extraction gives no wording for this question."
+    },
+    {
+     "node": "E-F1",
+     "link": "Q-Q4",
+     "reason": "The extraction gives no wording for this question."
+    },
+    {
+     "node": "E-F2",
+     "link": "Q-Q1",
+     "reason": "The extraction gives no wording for this question."
+    },
+    {
+     "node": "E-F2",
+     "link": "Q-Q2",
+     "reason": "The extraction gives no wording for this question."
+    },
+    {
+     "node": "E-F2",
+     "link": "Q-Q3",
+     "reason": "The extraction gives no wording for this question."
+    },
+    {
+     "node": "E-F2",
+     "link": "Q-Q4",
+     "reason": "The extraction gives no wording for this question."
+    },
+    {
+     "node": "E-F3",
+     "link": "Q-Q1",
+     "reason": "The extraction gives no wording for this question."
+    },
+    {
+     "node": "E-F3",
+     "link": "Q-Q3",
+     "reason": "The extraction gives no wording for this question."
+    },
+    {
+     "node": "E-F3",
+     "link": "Q-Q4",
+     "reason": "The extraction gives no wording for this question."
+    },
+    {
+     "node": "E-F4",
+     "link": "Q-Q1",
+     "reason": "The extraction gives no wording for this question."
+    },
+    {
+     "node": "E-F4",
+     "link": "Q-Q2",
+     "reason": "The extraction gives no wording for this question."
+    },
+    {
+     "node": "E-F4",
+     "link": "Q-Q3",
+     "reason": "The extraction gives no wording for this question."
+    },
+    {
+     "node": "E-F4",
+     "link": "Q-Q4",
+     "reason": "The extraction gives no wording for this question."
+    },
+    {
+     "node": "E-F6",
+     "link": "Q-Q1",
+     "reason": "The extraction gives no wording for this question."
+    },
+    {
+     "node": "E-F6",
+     "link": "Q-Q2",
+     "reason": "The extraction gives no wording for this question."
+    },
+    {
+     "node": "E-F6",
+     "link": "Q-Q3",
+     "reason": "The extraction gives no wording for this question."
+    },
+    {
+     "node": "E-F6",
+     "link": "Q-Q4",
+     "reason": "The extraction gives no wording for this question."
+    },
+    {
+     "node": "E-F7",
+     "link": "Q-Q2",
+     "reason": "The extraction gives no wording for this question."
+    },
+    {
+     "node": "E-F7",
+     "link": "Q-Q3",
+     "reason": "The extraction gives no wording for this question."
+    },
+    {
+     "node": "E-F8",
+     "link": "Q-Q1",
+     "reason": "The extraction gives no wording for this question."
+    },
+    {
+     "node": "E-F8",
+     "link": "Q-Q3",
+     "reason": "The extraction gives no wording for this question."
+    },
+    {
+     "node": "E-F9",
+     "link": "Q-Q1",
+     "reason": "The extraction gives no wording for this question."
+    },
+    {
+     "node": "E-F9",
+     "link": "Q-Q2",
+     "reason": "The extraction gives no wording for this question."
+    },
+    {
+     "node": "E-F9",
+     "link": "Q-Q3",
+     "reason": "The extraction gives no wording for this question."
+    },
+    {
+     "node": "E-F9",
+     "link": "Q-Q4",
+     "reason": "The extraction gives no wording for this question."
+    },
+    {
+     "node": "E-F10",
+     "link": "Q-Q2",
+     "reason": "The extraction gives no wording for this question."
+    },
+    {
+     "node": "E-F10",
+     "link": "Q-Q3",
+     "reason": "The extraction gives no wording for this question."
+    },
+    {
+     "node": "E-F11",
+     "link": "Q-Q1",
+     "reason": "The extraction gives no wording for this question."
+    },
+    {
+     "node": "E-F11",
+     "link": "Q-Q3",
+     "reason": "The extraction gives no wording for this question."
+    }
+   ],
+   "r1": {
+    "E-F1": {
+     "id": "E-F1",
+     "type": "EVD",
+     "source_id": "F1",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "GPT-4 zero-shot checked 91 biomedical citation sentences against their paired SCitance abstracts for support, contradiction, or insufficient evidence and outperformed all tested models (F1 score = 80.1).",
+     "quote": "Yes Citance-abstract pairs Zero-shot GPT-4 80.1 79.1",
+     "page": 3
+    },
+    "E-F2": {
+     "id": "E-F2",
+     "type": "EVD",
+     "source_id": "F2",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "GPT-4 few-shot checked 91 biomedical citation sentences against their paired SCitance abstracts for support, contradiction, or insufficient evidence and scored below zero-shot GPT-4 (F1 score = 75.4).",
+     "quote": "Yes Citance-abstract pairs Few-shot GPT-4 75.4 73.3",
+     "page": 3
+    },
+    "E-F3": {
+     "id": "E-F3",
+     "type": "EVD",
+     "source_id": "F3",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "GPT-3.5 zero-shot checked 91 biomedical citation sentences against their paired SCitance abstracts for support, contradiction, or insufficient evidence and scored below zero-shot GPT-4 (F1 score = 44.2).",
+     "quote": "Yes Citance-abstract pairs Zero-shot GPT-3.5 44.2 34.5",
+     "page": 3
+    },
+    "E-F4": {
+     "id": "E-F4",
+     "type": "EVD",
+     "source_id": "F4",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "GPT-3.5 few-shot checked 91 biomedical citation sentences against their paired SCitance abstracts for support, contradiction, or insufficient evidence and scored below few-shot GPT-4 (F1 score = 43.7).",
+     "quote": "Yes Citance-abstract pairs Few-shot GPT-3.5 43.7 36.5",
+     "page": 3
+    },
+    "E-F6": {
+     "id": "E-F6",
+     "type": "EVD",
+     "source_id": "F6",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "GPT-4 few-shot checked SciFact biomedical claims against the top 3 retrieved abstracts using SCitance citation examples and scored just below supervised MultiVerS (F1 score = 71.7).",
+     "quote": "Few-shot (ICL w/ citances) 71.7",
+     "page": 4
+    },
+    "E-F7": {
+     "id": "E-F7",
+     "type": "EVD",
+     "source_id": "F7",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "GPT-4 few-shot checked SciFact biomedical claims against the top 3 retrieved abstracts and scored slightly higher with SciFact claim examples than with SCitance citation examples (F1 score = 72.2).",
+     "quote": "Few-shot (ICL w/ claims) 72.2",
+     "page": 4
+    },
+    "E-F8": {
+     "id": "E-F8",
+     "type": "EVD",
+     "source_id": "F8",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "GPT-4 zero-shot checked SciFact biomedical claims against the top 3 retrieved abstracts and scored below few-shot GPT-4 (F1 score = 68.6).",
+     "quote": "Zero-shot 68.6",
+     "page": 4
+    },
+    "E-F9": {
+     "id": "E-F9",
+     "type": "EVD",
+     "source_id": "F9",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "GPT-3.5 few-shot checked SciFact biomedical claims against the top 3 retrieved abstracts using SCitance citation examples and scored below GPT-4 with the same example source (F1 score = 39.0).",
+     "quote": "Few-shot (ICL w/ citances) 39.0",
+     "page": 4
+    },
+    "E-F10": {
+     "id": "E-F10",
+     "type": "EVD",
+     "source_id": "F10",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "GPT-3.5 few-shot checked SciFact biomedical claims against the top 3 retrieved abstracts using SciFact claim examples and scored below GPT-4 with the same example source (F1 score = 39.9).",
+     "quote": "Few-shot (ICL w/ claims) 39.9",
+     "page": 4
+    },
+    "E-F11": {
+     "id": "E-F11",
+     "type": "EVD",
+     "source_id": "F11",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "GPT-3.5 zero-shot checked SciFact biomedical claims against the top 3 retrieved abstracts and scored below zero-shot GPT-4 (F1 score = 35.0).",
+     "quote": "Zero-shot 35.0",
+     "page": 4
+    }
+   },
+   "r1_writing_rules": {
+    "E-F1": {
+     "chars": 203,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F2": {
+     "chars": 200,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F3": {
+     "chars": 203,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F4": {
+     "chars": 201,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F6": {
+     "chars": 181,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F7": {
+     "chars": 197,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F8": {
+     "chars": 138,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F9": {
+     "chars": 192,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F10": {
+     "chars": 188,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F11": {
+     "chars": 141,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    }
+   },
+   "critiques": []
+  }
+ },
+ "single": {
+  "author": "sol",
+  "nodes": {
+   "E-F5": {
+    "id": "E-F5",
+    "type": "EVD",
+    "source_id": "F5",
+    "tier": "secondary",
+    "statement": "MultiVerS, trained on claims rather than citation sentences, served as the supervised baseline for checking 91 biomedical citation sentences against SCitance abstracts, including pairs with insufficient evidence (F1 score = 73.8).",
+    "quote": "Yes Citance-abstract pairs MultiVerS∗ 73.8 73.6",
+    "page": 3,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4"
+    ],
+    "link_reasons": {
+     "E-F1": "The supervised baseline puts the zero-shot citation verification score in context.",
+     "E-F2": "The supervised baseline puts the few-shot citation verification score in context.",
+     "E-F3": "The supervised baseline anchors comparison on the three-way citation verification task.",
+     "E-F4": "The supervised baseline anchors comparison on the three-way citation verification task."
+    }
+   },
+   "E-F12": {
+    "id": "E-F12",
+    "type": "EVD",
+    "source_id": "F12",
+    "tier": "secondary",
+    "statement": "MultiVerS, fine-tuned on manually curated claims, scored highest among the models tested on biomedical claim verification against the SciFact leaderboard labels (F1 score = 72.5).",
+    "quote": "MultiVerS Trained on claims 72.5",
+    "page": 4,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10",
+     "E-F11"
+    ],
+    "link_reasons": {
+     "E-F6": "The fine-tuned baseline shows how the citation-example prompt compares with supervised training.",
+     "E-F7": "The fine-tuned baseline anchors the comparison with prompted verification on SciFact.",
+     "E-F8": "The baseline provides a supervised comparison on the same claim verification benchmark.",
+     "E-F9": "The baseline provides a supervised comparison on the same claim verification benchmark.",
+     "E-F10": "The baseline provides a supervised comparison on the same claim verification benchmark.",
+     "E-F11": "The baseline provides a supervised comparison on the same claim verification benchmark."
+    }
+   },
+   "E-F13": {
+    "id": "E-F13",
+    "type": "EVD",
+    "source_id": "F13",
+    "tier": "secondary",
+    "statement": "GPT-4 zero-shot checked whether abstracts supported or contradicted biomedical citation sentences in SCitance and scored against the reference labels with insufficient-evidence cases excluded (F1 score = 88.1).",
+    "quote": "No Citance-abstract pairs Zero-shot GPT-4 88.1 88.1",
+    "page": 3,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F6"
+    ],
+    "link_reasons": {
+     "E-F1": "The binary test shows zero-shot performance when the insufficient-evidence class is removed.",
+     "E-F6": "The binary test helps characterize the citation data used for in-context examples."
+    }
+   },
+   "E-F14": {
+    "id": "E-F14",
+    "type": "EVD",
+    "source_id": "F14",
+    "tier": "secondary",
+    "statement": "GPT-4 few-shot checked whether abstracts supported or contradicted biomedical citation sentences in SCitance and scored against the reference labels with insufficient-evidence cases excluded (F1 score = 86.8).",
+    "quote": "No Citance-abstract pairs Few-shot GPT-4 86.8 86.7",
+    "page": 3,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F2",
+     "E-F6"
+    ],
+    "link_reasons": {
+     "E-F2": "The binary test shows few-shot performance when the insufficient-evidence class is removed.",
+     "E-F6": "The few-shot binary test helps characterize the citation data used for in-context examples."
+    }
+   },
+   "E-F15": {
+    "id": "E-F15",
+    "type": "EVD",
+    "source_id": "F15",
+    "tier": "secondary",
+    "statement": "GPT-4 zero-shot classified biomedical SCitance citation sentences as supported or contradicted against the reference labels and scored lower without the cited abstracts (F1 score = 69.7).",
+    "quote": "No Citance-only Zero-shot GPT-4 69.7 68.4",
+    "page": 3,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F6",
+     "E-F13"
+    ],
+    "link_reasons": {
+     "E-F1": "Removing the abstracts tests whether zero-shot citation verification depends on the evidence text.",
+     "E-F6": "The citation-only test checks for shortcuts in the dataset used to supply prompt examples.",
+     "E-F13": "The citation-only score shows how zero-shot performance changed when the abstracts were withheld."
+    }
+   },
+   "E-F16": {
+    "id": "E-F16",
+    "type": "EVD",
+    "source_id": "F16",
+    "tier": "secondary",
+    "statement": "GPT-4 few-shot classified biomedical SCitance citation sentences as supported or contradicted against the reference labels and scored lower without the cited abstracts (F1 score = 71.6).",
+    "quote": "No Citance-only Few-shot GPT-4 71.6 70.9",
+    "page": 3,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F2",
+     "E-F6",
+     "E-F14"
+    ],
+    "link_reasons": {
+     "E-F2": "Removing the abstracts tests whether few-shot citation verification depends on the evidence text.",
+     "E-F6": "The citation-only test checks for shortcuts in the dataset used to supply prompt examples.",
+     "E-F14": "The citation-only score shows how few-shot performance changed when the abstracts were withheld."
+    }
+   },
+   "E-F17": {
+    "id": "E-F17",
+    "type": "EVD",
+    "source_id": "F17",
+    "tier": "secondary",
+    "statement": "GPT-2 scored original biomedical SCitance citation sentences and GPT-3.5-generated negations, and a two-tailed t-test found no significant difference in their perplexity distributions (t = 0.727; p = 0.468).",
+    "quote": "We conduct an independent two-tailed T-test and find that any difference between the two perplexity distributions (Figure 1) is not statistically significant (t = 0.727; p = 0.468).",
+    "page": 6,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2",
+     "E-F6",
+     "E-F15",
+     "E-F16"
+    ],
+    "link_reasons": {
+     "E-F1": "The perplexity test checks for wording differences in the benchmark used for zero-shot verification.",
+     "E-F2": "The perplexity test checks for wording differences in the benchmark used for few-shot verification.",
+     "E-F6": "The perplexity test checks the generated negations in the source of the in-context examples.",
+     "E-F15": "The perplexity test complements the zero-shot test for shortcuts that do not require abstracts.",
+     "E-F16": "The perplexity test complements the few-shot test for shortcuts that do not require abstracts."
+    }
+   },
+   "E-F18": {
+    "id": "E-F18",
+    "type": "EVD",
+    "source_id": "F18",
+    "tier": "secondary",
+    "statement": "GPT-4 and GPT-3.5 tried six negation prompts on twenty biomedical SCitance citation sentences, and human reviewers found that GPT-4 tended to insert words like 'not' while GPT-3.5 flipped word meanings.",
+    "quote": "Upon comparing model outputs, we find that GPT-4 tends to negate by inserting negation words like “not” rather than flipping the meaning of words in the sentence.",
+    "page": 3,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2",
+     "E-F6"
+    ],
+    "link_reasons": {
+     "E-F1": "The prompt comparison explains how the negations used in the zero-shot benchmark were selected.",
+     "E-F2": "The prompt comparison explains how the negations used in the few-shot benchmark were selected.",
+     "E-F6": "The prompt comparison explains how the negations in the source dataset for the examples were made."
+    }
+   },
+   "E-F19": {
+    "id": "E-F19",
+    "type": "EVD",
+    "source_id": "F19",
+    "tier": "tertiary",
+    "statement": "SCitance contained 656 biomedical citation sentence and abstract pairs from SciFact mappings and generated negations, with more support than refute or insufficient-evidence cases (251 vs. 225 vs. 180; 467 train, 98 dev, 91 test).",
+    "quote": "All 251 225 180 656",
+    "page": 2,
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "link_reasons": {}
+   },
+   "Q-Q1": {
+    "id": "Q-Q1",
+    "type": "QUE",
+    "source_id": "Q1",
+    "title": "How accurately can LLMs check scientific claims against published evidence?",
+    "original_wording": "In this work, we investigate whether zero-shot scientific claim verification could be enabled using large language models (LLMs) and distant supervision examples taken directly from citation texts."
+   },
+   "Q-Q2": {
+    "id": "Q-Q2",
+    "type": "QUE",
+    "source_id": "Q2",
+    "title": "Do LLMs need expert-written claims to check scientific findings?",
+    "original_wording": "(i) whether expert-written claims are needed at all"
+   },
+   "Q-Q3": {
+    "id": "Q-Q3",
+    "type": "QUE",
+    "source_id": "Q3",
+    "title": "How accurately can LLMs judge whether an abstract supports or contradicts a scientific claim?",
+    "original_wording": "(ii) whether large language models (LLMs) can verify scientific claims in zero- or few-shot settings with no need for supervision labels or model finetuning."
+   },
+   "Q-Q4": {
+    "id": "Q-Q4",
+    "type": "QUE",
+    "source_id": "Q4",
+    "title": "Can citation sentences serve as examples for checking scientific claims?",
+    "original_wording": "Towards (i), we investigate whether citation sentences (“citances”) and citing relationships from the scientific literature could be used directly as noisy labeled data, without converting citances to claims."
+   },
+   "C-C1": {
+    "id": "C-C1",
+    "type": "CLM",
+    "source_id": "C1",
+    "statement": "LLMs prompted with citation examples can nearly match fine-tuned models at verifying scientific claims.",
+    "quote": "GPT-4, when prompted with ICL examples from SCitance, performs within 1-pt F1 of finetuned models that rely on manually curated claim-evidence pairs.",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2",
+     "Q-Q3",
+     "Q-Q4"
+    ],
+    "supports": [
+     "E-F6",
+     "E-F12"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The conclusion compares prompted claim verification with a supervised reference model.",
+     "Q-Q2": "Citation examples can substitute for expert-written claims in the prompt.",
+     "Q-Q3": "The conclusion shows how close few-shot abstract-based verification comes to supervised performance.",
+     "Q-Q4": "The conclusion shows that citation sentences can serve as useful prompt examples.",
+     "E-F6": "The citation-example prompt provides the few-shot result on the claim verification benchmark.",
+     "E-F12": "The supervised result provides the fine-tuned comparison on the same benchmark."
+    }
+   },
+   "C-C2": {
+    "id": "C-C2",
+    "type": "CLM",
+    "source_id": "C2",
+    "statement": "Citation sentences with generated counterexamples can reduce the need for hand-labeled verification data.",
+    "quote": "Thus, using citation sentences directly as noisy labeled data and prompting LLMs to produce small numbers of negations and counter-examples can serve as a potential alternative to manual data curation.",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2",
+     "Q-Q4"
+    ],
+    "supports": [
+     "E-F1",
+     "E-F6",
+     "E-F7",
+     "E-F12",
+     "E-F15",
+     "E-F16",
+     "E-F17"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The conclusion identifies a source of examples for checking scientific claims against evidence.",
+     "Q-Q2": "Citation sentences and generated counterexamples may replace some manually written claims.",
+     "Q-Q4": "The conclusion identifies a direct use for citations as labeled verification examples.",
+     "E-F1": "Zero-shot verification shows that the resulting citation pairs support a workable benchmark.",
+     "E-F6": "The claim verification result shows that citation pairs can serve as useful prompt examples.",
+     "E-F7": "The comparison with claim examples helps assess whether citation examples can substitute for them.",
+     "E-F12": "The supervised result provides a benchmark based on manually curated claim and evidence pairs.",
+     "E-F15": "The zero-shot score drop without abstracts shows that verification benefited from the evidence text.",
+     "E-F16": "The few-shot score drop without abstracts shows that verification benefited from the evidence text.",
+     "E-F17": "The perplexity test did not detect a wording difference between originals and generated negations."
+    }
+   },
+   "C-C3": {
+    "id": "C-C3",
+    "type": "CLM",
+    "source_id": "C3",
+    "statement": "LLMs can check citation sentences against evidence without rewriting them as single claims.",
+    "quote": "This indicates that GPT-4 is able to reason about citation-evidence relationships out-of-the-box and without modifying citances into atomic claims.",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2",
+     "Q-Q3",
+     "Q-Q4"
+    ],
+    "supports": [
+     "E-F1",
+     "E-F2",
+     "E-F5"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The conclusion identifies a form of scientific claim that LLMs can check directly.",
+     "Q-Q2": "The conclusion shows that experts need not rewrite every citation sentence before verification.",
+     "Q-Q3": "The conclusion shows that prompted models can judge how abstracts relate to citation sentences.",
+     "Q-Q4": "The conclusion shows that citation sentences can be paired directly with evidence.",
+     "E-F1": "The zero-shot test checks citation sentences against abstracts without rewriting them.",
+     "E-F2": "The few-shot test checks citation sentences against abstracts without rewriting them.",
+     "E-F5": "The supervised baseline gives context for how well prompted verification handles citation sentences."
+    }
+   },
+   "C-C4": {
+    "id": "C-C4",
+    "type": "CLM",
+    "source_id": "C4",
+    "statement": "Citation sentences paired with abstracts can work about as well as rewritten claims as examples for LLMs.",
+    "quote": "Nonetheless, these results suggest that citance-abstract relationships may provide comparable in-context supervision to claim-abstract relationships (as shown in GPT-4 results), and claim rewriting may be unnecessary when generalizing these methods to other domains.",
+    "answers_QUE": [
+     "Q-Q2",
+     "Q-Q4"
+    ],
+    "supports": [
+     "E-F6",
+     "E-F7"
+    ],
+    "link_reasons": {
+     "Q-Q2": "Comparable results suggest experts may not need to rewrite citation sentences for use as examples.",
+     "Q-Q4": "The conclusion compares citation sentences with rewritten claims as prompt examples.",
+     "E-F6": "The result shows how the model performs when prompted with citation and abstract pairs.",
+     "E-F7": "The result provides the comparison using claim and abstract pairs as prompt examples."
+    }
+   },
+   "C-C5": {
+    "id": "C-C5",
+    "type": "CLM",
+    "source_id": "C5",
+    "statement": "Generated negations do not appear to give LLMs strong shortcuts for verifying citation sentences.",
+    "quote": "Low F1-scores associated with citance-only settings indicate that negation generation did not introduce significant biases into the data that can be exploited by LLMs for claim verification.",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q4"
+    ],
+    "supports": [
+     "E-F13",
+     "E-F14",
+     "E-F15",
+     "E-F16",
+     "E-F17"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The conclusion addresses whether verification scores reflect more than wording cues.",
+     "Q-Q4": "The conclusion addresses a potential source of bias in using citations as labeled examples.",
+     "E-F13": "The zero-shot result with abstracts sets the comparison for the shortcut test.",
+     "E-F14": "The few-shot result with abstracts sets the comparison for the shortcut test.",
+     "E-F15": "The zero-shot score fell when only the citation sentence was available.",
+     "E-F16": "The few-shot score fell when only the citation sentence was available.",
+     "E-F17": "The perplexity test did not detect a difference between generated negations and original sentences."
+    }
+   },
+   "V-V1": {
+    "id": "V-V1",
+    "type": "CVT",
+    "source_id": "V1",
+    "limitation": "Small changes to prompt wording could substantially change verification performance.",
+    "quote": "Prompt engineering was crucial for performance, yet minor changes in prompt instruction can lead to signficant changes in performance.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10",
+     "E-F11"
+    ],
+    "link_reasons": {
+     "E-F1": "The zero-shot citation score may not hold under different prompt wording.",
+     "E-F2": "The few-shot citation score may not hold under different prompt wording.",
+     "E-F3": "The citation verification result depends on the wording of the tested prompt.",
+     "E-F4": "The citation verification result depends on the wording of the tested prompt.",
+     "E-F6": "The score with citation examples may change if the instructions are reworded.",
+     "E-F7": "The score with claim examples may change if the instructions are reworded.",
+     "E-F8": "The claim verification result may not hold under different prompt wording.",
+     "E-F9": "The claim verification result may not hold under different prompt wording.",
+     "E-F10": "The claim verification result may not hold under different prompt wording.",
+     "E-F11": "The claim verification result may not hold under different prompt wording."
+    }
+   },
+   "V-V2": {
+    "id": "V-V2",
+    "type": "CVT",
+    "source_id": "V2",
+    "limitation": "Even the best prompts did not prevent errors on some naturally occurring citation sentences with complex structure.",
+    "quote": "Even with our best-performing prompts, the model would still fail in some cases to contend with the complex structure of naturally occurring citances.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4"
+    ],
+    "link_reasons": {
+     "E-F1": "The zero-shot score does not mean the model reliably handles complex citation sentences.",
+     "E-F2": "The few-shot score does not mean the model reliably handles complex citation sentences.",
+     "E-F3": "Complex citation sentences remain a source of errors in the verification task.",
+     "E-F4": "Complex citation sentences remain a source of errors in the verification task."
+    }
+   },
+   "V-V3": {
+    "id": "V-V3",
+    "type": "CVT",
+    "source_id": "V3",
+    "limitation": "Generating negations of complex citation sentences can change logical relationships that should stay intact.",
+    "quote": "Negating or generating variants of complex sentences while preserving logical internal relationships remains a challenge.",
+    "applies_to": [
+     "E-F18",
+     "E-F19"
+    ],
+    "link_reasons": {
+     "E-F18": "A prompt that produces negations can still alter relationships outside the main claim.",
+     "E-F19": "Generated refutations in the dataset may not preserve all relationships in the original sentences."
+    }
+   },
+   "V-V4": {
+    "id": "V-V4",
+    "type": "CVT",
+    "source_id": "V4",
+    "limitation": "The study did not assess whether models could explain their claim verification decisions.",
+    "quote": "Our study also does not address the important explainability aspect of claim verification.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10",
+     "E-F11"
+    ],
+    "link_reasons": {
+     "E-F1": "The zero-shot score measures labels rather than the quality of explanations.",
+     "E-F2": "The few-shot score measures labels rather than the quality of explanations.",
+     "E-F3": "The citation verification result does not show whether the model can justify its decisions.",
+     "E-F4": "The citation verification result does not show whether the model can justify its decisions.",
+     "E-F6": "The result with citation examples does not establish whether the model can explain its answers.",
+     "E-F7": "The result with claim examples does not establish whether the model can explain its answers.",
+     "E-F8": "The claim verification result does not assess the reasoning behind the assigned labels.",
+     "E-F9": "The claim verification result does not assess the reasoning behind the assigned labels.",
+     "E-F10": "The claim verification result does not assess the reasoning behind the assigned labels.",
+     "E-F11": "The claim verification result does not assess the reasoning behind the assigned labels."
+    }
+   },
+   "V-V5": {
+    "id": "V-V5",
+    "type": "CVT",
+    "source_id": "V5",
+    "limitation": "The study tested verification only on biomedical material from SciFact and its derived citation dataset.",
+    "quote": "Finally, the demonstrated effectiveness of LLMs is limited to one dataset in a single scientific subdomain, and the dataset used was not entirely free from manual curation since it is based on SciFact.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F6",
+     "E-F7",
+     "E-F19"
+    ],
+    "link_reasons": {
+     "E-F1": "The zero-shot citation result does not establish performance outside the tested biomedical domain.",
+     "E-F2": "The few-shot citation result does not establish performance outside the tested biomedical domain.",
+     "E-F6": "The result with citation examples does not establish transfer to another field.",
+     "E-F7": "The result with claim examples does not establish transfer to another field.",
+     "E-F19": "The dataset counts describe a corpus derived from SciFact, not a cross-field sample."
+    }
+   },
+   "V-V6": {
+    "id": "V-V6",
+    "type": "CVT",
+    "source_id": "V6",
+    "limitation": "The retirement of text-davinci-003 makes the SCitance negation generation step harder to reproduce.",
+    "quote": "The model we used to generate negations in SCitance, text-davinci-003, has since been deprecated.",
+    "applies_to": [
+     "E-F17",
+     "E-F18",
+     "E-F19"
+    ],
+    "link_reasons": {
+     "E-F17": "Repeating the comparison with newly generated negations would require the retired model.",
+     "E-F18": "The same generator is no longer available for repeating the prompt comparison.",
+     "E-F19": "The original negation generator is no longer available for rebuilding the dataset."
+    }
+   },
+   "V-V7": {
+    "id": "V-V7",
+    "type": "CVT",
+    "source_id": "V7",
+    "limitation": "MultiVerS was trained on single claims paired with abstracts but tested on citation sentences in SCitance.",
+    "quote": "For MultiVerS, this task variant represents a domain shift, and the model, having been trained on claim-abstract pairs, performs less well when given citances.",
+    "applies_to": [
+     "E-F5"
+    ],
+    "link_reasons": {
+     "E-F5": "The baseline score reflects a change in input type from training to testing."
+    }
+   }
+  },
+  "dropped_links": [
+   {
+    "node": "C-C4",
+    "link": "E-F12",
+    "reason": "The fine-tuned baseline does not directly compare the two kinds of prompt examples."
+   }
+  ],
+  "writing_rules": {
+   "E-F5": {
+    "chars": 230,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F12": {
+    "chars": 179,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F13": {
+    "chars": 210,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F14": {
+    "chars": 209,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F15": {
+    "chars": 187,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F16": {
+    "chars": 186,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F17": {
+    "chars": 207,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F18": {
+    "chars": 202,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F19": {
+    "chars": 229,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q1": {
+    "chars": 75,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q2": {
+    "chars": 64,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q3": {
+    "chars": 93,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q4": {
+    "chars": 72,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C1": {
+    "chars": 103,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C2": {
+    "chars": 105,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C3": {
+    "chars": 91,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C4": {
+    "chars": 105,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C5": {
+    "chars": 97,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V1": {
+    "chars": 84,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V2": {
+    "chars": 115,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V3": {
+    "chars": 108,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V4": {
+    "chars": 89,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V5": {
+    "chars": 104,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V6": {
+    "chars": 99,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V7": {
+    "chars": 106,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   }
+  },
+  "failed": false
+ },
+ "votes": {},
+ "finals": {
+  "E-F1": {
+   "node": {
+    "id": "E-F1",
+    "type": "EVD",
+    "source_id": "F1",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "GPT-4 zero-shot checked 91 biomedical citation sentences against their paired SCitance abstracts for support, contradiction, or insufficient evidence and outperformed all tested models (F1 score = 80.1).",
+    "quote": "Yes Citance-abstract pairs Zero-shot GPT-4 80.1 79.1",
+    "page": 3,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 203,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.842,
+     "numbers_in_source": 0.903
+    },
+    "score": 0.842,
+    "spread": 0.119
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F1",
+    "details": [
+     {
+      "detail": "GPT-4 zero-shot",
+      "verdict": "supported",
+      "words": "Zero-shot GPT-4"
+     },
+     {
+      "detail": "91 biomedical citation sentences against their paired SCitance abstracts",
+      "verdict": "supported",
+      "words": "SCitance test set of 91 biomedical citance-abstract pairs derived from SciFact; Citance-abstract pairs"
+     },
+     {
+      "detail": "for support, contradiction, or insufficient evidence",
+      "verdict": "supported",
+      "words": "Yes; Three-way abstract-level citance veracity classification (SUPPORTS, CONTRADICTS, NOT_ENOUGH_INFO)"
+     },
+     {
+      "detail": "outperformed all tested models",
+      "verdict": "supported",
+      "words": "zero-shot prompting with GPT-4 yields the best results on SCitance (80.1 micro-F1)"
+     },
+     {
+      "detail": "F1 score = 80.1",
+      "verdict": "partly",
+      "words": "Yes Citance-abstract pairs Zero-shot GPT-4 80.1 79.1 (80.1 is Micro-F1; Macro-F1 is 79.1, so 'F1 score' omits 'Micro-')"
+     }
+    ],
+    "overall": "minor",
+    "fix": "Specify 'Micro-F1 = 80.1' (and optionally Macro-F1 = 79.1) rather than generic 'F1 score = 80.1'."
+   },
+   "status": "content verified by JP"
+  },
+  "E-F2": {
+   "node": {
+    "id": "E-F2",
+    "type": "EVD",
+    "source_id": "F2",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "GPT-4 few-shot checked 91 biomedical citation sentences against their paired SCitance abstracts for support, contradiction, or insufficient evidence and scored below zero-shot GPT-4 (F1 score = 75.4).",
+    "quote": "Yes Citance-abstract pairs Few-shot GPT-4 75.4 73.3",
+    "page": 3,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 200,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.173,
+     "numbers_in_source": 0.881
+    },
+    "score": 0.173,
+    "spread": 0.252
+   },
+   "rework": {
+    "model": "gemini-4-neon",
+    "original": "GPT-4 few-shot checked 91 biomedical citation sentences against their paired SCitance abstracts for support, contradiction, or insufficient evidence and scored below zero-shot GPT-4 (F1 score = 75.4).",
+    "dm_before": {
+     "means": {
+      "fidelity": 0.173,
+      "numbers_in_source": 0.881
+     },
+     "score": 0.173,
+     "spread": 0.252
+    },
+    "numbers": [
+     {
+      "number": "91",
+      "found_in": "numbers_list",
+      "where": "Table 1, Test | All, printed page 270 (also in finding statement and P)"
+     },
+     {
+      "number": "75.4",
+      "found_in": "span",
+      "where": "Table 2, Few-shot GPT-4 Micro-F1, printed page 271 (also in numbers_list and screenshot)"
+     }
+    ],
+    "fidelity_problems": [],
+    "verdict": "ok",
+    "proposal": "",
+    "changes": [],
+    "note": "All claims and numbers are supported: 91 and 75.4 are in the finding, and the screenshot shows zero-shot GPT-4 (80.1, 79.1) scored above few-shot GPT-4 (75.4, 73.3) on the same citance-abstract pairs.",
+    "accepted": false
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F2",
+    "details": [
+     {
+      "detail": "GPT-4 few-shot",
+      "verdict": "supported",
+      "words": "Few-shot GPT-4"
+     },
+     {
+      "detail": "91 biomedical citation sentences against their paired SCitance abstracts",
+      "verdict": "supported",
+      "words": "SCitance test set of 91 biomedical citance-abstract pairs derived from SciFact; Citance-abstract pairs"
+     },
+     {
+      "detail": "for support, contradiction, or insufficient evidence",
+      "verdict": "supported",
+      "words": "Yes; Three-way abstract-level citance veracity classification (SUPPORTS, CONTRADICTS, NOT_ENOUGH_INFO)"
+     },
+     {
+      "detail": "scored below zero-shot GPT-4",
+      "verdict": "supported",
+      "words": "several points better than the few-shot setting with in-context examples (75.4 micro-F1)"
+     },
+     {
+      "detail": "F1 score = 75.4",
+      "verdict": "partly",
+      "words": "Yes Citance-abstract pairs Few-shot GPT-4 75.4 73.3 (75.4 is Micro-F1; Macro-F1 is 73.3, so 'F1 score' omits 'Micro-')"
+     }
+    ],
+    "overall": "minor",
+    "fix": "Specify 'Micro-F1 = 75.4' (and optionally Macro-F1 = 73.3) rather than generic 'F1 score = 75.4'."
+   },
+   "status": "content verified by JP"
+  },
+  "E-F3": {
+   "node": {
+    "id": "E-F3",
+    "type": "EVD",
+    "source_id": "F3",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "GPT-3.5 zero-shot checked 91 biomedical citation sentences against their paired SCitance abstracts for support, contradiction, or insufficient evidence and achieved an F1 score of 44.2.",
+    "quote": "Yes Citance-abstract pairs Zero-shot GPT-3.5 44.2 34.5",
+    "page": 3,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "proposed_clm": {
+     "clm": "C-C3",
+     "stance": "refutes",
+     "why": "GPT-3.5 does poorly on raw citation sentences, so not all LLMs manage"
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 185,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.837,
+     "numbers_in_source": 0.917
+    },
+    "score": 0.837,
+    "spread": 0.13
+   },
+   "rework": {
+    "model": "gemini-4-neon",
+    "original": "GPT-3.5 zero-shot checked 91 biomedical citation sentences against their paired SCitance abstracts for support, contradiction, or insufficient evidence and scored below zero-shot GPT-4 (F1 score = 44.2).",
+    "dm_before": {
+     "means": {
+      "fidelity": 0.547,
+      "numbers_in_source": 0.898
+     },
+     "score": 0.547,
+     "spread": 0.364
+    },
+    "numbers": [
+     {
+      "number": "91",
+      "found_in": "numbers_list",
+      "where": "Table 1, Test / All (p. 270) and finding P"
+     },
+     {
+      "number": "44.2",
+      "found_in": "span",
+      "where": "Table 2 row (p. 271), text span (p. 272), numbers list, and screenshot"
+     }
+    ],
+    "fidelity_problems": [
+     "Comparator 'zero-shot GPT-4' is not supported by the finding, spans, or screenshot"
+    ],
+    "verdict": "rewrite",
+    "proposal": "GPT-3.5 zero-shot checked 91 biomedical citation sentences against their paired SCitance abstracts for support, contradiction, or insufficient evidence and achieved an F1 score of 44.2.",
+    "changes": [
+     {
+      "old": "scored below zero-shot GPT-4 (F1 score = 44.2)",
+      "new": "achieved an F1 score of 44.2",
+      "reason": "Remove unsupported comparison to zero-shot GPT-4"
+     }
+    ],
+    "note": "Removed the unsupported claim that GPT-3.5 scored below zero-shot GPT-4, since the provided spans, finding, and screenshot do not name zero-shot GPT-4 as the comparator.",
+    "accepted": true,
+    "changes_reproduce_rewrite": true,
+    "writing_rules_after": {
+     "chars": 185,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "dm_after": {
+     "means": {
+      "fidelity": 0.837,
+      "numbers_in_source": 0.917
+     },
+     "score": 0.837,
+     "spread": 0.13
+    }
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F3",
+    "details": [
+     {
+      "detail": "GPT-3.5 zero-shot",
+      "verdict": "supported",
+      "words": "Zero-shot GPT-3.5"
+     },
+     {
+      "detail": "91 biomedical citation sentences against their paired SCitance abstracts",
+      "verdict": "supported",
+      "words": "SCitance test set of 91 biomedical citance-abstract pairs derived from SciFact; Citance-abstract pairs"
+     },
+     {
+      "detail": "for support, contradiction, or insufficient evidence",
+      "verdict": "supported",
+      "words": "Yes; Three-way abstract-level citance veracity classification (SUPPORTS, CONTRADICTS, NOT_ENOUGH_INFO)"
+     },
+     {
+      "detail": "scored below zero-shot GPT-4",
+      "verdict": "supported",
+      "words": "By contrast, we observe significantly worse performance from zero- and few-shot GPT-3.5, with micro-F1 scores of 44.2. and 43.7."
+     },
+     {
+      "detail": "F1 score = 44.2",
+      "verdict": "partly",
+      "words": "Yes Citance-abstract pairs Zero-shot GPT-3.5 44.2 34.5 (44.2 is Micro-F1; Macro-F1 is 34.5, so 'F1 score' omits 'Micro-')"
+     }
+    ],
+    "overall": "minor",
+    "fix": "Specify 'Micro-F1 = 44.2' (and optionally Macro-F1 = 34.5) rather than generic 'F1 score = 44.2'."
+   },
+   "status": "approved by JP"
+  },
+  "E-F4": {
+   "node": {
+    "id": "E-F4",
+    "type": "EVD",
+    "source_id": "F4",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "GPT-3.5 few-shot checked 91 biomedical citation sentences against their paired SCitance abstracts for support, contradiction, or insufficient evidence (F1 score = 43.7).",
+    "quote": "Yes Citance-abstract pairs Few-shot GPT-3.5 43.7 36.5",
+    "page": 3,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "proposed_clm": {
+     "clm": "C-C3",
+     "stance": "refutes",
+     "why": "GPT-3.5 stays weak even with examples on unrewritten citation sentences"
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 169,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.843,
+     "numbers_in_source": 0.937
+    },
+    "score": 0.843,
+    "spread": 0.149
+   },
+   "rework": {
+    "model": "gemini-4-neon",
+    "original": "GPT-3.5 few-shot checked 91 biomedical citation sentences against their paired SCitance abstracts for support, contradiction, or insufficient evidence and scored below few-shot GPT-4 (F1 score = 43.7).",
+    "dm_before": {
+     "means": {
+      "fidelity": 0.354,
+      "numbers_in_source": 0.843
+     },
+     "score": 0.354,
+     "spread": 0.347
+    },
+    "numbers": [
+     {
+      "number": "91",
+      "found_in": "numbers_list",
+      "where": "Table 1 (p. 270), SCitance test set size; also in finding statement and P"
+     },
+     {
+      "number": "43.7",
+      "found_in": "span",
+      "where": "Table 2 (p. 271), Few-shot GPT-3.5 Micro-F1; also in numbers_list and screenshot"
+     }
+    ],
+    "fidelity_problems": [
+     "Unsupported comparison claiming few-shot GPT-3.5 scored below few-shot GPT-4"
+    ],
+    "verdict": "rewrite",
+    "proposal": "GPT-3.5 few-shot checked 91 biomedical citation sentences against their paired SCitance abstracts for support, contradiction, or insufficient evidence (F1 score = 43.7).",
+    "changes": [
+     {
+      "old": " and scored below few-shot GPT-4",
+      "new": "",
+      "reason": "comparison to few-shot GPT-4 is not supported by the finding, span, or screenshot"
+     }
+    ],
+    "note": "Removed the unsupported claim that few-shot GPT-3.5 scored below few-shot GPT-4, which does not appear in the finding, span, or screenshot.",
+    "accepted": true,
+    "changes_reproduce_rewrite": true,
+    "writing_rules_after": {
+     "chars": 169,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "dm_after": {
+     "means": {
+      "fidelity": 0.843,
+      "numbers_in_source": 0.937
+     },
+     "score": 0.843,
+     "spread": 0.149
+    }
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F4",
+    "details": [
+     {
+      "detail": "GPT-3.5 few-shot",
+      "verdict": "supported",
+      "words": "Few-shot GPT-3.5"
+     },
+     {
+      "detail": "91 biomedical citation sentences against their paired SCitance abstracts",
+      "verdict": "supported",
+      "words": "SCitance test set of 91 biomedical citance-abstract pairs derived from SciFact; Citance-abstract pairs"
+     },
+     {
+      "detail": "for support, contradiction, or insufficient evidence",
+      "verdict": "supported",
+      "words": "Yes; Three-way abstract-level citance veracity classification (SUPPORTS, CONTRADICTS, NOT_ENOUGH_INFO)"
+     },
+     {
+      "detail": "scored below few-shot GPT-4",
+      "verdict": "supported",
+      "words": "Yes Citance-abstract pairs Few-shot GPT-3.5 43.7 36.5 (vs. Few-shot GPT-4 75.4 73.3)"
+     },
+     {
+      "detail": "F1 score = 43.7",
+      "verdict": "partly",
+      "words": "Yes Citance-abstract pairs Few-shot GPT-3.5 43.7 36.5 (43.7 is Micro-F1; Macro-F1 is 36.5, so 'F1 score' omits 'Micro-')"
+     }
+    ],
+    "overall": "minor",
+    "fix": "Specify 'Micro-F1 = 43.7' (and optionally Macro-F1 = 36.5) rather than generic 'F1 score = 43.7'."
+   },
+   "status": "approved by JP"
+  },
+  "E-F6": {
+   "node": {
+    "id": "E-F6",
+    "type": "EVD",
+    "source_id": "F6",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "GPT-4 few-shot checked SciFact biomedical claims against the top 3 retrieved abstracts using SCitance citation examples and scored just below supervised MultiVerS (F1 score = 71.7).",
+    "quote": "Few-shot (ICL w/ citances) 71.7",
+    "page": 4,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 181,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.617,
+     "numbers_in_source": 0.949
+    },
+    "score": 0.617,
+    "spread": 0.313
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F6",
+    "details": [
+     {
+      "detail": "GPT-4 few-shot",
+      "verdict": "supported",
+      "words": "GPT-4 | Few-shot (ICL w/ citances)"
+     },
+     {
+      "detail": "checked SciFact biomedical claims against the top 3 retrieved abstracts",
+      "verdict": "supported",
+      "words": "SciFact test set of biomedical scientific claims; We retrieve the top 3 documents per claim and use these as evidence abstracts in prompting."
+     },
+     {
+      "detail": "using SCitance citation examples",
+      "verdict": "supported",
+      "words": "Few-shot (ICL w/ citances); ICL examples drawn from SCitance train split"
+     },
+     {
+      "detail": "scored just below supervised MultiVerS",
+      "verdict": "supported",
+      "words": "Within 0.8 F1 points of supervised MultiVerS (72.5)"
+     },
+     {
+      "detail": "F1 score = 71.7",
+      "verdict": "supported",
+      "words": "Few-shot (ICL w/ citances) 71.7"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "content verified by JP"
+  },
+  "E-F7": {
+   "node": {
+    "id": "E-F7",
+    "type": "EVD",
+    "source_id": "F7",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "GPT-4 few-shot checked SciFact biomedical claims against the top 3 retrieved abstracts and scored slightly higher with SciFact claim examples than with SCitance citation examples (F1 score = 72.2).",
+    "quote": "Few-shot (ICL w/ claims) 72.2",
+    "page": 4,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 197,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.909,
+     "numbers_in_source": 0.968
+    },
+    "score": 0.909,
+    "spread": 0.048
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F7",
+    "details": [
+     {
+      "detail": "GPT-4 few-shot",
+      "verdict": "supported",
+      "words": "GPT-4 | Few-shot (ICL w/ claims)"
+     },
+     {
+      "detail": "checked SciFact biomedical claims against the top 3 retrieved abstracts",
+      "verdict": "supported",
+      "words": "SciFact test set of biomedical scientific claims; We retrieve the top 3 documents per claim and use these as evidence abstracts in prompting."
+     },
+     {
+      "detail": "scored slightly higher with SciFact claim examples than with SCitance citation examples",
+      "verdict": "supported",
+      "words": "Using SciFact’s own training data as in-context learning examples provided a marginal boost to performance over using citances."
+     },
+     {
+      "detail": "F1 score = 72.2",
+      "verdict": "supported",
+      "words": "Few-shot (ICL w/ claims) 72.2"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "content verified by JP"
+  },
+  "E-F8": {
+   "node": {
+    "id": "E-F8",
+    "type": "EVD",
+    "source_id": "F8",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "GPT-4 zero-shot checked SciFact biomedical claims against the top 3 retrieved abstracts and scored below few-shot GPT-4 (F1 score = 68.6).",
+    "quote": "Zero-shot 68.6",
+    "page": 4,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "proposed_clm": {
+     "clm": "C-C1",
+     "stance": "supports",
+     "why": "GPT-4 with no examples is already fairly close to the fine-tuned model"
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 138,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.681,
+     "numbers_in_source": 0.94
+    },
+    "score": 0.681,
+    "spread": 0.218
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F8",
+    "details": [
+     {
+      "detail": "GPT-4 zero-shot",
+      "verdict": "supported",
+      "words": "GPT-4 | Zero-shot"
+     },
+     {
+      "detail": "checked SciFact biomedical claims against the top 3 retrieved abstracts",
+      "verdict": "supported",
+      "words": "SciFact test set of biomedical scientific claims; We retrieve the top 3 documents per claim and use these as evidence abstracts in prompting."
+     },
+     {
+      "detail": "scored below few-shot GPT-4",
+      "verdict": "supported",
+      "words": "In contrast to performance on SCitance, zero-shot prompting with GPT-4 performed less well—by a difference of 3 points."
+     },
+     {
+      "detail": "F1 score = 68.6",
+      "verdict": "supported",
+      "words": "Zero-shot 68.6"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F9": {
+   "node": {
+    "id": "E-F9",
+    "type": "EVD",
+    "source_id": "F9",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "GPT-3.5 few-shot checked SciFact biomedical claims against the top 3 retrieved abstracts using SCitance citation examples and scored below GPT-4 with the same example source (F1 score = 39.0).",
+    "quote": "Few-shot (ICL w/ citances) 39.0",
+    "page": 4,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "proposed_clm": {
+     "clm": "C-C4",
+     "stance": "supports",
+     "why": "GPT-3.5 does about equally with citation and claim examples"
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 192,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.67,
+     "numbers_in_source": 0.941
+    },
+    "score": 0.67,
+    "spread": 0.083
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F9",
+    "details": [
+     {
+      "detail": "GPT-3.5 few-shot",
+      "verdict": "supported",
+      "words": "GPT-3.5 | Few-shot (ICL w/ citances)"
+     },
+     {
+      "detail": "checked SciFact biomedical claims against the top 3 retrieved abstracts",
+      "verdict": "supported",
+      "words": "SciFact test set of biomedical scientific claims; We retrieve the top 3 documents per claim and use these as evidence abstracts in prompting."
+     },
+     {
+      "detail": "using SCitance citation examples",
+      "verdict": "supported",
+      "words": "Few-shot (ICL w/ citances); ICL examples drawn from SCitance train split"
+     },
+     {
+      "detail": "scored below GPT-4 with the same example source",
+      "verdict": "supported",
+      "words": "Few-shot (ICL w/ citances) 39.0 (vs. GPT-4 71.7); GPT-3.5, however, performs far worse in both zero- and few-shot settings"
+     },
+     {
+      "detail": "F1 score = 39.0",
+      "verdict": "supported",
+      "words": "Few-shot (ICL w/ citances) 39.0"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F10": {
+   "node": {
+    "id": "E-F10",
+    "type": "EVD",
+    "source_id": "F10",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "GPT-3.5 few-shot checked SciFact biomedical claims against the top 3 retrieved abstracts using SciFact claim examples and scored below GPT-4 with the same example source (F1 score = 39.9).",
+    "quote": "Few-shot (ICL w/ claims) 39.9",
+    "page": 4,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "proposed_clm": {
+     "clm": "C-C4",
+     "stance": "supports",
+     "why": "Claim examples barely beat citation examples for GPT-3.5, so comparable"
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 188,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.696,
+     "numbers_in_source": 0.941
+    },
+    "score": 0.696,
+    "spread": 0.125
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F10",
+    "details": [
+     {
+      "detail": "GPT-3.5 few-shot",
+      "verdict": "supported",
+      "words": "GPT-3.5 | Few-shot (ICL w/ claims)"
+     },
+     {
+      "detail": "checked SciFact biomedical claims against the top 3 retrieved abstracts",
+      "verdict": "supported",
+      "words": "SciFact test set of biomedical scientific claims; We retrieve the top 3 documents per claim and use these as evidence abstracts in prompting."
+     },
+     {
+      "detail": "using SciFact claim examples",
+      "verdict": "supported",
+      "words": "Few-shot (ICL w/ claims); ICL examples drawn from SciFact train split"
+     },
+     {
+      "detail": "scored below GPT-4 with the same example source",
+      "verdict": "supported",
+      "words": "Few-shot (ICL w/ claims) 39.9 (vs. GPT-4 72.2); GPT-3.5, however, performs far worse in both zero- and few-shot settings"
+     },
+     {
+      "detail": "F1 score = 39.9",
+      "verdict": "supported",
+      "words": "Few-shot (ICL w/ claims) 39.9"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F11": {
+   "node": {
+    "id": "E-F11",
+    "type": "EVD",
+    "source_id": "F11",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "GPT-3.5 zero-shot checked SciFact biomedical claims against the top 3 retrieved abstracts and scored below zero-shot GPT-4 (F1 score = 35.0).",
+    "quote": "Zero-shot 35.0",
+    "page": 4,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "proposed_clm": {
+     "clm": "C-C1",
+     "stance": "refutes",
+     "why": "GPT-3.5 zero-shot falls far below the fine-tuned model"
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 141,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.726,
+     "numbers_in_source": 0.946
+    },
+    "score": 0.726,
+    "spread": 0.209
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F11",
+    "details": [
+     {
+      "detail": "GPT-3.5 zero-shot",
+      "verdict": "supported",
+      "words": "GPT-3.5 | Zero-shot"
+     },
+     {
+      "detail": "checked SciFact biomedical claims against the top 3 retrieved abstracts",
+      "verdict": "supported",
+      "words": "SciFact test set of biomedical scientific claims; We retrieve the top 3 documents per claim and use these as evidence abstracts in prompting."
+     },
+     {
+      "detail": "scored below zero-shot GPT-4",
+      "verdict": "supported",
+      "words": "GPT-3.5, however, performs far worse in both zero- and few-shot settings; Zero-shot 35.0 (vs. GPT-4 68.6)"
+     },
+     {
+      "detail": "F1 score = 35.0",
+      "verdict": "supported",
+      "words": "Zero-shot 35.0"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F5": {
+   "node": {
+    "id": "E-F5",
+    "type": "EVD",
+    "source_id": "F5",
+    "tier": "secondary",
+    "statement": "MultiVerS, trained on claims rather than citation sentences, served as the supervised baseline for checking 91 biomedical citation sentences against SCitance abstracts, including pairs with insufficient evidence (F1 score = 73.8).",
+    "quote": "Yes Citance-abstract pairs MultiVerS∗ 73.8 73.6",
+    "page": 3,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4"
+    ],
+    "link_reasons": {
+     "E-F1": "The supervised baseline puts the zero-shot citation verification score in context.",
+     "E-F2": "The supervised baseline puts the few-shot citation verification score in context.",
+     "E-F3": "The supervised baseline anchors comparison on the three-way citation verification task.",
+     "E-F4": "The supervised baseline anchors comparison on the three-way citation verification task."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 230,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.802,
+     "numbers_in_source": 0.936
+    },
+    "score": 0.802,
+    "spread": 0.184
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F5",
+    "details": [
+     {
+      "detail": "MultiVerS, trained on claims rather than citation sentences",
+      "verdict": "supported",
+      "words": "MultiVerS*; trained on claim-abstract pairs rather than citances"
+     },
+     {
+      "detail": "served as the supervised baseline",
+      "verdict": "supported",
+      "words": "supervised baseline MultiVerS"
+     },
+     {
+      "detail": "checking 91 biomedical citation sentences against SCitance abstracts, including pairs with insufficient evidence",
+      "verdict": "supported",
+      "words": "SCitance test set of 91 biomedical citance-abstract pairs; Yes Citance-abstract pairs"
+     },
+     {
+      "detail": "F1 score = 73.8",
+      "verdict": "partly",
+      "words": "Yes Citance-abstract pairs MultiVerS∗ 73.8 73.6 (73.8 is Micro-F1; Macro-F1 is 73.6, so 'F1 score' omits 'Micro-')"
+     }
+    ],
+    "overall": "minor",
+    "fix": "Specify 'Micro-F1 = 73.8' (and optionally Macro-F1 = 73.6) rather than generic 'F1 score = 73.8'."
+   },
+   "status": "content verified by JP"
+  },
+  "E-F12": {
+   "node": {
+    "id": "E-F12",
+    "type": "EVD",
+    "source_id": "F12",
+    "tier": "secondary",
+    "statement": "MultiVerS, fine-tuned on manually curated claims, scored highest among the models tested on biomedical claim verification against the SciFact leaderboard labels (F1 score = 72.5).",
+    "quote": "MultiVerS Trained on claims 72.5",
+    "page": 4,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10",
+     "E-F11"
+    ],
+    "link_reasons": {
+     "E-F6": "The fine-tuned baseline shows how the citation-example prompt compares with supervised training.",
+     "E-F7": "The fine-tuned baseline anchors the comparison with prompted verification on SciFact.",
+     "E-F8": "The baseline provides a supervised comparison on the same claim verification benchmark.",
+     "E-F9": "The baseline provides a supervised comparison on the same claim verification benchmark.",
+     "E-F10": "The baseline provides a supervised comparison on the same claim verification benchmark.",
+     "E-F11": "The baseline provides a supervised comparison on the same claim verification benchmark."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 179,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.787,
+     "numbers_in_source": 0.963
+    },
+    "score": 0.787,
+    "spread": 0.242
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F12",
+    "details": [
+     {
+      "detail": "MultiVerS, fine-tuned on manually curated claims",
+      "verdict": "supported",
+      "words": "MultiVerS Trained on claims; fine-tuned on SciFact claims; trained on manually curated claim-evidence pairs"
+     },
+     {
+      "detail": "scored highest among the models tested",
+      "verdict": "supported",
+      "words": "achieved an F1 score of 72.5, the highest score in Table 3"
+     },
+     {
+      "detail": "on biomedical claim verification against the SciFact leaderboard labels",
+      "verdict": "supported",
+      "words": "SciFact test set of biomedical scientific claims evaluated via public leaderboard; SciFact public leaderboard gold claim-evidence veracity labels"
+     },
+     {
+      "detail": "F1 score = 72.5",
+      "verdict": "supported",
+      "words": "MultiVerS Trained on claims 72.5"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "content verified by JP"
+  },
+  "E-F13": {
+   "node": {
+    "id": "E-F13",
+    "type": "EVD",
+    "source_id": "F13",
+    "tier": "secondary",
+    "statement": "GPT-4 zero-shot checked whether abstracts supported or contradicted biomedical citation sentences in SCitance and scored against the reference labels with insufficient-evidence cases excluded (F1 score = 88.1).",
+    "quote": "No Citance-abstract pairs Zero-shot GPT-4 88.1 88.1",
+    "page": 3,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F6"
+    ],
+    "link_reasons": {
+     "E-F1": "The binary test shows zero-shot performance when the insufficient-evidence class is removed.",
+     "E-F6": "The binary test helps characterize the citation data used for in-context examples."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 210,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.873,
+     "numbers_in_source": 0.939
+    },
+    "score": 0.873,
+    "spread": 0.143
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F13",
+    "details": [
+     {
+      "detail": "GPT-4 zero-shot",
+      "verdict": "supported",
+      "words": "Zero-shot GPT-4"
+     },
+     {
+      "detail": "checked whether abstracts supported or contradicted biomedical citation sentences in SCitance",
+      "verdict": "supported",
+      "words": "Citance-abstract pairs; Binary abstract-level citance veracity classification (SUPPORTS vs CONTRADICTS)"
+     },
+     {
+      "detail": "scored against the reference labels with insufficient-evidence cases excluded",
+      "verdict": "supported",
+      "words": "No; SCitance gold labels; NEI excluded"
+     },
+     {
+      "detail": "F1 score = 88.1",
+      "verdict": "supported",
+      "words": "No Citance-abstract pairs Zero-shot GPT-4 88.1 88.1 (both Micro-F1 and Macro-F1 are 88.1)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "content verified by JP"
+  },
+  "E-F14": {
+   "node": {
+    "id": "E-F14",
+    "type": "EVD",
+    "source_id": "F14",
+    "tier": "secondary",
+    "statement": "GPT-4 few-shot checked whether abstracts supported or contradicted biomedical citation sentences in SCitance and scored against the reference labels with insufficient-evidence cases excluded (F1 score = 86.8).",
+    "quote": "No Citance-abstract pairs Few-shot GPT-4 86.8 86.7",
+    "page": 3,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F2",
+     "E-F6"
+    ],
+    "link_reasons": {
+     "E-F2": "The binary test shows few-shot performance when the insufficient-evidence class is removed.",
+     "E-F6": "The few-shot binary test helps characterize the citation data used for in-context examples."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 209,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.836,
+     "numbers_in_source": 0.902
+    },
+    "score": 0.836,
+    "spread": 0.137
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F14",
+    "details": [
+     {
+      "detail": "GPT-4 few-shot",
+      "verdict": "supported",
+      "words": "Few-shot GPT-4"
+     },
+     {
+      "detail": "checked whether abstracts supported or contradicted biomedical citation sentences in SCitance",
+      "verdict": "supported",
+      "words": "Citance-abstract pairs; Binary abstract-level citance veracity classification (SUPPORTS vs CONTRADICTS)"
+     },
+     {
+      "detail": "scored against the reference labels with insufficient-evidence cases excluded",
+      "verdict": "supported",
+      "words": "No; SCitance gold labels; NEI excluded"
+     },
+     {
+      "detail": "F1 score = 86.8",
+      "verdict": "partly",
+      "words": "No Citance-abstract pairs Few-shot GPT-4 86.8 86.7 (86.8 is Micro-F1; Macro-F1 is 86.7, so 'F1 score' omits 'Micro-')"
+     }
+    ],
+    "overall": "minor",
+    "fix": "Specify 'Micro-F1 = 86.8' (and optionally Macro-F1 = 86.7) rather than generic 'F1 score = 86.8'."
+   },
+   "status": "content verified by JP"
+  },
+  "E-F15": {
+   "node": {
+    "id": "E-F15",
+    "type": "EVD",
+    "source_id": "F15",
+    "tier": "secondary",
+    "statement": "GPT-4 zero-shot classified biomedical SCitance citation sentences as supported or contradicted against the reference labels and scored lower without the cited abstracts (F1 score = 69.7).",
+    "quote": "No Citance-only Zero-shot GPT-4 69.7 68.4",
+    "page": 3,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F6",
+     "E-F13"
+    ],
+    "link_reasons": {
+     "E-F1": "Removing the abstracts tests whether zero-shot citation verification depends on the evidence text.",
+     "E-F6": "The citation-only test checks for shortcuts in the dataset used to supply prompt examples.",
+     "E-F13": "The citation-only score shows how zero-shot performance changed when the abstracts were withheld."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 187,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.633,
+     "numbers_in_source": 0.916
+    },
+    "score": 0.633,
+    "spread": 0.42
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F15",
+    "details": [
+     {
+      "detail": "GPT-4 zero-shot",
+      "verdict": "supported",
+      "words": "Zero-shot GPT-4"
+     },
+     {
+      "detail": "classified biomedical SCitance citation sentences as supported or contradicted against the reference labels",
+      "verdict": "supported",
+      "words": "No Citance-only; SCitance test set Support and Refute citances only; SCitance gold labels"
+     },
+     {
+      "detail": "scored lower without the cited abstracts",
+      "verdict": "supported",
+      "words": "dropped to 69.7 Micro-F1 and 68.4 Macro-F1 (vs. 88.1/88.1 with abstracts)"
+     },
+     {
+      "detail": "F1 score = 69.7",
+      "verdict": "partly",
+      "words": "No Citance-only Zero-shot GPT-4 69.7 68.4 (69.7 is Micro-F1; Macro-F1 is 68.4, so 'F1 score' omits 'Micro-')"
+     }
+    ],
+    "overall": "minor",
+    "fix": "Specify 'Micro-F1 = 69.7' (and optionally Macro-F1 = 68.4) rather than generic 'F1 score = 69.7'."
+   },
+   "status": "content verified by JP"
+  },
+  "E-F16": {
+   "node": {
+    "id": "E-F16",
+    "type": "EVD",
+    "source_id": "F16",
+    "tier": "secondary",
+    "statement": "GPT-4 few-shot classified biomedical SCitance citation sentences as supported or contradicted against the reference labels and scored lower without the cited abstracts (F1 score = 71.6).",
+    "quote": "No Citance-only Few-shot GPT-4 71.6 70.9",
+    "page": 3,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F2",
+     "E-F6",
+     "E-F14"
+    ],
+    "link_reasons": {
+     "E-F2": "Removing the abstracts tests whether few-shot citation verification depends on the evidence text.",
+     "E-F6": "The citation-only test checks for shortcuts in the dataset used to supply prompt examples.",
+     "E-F14": "The citation-only score shows how few-shot performance changed when the abstracts were withheld."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 186,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.676,
+     "numbers_in_source": 0.922
+    },
+    "score": 0.676,
+    "spread": 0.229
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F16",
+    "details": [
+     {
+      "detail": "GPT-4 few-shot",
+      "verdict": "supported",
+      "words": "Few-shot GPT-4"
+     },
+     {
+      "detail": "classified biomedical SCitance citation sentences as supported or contradicted against the reference labels",
+      "verdict": "supported",
+      "words": "No Citance-only; SCitance test set Support and Refute citances only; SCitance gold labels"
+     },
+     {
+      "detail": "scored lower without the cited abstracts",
+      "verdict": "supported",
+      "words": "dropped to 71.6 Micro-F1 and 70.9 Macro-F1 (vs. 86.8/86.7 with abstracts)"
+     },
+     {
+      "detail": "F1 score = 71.6",
+      "verdict": "partly",
+      "words": "No Citance-only Few-shot GPT-4 71.6 70.9 (71.6 is Micro-F1; Macro-F1 is 70.9, so 'F1 score' omits 'Micro-')"
+     }
+    ],
+    "overall": "minor",
+    "fix": "Specify 'Micro-F1 = 71.6' (and optionally Macro-F1 = 70.9) rather than generic 'F1 score = 71.6'."
+   },
+   "status": "content verified by JP"
+  },
+  "E-F17": {
+   "node": {
+    "id": "E-F17",
+    "type": "EVD",
+    "source_id": "F17",
+    "tier": "secondary",
+    "statement": "GPT-2 scored original biomedical SCitance citation sentences and GPT-3.5-generated negations, and a two-tailed t-test found no significant difference in their perplexity distributions (t = 0.727; p = 0.468).",
+    "quote": "We conduct an independent two-tailed T-test and find that any difference between the two perplexity distributions (Figure 1) is not statistically significant (t = 0.727; p = 0.468).",
+    "page": 6,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2",
+     "E-F6",
+     "E-F15",
+     "E-F16"
+    ],
+    "link_reasons": {
+     "E-F1": "The perplexity test checks for wording differences in the benchmark used for zero-shot verification.",
+     "E-F2": "The perplexity test checks for wording differences in the benchmark used for few-shot verification.",
+     "E-F6": "The perplexity test checks the generated negations in the source of the in-context examples.",
+     "E-F15": "The perplexity test complements the zero-shot test for shortcuts that do not require abstracts.",
+     "E-F16": "The perplexity test complements the few-shot test for shortcuts that do not require abstracts."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 207,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.909,
+     "numbers_in_source": 0.966
+    },
+    "score": 0.909,
+    "spread": 0.074
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F17",
+    "details": [
+     {
+      "detail": "GPT-2 scored original biomedical SCitance citation sentences and GPT-3.5-generated negations",
+      "verdict": "supported",
+      "words": "Original citances and automatically generated negations in SCitance; GPT-3.5 (text-davinci-003) automatic citance negation evaluated via GPT-2 (Radford et al., 2019) perplexity scores"
+     },
+     {
+      "detail": "a two-tailed t-test found no significant difference in their perplexity distributions",
+      "verdict": "supported",
+      "words": "We conduct an independent two-tailed T-test and find that any difference between the two perplexity distributions (Figure 1) is not statistically significant"
+     },
+     {
+      "detail": "t = 0.727; p = 0.468",
+      "verdict": "supported",
+      "words": "(t = 0.727; p = 0.468)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "content verified by JP"
+  },
+  "E-F18": {
+   "node": {
+    "id": "E-F18",
+    "type": "EVD",
+    "source_id": "F18",
+    "tier": "secondary",
+    "statement": "GPT-4 and GPT-3.5 tried six negation prompts on twenty biomedical SCitance citation sentences, and human reviewers found that GPT-4 tended to insert words like 'not' while GPT-3.5 flipped word meanings.",
+    "quote": "Upon comparing model outputs, we find that GPT-4 tends to negate by inserting negation words like “not” rather than flipping the meaning of words in the sentence.",
+    "page": 3,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2",
+     "E-F6"
+    ],
+    "link_reasons": {
+     "E-F1": "The prompt comparison explains how the negations used in the zero-shot benchmark were selected.",
+     "E-F2": "The prompt comparison explains how the negations used in the few-shot benchmark were selected.",
+     "E-F6": "The prompt comparison explains how the negations in the source dataset for the examples were made."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "proposed_clm": {
+     "clm": "C-C2",
+     "stance": "supports",
+     "why": "Shows LLMs can be prompted to generate negations for citation data"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 202,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.755,
+     "numbers_in_source": 0.943
+    },
+    "score": 0.755,
+    "spread": 0.251
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F18",
+    "details": [
+     {
+      "detail": "GPT-4 and GPT-3.5 tried six negation prompts on twenty biomedical SCitance citation sentences",
+      "verdict": "supported",
+      "words": "We test six prompts on twenty citances using both GPT-3.5 and GPT-4; 20 biomedical citances sampled from SCitance"
+     },
+     {
+      "detail": "human reviewers found",
+      "verdict": "supported",
+      "words": "Qualitative human evaluation on 3 criteria"
+     },
+     {
+      "detail": "GPT-4 tended to insert words like 'not' while GPT-3.5 flipped word meanings",
+      "verdict": "supported",
+      "words": "GPT-4 tends to negate by inserting negation words like “not” rather than flipping the meaning of words in the sentence; GPT-4 tended to negate passively by inserting words like 'not' whereas GPT-3.5 flipped word meanings"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F19": {
+   "node": {
+    "id": "E-F19",
+    "type": "EVD",
+    "source_id": "F19",
+    "tier": "tertiary",
+    "statement": "SCitance contained 656 biomedical citation sentence and abstract pairs from SciFact mappings and generated negations, with more support than refute or insufficient-evidence cases (251 vs. 225 vs. 180; 467 train, 98 dev, 91 test).",
+    "quote": "All 251 225 180 656",
+    "page": 2,
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "link_reasons": {},
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "proposed_clm": {
+     "clm": null,
+     "stance": "",
+     "why": "dataset size and label counts fit no claim in this paper"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 229,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.952,
+     "numbers_in_source": 0.987
+    },
+    "score": 0.952,
+    "spread": 0.025
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F19",
+    "details": [
+     {
+      "detail": "SCitance contained 656 biomedical citation sentence and abstract pairs",
+      "verdict": "supported",
+      "words": "All 251 225 180 656; Biomedical citance-abstract pairs"
+     },
+     {
+      "detail": "from SciFact mappings and generated negations",
+      "verdict": "supported",
+      "words": "derived from SciFact train and dev splits plus GPT-3.5-generated negations; SciFact citance mappings"
+     },
+     {
+      "detail": "more support than refute or insufficient-evidence cases (251 vs. 225 vs. 180)",
+      "verdict": "supported",
+      "words": "All 251 225 180 656"
+     },
+     {
+      "detail": "467 train, 98 dev, 91 test",
+      "verdict": "supported",
+      "words": "Train 178 155 134 467; Dev 38 31 29 98; Test 35 39 17 91"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "Q-Q1": {
+   "node": {
+    "id": "Q-Q1",
+    "type": "QUE",
+    "source_id": "Q1",
+    "title": "How accurately can LLMs check scientific claims against published evidence?",
+    "original_wording": "In this work, we investigate whether zero-shot scientific claim verification could be enabled using large language models (LLMs) and distant supervision examples taken directly from citation texts.",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 75,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "content verified by JP"
+  },
+  "Q-Q2": {
+   "node": {
+    "id": "Q-Q2",
+    "type": "QUE",
+    "source_id": "Q2",
+    "title": "Do LLMs need expert-written claims to check scientific findings?",
+    "original_wording": "(i) whether expert-written claims are needed at all",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 64,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "approved by JP"
+  },
+  "Q-Q3": {
+   "node": {
+    "id": "Q-Q3",
+    "type": "QUE",
+    "source_id": "Q3",
+    "title": "How accurately can LLMs judge whether text in a research report supports or contradicts a claim?",
+    "original_wording": "(ii) whether large language models (LLMs) can verify scientific claims in zero- or few-shot settings with no need for supervision labels or model finetuning.",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 93,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "content verified by JP"
+  },
+  "Q-Q4": {
+   "node": {
+    "id": "Q-Q4",
+    "type": "QUE",
+    "source_id": "Q4",
+    "title": "Can citation sentences serve as examples for checking scientific claims?",
+    "original_wording": "Towards (i), we investigate whether citation sentences (“citances”) and citing relationships from the scientific literature could be used directly as noisy labeled data, without converting citances to claims.",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 72,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "approved by JP"
+  },
+  "C-C1": {
+   "node": {
+    "id": "C-C1",
+    "type": "CLM",
+    "source_id": "C1",
+    "statement": "LLMs prompted with citation examples can nearly match fine-tuned models at verifying scientific claims.",
+    "quote": "GPT-4, when prompted with ICL examples from SCitance, performs within 1-pt F1 of finetuned models that rely on manually curated claim-evidence pairs.",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2",
+     "Q-Q3",
+     "Q-Q4"
+    ],
+    "supports": [
+     "E-F6",
+     "E-F12"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The conclusion compares prompted claim verification with a supervised reference model.",
+     "Q-Q2": "Citation examples can substitute for expert-written claims in the prompt.",
+     "Q-Q3": "The conclusion shows how close few-shot abstract-based verification comes to supervised performance.",
+     "Q-Q4": "The conclusion shows that citation sentences can serve as useful prompt examples.",
+     "E-F6": "The citation-example prompt provides the few-shot result on the claim verification benchmark.",
+     "E-F12": "The supervised result provides the fine-tuned comparison on the same benchmark."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    },
+    "link_stance": {
+     "Q-Q1": {
+      "stance": "supports",
+      "why": "Says LLMs with citation examples come close to fine-tuned models, a good answer"
+     },
+     "Q-Q2": {
+      "stance": "refutes",
+      "why": "Citation examples nearly match curated-claim models, so expert claims aren't needed"
+     },
+     "Q-Q3": {
+      "stance": "supports",
+      "why": "Close to fine-tuned models means judging support or contradiction works well"
+     },
+     "Q-Q4": {
+      "stance": "supports",
+      "why": "Citation examples in the prompt gave near fine-tuned results"
+     },
+     "E-F6": {
+      "stance": "supports",
+      "why": "Citation-example prompting lands just below the supervised model"
+     },
+     "E-F12": {
+      "stance": "supports",
+      "why": "Fine-tuned model score is only slightly above GPT-4's few-shot score"
+     }
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 103,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C1",
+    "details": [
+     {
+      "detail": "LLMs prompted with citation examples",
+      "verdict": "unsupported",
+      "words": "GPT-4, when prompted with ICL examples from SCitance (the extraction specifies GPT-4, not LLMs generally; GPT-3.5 scored 39.0 vs. 72.5 for MultiVerS)"
+     },
+     {
+      "detail": "can nearly match fine-tuned models at verifying scientific claims",
+      "verdict": "supported",
+      "words": "performs within 1-pt F1 of finetuned models that rely on manually curated claim-evidence pairs"
+     }
+    ],
+    "overall": "fail",
+    "fix": "Replace 'LLMs' with 'GPT-4' because the extraction claim and evidence apply specifically to GPT-4, whereas GPT-3.5 performed far below the fine-tuned model."
+   },
+   "status": "content verified by JP"
+  },
+  "C-C2": {
+   "node": {
+    "id": "C-C2",
+    "type": "CLM",
+    "source_id": "C2",
+    "statement": "Citation sentences with generated counterexamples can reduce the need for hand-labeled verification data.",
+    "quote": "Thus, using citation sentences directly as noisy labeled data and prompting LLMs to produce small numbers of negations and counter-examples can serve as a potential alternative to manual data curation.",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2",
+     "Q-Q4"
+    ],
+    "supports": [
+     "E-F1",
+     "E-F6",
+     "E-F7",
+     "E-F12",
+     "E-F15",
+     "E-F16",
+     "E-F17"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The conclusion identifies a source of examples for checking scientific claims against evidence.",
+     "Q-Q2": "Citation sentences and generated counterexamples may replace some manually written claims.",
+     "Q-Q4": "The conclusion identifies a direct use for citations as labeled verification examples.",
+     "E-F1": "Zero-shot verification shows that the resulting citation pairs support a workable benchmark.",
+     "E-F6": "The claim verification result shows that citation pairs can serve as useful prompt examples.",
+     "E-F7": "The comparison with claim examples helps assess whether citation examples can substitute for them.",
+     "E-F12": "The supervised result provides a benchmark based on manually curated claim and evidence pairs.",
+     "E-F15": "The zero-shot score drop without abstracts shows that verification benefited from the evidence text.",
+     "E-F16": "The few-shot score drop without abstracts shows that verification benefited from the evidence text.",
+     "E-F17": "The perplexity test did not detect a wording difference between originals and generated negations."
+    },
+    "link_checked": true,
+    "link_doubts": {},
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_link_review": {
+     "Q-Q1": {
+      "decision": "keep",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 weak: Claim is about cheaper verification data, not directly about how accurate LLM checking is."
+     },
+     "E-F1": {
+      "decision": "keep",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 weak: Strong GPT-4 scores on citance data loosely suggest citances with negations are usable data."
+     },
+     "E-F12": {
+      "decision": "keep",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 weak: Curated-claim model topping SciFact hints manual data still matters, but it is a different benchmark."
+     },
+     "E-F15": {
+      "decision": "keep",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 weak: Lower citance-only scores suggest generated negations add little bias, so the data is usable."
+     },
+     "E-F16": {
+      "decision": "keep",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 weak: Lower few-shot citance-only score suggests negations add few shortcuts, so the data is usable."
+     }
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    },
+    "link_stance": {
+     "Q-Q1": {
+      "stance": "supports",
+      "why": "Citation data with negations yields useful LLM verification"
+     },
+     "Q-Q2": {
+      "stance": "refutes",
+      "why": "Says noisy citation data can replace manual curation, so expert claims are not needed"
+     },
+     "Q-Q4": {
+      "stance": "supports",
+      "why": "Treats citation sentences as usable labeled examples"
+     },
+     "E-F1": {
+      "stance": "supports",
+      "why": "Strong score on citation sentences with generated negations"
+     },
+     "E-F6": {
+      "stance": "supports",
+      "why": "Citation examples alone give near-supervised results on SciFact"
+     },
+     "E-F7": {
+      "stance": "supports",
+      "why": "Citation examples trail claim examples only slightly, so curation matters little"
+     },
+     "E-F12": {
+      "stance": "refutes",
+      "why": "Model trained on curated claims scored best, favoring manual curation"
+     },
+     "E-F15": {
+      "stance": "supports",
+      "why": "Low citance-only score shows the negated data is usable, not an artifact"
+     },
+     "E-F16": {
+      "stance": "supports",
+      "why": "Low citance-only score shows the negated data is usable, not an artifact"
+     },
+     "E-F17": {
+      "stance": "supports",
+      "why": "Negations look statistically like real citation sentences"
+     }
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 105,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C2",
+    "details": [
+     {
+      "detail": "Citation sentences with generated counterexamples",
+      "verdict": "supported",
+      "words": "using citation sentences directly as noisy labeled data and prompting LLMs to produce small numbers of negations and counter-examples"
+     },
+     {
+      "detail": "can reduce the need for hand-labeled verification data",
+      "verdict": "supported",
+      "words": "can serve as a potential alternative to manual data curation"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "content verified by JP"
+  },
+  "C-C3": {
+   "node": {
+    "id": "C-C3",
+    "type": "CLM",
+    "source_id": "C3",
+    "statement": "LLMs can check citation sentences against evidence without rewriting them as single claims.",
+    "quote": "This indicates that GPT-4 is able to reason about citation-evidence relationships out-of-the-box and without modifying citances into atomic claims.",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2",
+     "Q-Q3",
+     "Q-Q4"
+    ],
+    "supports": [
+     "E-F1",
+     "E-F2",
+     "E-F5"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The conclusion identifies a form of scientific claim that LLMs can check directly.",
+     "Q-Q2": "The conclusion shows that experts need not rewrite every citation sentence before verification.",
+     "Q-Q3": "The conclusion shows that prompted models can judge how abstracts relate to citation sentences.",
+     "Q-Q4": "The conclusion shows that citation sentences can be paired directly with evidence.",
+     "E-F1": "The zero-shot test checks citation sentences against abstracts without rewriting them.",
+     "E-F2": "The few-shot test checks citation sentences against abstracts without rewriting them.",
+     "E-F5": "The supervised baseline gives context for how well prompted verification handles citation sentences."
+    },
+    "link_checked": true,
+    "link_doubts": {},
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_link_review": {
+     "Q-Q1": {
+      "decision": "keep",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 keep: Says LLMs can verify citation sentences against evidence directly, a positive answer."
+     },
+     "E-F5": {
+      "decision": "keep",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 weak: Baseline score only supports the claim when compared with GPT-4's higher 80.1."
+     }
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    },
+    "link_stance": {
+     "Q-Q1": {
+      "stance": "supports",
+      "why": "GPT-4 handles citation-evidence checking out of the box"
+     },
+     "Q-Q2": {
+      "stance": "refutes",
+      "why": "No rewriting into atomic claims is needed"
+     },
+     "Q-Q3": {
+      "stance": "supports",
+      "why": "GPT-4 reasons about citation-evidence relationships well"
+     },
+     "Q-Q4": {
+      "stance": "supports",
+      "why": "Raw citation sentences work directly, with no claim rewriting"
+     },
+     "E-F1": {
+      "stance": "supports",
+      "why": "Top score on raw citation sentences without rewriting"
+     },
+     "E-F2": {
+      "stance": "supports",
+      "why": "Few-shot GPT-4 still does well on unrewritten citation sentences"
+     },
+     "E-F5": {
+      "stance": "supports",
+      "why": "A baseline trained on claims also handles citation sentences, which GPT-4 beats"
+     }
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 91,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C3",
+    "details": [
+     {
+      "detail": "LLMs",
+      "verdict": "unsupported",
+      "words": "This indicates that GPT-4 is able to reason (the extraction specifies GPT-4, not LLMs generally; GPT-3.5 performed poorly on SCitance)"
+     },
+     {
+      "detail": "can check citation sentences against evidence without rewriting them as single claims",
+      "verdict": "supported",
+      "words": "able to reason about citation-evidence relationships out-of-the-box and without modifying citances into atomic claims"
+     }
+    ],
+    "overall": "fail",
+    "fix": "Replace 'LLMs' with 'GPT-4' to match the scope of the extraction claim and evidence."
+   },
+   "status": "content verified by JP"
+  },
+  "C-C4": {
+   "node": {
+    "id": "C-C4",
+    "type": "CLM",
+    "source_id": "C4",
+    "statement": "Citation sentences paired with abstracts can work about as well as rewritten claims as examples for LLMs.",
+    "quote": "Nonetheless, these results suggest that citance-abstract relationships may provide comparable in-context supervision to claim-abstract relationships (as shown in GPT-4 results), and claim rewriting may be unnecessary when generalizing these methods to other domains.",
+    "answers_QUE": [
+     "Q-Q2",
+     "Q-Q4"
+    ],
+    "supports": [
+     "E-F6",
+     "E-F7"
+    ],
+    "link_reasons": {
+     "Q-Q2": "Comparable results suggest experts may not need to rewrite citation sentences for use as examples.",
+     "Q-Q4": "The conclusion compares citation sentences with rewritten claims as prompt examples.",
+     "E-F6": "The result shows how the model performs when prompted with citation and abstract pairs.",
+     "E-F7": "The result provides the comparison using claim and abstract pairs as prompt examples."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "link_stance": {
+     "Q-Q2": {
+      "stance": "refutes",
+      "why": "Citation examples work as well as rewritten claims, so claim writing isn't needed"
+     },
+     "Q-Q4": {
+      "stance": "supports",
+      "why": "Says citation-abstract pairs give comparable in-context supervision"
+     },
+     "E-F6": {
+      "stance": "supports",
+      "why": "Citation examples perform about like claim examples"
+     },
+     "E-F7": {
+      "stance": "supports",
+      "why": "Claim examples barely beat citation examples, so they are comparable"
+     }
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 105,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C4",
+    "details": [
+     {
+      "detail": "Citation sentences paired with abstracts can work about as well as rewritten claims as examples",
+      "verdict": "supported",
+      "words": "these results suggest that citance-abstract relationships may provide comparable in-context supervision to claim-abstract relationships"
+     },
+     {
+      "detail": "for LLMs",
+      "verdict": "partly",
+      "words": "(as shown in GPT-4 results) (the node generalizes to 'for LLMs' without noting that this was specifically shown for GPT-4)"
+     }
+    ],
+    "overall": "minor",
+    "fix": "Specify 'for GPT-4' (or add 'as shown with GPT-4') to match the qualifier in the extraction."
+   },
+   "status": "approved by JP"
+  },
+  "C-C5": {
+   "node": {
+    "id": "C-C5",
+    "type": "CLM",
+    "source_id": "C5",
+    "statement": "Generated negations do not appear to give LLMs strong shortcuts for verifying citation sentences.",
+    "quote": "Low F1-scores associated with citance-only settings indicate that negation generation did not introduce significant biases into the data that can be exploited by LLMs for claim verification.",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q4"
+    ],
+    "supports": [
+     "E-F13",
+     "E-F14",
+     "E-F15",
+     "E-F16",
+     "E-F17"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The conclusion addresses whether verification scores reflect more than wording cues.",
+     "Q-Q4": "The conclusion addresses a potential source of bias in using citations as labeled examples.",
+     "E-F13": "The zero-shot result with abstracts sets the comparison for the shortcut test.",
+     "E-F14": "The few-shot result with abstracts sets the comparison for the shortcut test.",
+     "E-F15": "The zero-shot score fell when only the citation sentence was available.",
+     "E-F16": "The few-shot score fell when only the citation sentence was available.",
+     "E-F17": "The perplexity test did not detect a difference between generated negations and original sentences."
+    },
+    "link_checked": true,
+    "link_doubts": {},
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_link_review": {
+     "Q-Q1": {
+      "decision": "keep",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 weak: Validates the evaluation data rather than directly measuring LLM checking accuracy."
+     }
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    },
+    "link_stance": {
+     "Q-Q1": {
+      "stance": "supports",
+      "why": "No exploitable bias, so the reported accuracy is not inflated by shortcuts"
+     },
+     "Q-Q4": {
+      "stance": "supports",
+      "why": "Citation data with generated negations is not biased in a way that undermines its use"
+     },
+     "E-F13": {
+      "stance": "supports",
+      "why": "Scores are high with abstracts but drop without them, so abstracts drive results"
+     },
+     "E-F14": {
+      "stance": "supports",
+      "why": "Scores are high with abstracts but drop without them, so abstracts drive results"
+     },
+     "E-F15": {
+      "stance": "supports",
+      "why": "Low score without abstracts means no strong shortcut in the negations"
+     },
+     "E-F16": {
+      "stance": "supports",
+      "why": "Low score without abstracts means no strong shortcut in the negations"
+     },
+     "E-F17": {
+      "stance": "supports",
+      "why": "No perplexity gap means no obvious cue to exploit"
+     }
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 97,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C5",
+    "details": [
+     {
+      "detail": "Generated negations do not appear to give LLMs strong shortcuts for verifying citation sentences",
+      "verdict": "supported",
+      "words": "Low F1-scores associated with citance-only settings indicate that negation generation did not introduce significant biases into the data that can be exploited by LLMs for claim verification."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "content verified by JP"
+  },
+  "V-V1": {
+   "node": {
+    "id": "V-V1",
+    "type": "CVT",
+    "source_id": "V1",
+    "limitation": "Small changes to prompt wording could substantially change verification performance.",
+    "quote": "Prompt engineering was crucial for performance, yet minor changes in prompt instruction can lead to signficant changes in performance.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10",
+     "E-F11"
+    ],
+    "link_reasons": {
+     "E-F1": "The zero-shot citation score may not hold under different prompt wording.",
+     "E-F2": "The few-shot citation score may not hold under different prompt wording.",
+     "E-F3": "The citation verification result depends on the wording of the tested prompt.",
+     "E-F4": "The citation verification result depends on the wording of the tested prompt.",
+     "E-F6": "The score with citation examples may change if the instructions are reworded.",
+     "E-F7": "The score with claim examples may change if the instructions are reworded.",
+     "E-F8": "The claim verification result may not hold under different prompt wording.",
+     "E-F9": "The claim verification result may not hold under different prompt wording.",
+     "E-F10": "The claim verification result may not hold under different prompt wording.",
+     "E-F11": "The claim verification result may not hold under different prompt wording."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 84,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V1",
+    "details": [
+     {
+      "detail": "Small changes to prompt wording could substantially change verification performance",
+      "verdict": "supported",
+      "words": "Prompt engineering was crucial for performance, yet minor changes in prompt instruction can lead to signficant changes in performance."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "content verified by JP"
+  },
+  "V-V2": {
+   "node": {
+    "id": "V-V2",
+    "type": "CVT",
+    "source_id": "V2",
+    "limitation": "Even the best prompts did not prevent errors on some naturally occurring citation sentences with complex structure.",
+    "quote": "Even with our best-performing prompts, the model would still fail in some cases to contend with the complex structure of naturally occurring citances.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4"
+    ],
+    "link_reasons": {
+     "E-F1": "The zero-shot score does not mean the model reliably handles complex citation sentences.",
+     "E-F2": "The few-shot score does not mean the model reliably handles complex citation sentences.",
+     "E-F3": "Complex citation sentences remain a source of errors in the verification task.",
+     "E-F4": "Complex citation sentences remain a source of errors in the verification task."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 115,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V2",
+    "details": [
+     {
+      "detail": "Even the best prompts did not prevent errors on some naturally occurring citation sentences with complex structure",
+      "verdict": "supported",
+      "words": "Even with our best-performing prompts, the model would still fail in some cases to contend with the complex structure of naturally occurring citances."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "content verified by JP"
+  },
+  "V-V3": {
+   "node": {
+    "id": "V-V3",
+    "type": "CVT",
+    "source_id": "V3",
+    "limitation": "Generating negations of complex citation sentences can change logical relationships that should stay intact.",
+    "quote": "Negating or generating variants of complex sentences while preserving logical internal relationships remains a challenge.",
+    "applies_to": [
+     "E-F18",
+     "E-F19"
+    ],
+    "link_reasons": {
+     "E-F18": "A prompt that produces negations can still alter relationships outside the main claim.",
+     "E-F19": "Generated refutations in the dataset may not preserve all relationships in the original sentences."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 108,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V3",
+    "details": [
+     {
+      "detail": "Generating negations of complex citation sentences can change logical relationships that should stay intact",
+      "verdict": "supported",
+      "words": "Negating or generating variants of complex sentences while preserving logical internal relationships remains a challenge."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "V-V4": {
+   "node": {
+    "id": "V-V4",
+    "type": "CVT",
+    "source_id": "V4",
+    "limitation": "The study did not assess whether models could explain their claim verification decisions.",
+    "quote": "Our study also does not address the important explainability aspect of claim verification.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10",
+     "E-F11"
+    ],
+    "link_reasons": {
+     "E-F1": "The zero-shot score measures labels rather than the quality of explanations.",
+     "E-F2": "The few-shot score measures labels rather than the quality of explanations.",
+     "E-F3": "The citation verification result does not show whether the model can justify its decisions.",
+     "E-F4": "The citation verification result does not show whether the model can justify its decisions.",
+     "E-F6": "The result with citation examples does not establish whether the model can explain its answers.",
+     "E-F7": "The result with claim examples does not establish whether the model can explain its answers.",
+     "E-F8": "The claim verification result does not assess the reasoning behind the assigned labels.",
+     "E-F9": "The claim verification result does not assess the reasoning behind the assigned labels.",
+     "E-F10": "The claim verification result does not assess the reasoning behind the assigned labels.",
+     "E-F11": "The claim verification result does not assess the reasoning behind the assigned labels."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 89,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V4",
+    "details": [
+     {
+      "detail": "The study did not assess whether models could explain their claim verification decisions",
+      "verdict": "supported",
+      "words": "Our study also does not address the important explainability aspect of claim verification."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "content verified by JP"
+  },
+  "V-V5": {
+   "node": {
+    "id": "V-V5",
+    "type": "CVT",
+    "source_id": "V5",
+    "limitation": "The study tested verification only on biomedical material from SciFact and its derived citation dataset.",
+    "quote": "Finally, the demonstrated effectiveness of LLMs is limited to one dataset in a single scientific subdomain, and the dataset used was not entirely free from manual curation since it is based on SciFact.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F6",
+     "E-F7",
+     "E-F19"
+    ],
+    "link_reasons": {
+     "E-F1": "The zero-shot citation result does not establish performance outside the tested biomedical domain.",
+     "E-F2": "The few-shot citation result does not establish performance outside the tested biomedical domain.",
+     "E-F6": "The result with citation examples does not establish transfer to another field.",
+     "E-F7": "The result with claim examples does not establish transfer to another field.",
+     "E-F19": "The dataset counts describe a corpus derived from SciFact, not a cross-field sample."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 104,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V5",
+    "details": [
+     {
+      "detail": "The study tested verification only on biomedical material from SciFact and its derived citation dataset",
+      "verdict": "partly",
+      "words": "Finally, the demonstrated effectiveness of LLMs is limited to one dataset in a single scientific subdomain, and the dataset used was not entirely free from manual curation since it is based on SciFact. (accurate for the domain/dataset scope, but omits V5's second caveat that SCitance still relied on SciFact's manual curation)"
+     }
+    ],
+    "overall": "minor",
+    "fix": "Add that SCitance also still relied on SciFact's manually curated claim-evidence relationships rather than being fully automatic."
+   },
+   "status": "content verified by JP"
+  },
+  "V-V6": {
+   "node": {
+    "id": "V-V6",
+    "type": "CVT",
+    "source_id": "V6",
+    "limitation": "The retirement of text-davinci-003 makes the SCitance negation generation step harder to reproduce.",
+    "quote": "The model we used to generate negations in SCitance, text-davinci-003, has since been deprecated.",
+    "applies_to": [
+     "E-F17",
+     "E-F18",
+     "E-F19"
+    ],
+    "link_reasons": {
+     "E-F17": "Repeating the comparison with newly generated negations would require the retired model.",
+     "E-F18": "The same generator is no longer available for repeating the prompt comparison.",
+     "E-F19": "The original negation generator is no longer available for rebuilding the dataset."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 99,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V6",
+    "details": [
+     {
+      "detail": "The retirement of text-davinci-003 makes the SCitance negation generation step harder to reproduce",
+      "verdict": "supported",
+      "words": "The model we used to generate negations in SCitance, text-davinci-003, has since been deprecated.; affecting reproducibility"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "content verified by JP"
+  },
+  "V-V7": {
+   "node": {
+    "id": "V-V7",
+    "type": "CVT",
+    "source_id": "V7",
+    "limitation": "MultiVerS was trained on single claims paired with abstracts but tested on citation sentences in SCitance.",
+    "quote": "For MultiVerS, this task variant represents a domain shift, and the model, having been trained on claim-abstract pairs, performs less well when given citances.",
+    "applies_to": [
+     "E-F5"
+    ],
+    "link_reasons": {
+     "E-F5": "The baseline score reflects a change in input type from training to testing."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 106,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V7",
+    "details": [
+     {
+      "detail": "MultiVerS was trained on single claims paired with abstracts",
+      "verdict": "supported",
+      "words": "the model, having been trained on claim-abstract pairs; trained on atomic claim-abstract pairs"
+     },
+     {
+      "detail": "tested on citation sentences in SCitance",
+      "verdict": "supported",
+      "words": "performs less well when given citances; Evaluating MultiVerS on SCitance represents a domain shift"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "content verified by JP"
+  }
+ }
+}

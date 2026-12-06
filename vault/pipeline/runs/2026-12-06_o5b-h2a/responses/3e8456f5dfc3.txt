@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F22",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The crop does not explicitly identify the analysis as full-text passage retrieval or the similarity metric as embedding cosine similarity.",
+      "reason": "The highlighted text shows the complete quote and confirms the 341 exclusions, GPT-5-mini’s overall median of 0.92, and the domain-level median range of 0.87 to 0.97."
+    }
+  ]
+}

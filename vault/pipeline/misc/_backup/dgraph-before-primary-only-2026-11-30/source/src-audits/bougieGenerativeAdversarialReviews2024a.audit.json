@@ -1,0 +1,3000 @@
+{
+ "status": "test, not validated",
+ "citekey": "bougieGenerativeAdversarialReviews2024a",
+ "citekey_resolution": {
+  "citekey": "bougieGenerativeAdversarialReviews2024a",
+  "how": "vault-pattern",
+  "doi": "",
+  "evidence": "first author, title words and year match an existing key",
+  "meta": {
+   "doi": "10.48550/arxiv.2412.10415",
+   "arxiv_id": "2412.10415",
+   "first_author": "bougie",
+   "title": "Generative Adversarial Reviews: When LLMs Become the Critic",
+   "year": "2024"
+  }
+ },
+ "run_id": "2026-11-27_batch02",
+ "paper_folder": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+ "source_pdf": {
+  "file": "sysrev/dgraph/source/pdfs/Bougie et al. - 2024 - Generative Adversarial Reviews.pdf",
+  "sha256": "0e111fca0e32470fb814502ea749e4da4a05172dcad5fa9c50b5c17148578399"
+ },
+ "model": {
+  "id": "gpt-6.2-sol",
+  "display": "GPT-6.2 Sol",
+  "effort": "medium",
+  "mode": "batch"
+ },
+ "prompt": {
+  "id": "src-write-v3",
+  "file": "pipeline/prompts/src-write-v3.md",
+  "sha256": "726a61368cafcb4f1adf5425780b40a528c5ee112e9c57c6ad0d7963847e5992",
+  "saved_answer": true
+ },
+ "judge": {
+  "id": "gemini-4-neon",
+  "display": "Gemini 4 Neon",
+  "effort": "medium",
+  "mode": "batch",
+  "prompt": "src-judge-v1",
+  "verdicts": {}
+ },
+ "cost": {
+  "tokens_in": 0,
+  "tokens_out": 0,
+  "usd_batch_price": 0.0,
+  "judge_usd_batch_price": 0.0,
+  "seconds_submit_to_answer": null
+ },
+ "date_utc": "2026-11-29T09:44:46+00:00",
+ "summary": {
+  "flags_for_human_examination": 28,
+  "numbers": {
+   "found_in_paper": 109,
+   "found_in_extraction_only": 3
+  },
+  "quotes": {
+   "located": 7
+  },
+  "quote_page_mismatch": 0,
+  "unknown_node_ids": [],
+  "nodes_not_linked": [],
+  "tables": [
+   {
+    "line": 40,
+    "status": "checked",
+    "matched": 23,
+    "cells": 23
+   }
+  ],
+  "style_flags": 4,
+  "cited_numbers": {
+   "uncited": 6,
+   "ok": 13,
+   "not_on_cited_page": 18
+  },
+  "copied_tables": 1,
+  "summary_words": 109,
+  "writing_rules_pass": true,
+  "embeds": {
+   "resolved": 13
+  }
+ },
+ "flags_for_human_examination": [
+  {
+   "kind": "number",
+   "what": "0.77 found only in the extraction (supplement or derived), not in the PDF text",
+   "context": "- [[E-F2]] **GAR led in head-to-head model judgments.** Primary evidence, not yet confirmed by a human. In GPT-4 review preference judgments, GAR’s reported win rate was "
+  },
+  {
+   "kind": "number",
+   "what": "0.80 found only in the extraction (supplement or derived), not in the PDF text",
+   "context": "- [[E-F2]] **GAR led in head-to-head model judgments.** Primary evidence, not yet confirmed by a human. In GPT-4 review preference judgments, GAR’s reported win rate was "
+  },
+  {
+   "kind": "number",
+   "what": "0.78 found only in the extraction (supplement or derived), not in the PDF text",
+   "context": "- [[E-F13]] **GAR matched presentation scores most closely.** Primary evidence, not yet confirmed by a human. For alignment with human scores, GAR led the automated basel"
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['4,', '5.1', '9,'] has no table, figure or page citation",
+   "context": "**GPT-4o.** An alternative review model, a review judge, and a tool for describing results shown in figures (Section 4, p. 9; Section 5.1, p. 10; Table 9, p. 17)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['1,000', '200', '3,', '5.1'] has no table, figure or page citation",
+   "context": "**Other samples.** The acceptance test used 1,000 reports per conference dataset, and the pairwise preference setup used 200 reports with two anonymous reviews each (Tabl"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.684', '0.523'] not printed in ['Table 1, p. 10']",
+   "context": "On review preference, GAR scored 0.684 versus 0.523 for human reviews on the Bradley–Terry scale, which ranks reviewers from pairwise choices (Table 1, p. 10)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['5.1', '1,'] has no table, figure or page citation",
+   "context": "The text names GPT-4o as judge, while the table names GPT-4 (Section 5.1, p. 10; Table 1, p. 10)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.56', '0.62'] not printed in ['Figure 2, p. 10']",
+   "context": "In GPT-4 review preference judgments, GAR’s reported win rate was 0.56 against human reviews and 0.62 against AI-Scientist (Figure 2, p. 10)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.65', '0.77', '0.80'] not printed in ['Figure 2, p. 10']",
+   "context": "Its reported win rates were 0.65 against ReviewerGPT, 0.77 against AI-Review, and 0.80 against OpenReviewer (Figure 2, p. 10)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.112', '0.000'] not printed in ['Table 2, p. 11']",
+   "context": "For review preference, GAR scored 0.143 versus 0.112 for human reviews and 0.000 for AI-Scientist, the strongest automated baseline (Table 2, p. 11)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.49'] not printed in ['Table 3, p. 12']",
+   "context": "Acceptance F1 was 0.62 with the cutoff, 0.61 without it, and 0.49 for that human benchmark (Table 3, p. 12)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['2022'] not printed in ['Table 3, p. 12']",
+   "context": "For ICLR 2022 acceptance, balanced accuracy was 0.71 with the cutoff, 0.68 without it, and 0.66 for the historical human benchmark (Table 3, p. 12)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.49'] not printed in ['Table 3, p. 12']",
+   "context": "Acceptance F1 was 0.67 with the cutoff, 0.66 without it, and 0.49 for that human benchmark (Table 3, p. 12)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['2023'] not printed in ['Table 3, p. 12']",
+   "context": "For ICLR 2023 acceptance, balanced accuracy was 0.70 with the cutoff and 0.66 without it, matching the historical human benchmark without the cutoff (Table 3, p. 12)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.49'] not printed in ['Table 3, p. 12']",
+   "context": "Acceptance F1 was 0.69 with the cutoff, 0.60 without it, and 0.49 for that human benchmark (Table 3, p. 12)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['2022', '0.63'] not printed in ['Table 6, p. 14']",
+   "context": "With the cutoff, expert acceptance F1 on ICLR 2022 was 0.63 versus 0.64 for intermediate personas (Table 6, p. 14)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.78', '0.72', '0.62'] not printed in ['Figure 4, p. 15']",
+   "context": "GAR’s reported correlations were 0.78 for presentation, 0.72 for soundness, and 0.62 for contribution (Figure 4, p. 15)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['2022,', '2023'] not printed in ['Table 7, p. 15']",
+   "context": "Using GPT-4o as judge, GAR’s human-likeness ratings on a five-point scale were 3.89 at NeurIPS, 4.02 at ICLR 2022, and 3.99 at ICLR 2023 (Table 7, p. 15)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['2023', '0.65'] not printed in ['Table 4, p. 12']",
+   "context": "For cutoff-based ICLR 2023 acceptance, F1 was 0.70 with neural-network selection, 0.69 with historical profiles, and 0.65 with random profiles (Table 4, p. 12)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['2022'] not printed in ['Table 4, p. 12']",
+   "context": "On ICLR 2022 acceptance, learned and random profiles tied at 0.69 F1 (Table 4, p. 12)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.54', '0.58', '2022,', '0.54', '2023'] not printed in ['Table 4, p. 12']",
+   "context": "For cutoff GAR without memory, acceptance F1 was 0.54 at NeurIPS, 0.58 at ICLR 2022, and 0.54 at ICLR 2023 (Table 4, p. 12)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['2023'] not printed in ['Table 5, p. 13']",
+   "context": "On ICLR 2023 acceptance, cutoff GAR scored 0.69 F1 with graph summaries, versus 0.57 with graph nodes and edges and 0.64 with raw text (Table 5, p. 13)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['1', '10,', '4', '3,', '5.6'] has no table, figure or page citation",
+   "context": "GAR’s ICLR review scores spanned 1 to 10, while AI-Scientist scores clustered around 4 (Figure 3, p. 13; Section 5.6, p. 14)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['5.10', '5,'] has no table, figure or page citation",
+   "context": "The prose and plot appear to disagree on AI-Review’s ablation comments (Section 5.10, p. 16; Figure 5, p. 16)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['4.11', '2023,', '3.73', '70'] not printed in ['Table 8, p. 16']",
+   "context": "As a judge of human-likeness, GPT-4o rated its own GAR reviews 4.11 at ICLR 2023, versus 3.99 for GPT-4o-mini and 3.73 for Llama-3.1 (70b) (Table 8, p. 16)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.73'] not printed in ['Table 9, p. 17']",
+   "context": "For acceptance prediction, GPT-4o led the tested backends and scored 0.71 to 0.73 F1 without the cutoff, versus 0.68 to 0.71 with it (Table 9, p. 17)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['3,797', '2023', '1,000', '2,797', '5,', '5.3', '12'] has no table, figure or page citation",
+   "context": "Of 3,797 ICLR 2023 reports, 1,000 were held out for testing, while reviews of the other 2,797 initialized GAR’s memory (Section 5, p. 9; Section 5.3, pp. 11–12)."
+  },
+  {
+   "kind": "judge",
+   "what": "the Neon judge was not run (offline regeneration from a saved answer)"
+  }
+ ],
+ "validation": {
+  "writing_rules": {
+   "no_emdash": true,
+   "all_caps_words": [],
+   "pass": true
+  },
+  "links": {
+   "used": [
+    "C-C1a",
+    "C-C1b",
+    "C-C2",
+    "C-C3",
+    "E-F1",
+    "E-F10",
+    "E-F11",
+    "E-F12",
+    "E-F13",
+    "E-F14",
+    "E-F15",
+    "E-F16",
+    "E-F17",
+    "E-F18",
+    "E-F19",
+    "E-F2",
+    "E-F20",
+    "E-F3",
+    "E-F4",
+    "E-F5",
+    "E-F6",
+    "E-F7",
+    "E-F8",
+    "E-F9",
+    "Q-Q2",
+    "Q-Q3",
+    "Q-Q4",
+    "Q-Q6",
+    "V-V1",
+    "V-V2",
+    "V-V3",
+    "V-V4",
+    "V-V5",
+    "V-V6",
+    "V-V7"
+   ],
+   "unknown_ids": [],
+   "not_linked": [],
+   "removed_outside_node_lists": []
+  },
+  "numbers": [
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     6,
+     7,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     22,
+     24,
+     25
+    ],
+    "context": "- **GPT-4o-mini.** The main large language model (LLM) behind the review agents (Section 5, p. 9)."
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     6,
+     7,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     22,
+     24,
+     25
+    ],
+    "context": "- **GPT-4o.** An alternative review model, a review judge, and a tool for describing results shown in figures (Section 4, p. 9; Section 5.1, p. 10; Table 9, p. 17)."
+   },
+   {
+    "number": "7",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     7,
+     9,
+     14,
+     15,
+     16,
+     17,
+     18,
+     24
+    ],
+    "context": "- **Mistral-7b Instruct.** An alternative model for generating reviews (Table 8, p. 16)."
+   },
+   {
+    "number": "3.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     7,
+     9,
+     16,
+     17
+    ],
+    "context": "- **Llama-3.1 (8b).** A smaller open-weight review model run through Ollama, a tool for running models locally (Section 5, p. 9)."
+   },
+   {
+    "number": "8",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     8,
+     9,
+     16,
+     17,
+     20,
+     22
+    ],
+    "context": "- **Llama-3.1 (8b).** A smaller open-weight review model run through Ollama, a tool for running models locally (Section 5, p. 9)."
+   },
+   {
+    "number": "3.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     7,
+     9,
+     16,
+     17
+    ],
+    "context": "- **Llama-3.1 (70b).** A larger open-weight review model also run through Ollama (Section 5, p. 9)."
+   },
+   {
+    "number": "70",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9,
+     16,
+     17
+    ],
+    "context": "- **Llama-3.1 (70b).** A larger open-weight review model also run through Ollama (Section 5, p. 9)."
+   },
+   {
+    "number": "7",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     7,
+     9,
+     14,
+     15,
+     16,
+     17,
+     18,
+     24
+    ],
+    "context": "- **Molmo-7b.** Identifies figures that show experimental results (Section 4, p. 9)."
+   },
+   {
+    "number": "3,797",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9
+    ],
+    "context": "- **Sample.** The main OpenReview corpus contained 3,797 ICLR 2023 research reports, each with at least three reviewers (Section 5, p. 9). The authors held out 1,000 repo"
+   },
+   {
+    "number": "2023",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     6,
+     7,
+     9,
+     10,
+     11,
+     14,
+     17,
+     19,
+     20,
+     22,
+     23,
+     24,
+     25
+    ],
+    "context": "- **Sample.** The main OpenReview corpus contained 3,797 ICLR 2023 research reports, each with at least three reviewers (Section 5, p. 9). The authors held out 1,000 repo"
+   },
+   {
+    "number": "1,000",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11,
+     12,
+     14,
+     17
+    ],
+    "context": "- **Sample.** The main OpenReview corpus contained 3,797 ICLR 2023 research reports, each with at least three reviewers (Section 5, p. 9). The authors held out 1,000 repo"
+   },
+   {
+    "number": "2,797",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- **Sample.** The main OpenReview corpus contained 3,797 ICLR 2023 research reports, each with at least three reviewers (Section 5, p. 9). The authors held out 1,000 repo"
+   },
+   {
+    "number": "1,000",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11,
+     12,
+     14,
+     17
+    ],
+    "context": "- **Other samples.** The acceptance test used 1,000 reports per conference dataset, and the pairwise preference setup used 200 reports with two anonymous reviews each (Ta"
+   },
+   {
+    "number": "200",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     10
+    ],
+    "context": "- **Other samples.** The acceptance test used 1,000 reports per conference dataset, and the pairwise preference setup used 200 reports with two anonymous reviews each (Ta"
+   },
+   {
+    "number": "0.684",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     10,
+     11
+    ],
+    "context": "- [[E-F1]] **The model judge ranked GAR first.** Primary evidence. On review preference, GAR scored 0.684 versus 0.523 for human reviews on the Bradley–Terry scale, which"
+   },
+   {
+    "number": "0.523",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     10,
+     11
+    ],
+    "context": "- [[E-F1]] **The model judge ranked GAR first.** Primary evidence. On review preference, GAR scored 0.684 versus 0.523 for human reviews on the Bradley–Terry scale, which"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     6,
+     7,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     22,
+     24,
+     25
+    ],
+    "context": "- [[E-F1]] **The model judge ranked GAR first.** Primary evidence. On review preference, GAR scored 0.684 versus 0.523 for human reviews on the Bradley–Terry scale, which"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     6,
+     7,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     22,
+     24,
+     25
+    ],
+    "context": "- [[E-F1]] **The model judge ranked GAR first.** Primary evidence. On review preference, GAR scored 0.684 versus 0.523 for human reviews on the Bradley–Terry scale, which"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     6,
+     7,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     22,
+     24,
+     25
+    ],
+    "context": "- [[E-F2]] **GAR led in head-to-head model judgments.** Primary evidence, not yet confirmed by a human. In GPT-4 review preference judgments, GAR’s reported win rate was "
+   },
+   {
+    "number": "0.56",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     13,
+     14
+    ],
+    "context": "- [[E-F2]] **GAR led in head-to-head model judgments.** Primary evidence, not yet confirmed by a human. In GPT-4 review preference judgments, GAR’s reported win rate was "
+   },
+   {
+    "number": "0.62",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     13,
+     14,
+     17
+    ],
+    "context": "- [[E-F2]] **GAR led in head-to-head model judgments.** Primary evidence, not yet confirmed by a human. In GPT-4 review preference judgments, GAR’s reported win rate was "
+   },
+   {
+    "number": "0.65",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     13,
+     14,
+     17
+    ],
+    "context": "- [[E-F2]] **GAR led in head-to-head model judgments.** Primary evidence, not yet confirmed by a human. In GPT-4 review preference judgments, GAR’s reported win rate was "
+   },
+   {
+    "number": "0.77",
+    "status": "found_in_extraction_only",
+    "pdf_pages": [],
+    "context": "- [[E-F2]] **GAR led in head-to-head model judgments.** Primary evidence, not yet confirmed by a human. In GPT-4 review preference judgments, GAR’s reported win rate was "
+   },
+   {
+    "number": "0.80",
+    "status": "found_in_extraction_only",
+    "pdf_pages": [],
+    "context": "- [[E-F2]] **GAR led in head-to-head model judgments.** Primary evidence, not yet confirmed by a human. In GPT-4 review preference judgments, GAR’s reported win rate was "
+   },
+   {
+    "number": "0.143",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F3]] **Human judges gave GAR a narrow lead.** Primary evidence. For review preference, GAR scored 0.143 versus 0.112 for human reviews and 0.000 for AI-Scientist, t"
+   },
+   {
+    "number": "0.112",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F3]] **Human judges gave GAR a narrow lead.** Primary evidence. For review preference, GAR scored 0.143 versus 0.112 for human reviews and 0.000 for AI-Scientist, t"
+   },
+   {
+    "number": "0.000",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     10,
+     11,
+     12,
+     13
+    ],
+    "context": "- [[E-F3]] **Human judges gave GAR a narrow lead.** Primary evidence. For review preference, GAR scored 0.143 versus 0.112 for human reviews and 0.000 for AI-Scientist, t"
+   },
+   {
+    "number": "6",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     6,
+     9,
+     10,
+     11,
+     12,
+     14,
+     17,
+     24
+    ],
+    "context": "- [[E-F4]] **A fixed cutoff improved acceptance prediction.** Primary evidence. The authors tested a score cutoff of 6 against an agent that synthesized the reviews (Sect"
+   },
+   {
+    "number": "0.66",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11,
+     12,
+     13,
+     14,
+     17
+    ],
+    "context": "- [[E-F4]] **A fixed cutoff improved acceptance prediction.** Primary evidence. The authors tested a score cutoff of 6 against an agent that synthesized the reviews (Sect"
+   },
+   {
+    "number": "0.54",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11,
+     12,
+     16
+    ],
+    "context": "- [[E-F4]] **A fixed cutoff improved acceptance prediction.** Primary evidence. The authors tested a score cutoff of 6 against an agent that synthesized the reviews (Sect"
+   },
+   {
+    "number": "0.49",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11,
+     12
+    ],
+    "context": "- [[E-F4]] **A fixed cutoff improved acceptance prediction.** Primary evidence. The authors tested a score cutoff of 6 against an agent that synthesized the reviews (Sect"
+   },
+   {
+    "number": "0.68",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     13,
+     14,
+     17
+    ],
+    "context": "- [[E-F5]] **The NeurIPS result depended on the metric.** Primary evidence. For NeurIPS acceptance, balanced accuracy, which weights accepted and rejected classes equally"
+   },
+   {
+    "number": "0.64",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     13,
+     14,
+     17
+    ],
+    "context": "- [[E-F5]] **The NeurIPS result depended on the metric.** Primary evidence. For NeurIPS acceptance, balanced accuracy, which weights accepted and rejected classes equally"
+   },
+   {
+    "number": "0.66",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11,
+     12,
+     13,
+     14,
+     17
+    ],
+    "context": "- [[E-F5]] **The NeurIPS result depended on the metric.** Primary evidence. For NeurIPS acceptance, balanced accuracy, which weights accepted and rejected classes equally"
+   },
+   {
+    "number": "0.62",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     13,
+     14,
+     17
+    ],
+    "context": "- [[E-F5]] **The NeurIPS result depended on the metric.** Primary evidence. For NeurIPS acceptance, balanced accuracy, which weights accepted and rejected classes equally"
+   },
+   {
+    "number": "0.61",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     13,
+     14,
+     16,
+     17
+    ],
+    "context": "- [[E-F5]] **The NeurIPS result depended on the metric.** Primary evidence. For NeurIPS acceptance, balanced accuracy, which weights accepted and rejected classes equally"
+   },
+   {
+    "number": "0.49",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11,
+     12
+    ],
+    "context": "- [[E-F5]] **The NeurIPS result depended on the metric.** Primary evidence. For NeurIPS acceptance, balanced accuracy, which weights accepted and rejected classes equally"
+   },
+   {
+    "number": "2022",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     7,
+     9,
+     13,
+     15,
+     20,
+     24,
+     25
+    ],
+    "context": "- [[E-F6]] **Cutoff GAR led on both ICLR metrics.** Primary evidence. For ICLR 2022 acceptance, balanced accuracy was 0.71 with the cutoff, 0.68 without it, and 0.66 for "
+   },
+   {
+    "number": "0.71",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     13,
+     14,
+     17
+    ],
+    "context": "- [[E-F6]] **Cutoff GAR led on both ICLR metrics.** Primary evidence. For ICLR 2022 acceptance, balanced accuracy was 0.71 with the cutoff, 0.68 without it, and 0.66 for "
+   },
+   {
+    "number": "0.68",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     13,
+     14,
+     17
+    ],
+    "context": "- [[E-F6]] **Cutoff GAR led on both ICLR metrics.** Primary evidence. For ICLR 2022 acceptance, balanced accuracy was 0.71 with the cutoff, 0.68 without it, and 0.66 for "
+   },
+   {
+    "number": "0.66",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11,
+     12,
+     13,
+     14,
+     17
+    ],
+    "context": "- [[E-F6]] **Cutoff GAR led on both ICLR metrics.** Primary evidence. For ICLR 2022 acceptance, balanced accuracy was 0.71 with the cutoff, 0.68 without it, and 0.66 for "
+   },
+   {
+    "number": "0.67",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     13,
+     14,
+     17
+    ],
+    "context": "- [[E-F6]] **Cutoff GAR led on both ICLR metrics.** Primary evidence. For ICLR 2022 acceptance, balanced accuracy was 0.71 with the cutoff, 0.68 without it, and 0.66 for "
+   },
+   {
+    "number": "0.66",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11,
+     12,
+     13,
+     14,
+     17
+    ],
+    "context": "- [[E-F6]] **Cutoff GAR led on both ICLR metrics.** Primary evidence. For ICLR 2022 acceptance, balanced accuracy was 0.71 with the cutoff, 0.68 without it, and 0.66 for "
+   },
+   {
+    "number": "0.49",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11,
+     12
+    ],
+    "context": "- [[E-F6]] **Cutoff GAR led on both ICLR metrics.** Primary evidence. For ICLR 2022 acceptance, balanced accuracy was 0.71 with the cutoff, 0.68 without it, and 0.66 for "
+   },
+   {
+    "number": "2023",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     6,
+     7,
+     9,
+     10,
+     11,
+     14,
+     17,
+     19,
+     20,
+     22,
+     23,
+     24,
+     25
+    ],
+    "context": "- [[E-F7]] **The cutoff raised ICLR acceptance scores.** Primary evidence. For ICLR 2023 acceptance, balanced accuracy was 0.70 with the cutoff and 0.66 without it, match"
+   },
+   {
+    "number": "0.70",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     13,
+     14,
+     17
+    ],
+    "context": "- [[E-F7]] **The cutoff raised ICLR acceptance scores.** Primary evidence. For ICLR 2023 acceptance, balanced accuracy was 0.70 with the cutoff and 0.66 without it, match"
+   },
+   {
+    "number": "0.66",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11,
+     12,
+     13,
+     14,
+     17
+    ],
+    "context": "- [[E-F7]] **The cutoff raised ICLR acceptance scores.** Primary evidence. For ICLR 2023 acceptance, balanced accuracy was 0.70 with the cutoff and 0.66 without it, match"
+   },
+   {
+    "number": "0.69",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     13,
+     14,
+     17
+    ],
+    "context": "- [[E-F7]] **The cutoff raised ICLR acceptance scores.** Primary evidence. For ICLR 2023 acceptance, balanced accuracy was 0.70 with the cutoff and 0.66 without it, match"
+   },
+   {
+    "number": "0.60",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     13,
+     14,
+     16,
+     17
+    ],
+    "context": "- [[E-F7]] **The cutoff raised ICLR acceptance scores.** Primary evidence. For ICLR 2023 acceptance, balanced accuracy was 0.70 with the cutoff and 0.66 without it, match"
+   },
+   {
+    "number": "0.49",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11,
+     12
+    ],
+    "context": "- [[E-F7]] **The cutoff raised ICLR acceptance scores.** Primary evidence. For ICLR 2023 acceptance, balanced accuracy was 0.70 with the cutoff and 0.66 without it, match"
+   },
+   {
+    "number": "2022",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     7,
+     9,
+     13,
+     15,
+     20,
+     24,
+     25
+    ],
+    "context": "- [[E-F12]] **Expert personas improved balanced accuracy, not every metric.** Primary evidence, not yet confirmed by a human. Expert personas beat novice and intermediate"
+   },
+   {
+    "number": "0.63",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     13,
+     14,
+     16,
+     17
+    ],
+    "context": "- [[E-F12]] **Expert personas improved balanced accuracy, not every metric.** Primary evidence, not yet confirmed by a human. Expert personas beat novice and intermediate"
+   },
+   {
+    "number": "0.64",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     13,
+     14,
+     17
+    ],
+    "context": "- [[E-F12]] **Expert personas improved balanced accuracy, not every metric.** Primary evidence, not yet confirmed by a human. Expert personas beat novice and intermediate"
+   },
+   {
+    "number": "0.78",
+    "status": "found_in_extraction_only",
+    "pdf_pages": [],
+    "context": "- [[E-F13]] **GAR matched presentation scores most closely.** Primary evidence, not yet confirmed by a human. For alignment with human scores, GAR led the automated basel"
+   },
+   {
+    "number": "0.72",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     17
+    ],
+    "context": "- [[E-F13]] **GAR matched presentation scores most closely.** Primary evidence, not yet confirmed by a human. For alignment with human scores, GAR led the automated basel"
+   },
+   {
+    "number": "0.62",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     13,
+     14,
+     17
+    ],
+    "context": "- [[E-F13]] **GAR matched presentation scores most closely.** Primary evidence, not yet confirmed by a human. For alignment with human scores, GAR led the automated basel"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     6,
+     7,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     22,
+     24,
+     25
+    ],
+    "context": "- [[E-F14]] **GAR sounded more human to the judge.** Primary evidence. Using GPT-4o as judge, GAR’s human-likeness ratings on a five-point scale were 3.89 at NeurIPS, 4.0"
+   },
+   {
+    "number": "3.89",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     15,
+     16
+    ],
+    "context": "- [[E-F14]] **GAR sounded more human to the judge.** Primary evidence. Using GPT-4o as judge, GAR’s human-likeness ratings on a five-point scale were 3.89 at NeurIPS, 4.0"
+   },
+   {
+    "number": "4.02",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     15,
+     16
+    ],
+    "context": "- [[E-F14]] **GAR sounded more human to the judge.** Primary evidence. Using GPT-4o as judge, GAR’s human-likeness ratings on a five-point scale were 3.89 at NeurIPS, 4.0"
+   },
+   {
+    "number": "2022,",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     7,
+     9,
+     13,
+     15,
+     20,
+     24,
+     25
+    ],
+    "context": "- [[E-F14]] **GAR sounded more human to the judge.** Primary evidence. Using GPT-4o as judge, GAR’s human-likeness ratings on a five-point scale were 3.89 at NeurIPS, 4.0"
+   },
+   {
+    "number": "3.99",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     15,
+     16,
+     17
+    ],
+    "context": "- [[E-F14]] **GAR sounded more human to the judge.** Primary evidence. Using GPT-4o as judge, GAR’s human-likeness ratings on a five-point scale were 3.89 at NeurIPS, 4.0"
+   },
+   {
+    "number": "2023",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     6,
+     7,
+     9,
+     10,
+     11,
+     14,
+     17,
+     19,
+     20,
+     22,
+     23,
+     24,
+     25
+    ],
+    "context": "- [[E-F14]] **GAR sounded more human to the judge.** Primary evidence. Using GPT-4o as judge, GAR’s human-likeness ratings on a five-point scale were 3.89 at NeurIPS, 4.0"
+   },
+   {
+    "number": "0.3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     16
+    ],
+    "context": "- [[E-F15]] **GAR discussed novelty less than humans did.** Primary evidence. Compared with human reviews, GAR mentioned implications and requests for more datasets more "
+   },
+   {
+    "number": "0.13",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     15,
+     16
+    ],
+    "context": "- [[E-F15]] **GAR discussed novelty less than humans did.** Primary evidence. Compared with human reviews, GAR mentioned implications and requests for more datasets more "
+   },
+   {
+    "number": "0.11",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     15,
+     16,
+     17
+    ],
+    "context": "- [[E-F15]] **GAR discussed novelty less than humans did.** Primary evidence. Compared with human reviews, GAR mentioned implications and requests for more datasets more "
+   },
+   {
+    "number": "0.33",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     16
+    ],
+    "context": "- [[E-F15]] **GAR discussed novelty less than humans did.** Primary evidence. Compared with human reviews, GAR mentioned implications and requests for more datasets more "
+   },
+   {
+    "number": "2023",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     6,
+     7,
+     9,
+     10,
+     11,
+     14,
+     17,
+     19,
+     20,
+     22,
+     23,
+     24,
+     25
+    ],
+    "context": "- [[E-F8]] **Learned personas usually beat random selection.** Secondary evidence, not yet confirmed by a human. For cutoff-based ICLR 2023 acceptance, F1 was 0.70 with n"
+   },
+   {
+    "number": "0.70",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     13,
+     14,
+     17
+    ],
+    "context": "- [[E-F8]] **Learned personas usually beat random selection.** Secondary evidence, not yet confirmed by a human. For cutoff-based ICLR 2023 acceptance, F1 was 0.70 with n"
+   },
+   {
+    "number": "0.69",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     13,
+     14,
+     17
+    ],
+    "context": "- [[E-F8]] **Learned personas usually beat random selection.** Secondary evidence, not yet confirmed by a human. For cutoff-based ICLR 2023 acceptance, F1 was 0.70 with n"
+   },
+   {
+    "number": "0.65",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     13,
+     14,
+     17
+    ],
+    "context": "- [[E-F8]] **Learned personas usually beat random selection.** Secondary evidence, not yet confirmed by a human. For cutoff-based ICLR 2023 acceptance, F1 was 0.70 with n"
+   },
+   {
+    "number": "2022",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     7,
+     9,
+     13,
+     15,
+     20,
+     24,
+     25
+    ],
+    "context": "- [[E-F8]] **Learned personas usually beat random selection.** Secondary evidence, not yet confirmed by a human. For cutoff-based ICLR 2023 acceptance, F1 was 0.70 with n"
+   },
+   {
+    "number": "0.69",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     13,
+     14,
+     17
+    ],
+    "context": "- [[E-F8]] **Learned personas usually beat random selection.** Secondary evidence, not yet confirmed by a human. For cutoff-based ICLR 2023 acceptance, F1 was 0.70 with n"
+   },
+   {
+    "number": "0.54",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11,
+     12,
+     16
+    ],
+    "context": "- [[E-F9]] **Removing memory reduced acceptance prediction performance.** Secondary evidence. For cutoff GAR without memory, acceptance F1 was 0.54 at NeurIPS, 0.58 at IC"
+   },
+   {
+    "number": "0.58",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     13,
+     14,
+     17
+    ],
+    "context": "- [[E-F9]] **Removing memory reduced acceptance prediction performance.** Secondary evidence. For cutoff GAR without memory, acceptance F1 was 0.54 at NeurIPS, 0.58 at IC"
+   },
+   {
+    "number": "2022,",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     7,
+     9,
+     13,
+     15,
+     20,
+     24,
+     25
+    ],
+    "context": "- [[E-F9]] **Removing memory reduced acceptance prediction performance.** Secondary evidence. For cutoff GAR without memory, acceptance F1 was 0.54 at NeurIPS, 0.58 at IC"
+   },
+   {
+    "number": "0.54",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11,
+     12,
+     16
+    ],
+    "context": "- [[E-F9]] **Removing memory reduced acceptance prediction performance.** Secondary evidence. For cutoff GAR without memory, acceptance F1 was 0.54 at NeurIPS, 0.58 at IC"
+   },
+   {
+    "number": "2023",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     6,
+     7,
+     9,
+     10,
+     11,
+     14,
+     17,
+     19,
+     20,
+     22,
+     23,
+     24,
+     25
+    ],
+    "context": "- [[E-F9]] **Removing memory reduced acceptance prediction performance.** Secondary evidence. For cutoff GAR without memory, acceptance F1 was 0.54 at NeurIPS, 0.58 at IC"
+   },
+   {
+    "number": "0.62",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     13,
+     14,
+     17
+    ],
+    "context": "- [[E-F9]] **Removing memory reduced acceptance prediction performance.** Secondary evidence. For cutoff GAR without memory, acceptance F1 was 0.54 at NeurIPS, 0.58 at IC"
+   },
+   {
+    "number": "0.67",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     13,
+     14,
+     17
+    ],
+    "context": "- [[E-F9]] **Removing memory reduced acceptance prediction performance.** Secondary evidence. For cutoff GAR without memory, acceptance F1 was 0.54 at NeurIPS, 0.58 at IC"
+   },
+   {
+    "number": "0.69",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     13,
+     14,
+     17
+    ],
+    "context": "- [[E-F9]] **Removing memory reduced acceptance prediction performance.** Secondary evidence. For cutoff GAR without memory, acceptance F1 was 0.54 at NeurIPS, 0.58 at IC"
+   },
+   {
+    "number": "2023",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     6,
+     7,
+     9,
+     10,
+     11,
+     14,
+     17,
+     19,
+     20,
+     22,
+     23,
+     24,
+     25
+    ],
+    "context": "- [[E-F10]] **Graph summaries beat both alternative inputs.** Secondary evidence. On ICLR 2023 acceptance, cutoff GAR scored 0.69 F1 with graph summaries, versus 0.57 wit"
+   },
+   {
+    "number": "0.69",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     13,
+     14,
+     17
+    ],
+    "context": "- [[E-F10]] **Graph summaries beat both alternative inputs.** Secondary evidence. On ICLR 2023 acceptance, cutoff GAR scored 0.69 F1 with graph summaries, versus 0.57 wit"
+   },
+   {
+    "number": "0.57",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     13,
+     14
+    ],
+    "context": "- [[E-F10]] **Graph summaries beat both alternative inputs.** Secondary evidence. On ICLR 2023 acceptance, cutoff GAR scored 0.69 F1 with graph summaries, versus 0.57 wit"
+   },
+   {
+    "number": "0.64",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     13,
+     14,
+     17
+    ],
+    "context": "- [[E-F10]] **Graph summaries beat both alternative inputs.** Secondary evidence. On ICLR 2023 acceptance, cutoff GAR scored 0.69 F1 with graph summaries, versus 0.57 wit"
+   },
+   {
+    "number": "1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     7,
+     8,
+     10,
+     11,
+     13,
+     14,
+     19,
+     22,
+     24
+    ],
+    "context": "- [[E-F11]] **GAR used more of the rating scale.** Secondary evidence, not yet confirmed by a human. GAR’s ICLR review scores spanned 1 to 10, while AI-Scientist scores c"
+   },
+   {
+    "number": "10,",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     8,
+     10,
+     13,
+     14,
+     19
+    ],
+    "context": "- [[E-F11]] **GAR used more of the rating scale.** Secondary evidence, not yet confirmed by a human. GAR’s ICLR review scores spanned 1 to 10, while AI-Scientist scores c"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     6,
+     7,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     22,
+     24,
+     25
+    ],
+    "context": "- [[E-F11]] **GAR used more of the rating scale.** Secondary evidence, not yet confirmed by a human. GAR’s ICLR review scores spanned 1 to 10, while AI-Scientist scores c"
+   },
+   {
+    "number": "0.63",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     13,
+     14,
+     16,
+     17
+    ],
+    "context": "- [[E-F16]] **Other automated reviewers also underplayed novelty.** Secondary evidence, not yet confirmed by a human. Relative to human reviews, novelty log frequency rat"
+   },
+   {
+    "number": "0.85",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     16
+    ],
+    "context": "- [[E-F16]] **Other automated reviewers also underplayed novelty.** Secondary evidence, not yet confirmed by a human. Relative to human reviews, novelty log frequency rat"
+   },
+   {
+    "number": "0.79",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     16
+    ],
+    "context": "- [[E-F16]] **Other automated reviewers also underplayed novelty.** Secondary evidence, not yet confirmed by a human. Relative to human reviews, novelty log frequency rat"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     6,
+     7,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     22,
+     24,
+     25
+    ],
+    "context": "- [[E-F17]] **The judge favored its own model family.** Secondary evidence, not yet confirmed by a human. As a judge of human-likeness, GPT-4o rated its own GAR reviews 4"
+   },
+   {
+    "number": "4.11",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     16,
+     17
+    ],
+    "context": "- [[E-F17]] **The judge favored its own model family.** Secondary evidence, not yet confirmed by a human. As a judge of human-likeness, GPT-4o rated its own GAR reviews 4"
+   },
+   {
+    "number": "2023,",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     6,
+     7,
+     9,
+     10,
+     11,
+     14,
+     17,
+     19,
+     20,
+     22,
+     23,
+     24,
+     25
+    ],
+    "context": "- [[E-F17]] **The judge favored its own model family.** Secondary evidence, not yet confirmed by a human. As a judge of human-likeness, GPT-4o rated its own GAR reviews 4"
+   },
+   {
+    "number": "3.99",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     15,
+     16,
+     17
+    ],
+    "context": "- [[E-F17]] **The judge favored its own model family.** Secondary evidence, not yet confirmed by a human. As a judge of human-likeness, GPT-4o rated its own GAR reviews 4"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     6,
+     7,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     22,
+     24,
+     25
+    ],
+    "context": "- [[E-F17]] **The judge favored its own model family.** Secondary evidence, not yet confirmed by a human. As a judge of human-likeness, GPT-4o rated its own GAR reviews 4"
+   },
+   {
+    "number": "3.73",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     16
+    ],
+    "context": "- [[E-F17]] **The judge favored its own model family.** Secondary evidence, not yet confirmed by a human. As a judge of human-likeness, GPT-4o rated its own GAR reviews 4"
+   },
+   {
+    "number": "3.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     7,
+     9,
+     16,
+     17
+    ],
+    "context": "- [[E-F17]] **The judge favored its own model family.** Secondary evidence, not yet confirmed by a human. As a judge of human-likeness, GPT-4o rated its own GAR reviews 4"
+   },
+   {
+    "number": "70",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9,
+     16,
+     17
+    ],
+    "context": "- [[E-F17]] **The judge favored its own model family.** Secondary evidence, not yet confirmed by a human. As a judge of human-likeness, GPT-4o rated its own GAR reviews 4"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     6,
+     7,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     22,
+     24,
+     25
+    ],
+    "context": "- [[E-F18]] **The cutoff hurt the strongest backend.** Secondary evidence, not yet confirmed by a human. For acceptance prediction, GPT-4o led the tested backends and sco"
+   },
+   {
+    "number": "0.71",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     13,
+     14,
+     17
+    ],
+    "context": "- [[E-F18]] **The cutoff hurt the strongest backend.** Secondary evidence, not yet confirmed by a human. For acceptance prediction, GPT-4o led the tested backends and sco"
+   },
+   {
+    "number": "0.73",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     17
+    ],
+    "context": "- [[E-F18]] **The cutoff hurt the strongest backend.** Secondary evidence, not yet confirmed by a human. For acceptance prediction, GPT-4o led the tested backends and sco"
+   },
+   {
+    "number": "0.68",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     13,
+     14,
+     17
+    ],
+    "context": "- [[E-F18]] **The cutoff hurt the strongest backend.** Secondary evidence, not yet confirmed by a human. For acceptance prediction, GPT-4o led the tested backends and sco"
+   },
+   {
+    "number": "0.71",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     13,
+     14,
+     17
+    ],
+    "context": "- [[E-F18]] **The cutoff hurt the strongest backend.** Secondary evidence, not yet confirmed by a human. For acceptance prediction, GPT-4o led the tested backends and sco"
+   },
+   {
+    "number": "3.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     7,
+     9,
+     16,
+     17
+    ],
+    "context": "- [[E-F19]] **Only one backend had reported timing.** Secondary evidence, not yet confirmed by a human. A Llama-3.1 (8b) run took about 20 minutes on one NVIDIA A100 40 G"
+   },
+   {
+    "number": "8",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     8,
+     9,
+     16,
+     17,
+     20,
+     22
+    ],
+    "context": "- [[E-F19]] **Only one backend had reported timing.** Secondary evidence, not yet confirmed by a human. A Llama-3.1 (8b) run took about 20 minutes on one NVIDIA A100 40 G"
+   },
+   {
+    "number": "20",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9,
+     20
+    ],
+    "context": "- [[E-F19]] **Only one backend had reported timing.** Secondary evidence, not yet confirmed by a human. A Llama-3.1 (8b) run took about 20 minutes on one NVIDIA A100 40 G"
+   },
+   {
+    "number": "40",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9
+    ],
+    "context": "- [[E-F19]] **Only one backend had reported timing.** Secondary evidence, not yet confirmed by a human. A Llama-3.1 (8b) run took about 20 minutes on one NVIDIA A100 40 G"
+   },
+   {
+    "number": "20",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9,
+     20
+    ],
+    "context": "- [[E-F19]] **Only one backend had reported timing.** Secondary evidence, not yet confirmed by a human. A Llama-3.1 (8b) run took about 20 minutes on one NVIDIA A100 40 G"
+   },
+   {
+    "number": "3,797",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9
+    ],
+    "context": "- [[E-F20]] **The test reports stayed out of memory.** Tertiary evidence. Of 3,797 ICLR 2023 reports, 1,000 were held out for testing, while reviews of the other 2,797 in"
+   },
+   {
+    "number": "2023",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     6,
+     7,
+     9,
+     10,
+     11,
+     14,
+     17,
+     19,
+     20,
+     22,
+     23,
+     24,
+     25
+    ],
+    "context": "- [[E-F20]] **The test reports stayed out of memory.** Tertiary evidence. Of 3,797 ICLR 2023 reports, 1,000 were held out for testing, while reviews of the other 2,797 in"
+   },
+   {
+    "number": "1,000",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11,
+     12,
+     14,
+     17
+    ],
+    "context": "- [[E-F20]] **The test reports stayed out of memory.** Tertiary evidence. Of 3,797 ICLR 2023 reports, 1,000 were held out for testing, while reviews of the other 2,797 in"
+   },
+   {
+    "number": "2,797",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F20]] **The test reports stayed out of memory.** Tertiary evidence. Of 3,797 ICLR 2023 reports, 1,000 were held out for testing, while reviews of the other 2,797 in"
+   }
+  ],
+  "quotes": [
+   {
+    "quote": "One remaining challenge is identifying genuinely groundbreaking or paradigm-shifting ideas.",
+    "found": true,
+    "pdf_pages": [
+     17
+    ],
+    "printed_pages": [
+     "17"
+    ],
+    "cited_printed": "17",
+    "page_ok": true
+   },
+   {
+    "quote": "AI models like GAR are not immune to inherent biases present in training data",
+    "found": true,
+    "pdf_pages": [
+     18
+    ],
+    "printed_pages": [
+     "18"
+    ],
+    "cited_printed": "18",
+    "page_ok": true
+   },
+   {
+    "quote": "Are we certain that these papers are not already part of the LLMs’ training corpus?",
+    "found": true,
+    "pdf_pages": [
+     18
+    ],
+    "printed_pages": [
+     "18"
+    ],
+    "cited_printed": "18",
+    "page_ok": true
+   },
+   {
+    "quote": "Currently, it is initialized with a limited set of papers, which may restrict the diversity and depth of contextual references available to ",
+    "found": true,
+    "pdf_pages": [
+     18
+    ],
+    "printed_pages": [
+     "18"
+    ],
+    "cited_printed": "18",
+    "page_ok": true
+   },
+   {
+    "quote": "peer reviewing is typically unpaid and time-intensive, this demanding role can sometimes lead to superficial assessments",
+    "found": true,
+    "pdf_pages": [
+     18
+    ],
+    "printed_pages": [
+     "18"
+    ],
+    "cited_printed": "18",
+    "page_ok": true
+   },
+   {
+    "quote": "Although LLM-generated reviews can offer supplementary feedback, we advise against their use as replacements for human reviewers.",
+    "found": true,
+    "pdf_pages": [
+     18
+    ],
+    "printed_pages": [
+     "18"
+    ],
+    "cited_printed": "18",
+    "page_ok": true
+   },
+   {
+    "quote": "Although open models currently show slightly lower quality, they hold the potential for cost-effective and adaptable AI systems.",
+    "found": true,
+    "pdf_pages": [
+     18
+    ],
+    "printed_pages": [
+     "18"
+    ],
+    "cited_printed": "18",
+    "page_ok": true
+   }
+  ],
+  "embeds": [],
+  "summary": {
+   "present": true,
+   "words": 109,
+   "in_range": true,
+   "citations": 0,
+   "ok": true
+  },
+  "tables": [
+   {
+    "line": 40,
+    "status": "checked",
+    "table": "8",
+    "pdf_page": 16,
+    "printed_page": "16",
+    "cells": 23,
+    "matched": 23,
+    "by_result": {
+     "exact": 23
+    },
+    "mismatches": [],
+    "parser_used": "mineru",
+    "error": null
+   }
+  ],
+  "style": [
+   {
+    "rule": "heading_missing",
+    "detail": "### ❓ Questions"
+   },
+   {
+    "rule": "sentence_over_25_words",
+    "line": 2,
+    "detail": "26 words: The authors built simulated reviewers that group manuscript claims with their ev"
+   },
+   {
+    "rule": "sentence_over_25_words",
+    "line": 52,
+    "detail": "26 words: For acceptance prediction, mean F1, which balances precision and recall, was 0.6"
+   },
+   {
+    "rule": "sentence_over_25_words",
+    "line": 53,
+    "detail": "26 words: For NeurIPS acceptance, balanced accuracy, which weights accepted and rejected c"
+   }
+  ],
+  "cited_numbers": [
+   {
+    "status": "uncited",
+    "numbers": [
+     "4,",
+     "5.1",
+     "9,"
+    ],
+    "sentence": "**GPT-4o.** An alternative review model, a review judge, and a tool for describing results shown in figures (Section 4, p. 9; Section 5.1, p. 10; Table 9, p. 17)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "8"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 5, p. 9"
+    ],
+    "sentence": "**Llama-3.1 (8b).** A smaller open-weight review model run through Ollama, a tool for running models locally (Section 5, p. 9)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "70"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 5, p. 9"
+    ],
+    "sentence": "**Llama-3.1 (70b).** A larger open-weight review model also run through Ollama (Section 5, p. 9)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "3,797",
+     "2023"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 5, p. 9"
+    ],
+    "sentence": "**Sample.** The main OpenReview corpus contained 3,797 ICLR 2023 research reports, each with at least three reviewers (Section 5, p. 9)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "1,000",
+     "2,797"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 5.3, p. 11"
+    ],
+    "sentence": "The authors held out 1,000 reports for testing and used reviews of the other 2,797 to build memory (Section 5.3, pp. 11–12)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "1,000",
+     "200",
+     "3,",
+     "5.1"
+    ],
+    "sentence": "**Other samples.** The acceptance test used 1,000 reports per conference dataset, and the pairwise preference setup used 200 reports with two anonymous reviews each (Tabl"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.684",
+     "0.523"
+    ],
+    "missing": [
+     "0.684",
+     "0.523"
+    ],
+    "cited": [
+     "Table 1, p. 10"
+    ],
+    "sentence": "On review preference, GAR scored 0.684 versus 0.523 for human reviews on the Bradley–Terry scale, which ranks reviewers from pairwise choices (Table 1, p. 10)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "5.1",
+     "1,"
+    ],
+    "sentence": "The text names GPT-4o as judge, while the table names GPT-4 (Section 5.1, p. 10; Table 1, p. 10)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.56",
+     "0.62"
+    ],
+    "missing": [
+     "0.56",
+     "0.62"
+    ],
+    "cited": [
+     "Figure 2, p. 10"
+    ],
+    "sentence": "In GPT-4 review preference judgments, GAR’s reported win rate was 0.56 against human reviews and 0.62 against AI-Scientist (Figure 2, p. 10)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.65",
+     "0.77",
+     "0.80"
+    ],
+    "missing": [
+     "0.65",
+     "0.77",
+     "0.80"
+    ],
+    "cited": [
+     "Figure 2, p. 10"
+    ],
+    "sentence": "Its reported win rates were 0.65 against ReviewerGPT, 0.77 against AI-Review, and 0.80 against OpenReviewer (Figure 2, p. 10)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.143",
+     "0.112",
+     "0.000"
+    ],
+    "missing": [
+     "0.112",
+     "0.000"
+    ],
+    "cited": [
+     "Table 2, p. 11"
+    ],
+    "sentence": "For review preference, GAR scored 0.143 versus 0.112 for human reviews and 0.000 for AI-Scientist, the strongest automated baseline (Table 2, p. 11)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "6"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 5.3, p. 12"
+    ],
+    "sentence": "The authors tested a score cutoff of 6 against an agent that synthesized the reviews (Section 5.3, p. 12)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "0.66",
+     "0.54",
+     "0.49"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 5.3, p. 11"
+    ],
+    "sentence": "For acceptance prediction, mean F1, which balances precision and recall, was 0.66 for cutoff GAR, 0.54 for AI-Scientist, and 0.49 for the historical human benchmark (Sect"
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "0.68",
+     "0.64",
+     "0.66"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 3, p. 12"
+    ],
+    "sentence": "For NeurIPS acceptance, balanced accuracy, which weights accepted and rejected classes equally, was 0.68 with the cutoff, 0.64 without it, and 0.66 historically for human"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.62",
+     "0.61",
+     "0.49"
+    ],
+    "missing": [
+     "0.49"
+    ],
+    "cited": [
+     "Table 3, p. 12"
+    ],
+    "sentence": "Acceptance F1 was 0.62 with the cutoff, 0.61 without it, and 0.49 for that human benchmark (Table 3, p. 12)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "2022",
+     "0.71",
+     "0.68",
+     "0.66"
+    ],
+    "missing": [
+     "2022"
+    ],
+    "cited": [
+     "Table 3, p. 12"
+    ],
+    "sentence": "For ICLR 2022 acceptance, balanced accuracy was 0.71 with the cutoff, 0.68 without it, and 0.66 for the historical human benchmark (Table 3, p. 12)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.67",
+     "0.66",
+     "0.49"
+    ],
+    "missing": [
+     "0.49"
+    ],
+    "cited": [
+     "Table 3, p. 12"
+    ],
+    "sentence": "Acceptance F1 was 0.67 with the cutoff, 0.66 without it, and 0.49 for that human benchmark (Table 3, p. 12)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "2023",
+     "0.70",
+     "0.66"
+    ],
+    "missing": [
+     "2023"
+    ],
+    "cited": [
+     "Table 3, p. 12"
+    ],
+    "sentence": "For ICLR 2023 acceptance, balanced accuracy was 0.70 with the cutoff and 0.66 without it, matching the historical human benchmark without the cutoff (Table 3, p. 12)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.69",
+     "0.60",
+     "0.49"
+    ],
+    "missing": [
+     "0.49"
+    ],
+    "cited": [
+     "Table 3, p. 12"
+    ],
+    "sentence": "Acceptance F1 was 0.69 with the cutoff, 0.60 without it, and 0.49 for that human benchmark (Table 3, p. 12)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "2022",
+     "0.63",
+     "0.64"
+    ],
+    "missing": [
+     "2022",
+     "0.63"
+    ],
+    "cited": [
+     "Table 6, p. 14"
+    ],
+    "sentence": "With the cutoff, expert acceptance F1 on ICLR 2022 was 0.63 versus 0.64 for intermediate personas (Table 6, p. 14)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.78",
+     "0.72",
+     "0.62"
+    ],
+    "missing": [
+     "0.78",
+     "0.72",
+     "0.62"
+    ],
+    "cited": [
+     "Figure 4, p. 15"
+    ],
+    "sentence": "GAR’s reported correlations were 0.78 for presentation, 0.72 for soundness, and 0.62 for contribution (Figure 4, p. 15)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "3.89",
+     "4.02",
+     "2022,",
+     "3.99",
+     "2023"
+    ],
+    "missing": [
+     "2022,",
+     "2023"
+    ],
+    "cited": [
+     "Table 7, p. 15"
+    ],
+    "sentence": "Using GPT-4o as judge, GAR’s human-likeness ratings on a five-point scale were 3.89 at NeurIPS, 4.02 at ICLR 2022, and 3.99 at ICLR 2023 (Table 7, p. 15)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "0.3",
+     "0.13"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 5.10, p. 16"
+    ],
+    "sentence": "Compared with human reviews, GAR mentioned implications and requests for more datasets more often, with log frequency ratios of 0.3 and 0.13 (Section 5.10, p. 16)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "0.11",
+     "0.33"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 5.10, p. 16"
+    ],
+    "sentence": "It mentioned missing citations and novelty less often, with log frequency ratios of −0.11 and −0.33, where negative values mean less frequent (Section 5.10, p. 16)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "2023",
+     "0.70",
+     "0.69",
+     "0.65"
+    ],
+    "missing": [
+     "2023",
+     "0.65"
+    ],
+    "cited": [
+     "Table 4, p. 12"
+    ],
+    "sentence": "For cutoff-based ICLR 2023 acceptance, F1 was 0.70 with neural-network selection, 0.69 with historical profiles, and 0.65 with random profiles (Table 4, p. 12)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "2022",
+     "0.69"
+    ],
+    "missing": [
+     "2022"
+    ],
+    "cited": [
+     "Table 4, p. 12"
+    ],
+    "sentence": "On ICLR 2022 acceptance, learned and random profiles tied at 0.69 F1 (Table 4, p. 12)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.54",
+     "0.58",
+     "2022,",
+     "0.54",
+     "2023"
+    ],
+    "missing": [
+     "0.54",
+     "0.58",
+     "2022,",
+     "0.54",
+     "2023"
+    ],
+    "cited": [
+     "Table 4, p. 12"
+    ],
+    "sentence": "For cutoff GAR without memory, acceptance F1 was 0.54 at NeurIPS, 0.58 at ICLR 2022, and 0.54 at ICLR 2023 (Table 4, p. 12)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "0.62",
+     "0.67",
+     "0.69"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 4, p. 12"
+    ],
+    "sentence": "With memory, the corresponding acceptance F1 scores were 0.62, 0.67, and 0.69 (Table 4, p. 12)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "2023",
+     "0.69",
+     "0.57",
+     "0.64"
+    ],
+    "missing": [
+     "2023"
+    ],
+    "cited": [
+     "Table 5, p. 13"
+    ],
+    "sentence": "On ICLR 2023 acceptance, cutoff GAR scored 0.69 F1 with graph summaries, versus 0.57 with graph nodes and edges and 0.64 with raw text (Table 5, p. 13)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "1",
+     "10,",
+     "4",
+     "3,",
+     "5.6"
+    ],
+    "sentence": "GAR’s ICLR review scores spanned 1 to 10, while AI-Scientist scores clustered around 4 (Figure 3, p. 13; Section 5.6, p. 14)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "0.63",
+     "0.85",
+     "0.79"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 5.10, p. 16"
+    ],
+    "sentence": "Relative to human reviews, novelty log frequency ratios were −0.63 for OpenReviewer, −0.85 for ReviewerGPT, and −0.79 for AI-Review (Section 5.10, p. 16)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "5.10",
+     "5,"
+    ],
+    "sentence": "The prose and plot appear to disagree on AI-Review’s ablation comments (Section 5.10, p. 16; Figure 5, p. 16)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "4.11",
+     "2023,",
+     "3.99",
+     "3.73",
+     "70"
+    ],
+    "missing": [
+     "4.11",
+     "2023,",
+     "3.73",
+     "70"
+    ],
+    "cited": [
+     "Table 8, p. 16"
+    ],
+    "sentence": "As a judge of human-likeness, GPT-4o rated its own GAR reviews 4.11 at ICLR 2023, versus 3.99 for GPT-4o-mini and 3.73 for Llama-3.1 (70b) (Table 8, p. 16)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.71",
+     "0.73",
+     "0.68",
+     "0.71"
+    ],
+    "missing": [
+     "0.73"
+    ],
+    "cited": [
+     "Table 9, p. 17"
+    ],
+    "sentence": "For acceptance prediction, GPT-4o led the tested backends and scored 0.71 to 0.73 F1 without the cutoff, versus 0.68 to 0.71 with it (Table 9, p. 17)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "8",
+     "20",
+     "40"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 5, p. 9"
+    ],
+    "sentence": "A Llama-3.1 (8b) run took about 20 minutes on one NVIDIA A100 40 GB GPU (Section 5, p. 9)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "20"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 5, p. 9"
+    ],
+    "sentence": "The authors report averaging results over 20 independent runs but give no timing figures for the other backends (Section 5, p. 9)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "3,797",
+     "2023",
+     "1,000",
+     "2,797",
+     "5,",
+     "5.3",
+     "12"
+    ],
+    "sentence": "Of 3,797 ICLR 2023 reports, 1,000 were held out for testing, while reviews of the other 2,797 initialized GAR’s memory (Section 5, p. 9; Section 5.3, pp. 11–12)."
+   }
+  ],
+  "table_count": {
+   "tables": 1,
+   "ok": true
+  },
+  "judge": {
+   "model": "gemini-4-neon",
+   "prompt": "src-judge-v1",
+   "verdicts": null,
+   "run": false
+  }
+ },
+ "page_parts": {
+  "quality_export": true,
+  "node_notes": {
+   "Q-Q2": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How does reviewer expertise affect the quality of LLM-generated peer reviews",
+    "label": "QUE Q-Q2 - How does reviewer expertise affect the quality of LLM-generated peer reviews",
+    "prose": "How does simulated reviewer expertise affect the quality of model-generated reviews?"
+   },
+   "Q-Q3": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How do LLM-generated peer reviews compare to human-generated peer reviews in quality",
+    "label": "QUE Q-Q3 - How do LLM-generated peer reviews compare to human-generated peer reviews in quality",
+    "prose": "How does the quality of model-generated reviews compare with that of human reviews?"
+   },
+   "Q-Q4": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How accurately can LLMs predict whether conferences will accept research reports",
+    "label": "QUE Q-Q4 - How accurately can LLMs predict whether conferences will accept research reports",
+    "prose": "How accurately can models predict whether conferences will accept research reports?"
+   },
+   "Q-Q6": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How fair are human peer reviews of research reports",
+    "label": "QUE Q-Q6 - How fair are human peer reviews of research reports",
+    "prose": "How fair are human peer reviews of research reports?"
+   },
+   "E-F1": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - The model judge ranked GAR first",
+    "label": "EVD E-F1 - GAR reviewing 200 OpenReview research reports ranked first ahead of human reviewers and four AI systems in pairwise judgments by GPT-4o, called GPT-4 in Table 1 (Bradley-Terry score 0.684 vs. 0.523 for humans).",
+    "headline": "The model judge ranked GAR first",
+    "level": "Primary evidence",
+    "result": "On review preference, GAR scored 0.684 versus 0.523 for human reviews on the Bradley–Terry scale, which ranks reviewers from pairwise choices (Table 1, p. 10). The text names GPT-4o as judge, while the table names GPT-4 (Section 5.1, p. 10; Table 1, p. 10)."
+   },
+   "E-F2": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - GAR led in head-to-head model judgments",
+    "label": "EVD E-F2 - GAR reviewing 200 OpenReview research reports beat human reviewers and four AI systems in GPT-4 pairwise judgments (win rates 0.56 vs. humans; 0.62 vs. AI-Scientist; 0.65 vs. ReviewerGPT; 0.77 vs. AI-Review; 0.80 vs. OpenReviewer).",
+    "headline": "GAR led in head-to-head model judgments",
+    "level": "Primary evidence, not yet confirmed by a human",
+    "result": "In GPT-4 review preference judgments, GAR’s reported win rate was 0.56 against human reviews and 0.62 against AI-Scientist (Figure 2, p. 10). Its reported win rates were 0.65 against ReviewerGPT, 0.77 against AI-Review, and 0.80 against OpenReviewer (Figure 2, p. 10)."
+   },
+   "E-F3": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Human judges gave GAR a narrow lead",
+    "label": "EVD E-F3 - GAR reviewing 200 OpenReview research reports ranked just ahead of human reviewers and above four AI systems in pairwise judgments by 5 human experts (Bradley-Terry score 0.143 vs. 0.112 for humans).",
+    "headline": "Human judges gave GAR a narrow lead",
+    "level": "Primary evidence",
+    "result": "For review preference, GAR scored 0.143 versus 0.112 for human reviews and 0.000 for AI-Scientist, the strongest automated baseline (Table 2, p. 11). The paper does not report whether the lead over human reviews was statistically significant."
+   },
+   "E-F4": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - A fixed cutoff improved acceptance prediction",
+    "label": "EVD E-F4 - GAR used a score threshold of 6 to predict acceptance for 1,000 research reports per NeurIPS and ICLR dataset, beating AI-Scientist and a historical human benchmark (mean F1 score 0.66 vs. 0.54 vs. 0.49).",
+    "headline": "A fixed cutoff improved acceptance prediction",
+    "level": "Primary evidence",
+    "result": "The authors tested a score cutoff of 6 against an agent that synthesized the reviews (Section 5.3, p. 12). For acceptance prediction, mean F1, which balances precision and recall, was 0.66 for cutoff GAR, 0.54 for AI-Scientist, and 0.49 for the historical human benchmark (Section 5.3, p. 11)."
+   },
+   "E-F5": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - The NeurIPS result depended on the metric",
+    "label": "EVD E-F5 - GAR led GAR and a historical human benchmark in predicting acceptance for 1,000 NeurIPS 2023 research reports, but GAR trailed humans on balanced accuracy (balanced accuracy 0.68 vs. 0.64 vs. 0.66; F1 score 0.62 vs. 0.61 vs. 0.49).",
+    "headline": "The NeurIPS result depended on the metric",
+    "level": "Primary evidence",
+    "result": "For NeurIPS acceptance, balanced accuracy, which weights accepted and rejected classes equally, was 0.68 with the cutoff, 0.64 without it, and 0.66 historically for humans (Table 3, p. 12). Acceptance F1 was 0.62 with the cutoff, 0.61 without it, and 0.49 for that human benchmark (Table 3, p. 12)."
+   },
+   "E-F6": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Cutoff GAR led on both ICLR metrics",
+    "label": "EVD E-F6 - GAR predicting acceptance for 1,000 ICLR 2022 research reports beat GAR and a historical human benchmark (balanced accuracy 0.71 vs. 0.68 vs. 0.66; F1 score 0.67 vs. 0.66 vs. 0.49).",
+    "headline": "Cutoff GAR led on both ICLR metrics",
+    "level": "Primary evidence",
+    "result": "For ICLR 2022 acceptance, balanced accuracy was 0.71 with the cutoff, 0.68 without it, and 0.66 for the historical human benchmark (Table 3, p. 12). Acceptance F1 was 0.67 with the cutoff, 0.66 without it, and 0.49 for that human benchmark (Table 3, p. 12)."
+   },
+   "E-F7": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - The cutoff raised ICLR acceptance scores",
+    "label": "EVD E-F7 - GAR predicting acceptance for 1,000 ICLR 2023 research reports beat GAR and a historical human benchmark (balanced accuracy 0.70 vs. 0.66 vs. 0.66; F1 score 0.69 vs. 0.60 vs. 0.49).",
+    "headline": "The cutoff raised ICLR acceptance scores",
+    "level": "Primary evidence",
+    "result": "For ICLR 2023 acceptance, balanced accuracy was 0.70 with the cutoff and 0.66 without it, matching the historical human benchmark without the cutoff (Table 3, p. 12). Acceptance F1 was 0.69 with the cutoff, 0.60 without it, and 0.49 for that human benchmark (Table 3, p. 12)."
+   },
+   "E-F12": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Expert personas improved balanced accuracy, not every metric",
+    "label": "EVD E-F12 - GAR predicting acceptance for NeurIPS and ICLR research reports got higher balanced accuracy with expert than with other fixed personas, but experts trailed intermediate personas with the threshold on ICLR 22 (F1 score 0.63 vs. 0.64).",
+    "headline": "Expert personas improved balanced accuracy, not every metric",
+    "level": "Primary evidence, not yet confirmed by a human",
+    "result": "Expert personas beat novice and intermediate personas on balanced accuracy for acceptance prediction across datasets (Table 6, p. 14). With the cutoff, expert acceptance F1 on ICLR 2022 was 0.63 versus 0.64 for intermediate personas (Table 6, p. 14). The authors describe expert feedback as more detailed than novice feedback, but do not give a separate quality score for it."
+   },
+   "E-F13": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - GAR matched presentation scores most closely",
+    "label": "EVD E-F13 - GAR scoring 1,000 ICLR 2023 research reports correlated more closely with human scores than four other AI reviewers did (Pearson correlation 0.72 for soundness; 0.78 for presentation; 0.62 for contribution).",
+    "headline": "GAR matched presentation scores most closely",
+    "level": "Primary evidence, not yet confirmed by a human",
+    "result": "For alignment with human scores, GAR led the automated baselines on Pearson correlation, a measure of how scores vary together (Figure 4, p. 15). GAR’s reported correlations were 0.78 for presentation, 0.72 for soundness, and 0.62 for contribution (Figure 4, p. 15)."
+   },
+   "E-F14": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - GAR sounded more human to the judge",
+    "label": "EVD E-F14 - GAR reviewing NeurIPS and ICLR research reports scored higher for human-likeness than all four AI baselines in GPT-4o ratings (5-point scale 3.89 for NeurIPS; 4.02 for ICLR 22; 3.99 for ICLR 23).",
+    "headline": "GAR sounded more human to the judge",
+    "level": "Primary evidence",
+    "result": "Using GPT-4o as judge, GAR’s human-likeness ratings on a five-point scale were 3.89 at NeurIPS, 4.02 at ICLR 2022, and 3.99 at ICLR 2023 (Table 7, p. 15). GAR led every automated baseline on this style measure, which did not test whether the feedback was correct."
+   },
+   "E-F15": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - GAR discussed novelty less than humans did",
+    "label": "EVD E-F15 - GAR reviews mentioned research implications and requests for more datasets more often than human reviews, but missing citations and novelty less often (log frequency ratios 0.3; 0.13; -0.11; -0.33, respectively).",
+    "headline": "GAR discussed novelty less than humans did",
+    "level": "Primary evidence",
+    "result": "Compared with human reviews, GAR mentioned implications and requests for more datasets more often, with log frequency ratios of 0.3 and 0.13 (Section 5.10, p. 16). It mentioned missing citations and novelty less often, with log frequency ratios of −0.11 and −0.33, where negative values mean less frequent (Section 5.10, p. 16)."
+   },
+   "E-F8": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Learned personas usually beat random selection",
+    "label": "EVD E-F8 - Bespoke GAR predicted ICLR acceptance better with neural network personas than with historical or random ones under a fixed cutoff, but tied random on ICLR 22 (ICLR 23 F1 score 0.70 vs. 0.69 vs. 0.65; ICLR 22 F1 score both 0.69).",
+    "headline": "Learned personas usually beat random selection",
+    "level": "Secondary evidence, not yet confirmed by a human",
+    "result": "For cutoff-based ICLR 2023 acceptance, F1 was 0.70 with neural-network selection, 0.69 with historical profiles, and 0.65 with random profiles (Table 4, p. 12). On ICLR 2022 acceptance, learned and random profiles tied at 0.69 F1 (Table 4, p. 12)."
+   },
+   "E-F9": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Removing memory reduced acceptance prediction performance",
+    "label": "EVD E-F9 - Bespoke GAR predicted acceptance of 1,000 machine learning research reports per conference less accurately without memory than with it (fixed-cutoff F1 score for NeurIPS, ICLR 22 and ICLR 23 0.54, 0.58 and 0.54 vs. 0.62, 0.67 and 0.69).",
+    "headline": "Removing memory reduced acceptance prediction performance",
+    "level": "Secondary evidence",
+    "result": "For cutoff GAR without memory, acceptance F1 was 0.54 at NeurIPS, 0.58 at ICLR 2022, and 0.54 at ICLR 2023 (Table 4, p. 12). With memory, the corresponding acceptance F1 scores were 0.62, 0.67, and 0.69 (Table 4, p. 12)."
+   },
+   "E-F10": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Graph summaries beat both alternative inputs",
+    "label": "EVD E-F10 - Bespoke GAR predicted acceptance of NeurIPS, ICLR 22 and ICLR 23 reports best with community descriptors, ahead of graph nodes and edges or raw text (fixed-cutoff F1 score 0.62, 0.67, 0.69 vs. 0.60, 0.63, 0.57 vs. 0.53, 0.59, 0.64).",
+    "headline": "Graph summaries beat both alternative inputs",
+    "level": "Secondary evidence",
+    "result": "On ICLR 2023 acceptance, cutoff GAR scored 0.69 F1 with graph summaries, versus 0.57 with graph nodes and edges and 0.64 with raw text (Table 5, p. 13). Summaries also led both alternatives on acceptance F1 in the other datasets (Table 5, p. 13)."
+   },
+   "E-F11": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - GAR used more of the rating scale",
+    "label": "EVD E-F11 - Bespoke GAR used the full rating scale when reviewing ICLR 23 research reports, while AI-Scientist clustered near a low score and ReviewerGPT and OpenReviewer skewed higher (GAR 1-10; AI-Scientist around 4).",
+    "headline": "GAR used more of the rating scale",
+    "level": "Secondary evidence, not yet confirmed by a human",
+    "result": "GAR’s ICLR review scores spanned 1 to 10, while AI-Scientist scores clustered around 4 (Figure 3, p. 13; Section 5.6, p. 14). ReviewerGPT and OpenReviewer skewed toward higher scores than GAR (Figure 3, p. 13)."
+   },
+   "E-F16": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Other automated reviewers also underplayed novelty",
+    "label": "EVD E-F16 - OpenReviewer, ReviewerGPT and AI-Review mentioned novelty less than human reviewers in annotated peer reviews, though AI-Review's ablation and soundness results differed in sign between text and plot (novelty log ratios -0.63, -0.85, -0.79).",
+    "headline": "Other automated reviewers also underplayed novelty",
+    "level": "Secondary evidence, not yet confirmed by a human",
+    "result": "Relative to human reviews, novelty log frequency ratios were −0.63 for OpenReviewer, −0.85 for ReviewerGPT, and −0.79 for AI-Review (Section 5.10, p. 16). The prose and plot appear to disagree on AI-Review’s ablation comments (Section 5.10, p. 16; Figure 5, p. 16)."
+   },
+   "E-F17": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - The judge favored its own model family",
+    "label": "EVD E-F17 - GPT-4o rated its own GAR reviews of NeurIPS and ICLR research reports as more human-like than GPT-4o-mini's or any tested open-weight model's (5-point ratings 3.91-4.11 vs. 3.89-4.02 vs. 3.33-3.73).",
+    "headline": "The judge favored its own model family",
+    "level": "Secondary evidence, not yet confirmed by a human",
+    "result": "As a judge of human-likeness, GPT-4o rated its own GAR reviews 4.11 at ICLR 2023, versus 3.99 for GPT-4o-mini and 3.73 for Llama-3.1 (70b) (Table 8, p. 16). Using the same model as generator and judge creates a risk of self-preference."
+   },
+   "E-F18": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - The cutoff hurt the strongest backend",
+    "label": "EVD E-F18 - GPT-4o led all tested GAR models in predicting acceptance at NeurIPS and ICLR, but a fixed cutoff lowered its scores and raised the others' (GPT-4o F1 score without vs. with cutoff 0.71-0.73 vs. 0.68-0.71).",
+    "headline": "The cutoff hurt the strongest backend",
+    "level": "Secondary evidence, not yet confirmed by a human",
+    "result": "For acceptance prediction, GPT-4o led the tested backends and scored 0.71 to 0.73 F1 without the cutoff, versus 0.68 to 0.71 with it (Table 9, p. 17). The other tested backends improved with the cutoff (Table 9, p. 17)."
+   },
+   "E-F19": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Only one backend had reported timing",
+    "label": "EVD E-F19 - Llama-3.1 running GAR through Ollama on an NVIDIA A100 40 GB GPU took about 20 minutes per run, with no runtime reported for other backends (8b model; results averaged over 20 independent runs).",
+    "headline": "Only one backend had reported timing",
+    "level": "Secondary evidence, not yet confirmed by a human",
+    "result": "A Llama-3.1 (8b) run took about 20 minutes on one NVIDIA A100 40 GB GPU (Section 5, p. 9). The authors report averaging results over 20 independent runs but give no timing figures for the other backends (Section 5, p. 9)."
+   },
+   "E-F20": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - The test reports stayed out of memory",
+    "label": "EVD E-F20 - Bespoke GAR held out some OpenReview research reports from ICLR 2023 for testing and used reviews of the rest to initialize memory (3,797 reports total; at least 3 human reviewers per report; 1,000 test vs. 2,797 memory).",
+    "headline": "The test reports stayed out of memory",
+    "level": "Tertiary evidence",
+    "result": "Of 3,797 ICLR 2023 reports, 1,000 were held out for testing, while reviews of the other 2,797 initialized GAR’s memory (Section 5, p. 9; Section 5.3, pp. 11–12). That split does not establish whether the underlying language model had seen the reports during training."
+   },
+   "C-C1a": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - LLM agents can give human-like review feedback",
+    "label": "CLM C-C1a - LLM agents can give human-like review feedback.",
+    "prose": "LLM agents can give human-like review feedback."
+   },
+   "C-C1b": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - LLM agents can predict conference acceptance decisions",
+    "label": "CLM C-C1b - LLM agents can predict conference acceptance decisions.",
+    "prose": "LLM agents can predict conference acceptance decisions."
+   },
+   "C-C2": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - LLM-generated reviews can approach human review quality",
+    "label": "CLM C-C2 - LLM-generated reviews can approach human review quality.",
+    "prose": "LLM-generated reviews can approach human review quality."
+   },
+   "C-C3": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - LLM review agents work with both proprietary and open-weight models",
+    "label": "CLM C-C3 - LLM review agents work with both proprietary and open-weight models.",
+    "prose": "LLM review agents work with both proprietary and open-weight models."
+   },
+   "V-V1": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Novelty remains hard to judge",
+    "label": "CVT V-V1 - GAR struggles to recognize groundbreaking ideas because its novelty module evaluates individual papers rather than the wider research field.",
+    "quote": "\"One remaining challenge is identifying genuinely groundbreaking or paradigm-shifting ideas.\" (p. 17)",
+    "headline": "Novelty remains hard to judge",
+    "prose": "GAR discussed novelty less often than human reviewers did."
+   },
+   "V-V2": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Fairness was not tested directly",
+    "label": "CVT V-V2 - Training-data bias can skew GAR evaluations against some research fields or authors.",
+    "quote": "\"AI models like GAR are not immune to inherent biases present in training data\" (p. 18)",
+    "headline": "Fairness was not tested directly",
+    "prose": "Training data could skew how GAR treats fields or authors."
+   },
+   "V-V3": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Prior exposure could affect the results",
+    "label": "CVT V-V3 - The LLMs may have seen the benchmark papers during training, which could skew their evaluations.",
+    "quote": "\"Are we certain that these papers are not already part of the LLMs’ training corpus?\" (p. 18)",
+    "headline": "Prior exposure could affect the results",
+    "prose": "The authors did not rule out overlap between benchmark reports and model training data."
+   },
+   "V-V4": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Memory covers a limited set of reports",
+    "label": "CVT V-V4 - GAR starts with a limited set of papers in memory, which may restrict the range and depth of references its reviewers can draw on.",
+    "quote": "\"Currently, it is initialized with a limited set of papers, which may restrict the diversity and depth of contextual references available to reviewer agents.\" (p. 18)",
+    "headline": "Memory covers a limited set of reports",
+    "prose": "Retrieval quality may depend on whether that set contains relevant examples."
+   },
+   "V-V5": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Historical reviews vary in depth",
+    "label": "CVT V-V5 - Historical human reviews can be superficial because reviewing is time-intensive and usually unpaid, limiting what GAR can learn from them.",
+    "quote": "\"peer reviewing is typically unpaid and time-intensive, this demanding role can sometimes lead to superficial assessments\" (p. 18)",
+    "headline": "Historical reviews vary in depth",
+    "prose": "A system that learns from past feedback may inherit its gaps."
+   },
+   "V-V6": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Humans still need to oversee reviews",
+    "label": "CVT V-V6 - LLM-generated reviews can supplement human feedback but still need human oversight and should not replace reviewers.",
+    "quote": "\"Although LLM-generated reviews can offer supplementary feedback, we advise against their use as replacements for human reviewers.\" (p. 18)",
+    "headline": "Humans still need to oversee reviews",
+    "prose": "The study supports supplementary feedback, not automated publication decisions."
+   },
+   "V-V7": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Backend choice affects performance",
+    "label": "CVT V-V7 - The tested open-weight models produced slightly lower-quality reviews than proprietary models such as GPT-4o.",
+    "quote": "\"Although open models currently show slightly lower quality, they hold the potential for cost-effective and adaptable AI systems.\" (p. 18)",
+    "headline": "Backend choice affects performance",
+    "prose": "Open-weight models scored lower on human-likeness than the leading proprietary models, but the model judge came from the same family as the leaders."
+   }
+  },
+  "grounding": [
+   {
+    "cited": "table 1",
+    "file": "bougieGenerativeAdversarialReviews2024a-src-table1-p10.png",
+    "pdf_page": 10,
+    "bbox": [
+     102.0,
+     369.5,
+     510.0,
+     497.7
+    ],
+    "caption": "Table 1: Preference ranking of reviewers based on GPT-4 evaluators. The best results of each model are marked in bold and the second-best results are marked with underline.",
+    "method": "text blocks after the caption (no table box found), plus footnote lines",
+    "pixels": [
+     1134,
+     357
+    ]
+   },
+   {
+    "cited": "table 2",
+    "file": "bougieGenerativeAdversarialReviews2024a-src-table2-p11.png",
+    "pdf_page": 11,
+    "bbox": [
+     102.0,
+     75.9,
+     510.0,
+     150.2
+    ],
+    "caption": "Table 2: Human preference ranking of reviewers. The best results of each model are marked in bold and the second-best results are marked with underline.",
+    "method": "PyMuPDF table box next to the caption, plus footnote lines",
+    "pixels": [
+     1134,
+     208
+    ]
+   },
+   {
+    "cited": "table 3",
+    "file": "bougieGenerativeAdversarialReviews2024a-src-table3-p12.png",
+    "pdf_page": 12,
+    "bbox": [
+     102.0,
+     76.0,
+     510.0,
+     263.1
+    ],
+    "caption": "Table 3: Performance comparison of GAR and baselines on three datasets, each consisting of 1,000 papers. The best results for each metric are marked in bold, and the second-best results are marked with underline. The improvement of GAR over baselines is statistically significant (measured by student’s t-test at p < 0.05). (*) Human scores are based on the NeurIPS experiment Beygelzimer et al. (2021).",
+    "method": "PyMuPDF table box next to the caption, plus footnote lines",
+    "pixels": [
+     1134,
+     520
+    ]
+   },
+   {
+    "cited": "table 4",
+    "file": "bougieGenerativeAdversarialReviews2024a-src-table4-p12.png",
+    "pdf_page": 12,
+    "bbox": [
+     102.0,
+     232.4,
+     510.0,
+     309.0
+    ],
+    "caption": "Table 4: Ablation study of GAR on three datasets, each consisting of 1,000 papers. Lines 3-5 report results for different approaches to select reviewers’ persona. Line 6 highlights the performance without memory module.",
+    "method": "PyMuPDF table box next to the caption, plus footnote lines",
+    "pixels": [
+     1134,
+     214
+    ]
+   },
+   {
+    "cited": "table 5",
+    "file": "bougieGenerativeAdversarialReviews2024a-src-table5-p13.png",
+    "pdf_page": 13,
+    "bbox": [
+     102.0,
+     76.0,
+     510.0,
+     222.0
+    ],
+    "caption": "Table 5: Effect of paper representation on the performance for predicting the acceptance of manuscripts. Asterisks (*) denote statistically significant improvements over the best baseline (t- test at p < 0.05).",
+    "method": "PyMuPDF table box next to the caption, plus footnote lines",
+    "pixels": [
+     1134,
+     406
+    ]
+   },
+   {
+    "cited": "table 6",
+    "file": "bougieGenerativeAdversarialReviews2024a-src-table6-p14.png",
+    "pdf_page": 14,
+    "bbox": [
+     102.0,
+     76.0,
+     510.0,
+     223.6
+    ],
+    "caption": "Table 6: Performance for predicting the acceptance of manuscripts with varying levels of review expertise.",
+    "method": "PyMuPDF table box next to the caption, plus footnote lines",
+    "pixels": [
+     1134,
+     411
+    ]
+   },
+   {
+    "cited": "table 7",
+    "file": "bougieGenerativeAdversarialReviews2024a-src-table7-p15.png",
+    "pdf_page": 15,
+    "bbox": [
+     168.5,
+     532.0,
+     442.5,
+     639.6
+    ],
+    "caption": "Table 7: Human-Likeness Scores by Reviewer Agent and Dataset",
+    "method": "PyMuPDF table box next to the caption, plus footnote lines",
+    "pixels": [
+     763,
+     300
+    ]
+   },
+   {
+    "cited": "table 8",
+    "file": "bougieGenerativeAdversarialReviews2024a-src-table8-p16.png",
+    "pdf_page": 16,
+    "bbox": [
+     167.2,
+     626.2,
+     444.8,
+     733.6
+    ],
+    "caption": "Table 8: Human likeness with different types of foundation LLMs.",
+    "method": "PyMuPDF table box next to the caption, plus footnote lines",
+    "pixels": [
+     772,
+     299
+    ]
+   },
+   {
+    "cited": "table 9",
+    "file": "bougieGenerativeAdversarialReviews2024a-src-table9-p17.png",
+    "pdf_page": 17,
+    "bbox": [
+     102.0,
+     76.0,
+     510.0,
+     248.0
+    ],
+    "caption": "Table 9: Performance comparison of GAR and baselines on three datasets, each consisting of 1,000 papers. Results are presented for different foundation models.",
+    "method": "PyMuPDF table box next to the caption, plus footnote lines",
+    "pixels": [
+     1134,
+     478
+    ]
+   },
+   {
+    "cited": "figure 2",
+    "file": "bougieGenerativeAdversarialReviews2024a-src-figure2-p10.png",
+    "pdf_page": 10,
+    "bbox": [
+     102.0,
+     75.9,
+     510.0,
+     365.3
+    ],
+    "caption": "Figure 2: Win rates between six types of reviews (five LLM-generated and a human reviewer) based on GPT-4 preferences.",
+    "method": "images and drawings next to the caption",
+    "pixels": [
+     1134,
+     805
+    ]
+   },
+   {
+    "cited": "figure 3",
+    "file": "bougieGenerativeAdversarialReviews2024a-src-figure3-p13.png",
+    "pdf_page": 13,
+    "bbox": [
+     102.0,
+     225.4,
+     510.0,
+     385.0
+    ],
+    "caption": "Figure 3: Violin plots showing the distribution of scores generated by several AI-generated models for ICLR 23 papers. Scores on the y-axis refer to paper ratings, which range from 1 (Strong Reject) to 10 (Weak Accept).",
+    "method": "images and drawings next to the caption",
+    "pixels": [
+     1134,
+     444
+    ]
+   },
+   {
+    "cited": "figure 4",
+    "file": "bougieGenerativeAdversarialReviews2024a-src-figure4-p15.png",
+    "pdf_page": 15,
+    "bbox": [
+     161.4,
+     75.9,
+     450.6,
+     385.1
+    ],
+    "caption": "Figure 4: Alignment Between Human and LLM Reviewer Scores.",
+    "method": "images and drawings next to the caption",
+    "pixels": [
+     804,
+     860
+    ]
+   },
+   {
+    "cited": "figure 5",
+    "file": "bougieGenerativeAdversarialReviews2024a-src-figure5-p16.png",
+    "pdf_page": 16,
+    "bbox": [
+     102.0,
+     75.9,
+     510.0,
+     330.1
+    ],
+    "caption": "Figure 5: Relative frequency of feedback aspects by LLM, human reviewers, Method A, and Method B.",
+    "method": "images and drawings next to the caption",
+    "pixels": [
+     1134,
+     707
+    ]
+   }
+  ],
+  "grounding_placed": [
+   "table 1",
+   "table 2",
+   "table 3",
+   "table 4",
+   "table 5",
+   "table 6",
+   "table 7",
+   "table 8",
+   "table 9",
+   "figure 2",
+   "figure 3",
+   "figure 4",
+   "figure 5"
+  ],
+  "quality": {
+   "rows": 65,
+   "keys": [
+    "S-01",
+    "S-02",
+    "S-03",
+    "S-04",
+    "S-05",
+    "S-06",
+    "S-07",
+    "S-08",
+    "S-09",
+    "S-10",
+    "S-11",
+    "S-12",
+    "S-13",
+    "S-14",
+    "S-15",
+    "S-16",
+    "S-17",
+    "S-18",
+    "S-19",
+    "S-20",
+    "S-21",
+    "S-22",
+    "S-23",
+    "S-24",
+    "S-25",
+    "S-26",
+    "S-27",
+    "S-28",
+    "S-29",
+    "S-30",
+    "S-31",
+    "S-32",
+    "S-33",
+    "S-34",
+    "S-35",
+    "S-36",
+    "S-37",
+    "S-38",
+    "S-39",
+    "S-40",
+    "S-41",
+    "S-42",
+    "S-43",
+    "S-44",
+    "S-45",
+    "S-46",
+    "S-47",
+    "S-48",
+    "S-49",
+    "S-50",
+    "S-51",
+    "S-52",
+    "S-53",
+    "S-54",
+    "S-55",
+    "S-56",
+    "S-57",
+    "S-58",
+    "S-59",
+    "S-60",
+    "S-61",
+    "S-62",
+    "S-63",
+    "S-64",
+    "S-65"
+   ],
+   "quotes_not_located": []
+  },
+  "embeds_resolved": [
+   {
+    "embed": "bougieGenerativeAdversarialReviews2024a-src-table8-p16.png",
+    "found": true
+   },
+   {
+    "embed": "bougieGenerativeAdversarialReviews2024a-src-table1-p10.png",
+    "found": true
+   },
+   {
+    "embed": "bougieGenerativeAdversarialReviews2024a-src-figure2-p10.png",
+    "found": true
+   },
+   {
+    "embed": "bougieGenerativeAdversarialReviews2024a-src-table2-p11.png",
+    "found": true
+   },
+   {
+    "embed": "bougieGenerativeAdversarialReviews2024a-src-table3-p12.png",
+    "found": true
+   },
+   {
+    "embed": "bougieGenerativeAdversarialReviews2024a-src-table6-p14.png",
+    "found": true
+   },
+   {
+    "embed": "bougieGenerativeAdversarialReviews2024a-src-figure4-p15.png",
+    "found": true
+   },
+   {
+    "embed": "bougieGenerativeAdversarialReviews2024a-src-table7-p15.png",
+    "found": true
+   },
+   {
+    "embed": "bougieGenerativeAdversarialReviews2024a-src-table4-p12.png",
+    "found": true
+   },
+   {
+    "embed": "bougieGenerativeAdversarialReviews2024a-src-table5-p13.png",
+    "found": true
+   },
+   {
+    "embed": "bougieGenerativeAdversarialReviews2024a-src-figure3-p13.png",
+    "found": true
+   },
+   {
+    "embed": "bougieGenerativeAdversarialReviews2024a-src-figure5-p16.png",
+    "found": true
+   },
+   {
+    "embed": "bougieGenerativeAdversarialReviews2024a-src-table9-p17.png",
+    "found": true
+   }
+  ]
+ },
+ "timing_seconds": {
+  "src_write_wait": 0.0,
+  "src_judge_wait": 0.0,
+  "src_local": 14.5,
+  "src_paper": 14.5
+ }
+}

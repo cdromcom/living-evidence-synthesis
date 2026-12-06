@@ -1,0 +1,487 @@
+{
+  "nodes": [
+    {
+      "id": "E-F36",
+      "type": "EVD",
+      "source_id": "F36",
+      "tier": "secondary",
+      "statement": "Random guessing against known original and paraphrased labels set the chance baseline for all SpinnerChief, BERT and GPT-3 tests on arXiv, student theses and Wikipedia (F1 score: 48.28-53.23%).",
+      "quote": "Random 51.72 53.23 49.21 51.90 50.24 48.28 50.61 50.30 49.77",
+      "page": 8,
+      "answers_QUE": [],
+      "supports_EVD": ["E-F12", "E-F13", "E-F14", "E-F15", "E-F16", "E-F17", "E-F18", "E-F19", "E-F20", "E-F21", "E-F22", "E-F23", "E-F24", "E-F25", "E-F26", "E-F27", "E-F28", "E-F29", "E-F30", "E-F31", "E-F32", "E-F33", "E-F34", "E-F35"],
+      "link_reasons": {
+        "E-F12": "Random guessing gives the human SpinnerChief detection scores a chance benchmark.",
+        "E-F13": "Random guessing gives the commercial tool's SpinnerChief detection scores a chance benchmark.",
+        "E-F14": "The baseline shows what chance performance looked like on the same SpinnerChief test sets.",
+        "E-F15": "The baseline puts the detector's SpinnerChief scores in the context of random guessing.",
+        "E-F16": "The baseline gives the detector's SpinnerChief scores a chance benchmark across sources.",
+        "E-F17": "Random guessing provides a reference for interpreting the detector's SpinnerChief scores.",
+        "E-F18": "The baseline shows how random guessing scored on the SpinnerChief detection task.",
+        "E-F19": "The baseline provides a chance comparison for model-based detection of SpinnerChief paraphrases.",
+        "E-F20": "Random guessing gives the human BERT detection scores a chance benchmark.",
+        "E-F21": "Random guessing gives the commercial tool's BERT detection scores a chance benchmark.",
+        "E-F22": "The baseline shows what chance performance looked like on the same BERT test sets.",
+        "E-F23": "The baseline puts the detector's BERT scores in the context of random guessing.",
+        "E-F24": "The baseline gives the detector's BERT scores a chance benchmark across sources.",
+        "E-F25": "Random guessing provides a reference for interpreting the detector's BERT scores.",
+        "E-F26": "The baseline shows how random guessing scored on the BERT detection task.",
+        "E-F27": "The baseline provides a chance comparison for model-based detection of BERT paraphrases.",
+        "E-F28": "Random guessing gives the human detection scores on GPT-3 paraphrases a chance benchmark.",
+        "E-F29": "Random guessing gives the commercial tool's detection scores on GPT-3 paraphrases a chance benchmark.",
+        "E-F30": "The baseline shows what chance performance looked like on the same GPT-3 test sets.",
+        "E-F31": "The baseline puts the detector's scores on GPT-3 paraphrases in the context of random guessing.",
+        "E-F32": "The baseline gives the detector's scores on GPT-3 paraphrases a chance benchmark across sources.",
+        "E-F33": "Random guessing provides a reference for interpreting the detector's scores on GPT-3 paraphrases.",
+        "E-F34": "The baseline shows how random guessing scored on the GPT-3 paraphrase detection task.",
+        "E-F35": "The baseline provides a chance comparison for model-based detection of GPT-3 paraphrases."
+      }
+    },
+    {
+      "id": "E-F37",
+      "type": "EVD",
+      "source_id": "F37",
+      "tier": "secondary",
+      "statement": "Across two human studies of paraphrase detection and quality with 105 raters, the authors kept assessments that passed quality checks and excluded those that failed (138 excluded).",
+      "quote": "Across experiments, 138 assessments (≈10%) were rejected and not included in the experiments.",
+      "page": 4,
+      "answers_QUE": [],
+      "supports_EVD": ["E-F3", "E-F4", "E-F5", "E-F6", "E-F7", "E-F8", "E-F9", "E-F10", "E-F11"],
+      "link_reasons": {
+        "E-F3": "Quality checks determined which human detection assessments went into this result.",
+        "E-F4": "The exclusion count shows that the human detection result used screened assessments.",
+        "E-F5": "The human detection result excludes assessments that failed the study's quality checks.",
+        "E-F6": "The exclusions describe how the authors screened the human detection data.",
+        "E-F7": "The exclusions qualify which human judgments went into the detection result.",
+        "E-F8": "Quality checks determined which human paraphrase quality ratings went into this result.",
+        "E-F9": "The quality result drew on ratings that passed the study's screening rules.",
+        "E-F10": "The exclusions describe how the authors screened the human paraphrase quality data.",
+        "E-F11": "The exclusion count qualifies the human ratings used to judge paraphrase quality."
+      }
+    },
+    {
+      "id": "E-F38",
+      "type": "EVD",
+      "source_id": "F38",
+      "tier": "secondary",
+      "statement": "Human raters took an average of 8.07 minutes to rate 10 original and paraphrased texts, compared with 3-14 minutes for most tasks (standard deviation: 6.82 minutes; outliers: 23, 27 and 43 minutes).",
+      "quote": "The average time to rate ten examples was 8.07 (± 6.82) minutes. The average number of total successful tasks for participants was 1200 (± 590).",
+      "page": 11,
+      "answers_QUE": [],
+      "supports_EVD": ["E-F3", "E-F4", "E-F5", "E-F6", "E-F7", "E-F8", "E-F9", "E-F10", "E-F11"],
+      "link_reasons": {
+        "E-F3": "The study's batch timing gives context for the human detection workload.",
+        "E-F4": "The reported rating time describes the effort behind the human detection benchmark.",
+        "E-F5": "The batch timing describes the workload of the human evaluation protocol.",
+        "E-F6": "The timing puts the human detection result in the context of the time raters spent.",
+        "E-F7": "The timing describes human rating effort, not the speed of the detector.",
+        "E-F8": "The batch timing gives context for the human paraphrase quality ratings.",
+        "E-F9": "The timing describes the work required to collect the human quality ratings.",
+        "E-F10": "The batch timing gives a reference for the effort behind the human quality assessment.",
+        "E-F11": "The timing puts the paraphrase quality ratings in the context of human annotation effort."
+      }
+    },
+    {
+      "id": "E-F39",
+      "type": "EVD",
+      "source_id": "F39",
+      "tier": "secondary",
+      "statement": "The 50 human raters who served as the detection benchmark agreed strongly with one another beyond chance when distinguishing machine paraphrases from original text (Fleiss' kappa: 0.84).",
+      "quote": "The inter-annotator agreement according to Fleiss Kappa (Fleiss and Cohen, 1973) of participants for Q2 was κ = 0.84.",
+      "page": 11,
+      "answers_QUE": [],
+      "supports_EVD": ["E-F3", "E-F4", "E-F5", "E-F6", "E-F7", "E-F12", "E-F20", "E-F28"],
+      "link_reasons": {
+        "E-F3": "The agreement measure shows how consistently human raters made detection judgments.",
+        "E-F4": "Agreement among raters provides context for the human detection result.",
+        "E-F5": "The agreement measure describes the consistency of the human detection judgments.",
+        "E-F6": "Rater agreement measures consistency, which is distinct from detection accuracy.",
+        "E-F7": "The raters could agree with each other without agreeing with the known labels.",
+        "E-F12": "Rater agreement describes the consistency of the human benchmark used for SpinnerChief detection.",
+        "E-F20": "Rater agreement describes the consistency of the human benchmark used for BERT detection.",
+        "E-F28": "Rater agreement describes the consistency of the human benchmark used for GPT-3 detection."
+      }
+    },
+    {
+      "id": "E-F40",
+      "type": "EVD",
+      "source_id": "F40",
+      "tier": "secondary",
+      "statement": "The 5 plagiarism experts and 50 Mechanical Turk workers rating Wikipedia paraphrases for clarity, fluency and coherence agreed less across groups than within them (Fleiss' kappa: 0.41 across groups; 0.66 for experts; 0.79 for workers).",
+      "quote": "The inter-annotator agreement of the five experts in Q4 was κ = 0.66 and for the remaining 50 participants in Q4 it was κ = 0.79.",
+      "page": 11,
+      "answers_QUE": [],
+      "supports_EVD": ["E-F8", "E-F9", "E-F10", "E-F11"],
+      "link_reasons": {
+        "E-F8": "Lower agreement between groups qualifies how far the quality ratings generalize across rater groups.",
+        "E-F9": "The agreement comparison shows that expert and crowd judgments were not interchangeable.",
+        "E-F10": "Within-group and between-group agreement show how much the quality ratings depended on the rater group.",
+        "E-F11": "The agreement gap qualifies conclusions drawn from pooling expert and crowd judgments of quality."
+      }
+    },
+    {
+      "id": "E-F41",
+      "type": "EVD",
+      "source_id": "F41",
+      "tier": "secondary",
+      "statement": "Human raters judging paraphrase quality agreed less across the Ph.D. and bachelor's groups than within either the Ph.D. or master's group (Fleiss' kappa: 0.57 across groups; 0.79 within Ph.D.; 0.77 within master's).",
+      "quote": "When looking at participants with a Ph.D. and a bachelor’s degree, assessments of paraphrasing quality deviated more κ = 0.57 than within the respective groups of participants with a Ph.D. degree κ = 0.79 and a master’s degree κ = 0.77.",
+      "page": 12,
+      "answers_QUE": [],
+      "supports_EVD": ["E-F8", "E-F9", "E-F10", "E-F11"],
+      "link_reasons": {
+        "E-F8": "Agreement by degree shows that paraphrase quality judgments varied with rater background.",
+        "E-F9": "The cross-degree comparison qualifies whether raters with different degrees judged quality alike.",
+        "E-F10": "The agreement gap gives context for how consistently raters with different degrees judged paraphrase quality.",
+        "E-F11": "The subgroup comparison limits how far the human quality ratings generalize across education levels."
+      }
+    },
+    {
+      "id": "E-F42",
+      "type": "EVD",
+      "source_id": "F42",
+      "tier": "tertiary",
+      "statement": "GPT-3 and T5 in their best configurations generated a dataset of 200,000 examples from arXiv, Wikipedia and student graduation theses.",
+      "quote": "We then generate a dataset composed of 200,000 examples from arXiv (20,966), Wikipedia (39,241), and student graduation theses (5,226) using the best configuration of both models.",
+      "page": 3,
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "link_reasons": {}
+    },
+    {
+      "id": "E-F43",
+      "type": "EVD",
+      "source_id": "F43",
+      "tier": "tertiary",
+      "statement": "Of 105 human raters, 99 reported demographics and averaged 24 years of age, with no significant age difference between men and women (range: 18-41 years; two-sided t-test: p = 0.87).",
+      "quote": "Participants were 24 years old on average (18 - 41). There was no significant difference in age between men and women with a two-sided T-Test (p=0.87).",
+      "page": 11,
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "link_reasons": {}
+    },
+    {
+      "id": "Q-Q1",
+      "type": "QUE",
+      "source_id": "Q1",
+      "title": "How well can language models paraphrase text from research reports, student theses and Wikipedia?",
+      "original_wording": "This work explores T5 and GPT-3 for machine-paraphrase generation on scientific articles from arXiv, student theses, and Wikipedia."
+    },
+    {
+      "id": "Q-Q2",
+      "type": "QUE",
+      "source_id": "Q2",
+      "title": "How accurately can automated tools distinguish machine paraphrases from original text?",
+      "original_wording": "We evaluate the detection performance of six automated solutions and one commercial plagiarism detection software"
+    },
+    {
+      "id": "Q-Q3",
+      "type": "QUE",
+      "source_id": "Q3",
+      "title": "How do human raters judge the quality of machine-paraphrased text?",
+      "original_wording": "perform a human study with 105 participants regarding their detection performance and the quality of generated examples."
+    },
+    {
+      "id": "Q-Q4",
+      "type": "QUE",
+      "source_id": "Q4",
+      "title": "How does model size affect the quality of generated paraphrases?",
+      "original_wording": "We test different configurations of model size, training schemes, and selection criteria for generating paraphrases."
+    },
+    {
+      "id": "Q-Q5",
+      "type": "QUE",
+      "source_id": "Q5",
+      "title": "How accurately do humans detect machine paraphrases compared with automated tools?",
+      "original_wording": "To understand how humans perceive machine-paraphrased text, we also performed an extensive study with 105 participants assessing their detection performance and quality-of-text assessments against existing automated detection methods."
+    },
+    {
+      "id": "Q-Q6",
+      "type": "QUE",
+      "source_id": "Q6",
+      "title": "How accurately can humans distinguish machine paraphrases from original text across paraphrasing methods?",
+      "original_wording": "We explore the human ability to detect paraphrase through three experiments, focusing on (1) the detection difficulty of paraphrasing methods, (2) the quality of examples, and (3) the accuracy of humans in distinguishing between paraphrased and original texts."
+    },
+    {
+      "id": "Q-Q7",
+      "type": "QUE",
+      "source_id": "Q7",
+      "title": "How do commercial plagiarism tools compare with language models and other classifiers at detecting machine paraphrases?",
+      "original_wording": "We empirically test plagiarism detection software (i.e., PlagScan) against machine learning methods and neural language models (autoencoding and autoregressive) in detecting machine-paraphrased plagiarism."
+    },
+    {
+      "id": "C-C1",
+      "type": "CLM",
+      "source_id": "C1",
+      "statement": "Large language models can make automated plagiarism easier by generating convincing paraphrases.",
+      "quote": "Despite some limitations, our results suggest that large language models may increase the number of automated plagiarism cases through convincing paraphrasing of original work.",
+      "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q3", "Q-Q7"],
+      "supports": ["E-F7", "E-F11", "E-F28", "E-F29", "E-F30", "E-F31", "E-F32", "E-F33", "E-F34", "E-F35"],
+      "link_reasons": {
+        "Q-Q1": "The claim identifies convincing paraphrasing as a capability of large language models.",
+        "Q-Q2": "The risk arises in part because automated tools can miss convincing machine paraphrases.",
+        "Q-Q3": "Human judgments of paraphrase quality help show whether the generated text is convincing.",
+        "Q-Q7": "The claim draws on detection difficulties across different kinds of automated tools.",
+        "E-F7": "Human difficulty spotting generated paraphrases shows why the text can pass as original.",
+        "E-F11": "Human quality ratings help establish that the generated paraphrases can be convincing.",
+        "E-F28": "Human detection scores show that raters can miss machine paraphrases.",
+        "E-F29": "The commercial tool's difficulty detecting the paraphrases supports the concern about missed cases.",
+        "E-F30": "The classifier's results show how difficult these paraphrases were to detect.",
+        "E-F31": "The detector's scores show that machine paraphrases can evade automated detection.",
+        "E-F32": "The detection results show why automated screening may miss convincing paraphrases.",
+        "E-F33": "The detector's performance supports the concern that generated paraphrases can go unnoticed.",
+        "E-F34": "Low absolute detection scores show that a language model can still miss convincing paraphrases.",
+        "E-F35": "Low absolute detection scores show that beating humans does not make automated screening reliable."
+      }
+    },
+    {
+      "id": "C-C2",
+      "type": "CLM",
+      "source_id": "C2",
+      "statement": "Larger language models tend to produce better paraphrases than smaller ones.",
+      "quote": "We conclude that scaling models’ size positively influences their performance at the task of paraphrasing, which agrees with previous research (Kaplan et al., 2020).",
+      "answers_QUE": ["Q-Q1", "Q-Q4"],
+      "supports": ["E-F1"],
+      "link_reasons": {
+        "Q-Q1": "The claim identifies model size as a factor in how well language models paraphrase.",
+        "Q-Q4": "The claim gives the direction of the relationship between model size and paraphrase quality.",
+        "E-F1": "The generation benchmark compares paraphrasing performance across model sizes."
+      }
+    },
+    {
+      "id": "C-C3",
+      "type": "CLM",
+      "source_id": "C3",
+      "statement": "Human raters do not reliably identify paraphrases from large autoregressive language models.",
+      "quote": "Our findings on human detection against autoregressive models corroborate with recent results (Clark et al., 2021), challenging the common choice of humans as the gold standard.",
+      "answers_QUE": ["Q-Q5", "Q-Q6"],
+      "supports": ["E-F6", "E-F7", "E-F28"],
+      "link_reasons": {
+        "Q-Q5": "The claim explains a weakness of the human side of the comparison with automated detectors.",
+        "Q-Q6": "The claim identifies the type of machine paraphrase that humans struggle to recognize.",
+        "E-F6": "Human detection results show difficulty identifying paraphrases from autoregressive models.",
+        "E-F7": "Human judgments against known labels show that convincing paraphrases can be missed.",
+        "E-F28": "The human benchmark measures how poorly raters distinguish these paraphrases from originals."
+      }
+    },
+    {
+      "id": "C-C4",
+      "type": "CLM",
+      "source_id": "C4",
+      "statement": "Commercial plagiarism checkers can be unreliable at detecting machine-paraphrased text.",
+      "quote": "Across experiments, PlagScan is not able to reliably identify machine-paraphrasing.",
+      "answers_QUE": ["Q-Q2", "Q-Q7"],
+      "supports": ["E-F13", "E-F21", "E-F29"],
+      "link_reasons": {
+        "Q-Q2": "The claim identifies a limit on the detection accuracy of a commercial automated tool.",
+        "Q-Q7": "The claim describes the performance of the commercial checker in the comparison across detector types.",
+        "E-F13": "The commercial checker's results on SpinnerChief paraphrases test its detection reliability.",
+        "E-F21": "The commercial checker's results on BERT paraphrases extend the finding to another paraphrase source.",
+        "E-F29": "The commercial checker's results on GPT-3 paraphrases show that the problem extends to autoregressive text."
+      }
+    },
+    {
+      "id": "C-C5",
+      "type": "CLM",
+      "source_id": "C5",
+      "statement": "Language models can outperform human raters at detecting machine paraphrases even when their scores are low.",
+      "quote": "Even though the absolute results of GPT-3 and T5 are low, they can perform better than humans at the detection task.",
+      "answers_QUE": ["Q-Q2", "Q-Q5", "Q-Q7"],
+      "supports": ["E-F28", "E-F34", "E-F35"],
+      "link_reasons": {
+        "Q-Q2": "The claim distinguishes low absolute detection performance from performance relative to humans.",
+        "Q-Q5": "The claim states that language models can beat human raters at detecting machine paraphrases.",
+        "Q-Q7": "The claim characterizes language-model detection performance within the broader comparison.",
+        "E-F28": "The human detection scores provide the benchmark for the language-model results.",
+        "E-F34": "The model's detection result supports a relative advantage despite low absolute performance.",
+        "E-F35": "The second language model's results support the same comparison with human detection."
+      }
+    },
+    {
+      "id": "V-V1",
+      "type": "CVT",
+      "source_id": "V1",
+      "limitation": "The study did not detail how human-written and machine-generated paraphrases differ.",
+      "quote": "Although our experiments explore how human and automated solutions struggle to identify machine-paraphrased examples from large language models, we did not detail the similarities and differences between human- and machine-generated paraphrases.",
+      "applies_to": ["E-F2", "E-F3", "E-F4", "E-F5", "E-F6", "E-F7"],
+      "link_reasons": {
+        "E-F2": "The study did not identify the features that distinguish machine paraphrases from human paraphrases.",
+        "E-F3": "The detection result does not explain which differences from human paraphrases shaped rater decisions.",
+        "E-F4": "The study leaves open which traits of machine paraphrases made them easier or harder to spot.",
+        "E-F5": "The detection result does not establish which textual cues differ from those in human paraphrases.",
+        "E-F6": "The study does not explain the textual differences behind the observed difficulty for human raters.",
+        "E-F7": "The detection result cannot establish what makes these machine paraphrases resemble human paraphrases."
+      }
+    },
+    {
+      "id": "V-V2",
+      "type": "CVT",
+      "source_id": "V2",
+      "limitation": "Language model detectors did not cite original sources, so their flags could only guide human review.",
+      "quote": "models can only be used as a support tool to identify sentences and paragraphs for more detailed deliberation.",
+      "applies_to": ["E-F18", "E-F19", "E-F26", "E-F27", "E-F34", "E-F35"],
+      "link_reasons": {
+        "E-F18": "The detector's SpinnerChief flags do not identify an original source for human verification.",
+        "E-F19": "The model's SpinnerChief predictions cannot by themselves establish where the text came from.",
+        "E-F26": "The detector's BERT flags lack source references and are leads for human review.",
+        "E-F27": "The model can flag BERT paraphrases without showing which original text they came from.",
+        "E-F34": "The detector's GPT-3 flags lack source references and cannot settle a plagiarism case.",
+        "E-F35": "The model's GPT-3 predictions can guide human review but do not document an original source."
+      }
+    },
+    {
+      "id": "V-V3",
+      "type": "CVT",
+      "source_id": "V3",
+      "limitation": "Automated plagiarism flags can wrongly accuse authors, so experts should make the final decision.",
+      "quote": "While the binary classification of machine-paraphrased examples in this study can indicate how automated detection solutions would point out potential plagiarism cases, a team of experts should make a final decision on such cases.",
+      "applies_to": ["E-F13", "E-F14", "E-F15", "E-F16", "E-F17", "E-F18", "E-F19", "E-F21", "E-F22", "E-F23", "E-F24", "E-F25", "E-F26", "E-F27", "E-F29", "E-F30", "E-F31", "E-F32", "E-F33", "E-F34", "E-F35"],
+      "link_reasons": {
+        "E-F13": "A commercial flag on a SpinnerChief test item is not a final plagiarism verdict.",
+        "E-F14": "The SpinnerChief classification result does not remove the need to verify real accusations.",
+        "E-F15": "A detector can wrongly flag an original text in the SpinnerChief setting.",
+        "E-F16": "The SpinnerChief benchmark does not justify acting on a flag without expert review.",
+        "E-F17": "The detector's SpinnerChief flags are leads for review, not proof of misconduct.",
+        "E-F18": "The model's SpinnerChief predictions should not substitute for an expert verdict.",
+        "E-F19": "Expert review is still needed before treating a SpinnerChief flag as evidence of misconduct.",
+        "E-F21": "A commercial flag on a BERT test item is not a final plagiarism verdict.",
+        "E-F22": "The BERT classification result does not remove the need to verify real accusations.",
+        "E-F23": "A detector can wrongly flag an original text in the BERT setting.",
+        "E-F24": "The BERT benchmark does not justify acting on a flag without expert review.",
+        "E-F25": "The detector's BERT flags are leads for review, not proof of misconduct.",
+        "E-F26": "The model's BERT predictions should not substitute for an expert verdict.",
+        "E-F27": "Expert review is still needed before treating a BERT flag as evidence of misconduct.",
+        "E-F29": "A commercial flag on a GPT-3 test item is not a final plagiarism verdict.",
+        "E-F30": "The GPT-3 classification result does not remove the need to verify real accusations.",
+        "E-F31": "A detector can wrongly flag an original text in the GPT-3 setting.",
+        "E-F32": "The GPT-3 benchmark does not justify acting on a flag without expert review.",
+        "E-F33": "The detector's GPT-3 flags are leads for review, not proof of misconduct.",
+        "E-F34": "The model's GPT-3 predictions should not substitute for an expert verdict.",
+        "E-F35": "Expert review is still needed before treating a GPT-3 flag as evidence of misconduct."
+      }
+    },
+    {
+      "id": "V-V4",
+      "type": "CVT",
+      "source_id": "V4",
+      "limitation": "The human evaluation recorded gender in only two categories, which may not represent all raters.",
+      "quote": "We adopted a binary classification in gender for our human evaluation, which we plan to improve in future work so it can be more inclusive.",
+      "applies_to": ["E-F43"],
+      "link_reasons": {
+        "E-F43": "The reported age comparison by gender is limited to the two categories the study recorded."
+      }
+    },
+    {
+      "id": "V-V5",
+      "type": "CVT",
+      "source_id": "V5",
+      "limitation": "The automated detectors were not explicitly trained to identify paraphrases from large autoregressive models.",
+      "quote": "While detection results on large autoregressive paraphrasing seem low, models were not explicitly trained on the task and are predicted based on previous fine-tuning on other data (upper part) or not fine-tuning (lower part).",
+      "applies_to": ["E-F30", "E-F31", "E-F32", "E-F33", "E-F34", "E-F35"],
+      "link_reasons": {
+        "E-F30": "The GPT-3 detection result does not show how the classifier would perform with training on this task.",
+        "E-F31": "The score reflects detection without explicit training on autoregressive paraphrases.",
+        "E-F32": "The result measures performance without task-specific training on these paraphrases.",
+        "E-F33": "The detector was tested on a kind of paraphrase it was not explicitly trained to recognize.",
+        "E-F34": "The model's score does not establish what task-specific training could achieve.",
+        "E-F35": "The result does not show how the model would perform if trained to detect these paraphrases."
+      }
+    },
+    {
+      "id": "V-V6",
+      "type": "CVT",
+      "source_id": "V6",
+      "limitation": "The authors assumed that PlagScan did not index the student theses in the test set.",
+      "quote": "As in (Wahle et al., 2022a), we assume PlagScan indexes Wikipedia and arXiv but not student theses used in the MPC.",
+      "applies_to": ["E-F13", "E-F21", "E-F29"],
+      "link_reasons": {
+        "E-F13": "The tool's score on SpinnerChief thesis paraphrases may reflect missing source texts.",
+        "E-F21": "The tool may have lacked the original theses needed to match the BERT paraphrases.",
+        "E-F29": "The tool's score on GPT-3 thesis paraphrases may reflect limited coverage of the source material."
+      }
+    },
+    {
+      "id": "V-V7",
+      "type": "CVT",
+      "source_id": "V7",
+      "limitation": "The hardest detection set used student theses written by people who spoke English as a second language.",
+      "quote": "Student theses pose the most challenging scenario for both humans and neural approaches, as it contains challenging examples and is written by non-native English as a second language speakers.",
+      "applies_to": ["E-F12", "E-F15", "E-F16", "E-F17", "E-F18", "E-F19", "E-F20", "E-F23", "E-F24", "E-F25", "E-F26", "E-F27", "E-F28", "E-F31", "E-F32", "E-F33", "E-F34", "E-F35"],
+      "link_reasons": {
+        "E-F12": "Human scores on SpinnerChief thesis paraphrases reflect this particular group of thesis writers.",
+        "E-F15": "The hardest SpinnerChief test set does not represent all student theses.",
+        "E-F16": "The detector's SpinnerChief thesis scores depend on the source texts used in the benchmark.",
+        "E-F17": "The SpinnerChief thesis result may not generalize to texts written by different populations.",
+        "E-F18": "The model's SpinnerChief thesis score comes from writing by people who spoke English as a second language.",
+        "E-F19": "The model's SpinnerChief thesis result reflects a narrower population than thesis writing in general.",
+        "E-F20": "Human scores on BERT thesis paraphrases reflect this particular group of thesis writers.",
+        "E-F23": "The hardest BERT test set does not represent all student theses.",
+        "E-F24": "The detector's BERT thesis scores depend on the source texts used in the benchmark.",
+        "E-F25": "The BERT thesis result may not generalize to texts written by different populations.",
+        "E-F26": "The model's BERT thesis score comes from writing by people who spoke English as a second language.",
+        "E-F27": "The model's BERT thesis result reflects a narrower population than thesis writing in general.",
+        "E-F28": "Human scores on GPT-3 thesis paraphrases reflect this particular group of thesis writers.",
+        "E-F31": "The hardest GPT-3 test set does not represent all student theses.",
+        "E-F32": "The detector's GPT-3 thesis scores depend on the source texts used in the benchmark.",
+        "E-F33": "The GPT-3 thesis result may not generalize to texts written by different populations.",
+        "E-F34": "The model's GPT-3 thesis score comes from writing by people who spoke English as a second language.",
+        "E-F35": "The model's GPT-3 thesis result reflects a narrower population than thesis writing in general."
+      }
+    },
+    {
+      "id": "V-V8",
+      "type": "CVT",
+      "source_id": "V8",
+      "limitation": "The benchmark covered only English text from arXiv, Wikipedia and student theses.",
+      "quote": "Over the scope of English, our approach could be applied to other languages and even generate paraphrases from one language to another using multilinugal models and data.",
+      "applies_to": ["E-F3", "E-F4", "E-F5", "E-F6", "E-F7", "E-F8", "E-F9", "E-F10", "E-F11", "E-F12", "E-F13", "E-F14", "E-F15", "E-F16", "E-F17", "E-F18", "E-F19", "E-F20", "E-F21", "E-F22", "E-F23", "E-F24", "E-F25", "E-F26", "E-F27", "E-F28", "E-F29", "E-F30", "E-F31", "E-F32", "E-F33", "E-F34", "E-F35"],
+      "link_reasons": {
+        "E-F3": "The human detection result does not establish performance on text in other languages.",
+        "E-F4": "The human judgments came from English examples in a narrow set of sources.",
+        "E-F5": "The detection result may not generalize to other languages or corpora.",
+        "E-F6": "The benchmark leaves human detection on non-English examples untested.",
+        "E-F7": "Human difficulty on this English benchmark need not transfer to other languages.",
+        "E-F8": "The quality ratings do not establish how raters judge paraphrases in other languages.",
+        "E-F9": "The quality comparison is limited to English examples from the tested source material.",
+        "E-F10": "The quality result does not establish whether ratings would transfer to other languages.",
+        "E-F11": "The human quality judgments cover a narrow set of English texts.",
+        "E-F12": "Human detection of SpinnerChief paraphrases was not tested on non-English text.",
+        "E-F13": "The commercial tool's SpinnerChief scores cover only the tested English sources.",
+        "E-F14": "The SpinnerChief result leaves performance on non-English text untested.",
+        "E-F15": "The detector's SpinnerChief results may not transfer to other sources or languages.",
+        "E-F16": "The SpinnerChief benchmark does not establish performance on broader multilingual corpora.",
+        "E-F17": "The detector's SpinnerChief scores are specific to the English sources tested.",
+        "E-F18": "The model's SpinnerChief results do not establish cross-language detection performance.",
+        "E-F19": "The SpinnerChief result covers only a narrow set of English text sources.",
+        "E-F20": "Human detection of BERT paraphrases was not tested on non-English text.",
+        "E-F21": "The commercial tool's BERT scores cover only the tested English sources.",
+        "E-F22": "The BERT result leaves performance on non-English text untested.",
+        "E-F23": "The detector's BERT results may not transfer to other sources or languages.",
+        "E-F24": "The BERT benchmark does not establish performance on broader multilingual corpora.",
+        "E-F25": "The detector's BERT scores are specific to the English sources tested.",
+        "E-F26": "The model's BERT results do not establish cross-language detection performance.",
+        "E-F27": "The BERT result covers only a narrow set of English text sources.",
+        "E-F28": "Human detection of GPT-3 paraphrases was not tested on non-English text.",
+        "E-F29": "The commercial tool's GPT-3 scores cover only the tested English sources.",
+        "E-F30": "The GPT-3 result leaves performance on non-English text untested.",
+        "E-F31": "The detector's GPT-3 results may not transfer to other sources or languages.",
+        "E-F32": "The GPT-3 benchmark does not establish performance on broader multilingual corpora.",
+        "E-F33": "The detector's GPT-3 scores are specific to the English sources tested.",
+        "E-F34": "The model's GPT-3 results do not establish cross-language detection performance.",
+        "E-F35": "The GPT-3 result covers only a narrow set of English text sources."
+      }
+    }
+  ],
+  "dropped_links": [
+    {
+      "node": "C-C3",
+      "link": "Q-Q3",
+      "reason": "The claim concerns human detection accuracy, not human ratings of paraphrase quality."
+    },
+    {
+      "node": "V-V5",
+      "link": "E-F29",
+      "reason": "The training caveat concerns learned detectors, not the commercial source-matching tool."
+    }
+  ]
+}

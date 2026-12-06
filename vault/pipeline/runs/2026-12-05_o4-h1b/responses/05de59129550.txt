@@ -1,0 +1,317 @@
+{"checks": [
+  {
+    "node": "E-F1",
+    "details": [
+      {"detail": "Model is Gemini-2.5-pro", "verdict": "supported", "words": "Gemini-2.5-pro"},
+      {"detail": "70 medical prediction model research reports from a systematic review checked for TRIPOD adherence", "verdict": "supported", "words": "70 open-access medical prediction model papers (89 assessments across 93 TRIPOD subitems) from a prior systematic review"},
+      {"detail": "Scored highest against human ratings (mean F1 score 0.74; median 0.80, IQR 0.66-0.91)", "verdict": "supported", "words": "Gemini-2.5-pro performed best with an average F1-score of 0.74 ... Gemini-2.5-pro 0.77 (0.00–1.00) 0.90 (0.66–0.95) 0.73 (0.00–1.00) 0.78 (0.61–0.93) 0.74 (0.00–1.00) 0.80 (0.66–0.91)"}
+    ],
+    "overall": "pass",
+    "fix": ""
+  },
+  {
+    "node": "E-F2",
+    "details": [
+      {"detail": "Model is GPT-5", "verdict": "supported", "words": "GPT-5"},
+      {"detail": "70 medical prediction model research reports from a systematic review checked for TRIPOD adherence", "verdict": "supported", "words": "70 open-access medical prediction model papers (89 assessments across 93 TRIPOD subitems) from a prior systematic review"},
+      {"detail": "Second-highest F1 score against human ratings", "verdict": "supported", "words": "Gemini-2.5-pro performed best with an average F1-score of 0.74 (IQR: 0.66–0.91), followed by GPT-5 with an average F1-score of 0.73"},
+      {"detail": "Mean F1 0.73; median 0.79, IQR 0.64-0.91", "verdict": "supported", "words": "GPT-5 0.69 (0.00–1.00) 0.81 (0.55–0.91) 0.79 (0.00–1.00) 0.87 (0.70–0.95) 0.73 (0.00–1.00) 0.79 (0.64–0.91)"}
+    ],
+    "overall": "pass",
+    "fix": ""
+  },
+  {
+    "node": "E-F3",
+    "details": [
+      {"detail": "Model is Gemma3", "verdict": "supported", "words": "Gemma3"},
+      {"detail": "70 medical prediction model research reports from a systematic review checked for TRIPOD adherence", "verdict": "supported", "words": "70 open-access medical prediction model papers (89 assessments across 93 TRIPOD subitems) from a prior systematic review"},
+      {"detail": "Beat random scoring against human ratings", "verdict": "supported", "words": "Those 3 LLMs performed better than the baseline, which had an average F1-score of 0.58"},
+      {"detail": "Mean F1 score 0.67; median 0.72, IQR 0.52-0.83", "verdict": "supported", "words": "Gemma3 0.80 (0.00–1.00) 0.85 (0.68–0.96) 0.64 (0.00–1.00) 0.67 (0.46–0.86) 0.67 (0.00–1.00) 0.72 (0.52–0.83)"}
+    ],
+    "overall": "pass",
+    "fix": ""
+  },
+  {
+    "node": "E-F4",
+    "details": [
+      {"detail": "Model is Llama3.2", "verdict": "supported", "words": "Llama3.2"},
+      {"detail": "70 medical prediction model research reports from a systematic review checked for TRIPOD adherence", "verdict": "supported", "words": "70 open-access medical prediction model papers (89 assessments across 93 TRIPOD subitems) from a prior systematic review"},
+      {"detail": "Did worse than random scoring against human ratings", "verdict": "supported", "words": "Llama3.2 performed below the random baseline ... Llama3.2 and Granite3.3 performed worse with an average F1-score of 0.50"},
+      {"detail": "Mean F1 score 0.50; median 0.52, IQR 0.36-0.62", "verdict": "supported", "words": "Llama3.2 0.46 (0.00–1.00) 0.45 (0.30–0.62) 0.62 (0.00–1.00) 0.65 (0.48–0.87) 0.50 (0.00–1.00) 0.52 (0.36–0.62)"}
+    ],
+    "overall": "pass",
+    "fix": ""
+  },
+  {
+    "node": "E-F5",
+    "details": [
+      {"detail": "Model is Granite3.3", "verdict": "supported", "words": "Granite3.3"},
+      {"detail": "70 medical prediction model research reports from a systematic review checked for TRIPOD adherence", "verdict": "supported", "words": "70 open-access medical prediction model papers (89 assessments across 93 TRIPOD subitems) from a prior systematic review"},
+      {"detail": "Did worse than random scoring against human ratings", "verdict": "supported", "words": "Granite3.3 performed worst overall and below the random baseline ... Llama3.2 and Granite3.3 performed worse with an average F1-score of 0.50 (IQR: 0.36–0.62) and 0.44 (IQR: 0.24–0.60)"},
+      {"detail": "Mean F1 score 0.44; median 0.42, IQR 0.24-0.60", "verdict": "supported", "words": "Granite3.3 0.35 (0.00–1.00) 0.29 (0.15–0.49) 0.66 (0.00–1.00) 0.70 (0.50–0.89) 0.44 (0.00–1.00) 0.42 (0.24–0.60)"}
+    ],
+    "overall": "pass",
+    "fix": ""
+  },
+  {
+    "node": "E-F7",
+    "details": [
+      {"detail": "Model is Gemini-2.5-pro", "verdict": "supported", "words": "Gemini-2.5-pro"},
+      {"detail": "Quoted 7 medical prediction model research reports for correctly identified TRIPOD items across 9 assessments", "verdict": "supported", "words": "7 open-access medical prediction model papers (9 study-type assessments with reference text quotes) ... Evaluated only when LLM correctly predicted 'reported'"},
+      {"detail": "Human review accepted more quotes than automatic matching did (80-97% vs. 21-73%)", "verdict": "supported", "words": "manual evaluation of the best performing LLM in terms of scoring, Gemini-2.5-pro, showed that 80% to 97% of the quotes were actually correct across papers as opposed to 21% to 73% assigned as correct by automatic evaluation."}
+    ],
+    "overall": "pass",
+    "fix": ""
+  },
+  {
+    "node": "E-F8",
+    "details": [
+      {"detail": "Model is GPT-5", "verdict": "supported", "words": "GPT-5"},
+      {"detail": "Quoted 7 medical prediction model research reports for correctly identified TRIPOD items", "verdict": "supported", "words": "7 open-access medical prediction model papers (9 study-type assessments with reference text quotes)"},
+      {"detail": "Led the models in automatic matching to human quotes (highest on 7 of 9 assessments)", "verdict": "supported", "words": "obtaining the highest automatic score among all 5 LLMs on 7 of the 9 assessments"},
+      {"detail": "31-76% quote accuracy", "verdict": "supported", "words": "Abbas (development) ... 16 0.31 ... Artero (validation) ... 29 0.76"}
+    ],
+    "overall": "pass",
+    "fix": ""
+  },
+  {
+    "node": "E-F9",
+    "details": [
+      {"detail": "Model is Gemma3", "verdict": "supported", "words": "Gemma3"},
+      {"detail": "Quoted 7 medical prediction model research reports for correctly identified TRIPOD items", "verdict": "supported", "words": "7 open-access medical prediction model papers (9 study-type assessments with reference text quotes)"},
+      {"detail": "Matched few human reference quotes by automatic text comparison (6-32% quote accuracy across 9 assessments)", "verdict": "supported", "words": "Abbas (development) ... 17 0.06 ... Arvind (development) ... 41 0.32"}
+    ],
+    "overall": "pass",
+    "fix": ""
+  },
+  {
+    "node": "E-F10",
+    "details": [
+      {"detail": "Model is Granite3.3", "verdict": "supported", "words": "Granite3.3"},
+      {"detail": "Quoted 7 medical prediction model research reports for correctly identified TRIPOD items", "verdict": "supported", "words": "7 open-access medical prediction model papers (9 study-type assessments with reference text quotes)"},
+      {"detail": "Matched human reference quotes at widely varying rates by automatic text comparison (0-56% quote accuracy across 9 assessments)", "verdict": "supported", "words": "Abbas (development) ... 2 0.00 ... Artero (validation) ... 18 0.56"}
+    ],
+    "overall": "pass",
+    "fix": ""
+  },
+  {
+    "node": "E-F11",
+    "details": [
+      {"detail": "Model is Llama3.2", "verdict": "supported", "words": "Llama3.2"},
+      {"detail": "Quoted 7 medical prediction model research reports for correctly identified TRIPOD items", "verdict": "supported", "words": "7 open-access medical prediction model papers (9 study-type assessments with reference text quotes)"},
+      {"detail": "Matched fewer than half the human reference quotes in each automatic comparison (0-46% quote accuracy across 9 assessments)", "verdict": "supported", "words": "Abbas (development) ... 3 0.00 ... Arnold (development) ... 24 0.46"}
+    ],
+    "overall": "pass",
+    "fix": ""
+  },
+  {
+    "node": "E-F15",
+    "details": [
+      {"detail": "Model is Gemini-2.5-pro", "verdict": "supported", "words": "Gemini-2.5-pro"},
+      {"detail": "Checked 70 medical prediction model research reports for TRIPOD adherence faster than the other models on average", "verdict": "supported", "words": "Gemini-2.5-pro was the fastest model with a mean time of 18.8 minutes ... The mean time it took to complete one reporting assessment for all TRIPOD subitems was 18.8, 34.2, 25.7, 29.0, and 19.9 minutes"},
+      {"detail": "18.8 minutes and 1.34 USD per assessment on average; 119 USD total", "verdict": "supported", "words": "Gemini-2.5-pro 18.8 (14.3–23.9) 18.4 (17.3–20.2) 119 1.34"}
+    ],
+    "overall": "pass",
+    "fix": ""
+  },
+  {
+    "node": "E-F16",
+    "details": [
+      {"detail": "Model is GPT-5", "verdict": "supported", "words": "GPT-5"},
+      {"detail": "Checked 70 medical prediction model research reports for TRIPOD adherence at a lower API cost than Gemini-2.5-pro", "verdict": "supported", "words": "For the proprietary LLMs, the mean cost in dollars for one assessment was 1.34 for Gemini-2.5-pro and 0.93 for GPT-5."},
+      {"detail": "25.7 minutes and 0.93 USD per assessment on average; 83 USD total", "verdict": "supported", "words": "GPT-5 25.7 (14.9–43.5) 24.9 (22.2–28.4) 83 0.93"}
+    ],
+    "overall": "pass",
+    "fix": ""
+  },
+  {
+    "node": "E-F17",
+    "details": [
+      {"detail": "Model is Llama3.2 run on a laptop", "verdict": "supported", "words": "Llama3.2 (3B, local via Ollama 0.12.2) run on a consumer laptop"},
+      {"detail": "Checked 70 medical prediction model research reports for TRIPOD adherence", "verdict": "supported", "words": "70 open-access medical prediction model papers (89 assessments across 93 TRIPOD subitems)"},
+      {"detail": "Took less time on average than the other local models", "verdict": "supported", "words": "The mean time it took to complete one reporting assessment for all TRIPOD subitems was 18.8, 34.2, 25.7, 29.0, and 19.9 minutes for the Gemini-2.5-pro, Gemma3, GPT-5, Granite3.3, and Llama3.2 models"},
+      {"detail": "Incurred no API fees", "verdict": "supported", "words": "As the Gemma3, Granite3.3, and Llama3.2 models were implemented locally, no direct financial costs were associated."},
+      {"detail": "Mean 19.9 minutes per assessment; median 18.6", "verdict": "supported", "words": "Llama3.2 19.9 (10.1–37.2) 18.6 (16.0–22.0) NA NA"}
+    ],
+    "overall": "pass",
+    "fix": ""
+  },
+  {
+    "node": "E-F18",
+    "details": [
+      {"detail": "Model is Granite3.3 run on a laptop", "verdict": "supported", "words": "Granite3.3 (2B, local via Ollama 0.12.2) run on a consumer laptop"},
+      {"detail": "Checked 70 medical prediction model research reports for TRIPOD adherence", "verdict": "supported", "words": "70 open-access medical prediction model papers (89 assessments across 93 TRIPOD subitems)"},
+      {"detail": "Took less time on average than Gemma3", "verdict": "supported", "words": "The mean time it took to complete one reporting assessment for all TRIPOD subitems was 18.8, 34.2, 25.7, 29.0, and 19.9 minutes for the Gemini-2.5-pro, Gemma3, GPT-5, Granite3.3, and Llama3.2 models"},
+      {"detail": "Incurred no API fees", "verdict": "supported", "words": "As the Gemma3, Granite3.3, and Llama3.2 models were implemented locally, no direct financial costs were associated."},
+      {"detail": "Mean 29.0 minutes per assessment; median 28.7", "verdict": "supported", "words": "Granite3.3 29.0 (18.1–59.8) 28.7 (23.9–32.1) NA NA"}
+    ],
+    "overall": "pass",
+    "fix": ""
+  },
+  {
+    "node": "E-F19",
+    "details": [
+      {"detail": "Model is Gemma3 run on a laptop", "verdict": "supported", "words": "Gemma3 (4B, local via Ollama 0.12.2) run on a consumer laptop"},
+      {"detail": "Checked 70 medical prediction model research reports for TRIPOD adherence", "verdict": "supported", "words": "70 open-access medical prediction model papers (89 assessments across 93 TRIPOD subitems)"},
+      {"detail": "Took the longest on average", "verdict": "supported", "words": "local model Gemma3 was the slowest model with a mean time of 34.2 minutes"},
+      {"detail": "Incurred no API fees", "verdict": "supported", "words": "As the Gemma3, Granite3.3, and Llama3.2 models were implemented locally, no direct financial costs were associated."},
+      {"detail": "Mean 34.2 minutes per assessment; median 32.8", "verdict": "supported", "words": "Gemma3 34.2 (25.4–69.8) 32.8 (30.1–35.1) NA NA"}
+    ],
+    "overall": "pass",
+    "fix": ""
+  },
+  {
+    "node": "E-F6",
+    "details": [
+      {"detail": "Prevalence-based random baseline", "verdict": "supported", "words": "Proportional random baseline assigning 'reported' randomly according to each TRIPOD subitem's empirical prevalence"},
+      {"detail": "Scored TRIPOD reporting in 70 medical prediction model research reports against double-reviewer scores (89 assessments)", "verdict": "supported", "words": "70 open-access medical prediction model papers (89 assessments across 93 TRIPOD subitems) ... Manual double-reviewer TRIPOD checklist scores"},
+      {"detail": "Mean F1 score 0.58; median 0.62; range 0.00-1.00; interquartile range 0.39-0.79", "verdict": "supported", "words": "Baseline 0.58 (0.00–1.00) 0.64 (0.39–0.82) 0.59 (0.00–1.00) 0.62 (0.38–0.81) 0.58 (0.00–1.00) 0.62 (0.39–0.79)"}
+    ],
+    "overall": "pass",
+    "fix": ""
+  },
+  {
+    "node": "E-F12",
+    "details": [
+      {"detail": "Gemini-2.5-pro retrieved supporting TRIPOD quotes from medical prediction model research reports", "verdict": "supported", "words": "the quotes retrieved by Gemini-2.5-pro"},
+      {"detail": "Manual checks found every checked quote in the original text", "verdict": "supported", "words": "manual evaluation of the quotes retrieved by Gemini-2.5-pro revealed no hallucinations, meaning that the retrieved quotes were genuinely present in the original paper."}
+    ],
+    "overall": "pass",
+    "fix": ""
+  },
+  {
+    "node": "E-F13",
+    "details": [
+      {"detail": "Gemini-2.5-pro retrieved TRIPOD quotes that often missed the automatic match by trimming extra words or using another valid passage", "verdict": "supported", "words": "most often, the LLM captured the relevant text within the quote but missed irrelevant words at the beginning or end of the reference quote, or, the LLM quoted a different yet equally correct part of the text."},
+      {"detail": "Correctness: 21-73% by automatic match vs. 80-97% by hand", "verdict": "supported", "words": "80% to 97% of the quotes were actually correct across papers as opposed to 21% to 73% assigned as correct by automatic evaluation."}
+    ],
+    "overall": "pass",
+    "fix": ""
+  },
+  {
+    "node": "E-F14",
+    "details": [
+      {"detail": "Granite3.3 and Llama3.2 missed reported TRIPOD subitems, leaving fewer subitems with quotes to check than for Gemini-2.5-pro and GPT-5", "verdict": "supported", "words": "some LLMs, such as Granite3.3 and Llama3.2, often falsely predicted ‘‘not reported,’’ and hence, no accompanying quote was returned (see applicable subitems in Table 2)."},
+      {"detail": "Applicable subitem ranges 2-22 and 3-34 vs. 19-50 and 16-49", "verdict": "supported", "words": "2–22 for Granite3.3 and 3–34 for Llama3.2 compared with 19–50 for Gemini-2.5-pro and 16–49 for GPT-5"}
+    ],
+    "overall": "pass",
+    "fix": ""
+  },
+  {
+    "node": "E-F20",
+    "details": [
+      {"detail": "Open-access filtering cut the TRIPOD benchmark from 154 to 70 medical prediction model research reports", "verdict": "supported", "words": "We retrieved a convenience sample of 154 available papers ... we could only use the papers that are publicly available, which reduced the dataset to 70 papers (Appendix E)."},
+      {"detail": "Scored by two reviewers in a prior systematic review", "verdict": "supported", "words": "TRIPOD checklist had been manually, double-reviewer scored in a previously published systematic review [22]."},
+      {"detail": "Only 7 had reference quotes", "verdict": "supported", "words": "For 7 of these 70 papers, we additionally had reference text quotes for items that were reported to evaluate quote correctness"}
+    ],
+    "overall": "pass",
+    "fix": ""
+  },
+  {
+    "node": "C-C1",
+    "details": [
+      {"detail": "Some LLMs score reporting checklist items substantially better than prevalence-based random guessing", "verdict": "supported", "words": "It was found that mainly Gemini-2.5-pro and GPT-5 showed sufficient performance in terms of scoring the subitems as ‘‘reported’’ or ‘‘not reported’’ with an average F1-score of up to 0.74 for Gemini-2.5-pro, substantially higher than the event rate–based random baseline model with an F1-score of 0.58."}
+    ],
+    "overall": "pass",
+    "fix": ""
+  },
+  {
+    "node": "C-C2",
+    "details": [
+      {"detail": "LLMs can often back up reporting checklist judgments with relevant quotes from the source text", "verdict": "partly", "words": "Moreover, Gemini-2.5-pro also demonstrated its capability to support the scoring with quotes from the paper’s text, with 80% to 97% of the quotes being correct depending on the paper that was assessed."}
+    ],
+    "overall": "minor",
+    "fix": "Specify 'Some LLMs' or 'Top-performing LLMs' because manual quote correctness (80–97%) was evaluated only for Gemini-2.5-pro, while smaller local models performed much worse on automatic quote retrieval."
+  },
+  {
+    "node": "C-C3a",
+    "details": [
+      {"detail": "LLMs can complete reporting checklist assessments in well under an hour on average", "verdict": "supported", "words": "In terms of resources, all 5 LLMs took 18.8 to 34.2 minutes on average"}
+    ],
+    "overall": "pass",
+    "fix": ""
+  },
+  {
+    "node": "C-C3b",
+    "details": [
+      {"detail": "Proprietary LLMs can check reporting guideline adherence at low cost per assessment", "verdict": "supported", "words": "the costs of around 1 dollar per assessment of the 2 proprietary LLMs (Gemini-2.5-pro and GPT-5) were low."}
+    ],
+    "overall": "pass",
+    "fix": ""
+  },
+  {
+    "node": "C-C4",
+    "details": [
+      {"detail": "LLMs can assist with reporting checklist scoring", "verdict": "supported", "words": "we recommend that the current LLMs to be only implemented in an assistive manner for scoring prediction model studies"},
+      {"detail": "Not reliable enough to replace human judgment", "verdict": "supported", "words": "it is not yet sufficient for full automation ... while researchers, reviewers, and editors remain in charge of the final decisions."}
+    ],
+    "overall": "pass",
+    "fix": ""
+  },
+  {
+    "node": "C-C5",
+    "details": [
+      {"detail": "LLMs show similar reporting checklist performance across some study designs", "verdict": "supported", "words": "The similarity in performance of those LLMs with our LLMs suggests that both general domain and domain-specific LLMs perform similarly and also consistently across study designs"}
+    ],
+    "overall": "pass",
+    "fix": ""
+  },
+  {
+    "node": "V-V1",
+    "details": [
+      {"detail": "Convenience sample of open-access medical prediction model reports from a prior systematic review", "verdict": "supported", "words": "Our dataset consisted of a set of included studies within a previously manually conducted systematic review on medical prediction models [22] and thereby may reflect a somewhat nonrandom sample."}
+    ],
+    "overall": "pass",
+    "fix": ""
+  },
+  {
+    "node": "V-V2",
+    "details": [
+      {"detail": "Open-access reports may have been in the models' pretraining data", "verdict": "supported", "words": "Additionally, these studies could have been part of the training data for some of the LLMs, which could potentially have impacted the measured performance of the LLMs."}
+    ],
+    "overall": "pass",
+    "fix": ""
+  },
+  {
+    "node": "V-V3",
+    "details": [
+      {"detail": "Used the 2015 TRIPOD checklist rather than TRIPOD+AI", "verdict": "supported", "words": "we did not use the most recent version of TRIPOD ... while this checklist has been recently updated to the currently used TRIPOD + AI adherence checklist"},
+      {"detail": "Because reference scores were only available for the older version", "verdict": "supported", "words": "as the reference data that we used correspond to the TRIPOD adherence checklist [7]"}
+    ],
+    "overall": "pass",
+    "fix": ""
+  },
+  {
+    "node": "V-V4",
+    "details": [
+      {"detail": "Reference quotes were available for only 7 reports", "verdict": "supported", "words": "For 7 of these 70 papers, we additionally had reference text quotes ... we only had limited reference data for the quotes"}
+    ],
+    "overall": "pass",
+    "fix": ""
+  },
+  {
+    "node": "V-V5",
+    "details": [
+      {"detail": "Models could not read tables, figures, or supplementary files that might contain relevant reporting details", "verdict": "supported", "words": "Also, tables and figures as well as supplementary files could not be accessed by the LLMs within our setup while these could report relevant information for the subitems"}
+    ],
+    "overall": "pass",
+    "fix": ""
+  },
+  {
+    "node": "V-V6",
+    "details": [
+      {"detail": "Did not set a threshold for acceptable LLM performance before the benchmark", "verdict": "supported", "words": "we did not define thresholds for acceptable performance of the LLM upfront."}
+    ],
+    "overall": "pass",
+    "fix": ""
+  },
+  {
+    "node": "V-V7",
+    "details": [
+      {"detail": "Used an unoptimized prompt", "verdict": "supported", "words": "We did not follow specific processes to optimize this prompt."},
+      {"detail": "With brief TRIPOD item descriptions", "verdict": "supported", "words": "relied on concise original TRIPOD item descriptions without elaborations"}
+    ],
+    "overall": "pass",
+    "fix": ""
+  }
+]}

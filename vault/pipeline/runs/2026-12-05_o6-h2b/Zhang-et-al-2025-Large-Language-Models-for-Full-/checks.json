@@ -1,0 +1,1108 @@
+[
+ {
+  "ck": "Zhang-et-al-2025-Large-Language-Models-for-Full-",
+  "id": "F1",
+  "tier": "primary",
+  "statement": "Across 14 methodological criteria in 180 full-text articles, advanced reasoning LLMs (GPT-5 and GPT-o3) averaged 87.5% accuracy and 64.0% F1, compared with 88.8% accuracy and 57.1% F1 for individual pre-reconciliation human reviewers.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9882017604003006,
+    "fidelity": 0.9772521469794544,
+    "numbers_in_source": 0.9956887603895073,
+    "_tokens": 900
+   },
+   "liquid": {
+    "relevancy": 0.96580096456339,
+    "fidelity": 0.9872857412044626,
+    "numbers_in_source": 0.991625594066311,
+    "_tokens": 807
+   },
+   "baseten": {
+    "relevancy": 0.9953904278206259,
+    "fidelity": 0.9626731126558706,
+    "numbers_in_source": 0.9579122720843811,
+    "_tokens": 1043
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.983,
+    "fidelity": 0.976,
+    "numbers_in_source": 0.982
+   },
+   "score": 0.976,
+   "spread": 0.038
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Zhang-et-al-2025-Large-Language-Models-for-Full-/crops/F1.png",
+  "sol": {
+   "id": "F1",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "",
+   "reason": "The full highlighted quote matches, all six numbers agree, and the crop shows higher accuracy for human reviewers but higher F1 for the LLMs."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Zhang-et-al-2025-Large-Language-Models-for-Full-",
+  "id": "F2",
+  "tier": "primary",
+  "statement": "Across the 14 methodological criteria, average advanced reasoning LLM (GPT-5 and GPT-o3) scores correlated strongly with average human reviewer scores, with Pearson r = 0.71 for accuracy and r = 0.95 for F1 in Figure 2.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.977704669384835,
+    "fidelity": 0.1598467845033168,
+    "numbers_in_source": 0.5025055198758271,
+    "table_cell_matches": 0.3593904923503609,
+    "_tokens": 728
+   },
+   "liquid": {
+    "relevancy": 0.8542881659897162,
+    "fidelity": 0.6190476667179856,
+    "numbers_in_source": 0.8162589069207759,
+    "table_cell_matches": 0.6992775085391122,
+    "_tokens": 655
+   },
+   "baseten": {
+    "relevancy": 0.9875683491468141,
+    "fidelity": 0.8175744761936437,
+    "numbers_in_source": 0.8519528019683106,
+    "table_cell_matches": 0.5,
+    "_tokens": 906
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.94,
+    "fidelity": 0.532,
+    "numbers_in_source": 0.724,
+    "table_cell_matches": 0.52
+   },
+   "score": 0.52,
+   "spread": 0.658
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree",
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Zhang-et-al-2025-Large-Language-Models-for-Full-/crops/F2.png",
+  "sol": {
+   "id": "F2",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": true,
+   "overall": "cannot_verify",
+   "unseen": "Figure 2's plotted panels and annotations, including the 14 criteria and the figure-specific F1 correlation.",
+   "reason": "The caption supports a strong correlation and the prose reports accuracy r = 0.71, but the prose gives F1 r = 0.97 and the right-panel annotation needed to verify the figure-specific r = 0.95 is not visible."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Zhang-et-al-2025-Large-Language-Models-for-Full-",
+  "id": "F3",
+  "tier": "primary",
+  "statement": "On randomized exposure assignment, all four GPT models achieved 0.95–0.97 accuracy across basic and detailed prompts (best human reviewer: 0.98) and 0.91–0.94 F1 (best human reviewer: 0.96 in Figure 4), with minimal benefit from detailed prompting.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9916626684751938,
+    "fidelity": 0.8268739053778703,
+    "numbers_in_source": 0.9461926370412055,
+    "table_cell_matches": 0.5985143334689167,
+    "_tokens": 915
+   },
+   "liquid": {
+    "relevancy": 0.9425380333637216,
+    "fidelity": 0.9189035669525095,
+    "numbers_in_source": 0.9690756007024861,
+    "table_cell_matches": 0.8038110840607992,
+    "_tokens": 828
+   },
+   "baseten": {
+    "relevancy": 0.9796676466573412,
+    "fidelity": 0.8670357598021706,
+    "numbers_in_source": 0.7981867777396212,
+    "table_cell_matches": 0.7057850278370112,
+    "_tokens": 1087
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.971,
+    "fidelity": 0.871,
+    "numbers_in_source": 0.904,
+    "table_cell_matches": 0.703
+   },
+   "score": 0.703,
+   "spread": 0.205
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Zhang-et-al-2025-Large-Language-Models-for-Full-/crops/F3.png",
+  "sol": {
+   "id": "F3",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The four-model count, the best human accuracy of 0.98, the full model F1 range of 0.91–0.94, the Figure 4 human F1 of 0.96, and the breakdown by prompt type are not shown.",
+   "reason": "The full highlighted quote matches and supports the 0.95–0.97 accuracy range and minimal benefit from detailed prompting; its F1 comparison is GPT-4o-mini at 0.91–0.92 versus a stated human benchmark of 1.00, not the Figure 4 comparison."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Zhang-et-al-2025-Large-Language-Models-for-Full-",
+  "id": "F4",
+  "tier": "primary",
+  "statement": "On temporal ordering criteria, reasoning models (GPT-5 and GPT-o3) achieved 0.86–0.93 accuracy and 0.85–0.88 F1 (best human reviewer: 0.97–0.99 accuracy, 0.97–0.98 F1), whereas GPT-4o achieved 0.61–0.75 accuracy and 0.61–0.76 F1, and GPT-4o-mini fell to 0.34 accuracy on basic mediator-before-outcome ordering.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9900323048499234,
+    "fidelity": 0.9106389570378486,
+    "numbers_in_source": 0.9786289382969374,
+    "table_cell_matches": 0.6732892284740049,
+    "_tokens": 1261
+   },
+   "liquid": {
+    "relevancy": 0.9180379301353274,
+    "fidelity": 0.937995290042857,
+    "numbers_in_source": 0.9669280789469337,
+    "table_cell_matches": 0.7041167507819428,
+    "_tokens": 1149
+   },
+   "baseten": {
+    "relevancy": 0.9840936082881853,
+    "fidelity": 0.9706877692486436,
+    "numbers_in_source": 0.9324533088603709,
+    "table_cell_matches": 0.679178699175393,
+    "_tokens": 1410
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.964,
+    "fidelity": 0.94,
+    "numbers_in_source": 0.959,
+    "table_cell_matches": 0.686
+   },
+   "score": 0.686,
+   "spread": 0.072
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Zhang-et-al-2025-Large-Language-Models-for-Full-/crops/F4.png",
+  "sol": {
+   "id": "F4",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The best human reviewer's accuracy and F1 ranges and the explicit designation of the mediator-before-outcome criterion as Basic.",
+   "reason": "The full highlighted quote matches and confirms the reported model scores and the direction of the model comparison."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Zhang-et-al-2025-Large-Language-Models-for-Full-",
+  "id": "F5",
+  "tier": "primary",
+  "statement": "On baseline mediator and baseline outcome adjustment, GPT-5 and GPT-o3 achieved 0.94–0.97 accuracy (best human reviewer: 0.98–0.99), compared with 0.89–0.93 for GPT-4o and 0.73–0.78 for GPT-4o-mini.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9879081271697109,
+    "fidelity": 0.9279262639306564,
+    "numbers_in_source": 0.984954926096276,
+    "table_cell_matches": 0.6612502945410207,
+    "_tokens": 918
+   },
+   "liquid": {
+    "relevancy": 0.9108050410931221,
+    "fidelity": 0.9206098227206124,
+    "numbers_in_source": 0.971729967271456,
+    "table_cell_matches": 0.7477435079220746,
+    "_tokens": 832
+   },
+   "baseten": {
+    "relevancy": 0.9890130573694068,
+    "fidelity": 0.9706877692486436,
+    "numbers_in_source": 0.9626731126558706,
+    "table_cell_matches": 0.6224593312018546,
+    "_tokens": 1075
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.963,
+    "fidelity": 0.94,
+    "numbers_in_source": 0.973,
+    "table_cell_matches": 0.677
+   },
+   "score": 0.677,
+   "spread": 0.125
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Zhang-et-al-2025-Large-Language-Models-for-Full-/crops/F5.png",
+  "sol": {
+   "id": "F5",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Figure 3 and the exact accuracy ranges for the best human reviewer (0.98–0.99), GPT-4o (0.89–0.93), and GPT-4o-mini (0.73–0.78).",
+   "reason": "The full highlighted quote matches, gives the 0.94–0.97 range for GPT-5 and GPT-o3, and describes their performance as close to human accuracy and GPT-4o-mini’s as poorer."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Zhang-et-al-2025-Large-Language-Models-for-Full-",
+  "id": "F6",
+  "tier": "primary",
+  "statement": "Across the three covariate-inclusion criteria, GPT-5 and GPT-o3 achieved 0.77–0.82 accuracy and 0.81–0.84 F1 (best human reviewer: 0.95–0.97 accuracy, 0.96–0.98 F1), while GPT-o3 achieved 0.79–0.83 AUC and 0.73–0.78 precision across prompts.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9863228461584245,
+    "fidelity": 0.4385257058512877,
+    "numbers_in_source": 0.8563596092440268,
+    "table_cell_matches": 0.6119849779856308,
+    "_tokens": 1245
+   },
+   "liquid": {
+    "relevancy": 0.9231077461979108,
+    "fidelity": 0.9197608084040443,
+    "numbers_in_source": 0.9517730635659626,
+    "table_cell_matches": 0.7750222748943976,
+    "_tokens": 1137
+   },
+   "baseten": {
+    "relevancy": 0.9859363729567544,
+    "fidelity": 0.9399133498259924,
+    "numbers_in_source": 0.9046505351008906,
+    "table_cell_matches": 0.6224593312018546,
+    "_tokens": 1412
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.965,
+    "fidelity": 0.766,
+    "numbers_in_source": 0.904,
+    "table_cell_matches": 0.67
+   },
+   "score": 0.67,
+   "spread": 0.501
+  },
+  "why_vision": [
+   "checks disagree",
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Zhang-et-al-2025-Large-Language-Models-for-Full-/crops/F6.png",
+  "sol": {
+   "id": "F6",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The GPT-5 and GPT-o3 accuracy and F1 ranges and the best human reviewer's accuracy and F1 ranges.",
+   "reason": "Both highlighted spans match the supplied quotes, and their criterion-specific results support the combined GPT-o3 ranges of 0.79–0.83 AUC and 0.73–0.78 precision."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F6",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "GPT-5 and GPT-o3 accuracy (0.77–0.82) and F1 (0.81–0.84), and the best human reviewer figures (0.95–0.97 accuracy, 0.96–0.98 F1), are not in the crop.",
+   "reason": "Both highlighted spans are complete and match the quotes. Across the three covariate pairs they give GPT-o3 AUC of 0.79–0.83 (0.80–0.82 and 0.79–0.83) and precision of 0.73–0.78 (0.76–0.78 and 0.73–0.77), with GPT-o3 highest and GPT-5 next."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Zhang-et-al-2025-Large-Language-Models-for-Full-",
+  "id": "F7",
+  "tier": "primary",
+  "statement": "Identifying post-exposure controls was highly challenging for LLMs, yielding 0.23–0.37 F1 (best human reviewer: 0.89), 0.15–0.37 precision (best human reviewer: 0.89), 0.06–0.29 PR-AUC, and 0.74–0.93 accuracy (best human reviewer: 0.99).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9829088355935275,
+    "fidelity": 0.4207883165329252,
+    "numbers_in_source": 0.703748332070554,
+    "table_cell_matches": 0.5741483224999455,
+    "_tokens": 1157
+   },
+   "liquid": {
+    "relevancy": 0.9197608084040443,
+    "fidelity": 0.8707216268759937,
+    "numbers_in_source": 0.9658009412594621,
+    "table_cell_matches": 0.777031388960813,
+    "_tokens": 1041
+   },
+   "baseten": {
+    "relevancy": 0.9947798743064417,
+    "fidelity": 0.8933094060543487,
+    "numbers_in_source": 0.8354835371034369,
+    "table_cell_matches": 0.5312093733737563,
+    "_tokens": 1322
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.966,
+    "fidelity": 0.728,
+    "numbers_in_source": 0.835,
+    "table_cell_matches": 0.627
+   },
+   "score": 0.627,
+   "spread": 0.473
+  },
+  "why_vision": [
+   "checks disagree",
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Zhang-et-al-2025-Large-Language-Models-for-Full-/crops/F7.png",
+  "sol": {
+   "id": "F7",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The full LLM F1 range (0.23–0.37) and accuracy range (0.74–0.93), and the best human reviewer's F1 (0.89) and accuracy (0.99), are figure-based values not shown in this crop.",
+   "reason": "All three quoted spans are visible and match, and the crop confirms the LLM precision range (0.15–0.37), the higher human precision (0.89), and the low PR-AUC range (0.06–0.29)."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F7",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": true,
+   "overall": "fail",
+   "unseen": "F1 lower bound 0.23, best human accuracy 0.99 and the upper accuracy bound 0.93 are not in the crop; they would have to come from a table elsewhere.",
+   "reason": "The crop states accuracy was high (>0.86), which contradicts the statement's 0.74 lower accuracy bound. The precision (0.15–0.37, human 0.89) and PR-AUC (0.06–0.29) figures do match, and the direction is right, but the accuracy range cannot stand as written."
+  },
+  "final": "fail"
+ },
+ {
+  "ck": "Zhang-et-al-2025-Large-Language-Models-for-Full-",
+  "id": "F8",
+  "tier": "primary",
+  "statement": "On mediator-outcome linearity assessments, severe class imbalance led to very low F1 scores across models (0.00–0.16; 0.00–0.03 for GPT-5 and GPT-o3) and humans (0.17) as well as low PR-AUC (0.07–0.16), despite 0.91–0.92 accuracy for reasoning models (best human reviewer: 0.93).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9795075118658871,
+    "fidelity": 0.3513267125073142,
+    "numbers_in_source": 0.4000629398520086,
+    "table_cell_matches": 0.70115085657181,
+    "_tokens": 1085
+   },
+   "liquid": {
+    "relevancy": 0.9040090912803838,
+    "fidelity": 0.7089105361540773,
+    "numbers_in_source": 0.8795602432691022,
+    "table_cell_matches": 0.6190477499120243,
+    "_tokens": 973
+   },
+   "baseten": {
+    "relevancy": 0.991422514586288,
+    "fidelity": 0.7772998611746911,
+    "numbers_in_source": 0.8175744761936437,
+    "table_cell_matches": 0.6224593312018546,
+    "_tokens": 1245
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.958,
+    "fidelity": 0.613,
+    "numbers_in_source": 0.699,
+    "table_cell_matches": 0.648
+   },
+   "score": 0.613,
+   "spread": 0.479
+  },
+  "why_vision": [
+   "checks disagree",
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Zhang-et-al-2025-Large-Language-Models-for-Full-/crops/F8.png",
+  "sol": {
+   "id": "F8",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": true,
+   "overall": "fail",
+   "unseen": "The GPT-5 and GPT-o3 F1 range (0.00–0.03), the attribution of 0.91–0.92 accuracy specifically to those models, and the best human reviewer's accuracy (0.93).",
+   "reason": "The highlighted text supports the contrast between low F1 and PR-AUC and high accuracy, but reports LLM F1 scores below 0.10 rather than the finding's upper bound of 0.16."
+  },
+  "dispute": false,
+  "final": "fail"
+ },
+ {
+  "ck": "Zhang-et-al-2025-Large-Language-Models-for-Full-",
+  "id": "F9",
+  "tier": "primary",
+  "statement": "On exposure-mediator interaction assessments, reasoning models (GPT-5 and GPT-o3) achieved moderate F1 scores of 0.53–0.59 and 0.96–0.97 accuracy (best human reviewer: 0.89 F1, 0.99 accuracy), whereas non-reasoning models had much lower F1 (GPT-4o: 0.22–0.26; GPT-4o-mini: 0.03–0.04).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9822277441668114,
+    "fidelity": 0.7846470009557759,
+    "numbers_in_source": 0.9732422814855571,
+    "table_cell_matches": 0.7930928059363126,
+    "_tokens": 1062
+   },
+   "liquid": {
+    "relevancy": 0.879560243269102,
+    "fidelity": 0.7520793433343781,
+    "numbers_in_source": 0.9171639131195839,
+    "table_cell_matches": 0.6379381848753835,
+    "_tokens": 970
+   },
+   "baseten": {
+    "relevancy": 0.9770226300899744,
+    "fidelity": 0.6513548646660542,
+    "numbers_in_source": 0.7549149868676283,
+    "table_cell_matches": 0.5,
+    "_tokens": 1229
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.946,
+    "fidelity": 0.729,
+    "numbers_in_source": 0.882,
+    "table_cell_matches": 0.644
+   },
+   "score": 0.644,
+   "spread": 0.293
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Zhang-et-al-2025-Large-Language-Models-for-Full-/crops/F9.png",
+  "sol": {
+   "id": "F9",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Exact reasoning-model F1 range (0.53–0.59), reasoning-model accuracy (0.96–0.97), best human reviewer accuracy (0.99), and exact F1 ranges for GPT-4o (0.22–0.26) and GPT-4o-mini (0.03–0.04).",
+   "reason": "The complete highlighted quote reports a rounded reasoning-model F1 range of 0.50–0.60 and a best human F1 of 0.89, and supports the ordering of the best human reviewer, reasoning models, and non-reasoning models."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Zhang-et-al-2025-Large-Language-Models-for-Full-",
+  "id": "F10",
+  "tier": "primary",
+  "statement": "On identifying causal mediation methods, detailed prompting substantially increased F1 for GPT-5 (+0.30, from 0.48 to 0.78; accuracy 0.92 to 0.98) and GPT-o3 (+0.35, from 0.19 to 0.54; accuracy 0.65 to 0.94), though all models remained below the best human reviewer (1.00 accuracy and 1.00 F1).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.984364345181649,
+    "fidelity": 0.9247681482153797,
+    "numbers_in_source": 0.9861589157344779,
+    "table_cell_matches": 0.7423339863410392,
+    "_tokens": 1387
+   },
+   "liquid": {
+    "relevancy": 0.9189035406638009,
+    "fidelity": 0.9144907845780351,
+    "numbers_in_source": 0.9786739246258832,
+    "table_cell_matches": 0.7668575607527579,
+    "_tokens": 1263
+   },
+   "baseten": {
+    "relevancy": 0.9890130573694068,
+    "fidelity": 0.9626731126558706,
+    "numbers_in_source": 0.9465966702001757,
+    "table_cell_matches": 0.7310585786300049,
+    "_tokens": 1527
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.964,
+    "fidelity": 0.934,
+    "numbers_in_source": 0.97,
+    "table_cell_matches": 0.747
+   },
+   "score": 0.747,
+   "spread": 0.07
+  },
+  "why_vision": [
+   "flagged: multi_page,number_not_in_pdf_text"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Zhang-et-al-2025-Large-Language-Models-for-Full-/crops/F10.png",
+  "sol": {
+   "id": "F10",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The basic and detailed F1 and accuracy scores for both models, and the comparison with the best human reviewer (1.00 accuracy and 1.00 F1).",
+   "reason": "The full highlighted quote matches and reports the stated F1 gains of +0.30 for GPT-5 and +0.35 for GPT-o3, along with improved accuracy."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Zhang-et-al-2025-Large-Language-Models-for-Full-",
+  "id": "F11",
+  "tier": "primary",
+  "statement": "Across models and prompts, F1 remained modest on assumption discussion (0.44–0.54 vs. 0.98 for best human reviewer; accuracy 0.37–0.71 vs. 0.99) and low on sensitivity analyses (0.08–0.41 vs. 0.89 for best human reviewer; precision 0.04–0.33 vs. 0.80), with minimal gains from detailed prompts.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9898821228472273,
+    "fidelity": 0.9468869642594576,
+    "numbers_in_source": 0.9691005525351959,
+    "table_cell_matches": 0.7354347976575583,
+    "_tokens": 1211
+   },
+   "liquid": {
+    "relevancy": 0.8890181042028081,
+    "fidelity": 0.8745754115542442,
+    "numbers_in_source": 0.9373196027831473,
+    "table_cell_matches": 0.6459092097445989,
+    "_tokens": 1098
+   },
+   "baseten": {
+    "relevancy": 0.9933071490757153,
+    "fidelity": 0.9046505351008906,
+    "numbers_in_source": 0.8933094060543487,
+    "table_cell_matches": 0.5,
+    "_tokens": 1354
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.957,
+    "fidelity": 0.909,
+    "numbers_in_source": 0.933,
+    "table_cell_matches": 0.627
+   },
+   "score": 0.627,
+   "spread": 0.235
+  },
+  "why_vision": [
+   "flagged: multi_page,number_not_in_pdf_text"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Zhang-et-al-2025-Large-Language-Models-for-Full-/crops/F11.png",
+  "sol": {
+   "id": "F11",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The assumption-discussion F1 and accuracy ranges and human benchmarks, and the sensitivity-analysis F1 range and human benchmark, are not shown in this crop.",
+   "reason": "Both highlighted spans are complete and match the supplied quotes, showing minimal gains from detailed prompting and lower model precision (0.04–0.33) than the best human reviewer (0.80)."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Zhang-et-al-2025-Large-Language-Models-for-Full-",
+  "id": "F12",
+  "tier": "primary",
+  "statement": "In sensitivity analyses across the 14 methodological criteria, Claude Sonnet 4 and Gemini 2.5 showed performance patterns broadly similar to the GPT family, with accuracies closely matching GPT-5 and GPT-o3 across most criteria.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9162568141203888,
+    "fidelity": 0.8485143065951981,
+    "numbers_in_source": 0.9146324533935086,
+    "table_cell_matches": 0.5338405790076072,
+    "_tokens": 627
+   },
+   "liquid": {
+    "relevancy": 0.7868847525691391,
+    "fidelity": 0.8127661158748886,
+    "numbers_in_source": 0.8513866672315662,
+    "table_cell_matches": 0.5173326368896567,
+    "_tokens": 562
+   },
+   "baseten": {
+    "relevancy": 0.9046505351008906,
+    "fidelity": 0.8807970779778823,
+    "numbers_in_source": 0.8175744761936437,
+    "table_cell_matches": 0.4073334000459302,
+    "_tokens": 796
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.869,
+    "fidelity": 0.847,
+    "numbers_in_source": 0.861,
+    "table_cell_matches": 0.486
+   },
+   "score": 0.486,
+   "spread": 0.129
+  },
+  "why_vision": [
+   "low check score",
+   "flagged: multi_page,number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Zhang-et-al-2025-Large-Language-Models-for-Full-/crops/F12.png",
+  "sol": {
+   "id": "F12",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": "not applicable",
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The count of 14 methodological criteria is attributed to Figure S9, which is not shown in this crop.",
+   "reason": "Both quoted spans are fully visible and support the finding that Claude Sonnet 4 and Gemini 2.5 had accuracies close to those of GPT-5 and o3 across most criteria."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F12",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The count of 14 methodological criteria is not shown in the crop. The model names Claude Sonnet 4, Gemini 2.5, GPT-5 and o3 do appear. The statement's 'GPT-o3' is the crop's 'o3'.",
+   "reason": "Both highlighted spans are fully visible and match the quotes. They state that Claude Sonnet 4 and Gemini 2.5 showed patterns broadly similar to the GPT family, with accuracies closely matching GPT-5 and o3 across most criteria, which is the direction the finding claims."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Zhang-et-al-2025-Large-Language-Models-for-Full-",
+  "id": "F13",
+  "tier": "primary",
+  "statement": "Qualitative error inspection showed that reasoning models like GPT-5 mainly erred by overinterpreting superficial linguistic cues (such as 'experiment', 'temporal', 'longitudinal', and 'sensitivity analysis') as evidence of methodological rigor, while older models like GPT-4o also exhibited technical misunderstandings such as misclassifying pre-exposure demographics as post-exposure controls.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9802461569174011,
+    "fidelity": 0.7511641464287617,
+    "numbers_in_source": 0.9232409429331975,
+    "_tokens": 600
+   },
+   "liquid": {
+    "relevancy": 0.9683752122900422,
+    "fidelity": 0.5997900298386878,
+    "numbers_in_source": 0.8680967548287383,
+    "_tokens": 543
+   },
+   "baseten": {
+    "relevancy": 0.9770226300899744,
+    "fidelity": 0.8933094060543487,
+    "numbers_in_source": 0.7981867777396212,
+    "_tokens": 738
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.975,
+    "fidelity": 0.748,
+    "numbers_in_source": 0.863
+   },
+   "score": 0.748,
+   "spread": 0.294
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Zhang-et-al-2025-Large-Language-Models-for-Full-/crops/F13.png",
+  "sol": {
+   "id": "F13",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": "not applicable",
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not show “longitudinal” or the exact phrase “sensitivity analysis,” though it does show “sensitivity.”",
+   "reason": "The highlighted passages match the supplied quotes and support the reported contrast between GPT-5 overinterpreting linguistic cues and GPT-4o mistaking pre-exposure covariates for post-exposure controls."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Zhang-et-al-2025-Large-Language-Models-for-Full-",
+  "id": "F14",
+  "tier": "secondary",
+  "statement": "Performance varied substantially across the 7 human reviewers: the top-performing reviewer averaged 97.7% accuracy and 89.3% F1 across criteria (falling to 0.17 F1 on linearity tests), whereas less performant reviewers struggled with both low precision and low recall.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.8872095563287,
+    "fidelity": 0.9810465388790561,
+    "numbers_in_source": 0.9926184583731537,
+    "table_cell_matches": 0.4678077792097873,
+    "_tokens": 877
+   },
+   "liquid": {
+    "relevancy": 0.8145188873376464,
+    "fidelity": 0.9443876885101722,
+    "numbers_in_source": 0.9548587626357637,
+    "table_cell_matches": 0.5374985575107214,
+    "_tokens": 800
+   },
+   "baseten": {
+    "relevancy": 0.7310585786300049,
+    "fidelity": 0.9669140216112958,
+    "numbers_in_source": 0.9525741268224334,
+    "table_cell_matches": 0.7057850278370112,
+    "_tokens": 1056
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.811,
+    "fidelity": 0.964,
+    "numbers_in_source": 0.967,
+    "table_cell_matches": 0.57
+   },
+   "score": 0.57,
+   "spread": 0.238
+  },
+  "why_vision": [
+   "low check score",
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Zhang-et-al-2025-Large-Language-Models-for-Full-/crops/F14.png",
+  "sol": {
+   "id": "F14",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "",
+   "reason": "The highlighted text shows all three quoted spans, confirms all four numerical values, and supports the contrast between the top reviewer's performance and the lower precision and recall of weaker reviewers."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F14",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "",
+   "reason": "All three highlighted spans are fully visible and match the quote. The crop shows 97.7% accuracy, 89.3% F1, 0.17 F1 on linearity tests and seven reviewers. It also supports the contrast between the top reviewer and the less performant reviewers, who had low precision and low recall."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Zhang-et-al-2025-Large-Language-Models-for-Full-",
+  "id": "F15",
+  "tier": "secondary",
+  "statement": "Detailed prompting produced targeted rather than uniform gains: large F1 gains on causal mediation (+0.30 to +0.35), modest gains on temporal ordering (~0.01–0.03 F1; ~0.01–0.06 accuracy), and occasional drops in recall or PR-AUC such as GPT-4o-mini linearity recall (0.93 to 0.03) and GPT-o3 temporal PR-AUC (0.76 to 0.62 and 0.77 to 0.61).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9114594029706518,
+    "fidelity": 0.6608081711999718,
+    "numbers_in_source": 0.7734758003257048,
+    "table_cell_matches": 0.6120769163103753,
+    "_tokens": 1406
+   },
+   "liquid": {
+    "relevancy": 0.8280860048445456,
+    "fidelity": 0.9189035669525095,
+    "numbers_in_source": 0.9126654941503799,
+    "table_cell_matches": 0.8329668939069349,
+    "_tokens": 1288
+   },
+   "baseten": {
+    "relevancy": 0.9046505351008906,
+    "fidelity": 0.9046505351008906,
+    "numbers_in_source": 0.8933094060543487,
+    "table_cell_matches": 0.7057850278370112,
+    "_tokens": 1556
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.881,
+    "fidelity": 0.828,
+    "numbers_in_source": 0.86,
+    "table_cell_matches": 0.717
+   },
+   "score": 0.717,
+   "spread": 0.258
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Zhang-et-al-2025-Large-Language-Models-for-Full-/crops/F15.png",
+  "sol": {
+   "id": "F15",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The exact causal mediation F1 gain (+0.30 to +0.35) is reported separately in Figure 4 and is not visible in the crop.",
+   "reason": "The highlighted quotes match and show modest temporal-ordering gains, improved causal mediation identification, and the stated declines in GPT-4o-mini recall and GPT-o3 PR-AUC."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Zhang-et-al-2025-Large-Language-Models-for-Full-",
+  "id": "F16",
+  "tier": "secondary",
+  "statement": "LLMs performed significantly worse on longer articles: articles in the top accuracy quintile (highest 20%) averaged 623 words, compared with 3,089 words in the bottom accuracy quintile (lowest 20%; two-sample t-test, p < 0.001).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9309276778145271,
+    "fidelity": 0.9841545644523422,
+    "numbers_in_source": 0.995086853590028,
+    "_tokens": 708
+   },
+   "liquid": {
+    "relevancy": 0.7945360810530617,
+    "fidelity": 0.79828460332889,
+    "numbers_in_source": 0.946181222353184,
+    "_tokens": 624
+   },
+   "baseten": {
+    "relevancy": 0.8670357598021706,
+    "fidelity": 0.9740426428022031,
+    "numbers_in_source": 0.9626731126558706,
+    "_tokens": 870
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.864,
+    "fidelity": 0.919,
+    "numbers_in_source": 0.968
+   },
+   "score": 0.864,
+   "spread": 0.186
+  },
+  "why_vision": [
+   "flagged: number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Zhang-et-al-2025-Large-Language-Models-for-Full-/crops/F16.png",
+  "sol": {
+   "id": "F16",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "",
+   "reason": "The full highlighted quote matches and shows that the bottom accuracy quintile averaged 3,089 words versus 623 in the top quintile, a significant difference in mean article length (two-sample t-test, p < 0.001)."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Zhang-et-al-2025-Large-Language-Models-for-Full-",
+  "id": "F17",
+  "tier": "secondary",
+  "statement": "LLM performance did not differ significantly between articles with and without an explicit Methods section (p = 0.8), and publication year showed no significant effect on model accuracy.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.8495327217328449,
+    "fidelity": 0.9704943049344825,
+    "numbers_in_source": 0.9885872952047531,
+    "_tokens": 555
+   },
+   "liquid": {
+    "relevancy": 0.7230130779686816,
+    "fidelity": 0.9431608967215258,
+    "numbers_in_source": 0.9766559102883231,
+    "_tokens": 490
+   },
+   "baseten": {
+    "relevancy": 0.7772998611746911,
+    "fidelity": 0.9770226300899744,
+    "numbers_in_source": 0.9525741268224334,
+    "_tokens": 709
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.783,
+    "fidelity": 0.964,
+    "numbers_in_source": 0.973
+   },
+   "score": 0.783,
+   "spread": 0.127
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Zhang-et-al-2025-Large-Language-Models-for-Full-/crops/F17.png",
+  "sol": {
+   "id": "F17",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "",
+   "reason": "Both quoted spans are fully visible and match the supplied text, which reports no significant difference by Methods section presence (p = 0.8) and no significant effect of publication year on model accuracy."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Zhang-et-al-2025-Large-Language-Models-for-Full-",
+  "id": "F18",
+  "tier": "secondary",
+  "statement": "Model-generated confidence scores exhibited calibration and class-imbalance limitations: on randomization (<20% prevalence), AUC was 0.22–0.62 (basic) and 0.33–0.49 (detailed) and PR-AUC was 0.19–0.40 despite 0.89–0.99 recall and 0.84–0.98 precision; on sensitivity analyses, GPT-4o achieved 0.90–0.93 AUC but only 0.13–0.20 PR-AUC.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9392939548493398,
+    "fidelity": 0.9224797520361465,
+    "numbers_in_source": 0.9667096123125073,
+    "table_cell_matches": 0.44241628604266003,
+    "_tokens": 1368
+   },
+   "liquid": {
+    "relevancy": 0.8197011514403069,
+    "fidelity": 0.9089089111584988,
+    "numbers_in_source": 0.9609111111588469,
+    "table_cell_matches": 0.7770314500803065,
+    "_tokens": 1223
+   },
+   "baseten": {
+    "relevancy": 0.8933094060543487,
+    "fidelity": 0.8933094060543487,
+    "numbers_in_source": 0.9324533088603709,
+    "table_cell_matches": 0.5926665999540697,
+    "_tokens": 1511
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.884,
+    "fidelity": 0.908,
+    "numbers_in_source": 0.953,
+    "table_cell_matches": 0.604
+   },
+   "score": 0.604,
+   "spread": 0.335
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Zhang-et-al-2025-Large-Language-Models-for-Full-/crops/F18.png",
+  "sol": {
+   "id": "F18",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The corresponding supplementary figures and page references are not visible in the crop.",
+   "reason": "All quoted spans are visible and match, and the reported values support the contrast between high operating-point precision and recall and modest PR-AUC for randomization, as well as high AUC but low PR-AUC for GPT-4o on sensitivity analyses."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Zhang-et-al-2025-Large-Language-Models-for-Full-",
+  "id": "F19",
+  "tier": "tertiary",
+  "statement": "The benchmark comprised 180 full-text articles from the 15 highest-impact psychiatry and psychology journals (2013–2018) evaluated across 14 binary criteria in 5 domains, yielding 2,520 binary classifications per model run with varying class imbalance (<20% prevalence for randomization and sparse positives for linearity, sensitivity analysis, and post-exposure control).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.5254798758475913,
+    "fidelity": 0.6674853693855111,
+    "numbers_in_source": 0.93646165377006,
+    "table_cell_matches": 0.48756021727799687,
+    "_tokens": 868
+   },
+   "liquid": {
+    "relevancy": 0.46537633283081287,
+    "fidelity": 0.6244848304018594,
+    "numbers_in_source": 0.9153904042941989,
+    "table_cell_matches": 0.5802189452871933,
+    "_tokens": 769
+   },
+   "baseten": {
+    "relevancy": 0.7772998611746911,
+    "fidelity": 0.9465966702001757,
+    "numbers_in_source": 0.9324533088603709,
+    "table_cell_matches": 0.7981867777396212,
+    "_tokens": 1049
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.589,
+    "fidelity": 0.746,
+    "numbers_in_source": 0.928,
+    "table_cell_matches": 0.622
+   },
+   "score": 0.589,
+   "spread": 0.322
+  },
+  "why_vision": [
+   "low check score",
+   "flagged: multi_page,number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Zhang-et-al-2025-Large-Language-Models-for-Full-/crops/F19.png",
+  "sol": {
+   "id": "F19",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Full-text status, the explicit count of 14 criteria and their grouping into 5 domains, the identification of randomization as the criterion with <20% prevalence, and sparse positives for linearity, sensitivity analysis, and post-exposure control.",
+   "reason": "All three quoted spans are visible and match, supporting the article and journal counts, publication period, binary classification total, and below-20% prevalence for the criterion discussed."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F19",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not show the 14 criteria or the 5 domains (though 2,520 / 180 = 14 is consistent). It also does not name the criterion with <20% prevalence (randomization), or which criteria have sparse positives (linearity, sensitivity analysis, post-exposure control).",
+   "reason": "All three highlighted spans are fully visible and match the quotes, and the values 180, 15 journals, 2013–2018, 2,520 and <20% prevalence appear as stated."
+  },
+  "final": "pass"
+ }
+]

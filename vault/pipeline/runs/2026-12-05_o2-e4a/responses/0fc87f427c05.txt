@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F11",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The Biology-only scope and the definitions of D and R→D are not shown.",
+      "reason": "The highlighted text and all reported scores match Table 4, whose caption identifies the modality conditions; caption alone beats F+C for 4o-mini in both settings, and the best single-modality score is within 0.11 of F+C for every other model and setting."
+    }
+  ]
+}

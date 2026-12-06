@@ -1,0 +1,168 @@
+```json
+{
+  "ratings": [
+    {
+      "signal": "construct-validity",
+      "rating": "some-concerns",
+      "page": 3,
+      "quote_start": "While SCIFACT claims are indeed verifiable assertions about",
+      "quote_end": "SUPPORTS or REFUTES relations to individual claim-abstract pairs.",
+      "locator": "Section 2, Background and task definition",
+      "confidence": "medium"
+    },
+    {
+      "signal": "internal-validity",
+      "rating": "some-concerns",
+      "page": 4,
+      "quote_start": "To obtain examples where an abstract REFUTES a claim,",
+      "quote_end": "the negation process did not introduce severe artifacts.",
+      "locator": "Section 3.2, Claim negation",
+      "confidence": "medium"
+    },
+    {
+      "signal": "external-validity",
+      "rating": "some-concerns",
+      "page": 3,
+      "quote_start": "To ensure that documents in our dataset are of",
+      "quote_end": "to clinical medicine (e.g., JAMA, BMJ).",
+      "locator": "Section 3.1, Data source and corpus construction",
+      "confidence": "high"
+    },
+    {
+      "signal": "statistical-rigor",
+      "rating": "some-concerns",
+      "page": 8,
+      "quote_start": "We evaluate the statistical robustness of our results by",
+      "quote_end": "cannot be attributed to random variation in the dataset.",
+      "locator": "Section 6.2, Results, Table 4",
+      "confidence": "medium"
+    },
+    {
+      "signal": "reproducibility",
+      "rating": "low-risk",
+      "page": 1,
+      "quote_start": "Data and code for this new task are publicly",
+      "quote_end": "fact-checking demo are available at https://scifact.apps.allenai.org.",
+      "locator": "Abstract",
+      "confidence": "high"
+    },
+    {
+      "signal": "baseline-adequacy",
+      "rating": "addressed",
+      "page": 6,
+      "quote_start": "We examine the effects of different training datasets, sentence",
+      "quote_end": "performance of the RATIONALESELECTION and LABELPREDICTION modules.",
+      "locator": "Section 6.1, Table 3",
+      "confidence": "high"
+    },
+    {
+      "signal": "human-baseline",
+      "rating": "not-addressed",
+      "page": 7,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Section 6.2, Table 4",
+      "confidence": "medium"
+    },
+    {
+      "signal": "train-dev-test",
+      "rating": "addressed",
+      "page": 5,
+      "quote_start": "Fold SUPPORTS NOINFO REFUTES All Train 332 304",
+      "quote_end": "Test 100 100 100 300 All 556 516 337 1409",
+      "locator": "Section 3.3, Table 2a",
+      "confidence": "high"
+    },
+    {
+      "signal": "ablation-experiments",
+      "rating": "addressed",
+      "page": 6,
+      "quote_start": "Table 3: Comparison of different training datasets, encoders, and",
+      "quote_end": "The claim-only model cannot select rationales.",
+      "locator": "Section 6.1, Table 3",
+      "confidence": "high"
+    },
+    {
+      "signal": "confidence-intervals",
+      "rating": "addressed",
+      "page": 8,
+      "quote_start": "We evaluate the statistical robustness of our results by",
+      "quote_end": "test set can be found in Appendix B.",
+      "locator": "Section 6.2, Results, Table 4",
+      "confidence": "high"
+    },
+    {
+      "signal": "chance-corrected-metrics",
+      "rating": "partial",
+      "page": 4,
+      "quote_start": "The label agreement is 0.75 Cohen’s κ, comparable",
+      "quote_end": "The resulting Cohen’s κ is 0.71.",
+      "locator": "Section 3.3, Quality",
+      "confidence": "medium"
+    },
+    {
+      "signal": "multiple-comparisons",
+      "rating": "not-addressed",
+      "page": 12,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Appendix B, Statistical analysis",
+      "confidence": "high"
+    },
+    {
+      "signal": "data-leakage",
+      "rating": "not-addressed",
+      "page": 5,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Section 3.3, Table 2a",
+      "confidence": "medium"
+    },
+    {
+      "signal": "statistical-power",
+      "rating": "justified",
+      "page": 3,
+      "quote_start": "SCIFACT is comparable in size to recent scientific datasets",
+      "quote_end": "SciERC (Luan et al., 2018) has 500 annotated abstracts).",
+      "locator": "Section 3, Footnote 3",
+      "confidence": "high"
+    },
+    {
+      "signal": "effect-size",
+      "rating": "partial",
+      "page": 8,
+      "quote_start": "leads to relative improvements of 47% on open SentenceSelection+Label,",
+      "quote_end": "over FEVER alone (Row 6 vs. Row 5).",
+      "locator": "Section 6.2, Results",
+      "confidence": "medium"
+    },
+    {
+      "signal": "exact-p-values",
+      "rating": "not-addressed",
+      "page": 12,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Appendix B, Statistical analysis",
+      "confidence": "high"
+    },
+    {
+      "signal": "spin",
+      "rating": "partial",
+      "page": 9,
+      "quote_start": "Our results indicate that it is possible to train",
+      "quote_end": "reasonable efficacy on real-world claims related to COVID-19.",
+      "locator": "Section 8, Conclusion and future work",
+      "confidence": "medium"
+    },
+    {
+      "signal": "study-type",
+      "rating": "exploratory",
+      "page": 6,
+      "quote_start": "In our experiments, we (1) analyze the performance of",
+      "quote_end": "discuss some modeling challenges presented by the dataset.",
+      "locator": "Section 6, Experiments",
+      "confidence": "high"
+    }
+  ]
+}
+```

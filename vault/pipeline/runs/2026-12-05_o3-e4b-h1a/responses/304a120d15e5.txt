@@ -1,0 +1,301 @@
+```json
+{
+  "checks": [
+    {
+      "node": "E-F1",
+      "details": [
+        {"detail": "Model is VerT5erini", "verdict": "supported", "words": "VERT5ERINI 64.0 73.0 68.2 25.01.9 67.22.9 36.42.2 27.53.2"},
+        {"detail": "Checked biomedical claims against S2ORC abstracts against expert annotations", "verdict": "supported", "words": "279 biomedical claims verified against 500K S2ORC abstracts in SCIFACT-OPEN and 5K abstracts in SCIFACT-ORIG; Human expert annotations"},
+        {"detail": "Scored lower on SciFact-Open than on SciFact-Orig (F1 score: 36.4% vs. 68.2%)", "verdict": "supported", "words": "VERT5ERINI 64.0 73.0 68.2 25.01.9 67.22.9 36.42.2 27.53.2; Model performance drops by 15 to 30 F1 on SCIFACT-OPEN relative to SCIFACT-ORIG"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F2",
+      "details": [
+        {"detail": "Model is ParagraphJoint", "verdict": "supported", "words": "PARAGRAPHJOINT 75.8 63.5 69.1 54.73.2 46.53.5 50.32.7 40.53.1"},
+        {"detail": "Checked biomedical claims against S2ORC abstracts against expert annotations", "verdict": "supported", "words": "279 biomedical claims verified against 500K S2ORC abstracts in SCIFACT-OPEN and 5K abstracts in SCIFACT-ORIG; Human expert annotations"},
+        {"detail": "Scored lower on SciFact-Open than on SciFact-Orig (F1 score: 50.3% vs. 69.1%)", "verdict": "supported", "words": "PARAGRAPHJOINT 75.8 63.5 69.1 54.73.2 46.53.5 50.32.7 40.53.1"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F3",
+      "details": [
+        {"detail": "Model is MultiVerS checking biomedical claims against S2ORC abstracts and expert annotations", "verdict": "supported", "words": "MULTIVERS 73.8 71.2 72.5 73.62.9 40.73.3 52.43.0 44.93.7; 279 biomedical claims verified against 500K S2ORC abstracts"},
+        {"detail": "Had the highest F1 score on SciFact-Open", "verdict": "supported", "words": "MULTIVERS achieves the highest F1 and average precision on SCIFACT-OPEN at 52.4 F1"},
+        {"detail": "Scored lower on SciFact-Open than on SciFact-Orig (F1 score: 52.4% vs. 72.5%)", "verdict": "supported", "words": "MULTIVERS 73.8 71.2 72.5 73.62.9 40.73.3 52.43.0 44.93.7"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F4",
+      "details": [
+        {"detail": "Model is MultiVerS10 checking biomedical claims against S2ORC abstracts and expert annotations", "verdict": "supported", "words": "MULTIVERS10 63.0 73.0 67.6 49.63.0 53.03.7 51.32.4 43.43.4; 279 biomedical claims verified against 500K S2ORC abstracts"},
+        {"detail": "Scored lower on SciFact-Open than on SciFact-Orig (F1 score: 51.3% vs. 67.6%)", "verdict": "supported", "words": "MULTIVERS10 63.0 73.0 67.6 49.63.0 53.03.7 51.32.4 43.43.4"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F5",
+      "details": [
+        {"detail": "Model is ARSJoint checking biomedical claims against S2ORC abstracts and expert annotations", "verdict": "supported", "words": "ARSJOINT ∗ 72.2 70.3 71.2 46.12.9 37.63.4 41.42.7 -; 279 biomedical claims verified against 500K S2ORC abstracts"},
+        {"detail": "Did not contribute to the SciFact-Open evidence pool", "verdict": "supported", "words": "since ARSJOINT was not used for data collection."},
+        {"detail": "Scored lower on SciFact-Open than on SciFact-Orig (F1 score: 41.4% vs. 71.2%)", "verdict": "supported", "words": "ARSJOINT ∗ 72.2 70.3 71.2 46.12.9 37.63.4 41.42.7 -"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F6",
+      "details": [
+        {"detail": "Five models: ParagraphJoint, VerT5erini, MultiVerS, MultiVerS10, and ARSJoint", "verdict": "supported", "words": "Five claim verification models: PARAGRAPHJOINT, VERT5ERINI, MULTIVERS, MULTIVERS10, ARSJOINT"},
+        {"detail": "Agreed less on which S2ORC abstracts provided evidence when abstracts were newly added than when they were in SciFact-Orig", "verdict": "supported", "words": "Overlap is relatively high (≥ 0.5) for predictions involving abstracts that were found in SCIFACT-ORIG, and is much lower (≤ 0.2) on abstracts added in SCIFACT-OPEN."},
+        {"detail": "Jaccard similarity: 0.04-0.20 (newly added) vs. 0.51-0.77 (SciFact-Orig)", "verdict": "supported", "words": "SCIFACT-ORIG abstracts (0.51 to 0.77, all at least 0.5) ... newly added SCIFACT-OPEN abstracts (0.04 to 0.20, all at most 0.2)"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F7",
+      "details": [
+        {"detail": "Pooling predictions for 279 claims across 500K S2ORC medicine and biology abstracts", "verdict": "supported", "words": "279 500K 209 251 460; S2ORC medicine/biology abstracts"},
+        {"detail": "Expanded the human reference set beyond SciFact-Orig (251 new evidence pairs vs. 209 original pairs; 460 total)", "verdict": "supported", "words": "279 500K 209 251 460; 460 total ECAPs (209 from SCIFACT-ORIG and 251 newly discovered via pooling)"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F8",
+      "details": [
+        {"detail": "Human raters judged 732 pooled claim-abstract pairs with 34.3% containing evidence overall", "verdict": "supported", "words": "All 732 251 34.3"},
+        {"detail": "Found evidence more often in picks shared by multiple systems than in solo picks (29.2% for one, 47.3% for two, 45.5% for three, 60.0% for four)", "verdict": "supported", "words": "1 528 154 29.2; 2 150 71 47.3; 3 44 20 45.5; 4 10 6 60.0"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F9",
+      "details": [
+        {"detail": "VERT5ERINI's top-50 search on the 209 known SciFact-Orig evidence pairs", "verdict": "supported", "words": "VERT5ERINI retrieval (k=50); We set k = 50 for abstract retrieval.; ECAPs 209 187 (89%) 171 (82%)"},
+        {"detail": "Recovered more known pairs than the prediction pool would have sent for human annotation (187, or 89%, vs. 171, or 82%)", "verdict": "supported", "words": "ECAPs 209 187 (89%) 171 (82%)"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F10",
+      "details": [
+        {"detail": "Human raters found more evidence in each system's highest-confidence picks than in an equally deep extension", "verdict": "supported", "words": "Annotating the 50 most-confident CAPs per system leads to the discovery of 83 ECAPs, while increasing pool depth from 200 to 250 yields 24 new ECAPs—a more than three-fold decrease."},
+        {"detail": "83 new pairs at depth 50 vs. 24 from depth 200 to 250", "verdict": "supported", "words": "50 most-confident CAPs per system leads to the discovery of 83 ECAPs, while increasing pool depth from 200 to 250 yields 24 new ECAPs"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F11",
+      "details": [
+        {"detail": "Five claim verification models evaluated at pool depth 250 vs. 225 predictions per system", "verdict": "supported", "words": "Five claim verification models evaluated across pool depths d=0 to 250; increasing the pool depth from d = 225 to d = 250"},
+        {"detail": "Each model's F1 score changed by less than 2%", "verdict": "supported", "words": "changes the F1 score of each model by less than 2%"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F12",
+      "details": [
+        {"detail": "VERT5ERINI and MULTIVERS remained sensitive when four rather than three systems supplied the pool", "verdict": "supported", "words": "adding a fourth system still leads a 10% change in F1 score for VERT5ERINI and MULTIVERS (Appendix D)."},
+        {"detail": "Text reports 10% relative change in F1 score for both", "verdict": "supported", "words": "adding a fourth system still leads a 10% change in F1 score for VERT5ERINI and MULTIVERS"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F13",
+      "details": [
+        {"detail": "Claim verifiers scored lower when excluded from the human annotation pool", "verdict": "supported", "words": "VERT5ERINI 36.4 30.5 -16.3; PARAGRAPHJOINT 50.3 42.3 -15.9; MULTIVERS 52.4 51.6 -1.5; MULTIVERS10 51.3 43.7 -14.7"},
+        {"detail": "F1 scores: VERT5ERINI 36.4 to 30.5; PARAGRAPHJOINT 50.3 to 42.3; MULTIVERS10 51.3 to 43.7; MULTIVERS 52.4 to 51.6", "verdict": "supported", "words": "VERT5ERINI 36.4 30.5 -16.3; PARAGRAPHJOINT 50.3 42.3 -15.9; MULTIVERS 52.4 51.6 -1.5; MULTIVERS10 51.3 43.7 -14.7"},
+        {"detail": "ARSJoint scored 41.4 and was never pooled", "verdict": "supported", "words": "ARSJoint - 41.4 -"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F14",
+      "details": [
+        {"detail": "VERT5ERINI retrieved 50 abstracts per claim", "verdict": "supported", "words": "VERT5ERINI retrieval system (BM25 + MS-MARCO neural re-ranker) with k=50"},
+        {"detail": "Retrieved 50 abstracts per claim 'for human review'", "verdict": "partly", "words": "ECAPs discovered via pooling across 279 claims and 500K abstracts (the 50 retrieved abstracts per claim fed the verifiers and pooling, rather than all 50 being sent directly for human review)"},
+        {"detail": "Raters found more evidence pairs near the top than near the cutoff (159 in the top 10 vs. 11 at ranks 40-50)", "verdict": "supported", "words": "the great majority of evidentiary abstracts have retrieval ranks of 20 or better, and very few have ranks worse than 40.; 159 discovered ECAPs were ranked in the top 10 ... only 11 had ranks between 40 and 50"}
+      ],
+      "overall": "minor",
+      "fix": "Change 'for human review' to 'as candidates for pooling' so it is clear humans reviewed the pooled predictions rather than all 50 retrieved abstracts per claim."
+    },
+    {
+      "node": "E-F15",
+      "details": [
+        {"detail": "Five claim verifiers more often missed or overcalled evidence than reversed human labels for support or refutation", "verdict": "supported", "words": "Models rarely confuse SUPPORTS with REFUTES; much more commonly, they either mistake irrelevant abstracts for evidence or fail to identify relevant abstracts."},
+        {"detail": "6-21 reversals per direction per model", "verdict": "supported", "words": "6 to 21 instances per off-diagonal cell"},
+        {"detail": "False support labels: VERT5ERINI 578 vs. MULTIVERS 33", "verdict": "partly", "words": "VerT5erini NEI->SUPPORT false positives: 578; MultiVerS NEI->SUPPORT false positives: 33 (numbers are specifically NEI-to-SUPPORT false positives, not all false support labels including CONTRADICT-to-SUPPORT)"}
+      ],
+      "overall": "minor",
+      "fix": "Specify 'false support labels on irrelevant (NEI) abstracts: VERT5ERINI 578 vs. MULTIVERS 33'."
+    },
+    {
+      "node": "E-F16",
+      "details": [
+        {"detail": "Human annotations for 279 SciFact-Open claims concentrated half the evidence pairs in 34 claims", "verdict": "supported", "words": "We find that evidence is distributed unequally; half of all ECAPs are allocated to 34 highly-studied claims (12% of all claims in the dataset)."},
+        {"detail": "Pairs found by pooling were even more concentrated (14 claims for half of pooled evidence alone)", "verdict": "supported", "words": "14 claims account for 50% of the ECAPs discovered via pooling."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F17",
+      "details": [
+        {"detail": "Comparison between SciFact-Open claims with at least 4 pooled evidence pairs vs. claims with none", "verdict": "supported", "words": "SCIFACT-OPEN claims with >=4 new pooled ECAPs vs. claims with 0 new pooled ECAPs"},
+        {"detail": "Shorter claims: 10.5 vs. 14.1 tokens", "verdict": "supported", "words": "Avg. claim length (tokens) 14.1 10.5"},
+        {"detail": "Named fewer entities: 1.7 vs. 2.3 entities per claim", "verdict": "supported", "words": "Avg. entities / claim 2.3 1.7"},
+        {"detail": "Better-studied entities: median 198K vs. 49K PubMed documents", "verdict": "supported", "words": "Median PubMed results 49K 198K"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F18",
+      "details": [
+        {"detail": "Human raters examined 206 pooled SciFact-Open pairs", "verdict": "supported", "words": "We find that 91 / 206 (44%) of the examined CAPs exhibit some form of specificity mismatch."},
+        {"detail": "More matched the claim's scope than mismatched (115 matches vs. 91 mismatches, or 44%)", "verdict": "supported", "words": "Evidence matches claim 115; 91 / 206 (44%)"},
+        {"detail": "Breakdown: 53 more specific, 18 more general, 20 closely related", "verdict": "supported", "words": "Evidence more specific than claim 53; Evidence more general than claim 18; Evidence closely related to claim 20"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F19",
+      "details": [
+        {"detail": "Human raters in SciFact-Open found evidence broader than the claim more often for less-studied claims than for well-studied claims (15 vs. 3 evidence pairs)", "verdict": "supported", "words": "Evidence more general than claim 3 15"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F20",
+      "details": [
+        {"detail": "Human raters found both supporting and refuting abstracts for a minority of SciFact-Open claims with at least 2 evidence pairs (16 of 81 claims, or 20%)", "verdict": "supported", "words": "Of the 81 claims in SCIFACT-OPEN with at least 2 ECAPs, 16 of them (20%) have conflicting evidence."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F21",
+      "details": [
+        {"detail": "MULTIVERS10 led pooled models on well-studied SciFact-Open claims against human labels", "verdict": "supported", "words": "MULTIVERS10 59.3 42.3 49.4 38.6 44.8 63.5 52.6 52.7"},
+        {"detail": "F1 scores: MULTIVERS10 49.4 vs. PARAGRAPHJOINT 46.8, VERT5ERINI 42.7, MULTIVERS 34.7; nonpooled ARSJOINT 28.1", "verdict": "supported", "words": "MULTIVERS10 ... 49.4; PARAGRAPHJOINT ... 46.8; VERT5ERINI ... 42.7; MULTIVERS ... 34.7; ARSJOINT ∗ ... 28.1"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F22",
+      "details": [
+        {"detail": "MULTIVERS led pooled models on less-studied SciFact-Open claims against human labels", "verdict": "supported", "words": "MULTIVERS 76.1 22.5 34.7 33.6 72.7 58.4 64.8 56.9"},
+        {"detail": "F1 scores: MULTIVERS 64.8 vs. PARAGRAPHJOINT 53.2, MULTIVERS10 52.6, VERT5ERINI 32.1; nonpooled ARSJOINT 51.7", "verdict": "supported", "words": "MULTIVERS ... 64.8; PARAGRAPHJOINT ... 53.2; MULTIVERS10 ... 52.6; VERT5ERINI ... 32.1; ARSJOINT* ... 51.7"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C1a",
+      "details": [
+        {"detail": "Scientific claim verifiers perform substantially worse when searching large, open-domain collections", "verdict": "supported", "words": "the performance of existing models declines substantially when evaluated on SCIFACT-OPEN"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C1b",
+      "details": [
+        {"detail": "Current scientific claim verifiers appear unready for use at scale", "verdict": "supported", "words": "suggesting that current claim verification systems are not yet ready for deployment at scale."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C2",
+      "details": [
+        {"detail": "Claim verification benchmarks built from a small pool of systems can still reveal meaningful performance gaps", "verdict": "supported", "words": "our results suggest that though further improvements are possible, SCIFACT-OPEN is still useful as a test collection and is able to discern substantive performance differences across models."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C3",
+      "details": [
+        {"detail": "Training ratios of irrelevant to relevant examples can matter more than model design for open-domain claim verification", "verdict": "supported", "words": "indicating that negative sampling has a larger impact on model generalization behavior than does model architecture."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C4",
+      "details": [
+        {"detail": "New and existing claim verifiers are more fairly compared when neither contributes evidence to its own test", "verdict": "supported", "words": "Overall, for fair model comparisons, the performance of new models should be compared against the “Excluded” performance of models used for data collection."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V1",
+      "details": [
+        {"detail": "Pooling predictions from fewer systems than typical TREC evaluations may leave the human evidence reference incomplete", "verdict": "supported", "words": "We adopt TREC-style pooling in our setting with substantially fewer systems than what is typically pooled in TREC competitions, which may lead to greater uncertainty in our test collection."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V2",
+      "details": [
+        {"detail": "The benchmark reused claims from the original SciFact test set and added no new claims", "verdict": "supported", "words": "In the context of this paper, we derive all claims from the original SCIFACT test collection, and do not provide additional claims."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V3",
+      "details": [
+        {"detail": "A single retrieval system supplied all candidate abstracts for the annotation pool", "verdict": "supported", "words": "Finally, we rely on a single retrieval system to identify candidate abstracts."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V4",
+      "details": [
+        {"detail": "ARSJOINT did not contribute predictions to the human annotation pool, so its scores are not directly comparable to pooled models' scores", "verdict": "supported", "words": "The results for ARSJOINT are not comparable with the other systems, since ARSJOINT was not used for data collection."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V5",
+      "details": [
+        {"detail": "The benchmark scored abstract-level labels without checking which sentences justified those labels", "verdict": "supported", "words": "Due to the expense of collecting rationale annotations, in this work we do not require rationales; we evaluate using the abstract-level label-only F1 metric described in Wadden et al. (2020)."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V6",
+      "details": [
+        {"detail": "Missing S2ORC source metadata led the authors to exclude 21 original test claims", "verdict": "supported", "words": "As mentioned in §3, we removed 21 claims from the SCIFACT-ORIG test set when constructing SCIFACT-OPEN, leaving 279 claims.; because of missing S2ORC source metadata"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    }
+  ]
+}
+```

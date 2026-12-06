@@ -1,0 +1,366 @@
+```json
+{
+  "ratings": [
+    {
+      "signal": "tripod-1",
+      "rating": "fully",
+      "page": 1,
+      "quote_start": "SPIRIT-CONSORT-ELM: Element-Level Assessment of Randomized Controlled",
+      "quote_end": "Trial Reporting Using Large Language Models",
+      "locator": "Title",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-3a",
+      "rating": "fully",
+      "page": 5,
+      "quote_start": "Previous research largely frames reporting completeness as a binary determination",
+      "quote_end": "SPIRIT and CONSORT checklist items comprise multiple distinct elements.",
+      "locator": "Introduction",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-3b",
+      "rating": "fully",
+      "page": 25,
+      "quote_start": "For authors, this granularity can produce more actionable feedback by",
+      "quote_end": "more precise adherence screening by pinpointing incomplete RCT details.",
+      "locator": "Conclusions",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-4",
+      "rating": "fully",
+      "page": 6,
+      "quote_start": "In this study, we assess the completeness of RCT publications",
+      "quote_end": "completeness of RCT publications at the element level.",
+      "locator": "Introduction",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5a",
+      "rating": "fully",
+      "page": 6,
+      "quote_start": "We curated SPIRIT-CONSORT-ELM (Element), an expert-annotated dataset in which",
+      "quote_end": "for 200 articles (100 protocol-results pairs) from SPIRIT-CONSORT-TM.",
+      "locator": "Introduction",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5b",
+      "rating": "fully",
+      "page": 14,
+      "quote_start": "Across the dataset, annotators explicitly responded to 9,892 questions out",
+      "quote_end": "out of 19,500 potential questions (51%) (Table 2).",
+      "locator": "Results, Table 2",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5c",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-5d",
+      "rating": "fully",
+      "page": 9,
+      "quote_start": "Importantly, annotators provided a response for a question only if",
+      "quote_end": "“Not applicable” or “No text to assess”, as appropriate.",
+      "locator": "Methods",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5e",
+      "rating": "fully",
+      "page": 9,
+      "quote_start": "When no relevant text was annotated or the triggering condition",
+      "quote_end": "“Not applicable” or “No text to assess”, as appropriate.",
+      "locator": "Methods",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6a",
+      "rating": "fully",
+      "page": 12,
+      "quote_start": "We used two base LLMs: GPT-5 and the open-weight model",
+      "quote_end": "Qwen-2.5 (qwen2.5-72b-instruct) under identical experimental conditions.",
+      "locator": "Methods",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6b",
+      "rating": "fully",
+      "page": 10,
+      "quote_start": "Our approach includes three core components: (1) evidence retrieval",
+      "quote_end": "selected from the training set via sentence embedding similarity.",
+      "locator": "Methods",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6c",
+      "rating": "partial",
+      "page": 11,
+      "quote_start": "We evaluated two prompting strategies. First, we incorporated a zero-shot",
+      "quote_end": "each question instead of using the hand-crafted prompt template.",
+      "locator": "Methods",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6d",
+      "rating": "fully",
+      "page": 11,
+      "quote_start": "We instructed the model to select from the provided answer",
+      "quote_end": "and constrained the outputs to structured responses.",
+      "locator": "Methods, Figure 1",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6e",
+      "rating": "not-applicable",
+      "page": 11,
+      "quote_start": "We instructed the model to select from the provided answer",
+      "quote_end": "and constrained the outputs to structured responses.",
+      "locator": "Methods",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-7a",
+      "rating": "fully",
+      "page": 13,
+      "quote_start": "As primary evaluation metrics for LLM-based element-level reporting assessment, we",
+      "quote_end": "proportion of model predictions that matched expert annotations.",
+      "locator": "Methods",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7b",
+      "rating": "partial",
+      "page": 13,
+      "quote_start": "In addition to performance metrics, we also measured the average",
+      "quote_end": "and the cost per article to assess practical feasibility.",
+      "locator": "Methods",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-7c",
+      "rating": "fully",
+      "page": 6,
+      "quote_start": "Model performance was validated against expert annotations using F1 score,",
+      "quote_end": "using F1 score, accuracy, and Gwet’s AC1.",
+      "locator": "Introduction",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7d",
+      "rating": "fully",
+      "page": 7,
+      "quote_start": "As in SPIRIT-CONSORT-TM, we excluded some checklist items (e.g., background",
+      "quote_end": "the experts also developed question-specific instructions.",
+      "locator": "Methods",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7e",
+      "rating": "fully",
+      "page": 13,
+      "quote_start": "We used a majority class baseline for comparison with LLM",
+      "quote_end": "test set and assigned to all corresponding test instances.",
+      "locator": "Methods",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-8a",
+      "rating": "fully",
+      "page": 7,
+      "quote_start": "To ensure consistent interpretation and annotation, the experts also developed",
+      "quote_end": "the experts also developed question-specific instructions.",
+      "locator": "Methods",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-8b",
+      "rating": "fully",
+      "page": 15,
+      "quote_start": "Inter-annotator agreement was assessed using 50 double-annotated articles (25 pairs).",
+      "quote_end": "(SD=0.219) and a median of 0.821 (IQR=0.251).",
+      "locator": "Results",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-8c",
+      "rating": "fully",
+      "page": 7,
+      "quote_start": "Three experts in epidemiology and meta-research (XY, AWB, and EM-W)",
+      "quote_end": "and have extensive experience evaluating reporting completeness.",
+      "locator": "Methods",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-9a",
+      "rating": "fully",
+      "page": 11,
+      "quote_start": "Rather than construct separate LLM prompts for each question, we",
+      "quote_end": "and (6) response format description (Figure 1, orange region).",
+      "locator": "Methods, Figure 1",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-9b",
+      "rating": "fully",
+      "page": 11,
+      "quote_start": "Prompt development was carried out using a small validation subset",
+      "quote_end": "5 randomly selected article pairs from the training split.",
+      "locator": "Methods",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-10",
+      "rating": "not-applicable",
+      "page": 10,
+      "quote_start": "We formulated element-level reporting assessment as a machine reading comprehension",
+      "quote_end": "structured questions based on evidence drawn from RCT publications.",
+      "locator": "Methods",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-11",
+      "rating": "not-applicable",
+      "page": 12,
+      "quote_start": "We accessed GPT-5 through API and ran an 8-bit quantized",
+      "quote_end": "using llama.cpp on a single NVIDIA H100 GPU.",
+      "locator": "Methods",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-12",
+      "rating": "fully",
+      "page": 15,
+      "quote_start": "Qwen-2.5, run on a local server, incurs no API cost,",
+      "quote_end": "(2.98 additional minutes per article) and incurs electricity costs.",
+      "locator": "Results, Table 3",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-13",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14a",
+      "rating": "fully",
+      "page": 26,
+      "quote_start": "This work was supported by the National Library of Medicine",
+      "quote_end": "of Health under the award number R01LM014079.",
+      "locator": "Acknowledgments",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14b",
+      "rating": "fully",
+      "page": 25,
+      "quote_start": "The authors declare no conflicts of interest.",
+      "quote_end": "The authors declare no conflicts of interest.",
+      "locator": "Competing interests",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14c",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14d",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14e",
+      "rating": "fully",
+      "page": 26,
+      "quote_start": "The data and code used for all experiments and analyses",
+      "quote_end": "and analyses are publicly available at https://osf.io/kznx4/.",
+      "locator": "Data and code availability",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14f",
+      "rating": "fully",
+      "page": 26,
+      "quote_start": "The data and code used for all experiments and analyses",
+      "quote_end": "and analyses are publicly available at https://osf.io/kznx4/.",
+      "locator": "Data and code availability",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-15",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-16a",
+      "rating": "fully",
+      "page": 14,
+      "quote_start": "Across the dataset, annotators explicitly responded to 9,892 questions out",
+      "quote_end": "out of 19,500 potential questions (51%) (Table 2).",
+      "locator": "Results, Table 2",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-16b",
+      "rating": "partial",
+      "page": 13,
+      "quote_start": "Table 2 provides high-level descriptive statistics for the SPIRIT-CONSORT-ELM dataset.",
+      "quote_end": "are “check-one”and 34 (29%) are “check-all-that-apply” questions.",
+      "locator": "Results, Table 2",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-16c",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-16d",
+      "rating": "fully",
+      "page": 12,
+      "quote_start": "All evaluations were conducted on the test split of SPIRIT-CONSORT-TM",
+      "quote_end": "(20 protocol–results pairs) to ensure consistency and avoid data leakage.",
+      "locator": "Methods",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-18",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    }
+  ]
+}
+```

@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F12",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": false,
+      "direction_right": true,
+      "overall": "cannot_verify",
+      "unseen": "Basic prompting setting and full set of model rows needed to confirm the minimum and maximum.",
+      "reason": "The crop shows both quoted rows, the 0.7 threshold, and the reported lucky-recovery pattern, but the table header is cut off, so the 15.3 and 25.3 values cannot be verified against the labeled Lucky column."
+    }
+  ]
+}

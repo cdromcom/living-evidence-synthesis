@@ -1,0 +1,22 @@
+```json
+{"ratings": [
+{"signal": "construct-validity", "rating": "some-concerns", "page": 5, "quote_start": "Further, we pair each claim with an unassociated figure", "quote_end": "where there is no connection between them (NEUTRAL).", "locator": "Section 3.4 Dataset Statistics", "confidence": "medium"},
+{"signal": "internal-validity", "rating": "some-concerns", "page": 9, "quote_start": "Due to the difficulty of creating data that VLMs", "quote_end": "we are unable to train models for this task.", "locator": "Limitations", "confidence": "medium"},
+{"signal": "external-validity", "rating": "some-concerns", "page": 9, "quote_start": "Our work only investigates English-language documents and this", "quote_end": "the generalizability of our findings to other languages,", "locator": "Limitations", "confidence": "medium"},
+{"signal": "statistical-rigor", "rating": "high-risk", "page": 6, "quote_start": "Results show that reasoning leads to improvements", "quote_end": "Llava-Next, but the gains are rather small.", "locator": "Section 5 Results, Table 1", "confidence": "medium"},
+{"signal": "reproducibility", "rating": "some-concerns", "page": 17, "quote_start": "We present the exact prompts used for different", "quote_end": "Figure 11, Figure 12 and Figure 13.", "locator": "Appendix G Prompts Used", "confidence": "medium"},
+{"signal": "baseline-adequacy", "rating": "partial", "page": 5, "quote_start": "We conduct the aforementioned evaluation on a set", "quote_end": "a set of 12 different vision-language models (VLMs):", "locator": "Section 4.2 Models", "confidence": "medium"},
+{"signal": "human-baseline", "rating": "not-addressed", "page": null, "quote_start": "none", "quote_end": "", "locator": "Section 5 Results", "confidence": "high"},
+{"signal": "train-dev-test", "rating": "partial", "page": 14, "quote_start": "These papers are not part of the MUSCICLAIMS", "quote_end": "not part of the MUSCICLAIMS evaluation set.", "locator": "Appendix E.2 Few-Shot Experiments, footnote 7", "confidence": "medium"},
+{"signal": "ablation-experiments", "rating": "addressed", "page": 7, "quote_start": "First, we provide models gold information about which", "quote_end": "with the claim as a textual hint (TH→R→D).", "locator": "Section 6 Diagnostics Results, Figure 2", "confidence": "high"},
+{"signal": "confidence-intervals", "rating": "not-addressed", "page": null, "quote_start": "none", "quote_end": "", "locator": "Section 5 Results, Table 1", "confidence": "high"},
+{"signal": "chance-corrected-metrics", "rating": "partial", "page": 5, "quote_start": "Therefore, MUSCICLAIMS contains 1515 data points balanced equally", "quote_end": "1515 data points balanced equally across 3 class labels.", "locator": "Section 3.4 Dataset Statistics", "confidence": "low"},
+{"signal": "multiple-comparisons", "rating": "not-addressed", "page": null, "quote_start": "none", "quote_end": "", "locator": "Section 5 Results", "confidence": "high"},
+{"signal": "data-leakage", "rating": "unresolved", "page": 9, "quote_start": "Due to the difficulty of creating data that VLMs", "quote_end": "we are unable to train models for this task.", "locator": "Limitations", "confidence": "medium"},
+{"signal": "statistical-power", "rating": "not-justified", "page": 7, "quote_start": "These experiments are performed over a randomly", "quote_end": "subset (n=101) of class-balanced data points.", "locator": "Section 6 Diagnostics Results", "confidence": "medium"},
+{"signal": "effect-size", "rating": "partial", "page": 7, "quote_start": "There is a notable drop in performance for", "quote_end": "in CoT abilities of open-source models for claim verification.", "locator": "Section 5 Results", "confidence": "medium"},
+{"signal": "exact-p-values", "rating": "not-addressed", "page": null, "quote_start": "none", "quote_end": "", "locator": "Section 5 Results", "confidence": "high"},
+{"signal": "spin", "rating": "partial", "page": 7, "quote_start": "Model performance deteriorates when localizing before reasoning (I→R→D)", "quote_end": "as compared to reasoning over the entire figure (R→D).", "locator": "Section 6 Diagnostics Results, Table 2", "confidence": "medium"},
+{"signal": "study-type", "rating": "exploratory", "page": null, "quote_start": "none", "quote_end": "", "locator": "Section 4 Experimental Setup", "confidence": "high"}
+]}
+```

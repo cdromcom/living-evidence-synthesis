@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F8",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The column headers, table and page identifiers, and the details identifying the model as fine-tuned Galactica-mini are not visible.",
+      "reason": "The full quoted row is visible, and all five percentages match in order; the finding makes no directional comparison."
+    }
+  ]
+}

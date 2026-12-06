@@ -1,0 +1,76 @@
+{
+  "ratings": [
+    {
+      "signal": "spin",
+      "rating": "partial",
+      "page": 2,
+      "quote_start": "ChatGPT is currently unable to reliably assess risk of",
+      "quote_end": "avoid using ChatGPT to perform risk of bias assessments.",
+      "locator": "Abstract, Conclusion",
+      "reason": "The caution against replacing reviewers is supported, but the abstract generalizes from low agreement with Cochrane reviewers under three tested prompts to a broader claim about ChatGPT’s ability."
+    },
+    {
+      "signal": "tripod-1",
+      "rating": "fully",
+      "page": 1,
+      "quote_start": "ChatGPT for assessing risk of bias of randomized trials",
+      "quote_end": "trials using the RoB 2.0 tool: A methods study",
+      "locator": "Title",
+      "reason": "The title names ChatGPT, identifies the task as assessing bias in randomized trials with RoB 2.0, and frames the work as a methods study."
+    },
+    {
+      "signal": "tripod-5e",
+      "rating": "partial",
+      "page": 7,
+      "quote_start": "In our primary analysis, we excluded ratings of uncertain",
+      "quote_end": "ratings to affect estimates of reliability.",
+      "locator": "Methods, Agreement between ChatGPT and consensus-based risk of bias assessments",
+      "reason": "The paper describes eligibility exclusions and how uncertain ratings were handled, but does not quantify those ratings or identify which analyses they affected."
+    },
+    {
+      "signal": "tripod-6d",
+      "rating": "fully",
+      "page": 5,
+      "quote_start": "All prompts asked ChatGPT to judge risk of bias",
+      "quote_end": "or high risk of bias—consistent with RoB 2.0 guidance (5).",
+      "locator": "Methods, ChatGPT prompts",
+      "reason": "The paper specifies the ordinal rating categories and explains that ratings were compared using weighted kappa and that justifications for discrepant judgments were reviewed qualitatively."
+    },
+    {
+      "signal": "tripod-8b",
+      "rating": "partial",
+      "page": 4,
+      "quote_start": "We define consensus-based as two reviewers agreeing on",
+      "quote_end": "agreeing on the final risk of bias judgments.",
+      "locator": "Methods, Eligibility criteria",
+      "reason": "The paper identifies two reviewers per consensus judgment but does not report their agreement before consensus."
+    },
+    {
+      "signal": "tripod-14b",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "none",
+      "locator": "",
+      "reason": "The title page lists no funding or disclaimers, but neither statement explicitly discloses whether the authors had conflicts of interest."
+    },
+    {
+      "signal": "tripod-16a",
+      "rating": "partial",
+      "page": 8,
+      "quote_start": "We included 157 trials from 34 systematic reviews.",
+      "quote_end": "Figure 2 presents the selection of systematic reviews.",
+      "locator": "Results, Systematic review and trial characteristics; see Figure 2 on PDF p. 18",
+      "reason": "Figure 2 tracks review selection and the text gives the final trial count, but trial-level counts before and after the stated exclusions are not reported."
+    },
+    {
+      "signal": "tripod-16d",
+      "rating": "partial",
+      "page": 8,
+      "quote_start": "In our analyses, each trial contributed data only for",
+      "quote_end": "Our primary analysis included data from 157 trials.",
+      "locator": "Results, Systematic review and trial characteristics",
+      "reason": "The paper reports the primary sample size and gives counts for overall agreement, but does not give analysis-specific denominators for all domain-level and stratified estimates."
+    }
+  ]
+}

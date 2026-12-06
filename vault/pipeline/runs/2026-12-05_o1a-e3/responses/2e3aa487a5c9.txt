@@ -1,0 +1,22 @@
+```json
+{"nodes": {
+"C-C1a": {"link_reasons": {}, "doubts": {"Q-Q3": "Detecting injected errors is only one part of reviewing a report, so this answers a broader question only loosely."}},
+"C-C1b": {"link_reasons": {}, "doubts": {
+"Q-Q3": "Error finding is only one part of reviewing a report, so this is a loose match to the broader question.",
+"E-F1": "E-F1 compares detector models in Fast mode and does not compare structured with unstructured checks, so it only loosely bears on the claim.",
+"E-F3": "E-F3 compares which synthesis model's errors are most detectable and does not test whether structured checking helps."}},
+"C-C1c": {"link_reasons": {}, "doubts": {"Q-Q3": "Cross-section consistency is a narrow part of reviewing a report, so this is a loose match to the broader question."}},
+"C-C1d": {"link_reasons": {}, "doubts": {"Q-Q3": "Post-trained error detection is a narrow slice of reviewing, so it only loosely answers the broader question."}},
+"C-C2a": {"link_reasons": {}, "doubts": {
+"E-F12": "E-F12 compares scores on original and error-injected reports, not reviews with and without explicit error evidence, so the stated reason does not hold.",
+"E-F13": "E-F13 relates score drops to error categories, which is only an indirect match for the claim that error evidence makes scores more conservative."}},
+"C-C2b": {"link_reasons": {}, "doubts": {"E-F13": "Which error categories drive score drops does not directly show that reviews separate reports more sharply, so the match is loose."}},
+"C-C2c": {"link_reasons": {}, "doubts": {"E-F11": "E-F11 measures coverage of human-identified strengths and weaknesses, which is related to alignment but not the same measure, so the match is loose."}},
+"C-C3": {"link_reasons": {}, "doubts": {
+"Q-Q3": "Compact detectors' error finding is a narrow part of reviewing, so this is a loose match to the broader question.",
+"E-F14": "E-F14 compares fine-tuned Qwen3-14B only with its own base model, not with larger general-purpose models, so it does not show matching or surpassing them."}},
+"C-C4": {"link_reasons": {}, "doubts": {
+"Q-Q3": "The claim is about an assistive pre-submission use, which only loosely answers how well LLMs review reports.",
+"E-F9": "E-F9 compares detection modes on PubPeer reports and does not test use by authors before submission, so it supports the claim only loosely."}}
+}}
+```

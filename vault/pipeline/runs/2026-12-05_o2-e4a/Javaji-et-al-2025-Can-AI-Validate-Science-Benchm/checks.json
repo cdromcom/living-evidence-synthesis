@@ -1,0 +1,635 @@
+[
+ {
+  "ck": "Javaji-et-al-2025-Can-AI-Validate-Science-Benchm",
+  "id": "F1",
+  "tier": "primary",
+  "statement": "Across all prompting strategies on 100 AI papers, peak claim extraction F1 ranges from 0.48 (Ministral-8B) to 0.59 (Claude 3.5), with GPT-4-Turbo achieving the highest precision (0.66) and Phi-3.5-MoE the highest recall (0.72).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9797403220620297,
+    "fidelity": 0.9823758406833032,
+    "numbers_in_source": 0.995024019005204,
+    "table_cell_matches": 0.9757601097288917,
+    "_tokens": 2028
+   },
+   "liquid": {
+    "relevancy": 0.944991690854386,
+    "fidelity": 0.9732751643518694,
+    "numbers_in_source": 0.9853381913238615,
+    "table_cell_matches": 0.9638396373080724,
+    "_tokens": 1829
+   },
+   "baseten": {
+    "relevancy": 0.9820137900379085,
+    "fidelity": 0.9740426428022031,
+    "numbers_in_source": 0.9626731126558706,
+    "table_cell_matches": 0.9525741268224334,
+    "_tokens": 2164
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.969,
+    "fidelity": 0.977,
+    "numbers_in_source": 0.981,
+    "table_cell_matches": 0.964
+   },
+   "score": 0.964,
+   "spread": 0.037
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Javaji-et-al-2025-Can-AI-Validate-Science-Benchm/crops/F1.png",
+  "sol": {
+   "id": "F1",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The 100-paper sample size, the prompting-strategy coverage, and the table's metric headers.",
+   "reason": "All six quoted rows match, and the values in the corresponding columns support the 0.48–0.59 F1 range, GPT-4-Turbo's highest precision (0.66), and Phi-3.5-MoE's highest recall (0.72)."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Javaji-et-al-2025-Can-AI-Validate-Science-Benchm",
+  "id": "F2",
+  "tier": "primary",
+  "statement": "Evidence extraction is consistently harder than claim extraction across all six LLMs, with peak evidence F1 ranging from 0.35 (Phi-3.5-MoE) to 0.47 (GPT-4-Turbo), precision from 0.25 to 0.42 (highest for LLaMA-70B), and recall from 0.49 to 0.69 (highest for GPT-4-Turbo).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9783183651965465,
+    "fidelity": 0.8974960420387342,
+    "numbers_in_source": 0.9908336910441036,
+    "table_cell_matches": 0.9157533128288791,
+    "_tokens": 1941
+   },
+   "liquid": {
+    "relevancy": 0.8923937739382226,
+    "fidelity": 0.8230927818605746,
+    "numbers_in_source": 0.940630726456701,
+    "table_cell_matches": 0.896754137759428,
+    "_tokens": 1764
+   },
+   "baseten": {
+    "relevancy": 0.9859363729567544,
+    "fidelity": 0.9525741268224334,
+    "numbers_in_source": 0.9579122720843811,
+    "table_cell_matches": 0.9241418199787566,
+    "_tokens": 2073
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.952,
+    "fidelity": 0.891,
+    "numbers_in_source": 0.963,
+    "table_cell_matches": 0.912
+   },
+   "score": 0.891,
+   "spread": 0.129
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Javaji-et-al-2025-Can-AI-Validate-Science-Benchm/crops/F2.png",
+  "sol": {
+   "id": "F2",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "",
+   "reason": "The highlighted text and rows match the quoted spans, and Table 2 confirms the reported ranges and model leaders, with evidence F1 and precision lower than claim F1 and precision for all six models."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Javaji-et-al-2025-Can-AI-Validate-Science-Benchm",
+  "id": "F3",
+  "tier": "primary",
+  "statement": "Across all six models and three prompting strategies, claim and evidence identification exhibit a precision-recall trade-off with most results below F1 = 0.7, and closed-source models balance precision and recall more consistently than open-source models.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9796490980960645,
+    "fidelity": 0.9411146662562414,
+    "numbers_in_source": 0.9295076077914912,
+    "table_cell_matches": 0.6752865343509364,
+    "_tokens": 671
+   },
+   "liquid": {
+    "relevancy": 0.9271112617814989,
+    "fidelity": 0.9079472770352759,
+    "numbers_in_source": 0.8197010993033061,
+    "table_cell_matches": 0.5802189452871936,
+    "_tokens": 598
+   },
+   "baseten": {
+    "relevancy": 0.9859363729567544,
+    "fidelity": 0.9399133498259924,
+    "numbers_in_source": 0.8933094060543487,
+    "table_cell_matches": 0.7772998611746911,
+    "_tokens": 866
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.964,
+    "fidelity": 0.93,
+    "numbers_in_source": 0.881,
+    "table_cell_matches": 0.678
+   },
+   "score": 0.678,
+   "spread": 0.197
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Javaji-et-al-2025-Can-AI-Validate-Science-Benchm/crops/F3.png",
+  "sol": {
+   "id": "F3",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not show the complete six-model roster or the individual results for every model–strategy combination.",
+   "reason": "All three quoted spans are visible and match, the caption states that most results are below F1 = 0.7, and the text supports both the precision–recall trade-off and the better balance achieved by closed-source models."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Javaji-et-al-2025-Can-AI-Validate-Science-Benchm",
+  "id": "F4",
+  "tier": "primary",
+  "statement": "Human annotations have a median claim–evidence distance of 82.0 sentences (IQR 40.0–130.0), whereas LLMs link over longer and more variable distances—especially Claude (mean 90.7–122.2, max 2222–2230), LLaMA (mean 95.1–109.1, max 2226–2228), and Phi (mean 105.9–130.6, max 579–2282)—compared to GPT (mean 90.2–98.5, max 658–708), Gemini (mean 72.8–107.4, max 710–720), and Ministral (mean 64.2–75.9, max 357–632).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9498395300013589,
+    "fidelity": 0.6207284925056474,
+    "numbers_in_source": 0.8215460454463931,
+    "table_cell_matches": 0.8370880926012394,
+    "_tokens": 2151
+   },
+   "liquid": {
+    "relevancy": 0.840854549451033,
+    "fidelity": 0.6919348714484815,
+    "numbers_in_source": 0.7499178209473624,
+    "table_cell_matches": 0.7647843965728519,
+    "_tokens": 1997
+   },
+   "baseten": {
+    "relevancy": 0.9465966702001757,
+    "fidelity": 0.9046505351008906,
+    "numbers_in_source": 0.9046505351008906,
+    "table_cell_matches": 0.7549149868676283,
+    "_tokens": 2387
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.912,
+    "fidelity": 0.739,
+    "numbers_in_source": 0.825,
+    "table_cell_matches": 0.786
+   },
+   "score": 0.739,
+   "spread": 0.284
+  },
+  "why_vision": [
+   "flagged: multi_page,number_not_in_pdf_text"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Javaji-et-al-2025-Can-AI-Validate-Science-Benchm/crops/F4.png",
+  "sol": {
+   "id": "F4",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The exact human median and IQR and the model-specific means and maxima are not shown in this crop.",
+   "reason": "Both quoted spans are fully visible and match, and the crop supports the stated direction by noting that LLMs can link over longer distances than humans, with Claude and LLaMA exceeding 2,200 sentences in One-by-One and Ministral producing shorter, less variable links."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Javaji-et-al-2025-Can-AI-Validate-Science-Benchm",
+  "id": "F5",
+  "tier": "primary",
+  "statement": "Compared to Single-Pass, One-by-One prompting boosts retrieved claim–evidence pairs across all executed models—reaching 659 vs 145 for LLaMA (over 4x), 639 vs 250 for Claude, 396 vs 152 for GPT, and 347 vs 294 for Phi—whereas Three-Pass increases pairs for GPT (203) and LLaMA (183) but yields fewer pairs than Single-Pass for Claude (174), Gemini (84 vs 194), Ministral (38 vs 166), and Phi (279).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9766220613691219,
+    "fidelity": 0.8790552404965769,
+    "numbers_in_source": 0.9545495856033601,
+    "table_cell_matches": 0.8001511723361782,
+    "_tokens": 1360
+   },
+   "liquid": {
+    "relevancy": 0.883185860397317,
+    "fidelity": 0.8361588106327521,
+    "numbers_in_source": 0.9553544155480027,
+    "table_cell_matches": 0.8297254062733813,
+    "_tokens": 1229
+   },
+   "baseten": {
+    "relevancy": 0.9740426428022031,
+    "fidelity": 0.9046505351008906,
+    "numbers_in_source": 0.9399133498259924,
+    "table_cell_matches": 0.8354835371034369,
+    "_tokens": 1573
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.945,
+    "fidelity": 0.873,
+    "numbers_in_source": 0.95,
+    "table_cell_matches": 0.822
+   },
+   "score": 0.822,
+   "spread": 0.093
+  },
+  "why_vision": [
+   "flagged: multi_page,number_not_in_pdf_text",
+   "Opus unsure"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Javaji-et-al-2025-Can-AI-Validate-Science-Benchm/crops/F5.png",
+  "sol": {
+   "id": "F5",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not show the model-specific Single-Pass baselines, the One-by-One counts for GPT and Phi, or the Three-Pass counts and comparisons.",
+   "reason": "Both quoted spans are fully visible and match, showing Claude’s 639 pairs, LLaMA’s 659 pairs, and an iterative-prompting gain of over 4× relative to Single-Pass."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Javaji-et-al-2025-Can-AI-Validate-Science-Benchm",
+  "id": "F6",
+  "tier": "primary",
+  "statement": "Across document-length buckets (<15k, 15–20k, and >=20k tokens), Single-Pass recall declines steeply with length (e.g., LLaMA drops from ~0.60 to ~0.40), whereas iterative prompting neutralizes or reverses length drops for LLaMA (One-by-One ~0.78 on large vs ~0.76 on small), Ministral (Three-Pass ~0.72–0.75 across buckets), Claude (Three-Pass rising ~0.72 to ~0.85; One-by-One >=0.75), and GPT-4-Turbo (One-by-One >=0.80 on medium/large; Three-Pass ~0.66 on large).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.960212811018943,
+    "fidelity": 0.6089490735483458,
+    "numbers_in_source": 0.9186730454946961,
+    "table_cell_matches": 0.775995944783368,
+    "_tokens": 1606
+   },
+   "liquid": {
+    "relevancy": 0.7888169148605261,
+    "fidelity": 0.8807794482542797,
+    "numbers_in_source": 0.9793858411370759,
+    "table_cell_matches": 0.7964167070693486,
+    "_tokens": 1463
+   },
+   "baseten": {
+    "relevancy": 0.9579122720843811,
+    "fidelity": 0.8933094060543487,
+    "numbers_in_source": 0.8933094060543487,
+    "table_cell_matches": 0.8519528019683106,
+    "_tokens": 1810
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.902,
+    "fidelity": 0.794,
+    "numbers_in_source": 0.93,
+    "table_cell_matches": 0.808
+   },
+   "score": 0.794,
+   "spread": 0.284
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Javaji-et-al-2025-Can-AI-Validate-Science-Benchm/crops/F6.png",
+  "sol": {
+   "id": "F6",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "",
+   "reason": "All four quoted spans are visible and match, and the accompanying text confirms the bucket thresholds, recall values, and comparisons, including GPT-4-Turbo’s drop to about 0.66 under Three-Pass."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Javaji-et-al-2025-Can-AI-Validate-Science-Benchm",
+  "id": "F7",
+  "tier": "primary",
+  "statement": "Humans prioritize methodological claims (42.1%), followed by empirical (24.2%), comparative (23.6%), theoretical (7.5%), and causal (2.5%), whereas Claude favors comparative (34.2%–37.3%) and empirical (33.8%–37.5%) claims over methodological (18.6%–20.9%) and theoretical (2.5%–5.0%) claims, while GPT (29.5%–32.4%), Gemini (30.6%–37.2%), and Ministral (31.0%–33.2%) retain methodological claims first.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.800958051474037,
+    "fidelity": 0.6001380121094814,
+    "numbers_in_source": 0.9535926822137845,
+    "table_cell_matches": 0.6455728239586676,
+    "_tokens": 1415
+   },
+   "liquid": {
+    "relevancy": 0.6769569152141143,
+    "fidelity": 0.8912787155306776,
+    "numbers_in_source": 0.9707615460328056,
+    "table_cell_matches": 0.7626986935018872,
+    "_tokens": 1282
+   },
+   "baseten": {
+    "relevancy": 0.7057850278370112,
+    "fidelity": 0.8670357598021706,
+    "numbers_in_source": 0.9399133498259924,
+    "table_cell_matches": 0.7981867777396212,
+    "_tokens": 1593
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.728,
+    "fidelity": 0.786,
+    "numbers_in_source": 0.955,
+    "table_cell_matches": 0.735
+   },
+   "score": 0.728,
+   "spread": 0.291
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Javaji-et-al-2025-Can-AI-Validate-Science-Benchm/crops/F7.png",
+  "sol": {
+   "id": "F7",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "",
+   "reason": "The highlighted quotes are complete and match, and Table 3 confirms the stated percentages and rankings across the three strategies."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Javaji-et-al-2025-Can-AI-Validate-Science-Benchm",
+  "id": "F8",
+  "tier": "primary",
+  "statement": "Humans annotate statistical (25.3%), experimental (23.7%), comparative (20.8%), observational (16.3%), and expert (13.9%) evidence, whereas all six LLMs across all prompting strategies under-represent expert evidence (1.2%–12.2%) and mostly over-represent comparative evidence (19.7%–35.4%).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.8662157538286727,
+    "fidelity": 0.6570011355914659,
+    "numbers_in_source": 0.8990086980673225,
+    "table_cell_matches": 0.7611527680501831,
+    "_tokens": 999
+   },
+   "liquid": {
+    "relevancy": 0.7433578545587356,
+    "fidelity": 0.7206921815626183,
+    "numbers_in_source": 0.9050075616367264,
+    "table_cell_matches": 0.7668575607527579,
+    "_tokens": 897
+   },
+   "baseten": {
+    "relevancy": 0.8933094060543487,
+    "fidelity": 0.8807970779778823,
+    "numbers_in_source": 0.9399133498259924,
+    "table_cell_matches": 0.9046505351008906,
+    "_tokens": 1189
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.834,
+    "fidelity": 0.753,
+    "numbers_in_source": 0.915,
+    "table_cell_matches": 0.811
+   },
+   "score": 0.753,
+   "spread": 0.224
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Javaji-et-al-2025-Can-AI-Validate-Science-Benchm/crops/F8.png",
+  "sol": {
+   "id": "F8",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The column headers and the remaining model and prompting-strategy rows are outside the crop, so the claim across all six LLMs is not independently verified here.",
+   "reason": "The three highlighted rows match the quotes and reported values, and every visible LLM row is below the human rate for expert evidence while most are above the human rate for comparative evidence."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Javaji-et-al-2025-Can-AI-Validate-Science-Benchm",
+  "id": "F9",
+  "tier": "secondary",
+  "statement": "CLAIM-BENCH comprises 346 annotations across 100 AI/ML papers under 20 pages curated by 4 PhD students, with 331 unique claims (15 duplicates; mean 3.33, median 3, range 1–8 per paper; mean length 22 words) and 335 unique evidence passages (mean 3.67, median 3, range 1–9 per paper; mean length 28 words).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.5079379564210995,
+    "fidelity": 0.8201034954947952,
+    "numbers_in_source": 0.9781820603383875,
+    "table_cell_matches": 0.8296403201351215,
+    "_tokens": 1152
+   },
+   "liquid": {
+    "relevancy": 0.29829730258688997,
+    "fidelity": 0.9352509608089142,
+    "numbers_in_source": 0.9858308542900431,
+    "table_cell_matches": 0.8720172857079226,
+    "_tokens": 1055
+   },
+   "baseten": {
+    "relevancy": 0.29421497216298875,
+    "fidelity": 0.9324533088603709,
+    "numbers_in_source": 0.8670357598021706,
+    "table_cell_matches": 0.9149009549929797,
+    "_tokens": 1342
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.367,
+    "fidelity": 0.896,
+    "numbers_in_source": 0.944,
+    "table_cell_matches": 0.872
+   },
+   "score": 0.367,
+   "spread": 0.214
+  },
+  "why_vision": [
+   "low check score"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Javaji-et-al-2025-Can-AI-Validate-Science-Benchm/crops/F9.png",
+  "sol": {
+   "id": "F9",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Mean claim length (22 words) and mean evidence passage length (28 words).",
+   "reason": "The highlighted quotes match, and the visible curation text and table support the reported counts, page limit, and per-paper statistics."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F9",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The mean lengths of claims (22 words) and evidence passages (28 words) are not in the crop. Neither is the 'AI/ML' scope beyond the text shown, which does mention 'current AI/ML topics'.",
+   "reason": "The highlighted sentence and table rows match the quote (4 PhD students, 346 annotations, 100 papers, 3.33/3/1–8 claims, 3.67/3/1–9 evidence), and the unhighlighted rows also show 331 unique claims, 335 unique evidence passages and 15 duplicates, as stated."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Javaji-et-al-2025-Can-AI-Validate-Science-Benchm",
+  "id": "F10",
+  "tier": "secondary",
+  "statement": "On a 30-paper re-annotated validation subset, automated Cohen's kappa (manually validated on 10 papers) reached 0.66 for claims (substantial agreement) and 0.30 for evidence (fair agreement), where evidence sentences make up <0.3% of total text.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.6948363781425649,
+    "fidelity": 0.8407837408421949,
+    "numbers_in_source": 0.9790325683955192,
+    "_tokens": 807
+   },
+   "liquid": {
+    "relevancy": 0.3728084640871941,
+    "fidelity": 0.9359474662106485,
+    "numbers_in_source": 0.9744519229986489,
+    "_tokens": 744
+   },
+   "baseten": {
+    "relevancy": 0.5312093733737563,
+    "fidelity": 0.8519528019683106,
+    "numbers_in_source": 0.8933094060543487,
+    "_tokens": 963
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.533,
+    "fidelity": 0.876,
+    "numbers_in_source": 0.949
+   },
+   "score": 0.533,
+   "spread": 0.322
+  },
+  "why_vision": [
+   "low check score"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Javaji-et-al-2025-Can-AI-Validate-Science-Benchm/crops/F10.png",
+  "sol": {
+   "id": "F10",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "",
+   "reason": "The highlighted text shows the 30-paper subset, manual validation on 10 papers, and higher agreement for claims (κ = 0.66, substantial) than for evidence (κ = 0.30, fair), with evidence sentences comprising less than 0.3% of the total text."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F10",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The word 're-annotated' is not in the crop, which says only that each of the 30 papers was annotated by two annotators. Whether this was a re-annotation of existing data is not shown.",
+   "reason": "The crop shows all three highlighted spans in full, with 30 papers, 10 manually validated papers, κ = 0.66 for claims, κ = 0.30 for evidence and evidence under 0.3% of text, and claims agree more than evidence as stated."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Javaji-et-al-2025-Can-AI-Validate-Science-Benchm",
+  "id": "F11",
+  "tier": "secondary",
+  "statement": "Across all models and strategies (overall mean 548.5s after filtering 117 extreme outliers above 1600s), Single-Pass is generally fastest (31s for Claude to 682s for Gemini) and One-by-One is slowest (300s for Ministral to 2036s for Gemini and 2642s for Phi), with Claude fastest in Single-Pass (31s) and Three-Pass (46s).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9386827549768348,
+    "fidelity": 0.8717241806701427,
+    "numbers_in_source": 0.9791282804550732,
+    "table_cell_matches": 0.7059380840251714,
+    "_tokens": 1785
+   },
+   "liquid": {
+    "relevancy": 0.7770314500803065,
+    "fidelity": 0.8439240727150361,
+    "numbers_in_source": 0.967295726791669,
+    "table_cell_matches": 0.8127661158748886,
+    "_tokens": 1599
+   },
+   "baseten": {
+    "relevancy": 0.9149009549929797,
+    "fidelity": 0.9324533088603709,
+    "numbers_in_source": 0.9626731126558706,
+    "table_cell_matches": 0.9241418199787566,
+    "_tokens": 2006
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.877,
+    "fidelity": 0.883,
+    "numbers_in_source": 0.97,
+    "table_cell_matches": 0.814
+   },
+   "score": 0.814,
+   "spread": 0.218
+  },
+  "why_vision": [
+   "flagged: number_not_in_numbers_list,quote_differs_from_print"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Javaji-et-al-2025-Can-AI-Validate-Science-Benchm/crops/F11.png",
+  "sol": {
+   "id": "F11",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": true,
+   "overall": "cannot_verify",
+   "unseen": "Gemini and Phi One-by-One values (2036s and 2642s); whether all 117 filtered runs exceeded 1600s and whether the overall mean was computed after filtering.",
+   "reason": "The quoted text and general speed comparisons are supported, but the top of the plot is cut off, so the two highest reported One-by-One values cannot be verified."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ }
+]

@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F15",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": false,
+      "direction_right": true,
+      "overall": "cannot_verify",
+      "unseen": "The NovBench dataset name is not shown in the crop.",
+      "reason": "The highlighted quotes and reported range endpoints are visible, and every visible row has higher similarity to high-confidence reviews, but the table is cut off after nine rows, preventing verification of the full ten-configuration comparison."
+    }
+  ]
+}

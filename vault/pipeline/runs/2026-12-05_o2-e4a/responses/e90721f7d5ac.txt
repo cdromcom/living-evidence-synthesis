@@ -1,0 +1,67 @@
+{
+  "ratings": [
+    {
+      "signal": "reproducibility",
+      "rating": "some-concerns",
+      "page": 2,
+      "quote_start": "The model we used to generate negations",
+      "quote_end": "negations in SCitance, text-davinci-003, has since been deprecated.",
+      "locator": "Section 3, Dataset, footnote 2",
+      "reason": "The shared code, data, prompts, and model settings support rerunning the evaluations, but the deprecated model limits exact reproduction of the negation-generation step."
+    },
+    {
+      "signal": "chance-corrected-metrics",
+      "rating": "not-addressed",
+      "page": 3,
+      "quote_start": "Includes NEI Input Model setting Micro-F1 Macro-F1",
+      "quote_end": "Includes NEI Input Model setting Micro-F1 Macro-F1",
+      "locator": "Table 2, column headers",
+      "reason": "Micro-F1 and macro-F1 are reported, but neither corrects for chance agreement, and no chance-corrected metric is reported elsewhere."
+    },
+    {
+      "signal": "data-leakage",
+      "rating": "partial",
+      "page": 3,
+      "quote_start": "For few-shot experiments, we use similar instructions",
+      "quote_end": "split of SCitance or SciFact depending on the experiment.",
+      "locator": "Section 4, Experiments, Prompt settings",
+      "reason": "The paper restricts few-shot examples to the training split but does not report checking for cross-split overlap or test exposure during model pretraining."
+    },
+    {
+      "signal": "statistical-power",
+      "rating": "justified",
+      "page": 2,
+      "quote_start": "We keep all citance-evidence pairs from the",
+      "quote_end": "yielding 251 supporting and 180 NEI entries.",
+      "locator": "Section 3, Dataset",
+      "reason": "The paper gives a practical sample-size rule by retaining all eligible SUPPORT and NEI pairs from the specified source splits, although it does not report a power analysis."
+    },
+    {
+      "signal": "effect-size",
+      "rating": "partial",
+      "page": 4,
+      "quote_start": "In contrast to performance on SCitance, zero-shot prompting",
+      "quote_end": "less well—by a difference of 3 points.",
+      "locator": "Section 5, Results, Performance on SciFact",
+      "reason": "The paper quantifies some comparisons as raw F1 point differences but does not give uncertainty intervals for those differences."
+    },
+    {
+      "signal": "tripod-8c",
+      "rating": "partial",
+      "page": 2,
+      "quote_start": "For each claim-evidence pair, trained annotators provided labels",
+      "quote_end": "or offers insufficient information (NEI) towards the claim.",
+      "locator": "Section 3, Dataset, description of SciFact annotations",
+      "reason": "The paper identifies the labelers as trained annotators but does not describe their qualifications, domain expertise, or training."
+    },
+    {
+      "signal": "tripod-16c",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "Table 1: Distribution of labels in SCitance",
+      "quote_end": "Table 1: Distribution of labels in SCitance",
+      "locator": "Section 3, Dataset, Table 1",
+      "reason": "Table 1 presents counts for every label side by side across the training, development, and test folds, allowing direct comparison of their distributions."
+    }
+  ]
+}

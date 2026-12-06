@@ -1,0 +1,168 @@
+```json
+{
+  "ratings": [
+    {
+      "signal": "construct-validity",
+      "rating": "some-concerns",
+      "page": 8,
+      "quote_start": "Also, tables and figures as well as supplementary files",
+      "quote_end": "led to a potential underestimation of performance.",
+      "locator": "Discussion",
+      "confidence": "medium"
+    },
+    {
+      "signal": "internal-validity",
+      "rating": "some-concerns",
+      "page": 6,
+      "quote_start": "Additionally, these studies could have been part of the",
+      "quote_end": "were thus completely new to the LLMs.",
+      "locator": "Discussion",
+      "confidence": "medium"
+    },
+    {
+      "signal": "external-validity",
+      "rating": "some-concerns",
+      "page": 6,
+      "quote_start": "Our dataset consisted of a set of included studies",
+      "quote_end": "may reflect a somewhat nonrandom sample.",
+      "locator": "Discussion",
+      "confidence": "high"
+    },
+    {
+      "signal": "statistical-rigor",
+      "rating": "some-concerns",
+      "page": 3,
+      "quote_start": "Based on a 2 × 2 cross-tabulation, we computed",
+      "quote_end": "and precision) for each subitem [27].",
+      "locator": "Methods, Section 2.5.2",
+      "confidence": "medium"
+    },
+    {
+      "signal": "reproducibility",
+      "rating": "some-concerns",
+      "page": 8,
+      "quote_start": "Also, the data we used are not made",
+      "quote_end": "accessible in an open access registry.",
+      "locator": "Discussion",
+      "confidence": "medium"
+    },
+    {
+      "signal": "baseline-adequacy",
+      "rating": "addressed",
+      "page": 3,
+      "quote_start": "To interpret those scores, we compared the LLMs to",
+      "quote_end": "which completely ignores the input study [28].",
+      "locator": "Methods, Section 2.5.2",
+      "confidence": "high"
+    },
+    {
+      "signal": "human-baseline",
+      "rating": "partial",
+      "page": 3,
+      "quote_start": "We retrieved a convenience sample of 154 available papers",
+      "quote_end": "in a previously published systematic review [22].",
+      "locator": "Methods, Section 2.5.1",
+      "confidence": "high"
+    },
+    {
+      "signal": "train-dev-test",
+      "rating": "partial",
+      "page": 3,
+      "quote_start": "Each LLM prompt also included a general instruction and",
+      "quote_end": "specific processes to optimize this prompt.",
+      "locator": "Methods, Section 2.4",
+      "confidence": "medium"
+    },
+    {
+      "signal": "ablation-experiments",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "not reported",
+      "confidence": "high"
+    },
+    {
+      "signal": "confidence-intervals",
+      "rating": "partial",
+      "page": 4,
+      "quote_start": "Gemini-2.5-pro performed best with an average",
+      "quote_end": "across the checklist subitems (Table 1; Appendix Table F1).",
+      "locator": "Results, Section 3.1, Table 1",
+      "confidence": "medium"
+    },
+    {
+      "signal": "chance-corrected-metrics",
+      "rating": "partial",
+      "page": 3,
+      "quote_start": "This baseline uses the event rate of each subitem",
+      "quote_end": "that proportion of papers a score of 1.",
+      "locator": "Methods, Section 2.5.2",
+      "confidence": "medium"
+    },
+    {
+      "signal": "multiple-comparisons",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "not reported",
+      "confidence": "high"
+    },
+    {
+      "signal": "data-leakage",
+      "rating": "unresolved",
+      "page": 6,
+      "quote_start": "Additionally, these studies could have been part of the",
+      "quote_end": "were thus completely new to the LLMs.",
+      "locator": "Discussion",
+      "confidence": "medium"
+    },
+    {
+      "signal": "statistical-power",
+      "rating": "justified",
+      "page": 3,
+      "quote_start": "We retrieved a convenience sample of 154 available papers",
+      "quote_end": "reduced the dataset to 70 papers (Appendix E).",
+      "locator": "Methods, Section 2.5.1",
+      "confidence": "high"
+    },
+    {
+      "signal": "effect-size",
+      "rating": "partial",
+      "page": 4,
+      "quote_start": "Gemini-2.5-pro performed best with an average",
+      "quote_end": "across the checklist subitems (Table 1; Appendix Table F1).",
+      "locator": "Results, Section 3.1, Table 1",
+      "confidence": "medium"
+    },
+    {
+      "signal": "exact-p-values",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "not reported",
+      "confidence": "high"
+    },
+    {
+      "signal": "spin",
+      "rating": "partial",
+      "page": 1,
+      "quote_start": "By assisting in the reporting quality and adherence scoring,",
+      "quote_end": "reporting in the literature can be improved.",
+      "locator": "Abstract",
+      "confidence": "low"
+    },
+    {
+      "signal": "study-type",
+      "rating": "exploratory",
+      "page": 8,
+      "quote_start": "Finally, our study was not registered upfront (although a",
+      "quote_end": "acceptable performance of the LLM upfront.",
+      "locator": "Discussion",
+      "confidence": "high"
+    }
+  ]
+}
+```

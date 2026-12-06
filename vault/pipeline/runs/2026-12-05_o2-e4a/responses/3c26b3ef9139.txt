@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F1",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": false,
+      "direction_right": true,
+      "overall": "cannot_verify",
+      "unseen": "The dataset size (1,515 items) and the direct-decision rows for 4o and 4o-mini.",
+      "reason": "The quoted spans and visible scores match and support the stated ordering among the visible models, but the top of Table 1 is cut off, so the 4o and 4o-mini scores cannot be checked."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F23",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The column headers, the PubMedBERT model identification, the original-model results, and the statistical significance test are not visible.",
+      "reason": "The full highlighted row matches the quote and shows 0.72, 0.70, 0.71, and 0.62 in the expected order; the comparison with the original model is outside the crop."
+    }
+  ]
+}

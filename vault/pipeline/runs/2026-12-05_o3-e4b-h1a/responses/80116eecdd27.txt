@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F11",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The SCIFACT dev-set context and its size (300 claims), the SCIFACT training and RoBERTa-large architecture, and the table's metric headers.",
+      "reason": "Both highlighted rows are fully visible and match the quoted values in order, including the higher label accuracy for the abstract-only model (53.3 versus 44.5)."
+    }
+  ]
+}

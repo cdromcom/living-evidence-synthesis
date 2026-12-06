@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F34",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": false,
+      "direction_right": false,
+      "overall": "cannot_verify",
+      "unseen": "Column headers, the caption defining the double asterisks, human and non-autoregressive comparator scores, and the few-shot setting.",
+      "reason": "The full quoted row and all three score values are visible, but the crop omits the headers, caption, and comparator rows needed to verify the score assignments, p < 0.05 threshold, and claimed outperformance."
+    }
+  ]
+}

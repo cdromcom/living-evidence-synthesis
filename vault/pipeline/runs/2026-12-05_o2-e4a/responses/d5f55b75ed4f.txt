@@ -1,0 +1,47 @@
+```json
+{
+  "id": "E-F3",
+  "numbers": [
+    {
+      "number": "1,515",
+      "found_in": "nowhere",
+      "where": "present in finding PICOST (P), not in span, numbers_list, or screenshot"
+    },
+    {
+      "number": "0.33",
+      "found_in": "screenshot",
+      "where": "Table 1, Llava-Next D row, col 12 (overall F1); also in quote"
+    },
+    {
+      "number": "0.70",
+      "found_in": "screenshot",
+      "where": "Table 1, InternVL3 D row, col 12 (overall F1) and Section 5 text"
+    },
+    {
+      "number": "0.53",
+      "found_in": "screenshot",
+      "where": "Table 1, Llava-Next D row, col 3 (SUPPORT F1); also in quote"
+    },
+    {
+      "number": "0.70",
+      "found_in": "screenshot",
+      "where": "Table 1, InternVL3 D row, col 3 (SUPPORT F1)"
+    },
+    {
+      "number": "0.01",
+      "found_in": "screenshot",
+      "where": "Table 1, Llava-Next D row, col 9 (CONTRADICT F1); also in quote"
+    },
+    {
+      "number": "0.67",
+      "found_in": "screenshot",
+      "where": "Table 1, InternVL3 D row, col 9 (CONTRADICT F1)"
+    }
+  ],
+  "fidelity_problems": [],
+  "verdict": "unchanged",
+  "corrected_statement": "",
+  "changes": [],
+  "note": "All six F1 scores match Table 1 in the screenshot (Llava-Next D and InternVL3 D rows) and 1,515 comes from the finding's PICOST; the decision models scored low because the finding's Numbers list and spans only extracted precision and recall rather than F1."
+}
+```

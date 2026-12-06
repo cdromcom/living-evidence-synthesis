@@ -1,0 +1,75 @@
+> [!success] **Summary**
+> The paper asks how well RegCheck, a workflow built around a large language model (LLM), finds trial outcomes and flags misreporting. It also asks what each check costs.
+>
+> The authors compared RegCheck with manual COMPare assessments of published trial reports and their corresponding registrations or protocols.
+>
+> RegCheck found most benchmark outcomes and agreed with most original misreporting judgments. The authors conclude that its low running cost makes it a candidate for screening reports before human review.
+>
+> The misreporting scores exclude outcomes missed or misclassified earlier. Protocol parsing caused problems, and the higher accuracy after adjudication may be inflated because the authors reviewed only disagreements.
+
+### ❓ Questions
+- [[Q-Q1]] How practical is it to use a language model to check trial outcome reporting?
+- [[Q-Q4]] How accurately does RegCheck detect outcome misreporting compared with the original manual assessments and with assessments revised after review?
+- [[Q-Q5]] What is the average running cost of an automated check per research report?
+- [[Q-Q6]] How accurately does RegCheck assess whether trial outcome reporting follows the relevant reporting guidance?
+- [[Q-Q9]] How accurately can a language model detect outcome misreporting in clinical trial reports?
+- [[Q-Q10]] How much did RegCheck cost to run per report in this study?
+
+### 🔬 Methods
+- **Design.** The authors followed a registered validation plan and treated the original manual COMPare assessments as a reference standard that could contain errors.
+- **Tools.**
+  - **RegCheck:** Open-source workflow for extracting, classifying, and comparing trial outcomes.
+  - **ClinicalTrials.gov application programming interface (API):** Retrieves registry records.
+  - **LandingAI DPT-2:** Converts protocol documents to text (RegCheck Workflow, p. 140).
+  - **GROBID:** Extracts text from published research reports.
+  - **OpenAI text-embedding-3-large:** Helps retrieve relevant passages for the model, an approach called retrieval-augmented generation (RAG) (RegCheck Workflow, p. 140).
+  - **gpt-5.1-2025-11-13:** Language model run at high reasoning effort (RegCheck Workflow, p. 140; Strengths and Limitations, p. 375).
+  - **CONSORT 2010:** Reporting guidance used to judge outcome reporting (Strengths and Limitations, p. 353).
+- **Sample.** Of 67 COMPare trials, the authors used 5 for development and set aside 62 for validation (Sample, p. 120). They excluded 2 for late prespecification and 1 for a Letter-format parsing problem, and omitted part of another trial after a protocol ingestion problem (Sample Characteristics, pp. 223–236). The final sample included 59 trials, with 40 checked against registrations and 19 against protocols (Sample Characteristics, p. 236).
+- **Procedure.**
+  1. Ingest the same registration or protocol version that COMPare used.
+  2. Extract text from the published trial report.
+  3. Index both documents so the model can retrieve relevant passages.
+  4. Extract prespecified outcomes, using the measured variable, measurement method, and time frame to distinguish them.
+  5. Classify each extracted outcome using the registration or protocol.
+  6. Match prespecified outcomes to the report and judge how the report presents them.
+  7. Check whether outcomes found only in the report are disclosed as non-prespecified.
+  8. Manually match equivalent outcomes across RegCheck and COMPare, grouping sub-outcomes when COMPare treated them as a single entry.
+  9. Compare the outputs with COMPare, restricting each downstream test to outcomes that passed the preceding step.
+  10. Have the lead author and another author adjudicate misreporting disagreements.
+  11. Calculate the mean automated running cost per report.
+
+**Table 1, p. 257.** Analysis sample size in the workflow cost summary (selected row).
+
+| Metric | Point estimate | 95% CI | Counts/denominator |
+| --- | --- | --- | --- |
+| RQ4 mean cost per paper | $5.94 | NA | N=59 papers |
+
+### 📊 Findings
+- [[E-F1]] **RegCheck found most COMPare trial outcomes.** Primary finding. Extraction recall, the share of COMPare outcomes RegCheck found, was 91.2% (1,195 of 1,311; 95% confidence interval [CI], 86.8% to 94.9%) (Table 1, p. 257). RegCheck missed 116 COMPare outcomes (RQ1: Outcome Extraction Accuracy, p. 236). The paper did not report extraction precision, the share of RegCheck extractions that were correct.
+- [[E-F2]] **Outcome classification was less reliable than extraction.** Primary finding. Among shared outcomes, RegCheck matched COMPare’s primary, secondary, or non-prespecified labels in 83.6% of cases (999 of 1,195; 95% CI, 73.8% to 93.0%) (Table 1, p. 257).
+- **Secondary outcomes were hardest to classify.** Primary finding. Against COMPare labels, RegCheck correctly classified 77.6% of secondary outcomes (589 of 759; 95% CI, 64.4% to 92.5%) (Table 3, p. 273). It correctly classified 93.3% of primary outcomes (83 of 89; 95% CI, 84.3% to 100.0%) (Table 3, p. 273). It correctly classified 94.2% of non-prespecified outcomes (327 of 347; 95% CI, 89.5% to 97.7%) (Table 3, p. 273).
+- [[E-F9]] **Misreporting checks matched most original judgments.** Primary finding. RegCheck agreed with original COMPare reporting judgments on 85.6% of correctly identified and classified outcomes (855 of 999; 95% CI, 81.6% to 89.2%) (Table 1, p. 257). Sensitivity, the share of COMPare misreporting cases RegCheck flagged, was 90.6% (481 of 531; 95% CI, 85.3% to 94.7%) (Table 1, p. 257). Specificity, the share of COMPare accurate-reporting cases RegCheck cleared, was 79.9% (374 of 468; 95% CI, 73.7% to 85.5%) (Table 1, p. 257). Against COMPare, RegCheck made 94 false flags and missed 50 misreporting cases (Table 4, p. 308).
+- [[E-F11]] **Revising the benchmark raised misreporting scores.** Exploratory finding outside the registered plan. Against the revised benchmark, RegCheck’s misreporting accuracy was 94.8% (947 of 999; 95% CI, 92.5% to 96.8%) (Table 1, p. 257). Misreporting sensitivity rose to 97.3% (538 of 553; 95% CI, 94.7% to 99.3%) (Table 1, p. 257). Specificity for accurate reporting rose to 91.7% (409 of 446; 95% CI, 88.0% to 95.1%) (Table 1, p. 257).
+- [[E-F12]] **The automated workflow had modest running costs.** Primary finding. The authors reported a mean of $5.94 per research report across 59 reports (Table 1, p. 257). They reported $351.55 in total costs, with $187.59 for model-related costs and $163.96 for protocol parsing (RQ4: Cost, p. 287). The stated total and sample size do not reproduce the reported mean. The paper did not report a manual cost comparator.
+- **Classification worked better with trial registrations.** Secondary finding. Against COMPare, RegCheck’s classification accuracy was 95.3% for registrations (95% CI, 91.4% to 98.1%) and 69.0% for protocols (95% CI, 54.5% to 86.8%) (RQ2: Outcome Classification Accuracy, p. 259). Accuracy was 37.1% across 197 outcomes from 3 protocols, versus 87.8% across 335 outcomes from the other 16 protocols (RQ2: Outcome Classification Accuracy, p. 259). The most common error was labeling 161 COMPare secondary outcomes as non-prespecified (Table 2, p. 259).
+- [[E-F10]] **Adjudicators favored RegCheck in most reviewed disagreements.** Secondary finding. They favored RegCheck in 92 of 134 adjudicated disagreements (68.7%) and the original COMPare judgments in 42 (Table 4, p. 308). The text reports 144 total disagreements without explaining why the adjudicated count was lower (RQ3: Misreporting Detection Accuracy, p. 273; Table 4, p. 308).
+
+### 💡 Claim supported
+- [[C-C1]] The authors conclude that RegCheck can screen published outcomes against what trial teams specified in advance. This addresses one part of reporting guideline adherence.
+- [[C-C3]] Adjudicators sometimes judged RegCheck’s call more accurate than the original COMPare call. This does not establish that RegCheck outperforms human reviewers overall.
+- [[C-C4]] The authors argue that automated misreporting checks could support editorial and peer review. Reviewers would still need to verify the flags and make the final judgment.
+- [[C-C5]] The authors suggest that the measured running cost could make screening feasible at scale. The study did not measure the cost of a combined automated and human review.
+
+### 🚧 Caveats
+- [[V-V1]] **Provisional results.** This working paper had not been peer reviewed. "Note: this is a working paper. Results are subject to change." (p. 3)
+- [[V-V2]] **Only disagreements were audited.** The revised estimate can rise when reviewers correct disagreements in RegCheck’s favor, without detecting errors both sides made. "this represents an instance of “discrepant analysis”, which is known to upwardly bias estimates of a tool’s accuracy" (p. 204)
+- [[V-V3]] **Not an end-to-end accuracy score.** Classification excluded missed outcomes, and misreporting detection also excluded misclassified outcomes. "this analysis was restricted to outcomes that had been correctly identified" (p. 204)
+- [[V-V4]] **Document parsing was uneven.** Some protocols were hard for the workflow to read, and one Letter-format report could not be processed (Sample Characteristics, p. 223; Interpretation, p. 331). "Future work must also tackle the ingestion issues which appear to arise in the case of a small number of protocols" (p. 396)
+- [[V-V5]] **Older trials.** Current research reports may present outcomes differently from the COMPare reports. "may not necessarily reflect how outcomes are reported and discussed today" (p. 353)
+- [[V-V6]] **Earlier reporting guidance.** The outcome checks do not establish accuracy under CONSORT 2025 (Strengths and Limitations, p. 375). "COMPare (and thus RegCheck) focused specifically on adherence to CONSORT 2010 guidance" (p. 353)
+- [[V-V7]] **Narrow journal sample.** Results may not carry over to the wider trial literature. "the sample was restricted to a specific corpus of trials from high impact journals" (p. 375)
+- [[V-V8]] **Specific model setup.** Different models, prompts, or document parsers may produce different results. "the results reported here are specifically applicable to the use of GPT-5.1 on high reasoning effort" (p. 375)
+- [[V-V9]] **Pooled running cost.** The authors expected protocol-based checks to cost more, but did not report separate averages. "we do not have a breakdown of the specific per-paper costs" (p. 287)
+- [[V-V10]] **Human review remains necessary.** The study did not test whether editorial teams could safely rely on automated judgments alone. "the deployment of such a solution should not, under any circumstances, be used in place of human judgement." (p. 375)
+- [[V-V11]] **The developer reviewed disagreements first.** The lead author made the initial judgments before another author reviewed them and the underlying materials. "JC is the developer of RegCheck. All other authors declare no conflict of interest." (p. 417)

@@ -1,0 +1,288 @@
+{
+ "items": [
+  {
+   "label": "Figure 1",
+   "kind": "figure",
+   "num": "1",
+   "caption": "SCIFACT-OPEN, a new test collection for scientiﬁc claim veriﬁcation that expands beyond the 5K abstract retrieval setting in the original SCIFACT dataset (Wadden et al., 2020) to a corpus of 500K ab- stracts. Each claim in SCIFACT-OPEN is annotated with evidence that SUPPORTS or REFUTES the claim. In the example shown, the majority of evidence RE- FUTES the claim that alcohol consumption reduces can- cer risk, although one abstract indicates that alcohol consumption may reduce thyroid cancer risk speciﬁ- cally.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Wadden-et-al-2022-SciFact-Open-Towards-open-doma/caption_crops/figure1.png",
+   "page": 1,
+   "body": "SCIFACT-ORIG SCIFACT- OPEN (500K) Claim: Cancer risk is lower in individuals with a history of alcohol consumption Supports: Alcohol consumption was associated with a decreased risk of thyroid cancer Refutes: We found that the risk of cancer rises with increasing levels of alcohol consumption Figure 1: SCIFACT-OPEN, a new test collection for scientiﬁc claim veriﬁcation that expands beyond the 5K abstract retrieval setting in the original SCIFACT dataset (Wadden et al., 2020) to a corpus of 500K ab- stracts. Each claim in SCIFACT-OPEN is annotated with evidence that SUPPORTS or REFUTES the claim. In the example shown, the majority of evidence RE- FUTES the claim that alcohol consumption reduces can- cer risk, although one abstract indicates that alcohol consumption may reduce thyroid cancer risk speciﬁ- cally.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 2",
+   "kind": "figure",
+   "num": "2",
+   "caption": "Pooling methodology used to collect evidence for SCIFACT-OPEN. We construct the pool by combining the d most-conﬁdent predictions of n different systems. A single CAP is represented as a colored box; the number in the box indicates a hypothetical conﬁdence score. In this example, the annotation pool contains 3 CAPs from Claim 1, 2 for Claim 2, and 1 for Claim 3. Annotators found evidence for 4 / 6 of these CAPS.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Wadden-et-al-2022-SciFact-Open-Towards-open-doma/caption_crops/figure2.png",
+   "page": 3,
+   "body": "… 0.95 0.61 … 0.23 0.65 0.43 0.41 0.16 0.99 0.97 0.66 0.18 1 0.87 … … (3) Rank CAP's by conﬁdence score 0.99 0.97 0.95 0.87 … 0.18 0.16 Corpus 500K abstracts Claim 1 Claim 2 Claim n (1) Retrieve k abstracts per claim (4) Take union of top-d CAPs from each system (2) Compute model conﬁdence scores d SUPPORTS SUPPORTS NEI REFUTES NEI SUPPORTS (5) Human-annotate all CAPs in pool … 2 3 k N systems Figure 2: Pooling methodology used to collect evidence for SCIFACT-OPEN. We construct the pool by combining the d most-conﬁdent predictions of n different systems. A single CAP is represented as a colored box; the number in the box indicates a hypothetical conﬁdence score. In this example, the annotation pool contains 3 CAPs from Claim 1, 2 for Claim 2, and 1 for Claim 3. Annotators found evidence for 4 / 6 of these CAPS.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Table 1",
+   "kind": "table",
+   "num": "1",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 2",
+   "kind": "table",
+   "num": "2",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 3",
+   "kind": "table",
+   "num": "3",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 4",
+   "kind": "table",
+   "num": "4",
+   "caption": "Claim / evidence speciﬁcity mismatch in SCIFACT-OPEN.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Wadden-et-al-2022-SciFact-Open-Towards-open-doma/caption_crops/table4.png",
+   "page": 5,
+   "body": "Table 4: Claim / evidence speciﬁcity mismatch in SCIFACT-OPEN. discusses throat cancer).5 Based on this observation we attempted to quan",
+   "method": "text blocks after the caption (no table box found), plus footnote lines",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 3",
+   "kind": "figure",
+   "num": "3",
+   "caption": "Evidence allocation among claims in SCIFACT-OPEN. The x-axis indicates the number of ECAPs (evidentiary claim / abstract pairs) associ- ated with a given claim, and the y-axis is the number of claims with the corresponding number of ECAPS. For instance, 125 claims are associated with a single evidence-containing abstract.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Wadden-et-al-2022-SciFact-Open-Towards-open-doma/caption_crops/figure3.png",
+   "page": 5,
+   "body": "0 1 2 3 4 5 6+ ECAPs / claim 0 50 100 # Claims 73 125 36 12 11 8 14 Figure 3: Evidence allocation among claims in SCIFACT-OPEN. The x-axis indicates the number of ECAPs (evidentiary claim / abstract pairs) associ- ated with a given claim, and the y-axis is the number of claims with the corresponding number of ECAPS. For instance, 125 claims are associated with a single evidence-containing abstract.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Table 5",
+   "kind": "table",
+   "num": "5",
+   "caption": "System performance on SCIFACT-OPEN. For comparison, metrics on SCIFACT-ORIG are also reported. Performance is substantially lower on SCIFACT-OPEN relative to SCIFACT-ORIG. Precision, recall, and F1 vary widely by system, based on the negative sampling rate used during training. Subscripts indicate standard deviations over 1,000 bootstrap-resampled versions of the claims in SCIFACT-OPEN (see Appendix C). ∗The results for ARSJOINT are not comparable with the other systems, since ARSJOINT was not used for data col- lection. We did not compute model conﬁdence scores for ARSJOINT; therefore average precision is not reported.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Wadden-et-al-2022-SciFact-Open-Towards-open-doma/caption_crops/table5.png",
+   "page": 6,
+   "body": "Table 5: System performance on SCIFACT-OPEN. For comparison, metrics on SCIFACT-ORIG are also reported. Performance is substantially lower on SCIFACT-OPEN relative to SCIFACT-ORIG. Precision, recall, and F1 vary widely by system, based on the negative sampling rate used during training. Subscripts indicate standard deviations over 1,000 bootstrap-resampled versions of the claims in SCIFACT-OPEN (see Appendix C). ∗The results for ARSJOINT are not comparable with the other systems, since ARSJOINT was not used for data col- lection. We did not compute model conﬁdence scores for ARSJOINT; therefore average precision is not reported. have conﬂicting evidence. In examining these con- ﬂicts, we found that they were often a result of speciﬁcity mismatches as shown in Fig. 1 (see Appendix B for additional examples), indicating that modeling evidence speciﬁcity represents an important area for future work. 4 Model performance on SCIFACT-OPEN ParagraphJoint VerT5erini MultiVerS MultiVerS10 ARSJoint ParagraphJoint VerT5erini MultiVerS MultiVerS10 ARSJoint 1.00 0.10 0.04 0.11 0.10 0.51 1.00 0.07 0.17 0.16 0.59 0.75 1.00 0.20 0.07 0.61 0.62 0.77 1.00 0.18 0.54 0.72 0.73 0.60 1.00 Scifact-Open Scifact-Orig 0.0 0.2 0.4 0.6 0.8 1.0",
+   "method": "PyMuPDF table box next to the caption, plus footnote lines",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 4",
+   "kind": "figure",
+   "num": "4",
+   "error": "no image or drawing found next to the caption",
+   "decision": "no crop: no image or drawing found next to the caption"
+  },
+  {
+   "label": "Figure 5",
+   "kind": "figure",
+   "num": "5",
+   "error": "no image or drawing found next to the caption",
+   "decision": "no crop: no image or drawing found next to the caption"
+  },
+  {
+   "label": "Table 6",
+   "kind": "table",
+   "num": "6",
+   "caption": "Change in F1 score when each model is in- cluded in the annotation pool, vs. excluded. Omission leads to a performance decrease of roughly 15% for all models except MULTIVERS.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Wadden-et-al-2022-SciFact-Open-Towards-open-doma/caption_crops/table6.png",
+   "page": 8,
+   "body": "otal ECAPs discovered as a function of system count. 0 1 2 3 4 System count 0.0 0.2 0.4 0.6 VerT5erini ParagraphJoint MultiVerS MultiVerS10 ARSJoint (b) F1 score as a function of system count. Table 6: Change in F1 score when each model is in- cluded in the annotation pool, vs. excluded. Omission leads to a performance decrease of roughly 15% for all models except MULTIVERS. (Roberts et al., 2020a,b, 2016). Relative to this work, TREC datasets are characterized by a smaller number of queries (or “topics”), a larger number of models available for annotation, and a ﬁxed num- ber of annotations per topic (often around 50)— although previous works have proposed strategies to prioritize topics or models for annotation (Zobel",
+   "method": "PyMuPDF table box next to the caption, plus footnote lines",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 6",
+   "kind": "figure",
+   "num": "6",
+   "error": "no image or drawing found next to the caption",
+   "decision": "no crop: no image or drawing found next to the caption"
+  },
+  {
+   "label": "Figure 7",
+   "kind": "figure",
+   "num": "7",
+   "caption": "Number of ECAPs discovered as a func- tion of k, the number of abstracts retrieved per claim. The great majority of abstracts judged as ECAPs were ranked among the top 20 retrievals for their respective claims.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Wadden-et-al-2022-SciFact-Open-Towards-open-doma/caption_crops/figure7.png",
+   "page": 12,
+   "body": "0 10 20 30 40 50 Retrieval rank 0 100 200 Cumulative ECAPs 159 11 Figure 7: Number of ECAPs discovered as a func- tion of k, the number of abstracts retrieved per claim. The great majority of abstracts judged as ECAPs were ranked among the top 20 retrievals for their respective claims.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Table 7",
+   "kind": "table",
+   "num": "7",
+   "caption": "Characteristics of claims for which 0 ECAPs were annotated during pooled data collection, com- pared to claims with ≥4 ECAPs annotated. All dif- ferences are signiﬁcant at the 0.05 level.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Wadden-et-al-2022-SciFact-Open-Towards-open-doma/caption_crops/table7.png",
+   "page": 13,
+   "body": "0 1 2 3 4 5 6+ ECAPs / claim 89 175 13 1 0 1 0 198 34 11 15 8 2 11 Scifact-Orig Pooling ce allocation among claims, showing evidence from O d id ll t d d i li 0 ECAPs ≥4 ECAPs Avg. claim length (tokens) 14.1 10.5 Avg. entities / claim 2.3 1.7 Median PubMed results 49K 198K Table 7: Characteristics of claims for which 0 ECAPs were annotated during pooled data collection, com- pared to claims with ≥4 ECAPs annotated. All dif- ferences are signiﬁcant at the 0.05 level.",
+   "method": "PyMuPDF table box next to the caption, plus footnote lines",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Table 8",
+   "kind": "table",
+   "num": "8",
+   "caption": "Rates of claim / evidence speciﬁcity mismatch for well-studied and less-studied claims.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Wadden-et-al-2022-SciFact-Open-Towards-open-doma/caption_crops/table8.png",
+   "page": 13,
+   "body": "0 1 2 3 4 5 6+ ECAPs / claim 89 175 13 1 0 1 0 198 34 11 15 8 2 11 Scifact-Orig Pooling ce allocation among claims, showing evidence from ORIG and evidence collected during pooling sepa- e x-axis indicates the number of ECAPs associated n claim, and the y-axis is the number of claims with er of ECAPS. Scifact-Orig P li 0 ECAPs ≥4 ECAPs Avg. claim length (tokens) 14.1 10.5 Avg. entities / claim 2.3 1.7 Median PubMed results 49K 198K Table 7: Characteristics of claims for which 0 ECAPs were annotated during pooled data collection, com- pared to claims with ≥4 ECAPs annotated. All dif- ferences are signiﬁcant at the 0.05 level. Category ECAPs Well- studied Less- studied Evidence matches claim 81 34 Evidence more speciﬁc than claim 35 18 Evidence more general than claim 3 15 Evidence closely related to claim 6 14 Table 8: Rates of claim / evidence speciﬁcity mismatch for well-studied and less-studied claims.",
+   "method": "PyMuPDF table box next to the caption, plus footnote lines",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 2,
+    "harrier-oss-v1-0.6b": 2
+   },
+   "votes": 1,
+   "decision": "FLAG"
+  },
+  {
+   "label": "Figure 8",
+   "kind": "figure",
+   "num": "8",
+   "error": "no image or drawing found next to the caption",
+   "decision": "no crop: no image or drawing found next to the caption"
+  },
+  {
+   "label": "Table 9",
+   "kind": "table",
+   "num": "9",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 10",
+   "kind": "table",
+   "num": "10",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 11",
+   "kind": "table",
+   "num": "11",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Figure 9",
+   "kind": "figure",
+   "num": "9",
+   "error": "no image or drawing found next to the caption",
+   "decision": "no crop: no image or drawing found next to the caption"
+  },
+  {
+   "label": "Figure 10",
+   "kind": "figure",
+   "num": "10",
+   "error": "no image or drawing found next to the caption",
+   "decision": "no crop: no image or drawing found next to the caption"
+  },
+  {
+   "label": "Figure 11",
+   "kind": "figure",
+   "num": "11",
+   "error": "no image or drawing found next to the caption",
+   "decision": "no crop: no image or drawing found next to the caption"
+  },
+  {
+   "label": "Figure 12",
+   "kind": "figure",
+   "num": "12",
+   "error": "no image or drawing found next to the caption",
+   "decision": "no crop: no image or drawing found next to the caption"
+  },
+  {
+   "label": "Figure 13",
+   "kind": "figure",
+   "num": "13",
+   "error": "no image or drawing found next to the caption",
+   "decision": "no crop: no image or drawing found next to the caption"
+  }
+ ],
+ "untestable": [],
+ "summary": {
+  "items": 24,
+  "tested": 9,
+  "matches": 8,
+  "flagged": [
+   "Table 8"
+  ],
+  "no_crop": [
+   "Table 1",
+   "Table 2",
+   "Table 3",
+   "Figure 4",
+   "Figure 5",
+   "Figure 6",
+   "Figure 8",
+   "Table 9",
+   "Table 10",
+   "Table 11",
+   "Figure 9",
+   "Figure 10",
+   "Figure 11",
+   "Figure 12",
+   "Figure 13"
+  ]
+ }
+}

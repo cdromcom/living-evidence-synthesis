@@ -1,0 +1,45 @@
+```json
+{
+  "id": "E-F29",
+  "numbers": [
+    {
+      "number": "4,845",
+      "found_in": "span",
+      "where": "span 2, numbers_list, and screenshot (annotated sentences)"
+    },
+    {
+      "number": "10,709",
+      "found_in": "span",
+      "where": "span 2, numbers_list, and screenshot (total sentences)"
+    },
+    {
+      "number": "50",
+      "found_in": "span",
+      "where": "span 1, numbers_list, and screenshot (RCT publications)"
+    },
+    {
+      "number": "36",
+      "found_in": "numbers_list",
+      "where": "numbers_list (Evaluated CONSORT items) and finding statement"
+    },
+    {
+      "number": "37",
+      "found_in": "span",
+      "where": "spans 1 and 3, numbers_list, and screenshot (CONSORT checklist items)"
+    }
+  ],
+  "fidelity_problems": [
+    "mentions models and giving them a reference, which is not in the finding, spans, or screenshot"
+  ],
+  "verdict": "corrected",
+  "corrected_statement": "Human raters labeled 4,845 of 10,709 sentences in 50 biomedical trial reports in CONSORT-TM, with 36 of the 37 annotated checklist items evaluated after Background was excluded.",
+  "changes": [
+    {
+      "old": "giving the models a reference for 36 of the 37 annotated checklist items",
+      "new": "with 36 of the 37 annotated checklist items evaluated",
+      "reason": "remove unsupported mention of models and align with finding statement"
+    }
+  ],
+  "note": "Removed the unsupported claim about giving models a reference and aligned the phrasing with the finding statement; note that the sentence excluding Background (2a) is visible in the screenshot but not included in the extracted spans."
+}
+```

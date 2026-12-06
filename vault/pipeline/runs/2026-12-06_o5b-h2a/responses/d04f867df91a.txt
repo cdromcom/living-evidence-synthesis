@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F21",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The five-run count and the column headers identifying Gemini-3 and the exact- and partial-match metrics are not shown.",
+      "reason": "Both quoted rows are fully visible, and the reported values agree with the crop: at-least-one-run agreement is higher than majority-vote agreement for both exact match (75% vs. 54%) and partial match (97% vs. 96%)."
+    }
+  ]
+}

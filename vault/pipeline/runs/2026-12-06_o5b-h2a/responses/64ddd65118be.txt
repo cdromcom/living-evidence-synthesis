@@ -1,0 +1,880 @@
+{"paper": {"title": "Large Language Model Risk of Bias Assessment for Studies in Environmental Health: Proof-of-Concept Study", "authors": "Gaelen P Adam, Eitan Agai, Riaz Qureshi, Naeem Meman, Stephanie Qureshi, Winifred W Yu, Juleen Lam, Karen A Robinson", "year": "2026", "venue": "JMIR Bioinformatics and Biotechnology", "doi": "10.2196/99716", "version": "published", "task_type": "Risk-of-bias and critical appraisal"},
+ "questions": [
+  {"id": "Q1", "original_wording": "In this study, we aim to evaluate the performance of a large language model (LLM) when given the questions from the RoB tool and the relevant passages from the full-text papers in assessing RoB in observational studies of environmental exposures and health outcomes.", "kind": "aim", "section": "Abstract", "pdf_page": 1, "reframed": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"},
+  {"id": "Q2", "original_wording": "In this study, we aim to focus on the RoB assessment step: how well can LLMs reproduce expert RoB judgments when given the same text passages from the full-text papers that human reviewers used in assessing RoB in observational studies of environmental exposures and health outcomes across 8 of the 9 domains of the NavGuide?", "kind": "question", "section": "Introduction", "pdf_page": 2, "reframed": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"}
+ ],
+ "findings": [
+  {"id": "F1", "tier": "primary", "tier_reason": "Directly evaluates GPT-5-mini exact-match accuracy and concordance against human consensus RoB ratings.", "answers_QUE": ["Q1", "Q2"], "supports": [], "section": "Results",
+   "statement": "For exact matches across 1,003 paper-domain pairs, GPT-5-mini achieved 64.5% (647/1,003; 95% CI 61.5-67.5) concordance with human consensus, with Gwet AC2 of 0.882 (95% CI 0.863-0.902), quadratic-weighted Cohen κ of 0.199 (95% CI 0.136-0.262), and macro F1-score of 0.311 (95% CI 0.269-0.347).",
+   "P": "128 open-access observational PFAS studies (1,003 paper-domain pairs across 8 NavGuide domains) from the 2022 NAS systematic review.",
+   "I": "GPT-5-mini (Azure OpenAI version 2025-08-07), zero-shot API, default settings, generic prompt, NAS NavGuide guidance, human-extracted passages, structured 5-level output.",
+   "R": "Human consensus RoB ratings adjudicated from two independent experienced reviewers.",
+   "D": "Domain-level risk of bias (5-level NavGuide scale) across 8 environmental health study domains.",
+   "T": "NAS SR searched March 2021 (2022 report); GPT-5-mini version 2025-08-07; exact evaluation dates not reported.",
+   "context": "Exact match; first run only; not-applicable assessments removed.",
+   "metrics": [
+    {"outcome": "consistency", "measure": "Percent concordance (exact match)", "value": "64.5", "unit": "%", "pdf_page": 4, "table_or_figure": "Table 2", "row": "GPT-5-mini", "column": "Percent concordance (95% CI)"},
+    {"outcome": "consistency", "measure": "Gwet AC2", "value": "0.882", "unit": "none", "pdf_page": 4, "table_or_figure": "Table 2", "row": "GPT-5-mini", "column": "Gwet AC2 (95% CI)"},
+    {"outcome": "consistency", "measure": "Quadratic-weighted Cohen κ", "value": "0.199", "unit": "none", "pdf_page": 4, "table_or_figure": "Table 2", "row": "GPT-5-mini", "column": "Cohen κ (95% CI)"},
+    {"outcome": "accuracy", "measure": "Macro F1-score", "value": "0.311", "unit": "none", "pdf_page": 4, "table_or_figure": "Table 2", "row": "GPT-5-mini", "column": "F1-score (95% CI)"}
+   ],
+   "numbers": [
+    {"label": "Assessed paper-domain pairs (n)", "value": "1003", "unit": "count", "pdf_page": 4, "table_or_figure": "Table 2", "row": "GPT-5-mini", "column": "Number of citations, n"},
+    {"label": "Exact match count", "value": "647", "unit": "count", "pdf_page": 4, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Exact match percent concordance", "value": "64.5", "unit": "%", "pdf_page": 4, "table_or_figure": "Table 2", "row": "GPT-5-mini", "column": "Percent concordance (95% CI)"},
+    {"label": "Exact match percent concordance 95% CI", "value": "61.5-67.5", "unit": "%", "pdf_page": 4, "table_or_figure": "Table 2", "row": "GPT-5-mini", "column": "Percent concordance (95% CI)"},
+    {"label": "Gwet AC2", "value": "0.882", "unit": "none", "pdf_page": 4, "table_or_figure": "Table 2", "row": "GPT-5-mini", "column": "Gwet AC2 (95% CI)"},
+    {"label": "Gwet AC2 95% CI", "value": "0.863-0.902", "unit": "none", "pdf_page": 4, "table_or_figure": "Table 2", "row": "GPT-5-mini", "column": "Gwet AC2 (95% CI)"},
+    {"label": "Cohen κ", "value": "0.199", "unit": "none", "pdf_page": 4, "table_or_figure": "Table 2", "row": "GPT-5-mini", "column": "Cohen κ (95% CI)"},
+    {"label": "Cohen κ 95% CI", "value": "0.136-0.262", "unit": "none", "pdf_page": 4, "table_or_figure": "Table 2", "row": "GPT-5-mini", "column": "Cohen κ (95% CI)"},
+    {"label": "Macro F1-score", "value": "0.311", "unit": "none", "pdf_page": 4, "table_or_figure": "Table 2", "row": "GPT-5-mini", "column": "F1-score (95% CI)"},
+    {"label": "Macro F1-score 95% CI", "value": "0.269-0.347", "unit": "none", "pdf_page": 4, "table_or_figure": "Table 2", "row": "GPT-5-mini", "column": "F1-score (95% CI)"}
+   ],
+   "spans": [
+    {"text": "GPT-5-mini 1003 64.5 (61.5-67.5) 0.882 (0.863-0.902) 0.199 (0.136-0.262) 0.311 (0.269-0.347)", "pdf_page": 4},
+    {"text": "For exact matches, GPT-5-mini achieved 64.5% (647/1003) concordance with the human consensus.", "pdf_page": 4}
+   ],
+   "multi_page": false, "confidence": "high", "notes": "Table 2 header labels the count column 'Number of citations, n', though prose clarifies these are paper-domain pairs."},
+
+  {"id": "F2", "tier": "primary", "tier_reason": "Directly evaluates Gemini-3 exact-match accuracy and concordance against human consensus RoB ratings.", "answers_QUE": ["Q1", "Q2"], "supports": [], "section": "Results",
+   "statement": "For exact matches across 1,007 paper-domain pairs, Gemini-3 achieved 50.7% (95% CI 47.7-53.8) concordance with human consensus, with Gwet AC2 of 0.891 (95% CI 0.880-0.903), quadratic-weighted Cohen κ of 0.164 (95% CI 0.102-0.226), and macro F1-score of 0.250 (95% CI 0.212-0.297).",
+   "P": "128 open-access observational PFAS studies (1,007 paper-domain pairs across 8 NavGuide domains) from the 2022 NAS systematic review.",
+   "I": "Google Gemini-3 (OpenAI compatibility layer, January 2026), zero-shot API, default settings, generic prompt, NAS NavGuide guidance, human-extracted passages, structured 5-level output.",
+   "R": "Human consensus RoB ratings adjudicated from two independent experienced reviewers.",
+   "D": "Domain-level risk of bias (5-level NavGuide scale) across 8 environmental health study domains.",
+   "T": "NAS SR searched March 2021 (2022 report); Gemini-3 January 2026; exact evaluation dates not reported.",
+   "context": "Exact match; sensitivity analysis across models; first run only.",
+   "metrics": [
+    {"outcome": "consistency", "measure": "Percent concordance (exact match)", "value": "50.7", "unit": "%", "pdf_page": 4, "table_or_figure": "Table 2", "row": "Gemini-3", "column": "Percent concordance (95% CI)"},
+    {"outcome": "consistency", "measure": "Gwet AC2", "value": "0.891", "unit": "none", "pdf_page": 4, "table_or_figure": "Table 2", "row": "Gemini-3", "column": "Gwet AC2 (95% CI)"},
+    {"outcome": "consistency", "measure": "Quadratic-weighted Cohen κ", "value": "0.164", "unit": "none", "pdf_page": 4, "table_or_figure": "Table 2", "row": "Gemini-3", "column": "Cohen κ (95% CI)"},
+    {"outcome": "accuracy", "measure": "Macro F1-score", "value": "0.250", "unit": "none", "pdf_page": 4, "table_or_figure": "Table 2", "row": "Gemini-3", "column": "F1-score (95% CI)"}
+   ],
+   "numbers": [
+    {"label": "Assessed paper-domain pairs (n)", "value": "1007", "unit": "count", "pdf_page": 4, "table_or_figure": "Table 2", "row": "Gemini-3", "column": "Number of citations, n"},
+    {"label": "Exact match percent concordance", "value": "50.7", "unit": "%", "pdf_page": 4, "table_or_figure": "Table 2", "row": "Gemini-3", "column": "Percent concordance (95% CI)"},
+    {"label": "Exact match percent concordance 95% CI", "value": "47.7-53.8", "unit": "%", "pdf_page": 4, "table_or_figure": "Table 2", "row": "Gemini-3", "column": "Percent concordance (95% CI)"},
+    {"label": "Gwet AC2", "value": "0.891", "unit": "none", "pdf_page": 4, "table_or_figure": "Table 2", "row": "Gemini-3", "column": "Gwet AC2 (95% CI)"},
+    {"label": "Gwet AC2 95% CI", "value": "0.880-0.903", "unit": "none", "pdf_page": 4, "table_or_figure": "Table 2", "row": "Gemini-3", "column": "Gwet AC2 (95% CI)"},
+    {"label": "Cohen κ", "value": "0.164", "unit": "none", "pdf_page": 4, "table_or_figure": "Table 2", "row": "Gemini-3", "column": "Cohen κ (95% CI)"},
+    {"label": "Cohen κ 95% CI", "value": "0.102-0.226", "unit": "none", "pdf_page": 4, "table_or_figure": "Table 2", "row": "Gemini-3", "column": "Cohen κ (95% CI)"},
+    {"label": "Macro F1-score", "value": "0.250", "unit": "none", "pdf_page": 4, "table_or_figure": "Table 2", "row": "Gemini-3", "column": "F1-score (95% CI)"},
+    {"label": "Macro F1-score 95% CI", "value": "0.212-0.297", "unit": "none", "pdf_page": 4, "table_or_figure": "Table 2", "row": "Gemini-3", "column": "F1-score (95% CI)"}
+   ],
+   "spans": [
+    {"text": "Gemini-3 1007 50.7 (47.7-53.8) 0.891 (0.880-0.903) 0.164 (0.102-0.226) 0.250 (0.212-0.297)", "pdf_page": 4}
+   ],
+   "multi_page": false, "confidence": "high", "notes": ""},
+
+  {"id": "F3", "tier": "primary", "tier_reason": "Directly evaluates GPT-5-mini partial-match (directional) concordance and accuracy against human consensus RoB ratings.", "answers_QUE": ["Q1", "Q2"], "supports": [], "section": "Results",
+   "statement": "For partial matches (agreement in direction) across 1,003 paper-domain pairs, GPT-5-mini achieved 91.9% (95% CI 90.1-93.5) concordance with human consensus, with Gwet AC2 of 0.910 (95% CI 0.889-0.930), Cohen κ of 0.241 (95% CI 0.133-0.349), and macro F1-score of 0.614 (95% CI 0.557-0.669).",
+   "P": "128 open-access observational PFAS studies (1,003 paper-domain pairs across 8 NavGuide domains) from the 2022 NAS systematic review.",
+   "I": "GPT-5-mini (Azure OpenAI version 2025-08-07), zero-shot API, default settings, generic prompt, NAS NavGuide guidance, human-extracted passages, structured 5-level output.",
+   "R": "Human consensus RoB ratings adjudicated from two independent experienced reviewers.",
+   "D": "Directional risk of bias agreement (exact match or same direction, e.g., low with probably low) across 8 NavGuide domains.",
+   "T": "NAS SR searched March 2021 (2022 report); GPT-5-mini version 2025-08-07; exact evaluation dates not reported.",
+   "context": "Partial match; first run only; not-applicable assessments removed.",
+   "metrics": [
+    {"outcome": "consistency", "measure": "Percent concordance (partial match)", "value": "91.9", "unit": "%", "pdf_page": 4, "table_or_figure": "Table 3", "row": "GPT-5-mini", "column": "Percent concordance (95% CI)"},
+    {"outcome": "consistency", "measure": "Gwet AC2", "value": "0.910", "unit": "none", "pdf_page": 4, "table_or_figure": "Table 3", "row": "GPT-5-mini", "column": "Gwet AC2 (95% CI)"},
+    {"outcome": "consistency", "measure": "Quadratic-weighted Cohen κ", "value": "0.241", "unit": "none", "pdf_page": 4, "table_or_figure": "Table 3", "row": "GPT-5-mini", "column": "Cohen κ (95% CI)"},
+    {"outcome": "accuracy", "measure": "Macro F1-score", "value": "0.614", "unit": "none", "pdf_page": 4, "table_or_figure": "Table 3", "row": "GPT-5-mini", "column": "F1-score (95% CI)"}
+   ],
+   "numbers": [
+    {"label": "Assessed paper-domain pairs (n)", "value": "1003", "unit": "count", "pdf_page": 4, "table_or_figure": "Table 3", "row": "GPT-5-mini", "column": "Number of citations, n"},
+    {"label": "Partial match percent concordance", "value": "91.9", "unit": "%", "pdf_page": 4, "table_or_figure": "Table 3", "row": "GPT-5-mini", "column": "Percent concordance (95% CI)"},
+    {"label": "Partial match percent concordance 95% CI", "value": "90.1-93.5", "unit": "%", "pdf_page": 4, "table_or_figure": "Table 3", "row": "GPT-5-mini", "column": "Percent concordance (95% CI)"},
+    {"label": "Gwet AC2", "value": "0.910", "unit": "none", "pdf_page": 4, "table_or_figure": "Table 3", "row": "GPT-5-mini", "column": "Gwet AC2 (95% CI)"},
+    {"label": "Gwet AC2 95% CI", "value": "0.889-0.930", "unit": "none", "pdf_page": 4, "table_or_figure": "Table 3", "row": "GPT-5-mini", "column": "Gwet AC2 (95% CI)"},
+    {"label": "Cohen κ", "value": "0.241", "unit": "none", "pdf_page": 4, "table_or_figure": "Table 3", "row": "GPT-5-mini", "column": "Cohen κ (95% CI)"},
+    {"label": "Cohen κ 95% CI", "value": "0.133-0.349", "unit": "none", "pdf_page": 4, "table_or_figure": "Table 3", "row": "GPT-5-mini", "column": "Cohen κ (95% CI)"},
+    {"label": "Macro F1-score", "value": "0.614", "unit": "none", "pdf_page": 4, "table_or_figure": "Table 3", "row": "GPT-5-mini", "column": "F1-score (95% CI)"},
+    {"label": "Macro F1-score 95% CI", "value": "0.557-0.669", "unit": "none", "pdf_page": 4, "table_or_figure": "Table 3", "row": "GPT-5-mini", "column": "F1-score (95% CI)"}
+   ],
+   "spans": [
+    {"text": "GPT-5-mini 1003 91.9 (90.1-93.5) 0.910 (0.889-0.930) 0.241 (0.133-0.349) 0.614 (0.557-0.669)", "pdf_page": 4}
+   ],
+   "multi_page": false, "confidence": "high", "notes": "Text-table discrepancy: Results prose on p. 4 reports 91.4% (922/1006), whereas Table 3 (p. 4) and the Abstract (p. 1) report 91.9% (n=1003; note 922/1003 = 91.9%). Table value is reported per rule 7."},
+
+  {"id": "F4", "tier": "primary", "tier_reason": "Directly evaluates Gemini-3 partial-match (directional) concordance and accuracy against human consensus RoB ratings.", "answers_QUE": ["Q1", "Q2"], "supports": [], "section": "Results",
+   "statement": "For partial matches across 1,007 paper-domain pairs, Gemini-3 achieved 95.6% (95% CI 94.2-96.8) concordance with human consensus, with Gwet AC2 of 0.954 (95% CI 0.939-0.968), Cohen κ of 0.269 (95% CI 0.118-0.419), and macro F1-score of 0.634 (95% CI 0.553-0.704).",
+   "P": "128 open-access observational PFAS studies (1,007 paper-domain pairs across 8 NavGuide domains) from the 2022 NAS systematic review.",
+   "I": "Google Gemini-3 (OpenAI compatibility layer, January 2026), zero-shot API, default settings, generic prompt, NAS NavGuide guidance, human-extracted passages, structured 5-level output.",
+   "R": "Human consensus RoB ratings adjudicated from two independent experienced reviewers.",
+   "D": "Directional risk of bias agreement (exact match or same direction) across 8 NavGuide domains.",
+   "T": "NAS SR searched March 2021 (2022 report); Gemini-3 January 2026; exact evaluation dates not reported.",
+   "context": "Partial match; sensitivity analysis across models; first run only.",
+   "metrics": [
+    {"outcome": "consistency", "measure": "Percent concordance (partial match)", "value": "95.6", "unit": "%", "pdf_page": 4, "table_or_figure": "Table 3", "row": "Gemini-3", "column": "Percent concordance (95% CI)"},
+    {"outcome": "consistency", "measure": "Gwet AC2", "value": "0.954", "unit": "none", "pdf_page": 4, "table_or_figure": "Table 3", "row": "Gemini-3", "column": "Gwet AC2 (95% CI)"},
+    {"outcome": "consistency", "measure": "Quadratic-weighted Cohen κ", "value": "0.269", "unit": "none", "pdf_page": 4, "table_or_figure": "Table 3", "row": "Gemini-3", "column": "Cohen κ (95% CI)"},
+    {"outcome": "accuracy", "measure": "Macro F1-score", "value": "0.634", "unit": "none", "pdf_page": 4, "table_or_figure": "Table 3", "row": "Gemini-3", "column": "F1-score (95% CI)"}
+   ],
+   "numbers": [
+    {"label": "Assessed paper-domain pairs (n)", "value": "1007", "unit": "count", "pdf_page": 4, "table_or_figure": "Table 3", "row": "Gemini-3", "column": "Number of citations, n"},
+    {"label": "Partial match percent concordance", "value": "95.6", "unit": "%", "pdf_page": 4, "table_or_figure": "Table 3", "row": "Gemini-3", "column": "Percent concordance (95% CI)"},
+    {"label": "Partial match percent concordance 95% CI", "value": "94.2-96.8", "unit": "%", "pdf_page": 4, "table_or_figure": "Table 3", "row": "Gemini-3", "column": "Percent concordance (95% CI)"},
+    {"label": "Gwet AC2", "value": "0.954", "unit": "none", "pdf_page": 4, "table_or_figure": "Table 3", "row": "Gemini-3", "column": "Gwet AC2 (95% CI)"},
+    {"label": "Gwet AC2 95% CI", "value": "0.939-0.968", "unit": "none", "pdf_page": 4, "table_or_figure": "Table 3", "row": "Gemini-3", "column": "Gwet AC2 (95% CI)"},
+    {"label": "Cohen κ", "value": "0.269", "unit": "none", "pdf_page": 4, "table_or_figure": "Table 3", "row": "Gemini-3", "column": "Cohen κ (95% CI)"},
+    {"label": "Cohen κ 95% CI", "value": "0.118-0.419", "unit": "none", "pdf_page": 4, "table_or_figure": "Table 3", "row": "Gemini-3", "column": "Cohen κ (95% CI)"},
+    {"label": "Macro F1-score", "value": "0.634", "unit": "none", "pdf_page": 4, "table_or_figure": "Table 3", "row": "Gemini-3", "column": "F1-score (95% CI)"},
+    {"label": "Macro F1-score 95% CI", "value": "0.553-0.704", "unit": "none", "pdf_page": 4, "table_or_figure": "Table 3", "row": "Gemini-3", "column": "F1-score (95% CI)"}
+   ],
+   "spans": [
+    {"text": "Gemini-3 1007 95.6 (94.2-96.8) 0.954 (0.939-0.968) 0.269 (0.118-0.419) 0.634 (0.553-0.704)", "pdf_page": 4}
+   ],
+   "multi_page": false, "confidence": "high", "notes": ""},
+
+  {"id": "F5", "tier": "primary", "tier_reason": "Directly answers Q2 by quantifying GPT-5-mini exact-match RoB performance across each of the 8 NavGuide domains.", "answers_QUE": ["Q1", "Q2"], "supports": [], "section": "Results",
+   "statement": "GPT-5-mini exact-match concordance with human consensus varied widely across the 8 NavGuide domains, lowest in domain 1 (selection bias: 28.3%, n=36 in Figure 1; 28.1%, 36/128 in text) and highest in domain 4 (outcome assessment: 90.5%, 114/126) and domain 8 (conflict of interest: 90.3%, n=112). In the other domains, exact-match concordance was 81.7% (n=103) in domain 2, 68.5% (n=87) in domain 3, 53.2% (n=67) in domain 7, 51.2% (n=63) in domain 6, and 50.8% (n=65) in domain 5.",
+   "P": "128 open-access observational PFAS studies (124-128 studies per domain) from the 2022 NAS systematic review.",
+   "I": "GPT-5-mini (Azure OpenAI version 2025-08-07), zero-shot API, generic prompt, NAS NavGuide guidance, human-extracted passages.",
+   "R": "Human consensus RoB ratings adjudicated from two independent experienced reviewers.",
+   "D": "Domain-specific risk of bias across each of 8 NavGuide domains.",
+   "T": "NAS SR searched March 2021 (2022 report); GPT-5-mini version 2025-08-07; exact evaluation dates not reported.",
+   "context": "Exact match stratified by NavGuide domain; first run only.",
+   "metrics": [
+    {"outcome": "consistency", "measure": "Percent concordance exact match (Domain 1: selection bias)", "value": "28.3", "unit": "%", "pdf_page": 5, "table_or_figure": "Figure 1", "row": "Exact match", "column": "Domain 1 (selection bias)"},
+    {"outcome": "consistency", "measure": "Percent concordance exact match (Domain 2: blinding)", "value": "81.7", "unit": "%", "pdf_page": 5, "table_or_figure": "Figure 1", "row": "Exact match", "column": "Domain 2 (blinding)"},
+    {"outcome": "consistency", "measure": "Percent concordance exact match (Domain 3: exposure assessment)", "value": "68.5", "unit": "%", "pdf_page": 5, "table_or_figure": "Figure 1", "row": "Exact match", "column": "Domain 3 (exposure assessment)"},
+    {"outcome": "consistency", "measure": "Percent concordance exact match (Domain 4: outcome assessment)", "value": "90.5", "unit": "%", "pdf_page": 5, "table_or_figure": "Figure 1", "row": "Exact match", "column": "Domain 4 (outcome assessment)"},
+    {"outcome": "consistency", "measure": "Percent concordance exact match (Domain 5: confounding)", "value": "50.8", "unit": "%", "pdf_page": 5, "table_or_figure": "Figure 1", "row": "Exact match", "column": "Domain 5 (confounding)"},
+    {"outcome": "consistency", "measure": "Percent concordance exact match (Domain 6: incomplete outcome data)", "value": "51.2", "unit": "%", "pdf_page": 5, "table_or_figure": "Figure 1", "row": "Exact match", "column": "Domain 6 (incomplete outcome data)"},
+    {"outcome": "consistency", "measure": "Percent concordance exact match (Domain 7: selective outcome reporting)", "value": "53.2", "unit": "%", "pdf_page": 5, "table_or_figure": "Figure 1", "row": "Exact match", "column": "Domain 7 (selective outcome reporting)"},
+    {"outcome": "consistency", "measure": "Percent concordance exact match (Domain 8: conflict of interest)", "value": "90.3", "unit": "%", "pdf_page": 5, "table_or_figure": "Figure 1", "row": "Exact match", "column": "Domain 8 (conflict of interest)"}
+   ],
+   "numbers": [
+    {"label": "Number of NavGuide domains evaluated", "value": "8", "unit": "count", "pdf_page": 5, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Domain 1 exact match (Figure 1)", "value": "28.3", "unit": "%", "pdf_page": 5, "table_or_figure": "Figure 1", "row": "Exact match", "column": "Domain 1 (selection bias)"},
+    {"label": "Domain 1 exact match count", "value": "36", "unit": "count", "pdf_page": 5, "table_or_figure": "Figure 1", "row": "Exact match", "column": "Domain 1 (selection bias)"},
+    {"label": "Domain 1 exact match (prose)", "value": "28.1", "unit": "%", "pdf_page": 5, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Domain 1 denominator (prose)", "value": "128", "unit": "count", "pdf_page": 5, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Domain 2 exact match", "value": "81.7", "unit": "%", "pdf_page": 5, "table_or_figure": "Figure 1", "row": "Exact match", "column": "Domain 2 (blinding)"},
+    {"label": "Domain 2 exact match count", "value": "103", "unit": "count", "pdf_page": 5, "table_or_figure": "Figure 1", "row": "Exact match", "column": "Domain 2 (blinding)"},
+    {"label": "Domain 3 exact match", "value": "68.5", "unit": "%", "pdf_page": 5, "table_or_figure": "Figure 1", "row": "Exact match", "column": "Domain 3 (exposure assessment)"},
+    {"label": "Domain 3 exact match count", "value": "87", "unit": "count", "pdf_page": 5, "table_or_figure": "Figure 1", "row": "Exact match", "column": "Domain 3 (exposure assessment)"},
+    {"label": "Domain 4 exact match", "value": "90.5", "unit": "%", "pdf_page": 5, "table_or_figure": "Figure 1", "row": "Exact match", "column": "Domain 4 (outcome assessment)"},
+    {"label": "Domain 4 exact match count", "value": "114", "unit": "count", "pdf_page": 5, "table_or_figure": "Figure 1", "row": "Exact match", "column": "Domain 4 (outcome assessment)"},
+    {"label": "Domain 4 denominator", "value": "126", "unit": "count", "pdf_page": 5, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Domain 5 exact match", "value": "50.8", "unit": "%", "pdf_page": 5, "table_or_figure": "Figure 1", "row": "Exact match", "column": "Domain 5 (confounding)"},
+    {"label": "Domain 5 exact match count", "value": "65", "unit": "count", "pdf_page": 5, "table_or_figure": "Figure 1", "row": "Exact match", "column": "Domain 5 (confounding)"},
+    {"label": "Domain 6 exact match", "value": "51.2", "unit": "%", "pdf_page": 5, "table_or_figure": "Figure 1", "row": "Exact match", "column": "Domain 6 (incomplete outcome data)"},
+    {"label": "Domain 6 exact match count", "value": "63", "unit": "count", "pdf_page": 5, "table_or_figure": "Figure 1", "row": "Exact match", "column": "Domain 6 (incomplete outcome data)"},
+    {"label": "Domain 7 exact match", "value": "53.2", "unit": "%", "pdf_page": 5, "table_or_figure": "Figure 1", "row": "Exact match", "column": "Domain 7 (selective outcome reporting)"},
+    {"label": "Domain 7 exact match count", "value": "67", "unit": "count", "pdf_page": 5, "table_or_figure": "Figure 1", "row": "Exact match", "column": "Domain 7 (selective outcome reporting)"},
+    {"label": "Domain 8 exact match", "value": "90.3", "unit": "%", "pdf_page": 5, "table_or_figure": "Figure 1", "row": "Exact match", "column": "Domain 8 (conflict of interest)"},
+    {"label": "Domain 8 exact match count", "value": "112", "unit": "count", "pdf_page": 5, "table_or_figure": "Figure 1", "row": "Exact match", "column": "Domain 8 (conflict of interest)"}
+   ],
+   "spans": [
+    {"text": "For GPT-5-mini, exact match concordance ranged from 28.1% (36/128) in domain 1 (selection bias) to 90.5% (114/126) in domain 4 (outcome assessment; Figure 1).", "pdf_page": 5}
+   ],
+   "multi_page": false, "confidence": "high", "notes": "Text-figure discrepancy: prose reports 28.1% (36/128) for domain 1, whereas Figure 1 displays 28.3% (n=36 out of 127 total [36+60+31]). Gemini-3 showed a similar pattern across domains (unattached Figure S2)."},
+
+  {"id": "F6", "tier": "primary", "tier_reason": "Directly answers Q2 by quantifying GPT-5-mini partial-match (directional) concordance across the 8 NavGuide domains.", "answers_QUE": ["Q1", "Q2"], "supports": [], "section": "Results",
+   "statement": "Across the 8 NavGuide domains, GPT-5-mini partial-match concordance with human consensus ranged from 75.6% in domain 1 (selection bias) to 99.2% in domain 3 (exposure assessment), with several domains exceeding 95%.",
+   "P": "128 open-access observational PFAS studies (124-128 studies per domain) from the 2022 NAS systematic review.",
+   "I": "GPT-5-mini (Azure OpenAI version 2025-08-07), zero-shot API, generic prompt, NAS NavGuide guidance, human-extracted passages.",
+   "R": "Human consensus RoB ratings adjudicated from two independent experienced reviewers.",
+   "D": "Directional risk of bias agreement across each of 8 NavGuide domains.",
+   "T": "NAS SR searched March 2021 (2022 report); GPT-5-mini version 2025-08-07; exact evaluation dates not reported.",
+   "context": "Partial match (exact + acceptable agreement) stratified by NavGuide domain; first run only.",
+   "metrics": [
+    {"outcome": "consistency", "measure": "Percent concordance partial match minimum (Domain 1: selection bias)", "value": "75.6", "unit": "%", "pdf_page": 5, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"outcome": "consistency", "measure": "Percent concordance partial match maximum (Domain 3: exposure assessment)", "value": "99.2", "unit": "%", "pdf_page": 5, "table_or_figure": "Results text", "row": "", "column": ""}
+   ],
+   "numbers": [
+    {"label": "Number of NavGuide domains evaluated", "value": "8", "unit": "count", "pdf_page": 5, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Domain 1 partial match concordance", "value": "75.6", "unit": "%", "pdf_page": 5, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Domain 3 partial match concordance", "value": "99.2", "unit": "%", "pdf_page": 5, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Threshold exceeded by several domains", "value": "95", "unit": "%", "pdf_page": 5, "table_or_figure": "Results text", "row": "", "column": ""}
+   ],
+   "spans": [
+    {"text": "When considering partial matches, performance was substantially higher across all domains, ranging from 75.6% (domain 1) to 99.2% (domain 3), with several domains showing concordance above 95%.", "pdf_page": 5}
+   ],
+   "multi_page": false, "confidence": "high", "notes": "Gemini-3 demonstrated a similar pattern of variability across domains (full data in unattached Figure S2)."},
+
+  {"id": "F7", "tier": "secondary", "tier_reason": "Documents corpus coverage and extreme class imbalance in the reference standard, which explains low Cohen κ and qualifies generalizability.", "answers_QUE": [], "supports": ["F1", "F2", "F3", "F4"], "section": "Results",
+   "statement": "LLMs assessed 124 to 128 citations per domain across 8 NavGuide domains (1,007 paper-domain pairs total), excluding 12 citations for at least one domain due to missing or misformatted passages; human consensus ratings were 924 low, 58 probably low, 25 probably high, and 0 high RoB.",
+   "P": "128 open-access full-text observational PFAS studies (of 139 in the 2022 NAS systematic review).",
+   "I": "GPT-5-mini (version 2025-08-07) and Google Gemini-3 (January 2026) evaluated on human-extracted domain passages.",
+   "R": "Human consensus RoB ratings from two independent experienced reviewers.",
+   "D": "Distribution of reference-standard risk-of-bias ratings across 8 NavGuide domains.",
+   "T": "NAS SR searched March 2021 (2022 report); GPT-5-mini version 2025-08-07; Gemini-3 January 2026.",
+   "context": "Corpus completeness and class distribution.",
+   "metrics": [],
+   "numbers": [
+    {"label": "Citations assessed per domain range", "value": "124-128", "unit": "count", "pdf_page": 4, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "NavGuide domains assessed", "value": "8", "unit": "count", "pdf_page": 4, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Total assessed paper-domain pairs", "value": "1007", "unit": "count", "pdf_page": 4, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Citations unassessed for at least one domain", "value": "12", "unit": "count", "pdf_page": 4, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Human consensus 'low' RoB pairs", "value": "924", "unit": "count", "pdf_page": 4, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Human consensus 'probably low' RoB pairs", "value": "58", "unit": "count", "pdf_page": 4, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Human consensus 'probably high' RoB pairs", "value": "25", "unit": "count", "pdf_page": 4, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Human consensus 'high' RoB pairs", "value": "0", "unit": "count", "pdf_page": 4, "table_or_figure": "Results text", "row": "", "column": ""}
+   ],
+   "spans": [
+    {"text": "The LLMs were able to assess RoB in most (124-128) of the citations across the 8 RoB domains as defined by the NavGuide.", "pdf_page": 4},
+    {"text": "The human RoB consensus rating was “low” for 924 paper-domain pairs, “probably low” for 58 pairs, and “probably high” for 25 pairs. No paper-domain pair was assessed as “high” RoB.", "pdf_page": 4}
+   ],
+   "multi_page": false, "confidence": "high", "notes": ""},
+
+  {"id": "F8", "tier": "secondary", "tier_reason": "Human benchmark (Human 1 vs consensus exact match) providing context to interpret LLM exact-match concordance.", "answers_QUE": [], "supports": ["F1", "F2"], "section": "Results",
+   "statement": "For exact matches across 1,007 paper-domain pairs, Human 1 achieved 87.5% (n=881; 95% CI 85.4-89.5) concordance with final human consensus, with Gwet AC2 of 0.975 (95% CI 0.969-0.981), Cohen κ of 0.399 (95% CI 0.286-0.513), and macro F1-score of 0.449 (95% CI 0.394-0.650).",
+   "P": "128 open-access observational PFAS studies (1,007 paper-domain pairs across 8 NavGuide domains) from the 2022 NAS systematic review.",
+   "I": "Independent experienced human reviewer 1 using NAS NavGuide guidance on full-text papers (comparator benchmark).",
+   "R": "Final human consensus RoB ratings adjudicated from two experienced reviewers.",
+   "D": "Domain-level risk of bias (5-level NavGuide scale) across 8 domains.",
+   "T": "NAS SR searched March 2021 (2022 report); exact assessment dates not reported.",
+   "context": "Exact match; human benchmark.",
+   "metrics": [
+    {"outcome": "consistency", "measure": "Percent concordance (exact match)", "value": "87.5", "unit": "%", "pdf_page": 4, "table_or_figure": "Table 2", "row": "Human 1", "column": "Percent concordance (95% CI)"},
+    {"outcome": "consistency", "measure": "Gwet AC2", "value": "0.975", "unit": "none", "pdf_page": 4, "table_or_figure": "Table 2", "row": "Human 1", "column": "Gwet AC2 (95% CI)"},
+    {"outcome": "consistency", "measure": "Quadratic-weighted Cohen κ", "value": "0.399", "unit": "none", "pdf_page": 4, "table_or_figure": "Table 2", "row": "Human 1", "column": "Cohen κ (95% CI)"},
+    {"outcome": "accuracy", "measure": "Macro F1-score", "value": "0.449", "unit": "none", "pdf_page": 4, "table_or_figure": "Table 2", "row": "Human 1", "column": "F1-score (95% CI)"}
+   ],
+   "numbers": [
+    {"label": "Assessed paper-domain pairs (n)", "value": "1007", "unit": "count", "pdf_page": 4, "table_or_figure": "Table 2", "row": "Human 1", "column": "Number of citations, n"},
+    {"label": "Exact match count", "value": "881", "unit": "count", "pdf_page": 4, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Exact match percent concordance", "value": "87.5", "unit": "%", "pdf_page": 4, "table_or_figure": "Table 2", "row": "Human 1", "column": "Percent concordance (95% CI)"},
+    {"label": "Exact match percent concordance 95% CI", "value": "85.4-89.5", "unit": "%", "pdf_page": 4, "table_or_figure": "Table 2", "row": "Human 1", "column": "Percent concordance (95% CI)"},
+    {"label": "Gwet AC2", "value": "0.975", "unit": "none", "pdf_page": 4, "table_or_figure": "Table 2", "row": "Human 1", "column": "Gwet AC2 (95% CI)"},
+    {"label": "Gwet AC2 95% CI", "value": "0.969-0.981", "unit": "none", "pdf_page": 4, "table_or_figure": "Table 2", "row": "Human 1", "column": "Gwet AC2 (95% CI)"},
+    {"label": "Cohen κ", "value": "0.399", "unit": "none", "pdf_page": 4, "table_or_figure": "Table 2", "row": "Human 1", "column": "Cohen κ (95% CI)"},
+    {"label": "Cohen κ 95% CI", "value": "0.286-0.513", "unit": "none", "pdf_page": 4, "table_or_figure": "Table 2", "row": "Human 1", "column": "Cohen κ (95% CI)"},
+    {"label": "Macro F1-score", "value": "0.449", "unit": "none", "pdf_page": 4, "table_or_figure": "Table 2", "row": "Human 1", "column": "F1-score (95% CI)"},
+    {"label": "Macro F1-score 95% CI", "value": "0.394-0.650", "unit": "none", "pdf_page": 4, "table_or_figure": "Table 2", "row": "Human 1", "column": "F1-score (95% CI)"}
+   ],
+   "spans": [
+    {"text": "Human 1 1007 87.5 (85.4-89.5) 0.975 (0.969-0.981) 0.399 (0.286-0.513) 0.449 (0.394-0.650)", "pdf_page": 4}
+   ],
+   "multi_page": false, "confidence": "high", "notes": ""},
+
+  {"id": "F9", "tier": "secondary", "tier_reason": "Human benchmark (Human 2 vs consensus exact match) providing context to interpret LLM exact-match concordance.", "answers_QUE": [], "supports": ["F1", "F2"], "section": "Results",
+   "statement": "For exact matches across 1,006 paper-domain pairs, Human 2 achieved 91.4% (n=919; 95% CI 89.6-93.1) concordance with final human consensus, with Gwet AC2 of 0.984 (95% CI 0.980-0.989), Cohen κ of 0.597 (95% CI 0.497-0.696), and macro F1-score of 0.527 (95% CI 0.475-0.754).",
+   "P": "128 open-access observational PFAS studies (1,006 paper-domain pairs across 8 NavGuide domains) from the 2022 NAS systematic review.",
+   "I": "Independent experienced human reviewer 2 using NAS NavGuide guidance on full-text papers (comparator benchmark).",
+   "R": "Final human consensus RoB ratings adjudicated from two experienced reviewers.",
+   "D": "Domain-level risk of bias (5-level NavGuide scale) across 8 domains.",
+   "T": "NAS SR searched March 2021 (2022 report); exact assessment dates not reported.",
+   "context": "Exact match; human benchmark; not-applicable assessments removed.",
+   "metrics": [
+    {"outcome": "consistency", "measure": "Percent concordance (exact match)", "value": "91.4", "unit": "%", "pdf_page": 4, "table_or_figure": "Table 2", "row": "Human 2", "column": "Percent concordance (95% CI)"},
+    {"outcome": "consistency", "measure": "Gwet AC2", "value": "0.984", "unit": "none", "pdf_page": 4, "table_or_figure": "Table 2", "row": "Human 2", "column": "Gwet AC2 (95% CI)"},
+    {"outcome": "consistency", "measure": "Quadratic-weighted Cohen κ", "value": "0.597", "unit": "none", "pdf_page": 4, "table_or_figure": "Table 2", "row": "Human 2", "column": "Cohen κ (95% CI)"},
+    {"outcome": "accuracy", "measure": "Macro F1-score", "value": "0.527", "unit": "none", "pdf_page": 4, "table_or_figure": "Table 2", "row": "Human 2", "column": "F1-score (95% CI)"}
+   ],
+   "numbers": [
+    {"label": "Assessed paper-domain pairs (n)", "value": "1006", "unit": "count", "pdf_page": 4, "table_or_figure": "Table 2", "row": "Human 2", "column": "Number of citations, n"},
+    {"label": "Exact match count", "value": "919", "unit": "count", "pdf_page": 4, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Exact match percent concordance", "value": "91.4", "unit": "%", "pdf_page": 4, "table_or_figure": "Table 2", "row": "Human 2", "column": "Percent concordance (95% CI)"},
+    {"label": "Exact match percent concordance 95% CI", "value": "89.6-93.1", "unit": "%", "pdf_page": 4, "table_or_figure": "Table 2", "row": "Human 2", "column": "Percent concordance (95% CI)"},
+    {"label": "Gwet AC2", "value": "0.984", "unit": "none", "pdf_page": 4, "table_or_figure": "Table 2", "row": "Human 2", "column": "Gwet AC2 (95% CI)"},
+    {"label": "Gwet AC2 95% CI", "value": "0.980-0.989", "unit": "none", "pdf_page": 4, "table_or_figure": "Table 2", "row": "Human 2", "column": "Gwet AC2 (95% CI)"},
+    {"label": "Cohen κ", "value": "0.597", "unit": "none", "pdf_page": 4, "table_or_figure": "Table 2", "row": "Human 2", "column": "Cohen κ (95% CI)"},
+    {"label": "Cohen κ 95% CI", "value": "0.497-0.696", "unit": "none", "pdf_page": 4, "table_or_figure": "Table 2", "row": "Human 2", "column": "Cohen κ (95% CI)"},
+    {"label": "Macro F1-score", "value": "0.527", "unit": "none", "pdf_page": 4, "table_or_figure": "Table 2", "row": "Human 2", "column": "F1-score (95% CI)"},
+    {"label": "Macro F1-score 95% CI", "value": "0.475-0.754", "unit": "none", "pdf_page": 4, "table_or_figure": "Table 2", "row": "Human 2", "column": "F1-score (95% CI)"}
+   ],
+   "spans": [
+    {"text": "Human 2 1006 91.4 (89.6-93.1) 0.984 (0.980-0.989) 0.597 (0.497-0.696) 0.527 (0.475-0.754)", "pdf_page": 4}
+   ],
+   "multi_page": false, "confidence": "high", "notes": ""},
+
+  {"id": "F10", "tier": "secondary", "tier_reason": "Human inter-rater exact-match agreement establishes the human baseline and shows low Cohen κ due to class imbalance.", "answers_QUE": [], "supports": ["F1", "F2"], "section": "Results",
+   "statement": "Between the two human reviewers across 1,006 paper-domain pairs, exact-match concordance was 81.2% (n=817; 95% CI 78.8-83.6), with Gwet AC2 of 0.964 (95% CI 0.957-0.971), Cohen κ of 0.138 (95% CI 0.044-0.232), and macro F1-score of 0.322 (95% CI 0.269-0.457).",
+   "P": "128 open-access observational PFAS studies (1,006 paper-domain pairs across 8 NavGuide domains) from the 2022 NAS systematic review.",
+   "I": "Independent experienced human reviewer 1 (inter-rater benchmark).",
+   "R": "Independent experienced human reviewer 2.",
+   "D": "Domain-level risk of bias (5-level NavGuide scale) across 8 domains.",
+   "T": "NAS SR searched March 2021 (2022 report); exact assessment dates not reported.",
+   "context": "Exact match; human-human inter-rater reliability; not-applicable assessments removed.",
+   "metrics": [
+    {"outcome": "consistency", "measure": "Percent concordance (exact match)", "value": "81.2", "unit": "%", "pdf_page": 4, "table_or_figure": "Table 2", "row": "Human 1-Human 2", "column": "Percent concordance (95% CI)"},
+    {"outcome": "consistency", "measure": "Gwet AC2", "value": "0.964", "unit": "none", "pdf_page": 4, "table_or_figure": "Table 2", "row": "Human 1-Human 2", "column": "Gwet AC2 (95% CI)"},
+    {"outcome": "consistency", "measure": "Quadratic-weighted Cohen κ", "value": "0.138", "unit": "none", "pdf_page": 4, "table_or_figure": "Table 2", "row": "Human 1-Human 2", "column": "Cohen κ (95% CI)"},
+    {"outcome": "accuracy", "measure": "Macro F1-score", "value": "0.322", "unit": "none", "pdf_page": 4, "table_or_figure": "Table 2", "row": "Human 1-Human 2", "column": "F1-score (95% CI)"}
+   ],
+   "numbers": [
+    {"label": "Assessed paper-domain pairs (n)", "value": "1006", "unit": "count", "pdf_page": 4, "table_or_figure": "Table 2", "row": "Human 1-Human 2", "column": "Number of citations, n"},
+    {"label": "Exact match count", "value": "817", "unit": "count", "pdf_page": 4, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Exact match percent concordance", "value": "81.2", "unit": "%", "pdf_page": 4, "table_or_figure": "Table 2", "row": "Human 1-Human 2", "column": "Percent concordance (95% CI)"},
+    {"label": "Exact match percent concordance 95% CI", "value": "78.8-83.6", "unit": "%", "pdf_page": 4, "table_or_figure": "Table 2", "row": "Human 1-Human 2", "column": "Percent concordance (95% CI)"},
+    {"label": "Gwet AC2", "value": "0.964", "unit": "none", "pdf_page": 4, "table_or_figure": "Table 2", "row": "Human 1-Human 2", "column": "Gwet AC2 (95% CI)"},
+    {"label": "Gwet AC2 95% CI", "value": "0.957-0.971", "unit": "none", "pdf_page": 4, "table_or_figure": "Table 2", "row": "Human 1-Human 2", "column": "Gwet AC2 (95% CI)"},
+    {"label": "Cohen κ", "value": "0.138", "unit": "none", "pdf_page": 4, "table_or_figure": "Table 2", "row": "Human 1-Human 2", "column": "Cohen κ (95% CI)"},
+    {"label": "Cohen κ 95% CI", "value": "0.044-0.232", "unit": "none", "pdf_page": 4, "table_or_figure": "Table 2", "row": "Human 1-Human 2", "column": "Cohen κ (95% CI)"},
+    {"label": "Macro F1-score", "value": "0.322", "unit": "none", "pdf_page": 4, "table_or_figure": "Table 2", "row": "Human 1-Human 2", "column": "F1-score (95% CI)"},
+    {"label": "Macro F1-score 95% CI", "value": "0.269-0.457", "unit": "none", "pdf_page": 4, "table_or_figure": "Table 2", "row": "Human 1-Human 2", "column": "F1-score (95% CI)"}
+   ],
+   "spans": [
+    {"text": "Human 1-Human 2 1006 81.2 (78.8-83.6) 0.964 (0.957-0.971) 0.138 (0.044-0.232) 0.322 (0.269-0.457)", "pdf_page": 4}
+   ],
+   "multi_page": false, "confidence": "high", "notes": "Prose mentions reviewing 1,007 paper-domain pairs; Table 2 reports n=1,006 after removing 1 not-applicable assessment (817/1006 = 81.2%)."},
+
+  {"id": "F11", "tier": "secondary", "tier_reason": "Human benchmark (Human 1 vs consensus partial match) providing context to interpret LLM partial-match concordance.", "answers_QUE": [], "supports": ["F3", "F4"], "section": "Results",
+   "statement": "For partial matches across 1,007 paper-domain pairs, Human 1 achieved 97.9% (n=986; 95% CI 96.8-98.7) concordance with final human consensus, with Gwet AC2 of 0.978 (95% CI 0.969-0.988), Cohen κ of 0.478 (95% CI 0.287-0.668), and macro F1-score of 0.739 (95% CI 0.632-0.830).",
+   "P": "128 open-access observational PFAS studies (1,007 paper-domain pairs across 8 NavGuide domains) from the 2022 NAS systematic review.",
+   "I": "Independent experienced human reviewer 1 using NAS NavGuide guidance on full-text papers (comparator benchmark).",
+   "R": "Final human consensus RoB ratings adjudicated from two experienced reviewers.",
+   "D": "Directional risk of bias agreement across 8 NavGuide domains.",
+   "T": "NAS SR searched March 2021 (2022 report); exact assessment dates not reported.",
+   "context": "Partial match; human benchmark.",
+   "metrics": [
+    {"outcome": "consistency", "measure": "Percent concordance (partial match)", "value": "97.9", "unit": "%", "pdf_page": 4, "table_or_figure": "Table 3", "row": "Human 1", "column": "Percent concordance (95% CI)"},
+    {"outcome": "consistency", "measure": "Gwet AC2", "value": "0.978", "unit": "none", "pdf_page": 4, "table_or_figure": "Table 3", "row": "Human 1", "column": "Gwet AC2 (95% CI)"},
+    {"outcome": "consistency", "measure": "Quadratic-weighted Cohen κ", "value": "0.478", "unit": "none", "pdf_page": 4, "table_or_figure": "Table 3", "row": "Human 1", "column": "Cohen κ (95% CI)"},
+    {"outcome": "accuracy", "measure": "Macro F1-score", "value": "0.739", "unit": "none", "pdf_page": 4, "table_or_figure": "Table 3", "row": "Human 1", "column": "F1-score (95% CI)"}
+   ],
+   "numbers": [
+    {"label": "Assessed paper-domain pairs (n)", "value": "1007", "unit": "count", "pdf_page": 4, "table_or_figure": "Table 3", "row": "Human 1", "column": "Number of citations, n"},
+    {"label": "Partial match count", "value": "986", "unit": "count", "pdf_page": 4, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Partial match percent concordance", "value": "97.9", "unit": "%", "pdf_page": 4, "table_or_figure": "Table 3", "row": "Human 1", "column": "Percent concordance (95% CI)"},
+    {"label": "Partial match percent concordance 95% CI", "value": "96.8-98.7", "unit": "%", "pdf_page": 4, "table_or_figure": "Table 3", "row": "Human 1", "column": "Percent concordance (95% CI)"},
+    {"label": "Gwet AC2", "value": "0.978", "unit": "none", "pdf_page": 4, "table_or_figure": "Table 3", "row": "Human 1", "column": "Gwet AC2 (95% CI)"},
+    {"label": "Gwet AC2 95% CI", "value": "0.969-0.988", "unit": "none", "pdf_page": 4, "table_or_figure": "Table 3", "row": "Human 1", "column": "Gwet AC2 (95% CI)"},
+    {"label": "Cohen κ", "value": "0.478", "unit": "none", "pdf_page": 4, "table_or_figure": "Table 3", "row": "Human 1", "column": "Cohen κ (95% CI)"},
+    {"label": "Cohen κ 95% CI", "value": "0.287-0.668", "unit": "none", "pdf_page": 4, "table_or_figure": "Table 3", "row": "Human 1", "column": "Cohen κ (95% CI)"},
+    {"label": "Macro F1-score", "value": "0.739", "unit": "none", "pdf_page": 4, "table_or_figure": "Table 3", "row": "Human 1", "column": "F1-score (95% CI)"},
+    {"label": "Macro F1-score 95% CI", "value": "0.632-0.830", "unit": "none", "pdf_page": 4, "table_or_figure": "Table 3", "row": "Human 1", "column": "F1-score (95% CI)"}
+   ],
+   "spans": [
+    {"text": "Human 1 1007 97.9 (96.8-98.7) 0.978 (0.969-0.988) 0.478 (0.287-0.668) 0.739 (0.632-0.830)", "pdf_page": 4}
+   ],
+   "multi_page": false, "confidence": "high", "notes": ""},
+
+  {"id": "F12", "tier": "secondary", "tier_reason": "Human benchmark (Human 2 vs consensus partial match) providing context to interpret LLM partial-match concordance.", "answers_QUE": [], "supports": ["F3", "F4"], "section": "Results",
+   "statement": "For partial matches across 1,006 paper-domain pairs, Human 2 achieved 98.6% (n=992; 95% CI 97.7-99.2) concordance with final human consensus, with Gwet AC2 of 0.986 (95% CI 0.978-0.993), Cohen κ of 0.643 (95% CI 0.469-0.817), and macro F1-score of 0.821 (95% CI 0.724-0.898).",
+   "P": "128 open-access observational PFAS studies (1,006 paper-domain pairs across 8 NavGuide domains) from the 2022 NAS systematic review.",
+   "I": "Independent experienced human reviewer 2 using NAS NavGuide guidance on full-text papers (comparator benchmark).",
+   "R": "Final human consensus RoB ratings adjudicated from two experienced reviewers.",
+   "D": "Directional risk of bias agreement across 8 NavGuide domains.",
+   "T": "NAS SR searched March 2021 (2022 report); exact assessment dates not reported.",
+   "context": "Partial match; human benchmark; not-applicable assessments removed.",
+   "metrics": [
+    {"outcome": "consistency", "measure": "Percent concordance (partial match)", "value": "98.6", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Human 2", "column": "Percent concordance (95% CI)"},
+    {"outcome": "consistency", "measure": "Gwet AC2", "value": "0.986", "unit": "none", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Human 2", "column": "Gwet AC2 (95% CI)"},
+    {"outcome": "consistency", "measure": "Quadratic-weighted Cohen κ", "value": "0.643", "unit": "none", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Human 2", "column": "Cohen κ (95% CI)"},
+    {"outcome": "accuracy", "measure": "Macro F1-score", "value": "0.821", "unit": "none", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Human 2", "column": "F1-score (95% CI)"}
+   ],
+   "numbers": [
+    {"label": "Assessed paper-domain pairs (n)", "value": "1006", "unit": "count", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Human 2", "column": "Number of citations, n"},
+    {"label": "Partial match count", "value": "992", "unit": "count", "pdf_page": 4, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Partial match percent concordance", "value": "98.6", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Human 2", "column": "Percent concordance (95% CI)"},
+    {"label": "Partial match percent concordance 95% CI", "value": "97.7-99.2", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Human 2", "column": "Percent concordance (95% CI)"},
+    {"label": "Gwet AC2", "value": "0.986", "unit": "none", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Human 2", "column": "Gwet AC2 (95% CI)"},
+    {"label": "Gwet AC2 95% CI", "value": "0.978-0.993", "unit": "none", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Human 2", "column": "Gwet AC2 (95% CI)"},
+    {"label": "Cohen κ", "value": "0.643", "unit": "none", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Human 2", "column": "Cohen κ (95% CI)"},
+    {"label": "Cohen κ 95% CI", "value": "0.469-0.817", "unit": "none", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Human 2", "column": "Cohen κ (95% CI)"},
+    {"label": "Macro F1-score", "value": "0.821", "unit": "none", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Human 2", "column": "F1-score (95% CI)"},
+    {"label": "Macro F1-score 95% CI", "value": "0.724-0.898", "unit": "none", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Human 2", "column": "F1-score (95% CI)"}
+   ],
+   "spans": [
+    {"text": "Human 2 1006 98.6 (97.7-99.2) 0.986 (0.978-0.993) 0.643 (0.469-0.817) 0.821 (0.724-0.898)", "pdf_page": 5}
+   ],
+   "multi_page": true, "confidence": "high", "notes": "Table 3 begins on p. 4 and continues on p. 5."},
+
+  {"id": "F13", "tier": "secondary", "tier_reason": "Human inter-rater partial-match agreement establishes the human baseline for directional agreement.", "answers_QUE": [], "supports": ["F3", "F4"], "section": "Results",
+   "statement": "Between the two human reviewers across 1,006 paper-domain pairs, partial-match concordance was 97.5% (n=981; 95% CI 96.6-98.5), with Gwet AC2 of 0.974 (95% CI 0.964-0.985), Cohen κ of 0.181 (95% CI -0.008-0.370), and macro F1-score of 0.590 (95% CI 0.494-0.683).",
+   "P": "128 open-access observational PFAS studies (1,006 paper-domain pairs across 8 NavGuide domains) from the 2022 NAS systematic review.",
+   "I": "Independent experienced human reviewer 1 (inter-rater benchmark).",
+   "R": "Independent experienced human reviewer 2.",
+   "D": "Directional risk of bias agreement across 8 NavGuide domains.",
+   "T": "NAS SR searched March 2021 (2022 report); exact assessment dates not reported.",
+   "context": "Partial match; human-human inter-rater reliability; not-applicable assessments removed.",
+   "metrics": [
+    {"outcome": "consistency", "measure": "Percent concordance (partial match)", "value": "97.5", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Human 1-Human 2", "column": "Percent concordance (95% CI)"},
+    {"outcome": "consistency", "measure": "Gwet AC2", "value": "0.974", "unit": "none", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Human 1-Human 2", "column": "Gwet AC2 (95% CI)"},
+    {"outcome": "consistency", "measure": "Quadratic-weighted Cohen κ", "value": "0.181", "unit": "none", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Human 1-Human 2", "column": "Cohen κ (95% CI)"},
+    {"outcome": "accuracy", "measure": "Macro F1-score", "value": "0.590", "unit": "none", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Human 1-Human 2", "column": "F1-score (95% CI)"}
+   ],
+   "numbers": [
+    {"label": "Assessed paper-domain pairs (n)", "value": "1006", "unit": "count", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Human 1-Human 2", "column": "Number of citations, n"},
+    {"label": "Partial match count", "value": "981", "unit": "count", "pdf_page": 4, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Partial match percent concordance", "value": "97.5", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Human 1-Human 2", "column": "Percent concordance (95% CI)"},
+    {"label": "Partial match percent concordance 95% CI", "value": "96.6-98.5", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Human 1-Human 2", "column": "Percent concordance (95% CI)"},
+    {"label": "Gwet AC2", "value": "0.974", "unit": "none", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Human 1-Human 2", "column": "Gwet AC2 (95% CI)"},
+    {"label": "Gwet AC2 95% CI", "value": "0.964-0.985", "unit": "none", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Human 1-Human 2", "column": "Gwet AC2 (95% CI)"},
+    {"label": "Cohen κ", "value": "0.181", "unit": "none", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Human 1-Human 2", "column": "Cohen κ (95% CI)"},
+    {"label": "Cohen κ 95% CI", "value": "-0.008-0.370", "unit": "none", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Human 1-Human 2", "column": "Cohen κ (95% CI)"},
+    {"label": "Macro F1-score", "value": "0.590", "unit": "none", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Human 1-Human 2", "column": "F1-score (95% CI)"},
+    {"label": "Macro F1-score 95% CI", "value": "0.494-0.683", "unit": "none", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Human 1-Human 2", "column": "F1-score (95% CI)"}
+   ],
+   "spans": [
+    {"text": "Human 1-Human 2 1006 97.5 (96.6-98.5) 0.974 (0.964-0.985) 0.181 (−0.008-0.370) 0.590 (0.494-0.683)", "pdf_page": 5}
+   ],
+   "multi_page": true, "confidence": "high", "notes": "Table 3 spans p. 4-5."},
+
+  {"id": "F14", "tier": "secondary", "tier_reason": "Quantifies systematic stringency bias explaining the large gap between GPT-5-mini exact-match and partial-match concordance.", "answers_QUE": [], "supports": ["F1", "F3"], "section": "Results",
+   "statement": "GPT-5-mini was systematically more stringent than human reviewers, assigning a higher RoB rating in 32.6% (327/1,003) of assessments, the same rating in 64.5% (647/1,003), and a less stringent rating in only 2.9% (29/1,003).",
+   "P": "128 open-access observational PFAS studies (1,003 paper-domain pairs across 8 NavGuide domains) from the 2022 NAS systematic review.",
+   "I": "GPT-5-mini (Azure OpenAI version 2025-08-07), zero-shot API, generic prompt, NAS NavGuide guidance, human-extracted passages.",
+   "R": "Human consensus RoB ratings adjudicated from two independent experienced reviewers.",
+   "D": "Direction of RoB rating discrepancy (more stringent, equal, or less stringent than human consensus).",
+   "T": "NAS SR searched March 2021 (2022 report); GPT-5-mini version 2025-08-07; exact evaluation dates not reported.",
+   "context": "Error direction analysis; Gemini-3 reportedly showed similar results (unattached Figure S1).",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "More stringent rating rate", "value": "32.6", "unit": "%", "pdf_page": 5, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"outcome": "accuracy", "measure": "Less stringent rating rate", "value": "2.9", "unit": "%", "pdf_page": 5, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"outcome": "consistency", "measure": "Same rating rate", "value": "64.5", "unit": "%", "pdf_page": 5, "table_or_figure": "Results text", "row": "", "column": ""}
+   ],
+   "numbers": [
+    {"label": "Less stringent rate", "value": "2.9", "unit": "%", "pdf_page": 5, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Less stringent count", "value": "29", "unit": "count", "pdf_page": 5, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "More stringent rate", "value": "32.6", "unit": "%", "pdf_page": 5, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "More stringent count", "value": "327", "unit": "count", "pdf_page": 5, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Same rating rate", "value": "64.5", "unit": "%", "pdf_page": 5, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Same rating count", "value": "647", "unit": "count", "pdf_page": 5, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Total assessed pairs", "value": "1003", "unit": "count", "pdf_page": 5, "table_or_figure": "Results text", "row": "", "column": ""}
+   ],
+   "spans": [
+    {"text": "In only 2.9% (29/1003) of assessments, GPT-5-mini assigned a less stringent rating; it was more stringent 32.6% (327/1003) of the time and the same 64.5% (647/1003) of the time.", "pdf_page": 5}
+   ],
+   "multi_page": false, "confidence": "high", "notes": ""},
+
+  {"id": "F15", "tier": "secondary", "tier_reason": "Subgroup analysis by human consensus RoB level ('low') qualifying overall GPT-5-mini performance.", "answers_QUE": [], "supports": ["F1", "F3"], "section": "Results",
+   "statement": "When human consensus was rated 'low' RoB (n=924), GPT-5-mini achieved 66.2% (612/924) exact-match concordance, 93.6% (865/924) partial-match concordance, and 6.4% (59/924) directional disagreement.",
+   "P": "924 paper-domain pairs with human consensus rating of 'low' RoB from 128 observational PFAS studies.",
+   "I": "GPT-5-mini (Azure OpenAI version 2025-08-07), zero-shot API, generic prompt, NAS NavGuide guidance, human-extracted passages.",
+   "R": "Human consensus RoB rating ('low' subgroup).",
+   "D": "Domain-level risk of bias on 'low' RoB items.",
+   "T": "NAS SR searched March 2021 (2022 report); GPT-5-mini version 2025-08-07; exact evaluation dates not reported.",
+   "context": "Subgroup: human consensus rating = 'low' RoB.",
+   "metrics": [
+    {"outcome": "consistency", "measure": "Percent concordance (exact match)", "value": "66.2", "unit": "%", "pdf_page": 5, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"outcome": "consistency", "measure": "Percent concordance (partial match)", "value": "93.6", "unit": "%", "pdf_page": 5, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"outcome": "accuracy", "measure": "Directional disagreement rate", "value": "6.4", "unit": "%", "pdf_page": 5, "table_or_figure": "Figure 1", "row": "Disagreement", "column": "Consensus low"}
+   ],
+   "numbers": [
+    {"label": "Subgroup total (n)", "value": "924", "unit": "count", "pdf_page": 5, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Exact match count", "value": "612", "unit": "count", "pdf_page": 5, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Exact match percent", "value": "66.2", "unit": "%", "pdf_page": 5, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Partial match count", "value": "865", "unit": "count", "pdf_page": 5, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Partial match percent", "value": "93.6", "unit": "%", "pdf_page": 5, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Disagreement count", "value": "59", "unit": "count", "pdf_page": 5, "table_or_figure": "Figure 1", "row": "Disagreement", "column": "Consensus low"},
+    {"label": "Disagreement percent", "value": "6.4", "unit": "%", "pdf_page": 5, "table_or_figure": "Figure 1", "row": "Disagreement", "column": "Consensus low"}
+   ],
+   "spans": [
+    {"text": "For GPT-5-mini (Figure 1), exact match concordance was highest when human reviewers assigned a consensus rating of “low” RoB (612/924, 66.2% for exact match and 865/924, 93.6% for partial match).", "pdf_page": 5}
+   ],
+   "multi_page": false, "confidence": "high", "notes": "Gemini-3 had similar subgroup results (unattached Figure S2)."},
+
+  {"id": "F16", "tier": "secondary", "tier_reason": "Subgroup analysis by human consensus RoB level ('probably low') showing lower GPT-5-mini concordance on non-low items.", "answers_QUE": [], "supports": ["F1", "F3"], "section": "Results",
+   "statement": "When human consensus was rated 'probably low' RoB (n=58), GPT-5-mini achieved 39.7% (23/58) exact-match concordance, 72.4% (42/58) partial-match concordance, and 27.6% (16/58) directional disagreement.",
+   "P": "58 paper-domain pairs with human consensus rating of 'probably low' RoB from 128 observational PFAS studies.",
+   "I": "GPT-5-mini (Azure OpenAI version 2025-08-07), zero-shot API, generic prompt, NAS NavGuide guidance, human-extracted passages.",
+   "R": "Human consensus RoB rating ('probably low' subgroup).",
+   "D": "Domain-level risk of bias on 'probably low' RoB items.",
+   "T": "NAS SR searched March 2021 (2022 report); GPT-5-mini version 2025-08-07; exact evaluation dates not reported.",
+   "context": "Subgroup: human consensus rating = 'probably low' RoB.",
+   "metrics": [
+    {"outcome": "consistency", "measure": "Percent concordance (exact match)", "value": "39.7", "unit": "%", "pdf_page": 5, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"outcome": "consistency", "measure": "Percent concordance (partial match)", "value": "72.4", "unit": "%", "pdf_page": 5, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"outcome": "accuracy", "measure": "Directional disagreement rate", "value": "27.6", "unit": "%", "pdf_page": 5, "table_or_figure": "Figure 1", "row": "Disagreement", "column": "Consensus probably low"}
+   ],
+   "numbers": [
+    {"label": "Subgroup total (n)", "value": "58", "unit": "count", "pdf_page": 5, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Exact match count", "value": "23", "unit": "count", "pdf_page": 5, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Exact match percent", "value": "39.7", "unit": "%", "pdf_page": 5, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Partial match count", "value": "42", "unit": "count", "pdf_page": 5, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Partial match percent", "value": "72.4", "unit": "%", "pdf_page": 5, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Disagreement count", "value": "16", "unit": "count", "pdf_page": 5, "table_or_figure": "Figure 1", "row": "Disagreement", "column": "Consensus probably low"},
+    {"label": "Disagreement percent", "value": "27.6", "unit": "%", "pdf_page": 5, "table_or_figure": "Figure 1", "row": "Disagreement", "column": "Consensus probably low"}
+   ],
+   "spans": [
+    {"text": "Performance was lower for “probably low” ratings (23/58, 39.7% for exact match and 42/58, 72.4% for partial match) and “probably high” ratings (12/25, 48% exact match and 15/25, 60% partial match).", "pdf_page": 5}
+   ],
+   "multi_page": false, "confidence": "high", "notes": ""},
+
+  {"id": "F17", "tier": "secondary", "tier_reason": "Subgroup analysis by human consensus RoB level ('probably high') showing weakest directional accuracy on higher-risk items.", "answers_QUE": [], "supports": ["F1", "F3"], "section": "Results",
+   "statement": "When human consensus was rated 'probably high' RoB (n=25), GPT-5-mini achieved 48% (12/25) exact-match concordance, 60% (15/25) partial-match concordance, and 40% (10/25) directional disagreement.",
+   "P": "25 paper-domain pairs with human consensus rating of 'probably high' RoB from 128 observational PFAS studies.",
+   "I": "GPT-5-mini (Azure OpenAI version 2025-08-07), zero-shot API, generic prompt, NAS NavGuide guidance, human-extracted passages.",
+   "R": "Human consensus RoB rating ('probably high' subgroup).",
+   "D": "Domain-level risk of bias on 'probably high' RoB items.",
+   "T": "NAS SR searched March 2021 (2022 report); GPT-5-mini version 2025-08-07; exact evaluation dates not reported.",
+   "context": "Subgroup: human consensus rating = 'probably high' RoB.",
+   "metrics": [
+    {"outcome": "consistency", "measure": "Percent concordance (exact match)", "value": "48", "unit": "%", "pdf_page": 5, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"outcome": "consistency", "measure": "Percent concordance (partial match)", "value": "60", "unit": "%", "pdf_page": 5, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"outcome": "accuracy", "measure": "Directional disagreement rate", "value": "40", "unit": "%", "pdf_page": 5, "table_or_figure": "Figure 1", "row": "Disagreement", "column": "Consensus probably high"}
+   ],
+   "numbers": [
+    {"label": "Subgroup total (n)", "value": "25", "unit": "count", "pdf_page": 5, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Exact match count", "value": "12", "unit": "count", "pdf_page": 5, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Exact match percent", "value": "48", "unit": "%", "pdf_page": 5, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Partial match count", "value": "15", "unit": "count", "pdf_page": 5, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Partial match percent", "value": "60", "unit": "%", "pdf_page": 5, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Disagreement count", "value": "10", "unit": "count", "pdf_page": 5, "table_or_figure": "Figure 1", "row": "Disagreement", "column": "Consensus probably high"},
+    {"label": "Disagreement percent", "value": "40", "unit": "%", "pdf_page": 5, "table_or_figure": "Figure 1", "row": "Disagreement", "column": "Consensus probably high"}
+   ],
+   "spans": [
+    {"text": "Performance was lower for “probably low” ratings (23/58, 39.7% for exact match and 42/58, 72.4% for partial match) and “probably high” ratings (12/25, 48% exact match and 15/25, 60% partial match).", "pdf_page": 5}
+   ],
+   "multi_page": false, "confidence": "high", "notes": ""},
+
+  {"id": "F18", "tier": "secondary", "tier_reason": "Evaluates run-to-run reproducibility of GPT-5-mini across 5 independent runs, qualifying reliability of primary results.", "answers_QUE": [], "supports": ["F1", "F3", "F5", "F6"], "section": "Results",
+   "statement": "Across 5 independent runs on 1,019 paper-domain pairs, GPT-5-mini produced identical ratings in 62% (632/1,019) and consistent direction in 90% (917/1,019), while 4% yielded three or more distinct labels. Domain exact-match consistency ranged from 32% (41/127, domain 1) to 90% (113/126, domain 8), and partial-match consistency ranged from 71% (90/127, domain 1) to 98% (124/127, domain 2).",
+   "P": "128 open-access observational PFAS studies (1,019 paper-domain pairs across 8 NavGuide domains) from the 2022 NAS systematic review.",
+   "I": "GPT-5-mini (Azure OpenAI version 2025-08-07), 5 independent zero-shot API runs with default settings on human-extracted passages.",
+   "R": "Self-consistency across 5 independent runs of GPT-5-mini.",
+   "D": "Reproducibility of domain-level RoB ratings across repeated runs.",
+   "T": "NAS SR searched March 2021 (2022 report); GPT-5-mini version 2025-08-07; exact evaluation dates not reported.",
+   "context": "5 independent runs per paper-domain pair.",
+   "metrics": [
+    {"outcome": "consistency", "measure": "5-run exact agreement (overall)", "value": "62", "unit": "%", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Overall", "column": "GPT-5-mini all agree—exact match, n/N (%)"},
+    {"outcome": "consistency", "measure": "5-run partial agreement (overall)", "value": "90", "unit": "%", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Overall", "column": "GPT-5-mini all agree—partial match, n/N (%)"},
+    {"outcome": "consistency", "measure": "Rate of >=3 distinct labels across 5 runs", "value": "4", "unit": "%", "pdf_page": 6, "table_or_figure": "Results text", "row": "", "column": ""}
+   ],
+   "numbers": [
+    {"label": "Independent runs per pair", "value": "5", "unit": "count", "pdf_page": 5, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Assessed pairs (N)", "value": "1019", "unit": "count", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Overall", "column": "GPT-5-mini all agree—exact match, n/N (%)"},
+    {"label": "Overall exact agreement count", "value": "632", "unit": "count", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Overall", "column": "GPT-5-mini all agree—exact match, n/N (%)"},
+    {"label": "Overall exact agreement percent", "value": "62", "unit": "%", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Overall", "column": "GPT-5-mini all agree—exact match, n/N (%)"},
+    {"label": "Overall partial agreement count", "value": "917", "unit": "count", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Overall", "column": "GPT-5-mini all agree—partial match, n/N (%)"},
+    {"label": "Overall partial agreement percent", "value": "90", "unit": "%", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Overall", "column": "GPT-5-mini all agree—partial match, n/N (%)"},
+    {"label": "Substantial variability (>=3 distinct labels)", "value": "4", "unit": "%", "pdf_page": 6, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Domain 1 exact agreement count", "value": "41", "unit": "count", "pdf_page": 6, "table_or_figure": "Table 4", "row": "1 (selection bias)", "column": "GPT-5-mini all agree—exact match, n/N (%)"},
+    {"label": "Domain 1 denominator", "value": "127", "unit": "count", "pdf_page": 6, "table_or_figure": "Table 4", "row": "1 (selection bias)", "column": "GPT-5-mini all agree—exact match, n/N (%)"},
+    {"label": "Domain 1 exact agreement percent", "value": "32", "unit": "%", "pdf_page": 6, "table_or_figure": "Table 4", "row": "1 (selection bias)", "column": "GPT-5-mini all agree—exact match, n/N (%)"},
+    {"label": "Domain 8 exact agreement count", "value": "113", "unit": "count", "pdf_page": 6, "table_or_figure": "Table 4", "row": "8 (conflict of interest)", "column": "GPT-5-mini all agree—exact match, n/N (%)"},
+    {"label": "Domain 8 denominator", "value": "126", "unit": "count", "pdf_page": 6, "table_or_figure": "Table 4", "row": "8 (conflict of interest)", "column": "GPT-5-mini all agree—exact match, n/N (%)"},
+    {"label": "Domain 8 exact agreement percent", "value": "90", "unit": "%", "pdf_page": 6, "table_or_figure": "Table 4", "row": "8 (conflict of interest)", "column": "GPT-5-mini all agree—exact match, n/N (%)"},
+    {"label": "Domain 1 partial agreement count", "value": "90", "unit": "count", "pdf_page": 6, "table_or_figure": "Table 4", "row": "1 (selection bias)", "column": "GPT-5-mini all agree—partial match, n/N (%)"},
+    {"label": "Domain 1 partial agreement percent", "value": "71", "unit": "%", "pdf_page": 6, "table_or_figure": "Table 4", "row": "1 (selection bias)", "column": "GPT-5-mini all agree—partial match, n/N (%)"},
+    {"label": "Domain 2 partial agreement count", "value": "124", "unit": "count", "pdf_page": 6, "table_or_figure": "Table 4", "row": "2 (blinding)", "column": "GPT-5-mini all agree—partial match, n/N (%)"},
+    {"label": "Domain 2 denominator", "value": "127", "unit": "count", "pdf_page": 6, "table_or_figure": "Table 4", "row": "2 (blinding)", "column": "GPT-5-mini all agree—partial match, n/N (%)"},
+    {"label": "Domain 2 partial agreement percent", "value": "98", "unit": "%", "pdf_page": 6, "table_or_figure": "Table 4", "row": "2 (blinding)", "column": "GPT-5-mini all agree—partial match, n/N (%)"}
+   ],
+   "spans": [
+    {"text": "Overall 632/1019 (62) 602/1021 (59) 917/1019 (90) 971/1021 (95)", "pdf_page": 6},
+    {"text": "A small percentage of assessments showed substantial variability, with three or more distinct labels across the 5 (4%) runs.", "pdf_page": 6}
+   ],
+   "multi_page": true, "confidence": "high", "notes": "Remaining domains in Table 4 (GPT-5-mini exact / partial): D2 87%/98%, D3 64%/97%, D4 83%/85%, D5 52%/91%, D6 47%/79%, D7 44%/94%, D8 90%/94%."},
+
+  {"id": "F19", "tier": "secondary", "tier_reason": "Evaluates run-to-run reproducibility of Gemini-3 across 5 independent runs, qualifying reliability of sensitivity results.", "answers_QUE": [], "supports": ["F2", "F4"], "section": "Results",
+   "statement": "Across 5 independent runs on 1,021 paper-domain pairs, Gemini-3 produced identical ratings in 59% (602/1,021) and consistent direction in 95% (971/1,021). Domain exact-match consistency ranged from 42% (53/127, domain 1) to 96% (122/127, domain 8), and partial-match consistency ranged from 86% (109/127, domain 1) to 100% (128/128 in domains 2, 4, and 7).",
+   "P": "128 open-access observational PFAS studies (1,021 paper-domain pairs across 8 NavGuide domains) from the 2022 NAS systematic review.",
+   "I": "Google Gemini-3 (OpenAI compatibility layer, January 2026), 5 independent zero-shot API runs with default settings on human-extracted passages.",
+   "R": "Self-consistency across 5 independent runs of Gemini-3.",
+   "D": "Reproducibility of domain-level RoB ratings across repeated runs.",
+   "T": "NAS SR searched March 2021 (2022 report); Gemini-3 January 2026; exact evaluation dates not reported.",
+   "context": "5 independent runs per paper-domain pair; sensitivity analysis model.",
+   "metrics": [
+    {"outcome": "consistency", "measure": "5-run exact agreement (overall)", "value": "59", "unit": "%", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Overall", "column": "Gemini-3 all agree—exact match, n/N (%)"},
+    {"outcome": "consistency", "measure": "5-run partial agreement (overall)", "value": "95", "unit": "%", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Overall", "column": "Gemini-3 all agree—partial match, n/N (%)"}
+   ],
+   "numbers": [
+    {"label": "Independent runs per pair", "value": "5", "unit": "count", "pdf_page": 5, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Assessed pairs (N)", "value": "1021", "unit": "count", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Overall", "column": "Gemini-3 all agree—exact match, n/N (%)"},
+    {"label": "Overall exact agreement count", "value": "602", "unit": "count", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Overall", "column": "Gemini-3 all agree—exact match, n/N (%)"},
+    {"label": "Overall exact agreement percent", "value": "59", "unit": "%", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Overall", "column": "Gemini-3 all agree—exact match, n/N (%)"},
+    {"label": "Overall partial agreement count", "value": "971", "unit": "count", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Overall", "column": "Gemini-3 all agree—partial match, n/N (%)"},
+    {"label": "Overall partial agreement percent", "value": "95", "unit": "%", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Overall", "column": "Gemini-3 all agree—partial match, n/N (%)"},
+    {"label": "Domain 1 exact agreement count", "value": "53", "unit": "count", "pdf_page": 6, "table_or_figure": "Table 4", "row": "1 (selection bias)", "column": "Gemini-3 all agree—exact match, n/N (%)"},
+    {"label": "Domain 1 denominator", "value": "127", "unit": "count", "pdf_page": 6, "table_or_figure": "Table 4", "row": "1 (selection bias)", "column": "Gemini-3 all agree—exact match, n/N (%)"},
+    {"label": "Domain 1 exact agreement percent", "value": "42", "unit": "%", "pdf_page": 6, "table_or_figure": "Table 4", "row": "1 (selection bias)", "column": "Gemini-3 all agree—exact match, n/N (%)"},
+    {"label": "Domain 8 exact agreement count", "value": "122", "unit": "count", "pdf_page": 6, "table_or_figure": "Table 4", "row": "8 (conflict of interest)", "column": "Gemini-3 all agree—exact match, n/N (%)"},
+    {"label": "Domain 8 denominator", "value": "127", "unit": "count", "pdf_page": 6, "table_or_figure": "Table 4", "row": "8 (conflict of interest)", "column": "Gemini-3 all agree—exact match, n/N (%)"},
+    {"label": "Domain 8 exact agreement percent", "value": "96", "unit": "%", "pdf_page": 6, "table_or_figure": "Table 4", "row": "8 (conflict of interest)", "column": "Gemini-3 all agree—exact match, n/N (%)"},
+    {"label": "Domain 1 partial agreement count", "value": "109", "unit": "count", "pdf_page": 6, "table_or_figure": "Table 4", "row": "1 (selection bias)", "column": "Gemini-3 all agree—partial match, n/N (%)"},
+    {"label": "Domain 1 partial agreement percent", "value": "86", "unit": "%", "pdf_page": 6, "table_or_figure": "Table 4", "row": "1 (selection bias)", "column": "Gemini-3 all agree—partial match, n/N (%)"},
+    {"label": "Domains 2, 4, 7 partial agreement count", "value": "128", "unit": "count", "pdf_page": 6, "table_or_figure": "Table 4", "row": "2 (blinding); 4 (outcome assessment); 7 (selective outcome reporting)", "column": "Gemini-3 all agree—partial match, n/N (%)"},
+    {"label": "Domains 2, 4, 7 denominator", "value": "128", "unit": "count", "pdf_page": 6, "table_or_figure": "Table 4", "row": "2 (blinding); 4 (outcome assessment); 7 (selective outcome reporting)", "column": "Gemini-3 all agree—partial match, n/N (%)"},
+    {"label": "Domains 2, 4, 7 partial agreement percent", "value": "100", "unit": "%", "pdf_page": 6, "table_or_figure": "Table 4", "row": "2 (blinding); 4 (outcome assessment); 7 (selective outcome reporting)", "column": "Gemini-3 all agree—partial match, n/N (%)"}
+   ],
+   "spans": [
+    {"text": "Overall 632/1019 (62) 602/1021 (59) 917/1019 (90) 971/1021 (95)", "pdf_page": 6},
+    {"text": "8 (conflict of interest) 113/126 (90) 122/127 (96) 118/126 (94) 124/127 (98)", "pdf_page": 6}
+   ],
+   "multi_page": false, "confidence": "high", "notes": "Remaining domains in Table 4 (Gemini-3 exact / partial): D2 43%/100%, D3 58%/98%, D4 80%/100%, D5 48%/93%, D6 57%/88%, D7 52%/100%, D8 96%/98%."},
+
+  {"id": "F20", "tier": "secondary", "tier_reason": "Tests multi-run aggregation (majority vote and any-run match) for GPT-5-mini, showing majority voting did not improve performance.", "answers_QUE": [], "supports": ["F1", "F3", "F18"], "section": "Results",
+   "statement": "Across 5 GPT-5-mini runs (n=1,019), at least one run matched human consensus in 78% (795/1,019) for exact match and 94% (958/1,019) for partial match, while majority voting yielded 64% (652/1,019) exact match and 89% (907/1,019) partial match, showing little impact versus a single run.",
+   "P": "128 open-access observational PFAS studies (1,019 paper-domain pairs across 8 NavGuide domains) from the 2022 NAS systematic review.",
+   "I": "GPT-5-mini (Azure OpenAI version 2025-08-07), 5 independent zero-shot runs aggregated by any-run match or majority vote.",
+   "R": "Human consensus RoB ratings adjudicated from two independent experienced reviewers.",
+   "D": "Domain-level risk of bias across 8 NavGuide domains.",
+   "T": "NAS SR searched March 2021 (2022 report); GPT-5-mini version 2025-08-07; exact evaluation dates not reported.",
+   "context": "Multi-run aggregation strategies across 5 independent runs.",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Any of 5 runs = human consensus (exact match)", "value": "78", "unit": "%", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Any LLM label=human consensus", "column": "GPT-5-mini all agree—exact match, n/N (%)"},
+    {"outcome": "accuracy", "measure": "Any of 5 runs = human consensus (partial match)", "value": "94", "unit": "%", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Any LLM label=human consensus", "column": "GPT-5-mini all agree—partial match, n/N (%)"},
+    {"outcome": "accuracy", "measure": "Majority vote = human consensus (exact match)", "value": "64", "unit": "%", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Majority vote=human consensus", "column": "GPT-5-mini all agree—exact match, n/N (%)"},
+    {"outcome": "accuracy", "measure": "Majority vote = human consensus (partial match)", "value": "89", "unit": "%", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Majority vote=human consensus", "column": "GPT-5-mini all agree—partial match, n/N (%)"}
+   ],
+   "numbers": [
+    {"label": "Independent runs", "value": "5", "unit": "count", "pdf_page": 5, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Assessed pairs (N)", "value": "1019", "unit": "count", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Any LLM label=human consensus", "column": "GPT-5-mini all agree—exact match, n/N (%)"},
+    {"label": "Any run exact match count", "value": "795", "unit": "count", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Any LLM label=human consensus", "column": "GPT-5-mini all agree—exact match, n/N (%)"},
+    {"label": "Any run exact match percent", "value": "78", "unit": "%", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Any LLM label=human consensus", "column": "GPT-5-mini all agree—exact match, n/N (%)"},
+    {"label": "Any run partial match count", "value": "958", "unit": "count", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Any LLM label=human consensus", "column": "GPT-5-mini all agree—partial match, n/N (%)"},
+    {"label": "Any run partial match percent", "value": "94", "unit": "%", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Any LLM label=human consensus", "column": "GPT-5-mini all agree—partial match, n/N (%)"},
+    {"label": "Majority vote exact match count", "value": "652", "unit": "count", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Majority vote=human consensus", "column": "GPT-5-mini all agree—exact match, n/N (%)"},
+    {"label": "Majority vote exact match percent", "value": "64", "unit": "%", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Majority vote=human consensus", "column": "GPT-5-mini all agree—exact match, n/N (%)"},
+    {"label": "Majority vote partial match count", "value": "907", "unit": "count", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Majority vote=human consensus", "column": "GPT-5-mini all agree—partial match, n/N (%)"},
+    {"label": "Majority vote partial match percent", "value": "89", "unit": "%", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Majority vote=human consensus", "column": "GPT-5-mini all agree—partial match, n/N (%)"}
+   ],
+   "spans": [
+    {"text": "Any LLM label=human consensus 795/1019 (78) 767/1021 (75) 958/1019 (94) 991/1021 (97)", "pdf_page": 6},
+    {"text": "Majority vote=human consensus 652/1019 (64) 552/1021 (54) 907/1019 (89) 981/1021 (96)", "pdf_page": 6}
+   ],
+   "multi_page": false, "confidence": "high", "notes": ""},
+
+  {"id": "F21", "tier": "secondary", "tier_reason": "Tests multi-run aggregation (majority vote and any-run match) for Gemini-3 across 5 independent runs.", "answers_QUE": [], "supports": ["F2", "F4", "F19"], "section": "Results",
+   "statement": "Across 5 Gemini-3 runs (n=1,021), at least one run matched human consensus in 75% (767/1,021) for exact match and 97% (991/1,021) for partial match, while majority voting yielded 54% (552/1,021) exact match and 96% (981/1,021) partial match.",
+   "P": "128 open-access observational PFAS studies (1,021 paper-domain pairs across 8 NavGuide domains) from the 2022 NAS systematic review.",
+   "I": "Google Gemini-3 (OpenAI compatibility layer, January 2026), 5 independent zero-shot runs aggregated by any-run match or majority vote.",
+   "R": "Human consensus RoB ratings adjudicated from two independent experienced reviewers.",
+   "D": "Domain-level risk of bias across 8 NavGuide domains.",
+   "T": "NAS SR searched March 2021 (2022 report); Gemini-3 January 2026; exact evaluation dates not reported.",
+   "context": "Multi-run aggregation strategies across 5 independent runs; sensitivity analysis model.",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Any of 5 runs = human consensus (exact match)", "value": "75", "unit": "%", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Any LLM label=human consensus", "column": "Gemini-3 all agree—exact match, n/N (%)"},
+    {"outcome": "accuracy", "measure": "Any of 5 runs = human consensus (partial match)", "value": "97", "unit": "%", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Any LLM label=human consensus", "column": "Gemini-3 all agree—partial match, n/N (%)"},
+    {"outcome": "accuracy", "measure": "Majority vote = human consensus (exact match)", "value": "54", "unit": "%", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Majority vote=human consensus", "column": "Gemini-3 all agree—exact match, n/N (%)"},
+    {"outcome": "accuracy", "measure": "Majority vote = human consensus (partial match)", "value": "96", "unit": "%", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Majority vote=human consensus", "column": "Gemini-3 all agree—partial match, n/N (%)"}
+   ],
+   "numbers": [
+    {"label": "Independent runs", "value": "5", "unit": "count", "pdf_page": 5, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Assessed pairs (N)", "value": "1021", "unit": "count", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Any LLM label=human consensus", "column": "Gemini-3 all agree—exact match, n/N (%)"},
+    {"label": "Any run exact match count", "value": "767", "unit": "count", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Any LLM label=human consensus", "column": "Gemini-3 all agree—exact match, n/N (%)"},
+    {"label": "Any run exact match percent", "value": "75", "unit": "%", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Any LLM label=human consensus", "column": "Gemini-3 all agree—exact match, n/N (%)"},
+    {"label": "Any run partial match count", "value": "991", "unit": "count", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Any LLM label=human consensus", "column": "Gemini-3 all agree—partial match, n/N (%)"},
+    {"label": "Any run partial match percent", "value": "97", "unit": "%", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Any LLM label=human consensus", "column": "Gemini-3 all agree—partial match, n/N (%)"},
+    {"label": "Majority vote exact match count", "value": "552", "unit": "count", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Majority vote=human consensus", "column": "Gemini-3 all agree—exact match, n/N (%)"},
+    {"label": "Majority vote exact match percent", "value": "54", "unit": "%", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Majority vote=human consensus", "column": "Gemini-3 all agree—exact match, n/N (%)"},
+    {"label": "Majority vote partial match count", "value": "981", "unit": "count", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Majority vote=human consensus", "column": "Gemini-3 all agree—partial match, n/N (%)"},
+    {"label": "Majority vote partial match percent", "value": "96", "unit": "%", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Majority vote=human consensus", "column": "Gemini-3 all agree—partial match, n/N (%)"}
+   ],
+   "spans": [
+    {"text": "Any LLM label=human consensus 795/1019 (78) 767/1021 (75) 958/1019 (94) 991/1021 (97)", "pdf_page": 6},
+    {"text": "Majority vote=human consensus 652/1019 (64) 552/1021 (54) 907/1019 (89) 981/1021 (96)", "pdf_page": 6}
+   ],
+   "multi_page": false, "confidence": "high", "notes": ""},
+
+  {"id": "F22", "tier": "secondary", "tier_reason": "Secondary analysis testing whether GPT-5-mini retrieves semantically similar evidence passages from full-text PDFs compared with human reviewers.", "answers_QUE": [], "supports": ["F1", "F3", "F23", "F24"], "section": "Results",
+   "statement": "In the full-text passage retrieval analysis (excluding 341 assessments where humans or the LLM selected no passage), GPT-5-mini achieved a median best-match embedding cosine similarity of 0.92 with human-selected passages (domain-level medians 0.87 to 0.97).",
+   "P": "128 open-access observational PFAS full-text PDFs across 8 NavGuide domains (excluding 341 assessments with no selected passage).",
+   "I": "GPT-5-mini (Azure OpenAI version 2025-08-07) extracting relevant RoB passages from full-text PDFs; embedded with all-MiniLM-L6-v2.",
+   "R": "Human-extracted text passages for each paper-domain pair.",
+   "D": "Semantic similarity between LLM-retrieved and human-selected evidence passages.",
+   "T": "NAS SR searched March 2021 (2022 report); GPT-5-mini version 2025-08-07; exact evaluation dates not reported.",
+   "context": "Secondary full-text analysis; best-match pairwise cosine similarity; Gemini-3 had similar results.",
+   "metrics": [
+    {"outcome": "consistency", "measure": "Median best-match cosine similarity", "value": "0.92", "unit": "none", "pdf_page": 6, "table_or_figure": "Results text", "row": "", "column": ""}
+   ],
+   "numbers": [
+    {"label": "Excluded assessments with no passage selected", "value": "341", "unit": "count", "pdf_page": 6, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Overall median best-match cosine similarity", "value": "0.92", "unit": "none", "pdf_page": 6, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Domain-level median cosine similarity minimum", "value": "0.87", "unit": "none", "pdf_page": 6, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Domain-level median cosine similarity maximum", "value": "0.97", "unit": "none", "pdf_page": 6, "table_or_figure": "Results text", "row": "", "column": ""}
+   ],
+   "spans": [
+    {"text": "Assessments in which the humans or the LLM selected no passage were excluded (n=341). The median best-match similarity across assessments was 0.92 for GPT-5-mini (domain-level medians ranged from 0.87 to 0.97).", "pdf_page": 6}
+   ],
+   "multi_page": false, "confidence": "high", "notes": "Full results for both models are referenced in unattached Multimedia Appendix 1 Table S1."},
+
+  {"id": "F23", "tier": "secondary", "tier_reason": "Secondary end-to-end full-text analysis comparing GPT-5-mini exact-match RoB performance when using its own retrieved passages versus human-extracted passages.", "answers_QUE": [], "supports": ["F1"], "section": "Results",
+   "statement": "When GPT-5-mini assessed RoB using passages it retrieved itself from full-text PDFs (n=1,006), exact-match concordance with human consensus was 74.4% (748/1,006), with Cohen κ of 0.204, Gwet AC2 of 0.917, and F1-score of 0.497.",
+   "P": "128 open-access observational PFAS full-text PDFs (1,006 paper-domain pairs across 8 NavGuide domains) from the 2022 NAS systematic review.",
+   "I": "GPT-5-mini (Azure OpenAI version 2025-08-07) performing automated passage extraction from full-text PDFs followed by zero-shot RoB rating.",
+   "R": "Human consensus RoB ratings adjudicated from two independent experienced reviewers.",
+   "D": "Domain-level risk of bias (5-level NavGuide scale) across 8 domains.",
+   "T": "NAS SR searched March 2021 (2022 report); GPT-5-mini version 2025-08-07; exact evaluation dates not reported.",
+   "context": "Secondary end-to-end full-text analysis; exact match; Gemini-3 performed slightly less well.",
+   "metrics": [
+    {"outcome": "consistency", "measure": "Percent concordance (exact match)", "value": "74.4", "unit": "%", "pdf_page": 6, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"outcome": "consistency", "measure": "Quadratic-weighted Cohen κ", "value": "0.204", "unit": "none", "pdf_page": 6, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"outcome": "consistency", "measure": "Gwet AC2", "value": "0.917", "unit": "none", "pdf_page": 6, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"outcome": "accuracy", "measure": "Macro F1-score", "value": "0.497", "unit": "none", "pdf_page": 6, "table_or_figure": "Results text", "row": "", "column": ""}
+   ],
+   "numbers": [
+    {"label": "Assessed paper-domain pairs (n)", "value": "1006", "unit": "count", "pdf_page": 6, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Exact match count", "value": "748", "unit": "count", "pdf_page": 6, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Exact match percent concordance", "value": "74.4", "unit": "%", "pdf_page": 6, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Cohen κ", "value": "0.204", "unit": "none", "pdf_page": 6, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Gwet AC2", "value": "0.917", "unit": "none", "pdf_page": 6, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "F1-score", "value": "0.497", "unit": "none", "pdf_page": 6, "table_or_figure": "Results text", "row": "", "column": ""}
+   ],
+   "spans": [
+    {"text": "When the LLMs assessed the RoB based on the passages they selected, the results were similar, with GPT-5-mini having a concordance of 74.4% (748/1006) for exact matches (κ=0.204, Gwet AC2=0.917, F1-score=0.497) and 92.4% (930/1006) for partial matches (κ=0.083, Gwet AC2=0.918, F1-score=0.961).", "pdf_page": 6}
+   ],
+   "multi_page": false, "confidence": "high", "notes": "Gemini-3 performed slightly less well (full details in unattached Multimedia Appendix 1 Table S2)."},
+
+  {"id": "F24", "tier": "secondary", "tier_reason": "Secondary end-to-end full-text analysis comparing GPT-5-mini partial-match RoB performance using self-retrieved passages versus human-extracted passages.", "answers_QUE": [], "supports": ["F3"], "section": "Results",
+   "statement": "When GPT-5-mini assessed RoB using passages it retrieved itself from full-text PDFs (n=1,006), partial-match concordance with human consensus was 92.4% (930/1,006), with Cohen κ of 0.083, Gwet AC2 of 0.918, and F1-score of 0.961.",
+   "P": "128 open-access observational PFAS full-text PDFs (1,006 paper-domain pairs across 8 NavGuide domains) from the 2022 NAS systematic review.",
+   "I": "GPT-5-mini (Azure OpenAI version 2025-08-07) performing automated passage extraction from full-text PDFs followed by zero-shot RoB rating.",
+   "R": "Human consensus RoB ratings adjudicated from two independent experienced reviewers.",
+   "D": "Directional risk of bias agreement across 8 NavGuide domains.",
+   "T": "NAS SR searched March 2021 (2022 report); GPT-5-mini version 2025-08-07; exact evaluation dates not reported.",
+   "context": "Secondary end-to-end full-text analysis; partial match.",
+   "metrics": [
+    {"outcome": "consistency", "measure": "Percent concordance (partial match)", "value": "92.4", "unit": "%", "pdf_page": 6, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"outcome": "consistency", "measure": "Quadratic-weighted Cohen κ", "value": "0.083", "unit": "none", "pdf_page": 6, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"outcome": "consistency", "measure": "Gwet AC2", "value": "0.918", "unit": "none", "pdf_page": 6, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"outcome": "accuracy", "measure": "F1-score", "value": "0.961", "unit": "none", "pdf_page": 6, "table_or_figure": "Results text", "row": "", "column": ""}
+   ],
+   "numbers": [
+    {"label": "Assessed paper-domain pairs (n)", "value": "1006", "unit": "count", "pdf_page": 6, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Partial match count", "value": "930", "unit": "count", "pdf_page": 6, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Partial match percent concordance", "value": "92.4", "unit": "%", "pdf_page": 6, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Cohen κ", "value": "0.083", "unit": "none", "pdf_page": 6, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Gwet AC2", "value": "0.918", "unit": "none", "pdf_page": 6, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "F1-score", "value": "0.961", "unit": "none", "pdf_page": 6, "table_or_figure": "Results text", "row": "", "column": ""}
+   ],
+   "spans": [
+    {"text": "When the LLMs assessed the RoB based on the passages they selected, the results were similar, with GPT-5-mini having a concordance of 74.4% (748/1006) for exact matches (κ=0.204, Gwet AC2=0.917, F1-score=0.497) and 92.4% (930/1006) for partial matches (κ=0.083, Gwet AC2=0.918, F1-score=0.961).", "pdf_page": 6}
+   ],
+   "multi_page": false, "confidence": "high", "notes": "Notice the unusually high F1-score (0.961) alongside very low κ (0.083) compared with Table 3's macro F1-score (0.614); the paper does not state whether 0.961 is macro-averaged or micro/weighted."},
+
+  {"id": "F25", "tier": "secondary", "tier_reason": "Expert re-adjudication of directional disagreements tests whether LLM disagreements expose genuine human assessment errors.", "answers_QUE": [], "supports": ["F1", "F3", "F5", "F6"], "section": "Results",
+   "statement": "Directional disagreements between GPT-5-mini and human consensus occurred in 8.4% (85/1,007) of records (ranging from 0.8%, 1/127 in domain 3 to 24.4%, 31/127 in domain 1). Upon subject-expert re-adjudication, exact agreement favored humans in 47.0% (40/85), GPT-5-mini in 30.6% (26/85), and between the two in 22.4% (19/85), with directional agreement favoring humans in 55.3% (47/85) and GPT-5-mini in 44.7% (38/85), prompting rating changes in about 4% (43/1,007 reported in text).",
+   "P": "85 paper-domain pairs (of 1,007 assessed across 128 observational PFAS studies) with directional human-AI disagreement.",
+   "I": "GPT-5-mini (Azure OpenAI version 2025-08-07) ratings and generated justifications.",
+   "R": "Unblinded post-AI re-adjudication by one PFAS subject-matter expert (JL) reviewing both human and LLM justifications.",
+   "D": "Correctness of human versus GPT-5-mini RoB ratings in directional disagreement cases.",
+   "T": "NAS SR searched March 2021 (2022 report); GPT-5-mini version 2025-08-07; exact evaluation dates not reported.",
+   "context": "Directional disagreements only; unblinded post-AI adjudication.",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Directional disagreement rate", "value": "8.4", "unit": "%", "pdf_page": 7, "table_or_figure": "Table 5", "row": "Overall", "column": "Number of disagreements, n/N (%)"},
+    {"outcome": "accuracy", "measure": "Post-AI adjudication exact agreement with GPT-5-mini", "value": "30.6", "unit": "%", "pdf_page": 7, "table_or_figure": "Table 5", "row": "Overall", "column": "GPT-5-mini, n/N (%)"},
+    {"outcome": "accuracy", "measure": "Post-AI adjudication exact agreement with Human", "value": "47.0", "unit": "%", "pdf_page": 7, "table_or_figure": "Table 5", "row": "Overall", "column": "Human, n/N (%)"},
+    {"outcome": "accuracy", "measure": "Post-AI adjudication directional agreement with GPT-5-mini", "value": "44.7", "unit": "%", "pdf_page": 7, "table_or_figure": "Table 5", "row": "Overall", "column": "Agreement in direction: GPT-5-mini, n/N (%)"},
+    {"outcome": "accuracy", "measure": "Post-AI adjudication directional agreement with Human", "value": "55.3", "unit": "%", "pdf_page": 7, "table_or_figure": "Table 5", "row": "Overall", "column": "Agreement in direction: Human, n/N (%)"}
+   ],
+   "numbers": [
+    {"label": "Directional disagreement count", "value": "85", "unit": "count", "pdf_page": 7, "table_or_figure": "Table 5", "row": "Overall", "column": "Number of disagreements, n/N (%)"},
+    {"label": "Total assessed records", "value": "1007", "unit": "count", "pdf_page": 7, "table_or_figure": "Table 5", "row": "Overall", "column": "Number of disagreements, n/N (%)"},
+    {"label": "Directional disagreement rate", "value": "8.4", "unit": "%", "pdf_page": 7, "table_or_figure": "Table 5", "row": "Overall", "column": "Number of disagreements, n/N (%)"},
+    {"label": "Domain 3 disagreement count", "value": "1", "unit": "count", "pdf_page": 7, "table_or_figure": "Table 5", "row": "3 (exposure assessment)", "column": "Number of disagreements, n/N (%)"},
+    {"label": "Domain 3 denominator", "value": "127", "unit": "count", "pdf_page": 7, "table_or_figure": "Table 5", "row": "3 (exposure assessment)", "column": "Number of disagreements, n/N (%)"},
+    {"label": "Domain 3 disagreement rate", "value": "0.8", "unit": "%", "pdf_page": 7, "table_or_figure": "Table 5", "row": "3 (exposure assessment)", "column": "Number of disagreements, n/N (%)"},
+    {"label": "Domain 1 disagreement count", "value": "31", "unit": "count", "pdf_page": 7, "table_or_figure": "Table 5", "row": "1 (selection bias)", "column": "Number of disagreements, n/N (%)"},
+    {"label": "Domain 1 denominator", "value": "127", "unit": "count", "pdf_page": 7, "table_or_figure": "Table 5", "row": "1 (selection bias)", "column": "Number of disagreements, n/N (%)"},
+    {"label": "Domain 1 disagreement rate", "value": "24.4", "unit": "%", "pdf_page": 7, "table_or_figure": "Table 5", "row": "1 (selection bias)", "column": "Number of disagreements, n/N (%)"},
+    {"label": "Post-AI exact agreement with human count", "value": "40", "unit": "count", "pdf_page": 7, "table_or_figure": "Table 5", "row": "Overall", "column": "Human, n/N (%)"},
+    {"label": "Post-AI exact agreement with human percent", "value": "47.0", "unit": "%", "pdf_page": 7, "table_or_figure": "Table 5", "row": "Overall", "column": "Human, n/N (%)"},
+    {"label": "Post-AI exact agreement with GPT-5-mini count", "value": "26", "unit": "count", "pdf_page": 7, "table_or_figure": "Table 5", "row": "Overall", "column": "GPT-5-mini, n/N (%)"},
+    {"label": "Post-AI exact agreement with GPT-5-mini percent", "value": "30.6", "unit": "%", "pdf_page": 7, "table_or_figure": "Table 5", "row": "Overall", "column": "GPT-5-mini, n/N (%)"},
+    {"label": "Post-AI exact agreement between count", "value": "19", "unit": "count", "pdf_page": 7, "table_or_figure": "Table 5", "row": "Overall", "column": "Between, n/N (%)"},
+    {"label": "Post-AI exact agreement between percent", "value": "22.4", "unit": "%", "pdf_page": 7, "table_or_figure": "Table 5", "row": "Overall", "column": "Between, n/N (%)"},
+    {"label": "Post-AI directional agreement with human count", "value": "47", "unit": "count", "pdf_page": 7, "table_or_figure": "Table 5", "row": "Overall", "column": "Agreement in direction: Human, n/N (%)"},
+    {"label": "Post-AI directional agreement with human percent", "value": "55.3", "unit": "%", "pdf_page": 7, "table_or_figure": "Table 5", "row": "Overall", "column": "Agreement in direction: Human, n/N (%)"},
+    {"label": "Post-AI directional agreement with GPT-5-mini count", "value": "38", "unit": "count", "pdf_page": 7, "table_or_figure": "Table 5", "row": "Overall", "column": "Agreement in direction: GPT-5-mini, n/N (%)"},
+    {"label": "Post-AI directional agreement with GPT-5-mini percent", "value": "44.7", "unit": "%", "pdf_page": 7, "table_or_figure": "Table 5", "row": "Overall", "column": "Agreement in direction: GPT-5-mini, n/N (%)"},
+    {"label": "Overall rating change percent (prose)", "value": "4", "unit": "%", "pdf_page": 6, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Overall rating change count (prose)", "value": "43", "unit": "count", "pdf_page": 6, "table_or_figure": "Results text", "row": "", "column": ""}
+   ],
+   "spans": [
+    {"text": "Overall 85/1007 (8.4) 40/85 (47.0) 26/85 (30.6) 19/85 (22.4) 47/85 (55.3) 38/85 (44.7)", "pdf_page": 7},
+    {"text": "This indicates that the LLM ratings caused a change in overall rating in about 4% (43/1007) of studies, with nearly half agreeing with the LLM in direction.", "pdf_page": 6}
+   ],
+   "multi_page": true, "confidence": "high", "notes": "Internal discrepancy: Table 5 shows 26 GPT-5-mini + 19 Between = 45/1007 (4.5%) non-human-agreement cases, whereas p. 6 prose states 43/1007 (~4%); Table 5 also lists 14/128 disagreements in domain 5 and 22/123 in domain 6 versus Figure 1's 13 and 23."},
+
+  {"id": "F26", "tier": "secondary", "tier_reason": "Qualitative failure analysis identifying the primary drivers of human-LLM discrepancies across domains.", "answers_QUE": [], "supports": ["F1", "F3", "F5", "F14"], "section": "Results",
+   "statement": "Approximately 27% (272/1,007) of assessments were acceptable agreement, ranging from 8% (10/127) in domain 4 to 48% (61/127) in domain 1, with 52 of 54 domain 7 downgrades caused by lack of an explicit prespecified protocol. Across domains, an average of 40% of conflicts resulted from LLMs downgrading RoB for missing information.",
+   "P": "1,007 paper-domain assessments (including 272 acceptable-agreement cases) from 128 observational PFAS studies.",
+   "I": "GPT-5-mini (Azure OpenAI version 2025-08-07) ratings and generated justifications.",
+   "R": "Human reviewer rationales and qualitative discrepancy tagging by four team members.",
+   "D": "Sources and thematic causes of human-LLM RoB discrepancies.",
+   "T": "NAS SR searched March 2021 (2022 report); GPT-5-mini version 2025-08-07; exact evaluation dates not reported.",
+   "context": "Qualitative thematic and tag analysis of non-exact matches.",
+   "metrics": [],
+   "numbers": [
+    {"label": "Acceptable agreement percent", "value": "27", "unit": "%", "pdf_page": 7, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Acceptable agreement count", "value": "272", "unit": "count", "pdf_page": 7, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Total assessed cases", "value": "1007", "unit": "count", "pdf_page": 7, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Domain 4 acceptable agreement percent", "value": "8", "unit": "%", "pdf_page": 7, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Domain 4 acceptable agreement count", "value": "10", "unit": "count", "pdf_page": 7, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Domain 4 denominator (prose)", "value": "127", "unit": "count", "pdf_page": 7, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Domain 1 acceptable agreement percent", "value": "48", "unit": "%", "pdf_page": 7, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Domain 1 acceptable agreement count", "value": "61", "unit": "count", "pdf_page": 7, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Domain 1 denominator", "value": "127", "unit": "count", "pdf_page": 7, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Domain 7 downgrades due to no explicit prespecified protocol", "value": "52", "unit": "count", "pdf_page": 7, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Domain 7 acceptable agreement citations", "value": "54", "unit": "count", "pdf_page": 7, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Average share of conflicts due to downgrading for missing information", "value": "40", "unit": "%", "pdf_page": 7, "table_or_figure": "Results text", "row": "", "column": ""}
+   ],
+   "spans": [
+    {"text": "Additionally, approximately 27% (272/1007) of cases were classified as acceptable agreement, ranging from 8% (10/127) in domain 4 to 48% (61/127) in domain 1.", "pdf_page": 7},
+    {"text": "In domain 7 (selective outcome reporting), GPT-5-mini downgraded 52 of the 54 citations tagged as acceptable agreement due to the lack of an explicit prespecified protocol.", "pdf_page": 7},
+    {"text": "Across domains, an average of 40% of conflicts were due to LLMs downgrading RoB for missing information.", "pdf_page": 7}
+   ],
+   "multi_page": false, "confidence": "high", "notes": "Minor discrepancy with Figure 1: Figure 1 displays 275 (27.3%) partial-match cases overall and 60 (47.2%) in domain 1, versus 272 (27%) and 61 (48%) in p. 7 prose."},
+
+  {"id": "F27", "tier": "secondary", "tier_reason": "Reports estimated token usage and monetary API cost per paper for GPT-5-mini.", "answers_QUE": [], "supports": ["F1", "F3"], "section": "Results",
+   "statement": "Each RoB assessment used approximately 15,000 input tokens and 1,000 output tokens (including reasoning), yielding an estimated cost of approximately US $0.25 per paper for GPT-5-mini.",
+   "P": "128 open-access observational PFAS studies from the 2022 NAS systematic review.",
+   "I": "GPT-5-mini (Azure OpenAI version 2025-08-07) API.",
+   "R": "Not reported",
+   "D": "Token consumption and estimated API cost per paper for RoB assessment.",
+   "T": "GPT-5-mini version 2025-08-07; pricing date not explicitly reported.",
+   "context": "Estimated cost assuming ~15,000 input tokens (including full-text PDF, instructions, questions, prompt) and ~1,000 output tokens.",
+   "metrics": [
+    {"outcome": "cost", "measure": "Input tokens per assessment", "value": "15000", "unit": "tokens", "pdf_page": 4, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"outcome": "cost", "measure": "Output tokens per assessment", "value": "1000", "unit": "tokens", "pdf_page": 4, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"outcome": "cost", "measure": "Estimated API cost per paper", "value": "0.25", "unit": "USD", "pdf_page": 4, "table_or_figure": "Results text", "row": "", "column": ""}
+   ],
+   "numbers": [
+    {"label": "Estimated input tokens per assessment", "value": "15000", "unit": "tokens", "pdf_page": 4, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Estimated output tokens per assessment", "value": "1000", "unit": "tokens", "pdf_page": 4, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Estimated GPT-5-mini cost per paper", "value": "0.25", "unit": "USD", "pdf_page": 4, "table_or_figure": "Results text", "row": "", "column": ""}
+   ],
+   "spans": [
+    {"text": "Each assessment used approximately 15,000 input tokens, including the full-text PDF, system instructions, domain questions and their descriptions, and the associated prompt, plus approximately 1000 output tokens, including reasoning.", "pdf_page": 4},
+    {"text": "Based on these assumptions, the estimated LLM cost was approximately US $0.25 per paper using GPT-5-mini and US $0.011 per paper using Gemini-3 Flash.", "pdf_page": 4}
+   ],
+   "multi_page": false, "confidence": "high", "notes": "Cost is an estimate based on assumed token counts (including full-text PDF) rather than measured total spend."},
+
+  {"id": "F28", "tier": "secondary", "tier_reason": "Reports estimated monetary API cost per paper for Gemini-3 Flash.", "answers_QUE": [], "supports": ["F2", "F4"], "section": "Results",
+   "statement": "Assuming approximately 15,000 input tokens and 1,000 output tokens per assessment, the estimated cost was approximately US $0.011 per paper using Gemini-3 Flash.",
+   "P": "128 open-access observational PFAS studies from the 2022 NAS systematic review.",
+   "I": "Google Gemini-3 Flash (referred to elsewhere in the paper as Gemini-3, January 2026).",
+   "R": "Not reported",
+   "D": "Token consumption and estimated API cost per paper for RoB assessment.",
+   "T": "Gemini-3 January 2026; pricing date not explicitly reported.",
+   "context": "Estimated cost assuming ~15,000 input tokens and ~1,000 output tokens.",
+   "metrics": [
+    {"outcome": "cost", "measure": "Input tokens per assessment", "value": "15000", "unit": "tokens", "pdf_page": 4, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"outcome": "cost", "measure": "Output tokens per assessment", "value": "1000", "unit": "tokens", "pdf_page": 4, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"outcome": "cost", "measure": "Estimated API cost per paper", "value": "0.011", "unit": "USD", "pdf_page": 4, "table_or_figure": "Results text", "row": "", "column": ""}
+   ],
+   "numbers": [
+    {"label": "Estimated input tokens per assessment", "value": "15000", "unit": "tokens", "pdf_page": 4, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Estimated output tokens per assessment", "value": "1000", "unit": "tokens", "pdf_page": 4, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Estimated Gemini-3 Flash cost per paper", "value": "0.011", "unit": "USD", "pdf_page": 4, "table_or_figure": "Results text", "row": "", "column": ""}
+   ],
+   "spans": [
+    {"text": "Based on these assumptions, the estimated LLM cost was approximately US $0.25 per paper using GPT-5-mini and US $0.011 per paper using Gemini-3 Flash.", "pdf_page": 4}
+   ],
+   "multi_page": false, "confidence": "high", "notes": "The paper refers to the model as 'Gemini-3' throughout Methods and Tables, and specifically 'Gemini-3 Flash' in this cost estimate."}
+ ],
+ "caveats": [
+  {"id": "V1", "section": "Limitations", "text": "Only a single systematic review (PFAS observational studies) was evaluated, limiting generalizability to other topics or study designs.", "applies_to": ["F1", "F2", "F3", "F4", "F5", "F6", "F23", "F24"], "span": {"text": "First, we only evaluated a single SR. We are thus unable to generalize our findings to other topics or study designs.", "pdf_page": 8}},
+  {"id": "V2", "section": "Limitations", "text": "Restricting inclusion to open-access publications introduces potential selection bias in funding sources, study design, or methodological quality relevant to RoB.", "applies_to": ["F1", "F2", "F3", "F4", "F7"], "span": {"text": "Second, the restriction to open-access publications introduces potential selection bias, insofar as open-access publications may differ systematically from non–open-access ones in terms of funding sources, study design, or methodological quality, all of which are factors relevant to RoB.", "pdf_page": 8}},
+  {"id": "V3", "section": "Limitations", "text": "Severe class imbalance with most pairs rated 'low' RoB and zero 'high' RoB assessments artificially depresses Cohen κ and leaves performance on high-RoB studies uncertain.", "applies_to": ["F1", "F2", "F3", "F4", "F7", "F15", "F16", "F17", "F23", "F24"], "span": {"text": "Third, for this review, the preponderance of study-domain pairs was labeled as “low” RoB, with few “probably low” or “probably high” assessments and no “high” assessments.", "pdf_page": 8}},
+  {"id": "V4", "section": "Limitations", "text": "Potential training-data contamination cannot be verified for GPT-5-mini, whereas Gemini-3 produced no recitation errors.", "applies_to": ["F1", "F3", "F5", "F6", "F23", "F24"], "span": {"text": "However, for GPT-5-mini, there is no indication as to whether it is repeating from training data.", "pdf_page": 8}},
+  {"id": "V5", "section": "Limitations", "text": "Gemini-3 was evaluated only as a sensitivity analysis without full qualitative analysis of its outputs or justifications, so the study is not designed as a formal model comparison.", "applies_to": ["F2", "F4", "F19", "F21"], "span": {"text": "Fifth, we did not run a full analysis of the Gemini-3 output, and this paper is not designed as a comparison of the two models.", "pdf_page": 8}},
+  {"id": "V6", "section": "Limitations", "text": "Qualitative justification analysis was unblinded, did not use a standardized framework, and LLM-generated justifications are not validated indicators of internal model reasoning.", "applies_to": ["F25", "F26"], "span": {"text": "Moreover, it is important to note that LLM justifications are not validated indicators. Therefore, these results should be interpreted as possible explanations for the discrepant assessments rather than definitive causes.", "pdf_page": 8}},
+  {"id": "V7", "section": "Limitations", "text": "Post-AI expert re-adjudication was performed only on directional disagreements and not on partial matches, preventing re-analysis against an updated gold standard.", "applies_to": ["F25"], "span": {"text": "Because we did not re-evaluate the partial matches, we were unable to rerun the analyses with the new gold standard citations.", "pdf_page": 8}},
+  {"id": "V8", "section": "Conflicts of Interest", "text": "Several authors are employed by PICO Portal and participated in study design and conduct, though quantitative and qualitative analyses were performed by non-PICO Portal authors.", "applies_to": ["F1", "F2", "F3", "F4"], "span": {"text": "Several of the authors of the report are employed by PICO Portal. They were involved in the design and conduct of the study, but all analyses (quantitative and qualitative) were performed by authors not employed by PICO Portal.", "pdf_page": 9}}
+ ],
+ "claims": [
+  {"id": "C1", "section": "Conclusions", "text": "LLM-based RoB assessment on human-identified passages may be sufficiently accurate for use with human oversight (e.g., flagging cases for adjudication or consistency checking), but is not ready for use as an independent second reviewer.", "answers_QUE": ["Q1", "Q2"], "supports": ["F1", "F2", "F3", "F4", "F5", "F6", "F8", "F9", "F18", "F19"], "span": {"text": "LLMs can flag cases for human adjudication or consistency checking, but they are not ready for use as an independent second reviewer.", "pdf_page": 8}},
+  {"id": "C2", "section": "Discussion", "text": "Because LLMs were systematically stricter than human reviewers, they may help flag cases where humans were insufficiently strict or made potentially inappropriate assessments.", "answers_QUE": ["Q1", "Q2"], "supports": ["F14", "F25", "F26"], "span": {"text": "However, because LLMs were stricter than humans, their assessments may play a role in flagging cases where humans may have been insufficiently strict.", "pdf_page": 7}},
+  {"id": "C3", "section": "Conclusions", "text": "Incorporating LLM adjudications and justifications may improve human RoB assessment by improving consistency.", "answers_QUE": ["Q1", "Q2"], "supports": ["F25", "F26"], "span": {"text": "Moreover, the thematic analysis suggests that incorporating LLM adjudications and justifications may improve human RoB assessment through improved consistency.", "pdf_page": 8}},
+  {"id": "C4", "section": "Discussion", "text": "Moderate performance when given human-extracted passages, together with no substantial improvement when given full-text PDFs, suggests LLMs are not yet ready to complete full RoB assessments independently.", "answers_QUE": ["Q1", "Q2"], "supports": ["F1", "F3", "F22", "F23", "F24"], "span": {"text": "The moderate performance on this specific task suggests that LLMs may not yet be ready to perform the broader task of completing the full RoB assessment independently, which is corroborated by the lack of significant improvement when the LLM was given the entire PDF.", "pdf_page": 7}},
+  {"id": "C5", "section": "Discussion", "text": "Applying a majority-vote strategy across multiple independent runs of the same LLM did not improve RoB assessment performance.", "answers_QUE": ["Q1", "Q2"], "supports": ["F20", "F21"], "span": {"text": "In our analysis, using a majority vote strategy with the same LLM did not improve performance, but studies have reported that combining LLMs improves performance in other SR tasks, such as in the automation of abstract screening [33].", "pdf_page": 8}}
+ ],
+ "not_reported": [
+  "Exact dates when the LLM evaluation runs and human re-adjudications were executed.",
+  "Time or speed measurements (duration per paper or total time) for either LLMs or human reviewers.",
+  "Measured total API cost and per-paper token distributions (only estimated costs based on assumed 15,000 input and 1,000 output tokens per paper are reported).",
+  "Performance on studies with 'high' human-consensus RoB (0 paper-domain pairs in the dataset were rated 'high' RoB).",
+  "Performance on NavGuide domain 9 ('Other potential sources of bias'), which was excluded from LLM evaluation.",
+  "Full quantitative results for Gemini-3 by domain, by human consensus RoB rating, and for full-text assessment (referenced in Multimedia Appendix 1 Tables S1-S2 and Figure S2, not included in this PDF).",
+  "Exact Gemini-3 snapshot version string beyond 'January 2026' and clarification of whether 'Gemini-3' in Tables 2-4 is 'Gemini-3 Flash' as named in the cost estimate.",
+  "Specific sampling hyperparameters (e.g., temperature, top-p) beyond 'default model settings for reasoning effort and verbosity'."
+ ]
+}

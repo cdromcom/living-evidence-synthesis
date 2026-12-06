@@ -1,0 +1,333 @@
+{"checks": [
+  {
+    "node": "E-F1",
+    "details": [
+      {"detail": "Model: PubMedBERT", "verdict": "supported", "words": "PubMedBERT multi-label sentence classifier"},
+      {"detail": "Data and task: sentences from PubMed Central trial protocols and results reports checked for SPIRIT and CONSORT items against expert labels", "verdict": "supported", "words": "SPIRIT-CONSORT-TM test set of 20 paired parallel-group RCT protocols and results publications (40 articles) from PubMed Central; Expert-annotated ground-truth sentence-level checklist labels"},
+      {"detail": "Metric: F1 score 0.742 overall", "verdict": "partly", "words": "All-items Micro 0.756 [0.748-0.763] 0.729 [0.723-0.737] 0.742 [0.741-0.744]"}
+    ],
+    "overall": "minor",
+    "fix": "Specify that 0.742 is micro-averaged F1 (macro-averaged F1 was 0.645)."
+  },
+  {
+    "node": "E-F2",
+    "details": [
+      {"detail": "Model: PubMedBERT", "verdict": "supported", "words": "PubMedBERT multi-label sentence classifier"},
+      {"detail": "Data and task: sentences from PubMed Central trial protocols checked for SPIRIT items against expert labels", "verdict": "supported", "words": "20 test-set parallel-group RCT protocol publications from PubMed Central; Expert-annotated ground-truth sentence-level SPIRIT checklist labels"},
+      {"detail": "Metric: F1 score 0.748", "verdict": "partly", "words": "SPIRIT-only Micro 0.759 [0.748-0.769] 0.738 [0.733-0.746] 0.748 [0.745-0.751]"}
+    ],
+    "overall": "minor",
+    "fix": "Specify that 0.748 is micro-averaged F1 (macro-averaged F1 was 0.668)."
+  },
+  {
+    "node": "E-F3",
+    "details": [
+      {"detail": "Model: PubMedBERT", "verdict": "supported", "words": "PubMedBERT multi-label sentence classifier"},
+      {"detail": "Data and task: sentences from PubMed Central trial results reports checked for CONSORT items against expert labels", "verdict": "supported", "words": "20 test-set parallel-group RCT results publications from PubMed Central; Expert-annotated sentence-level CONSORT labels"},
+      {"detail": "Comparator and direction: scored above the prior CONSORT-TM benchmark", "verdict": "supported", "words": "Sentence-level performance on the CONSORT checklist is higher than performance reported in prior work34"},
+      {"detail": "Metric: F1 score 0.748 vs. 0.71", "verdict": "partly", "words": "micro-F1 (0.748 vs. 0.71) and macro-F1 (0.701 vs. 0.67)"}
+    ],
+    "overall": "minor",
+    "fix": "Specify that 0.748 vs. 0.71 is micro-averaged F1 (macro-averaged F1 was 0.701 vs. 0.67)."
+  },
+  {
+    "node": "E-F4",
+    "details": [
+      {"detail": "Model: PubMedBERT and a structured abstract rule", "verdict": "supported", "words": "PubMedBERT sentence classifier aggregated to article level ... plus rule-based detector for 2_Abstract_structured"},
+      {"detail": "Data and task: whole trial protocols and results reports from PubMed Central checked for SPIRIT and CONSORT items against expert labels", "verdict": "supported", "words": "SPIRIT-CONSORT-TM test set of 20 paired parallel-group RCT protocols and results publications (40 articles) from PubMed Central; Expert-annotated ground-truth article-level checklist labels"},
+      {"detail": "Metric: F1 score 0.865 overall", "verdict": "partly", "words": "All-items Micro 0.887 [0.880-0.892] 0.845 [0.842-0.847] 0.865 [0.862-0.867]"}
+    ],
+    "overall": "minor",
+    "fix": "Specify that 0.865 is micro-averaged F1 (macro-averaged F1 was 0.761)."
+  },
+  {
+    "node": "E-F5",
+    "details": [
+      {"detail": "Model: PubMedBERT and a structured abstract rule", "verdict": "supported", "words": "PubMedBERT sentence classifier aggregated to article level plus rule-based structured abstract detector"},
+      {"detail": "Data and task: whole trial protocols from PubMed Central checked for SPIRIT items against expert labels", "verdict": "supported", "words": "20 test-set parallel-group RCT protocol publications from PubMed Central; Expert-annotated ground-truth article-level SPIRIT checklist labels"},
+      {"detail": "Metric: F1 score 0.894", "verdict": "partly", "words": "SPIRIT-only Micro 0.917 [0.910-0.923] 0.871 [0.864-0.876] 0.894 [0.890-0.898]"}
+    ],
+    "overall": "minor",
+    "fix": "Specify that 0.894 is micro-averaged F1 (macro-averaged F1 was 0.810)."
+  },
+  {
+    "node": "E-F6",
+    "details": [
+      {"detail": "Model: PubMedBERT and a structured abstract rule", "verdict": "supported", "words": "PubMedBERT sentence classifier aggregated to article level plus rule-based structured abstract detector"},
+      {"detail": "Data and task: whole PubMed Central trial results reports checked for CONSORT items against expert labels", "verdict": "supported", "words": "20 test-set parallel-group RCT results publications from PubMed Central; Expert-annotated article-level CONSORT labels"},
+      {"detail": "Comparator and direction: scored above the prior CONSORT-TM benchmark", "verdict": "supported", "words": "For CONSORT, article-level performance is also higher compared to that reported in prior work (0.90 micro-F1 and 0.84 macro-F1)34."},
+      {"detail": "Metric: F1 score 0.921 vs. 0.90", "verdict": "partly", "words": "CONSORT-only Micro 0.924 [0.917-0.931] 0.918 [0.914-0.923] 0.921 [0.916-0.925]; (0.90 micro-F1 and 0.84 macro-F1)"}
+    ],
+    "overall": "minor",
+    "fix": "Specify that 0.921 vs. 0.90 is micro-averaged F1 (macro-averaged F1 was 0.858 vs. 0.84)."
+  },
+  {
+    "node": "E-F7",
+    "details": [
+      {"detail": "Model: Baseline PURE with PubMedBERT", "verdict": "supported", "words": "Baseline PURE span-prediction NER model with PubMedBERT token encoder"},
+      {"detail": "Data and task: extracted checklist terms from all test sentences in PubMed Central trial protocols and results reports, scored against expert annotations", "verdict": "supported", "words": "All sentences from 20 test-set RCT protocol-results pairs (40 articles) in SPIRIT-CONSORT-TM; Expert-annotated ground-truth term-level spans"},
+      {"detail": "Metric: F1 score 0.462 for exact matches; 0.553 allowing overlap", "verdict": "supported", "words": "Baseline (PURE) 0.572 [0.550-0.589] 0.390 [0.356-0.432] 0.462 [0.441-0.489] 0.692 [0.676-0.707] 0.463 [0.421-0.511] 0.553 [0.524-0.584]"}
+    ],
+    "overall": "pass",
+    "fix": ""
+  },
+  {
+    "node": "E-F8",
+    "details": [
+      {"detail": "Model: Bespoke PURE with PubMedBERT", "verdict": "supported", "words": "Enhanced PURE span-prediction NER model with PubMedBERT encoder, prepended top-level section header, and relative sentence position embedding"},
+      {"detail": "Comparator and direction: improved on baseline PURE", "verdict": "supported", "words": "Improves over baseline PURE by 8.3 percentage points (strict F1) and 11.0 percentage points (lenient F1)"},
+      {"detail": "Data and task: extracting expert-marked checklist terms across all test sentences in PubMed Central trial protocols and results reports", "verdict": "supported", "words": "All sentences from 20 test-set RCT protocol-results pairs (40 articles) in SPIRIT-CONSORT-TM; Expert-annotated ground-truth term-level spans"},
+      {"detail": "Metric: F1 score 0.545 for exact matches; 0.663 allowing overlap", "verdict": "supported", "words": "Our model 0.554 [0.544-0.570] 0.537 [0.530-0.542] 0.545 [0.539-0.552] 0.683 [0.669-0.699] 0.644 [0.637-0.650] 0.663 [0.655-0.669]"}
+    ],
+    "overall": "pass",
+    "fix": ""
+  },
+  {
+    "node": "E-F9",
+    "details": [
+      {"detail": "Model: Baseline PURE with PubMedBERT", "verdict": "supported", "words": "Baseline PURE span-prediction NER model with PubMedBERT token encoder"},
+      {"detail": "Data and task: PubMed Central trial protocols and results reports, scoring only sentences with expert-marked terms", "verdict": "supported", "words": "With samples from sentences including term annotations only"},
+      {"detail": "Metric: F1 score 0.505 for exact matches; 0.604 allowing overlap", "verdict": "supported", "words": "Baseline (PURE) 0.722 [0.697-0.745] 0.390 [0.356-0.432] 0.505 [0.479-0.540] 0.878 [0.861-0.892] 0.463 [0.421-0.511] 0.604 [0.569-0.643]"}
+    ],
+    "overall": "pass",
+    "fix": ""
+  },
+  {
+    "node": "E-F10",
+    "details": [
+      {"detail": "Model: Bespoke PURE with PubMedBERT", "verdict": "supported", "words": "Enhanced PURE span-prediction NER model with PubMedBERT encoder"},
+      {"detail": "Comparator and direction: improved on baseline PURE", "verdict": "supported", "words": "Our model 0.714 ... 0.613 ... 0.746 (vs. Baseline PURE 0.505 strict F1 and 0.604 lenient F1)"},
+      {"detail": "Data and task: PubMed Central trial protocols and results reports scored only on sentences with expert-marked terms", "verdict": "supported", "words": "With samples from sentences including term annotations only"},
+      {"detail": "Metric: F1 score 0.613 exact; 0.746 allowing overlap", "verdict": "supported", "words": "Our model 0.714 [0.699-0.728] 0.537 [0.531-0.542] 0.613 [0.604-0.622] 0.886 [0.881-0.889] 0.644 [0.637-0.650] 0.746 [0.741-0.750]"}
+    ],
+    "overall": "pass",
+    "fix": ""
+  },
+  {
+    "node": "E-F11",
+    "details": [
+      {"detail": "Annotators and data: Human experts who supplied article-level SPIRIT and CONSORT reference labels for 60 trial publications from PubMed Central", "verdict": "supported", "words": "30 trials (60 publications) are included in IAA calculation; Duplicate human expert annotations"},
+      {"detail": "Direction: agreed more at each annotation stage", "verdict": "supported", "words": "improved from 0.682 in stage 1 ... to 0.756 in stage 2 ... and 0.773 in stage 3"},
+      {"detail": "Metric and values: Krippendorff's alpha with binary distance: 0.682, 0.756, 0.773", "verdict": "supported", "words": "Article-level Krippendorff’s α (binary distance) 0.682 0.756 0.773"}
+    ],
+    "overall": "pass",
+    "fix": ""
+  },
+  {
+    "node": "E-F12",
+    "details": [
+      {"detail": "Annotators and data: Human experts who supplied sentence-level SPIRIT and CONSORT reference labels for 60 trial publications from PubMed Central", "verdict": "supported", "words": "Across 30 double-annotated trials (60 publications), sentence-level human inter-annotator agreement"},
+      {"detail": "Direction: agreed more at each annotation stage", "verdict": "supported", "words": "improved from 0.566 in stage 1 ... to 0.619 in stage 2 ... and 0.662 in stage 3"},
+      {"detail": "Metric and values: Krippendorff's alpha with MASI distance: 0.566, 0.619, 0.662", "verdict": "supported", "words": "Sentence-level Krippendorff’s α (MASI distance) 0.566 0.619 0.662"}
+    ],
+    "overall": "pass",
+    "fix": ""
+  },
+  {
+    "node": "E-F13",
+    "details": [
+      {"detail": "Annotators and data: Experts who supplied reference spans in 60 PubMed Central trial publications", "verdict": "supported", "words": "Across 30 double-annotated trials (60 publications), term-level human inter-annotator agreement"},
+      {"detail": "Direction: agreed more at each stage and more on overlapping than exact matches", "verdict": "supported", "words": "Term-level F1 score (exact/approximate) 0.300/0.500 0.548/0.741 0.599/0.760"},
+      {"detail": "Metric and values: F1 scores, exact vs. overlap: 0.300 vs. 0.500; 0.548 vs. 0.741; 0.599 vs. 0.760", "verdict": "supported", "words": "Term-level F1 score (exact/approximate) 0.300/0.500 0.548/0.741 0.599/0.760"}
+    ],
+    "overall": "pass",
+    "fix": ""
+  },
+  {
+    "node": "E-F14",
+    "details": [
+      {"detail": "Model and test: PubMedBERT tested against expert sentence labels in the PubMed Central trial corpus", "verdict": "supported", "words": "PubMedBERT multi-label sentence classification model; Expert-annotated ground-truth sentence-level checklist labels"},
+      {"detail": "Finding 1: struggled with rare items such as post-trial care", "verdict": "supported", "words": "does not perform well on infrequently reported items (e.g., 30_Post_trial_care)"},
+      {"detail": "Finding 2: often confused participant eligibility with center or interventionist eligibility", "verdict": "supported", "words": "often confuses labels that are similar (e.g., 10a_Participants_inclusion and 10b_Center_interventionist_inclusion)"}
+    ],
+    "overall": "pass",
+    "fix": ""
+  },
+  {
+    "node": "E-F15",
+    "details": [
+      {"detail": "Models and test: Baseline and enhanced PURE tested against expert spans in PubMed Central trial reports", "verdict": "supported", "words": "Baseline PURE and enhanced PURE term extraction models; Expert-annotated ground-truth term spans"},
+      {"detail": "Finding 1: did well on standard terms such as registry numbers", "verdict": "supported", "words": "Items such as 1a_Title_Randomized, 1g_Title_Acronym, 3a_Registry_Number, and 17c_Masking_Type perform well in both strict and lenient evaluations due to their more standardized mentions"},
+      {"detail": "Finding 2: scored lower on some long or easily confused terms", "verdict": "supported", "words": "F1 scores are lower for items such as 8b_Design_Framework, 17b_Masking_Not_masked, 20c_Statistical_methods_Analysis_population, and 20d_Statistical_methods_Missing_data."},
+      {"detail": "Finding 3: large exact vs. overlap gaps for long spans", "verdict": "supported", "words": "long-span items (1e_Title_Population, 1f_Title_Intervention, 16a_Randomization_Generation) showed large strict-vs-lenient gaps"}
+    ],
+    "overall": "pass",
+    "fix": ""
+  },
+  {
+    "node": "E-F16",
+    "details": [
+      {"detail": "Exclusion: PURE training and testing left out disjoint expert spans (128 disjoint annotations, 3%)", "verdict": "supported", "words": "128 annotations (3%) have disjoint spans; We excluded term mentions with disjoint spans from training and evaluation"},
+      {"detail": "Length cap: candidate length cap covered most term annotations (about 95% covered by a 10-token cap)", "verdict": "supported", "words": "We fixed maximum span length L to 10 tokens, as this covered about 95% of the term annotations."}
+    ],
+    "overall": "pass",
+    "fix": ""
+  },
+  {
+    "node": "E-F17",
+    "details": [
+      {"detail": "Filtering: excluded PubMed Central trial records without a ClinicalTrials.gov identifier", "verdict": "supported", "words": "After filtering PubMed Central candidates for a ClinicalTrials.gov identifier; Articles excluded without a ClinicalTrials.gov identifier"},
+      {"detail": "Sampling: sampled 500 articles per year", "verdict": "supported", "words": "We then randomly selected 500 articles from each year, yielding 6000 citations."},
+      {"detail": "Screening outcome: screened until they found 100 eligible parallel-group trial protocol and main results pairs", "verdict": "supported", "words": "screened records until they had 100 eligible protocol–main-results pairs; We included parallel group RCTs of interventions"}
+    ],
+    "overall": "pass",
+    "fix": ""
+  },
+  {
+    "node": "E-F18",
+    "details": [
+      {"detail": "Data and task: Experts labeled checklist items as present or absent in 200 PubMed Central trial publications", "verdict": "supported", "words": "Across 200 articles (100 protocols and 100 results) ... the article-level dataset contains 8,285 positive and 8,315 negative labels"},
+      {"detail": "Comparison and numbers: smaller share of SPIRIT items in protocols than CONSORT items in results reports (61.8% vs. 75.6% of items assessed)", "verdict": "supported", "words": "On average, 61.8% of SPIRIT items considered were present in the protocol papers, while 75.6% of CONSORT items considered were reported in the results papers."}
+    ],
+    "overall": "pass",
+    "fix": ""
+  },
+  {
+    "node": "E-F19",
+    "details": [
+      {"detail": "High-frequency items: eligibility and registry numbers in more than 97% of reports", "verdict": "supported", "words": "eligibility criteria (10a_Participant_Inclusion) ... registry numbers (3a_Registry_number) ... all reported in more than 97% of the articles."},
+      {"detail": "Low-frequency items: consent provisions, code sharing, or consent materials in fewer than 4% of relevant reports", "verdict": "supported", "words": "consent provisions (26b_Consent_Provisions), code sharing (31e_Sharing_Code), and consent materials (32_Informed_Consent_Materials) reported in fewer than 4% of relevant articles."}
+    ],
+    "overall": "pass",
+    "fix": ""
+  },
+  {
+    "node": "E-F20",
+    "details": [
+      {"detail": "Direction and counts: Experts assigned SPIRIT and CONSORT labels to more than half the sentences (26,613 of 52,294 sentences; 58.5% after excluding section headers)", "verdict": "supported", "words": "Sentences 52,294; Annotated sentences 26,613; 26,613 sentences (58.5%, excluding section headers) were annotated with checklist items."},
+      {"detail": "Annotation total: 30,960 annotations", "verdict": "supported", "words": "Annotations 30,960"}
+    ],
+    "overall": "pass",
+    "fix": ""
+  },
+  {
+    "node": "E-F21",
+    "details": [
+      {"detail": "Counts: Experts marked 4,231 term spans across 22 checklist items", "verdict": "supported", "words": "Annotations 4,231; Total term-level checklist items: 22"},
+      {"detail": "High-frequency term: registry numbers in more than 90% of reports", "verdict": "supported", "words": "registry number, title population/intervention, and sample size annotated in over 90% of articles"},
+      {"detail": "Low-frequency terms: trial framework and center terms in fewer than 10% of titles", "verdict": "supported", "words": "title framework and centers in under 10% of titles"}
+    ],
+    "overall": "pass",
+    "fix": ""
+  },
+  {
+    "node": "C-C1",
+    "details": [
+      {"detail": "Claim: Expert annotations can capture trial reporting checklist items at several levels of detail", "verdict": "supported", "words": "We curated an expert-annotated corpus of 200 publications (100 trials) and more than 26K sentences with 83 checklist items related to SPIRIT and CONSORT reporting guidelines, making SPIRIT-CONSORT-TM the largest and most fine-grained publicly available corpus of its kind."}
+    ],
+    "overall": "pass",
+    "fix": ""
+  },
+  {
+    "node": "C-C2",
+    "details": [
+      {"detail": "Claim: Baseline language models identify trial reporting checklist items reasonably well, but still make errors", "verdict": "supported", "words": "Our baseline models show reasonable performance, although there is room for improvement."}
+    ],
+    "overall": "pass",
+    "fix": ""
+  },
+  {
+    "node": "C-C3a",
+    "details": [
+      {"detail": "Claim: Language models may be useful for detecting reporting checklist items in whole trial publications", "verdict": "supported", "words": "While the performance, especially at the article level, seems reasonable for practical use"}
+    ],
+    "overall": "pass",
+    "fix": ""
+  },
+  {
+    "node": "C-C3b",
+    "details": [
+      {"detail": "Claim: Language models still need improvement in finding the sentences that report trial checklist items", "verdict": "supported", "words": "there is room for improving the model for the sentence-level predictions."}
+    ],
+    "overall": "pass",
+    "fix": ""
+  },
+  {
+    "node": "C-C4a",
+    "details": [
+      {"detail": "Claim: Term extraction models struggle to find the exact boundaries of text that reports checklist items", "verdict": "supported", "words": "For term extraction, accurately capturing span boundaries is challenging"}
+    ],
+    "overall": "pass",
+    "fix": ""
+  },
+  {
+    "node": "C-C4b",
+    "details": [
+      {"detail": "Claim: Section headings and sentence positions help models extract checklist terms from trial publications", "verdict": "supported", "words": "prepending section headers and relative positions substantially boosts recall and F1"}
+    ],
+    "overall": "pass",
+    "fix": ""
+  },
+  {
+    "node": "C-C4c",
+    "details": [
+      {"detail": "Claim: Screening sentences for checklist items before extracting terms may improve term extraction", "verdict": "supported", "words": "Precision increases significantly in positive sentence only evaluation compared to all sentences evaluation, indicating that sentence-level classification before applying the term extraction model would improve performance."}
+    ],
+    "overall": "pass",
+    "fix": ""
+  },
+  {
+    "node": "V-V1",
+    "details": [
+      {"detail": "Limitation: PubMed Central trial publications may not represent all randomized trial publications", "verdict": "supported", "words": "All included publications were available in PubMed Central, which may not be representative of all RCT publications"}
+    ],
+    "overall": "pass",
+    "fix": ""
+  },
+  {
+    "node": "V-V2",
+    "details": [
+      {"detail": "Limitation: Rarely reported checklist items had few examples in the corpus, which can limit model performance on those labels", "verdict": "supported", "words": "Some checklist items are reported infrequently and thus not well-represented in the corpus; NLP models can be expected to underperform on such labels."}
+    ],
+    "overall": "pass",
+    "fix": ""
+  },
+  {
+    "node": "V-V3",
+    "details": [
+      {"detail": "Limitation: The corpus marks text related to reporting checklist items but does not judge whether reports follow the recommendations", "verdict": "supported", "words": "While the corpus is appropriate for identifying text related to SPIRIT or CONSORT items, we did not annotate whether each item was reported as recommended in the guidelines."}
+    ],
+    "overall": "pass",
+    "fix": ""
+  },
+  {
+    "node": "V-V4",
+    "details": [
+      {"detail": "Limitation: The corpus covers parallel-group intervention effectiveness trials, not trial designs that need reporting guideline extensions", "verdict": "supported", "words": "We focused on parallel group trials about intervention effectiveness because those are the trials to which SPIRIT and CONSORT apply directly; future work might consider other types of trials for which SPIRIT and CONSORT extensions are available."}
+    ],
+    "overall": "pass",
+    "fix": ""
+  },
+  {
+    "node": "V-V5",
+    "details": [
+      {"detail": "Limitation: The authors tested the models only on their own curated test set, without external validation", "verdict": "supported", "words": "Finally, the NLP models were only evaluated on our curated test set, and further external validation is needed to assess their generalizability."}
+    ],
+    "overall": "pass",
+    "fix": ""
+  },
+  {
+    "node": "V-V6",
+    "details": [
+      {"detail": "Limitation: The term extraction benchmark excluded annotations whose words did not form a continuous span", "verdict": "supported", "words": "We excluded term mentions with disjoint spans from training and evaluation, as they are incompatible with a span prediction formulation for NER."}
+    ],
+    "overall": "pass",
+    "fix": ""
+  },
+  {
+    "node": "V-V7",
+    "details": [
+      {"detail": "Limitation: After the initial double annotation, only one expert labeled each remaining protocol and results pair", "verdict": "supported", "words": "After this iteration, each pair of articles in the remaining 70 pairs was annotated by a single annotator."}
+    ],
+    "overall": "pass",
+    "fix": ""
+  },
+  {
+    "node": "V-V8",
+    "details": [
+      {"detail": "Limitation: The annotations omitted some broad, subjective, or rarely reported guideline items", "verdict": "supported", "words": "SPIRIT: 2b (Information from the World Health Organization Trial Registration Data Set) and 3 (Protocol version) are almost never reported in published protocols. 6a and 6b (Background and rationale) are broad and subjective, so we did not believe they could be assessed reliably."}
+    ],
+    "overall": "pass",
+    "fix": ""
+  }
+]}

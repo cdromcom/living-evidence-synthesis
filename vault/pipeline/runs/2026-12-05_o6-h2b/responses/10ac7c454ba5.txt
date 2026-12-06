@@ -1,0 +1,40 @@
+```json
+{
+  "id": "E-F16",
+  "numbers": [
+    {
+      "number": "100",
+      "found_in": "numbers_list",
+      "where": "RoB 2 sample size (100 RCTs), Text, page 3"
+    },
+    {
+      "number": "0.52",
+      "found_in": "span",
+      "where": "Table 4, Grok 3, Intra-κ (95% CI), page 6; also in numbers_list and screenshot"
+    },
+    {
+      "number": "95%",
+      "found_in": "numbers_list",
+      "where": "Table 4 column header Intra-κ (95% CI), page 6"
+    },
+    {
+      "number": "0.35",
+      "found_in": "span",
+      "where": "Table 4, Grok 3, Intra-κ (95% CI) lower bound, page 6; also in numbers_list and screenshot"
+    },
+    {
+      "number": "0.69",
+      "found_in": "span",
+      "where": "Table 4, Grok 3, Intra-κ (95% CI) upper bound, page 6; also in numbers_list and screenshot"
+    }
+  ],
+  "fidelity_problems": [
+    "Claim that Grok 3 tied with Google Gemini Flash 2.0 for highest agreement is in the finding statement but absent from the extracted Table 4 row span and screenshot",
+    "Extracted span omits Table 4 column headers and the text source for the 100 RCTs"
+  ],
+  "verdict": "extraction_problem",
+  "corrected_statement": "",
+  "changes": [],
+  "note": "Check Table 4 on page 6 to confirm that Grok 3 tied with Google Gemini Flash 2.0 for the highest RoB 2 intraobserver kappa, as the extracted span only captures the Grok 3 row without headers or comparator rows."
+}
+```

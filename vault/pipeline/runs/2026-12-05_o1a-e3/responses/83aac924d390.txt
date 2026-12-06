@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F11",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The caption identifying the sample as 50 ICLR 2026 submissions and the column headers naming the four metrics.",
+      "reason": "All three highlighted rows match the quoted values, and PaperAudit is higher than both comparators in columns 1, 2, and 4 and lower in column 3."
+    }
+  ]
+}

@@ -1,0 +1,435 @@
+{
+  "nodes": [
+    {
+      "id": "E-F29",
+      "type": "EVD",
+      "source_id": "F29",
+      "tier": "secondary",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5", "E-F6", "E-F7", "E-F8", "E-F9", "E-F10", "E-F11", "E-F12", "E-F13", "E-F14", "E-F15", "E-F16", "E-F17", "E-F18", "E-F19", "E-F20", "E-F21", "E-F22", "E-F23", "E-F24", "E-F25", "E-F26", "E-F27", "E-F28"],
+      "link_reasons": {
+        "E-F1": "The corpus defines the human reference for the baseline.",
+        "E-F2": "The corpus defines the human reference for the input comparison.",
+        "E-F3": "The corpus defines the human reference for the input comparison.",
+        "E-F4": "The corpus defines the human reference for the input comparison.",
+        "E-F5": "The corpus describes the pool of sentences available for evaluation.",
+        "E-F6": "The corpus describes the pool of sentences available for evaluation.",
+        "E-F7": "The corpus defines the human reference for the best sentence classifier.",
+        "E-F8": "The corpus defines the human reference for the BioGPT evaluation.",
+        "E-F9": "The corpus defines the source of the human labels used to check GPT-4.",
+        "E-F10": "The corpus defines the source of the human labels used to check GPT-4.",
+        "E-F11": "The corpus defines the source of the human labels used to check GPT-4.",
+        "E-F12": "The corpus shows how the checklist items were represented in the labeled sentences.",
+        "E-F13": "The corpus describes the human annotations behind the item-level evaluation.",
+        "E-F14": "The corpus identifies the trial reports behind the article-level evaluation.",
+        "E-F15": "The corpus describes the checklist labels available across the trial reports.",
+        "E-F16": "The corpus describes the source of the human reference labels.",
+        "E-F17": "The corpus describes the pool of reports from which the GPT-4 test set was drawn.",
+        "E-F18": "The small corpus explains why the study tested extra training examples.",
+        "E-F19": "The small corpus explains why the study tested extra training examples.",
+        "E-F20": "The small corpus explains why the study tested extra training examples.",
+        "E-F21": "The small corpus explains why the study tested extra training examples.",
+        "E-F22": "The small corpus explains why the study tested extra training examples.",
+        "E-F23": "The small corpus explains why the study tested extra training examples.",
+        "E-F24": "The small corpus explains why the study tested extra training examples.",
+        "E-F25": "The small corpus explains why the study tested extra training examples.",
+        "E-F26": "The corpus describes the trial reports and human labels behind the section-specific comparison.",
+        "E-F27": "The corpus describes the trial reports and human labels behind the section-specific comparison.",
+        "E-F28": "The corpus describes the trial reports and human labels behind the section-specific comparison."
+      },
+      "statement": "Human raters labeled 4,845 of 10,709 sentences in 50 biomedical trial reports in CONSORT-TM, giving the models a reference for 36 of the 37 annotated checklist items after Background was excluded.",
+      "quote": "It contains a total of 10,709 sentences, 4,845 (45%) of which are annotated with 5,246 labels (i.e., a multi-label corpus).",
+      "page": 6
+    },
+    {
+      "id": "E-F30",
+      "type": "EVD",
+      "source_id": "F30",
+      "tier": "secondary",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F18", "E-F19", "E-F20", "E-F21", "E-F22", "E-F23", "E-F24", "E-F25"],
+      "link_reasons": {
+        "E-F18": "The inspection shows whether GPT-4 training examples made sense.",
+        "E-F19": "The inspection shows whether GPT-4 training examples made sense.",
+        "E-F20": "The inspection shows that rule-based edits could change what a training sentence meant.",
+        "E-F21": "The inspection shows that rule-based edits could change what a training sentence meant.",
+        "E-F22": "The inspection separates the quality of GPT-4 examples from their effect on the classifier.",
+        "E-F23": "The inspection separates the quality of GPT-4 examples from their effect on the classifier.",
+        "E-F24": "The inspection identifies meaning changes in the rule-based training examples.",
+        "E-F25": "The inspection identifies meaning changes in the rule-based training examples."
+      },
+      "statement": "GPT-4 generated coherent training sentences for rare CONSORT items and mostly kept the original meaning when rephrasing, while EDA and UMLS-EDA changed the meaning in examples the authors checked.",
+      "quote": "GPT-4 is able to generate to coherent sentences in \"generative\" setting from the item descriptions. Using GPT-4 for rephrasing also seem to largely preserve the semantic content of the sentence. On the other hand, EDA and UMLS-EDA methods do not preserve meaning.",
+      "page": 14
+    },
+    {
+      "id": "E-F31",
+      "type": "EVD",
+      "source_id": "F31",
+      "tier": "secondary",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F7", "E-F12"],
+      "link_reasons": {
+        "E-F7": "The error breakdown shows what the best model got wrong against the human labels.",
+        "E-F12": "The error breakdown distinguishes wrong labels from completely missed checklist items."
+      },
+      "statement": "PubMedBERT checking CONSORT-TM trial sentences against human labels most often erred by assigning a different item (37.2%, including 15.7% with partial overlap; 29.3% labeled unmarked sentences; 33.5% missed marked sentences entirely).",
+      "quote": "Most error cases involved sentences predicted to report a CONSORT item different from the original label (37.2% of errors).",
+      "page": 36
+    },
+    {
+      "id": "E-F32",
+      "type": "EVD",
+      "source_id": "F32",
+      "tier": "secondary",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F7", "E-F12"],
+      "link_reasons": {
+        "E-F7": "The confusion analysis shows which checklist items the best model struggled to tell apart.",
+        "E-F12": "The confusion analysis identifies which items were mixed up and which were most often missed or falsely flagged."
+      },
+      "statement": "PubMedBERT checking CONSORT-TM trial sentences against human labels most often confused outcome results with binary outcome results or ancillary analyses and most often missed or falsely flagged interpretation.",
+      "quote": "The most confusion occurred between Outcome Results (17a) and related items Binary Outcome Results (17b) and Ancillary Analyses (18). This was followed by Statistical Methods for Outcomes (12a) and Statistical Methods for Other Analyses (12b).",
+      "page": 37
+    },
+    {
+      "id": "Q-Q1",
+      "type": "QUE",
+      "source_id": "Q1",
+      "title": "How accurately can language models tell whether trial reports include items required by reporting guidelines?",
+      "original_wording": "To develop text classification models for determining whether the checklist items in the CONSORT reporting guidelines are reported in randomized controlled trial publications."
+    },
+    {
+      "id": "Q-Q2",
+      "type": "QUE",
+      "source_id": "Q2",
+      "title": "How much do extra training examples improve recognition of reporting checklist items?",
+      "original_wording": "To address the problem of small training dataset, we used several data augmentation methods (EDA, UMLS-EDA, text generation and rephrasing with GPT-4) and assessed their impact on the fine-tuned PubMedBERT model."
+    },
+    {
+      "id": "Q-Q3",
+      "type": "QUE",
+      "source_id": "Q3",
+      "title": "Do models trained for specific report sections recognize checklist items more accurately than a single model for the whole report?",
+      "original_wording": "We also fine-tuned PubMedBERT models limited to checklist items associated with specific sections (e.g., Methods) to evaluate whether such models could improve performance compared to the single full model."
+    },
+    {
+      "id": "Q-Q4",
+      "type": "QUE",
+      "source_id": "Q4",
+      "title": "How accurately can language models recognize individual reporting checklist items in trial reports?",
+      "original_wording": "We develop and evaluate the first NLP models targeting automatic recognition of all CONSORT checklist items at fine granularity."
+    },
+    {
+      "id": "Q-Q5",
+      "type": "QUE",
+      "source_id": "Q5",
+      "title": "How do surrounding text, section headings, and sentence position affect recognition of reporting checklist items?",
+      "original_wording": "We compare different input representations and features for the task (context size, section information, sentence position)."
+    },
+    {
+      "id": "Q-Q6",
+      "type": "QUE",
+      "source_id": "Q6",
+      "title": "How accurately do fine-tuned generative models recognize reporting checklist items compared with fine-tuned text classifiers?",
+      "original_wording": "We fine-tune a GPT-based model (BioGPT23) to study whether it confers any benefits over the models based on the BERT architecture24."
+    },
+    {
+      "id": "Q-Q7",
+      "type": "QUE",
+      "source_id": "Q7",
+      "title": "How accurately can prompted LLMs recognize reporting checklist items in trial reports?",
+      "original_wording": "We assess in-context learning using GPT-4 for the task."
+    },
+    {
+      "id": "Q-Q8",
+      "type": "QUE",
+      "source_id": "Q8",
+      "title": "How much do LLM-generated training examples improve checklist item recognition compared with rule-based examples?",
+      "original_wording": "To address the data size and imbalance, we assess the ability of GPT-4 to generate useful training instances for this task and compare it to other data augmentation methods (EDA25, UMLS-EDA26)."
+    },
+    {
+      "id": "C-C1",
+      "type": "CLM",
+      "source_id": "C1",
+      "statement": "Fine-tuned text classifiers can recognize commonly reported checklist items in trial reports.",
+      "quote": "For common items such as Eligibility Criteria (4a), Outcomes (6a), Sample Size Determination (7a), and Registration (23), its performance is over 0.8 F1 score, indicating that the model could be used for recognizing such items in practice.",
+      "answers_QUE": ["Q-Q1", "Q-Q4"],
+      "supports": ["E-F7", "E-F12"],
+      "link_reasons": {
+        "Q-Q1": "The claim identifies commonly reported items as a practical use for text classifiers.",
+        "Q-Q4": "The claim addresses recognition of individual checklist items that appear often.",
+        "E-F7": "The best sentence classifier establishes overall performance against human labels.",
+        "E-F12": "The item-level scores show which common checklist items the classifier recognized well."
+      },
+      "link_stance": {"Q-Q1": "supports", "Q-Q4": "supports", "E-F7": "supports", "E-F12": "supports"}
+    },
+    {
+      "id": "C-C2",
+      "type": "CLM",
+      "source_id": "C2",
+      "statement": "Text classifiers can help screen trial reports for whether they report specific checklist items.",
+      "quote": "Recognition of CONSORT items at the article level is high (0.95 micro-F1). While article-level predictions may be less useful than sentence-level predictions, they can facilitate automatic screening by pointing out whether or not a publications reports a specific item.",
+      "answers_QUE": ["Q-Q1", "Q-Q4"],
+      "supports": ["E-F14", "E-F15"],
+      "link_reasons": {
+        "Q-Q1": "The claim addresses whether models can flag the presence of checklist items in whole reports.",
+        "Q-Q4": "The claim addresses recognition of specific items at the report level.",
+        "E-F14": "Whole-report recognition scores show how well the classifier flags reported items.",
+        "E-F15": "The report-level results give further evidence for screening reports for checklist items."
+      },
+      "link_stance": {"Q-Q1": "supports", "Q-Q4": "supports", "E-F14": "supports", "E-F15": "supports"}
+    },
+    {
+      "id": "C-C3",
+      "type": "CLM",
+      "source_id": "C3",
+      "statement": "Surrounding sentences and section headings together slightly improve checklist item recognition.",
+      "quote": "The impact of incorporating longer context versus document structure is similar and they act synergistically to further improve the performance, although this additional improvement is small.",
+      "answers_QUE": ["Q-Q5"],
+      "supports": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F7"],
+      "link_reasons": {
+        "Q-Q5": "The claim explains how surrounding sentences and headings affect recognition when used together.",
+        "E-F1": "The baseline anchors the comparison with richer inputs.",
+        "E-F2": "The input comparison helps isolate what context adds to the classifier.",
+        "E-F3": "The input comparison helps show the value of adding information beyond the target sentence.",
+        "E-F4": "The input comparison helps distinguish the effects of context and document structure.",
+        "E-F7": "The best model shows how the combined inputs perform."
+      },
+      "link_stance": {"Q-Q5": "supports", "E-F1": "supports", "E-F2": "supports", "E-F3": "supports", "E-F4": "supports", "E-F7": "supports"}
+    },
+    {
+      "id": "C-C4a",
+      "type": "CLM",
+      "source_id": "C4",
+      "statement": "Fine-tuned generative models show no clear advantage over fine-tuned text classifiers at recognizing checklist items.",
+      "quote": "We did not observe significant benefits from using LLMs for data augmentation or in-context learning, or fine-tuning them.",
+      "answers_QUE": ["Q-Q6"],
+      "supports": ["E-F7", "E-F8"],
+      "link_reasons": {
+        "Q-Q6": "The claim answers whether fine-tuning a generative model improves on a fine-tuned text classifier.",
+        "E-F7": "The fine-tuned text classifier provides the comparison point.",
+        "E-F8": "The fine-tuned BioGPT result tests whether a generative model improves recognition."
+      },
+      "link_stance": {"Q-Q6": "supports", "E-F7": "supports", "E-F8": "supports"}
+    },
+    {
+      "id": "C-C4b",
+      "type": "CLM",
+      "source_id": "C4",
+      "statement": "Prompted generative models show no clear advantage over fine-tuned classifiers at recognizing checklist items.",
+      "quote": "We did not observe significant benefits from using LLMs for data augmentation or in-context learning",
+      "answers_QUE": ["Q-Q7"],
+      "supports": ["E-F7", "E-F9", "E-F10", "E-F11"],
+      "link_reasons": {
+        "Q-Q7": "The claim puts prompted recognition in context by comparing it with fine-tuned classification.",
+        "E-F7": "The fine-tuned classifier provides a benchmark for prompted recognition.",
+        "E-F9": "This GPT-4 result tests checklist item recognition by prompting.",
+        "E-F10": "This GPT-4 result shows whether another prompt setup helps recognition.",
+        "E-F11": "This GPT-4 result rounds out the evidence across the tested prompt setups."
+      },
+      "link_stance": {"Q-Q7": "supports", "E-F7": "supports", "E-F9": "supports", "E-F10": "supports", "E-F11": "supports"}
+    },
+    {
+      "id": "C-C4c",
+      "type": "CLM",
+      "source_id": "C4",
+      "statement": "LLM-generated training examples offer no clear gains for text classifiers that recognize reporting checklist items.",
+      "quote": "We did not observe significant benefits from using LLMs for data augmentation",
+      "answers_QUE": ["Q-Q2", "Q-Q8"],
+      "supports": ["E-F18", "E-F19", "E-F22", "E-F23"],
+      "link_reasons": {
+        "Q-Q2": "The claim identifies LLM-generated examples as a training approach with no clear benefit.",
+        "Q-Q8": "The claim addresses the modest gains from the LLM-based methods in the augmentation comparison.",
+        "E-F18": "The augmentation result tests whether GPT-4 examples improve the classifier.",
+        "E-F19": "The augmentation result tests another way of making GPT-4 training examples.",
+        "E-F22": "The augmentation result checks whether GPT-4 examples help the longer-context model.",
+        "E-F23": "The augmentation result checks the other GPT-4 method with the longer-context model."
+      },
+      "link_stance": {"Q-Q2": "supports", "Q-Q8": "supports", "E-F18": "supports", "E-F19": "supports", "E-F22": "supports", "E-F23": "supports"}
+    },
+    {
+      "id": "C-C5",
+      "type": "CLM",
+      "source_id": "C5",
+      "statement": "Extra training examples help checklist item recognition more when models see only the target sentence.",
+      "quote": "Data augmentation had a more pronounced effect when it is used to enhance the baseline PubMedBERT model, in contrast to the best-performing model that uses longer contexts. This suggests that longer contexts, to some extent, could compensate for data scarcity.",
+      "answers_QUE": ["Q-Q2", "Q-Q5", "Q-Q8"],
+      "supports": ["E-F18", "E-F19", "E-F20", "E-F21", "E-F22", "E-F23", "E-F24", "E-F25"],
+      "link_reasons": {
+        "Q-Q2": "The claim identifies when extra training examples are more useful.",
+        "Q-Q5": "The claim shows that the amount of text a model sees changes how much extra examples help.",
+        "Q-Q8": "The claim identifies an input difference that matters when comparing LLM and rule-based examples.",
+        "E-F18": "The sentence-only result shows how much this set of GPT-4 examples helps with less context.",
+        "E-F19": "The sentence-only result tests a second GPT-4 augmentation method with less context.",
+        "E-F20": "The sentence-only result shows the effect of a rule-based augmentation method with less context.",
+        "E-F21": "The sentence-only result shows the effect of the other rule-based method with less context.",
+        "E-F22": "The longer-context result shows how much GPT-4 examples add when the model sees more text.",
+        "E-F23": "The longer-context result tests the second GPT-4 augmentation method when the model sees more text.",
+        "E-F24": "The longer-context result checks whether rule-based examples still help when the model sees more text.",
+        "E-F25": "The longer-context result checks the other rule-based method when the model sees more text."
+      },
+      "link_stance": {"Q-Q2": "supports", "Q-Q5": "supports", "Q-Q8": "supports", "E-F18": "supports", "E-F19": "supports", "E-F20": "supports", "E-F21": "supports", "E-F22": "supports", "E-F23": "supports", "E-F24": "supports", "E-F25": "supports"}
+    },
+    {
+      "id": "C-C6",
+      "type": "CLM",
+      "source_id": "C6",
+      "statement": "Section-specific classifiers offer little advantage over a single model for recognizing reporting checklist items.",
+      "quote": "However, because the differences are minor, it seems more efficient to train and perform predictions using a single full model.",
+      "answers_QUE": ["Q-Q3"],
+      "supports": ["E-F26", "E-F27", "E-F28"],
+      "link_reasons": {
+        "Q-Q3": "The claim answers whether training for individual sections improves checklist item recognition.",
+        "E-F26": "The section comparison tests whether specialized training improves recognition.",
+        "E-F27": "The section comparison shows how specialization performs relative to the full model.",
+        "E-F28": "The section comparison helps show whether any advantage holds across sections."
+      },
+      "link_stance": {"Q-Q3": "refutes", "E-F26": "supports", "E-F27": "supports", "E-F28": "supports"}
+    },
+    {
+      "id": "V-V1",
+      "type": "CVT",
+      "source_id": "V1",
+      "limitation": "The small training set contained few examples of infrequently reported checklist items.",
+      "quote": "A limitation of our study is the limited training data size, especially for the infrequently reported CONSORT checklist items. We attempted to address this issue using data augmentation; however, the effect was minimal.",
+      "applies_to": ["E-F1", "E-F7", "E-F12", "E-F18", "E-F19", "E-F20", "E-F21", "E-F22", "E-F23", "E-F24", "E-F25"],
+      "link_reasons": {
+        "E-F1": "The baseline learned rare items from few real examples.",
+        "E-F7": "The best model still trained on few examples of rare items.",
+        "E-F12": "Rare items had little training coverage, which limits how well the model could learn them.",
+        "E-F18": "The augmentation result comes from a setting with few real examples of rare items.",
+        "E-F19": "The augmentation result comes from a setting with few real examples of rare items.",
+        "E-F20": "The augmentation result comes from a setting with few real examples of rare items.",
+        "E-F21": "The augmentation result comes from a setting with few real examples of rare items.",
+        "E-F22": "The augmentation result comes from a setting with few real examples of rare items.",
+        "E-F23": "The augmentation result comes from a setting with few real examples of rare items.",
+        "E-F24": "The augmentation result comes from a setting with few real examples of rare items.",
+        "E-F25": "The augmentation result comes from a setting with few real examples of rare items."
+      }
+    },
+    {
+      "id": "V-V2",
+      "type": "CVT",
+      "source_id": "V2",
+      "limitation": "The study tested few prompting strategies for generative models.",
+      "quote": "Our exploration of generative models was limited. A more systematic exploration of prompting strategies is needed in future work.",
+      "applies_to": ["E-F9", "E-F10", "E-F11", "E-F17"],
+      "link_reasons": {
+        "E-F9": "The result applies to the prompt tested, not to GPT-4 under other prompts.",
+        "E-F10": "Other prompt designs might change the result.",
+        "E-F11": "The result does not establish how much alternative prompts could improve recognition.",
+        "E-F17": "The comparison covers only the prompting choices the study tried."
+      }
+    },
+    {
+      "id": "V-V3",
+      "type": "CVT",
+      "source_id": "V3",
+      "limitation": "The models detected whether reports mentioned checklist items, not whether the reporting or methods were adequate.",
+      "quote": "We have focused on recognizing sentences reporting CONSORT checklist items, a first step toward assessing adherence (e.g., whether the statistical methods used are appropriate), which we have not attempted in this study.",
+      "applies_to": ["E-F1", "E-F7", "E-F12", "E-F14"],
+      "link_reasons": {
+        "E-F1": "The baseline measures item detection, not reporting quality.",
+        "E-F7": "The best sentence classifier was not tested on whether trial methods were appropriate.",
+        "E-F12": "Recognizing an individual item does not establish that it was reported adequately.",
+        "E-F14": "Flagging an item in a report does not show that the report meets the guideline for that item."
+      }
+    },
+    {
+      "id": "V-V4",
+      "type": "CVT",
+      "source_id": "V4",
+      "limitation": "The study tested GPT-4 in-context learning on only 10 randomly sampled trial reports rather than the full corpus.",
+      "quote": "To evaluate in-context learning with GPT-4, we randomly sampled 10 articles as the test set, because the model yielded only modest performance in preliminary experiments (see Results) and using OpenAI API for GPT-4 incurs significant cost.",
+      "applies_to": ["E-F9", "E-F10", "E-F11", "E-F17"],
+      "link_reasons": {
+        "E-F9": "The GPT-4 estimate comes from a small sample rather than the full corpus.",
+        "E-F10": "The GPT-4 estimate comes from a small sample rather than the full corpus.",
+        "E-F11": "The GPT-4 estimate comes from a small sample rather than the full corpus.",
+        "E-F17": "The small GPT-4 test set limits what the comparison shows about performance across the corpus."
+      }
+    },
+    {
+      "id": "V-V5",
+      "type": "CVT",
+      "source_id": "V5",
+      "limitation": "BioGPT saw only the target sentence during fine-tuning, without the surrounding text that could help it classify the sentence.",
+      "quote": "BioGPT fine-tuning involved only the target sentence, and adding surrounding sentence could possibly improve performance; however, fine-tuning BioGPT is much more computationally intensive to fine-tuning PubMedBERT.",
+      "applies_to": ["E-F8", "E-F16"],
+      "link_reasons": {
+        "E-F8": "The BioGPT result does not show how the model performs with surrounding sentences.",
+        "E-F16": "The comparison cannot establish what BioGPT would do with more context."
+      }
+    },
+    {
+      "id": "V-V6",
+      "type": "CVT",
+      "source_id": "V6",
+      "limitation": "GPT-4 invented neighboring sentences for the target sentence, so the added context might not fit.",
+      "quote": "In GPT-4-based augmentation, we only provide the target sentence for rephrasing and let GPT-4 generate corresponding preceding and trailing sentences. This may have led to inconsistencies between the sentences generated and reduced the effectiveness of this approach.",
+      "applies_to": ["E-F18", "E-F19", "E-F22", "E-F23"],
+      "link_reasons": {
+        "E-F18": "The result comes from examples made without the original surrounding sentences.",
+        "E-F19": "The result comes from examples made without the original surrounding sentences.",
+        "E-F22": "The result may reflect whether the invented context fit the target sentence.",
+        "E-F23": "The result may reflect whether the invented context fit the target sentence."
+      }
+    },
+    {
+      "id": "V-V7",
+      "type": "CVT",
+      "source_id": "V7",
+      "limitation": "Human annotators agreed less on closely related checklist items, making those labels a less certain reference.",
+      "quote": "We note that inter-annotator agreement for these labels was lower, as annotators often confused them as well2.",
+      "applies_to": ["E-F7", "E-F12", "E-F32"],
+      "link_reasons": {
+        "E-F7": "Some model disagreements were against labels that humans also found hard to distinguish.",
+        "E-F12": "Scores for closely related items rely on labels with lower human agreement.",
+        "E-F32": "The items the model confused were also hard for annotators to tell apart."
+      }
+    }
+  ],
+  "dropped_links": [
+    {
+      "node": "C-C4a",
+      "link": "Q-Q2",
+      "reason": "The fine-tuning comparison does not test extra training examples."
+    },
+    {
+      "node": "C-C4a",
+      "link": "Q-Q7",
+      "reason": "The fine-tuning comparison does not test recognition by prompting."
+    },
+    {
+      "node": "C-C4a",
+      "link": "Q-Q8",
+      "reason": "The fine-tuning comparison does not compare ways of generating training examples."
+    },
+    {
+      "node": "C-C4b",
+      "link": "Q-Q2",
+      "reason": "The prompting comparison does not test extra training examples."
+    },
+    {
+      "node": "C-C4b",
+      "link": "Q-Q6",
+      "reason": "The prompting comparison does not test fine-tuning a generative model."
+    },
+    {
+      "node": "C-C4b",
+      "link": "Q-Q8",
+      "reason": "The prompting comparison does not compare generated training examples."
+    },
+    {
+      "node": "C-C4c",
+      "link": "Q-Q6",
+      "reason": "Generating extra training examples does not test fine-tuning a generative model."
+    },
+    {
+      "node": "C-C4c",
+      "link": "Q-Q7",
+      "reason": "Prompting a model to generate training examples does not test prompted recognition."
+    }
+  ]
+}

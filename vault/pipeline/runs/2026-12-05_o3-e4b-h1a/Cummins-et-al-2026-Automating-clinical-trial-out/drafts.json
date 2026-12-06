@@ -1,0 +1,4133 @@
+{
+ "authors": {
+  "sol": {
+   "r0": {
+    "E-F1": {
+     "id": "E-F1",
+     "type": "EVD",
+     "source_id": "F1",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "gpt-5.1-2025-11-13 in bespoke RegCheck extracted outcomes from 59 clinical trial reports and matched records against manual COMPare extractions (recall: 91.2%; 95% confidence interval: 86.8-94.9%; 1,195 of 1,311 found; 116 missed).",
+     "quote": "RQ1 outcome extraction accuracy 91.2% 86.8 to 94.9 1195/1311",
+     "page": 14
+    },
+    "E-F2": {
+     "id": "E-F2",
+     "type": "EVD",
+     "source_id": "F2",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "gpt-5.1-2025-11-13 in bespoke RegCheck classified shared clinical trial outcomes as primary, secondary, or non-prespecified against manual COMPare labels (accuracy: 83.6%; 999 of 1,195; 95% confidence interval: 73.8-93.0%).",
+     "quote": "RQ2 overall classification accuracy 83.6% 73.8 to 93.0 999/1195",
+     "page": 14
+    },
+    "E-F3": {
+     "id": "E-F3",
+     "type": "EVD",
+     "source_id": "F3",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "gpt-5.1-2025-11-13 in bespoke RegCheck matched manual COMPare primary labels for most jointly identified clinical trial outcomes in that class (accuracy: 93.3%; 83 of 89; 95% confidence interval: 84.3-100.0%).",
+     "quote": "Primary 83 89 93.3% 84.3 to 100.0",
+     "page": 16
+    },
+    "E-F4": {
+     "id": "E-F4",
+     "type": "EVD",
+     "source_id": "F4",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "gpt-5.1-2025-11-13 in bespoke RegCheck matched manual COMPare secondary labels for most jointly identified clinical trial outcomes in that class (accuracy: 77.6%; 589 of 759; 95% confidence interval: 64.4-92.5%).",
+     "quote": "Secondary 589 759 77.6% 64.4 to 92.5",
+     "page": 16
+    },
+    "E-F5": {
+     "id": "E-F5",
+     "type": "EVD",
+     "source_id": "F5",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "gpt-5.1-2025-11-13 in bespoke RegCheck matched manual COMPare non-prespecified labels for most jointly identified clinical trial outcomes in that class (accuracy: 94.2%; 327 of 347; 95% confidence interval: 89.5-97.7%).",
+     "quote": "Non-prespecified 327 347 94.2% 89.5 to 97.7",
+     "page": 16
+    },
+    "E-F9": {
+     "id": "E-F9",
+     "type": "EVD",
+     "source_id": "F9",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "gpt-5.1-2025-11-13 in bespoke RegCheck checked 999 correctly classified clinical trial outcomes for misreporting against original COMPare judgments (accuracy: 85.6%; sensitivity: 90.6%; specificity: 79.9%; 94 false positives; 50 false negatives).",
+     "quote": "RQ3 overall misreporting accuracy 85.6% 81.6 to 89.2 855/999",
+     "page": 14
+    },
+    "E-F11": {
+     "id": "E-F11",
+     "type": "EVD",
+     "source_id": "F11",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "gpt-5.1-2025-11-13 in bespoke RegCheck's misreporting checks on 999 correctly classified trial outcomes scored higher against COMPare judgments revised after review of disagreements only (accuracy: 94.8%; sensitivity: 97.3%; specificity: 91.7%).",
+     "quote": "RQ3 overall revised misreporting accuracy 94.8% 92.5 to 96.8 947/999",
+     "page": 14
+    },
+    "E-F12": {
+     "id": "E-F12",
+     "type": "EVD",
+     "source_id": "F12",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "gpt-5.1-2025-11-13 in bespoke RegCheck checked 59 COMPare clinical trial reports, with no cost comparator reported (reported mean: 5.94 USD per report; total: 351.55 USD; model-related: 187.59 USD; protocol parsing: 163.96 USD).",
+     "quote": "RQ4 mean cost per paper $5.94 NA N=59 papers",
+     "page": 14
+    }
+   },
+   "r0_writing_rules": {
+    "E-F1": {
+     "chars": 231,
+     "length_ok": true,
+     "numbers_not_on_card": [
+      "-11",
+      "-13",
+      "-2025",
+      "-5.1",
+      "-94.9"
+     ],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F2": {
+     "chars": 223,
+     "length_ok": true,
+     "numbers_not_on_card": [
+      "-11",
+      "-13",
+      "-2025",
+      "-5.1",
+      "-93.0"
+     ],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F3": {
+     "chars": 209,
+     "length_ok": true,
+     "numbers_not_on_card": [
+      "-100.0",
+      "-11",
+      "-13",
+      "-2025",
+      "-5.1"
+     ],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F4": {
+     "chars": 212,
+     "length_ok": true,
+     "numbers_not_on_card": [
+      "-11",
+      "-13",
+      "-2025",
+      "-5.1",
+      "-92.5"
+     ],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F5": {
+     "chars": 219,
+     "length_ok": true,
+     "numbers_not_on_card": [
+      "-11",
+      "-13",
+      "-2025",
+      "-5.1",
+      "-97.7"
+     ],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F9": {
+     "chars": 246,
+     "length_ok": true,
+     "numbers_not_on_card": [
+      "-11",
+      "-13",
+      "-2025",
+      "-5.1"
+     ],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F11": {
+     "chars": 245,
+     "length_ok": true,
+     "numbers_not_on_card": [
+      "-11",
+      "-13",
+      "-2025",
+      "-5.1"
+     ],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F12": {
+     "chars": 228,
+     "length_ok": true,
+     "numbers_not_on_card": [
+      "-11",
+      "-13",
+      "-2025",
+      "-5.1"
+     ],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    }
+   },
+   "dropped_links": [
+    {
+     "node": "E-F1",
+     "link": "Q-Q1",
+     "reason": "The extraction listed the question ID but did not supply its wording."
+    },
+    {
+     "node": "E-F1",
+     "link": "Q-Q2",
+     "reason": "The extraction listed the question ID but did not supply its wording."
+    },
+    {
+     "node": "E-F1",
+     "link": "Q-Q6",
+     "reason": "The extraction listed the question ID but did not supply its wording."
+    },
+    {
+     "node": "E-F1",
+     "link": "Q-Q7",
+     "reason": "The extraction listed the question ID but did not supply its wording."
+    },
+    {
+     "node": "E-F2",
+     "link": "Q-Q1",
+     "reason": "The extraction listed the question ID but did not supply its wording."
+    },
+    {
+     "node": "E-F2",
+     "link": "Q-Q3",
+     "reason": "The extraction listed the question ID but did not supply its wording."
+    },
+    {
+     "node": "E-F2",
+     "link": "Q-Q6",
+     "reason": "The extraction listed the question ID but did not supply its wording."
+    },
+    {
+     "node": "E-F2",
+     "link": "Q-Q8",
+     "reason": "The extraction listed the question ID but did not supply its wording."
+    },
+    {
+     "node": "E-F3",
+     "link": "Q-Q3",
+     "reason": "The extraction listed the question ID but did not supply its wording."
+    },
+    {
+     "node": "E-F3",
+     "link": "Q-Q8",
+     "reason": "The extraction listed the question ID but did not supply its wording."
+    },
+    {
+     "node": "E-F4",
+     "link": "Q-Q3",
+     "reason": "The extraction listed the question ID but did not supply its wording."
+    },
+    {
+     "node": "E-F4",
+     "link": "Q-Q8",
+     "reason": "The extraction listed the question ID but did not supply its wording."
+    },
+    {
+     "node": "E-F5",
+     "link": "Q-Q3",
+     "reason": "The extraction listed the question ID but did not supply its wording."
+    },
+    {
+     "node": "E-F5",
+     "link": "Q-Q8",
+     "reason": "The extraction listed the question ID but did not supply its wording."
+    },
+    {
+     "node": "E-F9",
+     "link": "Q-Q1",
+     "reason": "The extraction listed the question ID but did not supply its wording."
+    },
+    {
+     "node": "E-F9",
+     "link": "Q-Q4",
+     "reason": "The extraction listed the question ID but did not supply its wording."
+    },
+    {
+     "node": "E-F9",
+     "link": "Q-Q6",
+     "reason": "The extraction listed the question ID but did not supply its wording."
+    },
+    {
+     "node": "E-F9",
+     "link": "Q-Q9",
+     "reason": "The extraction listed the question ID but did not supply its wording."
+    },
+    {
+     "node": "E-F11",
+     "link": "Q-Q4",
+     "reason": "The extraction listed the question ID but did not supply its wording."
+    },
+    {
+     "node": "E-F11",
+     "link": "Q-Q9",
+     "reason": "The extraction listed the question ID but did not supply its wording."
+    },
+    {
+     "node": "E-F12",
+     "link": "Q-Q1",
+     "reason": "The extraction listed the question ID but did not supply its wording."
+    },
+    {
+     "node": "E-F12",
+     "link": "Q-Q5",
+     "reason": "The extraction listed the question ID but did not supply its wording."
+    },
+    {
+     "node": "E-F12",
+     "link": "Q-Q10",
+     "reason": "The extraction listed the question ID but did not supply its wording."
+    }
+   ],
+   "r1": {
+    "E-F1": {
+     "id": "E-F1",
+     "type": "EVD",
+     "source_id": "F1",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "gpt-5.1-2025-11-13 in bespoke RegCheck extracted outcomes from 59 clinical trial reports and matched records against manual COMPare extractions (recall: 91.2%; 95% confidence interval: 86.8-94.9%; 1,195 of 1,311 found; 116 missed).",
+     "quote": "RQ1 outcome extraction accuracy 91.2% 86.8 to 94.9 1195/1311",
+     "page": 14
+    },
+    "E-F2": {
+     "id": "E-F2",
+     "type": "EVD",
+     "source_id": "F2",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "gpt-5.1-2025-11-13 in bespoke RegCheck classified shared clinical trial outcomes as primary, secondary, or non-prespecified against manual COMPare labels (accuracy: 83.6%; 999 of 1,195; 95% confidence interval: 73.8-93.0%).",
+     "quote": "RQ2 overall classification accuracy 83.6% 73.8 to 93.0 999/1195",
+     "page": 14
+    },
+    "E-F3": {
+     "id": "E-F3",
+     "type": "EVD",
+     "source_id": "F3",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "gpt-5.1-2025-11-13 in bespoke RegCheck matched manual COMPare primary labels for most jointly identified clinical trial outcomes in that class (accuracy: 93.3%; 83 of 89; 95% confidence interval: 84.3-100.0%).",
+     "quote": "Primary 83 89 93.3% 84.3 to 100.0",
+     "page": 16
+    },
+    "E-F4": {
+     "id": "E-F4",
+     "type": "EVD",
+     "source_id": "F4",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "gpt-5.1-2025-11-13 in bespoke RegCheck matched manual COMPare secondary labels for most jointly identified clinical trial outcomes in that class (accuracy: 77.6%; 589 of 759; 95% confidence interval: 64.4-92.5%).",
+     "quote": "Secondary 589 759 77.6% 64.4 to 92.5",
+     "page": 16
+    },
+    "E-F5": {
+     "id": "E-F5",
+     "type": "EVD",
+     "source_id": "F5",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "gpt-5.1-2025-11-13 in bespoke RegCheck matched manual COMPare non-prespecified labels for most jointly identified clinical trial outcomes in that class (accuracy: 94.2%; 327 of 347; 95% confidence interval: 89.5-97.7%).",
+     "quote": "Non-prespecified 327 347 94.2% 89.5 to 97.7",
+     "page": 16
+    },
+    "E-F9": {
+     "id": "E-F9",
+     "type": "EVD",
+     "source_id": "F9",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "gpt-5.1-2025-11-13 in bespoke RegCheck checked 999 correctly classified clinical trial outcomes for misreporting against original COMPare judgments (accuracy: 85.6%; sensitivity: 90.6%; specificity: 79.9%; 94 false positives; 50 false negatives).",
+     "quote": "RQ3 overall misreporting accuracy 85.6% 81.6 to 89.2 855/999",
+     "page": 14
+    },
+    "E-F11": {
+     "id": "E-F11",
+     "type": "EVD",
+     "source_id": "F11",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "gpt-5.1-2025-11-13 in bespoke RegCheck's misreporting checks on 999 correctly classified trial outcomes scored higher against COMPare judgments revised after review of disagreements only (accuracy: 94.8%; sensitivity: 97.3%; specificity: 91.7%).",
+     "quote": "RQ3 overall revised misreporting accuracy 94.8% 92.5 to 96.8 947/999",
+     "page": 14
+    },
+    "E-F12": {
+     "id": "E-F12",
+     "type": "EVD",
+     "source_id": "F12",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "gpt-5.1-2025-11-13 in bespoke RegCheck checked 59 COMPare clinical trial reports, with no cost comparator reported (reported mean: 5.94 USD per report; total: 351.55 USD; model-related: 187.59 USD; protocol parsing: 163.96 USD).",
+     "quote": "RQ4 mean cost per paper $5.94 NA N=59 papers",
+     "page": 14
+    }
+   },
+   "r1_writing_rules": {
+    "E-F1": {
+     "chars": 231,
+     "length_ok": true,
+     "numbers_not_on_card": [
+      "-11",
+      "-13",
+      "-2025",
+      "-5.1",
+      "-94.9"
+     ],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F2": {
+     "chars": 223,
+     "length_ok": true,
+     "numbers_not_on_card": [
+      "-11",
+      "-13",
+      "-2025",
+      "-5.1",
+      "-93.0"
+     ],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F3": {
+     "chars": 209,
+     "length_ok": true,
+     "numbers_not_on_card": [
+      "-100.0",
+      "-11",
+      "-13",
+      "-2025",
+      "-5.1"
+     ],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F4": {
+     "chars": 212,
+     "length_ok": true,
+     "numbers_not_on_card": [
+      "-11",
+      "-13",
+      "-2025",
+      "-5.1",
+      "-92.5"
+     ],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F5": {
+     "chars": 219,
+     "length_ok": true,
+     "numbers_not_on_card": [
+      "-11",
+      "-13",
+      "-2025",
+      "-5.1",
+      "-97.7"
+     ],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F9": {
+     "chars": 246,
+     "length_ok": true,
+     "numbers_not_on_card": [
+      "-11",
+      "-13",
+      "-2025",
+      "-5.1"
+     ],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F11": {
+     "chars": 245,
+     "length_ok": true,
+     "numbers_not_on_card": [
+      "-11",
+      "-13",
+      "-2025",
+      "-5.1"
+     ],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F12": {
+     "chars": 228,
+     "length_ok": true,
+     "numbers_not_on_card": [
+      "-11",
+      "-13",
+      "-2025",
+      "-5.1"
+     ],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    }
+   },
+   "critiques": []
+  }
+ },
+ "single": {
+  "author": "sol",
+  "nodes": {
+   "E-F6": {
+    "id": "E-F6",
+    "type": "EVD",
+    "source_id": "F6",
+    "tier": "secondary",
+    "statement": "gpt-5.1-2025-11-13 classified 1,195 COMPare clinical trial outcomes and most often mislabeled outcomes that human reviewers called secondary (161 as non-prespecified; 9 as primary).",
+    "quote": "COMPare: Secondary 9 589 161",
+    "page": "15",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5"
+    ],
+    "link_reasons": {
+     "E-F2": "The confusion matrix shows which errors drove overall classification accuracy.",
+     "E-F3": "The matrix shows how human-rated primary outcomes were misclassified and which other outcomes were called primary.",
+     "E-F4": "The matrix shows that most errors on human-rated secondary outcomes were calls of non-prespecified.",
+     "E-F5": "The matrix shows both missed and false calls of non-prespecified outcomes."
+    }
+   },
+   "E-F7": {
+    "id": "E-F7",
+    "type": "EVD",
+    "source_id": "F7",
+    "tier": "secondary",
+    "statement": "gpt-5.1-2025-11-13 classified COMPare clinical trial outcomes against human labels more accurately with registrations than with protocols (40 vs. 19 trials; accuracy 95.3% vs. 69.0%; 95% confidence intervals 91.4-98.1% vs. 54.5-86.8%).",
+    "quote": "RegCheck achieved 262 95.3%, 95% CI [91.4, 98.1] overall accuracy for registrations, and 69.0%, 95% CI [54.5, 263 86.8] overall accuracy for protocols.",
+    "page": "15",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F2"
+    ],
+    "link_reasons": {
+     "E-F2": "The post hoc comparison shows how overall classification accuracy varied by source document."
+    }
+   },
+   "E-F8": {
+    "id": "E-F8",
+    "type": "EVD",
+    "source_id": "F8",
+    "tier": "secondary",
+    "statement": "gpt-5.1-2025-11-13 classified COMPare clinical trial outcomes against human labels less accurately in 3 outlier protocols than in the other 16 (37.1% across 197 outcomes vs. 87.8% across 335).",
+    "quote": "RegCheck’s accuracy among the 197 total outcomes in 266 these three protocols was 37.1%; by contrast, its accuracy among the remaining sixteen 267 protocols’ 335 total outcomes was 87.8%.",
+    "page": "15",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F2",
+     "E-F7"
+    ],
+    "link_reasons": {
+     "E-F2": "The outlier protocols show where outcome classification was especially unreliable.",
+     "E-F7": "The split within protocols shows that the low accuracy was concentrated in a few documents."
+    }
+   },
+   "E-F10": {
+    "id": "E-F10",
+    "type": "EVD",
+    "source_id": "F10",
+    "tier": "secondary",
+    "statement": "gpt-5.1-2025-11-13 judged outcome misreporting in COMPare clinical trials, and adjudicators favored its calls over the original human calls more often (92 of 134 reviewed disagreements, 68.7%, vs. 42).",
+    "quote": "Percentage of adjudicated discrepancies favouring RegCheck 68.7%",
+    "page": "18",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F9",
+     "E-F11"
+    ],
+    "link_reasons": {
+     "E-F9": "Manual review showed that disagreement with the original human labels did not always mean the model was wrong.",
+     "E-F11": "The split of reviewed disagreements shows how adjudication changed which calls counted as correct."
+    }
+   },
+   "E-F13": {
+    "id": "E-F13",
+    "type": "EVD",
+    "source_id": "F13",
+    "tier": "secondary",
+    "statement": "gpt-5.1-2025-11-13 in RegCheck assessed 59 of 62 COMPare validation trials after 3 full exclusions and 1 partial exclusion (2 late registrations; 1 failed Letter parse; 1 failed protocol parse).",
+    "quote": "This meant that our final, analysed sample consisted of a 239 total of 59 clinical trials.",
+    "page": "13",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2",
+     "E-F9",
+     "E-F11",
+     "E-F12"
+    ],
+    "link_reasons": {
+     "E-F1": "The exclusions show which validation trials could contribute to the extraction benchmark.",
+     "E-F2": "The final sample bounds the set of trials used to benchmark classification.",
+     "E-F9": "The final sample bounds the trial set for misreporting detection before adjudication.",
+     "E-F11": "The exclusions bound the trial set from which adjudicated cases were drawn.",
+     "E-F12": "The sample flow identifies the analyzed trial set behind the per-report cost estimate."
+    }
+   },
+   "Q-Q1": {
+    "id": "Q-Q1",
+    "type": "QUE",
+    "source_id": "Q1",
+    "title": "How practical are LLMs for checking outcome reporting in clinical trials?",
+    "original_wording": "To evaluate the accuracy and cost of RegCheck, an automated large language model 25 (LLM)-based workflow, for identifying clinical trial outcomes and detecting outcome 26 misreporting by comparing its outputs with manual assessments from the COMPare Trials 27 project."
+   },
+   "Q-Q2": {
+    "id": "Q-Q2",
+    "type": "QUE",
+    "source_id": "Q2",
+    "title": "How well can LLMs find clinical trial outcomes in registrations, protocols, and research reports?",
+    "original_wording": "RQ1 assessed outcome extraction 38 recall relative to COMPare."
+   },
+   "Q-Q3": {
+    "id": "Q-Q3",
+    "type": "QUE",
+    "source_id": "Q3",
+    "title": "How accurately can LLMs classify clinical trial outcomes as primary, secondary, or not specified in advance?",
+    "original_wording": "RQ2 assessed accuracy of outcome classification as primary, 39 secondary, or non-prespecified."
+   },
+   "Q-Q4": {
+    "id": "Q-Q4",
+    "type": "QUE",
+    "source_id": "Q4",
+    "title": "How accurately can LLMs detect outcome misreporting in clinical trial reports?",
+    "original_wording": "RQ3 assessed accuracy of misreporting detection relative to COMPare, with additional manual adjudication of discrepancies between RegCheck and COMPare."
+   },
+   "Q-Q5": {
+    "id": "Q-Q5",
+    "type": "QUE",
+    "source_id": "Q5",
+    "title": "How much does it cost per research report to check clinical trial outcomes with LLMs?",
+    "original_wording": "RQ4 assessed the average per-paper cost of running the automated workflow."
+   },
+   "Q-Q6": {
+    "id": "Q-Q6",
+    "type": "QUE",
+    "source_id": "Q6",
+    "title": "How accurately can LLMs evaluate whether clinical trial outcome reporting follows reporting guidelines?",
+    "original_wording": "In this study, we developed and evaluated a variant of RegCheck which was aimed specifically at the extraction of outcomes from study registrations/protocols and papers, and the comparison of the consistency of reporting between these materials in accordance with CONSORT."
+   },
+   "Q-Q7": {
+    "id": "Q-Q7",
+    "type": "QUE",
+    "source_id": "Q7",
+    "title": "How well can LLMs find clinical trial outcomes in registrations, protocols, and research reports?",
+    "original_wording": "how accurately RegCheck extracted outcomes"
+   },
+   "Q-Q8": {
+    "id": "Q-Q8",
+    "type": "QUE",
+    "source_id": "Q8",
+    "title": "How accurately can LLMs classify clinical trial outcomes as primary, secondary, or not specified in advance?",
+    "original_wording": "124 accurately it classified outcomes as primary, secondary, or non-prespecified;"
+   },
+   "Q-Q9": {
+    "id": "Q-Q9",
+    "type": "QUE",
+    "source_id": "Q9",
+    "title": "How accurately can LLMs detect outcome misreporting in clinical trial reports?",
+    "original_wording": "how accurately it detected misreporting"
+   },
+   "Q-Q10": {
+    "id": "Q-Q10",
+    "type": "QUE",
+    "source_id": "Q10",
+    "title": "How much does it cost per research report to check clinical trial outcomes with LLMs?",
+    "original_wording": "how much it cost to run per paper"
+   },
+   "C-C1": {
+    "id": "C-C1",
+    "type": "CLM",
+    "source_id": "C1",
+    "statement": "LLM workflows can help screen whether published trial outcomes match what was registered.",
+    "quote": "Taken together, these results suggest that automated registration-to-publication 323 comparison of outcome reporting is technically feasible at a level likely to be practically 324 useful.",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q6"
+    ],
+    "supports": [
+     "E-F1",
+     "E-F2",
+     "E-F9",
+     "E-F11",
+     "E-F12"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim identifies screening as a practical use for automated outcome checks.",
+     "Q-Q6": "Comparing registered and published outcomes tests one aspect of reporting guideline adherence.",
+     "E-F1": "Outcome extraction supplies the information needed to compare registrations and reports.",
+     "E-F2": "Outcome classification distinguishes what trials planned from what they did not.",
+     "E-F9": "Agreement with the original human checks benchmarks how well automated screening flags misreporting.",
+     "E-F11": "The adjudicated estimate offers a second, exploratory view of screening accuracy.",
+     "E-F12": "The average running cost helps assess whether the screen is practical."
+    }
+   },
+   "C-C2a": {
+    "id": "C-C2a",
+    "type": "CLM",
+    "source_id": "C2",
+    "statement": "LLM workflows can find the clinical trial outcomes needed for reporting audits.",
+    "quote": "That RegCheck performed well on both 335 tasks suggests that this workflow can recover the structural information needed for trial 336 auditing.",
+    "answers_QUE": [
+     "Q-Q2",
+     "Q-Q7"
+    ],
+    "supports": [
+     "E-F1"
+    ],
+    "link_reasons": {
+     "Q-Q2": "Finding outcomes in trial documents directly addresses extraction.",
+     "Q-Q7": "The claim describes whether automated extraction can supply outcomes for an audit.",
+     "E-F1": "The extraction benchmark measures how many outcomes found by human reviewers the workflow recovered."
+    }
+   },
+   "C-C2b": {
+    "id": "C-C2b",
+    "type": "CLM",
+    "source_id": "C2",
+    "statement": "LLM workflows can classify trial outcomes by how they were specified, a step in reporting audits.",
+    "quote": "That RegCheck performed well on both 335 tasks suggests that this workflow can recover the structural information needed for trial 336 auditing.",
+    "answers_QUE": [
+     "Q-Q3",
+     "Q-Q8"
+    ],
+    "supports": [
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F7"
+    ],
+    "link_reasons": {
+     "Q-Q3": "The claim addresses whether LLMs can assign the outcome categories needed for auditing.",
+     "Q-Q8": "The claim addresses classification by how each outcome was specified.",
+     "E-F2": "Overall agreement with human outcome categories benchmarks classification.",
+     "E-F3": "The primary outcome results show how well the workflow recognized that category.",
+     "E-F4": "The secondary outcome results show how well the workflow recognized that category.",
+     "E-F5": "The non-prespecified outcome results show how well the workflow recognized unplanned outcomes.",
+     "E-F7": "The registration and protocol comparison shows where classification worked better."
+    }
+   },
+   "C-C3": {
+    "id": "C-C3",
+    "type": "CLM",
+    "source_id": "C3",
+    "statement": "LLM workflows can sometimes judge trial outcome misreporting more accurately than human reviewers.",
+    "quote": "This implies, overall, that RegCheck may function well 348 in the role of an outcome reporting evaluator, at times rendering judgements which are 349 more accurate than those rendered by human evaluators.",
+    "answers_QUE": [
+     "Q-Q4",
+     "Q-Q9"
+    ],
+    "supports": [
+     "E-F9",
+     "E-F10",
+     "E-F11"
+    ],
+    "link_reasons": {
+     "Q-Q4": "The claim compares automated and human judgments about trial outcome misreporting.",
+     "Q-Q9": "The claim says automated judgments can be more accurate in individual cases.",
+     "E-F9": "The comparison with original human judgments establishes the disagreements that prompted adjudication.",
+     "E-F10": "Manual adjudication found cases where the automated call was better than the original human call.",
+     "E-F11": "The exploratory post-adjudication estimate reflects changes to which judgments counted as correct."
+    }
+   },
+   "C-C4": {
+    "id": "C-C4",
+    "type": "CLM",
+    "source_id": "C4",
+    "statement": "LLM workflows could detect clinical trial outcome misreporting accurately enough to support review.",
+    "quote": "The primary practical implication of this work is that a highly-accurate system for 384 automated examination and detection of outcome (mis)reporting is, in principle, 385 achievable.",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q4",
+     "Q-Q6",
+     "Q-Q9"
+    ],
+    "supports": [
+     "E-F1",
+     "E-F2",
+     "E-F9",
+     "E-F11"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim identifies review support as a possible practical use.",
+     "Q-Q4": "The claim addresses the potential accuracy of automated misreporting detection.",
+     "Q-Q6": "Flagging misreported outcomes helps reviewers check adherence to outcome reporting guidance.",
+     "Q-Q9": "The claim describes how accurate misreporting detection might become.",
+     "E-F1": "Finding outcomes is a prerequisite for detecting misreporting.",
+     "E-F2": "Classifying outcomes is a prerequisite for deciding which reporting differences matter.",
+     "E-F9": "The original human judgments provide the prespecified benchmark for detection accuracy.",
+     "E-F11": "The exploratory adjudicated estimate suggests what detection accuracy could be after correcting some reference labels."
+    }
+   },
+   "C-C5": {
+    "id": "C-C5",
+    "type": "CLM",
+    "source_id": "C5",
+    "statement": "LLM workflows may cost little enough per report to support trial outcome checks at scale.",
+    "quote": "At an average 414 cost of about 6 USD per paper, RegCheck may offer a scalable and practical tool to 415 support more transparent and reliable clinical trial reporting.",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q5",
+     "Q-Q10"
+    ],
+    "supports": [
+     "E-F1",
+     "E-F2",
+     "E-F9",
+     "E-F11",
+     "E-F12"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim addresses whether running costs make automated outcome checks practical at scale.",
+     "Q-Q5": "The claim interprets the measured per-report cost in terms of scalability.",
+     "Q-Q10": "The claim addresses whether per-report running costs might allow wider use.",
+     "E-F1": "The extraction benchmark shows whether the workflow recovers the outcomes that the running cost pays to check.",
+     "E-F2": "Classification accuracy helps show whether the workflow delivers usable labels at the reported cost.",
+     "E-F9": "The prespecified detection benchmark helps show how useful the checks are at the reported cost.",
+     "E-F11": "The exploratory adjudicated estimate gives additional context for what the running cost buys.",
+     "E-F12": "The measured average cost per report is the basis for the scalability claim."
+    }
+   },
+   "V-V1": {
+    "id": "V-V1",
+    "type": "CVT",
+    "source_id": "V1",
+    "limitation": "The results come from an unreviewed working paper and may change.",
+    "quote": "Note: this is a working paper. Results are subject to change.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10",
+     "E-F11",
+     "E-F12",
+     "E-F13"
+    ],
+    "link_reasons": {
+     "E-F1": "The extraction benchmark is provisional.",
+     "E-F2": "The overall classification benchmark is provisional.",
+     "E-F3": "The primary outcome classification results are provisional.",
+     "E-F4": "The secondary outcome classification results are provisional.",
+     "E-F5": "The non-prespecified outcome classification results are provisional.",
+     "E-F6": "The reported confusion matrix may change.",
+     "E-F7": "The comparison by document type may change.",
+     "E-F8": "The comparison of protocol subsets may change.",
+     "E-F9": "The original misreporting accuracy estimate is provisional.",
+     "E-F10": "The discrepancy adjudication tally is provisional.",
+     "E-F11": "The post-adjudication accuracy estimate is provisional.",
+     "E-F12": "The reported running cost is provisional.",
+     "E-F13": "The account of the analyzed sample may change."
+    }
+   },
+   "V-V2": {
+    "id": "V-V2",
+    "type": "CVT",
+    "source_id": "V2",
+    "limitation": "The authors audited only disagreements, which could inflate the unregistered post-adjudication accuracy estimate.",
+    "quote": "Readers should note in any case that our registered primary outcome for RQ3 is the pre-adjudicated accuracy, and this post-adjudicated accuracy should thus be interpreted cautiously as an additional unregistered outcome in any case.",
+    "applies_to": [
+     "E-F10",
+     "E-F11"
+    ],
+    "link_reasons": {
+     "E-F10": "The adjudication tally describes disagreements and does not establish how often both sides were right.",
+     "E-F11": "The revised accuracy estimate could be too high because agreements were not checked."
+    }
+   },
+   "V-V3": {
+    "id": "V-V3",
+    "type": "CVT",
+    "source_id": "V3",
+    "limitation": "Downstream accuracy benchmarks excluded outcomes that had already failed an earlier workflow step.",
+    "quote": "216 keeping with our registration, this analysis was restricted to outcomes that had been 217 correctly identified (i.e., RQ1) and appropriately classified (i.e., RQ2).",
+    "applies_to": [
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F9",
+     "E-F11"
+    ],
+    "link_reasons": {
+     "E-F2": "Overall classification accuracy excludes outcomes not found by both the workflow and human reviewers.",
+     "E-F3": "Primary outcome classification excludes outcomes not found by both the workflow and human reviewers.",
+     "E-F4": "Secondary outcome classification excludes outcomes not found by both the workflow and human reviewers.",
+     "E-F5": "Non-prespecified outcome classification excludes outcomes not found by both sides.",
+     "E-F9": "The detection benchmark excludes outcomes that failed extraction or classification.",
+     "E-F11": "Adjudication does not restore outcomes excluded for extraction or classification errors."
+    }
+   },
+   "V-V4": {
+    "id": "V-V4",
+    "type": "CVT",
+    "source_id": "V4",
+    "limitation": "The workflow did not reliably read some trial protocols and could not read one Letter-format report.",
+    "quote": "Future work must 401 also tackle the ingestion issues which appear to arise in the case of a small number of 402 protocols; or alternatively, constrain the scope of RegCheck’s use to registrations only.",
+    "applies_to": [
+     "E-F2",
+     "E-F7",
+     "E-F8",
+     "E-F13"
+    ],
+    "link_reasons": {
+     "E-F2": "Overall classification accuracy includes the effects of failures to read source documents.",
+     "E-F7": "The registration and protocol comparison reflects differences in document processing as well as classification.",
+     "E-F8": "The authors linked the unusually low accuracy in the outlier protocols to problems reading those documents.",
+     "E-F13": "Document processing failures removed material from the analyzed trial sample."
+    }
+   },
+   "V-V5": {
+    "id": "V-V5",
+    "type": "CVT",
+    "source_id": "V5",
+    "limitation": "The benchmark used decade-old trials that may not reflect current reporting practices.",
+    "quote": "First, COMPare, although highly rigorous, was conducted 371 on trials from 10 years ago, and may not necessarily reflect how outcomes are reported 372 and discussed today.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F9",
+     "E-F11"
+    ],
+    "link_reasons": {
+     "E-F1": "Current trial documents may present outcomes differently, limiting transfer of the extraction result.",
+     "E-F2": "Current reporting practices may affect how easily outcome categories can be assigned.",
+     "E-F9": "Detection accuracy on older reports may not carry over to current reports.",
+     "E-F11": "Adjudication does not address whether the benchmark reflects current reporting practices."
+    }
+   },
+   "V-V6": {
+    "id": "V-V6",
+    "type": "CVT",
+    "source_id": "V6",
+    "limitation": "The benchmark used CONSORT 2010 rather than the current reporting guidance.",
+    "quote": "In addition, COMPare (and thus RegCheck) focused specifically on 373 adherence to CONSORT 2010 guidance, which differs in some ways to current CONSORT 374 . CC-BY 4.0",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F9",
+     "E-F11"
+    ],
+    "link_reasons": {
+     "E-F1": "The extracted outcome set reflects a benchmark built for the older guidance.",
+     "E-F2": "The outcome labels were evaluated in an audit designed around the older guidance.",
+     "E-F9": "The original detection benchmark does not establish accuracy under current guidance.",
+     "E-F11": "The revised detection estimate still applies to judgments under the older guidance."
+    }
+   },
+   "V-V7": {
+    "id": "V-V7",
+    "type": "CVT",
+    "source_id": "V7",
+    "limitation": "Trials from a small set of high-impact general medical journals may not represent the wider trial literature.",
+    "quote": "Another limitation was that the 377 sample was restricted to a specific corpus of trials from high impact journals and may not 378 fully represent the broader clinical trial literature.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F9",
+     "E-F11",
+     "E-F12"
+    ],
+    "link_reasons": {
+     "E-F1": "Outcome extraction was not benchmarked across the wider range of trial reports.",
+     "E-F2": "Classification accuracy may not transfer to reports from other journals.",
+     "E-F9": "The original detection estimate may not generalize beyond the sampled journals.",
+     "E-F11": "The adjudicated estimate remains limited to the sampled journals.",
+     "E-F12": "The average cost reflects the mix of reports and source documents in this journal sample."
+    }
+   },
+   "V-V8": {
+    "id": "V-V8",
+    "type": "CVT",
+    "source_id": "V8",
+    "limitation": "The findings apply to the tested GPT-5.1 workflow at high reasoning effort, not to other setups.",
+    "quote": "As such, the results reported here are specifically applicable 381 to the use of GPT-5.1 on high reasoning effort, and should not be generalized beyond this.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F9",
+     "E-F11",
+     "E-F12"
+    ],
+    "link_reasons": {
+     "E-F1": "Other models or settings may extract a different share of outcomes.",
+     "E-F2": "The classification estimate does not establish performance for other models or settings.",
+     "E-F9": "The original detection benchmark applies to the tested workflow settings.",
+     "E-F11": "The adjusted accuracy estimate does not establish performance for other workflow settings.",
+     "E-F12": "The running cost reflects the tested setup and may differ under other settings."
+    }
+   },
+   "V-V9": {
+    "id": "V-V9",
+    "type": "CVT",
+    "source_id": "V9",
+    "limitation": "Without a per-report cost breakdown, the average obscures the higher cost of checking trials against protocols.",
+    "quote": "Although we do not have a breakdown of the specific per-paper costs, it should be 303 noted that those papers which used protocols (rather than trial registrations) will have had 304 a much higher average cost:",
+    "applies_to": [
+     "E-F12"
+    ],
+    "link_reasons": {
+     "E-F12": "The pooled average cannot show how much more protocol-based checks cost than registration-based checks."
+    }
+   },
+   "V-V10": {
+    "id": "V-V10",
+    "type": "CVT",
+    "source_id": "V10",
+    "limitation": "The benchmark does not establish that automated outcome checks can replace human judgment in editorial review.",
+    "quote": "We would like to caveat that the deployment of such a solution should not, 389 under any circumstances, be used in place of human judgement.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F9",
+     "E-F11"
+    ],
+    "link_reasons": {
+     "E-F1": "Finding trial outcomes does not establish that editorial judgment can be delegated.",
+     "E-F2": "Correctly classifying outcomes does not establish that human oversight is unnecessary.",
+     "E-F9": "Agreement with human judgments is not evidence that editorial review can be automated without oversight.",
+     "E-F11": "The adjudicated estimate does not test what happens when users rely on the workflow without checking its calls."
+    }
+   },
+   "V-V11": {
+    "id": "V-V11",
+    "type": "CVT",
+    "source_id": "V11",
+    "limitation": "The developer of the workflow conducted the initial review of misreporting disagreements.",
+    "quote": "JC is the developer of RegCheck. All other authors declare no conflict of interest.",
+    "applies_to": [
+     "E-F10",
+     "E-F11"
+    ],
+    "link_reasons": {
+     "E-F10": "The initial review that informed the adjudication tally was not independent of the workflow developer.",
+     "E-F11": "The revised accuracy estimate relies on adjudication in which the workflow developer took part."
+    }
+   }
+  },
+  "dropped_links": [],
+  "writing_rules": {
+   "E-F6": {
+    "chars": 181,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-11",
+     "-13",
+     "-2025",
+     "-5.1"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F7": {
+    "chars": 235,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-11",
+     "-13",
+     "-2025",
+     "-5.1",
+     "-86.8",
+     "-98.1"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F8": {
+    "chars": 192,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-11",
+     "-13",
+     "-2025",
+     "-5.1"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F10": {
+    "chars": 201,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-11",
+     "-13",
+     "-2025",
+     "-5.1"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F13": {
+    "chars": 194,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-11",
+     "-13",
+     "-2025",
+     "-5.1"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "Q-Q1": {
+    "chars": 73,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q2": {
+    "chars": 97,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q3": {
+    "chars": 108,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q4": {
+    "chars": 78,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q5": {
+    "chars": 85,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q6": {
+    "chars": 103,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q7": {
+    "chars": 97,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q8": {
+    "chars": 108,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q9": {
+    "chars": 78,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q10": {
+    "chars": 85,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C1": {
+    "chars": 89,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C2a": {
+    "chars": 79,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C2b": {
+    "chars": 97,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C3": {
+    "chars": 98,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C4": {
+    "chars": 99,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C5": {
+    "chars": 89,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V1": {
+    "chars": 65,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V2": {
+    "chars": 113,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V3": {
+    "chars": 98,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V4": {
+    "chars": 100,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V5": {
+    "chars": 86,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V6": {
+    "chars": 75,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V7": {
+    "chars": 109,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V8": {
+    "chars": 96,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V9": {
+    "chars": 111,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V10": {
+    "chars": 110,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V11": {
+    "chars": 89,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   }
+  },
+  "failed": false
+ },
+ "votes": {},
+ "finals": {
+  "E-F1": {
+   "node": {
+    "id": "E-F1",
+    "type": "EVD",
+    "source_id": "F1",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "gpt-5.1-2025-11-13 in bespoke RegCheck extracted outcomes from 59 clinical trial reports and matched records against manual COMPare extractions (recall: 91.2%; 95% confidence interval: 86.8-94.9%; 1,195 of 1,311 found; 116 missed).",
+    "quote": "RQ1 outcome extraction accuracy 91.2% 86.8 to 94.9 1195/1311",
+    "page": 14,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 231,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-11",
+     "-13",
+     "-2025",
+     "-5.1",
+     "-94.9"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.788,
+     "numbers_in_source": 0.913
+    },
+    "score": 0.788,
+    "spread": 0.347
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F1",
+    "details": [
+     {
+      "detail": "gpt-5.1-2025-11-13 in bespoke RegCheck",
+      "verdict": "supported",
+      "words": "RegCheck 7-stage LLM workflow using ClinicalTrials.gov API, LandingAI DPT-2, GROBID, OpenAI text-embedding-3-large RAG, and gpt-5.1-2025-11-13 (high reasoning effort)."
+     },
+     {
+      "detail": "extracted outcomes from 59 clinical trial reports and matched records",
+      "verdict": "supported",
+      "words": "59 published clinical trials and matched registrations or protocols"
+     },
+     {
+      "detail": "against manual COMPare extractions",
+      "verdict": "supported",
+      "words": "Relative to the COMPare reference standard; Manual outcome extractions from the original COMPare Trials reports"
+     },
+     {
+      "detail": "recall: 91.2%; 95% confidence interval: 86.8-94.9%",
+      "verdict": "supported",
+      "words": "RegCheck achieved 91.2% recall in identifying outcomes, 95% CI [86.8, 94.9]."
+     },
+     {
+      "detail": "1,195 of 1,311 found; 116 missed",
+      "verdict": "supported",
+      "words": "in the original COMPare reports there were a total of 1,311 outcomes identified; of these, RegCheck identified 1,195 correctly, and failed to identify 116."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "content verified by JP"
+  },
+  "E-F2": {
+   "node": {
+    "id": "E-F2",
+    "type": "EVD",
+    "source_id": "F2",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "gpt-5.1-2025-11-13 in bespoke RegCheck classified shared clinical trial outcomes as primary, secondary, or non-prespecified against manual COMPare labels (accuracy: 83.6%; 999 of 1,195; 95% confidence interval: 73.8-93.0%).",
+    "quote": "RQ2 overall classification accuracy 83.6% 73.8 to 93.0 999/1195",
+    "page": 14,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 223,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-11",
+     "-13",
+     "-2025",
+     "-5.1",
+     "-93.0"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.893,
+     "numbers_in_source": 0.932
+    },
+    "score": 0.893,
+    "spread": 0.187
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F2",
+    "details": [
+     {
+      "detail": "gpt-5.1-2025-11-13 in bespoke RegCheck",
+      "verdict": "supported",
+      "words": "RegCheck workflow using gpt-5.1-2025-11-13 (high reasoning effort) with distinct LLM calls per outcome and text-embedding-3-large RAG."
+     },
+     {
+      "detail": "classified shared clinical trial outcomes as primary, secondary, or non-prespecified",
+      "verdict": "supported",
+      "words": "Among those 1,195 outcomes present in both RegCheck and COMPare reports, RegCheck achieved 83.6% overall classification accuracy for categorising outcomes as primary, secondary, or non-prespecified"
+     },
+     {
+      "detail": "against manual COMPare labels",
+      "verdict": "supported",
+      "words": "Manual outcome classifications (primary, secondary, non-prespecified) from original COMPare Trials reports."
+     },
+     {
+      "detail": "accuracy: 83.6%; 999 of 1,195; 95% confidence interval: 73.8-93.0%",
+      "verdict": "supported",
+      "words": "RQ2 overall classification accuracy 83.6% 73.8 to 93.0 999/1195"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "content verified by JP"
+  },
+  "E-F3": {
+   "node": {
+    "id": "E-F3",
+    "type": "EVD",
+    "source_id": "F3",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "gpt-5.1-2025-11-13 in bespoke RegCheck matched manual COMPare primary labels for most jointly identified clinical trial outcomes in that class (accuracy: 93.3%; 83 of 89; 95% confidence interval: 84.3-100.0%).",
+    "quote": "Primary 83 89 93.3% 84.3 to 100.0",
+    "page": 16,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 209,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-100.0",
+     "-11",
+     "-13",
+     "-2025",
+     "-5.1"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.931,
+     "numbers_in_source": 0.963
+    },
+    "score": 0.931,
+    "spread": 0.065
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F3",
+    "details": [
+     {
+      "detail": "gpt-5.1-2025-11-13 in bespoke RegCheck",
+      "verdict": "supported",
+      "words": "RegCheck workflow using gpt-5.1-2025-11-13 (high reasoning effort) and text-embedding-3-large RAG."
+     },
+     {
+      "detail": "matched manual COMPare primary labels for most jointly identified clinical trial outcomes in that class",
+      "verdict": "supported",
+      "words": "89 COMPare primary outcomes mutually identified across 59 clinical trials; Manual primary outcome classifications from original COMPare Trials reports."
+     },
+     {
+      "detail": "accuracy: 93.3%; 83 of 89; 95% confidence interval: 84.3-100.0%",
+      "verdict": "supported",
+      "words": "Primary 83 89 93.3% 84.3 to 100.0"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F4": {
+   "node": {
+    "id": "E-F4",
+    "type": "EVD",
+    "source_id": "F4",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "gpt-5.1-2025-11-13 in bespoke RegCheck matched manual COMPare secondary labels for most jointly identified clinical trial outcomes in that class (accuracy: 77.6%; 589 of 759; 95% confidence interval: 64.4-92.5%).",
+    "quote": "Secondary 589 759 77.6% 64.4 to 92.5",
+    "page": 16,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 212,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-11",
+     "-13",
+     "-2025",
+     "-5.1",
+     "-92.5"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.893,
+     "numbers_in_source": 0.968
+    },
+    "score": 0.893,
+    "spread": 0.055
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F4",
+    "details": [
+     {
+      "detail": "gpt-5.1-2025-11-13 in bespoke RegCheck",
+      "verdict": "supported",
+      "words": "RegCheck workflow using gpt-5.1-2025-11-13 (high reasoning effort) and text-embedding-3-large RAG."
+     },
+     {
+      "detail": "matched manual COMPare secondary labels for most jointly identified clinical trial outcomes in that class",
+      "verdict": "supported",
+      "words": "759 COMPare secondary outcomes mutually identified across 59 clinical trials; Manual secondary outcome classifications from original COMPare Trials reports."
+     },
+     {
+      "detail": "accuracy: 77.6%; 589 of 759; 95% confidence interval: 64.4-92.5%",
+      "verdict": "supported",
+      "words": "Secondary 589 759 77.6% 64.4 to 92.5"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F5": {
+   "node": {
+    "id": "E-F5",
+    "type": "EVD",
+    "source_id": "F5",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "gpt-5.1-2025-11-13 in bespoke RegCheck matched manual COMPare non-prespecified labels for most jointly identified clinical trial outcomes in that class (accuracy: 94.2%; 327 of 347; 95% confidence interval: 89.5-97.7%).",
+    "quote": "Non-prespecified 327 347 94.2% 89.5 to 97.7",
+    "page": 16,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 219,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-11",
+     "-13",
+     "-2025",
+     "-5.1",
+     "-97.7"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.92,
+     "numbers_in_source": 0.967
+    },
+    "score": 0.92,
+    "spread": 0.054
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F5",
+    "details": [
+     {
+      "detail": "gpt-5.1-2025-11-13 in bespoke RegCheck",
+      "verdict": "supported",
+      "words": "RegCheck workflow using gpt-5.1-2025-11-13 (high reasoning effort) and text-embedding-3-large RAG."
+     },
+     {
+      "detail": "matched manual COMPare non-prespecified labels for most jointly identified clinical trial outcomes in that class",
+      "verdict": "supported",
+      "words": "347 COMPare non-prespecified outcomes mutually identified across 59 clinical trials; Manual non-prespecified outcome classifications from original COMPare Trials reports."
+     },
+     {
+      "detail": "accuracy: 94.2%; 327 of 347; 95% confidence interval: 89.5-97.7%",
+      "verdict": "supported",
+      "words": "Non-prespecified 327 347 94.2% 89.5 to 97.7"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F9": {
+   "node": {
+    "id": "E-F9",
+    "type": "EVD",
+    "source_id": "F9",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "gpt-5.1-2025-11-13 in bespoke RegCheck checked 999 correctly classified clinical trial outcomes for misreporting against original COMPare judgments (accuracy: 85.6%; sensitivity: 90.6%; specificity: 79.9%; 94 false positives; 50 false negatives).",
+    "quote": "RQ3 overall misreporting accuracy 85.6% 81.6 to 89.2 855/999",
+    "page": 14,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 246,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-11",
+     "-13",
+     "-2025",
+     "-5.1"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.874,
+     "numbers_in_source": 0.877
+    },
+    "score": 0.874,
+    "spread": 0.278
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F9",
+    "details": [
+     {
+      "detail": "gpt-5.1-2025-11-13 in bespoke RegCheck",
+      "verdict": "supported",
+      "words": "RegCheck workflow using gpt-5.1-2025-11-13 (high reasoning effort) evaluating outcome reporting against CONSORT 2010 items 6a and 6b."
+     },
+     {
+      "detail": "checked 999 correctly classified clinical trial outcomes for misreporting against original COMPare judgments",
+      "verdict": "supported",
+      "words": "999 correctly extracted and classified outcomes across 59 clinical trials; For the detection of outcome misreporting, RegCheck achieved 85.6% overall accuracy relative to the COMPare reference standard"
+     },
+     {
+      "detail": "accuracy: 85.6%; sensitivity: 90.6%; specificity: 79.9%",
+      "verdict": "supported",
+      "words": "85.6% overall accuracy; Sensitivity for identifying misreported outcomes was 90.6%, 95% CI [85.3, 94.7], and specificity was 79.9%, 95% CI [73.7, 85.5]."
+     },
+     {
+      "detail": "94 false positives; 50 false negatives",
+      "verdict": "supported",
+      "words": "False positives 94; False negatives 50"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "content verified by JP"
+  },
+  "E-F11": {
+   "node": {
+    "id": "E-F11",
+    "type": "EVD",
+    "source_id": "F11",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "gpt-5.1-2025-11-13 in bespoke RegCheck's misreporting checks on 999 correctly classified trial outcomes scored higher against COMPare judgments revised after review of disagreements only (accuracy: 94.8%; sensitivity: 97.3%; specificity: 91.7%).",
+    "quote": "RQ3 overall revised misreporting accuracy 94.8% 92.5 to 96.8 947/999",
+    "page": 14,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 245,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-11",
+     "-13",
+     "-2025",
+     "-5.1"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.653,
+     "numbers_in_source": 0.847
+    },
+    "score": 0.653,
+    "spread": 0.46
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F11",
+    "details": [
+     {
+      "detail": "gpt-5.1-2025-11-13 in bespoke RegCheck",
+      "verdict": "supported",
+      "words": "RegCheck workflow using gpt-5.1-2025-11-13 (high reasoning effort) evaluating outcome reporting against CONSORT 2010 items 6a and 6b."
+     },
+     {
+      "detail": "misreporting checks on 999 correctly classified trial outcomes",
+      "verdict": "supported",
+      "words": "999 correctly extracted and classified outcomes across 59 clinical trials; RQ3 overall revised misreporting accuracy 94.8% 92.5 to 96.8 947/999"
+     },
+     {
+      "detail": "scored higher against COMPare judgments revised after review of disagreements only",
+      "verdict": "supported",
+      "words": "When accounting for these resolved discrepancies, RegCheck’s updated accuracy is 94.8% (vs. 85.6% pre-adjudication); only disagreeing cases audited"
+     },
+     {
+      "detail": "accuracy: 94.8%; sensitivity: 97.3%; specificity: 91.7%",
+      "verdict": "supported",
+      "words": "RegCheck’s updated accuracy is 94.8%, 95% CI [92.5, 96.8]; its updated sensitivity is 97.3%, 95% CI [94.7, 99.3]; its updated specificity is 91.7%, 95% CI [88.0, 95.1]."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "content verified by JP"
+  },
+  "E-F12": {
+   "node": {
+    "id": "E-F12",
+    "type": "EVD",
+    "source_id": "F12",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "gpt-5.1-2025-11-13 in bespoke RegCheck checked 59 COMPare clinical trial reports, with no cost comparator reported (reported mean: 5.94 USD per report; total: 351.55 USD; model-related: 187.59 USD; protocol parsing: 163.96 USD).",
+    "quote": "RQ4 mean cost per paper $5.94 NA N=59 papers",
+    "page": 14,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 228,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-11",
+     "-13",
+     "-2025",
+     "-5.1"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.756,
+     "numbers_in_source": 0.691
+    },
+    "score": 0.691,
+    "spread": 0.703
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F12",
+    "details": [
+     {
+      "detail": "gpt-5.1-2025-11-13 in bespoke RegCheck",
+      "verdict": "supported",
+      "words": "Full RegCheck workflow (LandingAI DPT-2 parsing, OpenAI text-embedding-3-large, and gpt-5.1-2025-11-13 on high reasoning effort)."
+     },
+     {
+      "detail": "checked 59 COMPare clinical trial reports, with no cost comparator reported",
+      "verdict": "supported",
+      "words": "59 analysed clinical trials (40 registration-based and 19 protocol-based; COMPare Trials dataset); R: Not reported"
+     },
+     {
+      "detail": "reported mean: 5.94 USD per report; total: 351.55 USD; model-related: 187.59 USD; protocol parsing: 163.96 USD",
+      "verdict": "supported",
+      "words": "187.59 USD for LLM-related costs, and an additional 163.96 USD for document-parsing costs (for trial protocols). As such, the total cost was 351.55 USD, which translates to an average cost of approximately 5.94 USD per paper."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "content verified by JP"
+  },
+  "E-F6": {
+   "node": {
+    "id": "E-F6",
+    "type": "EVD",
+    "source_id": "F6",
+    "tier": "secondary",
+    "statement": "gpt-5.1-2025-11-13 classified 1,195 COMPare clinical trial outcomes and most often mislabeled outcomes that human reviewers called secondary (161 as non-prespecified; 9 as primary).",
+    "quote": "COMPare: Secondary 9 589 161",
+    "page": "15",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5"
+    ],
+    "link_reasons": {
+     "E-F2": "The confusion matrix shows which errors drove overall classification accuracy.",
+     "E-F3": "The matrix shows how human-rated primary outcomes were misclassified and which other outcomes were called primary.",
+     "E-F4": "The matrix shows that most errors on human-rated secondary outcomes were calls of non-prespecified.",
+     "E-F5": "The matrix shows both missed and false calls of non-prespecified outcomes."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "proposed_clm": {
+     "clm": "C-C2b",
+     "stance": "refutes",
+     "why": "Many secondary outcomes were mislabeled, showing a classification weakness."
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 181,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-11",
+     "-13",
+     "-2025",
+     "-5.1"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.94,
+     "numbers_in_source": 0.96
+    },
+    "score": 0.94,
+    "spread": 0.069
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F6",
+    "details": [
+     {
+      "detail": "gpt-5.1-2025-11-13",
+      "verdict": "partly",
+      "words": "RegCheck workflow using gpt-5.1-2025-11-13 (high reasoning effort) and text-embedding-3-large RAG. (Omits that the model ran inside the RegCheck workflow.)"
+     },
+     {
+      "detail": "classified 1,195 COMPare clinical trial outcomes",
+      "verdict": "supported",
+      "words": "1,195 mutually identified outcomes across 59 clinical trials (COMPare Trials dataset)."
+     },
+     {
+      "detail": "most often mislabeled outcomes that human reviewers called secondary (161 as non-prespecified; 9 as primary)",
+      "verdict": "supported",
+      "words": "COMPare: Secondary 9 589 161; the dominant error was RegCheck classifying 161 COMPare secondary outcomes as non-prespecified (plus 9 as primary)"
+     }
+    ],
+    "overall": "minor",
+    "fix": "Specify 'gpt-5.1-2025-11-13 in RegCheck' to reflect that results came from the full RegCheck workflow rather than the standalone model."
+   },
+   "status": "approved by JP"
+  },
+  "E-F7": {
+   "node": {
+    "id": "E-F7",
+    "type": "EVD",
+    "source_id": "F7",
+    "tier": "secondary",
+    "statement": "gpt-5.1-2025-11-13 classified COMPare clinical trial outcomes against human labels more accurately with registrations than with protocols (40 vs. 19 trials; accuracy 95.3% vs. 69.0%; 95% confidence intervals 91.4-98.1% vs. 54.5-86.8%).",
+    "quote": "RegCheck achieved 262 95.3%, 95% CI [91.4, 98.1] overall accuracy for registrations, and 69.0%, 95% CI [54.5, 263 86.8] overall accuracy for protocols.",
+    "page": "15",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F2"
+    ],
+    "link_reasons": {
+     "E-F2": "The post hoc comparison shows how overall classification accuracy varied by source document."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 235,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-11",
+     "-13",
+     "-2025",
+     "-5.1",
+     "-86.8",
+     "-98.1"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.896,
+     "numbers_in_source": 0.956
+    },
+    "score": 0.896,
+    "spread": 0.057
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F7",
+    "details": [
+     {
+      "detail": "gpt-5.1-2025-11-13",
+      "verdict": "partly",
+      "words": "RegCheck workflow using ClinicalTrials.gov API (registrations), LandingAI DPT-2 (protocols), text-embedding-3-large RAG, and gpt-5.1-2025-11-13 (high reasoning effort). (Omits the RegCheck workflow and its document-ingestion components.)"
+     },
+     {
+      "detail": "classified COMPare clinical trial outcomes against human labels more accurately with registrations than with protocols",
+      "verdict": "supported",
+      "words": "Manual outcome classifications from original COMPare Trials reports; RegCheck achieved 95.3%, 95% CI [91.4, 98.1] overall accuracy for registrations, and 69.0%, 95% CI [54.5, 86.8] overall accuracy for protocols."
+     },
+     {
+      "detail": "40 vs. 19 trials",
+      "verdict": "supported",
+      "words": "Specifically, 40 reports were based on the study registrations, and 19 reports were based on the study protocol."
+     },
+     {
+      "detail": "accuracy 95.3% vs. 69.0%; 95% confidence intervals 91.4-98.1% vs. 54.5-86.8%",
+      "verdict": "supported",
+      "words": "RegCheck achieved 95.3%, 95% CI [91.4, 98.1] overall accuracy for registrations, and 69.0%, 95% CI [54.5, 86.8] overall accuracy for protocols."
+     }
+    ],
+    "overall": "minor",
+    "fix": "Specify 'gpt-5.1-2025-11-13 in RegCheck' since the registration-versus-protocol gap involves the RegCheck ingestion pipeline as well as the LLM."
+   },
+   "status": "approved by JP"
+  },
+  "E-F8": {
+   "node": {
+    "id": "E-F8",
+    "type": "EVD",
+    "source_id": "F8",
+    "tier": "secondary",
+    "statement": "gpt-5.1-2025-11-13 classified COMPare clinical trial outcomes against human labels less accurately in 3 outlier protocols than in the other 16 (37.1% across 197 outcomes vs. 87.8% across 335).",
+    "quote": "RegCheck’s accuracy among the 197 total outcomes in 266 these three protocols was 37.1%; by contrast, its accuracy among the remaining sixteen 267 protocols’ 335 total outcomes was 87.8%.",
+    "page": "15",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F2",
+     "E-F7"
+    ],
+    "link_reasons": {
+     "E-F2": "The outlier protocols show where outcome classification was especially unreliable.",
+     "E-F7": "The split within protocols shows that the low accuracy was concentrated in a few documents."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "proposed_clm": {
+     "clm": "C-C2b",
+     "stance": "refutes",
+     "why": "Accuracy collapsed on some protocols, qualifying the claim that classification works."
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 192,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-11",
+     "-13",
+     "-2025",
+     "-5.1"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.928,
+     "numbers_in_source": 0.95
+    },
+    "score": 0.928,
+    "spread": 0.072
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F8",
+    "details": [
+     {
+      "detail": "gpt-5.1-2025-11-13",
+      "verdict": "partly",
+      "words": "RegCheck workflow using LandingAI DPT-2 protocol parsing, text-embedding-3-large RAG, and gpt-5.1-2025-11-13 (high reasoning effort). (Omits the RegCheck workflow and protocol parsing.)"
+     },
+     {
+      "detail": "classified COMPare clinical trial outcomes against human labels less accurately in 3 outlier protocols than in the other 16",
+      "verdict": "supported",
+      "words": "Manual outcome classifications from original COMPare Trials reports; the low overall accuracy appears to originate from three specific protocols (for Trials 39, 53, and 63)"
+     },
+     {
+      "detail": "37.1% across 197 outcomes vs. 87.8% across 335",
+      "verdict": "supported",
+      "words": "RegCheck’s accuracy among the 197 total outcomes in these three protocols was 37.1%; by contrast, its accuracy among the remaining sixteen protocols’ 335 total outcomes was 87.8%."
+     }
+    ],
+    "overall": "minor",
+    "fix": "Specify 'gpt-5.1-2025-11-13 in RegCheck' because the low accuracy in the 3 outlier protocols involved RegCheck's protocol ingestion pipeline."
+   },
+   "status": "approved by JP"
+  },
+  "E-F10": {
+   "node": {
+    "id": "E-F10",
+    "type": "EVD",
+    "source_id": "F10",
+    "tier": "secondary",
+    "statement": "gpt-5.1-2025-11-13 judged outcome misreporting in COMPare clinical trials, and adjudicators favored its calls over the original human calls more often (92 of 134 reviewed disagreements, 68.7%, vs. 42).",
+    "quote": "Percentage of adjudicated discrepancies favouring RegCheck 68.7%",
+    "page": "18",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F9",
+     "E-F11"
+    ],
+    "link_reasons": {
+     "E-F9": "Manual review showed that disagreement with the original human labels did not always mean the model was wrong.",
+     "E-F11": "The split of reviewed disagreements shows how adjudication changed which calls counted as correct."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 201,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-11",
+     "-13",
+     "-2025",
+     "-5.1"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.892,
+     "numbers_in_source": 0.956
+    },
+    "score": 0.892,
+    "spread": 0.174
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F10",
+    "details": [
+     {
+      "detail": "gpt-5.1-2025-11-13",
+      "verdict": "partly",
+      "words": "RegCheck misreporting judgments produced by gpt-5.1-2025-11-13 (high reasoning effort). (Omits RegCheck.)"
+     },
+     {
+      "detail": "judged outcome misreporting in COMPare clinical trials, and adjudicators favored its calls over the original human calls more often",
+      "verdict": "supported",
+      "words": "Consensus manual adjudication by two study authors (JC, plus HD or NJD) comparing RegCheck against original COMPare judgments; 68.7% of apparent disagreements appeared, on manual review, to reflect accurate interpretations by RegCheck rather than failures of judgement."
+     },
+     {
+      "detail": "92 of 134 reviewed disagreements, 68.7%, vs. 42",
+      "verdict": "supported",
+      "words": "Total discrepancies manually adjudicated 134; Discrepancies favouring RegCheck 92; Discrepancies favouring original human judgment 42; Percentage of adjudicated discrepancies favouring RegCheck 68.7%"
+     }
+    ],
+    "overall": "minor",
+    "fix": "Specify 'gpt-5.1-2025-11-13 in RegCheck' to stay consistent with the workflow tested."
+   },
+   "status": "content verified by JP"
+  },
+  "E-F13": {
+   "node": {
+    "id": "E-F13",
+    "type": "EVD",
+    "source_id": "F13",
+    "tier": "secondary",
+    "statement": "gpt-5.1-2025-11-13 in RegCheck assessed 59 of 62 COMPare validation trials after 3 full exclusions and 1 partial exclusion (2 late registrations; 1 failed Letter parse; 1 failed protocol parse).",
+    "quote": "This meant that our final, analysed sample consisted of a 239 total of 59 clinical trials.",
+    "page": "13",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2",
+     "E-F9",
+     "E-F11",
+     "E-F12"
+    ],
+    "link_reasons": {
+     "E-F1": "The exclusions show which validation trials could contribute to the extraction benchmark.",
+     "E-F2": "The final sample bounds the set of trials used to benchmark classification.",
+     "E-F9": "The final sample bounds the trial set for misreporting detection before adjudication.",
+     "E-F11": "The exclusions bound the trial set from which adjudicated cases were drawn.",
+     "E-F12": "The sample flow identifies the analyzed trial set behind the per-report cost estimate."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "proposed_clm": {
+     "clm": null,
+     "stance": "",
+     "why": "It describes sample exclusions, which no claim addresses."
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 194,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-11",
+     "-13",
+     "-2025",
+     "-5.1"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.43,
+     "numbers_in_source": 0.539
+    },
+    "score": 0.43,
+    "spread": 0.552
+   },
+   "rework": {
+    "model": "gemini-4-neon",
+    "original": "gpt-5.1-2025-11-13 in RegCheck assessed 59 of 62 COMPare validation trials after 3 full exclusions and 1 partial exclusion (2 late registrations; 1 failed Letter parse; 1 failed protocol parse).",
+    "dm_before": {
+     "means": {
+      "fidelity": 0.43,
+      "numbers_in_source": 0.539
+     },
+     "score": 0.43,
+     "spread": 0.552
+    },
+    "numbers": [
+     {
+      "number": "5.1-2025-11-13",
+      "found_in": "nowhere",
+      "where": "gpt-5.1-2025-11-13 is not in the finding, numbers_list, spans, or screenshot"
+     },
+     {
+      "number": "59",
+      "found_in": "span",
+      "where": "pdf page 13 span, numbers_list (Final analysed trials), and screenshot line 240"
+     },
+     {
+      "number": "62",
+      "found_in": "span",
+      "where": "pdf page 7 span, numbers_list (Validation sample trials), and screenshot line 137"
+     },
+     {
+      "number": "3",
+      "found_in": "nowhere",
+      "where": "derived from 2 + 1 full exclusions; not stated explicitly in the material"
+     },
+     {
+      "number": "1",
+      "found_in": "numbers_list",
+      "where": "Trial partially excluded for protocol ingestion failure (1 partial exclusion)"
+     },
+     {
+      "number": "2",
+      "found_in": "numbers_list",
+      "where": "Trials excluded for post-recruitment registration (also 'two trials' on screenshot line 239)"
+     },
+     {
+      "number": "1",
+      "found_in": "numbers_list",
+      "where": "Trial excluded for Letter-format GROBID ingestion failure"
+     },
+     {
+      "number": "1",
+      "found_in": "numbers_list",
+      "where": "Trial partially excluded for protocol ingestion failure"
+     }
+    ],
+    "fidelity_problems": [
+     "Unsupported model name gpt-5.1-2025-11-13 not present in the material",
+     "Derived count '3 full exclusions' not stated in source (source states issues in 4 trials)",
+     "Imprecise wording for exclusion reasons compared with finding and numbers_list"
+    ],
+    "verdict": "rewrite",
+    "proposal": "RegCheck assessed 59 of 62 COMPare validation trials after issues in 4 trials (2 excluded for post-recruitment registration; 1 excluded for Letter-format GROBID failure; 1 partially excluded for protocol ingestion failure).",
+    "changes": [
+     {
+      "old": "gpt-5.1-2025-11-13 in RegCheck",
+      "new": "RegCheck",
+      "reason": "Remove unsupported model name not present in the material"
+     },
+     {
+      "old": "3 full exclusions and 1 partial exclusion",
+      "new": "issues in 4 trials",
+      "reason": "Use source figure of 4 trials with issues instead of derived count 3"
+     },
+     {
+      "old": "2 late registrations; 1 failed Letter parse; 1 failed protocol parse",
+      "new": "2 excluded for post-recruitment registration; 1 excluded for Letter-format GROBID failure; 1 partially excluded for protocol ingestion failure",
+      "reason": "Match finding exclusion reasons and preserve full versus partial exclusion"
+     }
+    ],
+    "note": "Removed unsupported model name gpt-5.1-2025-11-13 and replaced derived '3' with source-backed '4 trials'; note that lines 231-238 detailing the individual exclusions (2, 1, 1) are in the finding and numbers_list but omitted from the spans and screenshot.",
+    "accepted": false,
+    "changes_reproduce_rewrite": true,
+    "writing_rules_after": {
+     "chars": 223,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [
+      "GROBID"
+     ],
+     "caps_ok": false,
+     "has_quote": true,
+     "link_reasons_ok": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "dm_after": {
+     "means": {
+      "fidelity": 0.776,
+      "numbers_in_source": 0.936
+     },
+     "score": 0.776,
+     "spread": 0.35
+    }
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F13",
+    "details": [
+     {
+      "detail": "gpt-5.1-2025-11-13 in RegCheck",
+      "verdict": "supported",
+      "words": "RegCheck ingestion stages using ClinicalTrials.gov API, LandingAI DPT-2 (protocols), and GROBID (published trial PDFs); gpt-5.1-2025-11-13 (F1-F12)"
+     },
+     {
+      "detail": "assessed 59 of 62 COMPare validation trials",
+      "verdict": "supported",
+      "words": "leaving a validation sample of 62 trials for the main analysis; our final, analysed sample consisted of a total of 59 clinical trials."
+     },
+     {
+      "detail": "after 3 full exclusions and 1 partial exclusion (2 late registrations; 1 failed Letter parse; 1 failed protocol parse)",
+      "verdict": "supported",
+      "words": "workflow or eligibility issues affected 4 validation trials (2 excluded for post-recruitment registration, 1 excluded due to GROBID failure on a Letter-format paper, and 1 partially excluded for a protocol ingestion failure)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "Q-Q1": {
+   "node": {
+    "id": "Q-Q1",
+    "type": "QUE",
+    "source_id": "Q1",
+    "title": "How practical are LLMs for checking outcome reporting in clinical trials?",
+    "original_wording": "To evaluate the accuracy and cost of RegCheck, an automated large language model 25 (LLM)-based workflow, for identifying clinical trial outcomes and detecting outcome 26 misreporting by comparing its outputs with manual assessments from the COMPare Trials 27 project.",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 73,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "content verified by JP"
+  },
+  "Q-Q2": {
+   "node": {
+    "id": "Q-Q2",
+    "type": "QUE",
+    "source_id": "Q2",
+    "title": "How well can LLMs find clinical trial outcomes in registrations, protocols, and research reports?",
+    "original_wording": "RQ1 assessed outcome extraction 38 recall relative to COMPare.",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 97,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "approved by JP"
+  },
+  "Q-Q3": {
+   "node": {
+    "id": "Q-Q3",
+    "type": "QUE",
+    "source_id": "Q3",
+    "title": "How accurately can LLMs classify clinical trial outcomes as primary, secondary, or not specified in advance?",
+    "original_wording": "RQ2 assessed accuracy of outcome classification as primary, 39 secondary, or non-prespecified.",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 108,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "approved by JP"
+  },
+  "Q-Q4": {
+   "node": {
+    "id": "Q-Q4",
+    "type": "QUE",
+    "source_id": "Q4",
+    "title": "How accurately can LLMs detect outcome misreporting in clinical trial reports?",
+    "original_wording": "RQ3 assessed accuracy of misreporting detection relative to COMPare, with additional manual adjudication of discrepancies between RegCheck and COMPare.",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 78,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "content verified by JP"
+  },
+  "Q-Q5": {
+   "node": {
+    "id": "Q-Q5",
+    "type": "QUE",
+    "source_id": "Q5",
+    "title": "How much does it cost per research report to check clinical trial outcomes with LLMs?",
+    "original_wording": "RQ4 assessed the average per-paper cost of running the automated workflow.",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 85,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "content verified by JP"
+  },
+  "Q-Q6": {
+   "node": {
+    "id": "Q-Q6",
+    "type": "QUE",
+    "source_id": "Q6",
+    "title": "How accurately can LLMs evaluate whether clinical trial outcome reporting follows reporting guidelines?",
+    "original_wording": "In this study, we developed and evaluated a variant of RegCheck which was aimed specifically at the extraction of outcomes from study registrations/protocols and papers, and the comparison of the consistency of reporting between these materials in accordance with CONSORT.",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 103,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "content verified by JP"
+  },
+  "Q-Q7": {
+   "node": {
+    "id": "Q-Q7",
+    "type": "QUE",
+    "source_id": "Q7",
+    "title": "How well can LLMs find clinical trial outcomes in registrations, protocols, and research reports?",
+    "original_wording": "how accurately RegCheck extracted outcomes",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 97,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "approved by JP"
+  },
+  "Q-Q8": {
+   "node": {
+    "id": "Q-Q8",
+    "type": "QUE",
+    "source_id": "Q8",
+    "title": "How accurately can LLMs classify clinical trial outcomes as primary, secondary, or not specified in advance?",
+    "original_wording": "124 accurately it classified outcomes as primary, secondary, or non-prespecified;",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 108,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "approved by JP"
+  },
+  "Q-Q9": {
+   "node": {
+    "id": "Q-Q9",
+    "type": "QUE",
+    "source_id": "Q9",
+    "title": "How accurately can LLMs detect outcome misreporting in clinical trial reports?",
+    "original_wording": "how accurately it detected misreporting",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 78,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "content verified by JP"
+  },
+  "Q-Q10": {
+   "node": {
+    "id": "Q-Q10",
+    "type": "QUE",
+    "source_id": "Q10",
+    "title": "How much does it cost per research report to check clinical trial outcomes with LLMs?",
+    "original_wording": "how much it cost to run per paper",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 85,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "content verified by JP"
+  },
+  "C-C1": {
+   "node": {
+    "id": "C-C1",
+    "type": "CLM",
+    "source_id": "C1",
+    "statement": "LLM workflows can help screen whether published trial outcomes match what was registered.",
+    "quote": "Taken together, these results suggest that automated registration-to-publication 323 comparison of outcome reporting is technically feasible at a level likely to be practically 324 useful.",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q6"
+    ],
+    "supports": [
+     "E-F1",
+     "E-F2",
+     "E-F9",
+     "E-F11",
+     "E-F12"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim identifies screening as a practical use for automated outcome checks.",
+     "Q-Q6": "Comparing registered and published outcomes tests one aspect of reporting guideline adherence.",
+     "E-F1": "Outcome extraction supplies the information needed to compare registrations and reports.",
+     "E-F2": "Outcome classification distinguishes what trials planned from what they did not.",
+     "E-F9": "Agreement with the original human checks benchmarks how well automated screening flags misreporting.",
+     "E-F11": "The adjudicated estimate offers a second, exploratory view of screening accuracy.",
+     "E-F12": "The average running cost helps assess whether the screen is practical."
+    },
+    "link_checked": true,
+    "link_doubts": {},
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_link_review": {
+     "Q-Q6": {
+      "decision": "keep",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 weak: Registration-publication matching is only one part of guideline adherence that the question asks about."
+     }
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    },
+    "link_stance": {
+     "Q-Q1": {
+      "stance": "supports",
+      "why": "Says LLM screening of outcome reporting is feasible and useful, a positive answer."
+     },
+     "Q-Q6": {
+      "stance": "supports",
+      "why": "Says LLM workflows can screen outcome matching, a positive answer on checking reporting."
+     },
+     "E-F1": {
+      "stance": "supports",
+      "why": "High recall of outcomes shows the screening pipeline works."
+     },
+     "E-F2": {
+      "stance": "supports",
+      "why": "Good classification accuracy shows the screening pipeline works."
+     },
+     "E-F9": {
+      "stance": "supports",
+      "why": "Good agreement with human misreporting judgments shows screening is feasible."
+     },
+     "E-F11": {
+      "stance": "supports",
+      "why": "Higher accuracy after review shows misreporting screening works well."
+     },
+     "E-F12": {
+      "stance": "supports",
+      "why": "A modest cost per report shows screening is practical."
+     }
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 89,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C1",
+    "details": [
+     {
+      "detail": "LLM workflows can help screen whether published trial outcomes match what was registered",
+      "verdict": "supported",
+      "words": "Taken together, these results suggest that automated registration-to-publication comparison of outcome reporting is technically feasible at a level likely to be practically useful; especially as a screening tool for reviewers, editors, or authors."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "content verified by JP"
+  },
+  "C-C2a": {
+   "node": {
+    "id": "C-C2a",
+    "type": "CLM",
+    "source_id": "C2",
+    "statement": "LLM workflows can find the clinical trial outcomes needed for reporting audits.",
+    "quote": "That RegCheck performed well on both 335 tasks suggests that this workflow can recover the structural information needed for trial 336 auditing.",
+    "answers_QUE": [
+     "Q-Q2",
+     "Q-Q7"
+    ],
+    "supports": [
+     "E-F1"
+    ],
+    "link_reasons": {
+     "Q-Q2": "Finding outcomes in trial documents directly addresses extraction.",
+     "Q-Q7": "The claim describes whether automated extraction can supply outcomes for an audit.",
+     "E-F1": "The extraction benchmark measures how many outcomes found by human reviewers the workflow recovered."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "link_stance": {
+     "Q-Q2": {
+      "stance": "supports",
+      "why": "Says LLM workflows can find the needed trial outcomes, answering the question positively."
+     },
+     "Q-Q7": {
+      "stance": "supports",
+      "why": "Says LLM workflows can find the needed trial outcomes, answering the question positively."
+     },
+     "E-F1": {
+      "stance": "supports",
+      "why": "Most manually extracted outcomes were found, so outcome finding works."
+     }
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 79,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C2a",
+    "details": [
+     {
+      "detail": "LLM workflows can find the clinical trial outcomes needed for reporting audits",
+      "verdict": "supported",
+      "words": "That RegCheck performed well on both tasks suggests that this workflow can recover the structural information needed for trial auditing."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "C-C2b": {
+   "node": {
+    "id": "C-C2b",
+    "type": "CLM",
+    "source_id": "C2",
+    "statement": "LLM workflows can classify trial outcomes by how they were specified, a step in reporting audits.",
+    "quote": "That RegCheck performed well on both 335 tasks suggests that this workflow can recover the structural information needed for trial 336 auditing.",
+    "answers_QUE": [
+     "Q-Q3",
+     "Q-Q8"
+    ],
+    "supports": [
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F7"
+    ],
+    "link_reasons": {
+     "Q-Q3": "The claim addresses whether LLMs can assign the outcome categories needed for auditing.",
+     "Q-Q8": "The claim addresses classification by how each outcome was specified.",
+     "E-F2": "Overall agreement with human outcome categories benchmarks classification.",
+     "E-F3": "The primary outcome results show how well the workflow recognized that category.",
+     "E-F4": "The secondary outcome results show how well the workflow recognized that category.",
+     "E-F5": "The non-prespecified outcome results show how well the workflow recognized unplanned outcomes.",
+     "E-F7": "The registration and protocol comparison shows where classification worked better."
+    },
+    "link_checked": true,
+    "link_doubts": {},
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_link_review": {
+     "E-F7": {
+      "decision": "keep",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 keep: High registration-based classification accuracy shows the LLM can classify outcomes by how they were specified."
+     }
+    },
+    "link_stance": {
+     "Q-Q3": {
+      "stance": "supports",
+      "why": "Says LLM workflows can classify outcomes by how they were specified, a positive answer."
+     },
+     "Q-Q8": {
+      "stance": "supports",
+      "why": "Says LLM workflows can classify outcomes by how they were specified, a positive answer."
+     },
+     "E-F2": {
+      "stance": "supports",
+      "why": "Most outcomes were classified correctly against human labels."
+     },
+     "E-F3": {
+      "stance": "supports",
+      "why": "Primary outcomes were matched correctly in most cases."
+     },
+     "E-F4": {
+      "stance": "supports",
+      "why": "Most secondary outcomes were matched, though this class was weaker."
+     },
+     "E-F5": {
+      "stance": "supports",
+      "why": "Non-prespecified outcomes were matched correctly in most cases."
+     },
+     "E-F7": {
+      "stance": "refutes",
+      "why": "Protocols scored much lower than registrations, which qualifies the claim."
+     }
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 97,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C2b",
+    "details": [
+     {
+      "detail": "LLM workflows can classify trial outcomes by how they were specified, a step in reporting audits",
+      "verdict": "supported",
+      "words": "RegCheck's strong extraction and classification performance indicates the workflow can recover the structural information required for clinical trial auditing; That RegCheck performed well on both tasks suggests that this workflow can recover the structural information needed for trial auditing."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "C-C3": {
+   "node": {
+    "id": "C-C3",
+    "type": "CLM",
+    "source_id": "C3",
+    "statement": "LLM workflows can sometimes judge trial outcome misreporting more accurately than human reviewers.",
+    "quote": "This implies, overall, that RegCheck may function well 348 in the role of an outcome reporting evaluator, at times rendering judgements which are 349 more accurate than those rendered by human evaluators.",
+    "answers_QUE": [
+     "Q-Q4",
+     "Q-Q9"
+    ],
+    "supports": [
+     "E-F9",
+     "E-F10",
+     "E-F11"
+    ],
+    "link_reasons": {
+     "Q-Q4": "The claim compares automated and human judgments about trial outcome misreporting.",
+     "Q-Q9": "The claim says automated judgments can be more accurate in individual cases.",
+     "E-F9": "The comparison with original human judgments establishes the disagreements that prompted adjudication.",
+     "E-F10": "Manual adjudication found cases where the automated call was better than the original human call.",
+     "E-F11": "The exploratory post-adjudication estimate reflects changes to which judgments counted as correct."
+    },
+    "link_checked": true,
+    "link_doubts": {},
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_link_review": {
+     "Q-Q9": {
+      "decision": "keep",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 keep: The claim directly answers how accurately LLMs detect misreporting."
+     },
+     "E-F9": {
+      "decision": "keep",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 weak: Shows good accuracy against humans, but does not alone show it beats human reviewers."
+     }
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    },
+    "link_stance": {
+     "Q-Q4": {
+      "stance": "supports",
+      "why": "Says LLMs can judge misreporting, sometimes better than humans, a positive answer."
+     },
+     "Q-Q9": {
+      "stance": "supports",
+      "why": "Says LLMs can judge misreporting, sometimes better than humans, a positive answer."
+     },
+     "E-F9": {
+      "stance": "supports",
+      "why": "Agreement is high, but mismatches may be human errors, so support is weak."
+     },
+     "E-F11": {
+      "stance": "supports",
+      "why": "Scores rose once human errors were corrected, so the LLM sometimes beat humans."
+     }
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 98,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C3",
+    "details": [
+     {
+      "detail": "LLM workflows can sometimes judge trial outcome misreporting more accurately than human reviewers",
+      "verdict": "supported",
+      "words": "This implies, overall, that RegCheck may function well in the role of an outcome reporting evaluator, at times rendering judgements which are more accurate than those rendered by human evaluators."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "content verified by JP"
+  },
+  "C-C4": {
+   "node": {
+    "id": "C-C4",
+    "type": "CLM",
+    "source_id": "C4",
+    "statement": "LLM workflows could detect clinical trial outcome misreporting accurately enough to support review.",
+    "quote": "The primary practical implication of this work is that a highly-accurate system for 384 automated examination and detection of outcome (mis)reporting is, in principle, 385 achievable.",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q4",
+     "Q-Q6",
+     "Q-Q9"
+    ],
+    "supports": [
+     "E-F1",
+     "E-F2",
+     "E-F9",
+     "E-F11"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim identifies review support as a possible practical use.",
+     "Q-Q4": "The claim addresses the potential accuracy of automated misreporting detection.",
+     "Q-Q6": "Flagging misreported outcomes helps reviewers check adherence to outcome reporting guidance.",
+     "Q-Q9": "The claim describes how accurate misreporting detection might become.",
+     "E-F1": "Finding outcomes is a prerequisite for detecting misreporting.",
+     "E-F2": "Classifying outcomes is a prerequisite for deciding which reporting differences matter.",
+     "E-F9": "The original human judgments provide the prespecified benchmark for detection accuracy.",
+     "E-F11": "The exploratory adjudicated estimate suggests what detection accuracy could be after correcting some reference labels."
+    },
+    "link_checked": true,
+    "link_doubts": {},
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_link_review": {
+     "Q-Q6": {
+      "decision": "keep",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 keep: Accurate misreporting detection is a positive answer on evaluating outcome reporting adherence."
+     },
+     "E-F1": {
+      "decision": "keep",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 weak: Accurate extraction is a prerequisite step, not misreporting detection itself."
+     },
+     "E-F2": {
+      "decision": "keep",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 weak: Accurate classification is an intermediate step toward detecting misreporting."
+     }
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    },
+    "link_stance": {
+     "Q-Q1": {
+      "stance": "supports",
+      "why": "Says accurate misreporting detection is achievable, so LLM checking is practical."
+     },
+     "Q-Q4": {
+      "stance": "supports",
+      "why": "Says LLMs could detect misreporting accurately enough, a positive answer."
+     },
+     "Q-Q6": {
+      "stance": "supports",
+      "why": "Says LLMs can examine outcome reporting accurately, a positive answer."
+     },
+     "Q-Q9": {
+      "stance": "supports",
+      "why": "Says LLMs could detect misreporting accurately enough, a positive answer."
+     },
+     "E-F1": {
+      "stance": "supports",
+      "why": "Reliable extraction is a base step for accurate misreporting detection."
+     },
+     "E-F2": {
+      "stance": "supports",
+      "why": "Sound classification is a needed step for detecting misreporting."
+     },
+     "E-F9": {
+      "stance": "supports",
+      "why": "Fairly high accuracy and sensitivity support accurate misreporting detection."
+     },
+     "E-F11": {
+      "stance": "supports",
+      "why": "Very high accuracy supports detection accurate enough for review."
+     }
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 99,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C4",
+    "details": [
+     {
+      "detail": "LLM workflows could detect clinical trial outcome misreporting accurately enough to support review",
+      "verdict": "supported",
+      "words": "The primary practical implication of this work is that a highly-accurate system for automated examination and detection of outcome (mis)reporting is, in principle, achievable; could support pre-review editorial checks, peer review, or post-publication monitoring."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "content verified by JP"
+  },
+  "C-C5": {
+   "node": {
+    "id": "C-C5",
+    "type": "CLM",
+    "source_id": "C5",
+    "statement": "LLM workflows may cost little enough per report to support trial outcome checks at scale.",
+    "quote": "At an average 414 cost of about 6 USD per paper, RegCheck may offer a scalable and practical tool to 415 support more transparent and reliable clinical trial reporting.",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q5",
+     "Q-Q10"
+    ],
+    "supports": [
+     "E-F12"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim addresses whether running costs make automated outcome checks practical at scale.",
+     "Q-Q5": "The claim interprets the measured per-report cost in terms of scalability.",
+     "Q-Q10": "The claim addresses whether per-report running costs might allow wider use.",
+     "E-F12": "The measured average cost per report is the basis for the scalability claim."
+    },
+    "link_checked": true,
+    "link_doubts": {},
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_link_review": {
+     "E-F1": {
+      "decision": "remove",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 remove: Extraction accuracy says nothing about cost per report."
+     },
+     "E-F2": {
+      "decision": "remove",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 remove: Classification accuracy does not bear on cost or scalability."
+     },
+     "E-F9": {
+      "decision": "remove",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 remove: Misreporting accuracy is unrelated to cost per paper."
+     },
+     "E-F11": {
+      "decision": "remove",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 remove: Revised accuracy figures do not address cost."
+     }
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    },
+    "link_stance": {
+     "Q-Q1": {
+      "stance": "supports",
+      "why": "Low cost per report makes LLM checking practical, a positive answer."
+     },
+     "Q-Q5": {
+      "stance": "supports",
+      "why": "Gives a low per-report cost, answering the cost question as affordable."
+     },
+     "Q-Q10": {
+      "stance": "supports",
+      "why": "Gives a low per-report cost, answering the cost question as affordable."
+     },
+     "E-F1": {
+      "stance": "supports",
+      "why": "A working extraction step fits a tool cheap enough to use at scale; the link is indirect."
+     },
+     "E-F2": {
+      "stance": "supports",
+      "why": "A working classification step fits a tool cheap enough to use at scale; the link is indirect."
+     },
+     "E-F9": {
+      "stance": "supports",
+      "why": "A working check at this accuracy fits a tool usable at scale; the link is indirect."
+     },
+     "E-F11": {
+      "stance": "supports",
+      "why": "High accuracy makes the low-cost tool worth using at scale; the link is indirect."
+     },
+     "E-F12": {
+      "stance": "supports",
+      "why": "The reported cost per report is low, matching the claim."
+     }
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 89,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C5",
+    "details": [
+     {
+      "detail": "LLM workflows may cost little enough per report to support trial outcome checks at scale",
+      "verdict": "supported",
+      "words": "At an average cost of about 6 USD per paper, RegCheck may offer a scalable and practical tool to support more transparent and reliable clinical trial reporting."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "content verified by JP"
+  },
+  "V-V1": {
+   "node": {
+    "id": "V-V1",
+    "type": "CVT",
+    "source_id": "V1",
+    "limitation": "The results come from an unreviewed working paper and may change.",
+    "quote": "Note: this is a working paper. Results are subject to change.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10",
+     "E-F11",
+     "E-F12",
+     "E-F13"
+    ],
+    "link_reasons": {
+     "E-F1": "The extraction benchmark is provisional.",
+     "E-F2": "The overall classification benchmark is provisional.",
+     "E-F3": "The primary outcome classification results are provisional.",
+     "E-F4": "The secondary outcome classification results are provisional.",
+     "E-F5": "The non-prespecified outcome classification results are provisional.",
+     "E-F6": "The reported confusion matrix may change.",
+     "E-F7": "The comparison by document type may change.",
+     "E-F8": "The comparison of protocol subsets may change.",
+     "E-F9": "The original misreporting accuracy estimate is provisional.",
+     "E-F10": "The discrepancy adjudication tally is provisional.",
+     "E-F11": "The post-adjudication accuracy estimate is provisional.",
+     "E-F12": "The reported running cost is provisional.",
+     "E-F13": "The account of the analyzed sample may change."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 65,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V1",
+    "details": [
+     {
+      "detail": "The results come from an unreviewed working paper and may change",
+      "verdict": "supported",
+      "words": "Note: this is a working paper. Results are subject to change; The manuscript is an un-peer-reviewed working paper"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "content verified by JP"
+  },
+  "V-V2": {
+   "node": {
+    "id": "V-V2",
+    "type": "CVT",
+    "source_id": "V2",
+    "limitation": "The authors audited only disagreements, which could inflate the unregistered post-adjudication accuracy estimate.",
+    "quote": "Readers should note in any case that our registered primary outcome for RQ3 is the pre-adjudicated accuracy, and this post-adjudicated accuracy should thus be interpreted cautiously as an additional unregistered outcome in any case.",
+    "applies_to": [
+     "E-F10",
+     "E-F11"
+    ],
+    "link_reasons": {
+     "E-F10": "The adjudication tally describes disagreements and does not establish how often both sides were right.",
+     "E-F11": "The revised accuracy estimate could be too high because agreements were not checked."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 113,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V2",
+    "details": [
+     {
+      "detail": "The authors audited only disagreements, which could inflate the unregistered post-adjudication accuracy estimate",
+      "verdict": "supported",
+      "words": "Post-adjudication RQ3 accuracy was an unregistered outcome subject to upward discrepant analysis bias because only disagreeing cases (not agreeing cases) were audited; this post-adjudicated accuracy should thus be interpreted cautiously as an additional unregistered outcome"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "content verified by JP"
+  },
+  "V-V3": {
+   "node": {
+    "id": "V-V3",
+    "type": "CVT",
+    "source_id": "V3",
+    "limitation": "Downstream accuracy benchmarks excluded outcomes that had already failed an earlier workflow step.",
+    "quote": "216 keeping with our registration, this analysis was restricted to outcomes that had been 217 correctly identified (i.e., RQ1) and appropriately classified (i.e., RQ2).",
+    "applies_to": [
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F9",
+     "E-F11"
+    ],
+    "link_reasons": {
+     "E-F2": "Overall classification accuracy excludes outcomes not found by both the workflow and human reviewers.",
+     "E-F3": "Primary outcome classification excludes outcomes not found by both the workflow and human reviewers.",
+     "E-F4": "Secondary outcome classification excludes outcomes not found by both the workflow and human reviewers.",
+     "E-F5": "Non-prespecified outcome classification excludes outcomes not found by both sides.",
+     "E-F9": "The detection benchmark excludes outcomes that failed extraction or classification.",
+     "E-F11": "Adjudication does not restore outcomes excluded for extraction or classification errors."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 98,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V3",
+    "details": [
+     {
+      "detail": "Downstream accuracy benchmarks excluded outcomes that had already failed an earlier workflow step",
+      "verdict": "supported",
+      "words": "RQ2 was restricted to mutually extracted outcomes and RQ3 was restricted to outcomes correctly extracted and classified, excluding upstream errors from downstream accuracy denominators; this analysis was restricted to outcomes that had been correctly identified (i.e., RQ1) and appropriately classified (i.e., RQ2)."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "content verified by JP"
+  },
+  "V-V4": {
+   "node": {
+    "id": "V-V4",
+    "type": "CVT",
+    "source_id": "V4",
+    "limitation": "The workflow did not reliably read some trial protocols and could not read one Letter-format report.",
+    "quote": "Future work must 401 also tackle the ingestion issues which appear to arise in the case of a small number of 402 protocols; or alternatively, constrain the scope of RegCheck’s use to registrations only.",
+    "applies_to": [
+     "E-F2",
+     "E-F7",
+     "E-F8",
+     "E-F13"
+    ],
+    "link_reasons": {
+     "E-F2": "Overall classification accuracy includes the effects of failures to read source documents.",
+     "E-F7": "The registration and protocol comparison reflects differences in document processing as well as classification.",
+     "E-F8": "The authors linked the unusually low accuracy in the outlier protocols to problems reading those documents.",
+     "E-F13": "Document processing failures removed material from the analyzed trial sample."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 100,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V4",
+    "details": [
+     {
+      "detail": "The workflow did not reliably read some trial protocols and could not read one Letter-format report",
+      "verdict": "supported",
+      "words": "Document ingestion and parsing failures occurred for a subset of protocols and a Letter-format paper; Future work must also tackle the ingestion issues which appear to arise in the case of a small number of protocols"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "content verified by JP"
+  },
+  "V-V5": {
+   "node": {
+    "id": "V-V5",
+    "type": "CVT",
+    "source_id": "V5",
+    "limitation": "The benchmark used decade-old trials that may not reflect current reporting practices.",
+    "quote": "First, COMPare, although highly rigorous, was conducted 371 on trials from 10 years ago, and may not necessarily reflect how outcomes are reported 372 and discussed today.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F9",
+     "E-F11"
+    ],
+    "link_reasons": {
+     "E-F1": "Current trial documents may present outcomes differently, limiting transfer of the extraction result.",
+     "E-F2": "Current reporting practices may affect how easily outcome categories can be assigned.",
+     "E-F9": "Detection accuracy on older reports may not carry over to current reports.",
+     "E-F11": "Adjudication does not address whether the benchmark reflects current reporting practices."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 86,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V5",
+    "details": [
+     {
+      "detail": "The benchmark used decade-old trials that may not reflect current reporting practices",
+      "verdict": "supported",
+      "words": "First, COMPare, although highly rigorous, was conducted on trials from 10 years ago, and may not necessarily reflect how outcomes are reported and discussed today."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "content verified by JP"
+  },
+  "V-V6": {
+   "node": {
+    "id": "V-V6",
+    "type": "CVT",
+    "source_id": "V6",
+    "limitation": "The benchmark used CONSORT 2010 rather than the current reporting guidance.",
+    "quote": "In addition, COMPare (and thus RegCheck) focused specifically on 373 adherence to CONSORT 2010 guidance, which differs in some ways to current CONSORT 374 . CC-BY 4.0",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F9",
+     "E-F11"
+    ],
+    "link_reasons": {
+     "E-F1": "The extracted outcome set reflects a benchmark built for the older guidance.",
+     "E-F2": "The outcome labels were evaluated in an audit designed around the older guidance.",
+     "E-F9": "The original detection benchmark does not establish accuracy under current guidance.",
+     "E-F11": "The revised detection estimate still applies to judgments under the older guidance."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 75,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V6",
+    "details": [
+     {
+      "detail": "The benchmark used CONSORT 2010 rather than the current reporting guidance",
+      "verdict": "supported",
+      "words": "COMPare (and thus RegCheck) focused specifically on adherence to CONSORT 2010 guidance, which differs in some ways to current CONSORT 2025 guidance."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "content verified by JP"
+  },
+  "V-V7": {
+   "node": {
+    "id": "V-V7",
+    "type": "CVT",
+    "source_id": "V7",
+    "limitation": "Trials from a small set of high-impact general medical journals may not represent the wider trial literature.",
+    "quote": "Another limitation was that the 377 sample was restricted to a specific corpus of trials from high impact journals and may not 378 fully represent the broader clinical trial literature.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F9",
+     "E-F11",
+     "E-F12"
+    ],
+    "link_reasons": {
+     "E-F1": "Outcome extraction was not benchmarked across the wider range of trial reports.",
+     "E-F2": "Classification accuracy may not transfer to reports from other journals.",
+     "E-F9": "The original detection estimate may not generalize beyond the sampled journals.",
+     "E-F11": "The adjudicated estimate remains limited to the sampled journals.",
+     "E-F12": "The average cost reflects the mix of reports and source documents in this journal sample."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 109,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V7",
+    "details": [
+     {
+      "detail": "Trials from a small set of high-impact general medical journals may not represent the wider trial literature",
+      "verdict": "supported",
+      "words": "The corpus was limited to trials from five high-impact general medical journals; sample was restricted to a specific corpus of trials from high impact journals and may not fully represent the broader clinical trial literature."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "content verified by JP"
+  },
+  "V-V8": {
+   "node": {
+    "id": "V-V8",
+    "type": "CVT",
+    "source_id": "V8",
+    "limitation": "The findings apply to the tested GPT-5.1 workflow at high reasoning effort, not to other setups.",
+    "quote": "As such, the results reported here are specifically applicable 381 to the use of GPT-5.1 on high reasoning effort, and should not be generalized beyond this.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F9",
+     "E-F11",
+     "E-F12"
+    ],
+    "link_reasons": {
+     "E-F1": "Other models or settings may extract a different share of outcomes.",
+     "E-F2": "The classification estimate does not establish performance for other models or settings.",
+     "E-F9": "The original detection benchmark applies to the tested workflow settings.",
+     "E-F11": "The adjusted accuracy estimate does not establish performance for other workflow settings.",
+     "E-F12": "The running cost reflects the tested setup and may differ under other settings."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 96,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V8",
+    "details": [
+     {
+      "detail": "The findings apply to the tested GPT-5.1 workflow at high reasoning effort, not to other setups",
+      "verdict": "supported",
+      "words": "As such, the results reported here are specifically applicable to the use of GPT-5.1 on high reasoning effort, and should not be generalized beyond this."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "content verified by JP"
+  },
+  "V-V9": {
+   "node": {
+    "id": "V-V9",
+    "type": "CVT",
+    "source_id": "V9",
+    "limitation": "Without a per-report cost breakdown, the average obscures the higher cost of checking trials against protocols.",
+    "quote": "Although we do not have a breakdown of the specific per-paper costs, it should be 303 noted that those papers which used protocols (rather than trial registrations) will have had 304 a much higher average cost:",
+    "applies_to": [
+     "E-F12"
+    ],
+    "link_reasons": {
+     "E-F12": "The pooled average cannot show how much more protocol-based checks cost than registration-based checks."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 111,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V9",
+    "details": [
+     {
+      "detail": "Without a per-report cost breakdown, the average obscures the higher cost of checking trials against protocols",
+      "verdict": "supported",
+      "words": "Although we do not have a breakdown of the specific per-paper costs, it should be noted that those papers which used protocols (rather than trial registrations) will have had a much higher average cost:"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "content verified by JP"
+  },
+  "V-V10": {
+   "node": {
+    "id": "V-V10",
+    "type": "CVT",
+    "source_id": "V10",
+    "limitation": "The benchmark does not establish that automated outcome checks can replace human judgment in editorial review.",
+    "quote": "We would like to caveat that the deployment of such a solution should not, 389 under any circumstances, be used in place of human judgement.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F9",
+     "E-F11"
+    ],
+    "link_reasons": {
+     "E-F1": "Finding trial outcomes does not establish that editorial judgment can be delegated.",
+     "E-F2": "Correctly classifying outcomes does not establish that human oversight is unnecessary.",
+     "E-F9": "Agreement with human judgments is not evidence that editorial review can be automated without oversight.",
+     "E-F11": "The adjudicated estimate does not test what happens when users rely on the workflow without checking its calls."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 110,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V10",
+    "details": [
+     {
+      "detail": "The benchmark does not establish that automated outcome checks can replace human judgment in editorial review",
+      "verdict": "partly",
+      "words": "We would like to caveat that the deployment of such a solution should not, under any circumstances, be used in place of human judgement. (The authors state a normative caveat that the tool should never replace human judgment, rather than only that the benchmark does not establish replacement.)"
+     }
+    ],
+    "overall": "minor",
+    "fix": "State that the authors caution automated outcome checks should not be used in place of human judgment in editorial or peer review."
+   },
+   "status": "content verified by JP"
+  },
+  "V-V11": {
+   "node": {
+    "id": "V-V11",
+    "type": "CVT",
+    "source_id": "V11",
+    "limitation": "The developer of the workflow conducted the initial review of misreporting disagreements.",
+    "quote": "JC is the developer of RegCheck. All other authors declare no conflict of interest.",
+    "applies_to": [
+     "E-F10",
+     "E-F11"
+    ],
+    "link_reasons": {
+     "E-F10": "The initial review that informed the adjudication tally was not independent of the workflow developer.",
+     "E-F11": "The revised accuracy estimate relies on adjudication in which the workflow developer took part."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 89,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V11",
+    "details": [
+     {
+      "detail": "The developer of the workflow conducted the initial review of misreporting disagreements",
+      "verdict": "supported",
+      "words": "JC is the developer of RegCheck; The lead author (JC), who conducted the initial manual discrepancy adjudication, is the developer of RegCheck."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "content verified by JP"
+  }
+ }
+}

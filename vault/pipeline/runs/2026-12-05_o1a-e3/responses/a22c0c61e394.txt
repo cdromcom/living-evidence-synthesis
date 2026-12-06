@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "signal": "tripod-5a",
+      "rating": "fully",
+      "page": 7,
+      "quote_start": "We then repeated the test with 12 models",
+      "quote_end": "this period were included (Supplementary Table 3).",
+      "locator": "Results, LLMs identify inserted errors in clinical trial manuscripts published in 2026",
+      "reason": "The paper identifies the historical benchmark and the three initial 2026 trial reports, and describes the publication window and selection criteria for the 55 additional reports, with a trial list and search records identified in the supplement."
+    },
+    {
+      "signal": "tripod-5e",
+      "rating": "partial",
+      "page": 7,
+      "quote_start": "Opus 5, Fable 5 and Opus 5.5",
+      "quote_end": "were tested on the subset of three trials only.",
+      "locator": "Results, LLMs identify inserted errors in clinical trial manuscripts published in 2026",
+      "reason": "The paper discloses unequal evaluation coverage and labels the three-trial results separately, but it does not explain why those models were tested only on the subset or reconcile the reported control-review count with the stated design."
+    },
+    {
+      "signal": "tripod-6d",
+      "rating": "fully",
+      "page": 6,
+      "quote_start": "Two models acting as blinded judges scored each review",
+      "quote_end": "and 0.94 to 0.97 on the 2026 trials).",
+      "locator": "Figure 1 legend, panel a",
+      "reason": "The output is a written manuscript review, which two blinded judges convert to item-level scores of 1, 0.5, or 0 against a fixed answer key."
+    },
+    {
+      "signal": "tripod-8c",
+      "rating": "fully",
+      "page": 4,
+      "quote_start": "Two advanced language models (Fable 5 and Opus 5)",
+      "quote_end": "scored each review against a fixed answer key.",
+      "locator": "Results, Study design and validation",
+      "reason": "The paper identifies both primary annotators by model and version and specifies their role as blinded judges; no human annotators scored the model reviews."
+    },
+    {
+      "signal": "tripod-15",
+      "rating": "not-applicable",
+      "page": 17,
+      "quote_start": "This study did not involve human participants",
+      "quote_end": "involve human participants or identifiable personal data.",
+      "locator": "Ethics statement",
+      "reason": "The study used published reports and historical aggregate review results, with no direct involvement of patients, the public, or end users."
+    },
+    {
+      "signal": "tripod-18",
+      "rating": "not-reported",
+      "page": 15,
+      "quote_start": "The results also reflect the prompts, reasoning settings",
+      "quote_end": "the prompts, reasoning settings and serving environments tested.",
+      "locator": "Discussion, Limitations",
+      "reason": "The paper acknowledges that results depend on the tested settings and serving environments but does not state whether model versions changed during the study or how updates or drift were monitored or handled."
+    }
+  ]
+}

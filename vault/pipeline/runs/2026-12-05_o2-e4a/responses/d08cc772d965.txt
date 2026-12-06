@@ -1,0 +1,470 @@
+{
+  "findings": [
+    {
+      "id": "F1",
+      "found": true,
+      "P": "Scientific abstracts from the multidisciplinary AI4Science benchmark.",
+      "I": "End-to-end conclusion extraction and causal classification by the evaluated LLMs using the Basic prompt.",
+      "R": "Adjudicated human causal/non-causal labels.",
+      "D": "Whether the abstract's main conclusion asserts a causal relationship.",
+      "T": "Not reported",
+      "context": "Results, Section 4.1. The Basic column is compared across models; this is not a comparison of each model's best prompt.",
+      "statement": "Gemini 3.1 Pro had the highest Basic-prompt weighted F1, followed by Claude Opus 4.6 and the two open-weight models, Llama and Qwen.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Weighted F1","value":"0.853","unit":"proportion","pdf_page":4,"table_or_figure":"Table 1","row":"Gemini 3.1 Pro","column":"Basic"},
+        {"outcome":"accuracy","measure":"Weighted F1","value":"0.834","unit":"proportion","pdf_page":4,"table_or_figure":"Table 1","row":"Claude Opus 4.6","column":"Basic"},
+        {"outcome":"accuracy","measure":"Weighted F1","value":"0.831","unit":"proportion","pdf_page":4,"table_or_figure":"Table 1","row":"Llama 3.3 70B (*)","column":"Basic"},
+        {"outcome":"accuracy","measure":"Weighted F1","value":"0.830","unit":"proportion","pdf_page":4,"table_or_figure":"Table 1","row":"Qwen 3.5 397B (*)","column":"Basic"},
+        {"outcome":"accuracy","measure":"Weighted F1","value":"0.820","unit":"proportion","pdf_page":4,"table_or_figure":"Table 1","row":"Claude Sonnet 4.5","column":"Basic"},
+        {"outcome":"accuracy","measure":"Weighted F1","value":"0.810","unit":"proportion","pdf_page":4,"table_or_figure":"Table 1","row":"GPT-4o","column":"Basic"},
+        {"outcome":"accuracy","measure":"Weighted F1","value":"0.805","unit":"proportion","pdf_page":4,"table_or_figure":"Table 1","row":"GPT-5","column":"Basic"},
+        {"outcome":"accuracy","measure":"Weighted F1","value":"0.799","unit":"proportion","pdf_page":4,"table_or_figure":"Table 1","row":"GPT-4o mini","column":"Basic"}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text":"Model Basic FS CoT SR","pdf_page":4},
+        {"text":"Gemini 3.1 Pro 0.853 0.828 0.843 0.845","pdf_page":4},
+        {"text":"Claude Opus 4.6 0.834 0.836 0.835 0.846","pdf_page":4},
+        {"text":"Llama 3.3 70B (*) 0.831 0.825 0.830 0.813","pdf_page":4},
+        {"text":"Qwen 3.5 397B (*) 0.830 0.836 0.825 0.776","pdf_page":4}
+      ],
+      "notes": "The task and models are described on PDF page 3; the values are in Table 1 on PDF page 4."
+    },
+    {
+      "id": "F4",
+      "found": true,
+      "P": "Scientific abstracts from the multidisciplinary benchmark.",
+      "I": "All evaluated end-to-end LLM and prompt configurations.",
+      "R": "Adjudicated human causal/non-causal labels.",
+      "D": "Whether an abstract's main conclusion is causal.",
+      "T": "Not reported",
+      "context": "Appendix B, Table B.1. The extrema are across both models and prompts.",
+      "statement": "GPT-4o mini with Self-Refinement had the lowest accuracy and macro F1. Gemini 3.1 Pro with Basic prompting had the highest values on both metrics.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Accuracy (minimum)","value":"0.698","unit":"proportion","pdf_page":13,"table_or_figure":"Table B.1","row":"GPT-4o mini / SR","column":"Accuracy"},
+        {"outcome":"accuracy","measure":"Accuracy (maximum)","value":"0.853","unit":"proportion","pdf_page":13,"table_or_figure":"Table B.1","row":"Gemini 3.1 Pro / Basic","column":"Accuracy"},
+        {"outcome":"accuracy","measure":"Macro F1 (minimum)","value":"0.644","unit":"proportion","pdf_page":13,"table_or_figure":"Table B.1","row":"GPT-4o mini / SR","column":"F1(Macro)"},
+        {"outcome":"accuracy","measure":"Macro F1 (maximum)","value":"0.808","unit":"proportion","pdf_page":13,"table_or_figure":"Table B.1","row":"Gemini 3.1 Pro / Basic","column":"F1(Macro)"}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text":"Model Prompt Accuracy F1(Yes) F1(No) F1(Macro) F1(Weighted)","pdf_page":13},
+        {"text":"SR 0.698 0.783 0.505 0.644 0.711","pdf_page":13},
+        {"text":"Basic 0.853 0.901 0.715 0.808 0.853","pdf_page":13}
+      ],
+      "notes": "The extrema come from the Accuracy and F1(Macro) columns, not the weighted F1 column."
+    },
+    {
+      "id": "F5",
+      "found": true,
+      "P": "Scientific abstracts from the multidisciplinary benchmark.",
+      "I": "End-to-end LLM predictions under Basic prompting, evaluated by bootstrap resampling.",
+      "R": "Adjudicated human causal/non-causal labels.",
+      "D": "Whether an abstract's main conclusion is causal.",
+      "T": "Not reported",
+      "context": "Appendix B.2 and Table B.3. The intervals are from resampling abstracts with replacement.",
+      "statement": "The confidence intervals for weighted F1 overlap among the top Basic-prompt configurations.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Weighted F1 95% CI","value":"[0.831, 0.874]","unit":"proportion","pdf_page":13,"table_or_figure":"Table B.3","row":"Gemini 3.1 Pro","column":"Weighted F1 [95% CI]"},
+        {"outcome":"accuracy","measure":"Weighted F1 95% CI","value":"[0.810, 0.860]","unit":"proportion","pdf_page":13,"table_or_figure":"Table B.3","row":"Claude Opus 4.6","column":"Weighted F1 [95% CI]"},
+        {"outcome":"accuracy","measure":"Weighted F1 95% CI","value":"[0.806, 0.855]","unit":"proportion","pdf_page":13,"table_or_figure":"Table B.3","row":"Llama 3.3 70B","column":"Weighted F1 [95% CI]"},
+        {"outcome":"accuracy","measure":"Weighted F1 95% CI","value":"[0.805, 0.856]","unit":"proportion","pdf_page":13,"table_or_figure":"Table B.3","row":"Qwen 3.5 397B","column":"Weighted F1 [95% CI]"},
+        {"outcome":"accuracy","measure":"Weighted F1 95% CI","value":"[0.794, 0.844]","unit":"proportion","pdf_page":13,"table_or_figure":"Table B.3","row":"Claude Sonnet 4.5","column":"Weighted F1 [95% CI]"},
+        {"outcome":"accuracy","measure":"Weighted F1 95% CI","value":"[0.788, 0.833]","unit":"proportion","pdf_page":13,"table_or_figure":"Table B.3","row":"GPT-4o","column":"Weighted F1 [95% CI]"},
+        {"outcome":"accuracy","measure":"Weighted F1 95% CI","value":"[0.777, 0.830]","unit":"proportion","pdf_page":13,"table_or_figure":"Table B.3","row":"GPT-5","column":"Weighted F1 [95% CI]"},
+        {"outcome":"accuracy","measure":"Weighted F1 95% CI","value":"[0.777, 0.826]","unit":"proportion","pdf_page":13,"table_or_figure":"Table B.3","row":"GPT-4o mini","column":"Weighted F1 [95% CI]"}
+      ],
+      "numbers": [
+        {"label":"Bootstrap resamples","value":"1000","unit":"resamples","pdf_page":12,"table_or_figure":"","row":"","column":""}
+      ],
+      "spans": [
+        {"text":"1,000 resamples with replacement over the 1,000-","pdf_page":12},
+        {"text":"Gemini 3.1 Pro 0.853 [0.831, 0.874]","pdf_page":13},
+        {"text":"Claude Opus 4.6 0.834 [0.810, 0.860]","pdf_page":13},
+        {"text":"Llama 3.3 70B 0.831 [0.806, 0.855]","pdf_page":13}
+      ],
+      "notes": "These are per-model intervals, not intervals for pairwise differences."
+    },
+    {
+      "id": "F6",
+      "found": true,
+      "P": "Scientific abstracts with human-adjudicated causal and non-causal labels.",
+      "I": "End-to-end LLM evaluation under Basic prompting.",
+      "R": "Adjudicated human causal/non-causal labels.",
+      "D": "Whether an abstract's main conclusion is causal.",
+      "T": "Not reported",
+      "context": "Results, Section 4.2 and Table 2. F1 is reported separately for the causal and non-causal classes.",
+      "statement": "Every model scored higher on causal-class F1 than on non-causal-class F1. Gemini had the highest F1 in both classes, and GPT-5 had the lowest non-causal F1.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Causal F1 (minimum, tied)","value":"0.867","unit":"proportion","pdf_page":6,"table_or_figure":"Table 2","row":"GPT-4o","column":"Basic / F1C"},
+        {"outcome":"accuracy","measure":"Causal F1 (minimum, tied)","value":"0.867","unit":"proportion","pdf_page":6,"table_or_figure":"Table 2","row":"GPT-4o mini","column":"Basic / F1C"},
+        {"outcome":"accuracy","measure":"Causal F1 (maximum)","value":"0.901","unit":"proportion","pdf_page":6,"table_or_figure":"Table 2","row":"Gemini 3.1 Pro","column":"Basic / F1C"},
+        {"outcome":"accuracy","measure":"Non-causal F1 (minimum)","value":"0.581","unit":"proportion","pdf_page":6,"table_or_figure":"Table 2","row":"GPT-5","column":"Basic / F1NC"},
+        {"outcome":"accuracy","measure":"Non-causal F1 (maximum)","value":"0.715","unit":"proportion","pdf_page":6,"table_or_figure":"Table 2","row":"Gemini 3.1 Pro","column":"Basic / F1NC"},
+        {"outcome":"accuracy","measure":"Causal minus non-causal F1 gap (minimum)","value":"0.186","unit":"proportion","pdf_page":5,"table_or_figure":"","row":"","column":""},
+        {"outcome":"accuracy","measure":"Causal minus non-causal F1 gap (maximum)","value":"0.303","unit":"proportion","pdf_page":5,"table_or_figure":"","row":"","column":""}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text":"0.186 for Gemini to 0.303 for GPT-5.","pdf_page":5},
+        {"text":"Gemini 3.1 Pro 0.901 0.715 29.2 9.6","pdf_page":6},
+        {"text":"GPT-5 0.884 0.581 51.5 6.5","pdf_page":6}
+      ],
+      "notes": "The minimum causal-class F1 is a tie at the displayed precision."
+    },
+    {
+      "id": "F7",
+      "found": true,
+      "P": "Human-labeled non-causal abstracts for the false-positive rates; human-labeled causal abstracts for the missed rate.",
+      "I": "End-to-end LLM predictions under Basic prompting.",
+      "R": "Adjudicated human causal/non-causal labels.",
+      "D": "Incorrectly assigning a causal label to a non-causal conclusion, or missing a causal conclusion.",
+      "T": "Not reported",
+      "context": "Results, Section 4.2 and Table 2. FPR is conditional on a human non-causal label.",
+      "statement": "Gemini had the lowest Basic-prompt false-positive rate. GPT-5 had the highest false-positive rate and the lowest missed rate.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"False-positive rate","value":"29.2","unit":"%","pdf_page":6,"table_or_figure":"Table 2","row":"Gemini 3.1 Pro","column":"Basic / FPR"},
+        {"outcome":"accuracy","measure":"False-positive rate","value":"31.9","unit":"%","pdf_page":6,"table_or_figure":"Table 2","row":"GPT-4o","column":"Basic / FPR"},
+        {"outcome":"accuracy","measure":"False-positive rate","value":"39.9","unit":"%","pdf_page":6,"table_or_figure":"Table 2","row":"Claude Opus 4.6","column":"Basic / FPR"},
+        {"outcome":"accuracy","measure":"False-positive rate","value":"40.0","unit":"%","pdf_page":6,"table_or_figure":"Table 2","row":"Llama 3.3 70B","column":"Basic / FPR"},
+        {"outcome":"accuracy","measure":"False-positive rate","value":"40.8","unit":"%","pdf_page":6,"table_or_figure":"Table 2","row":"GPT-4o mini","column":"Basic / FPR"},
+        {"outcome":"accuracy","measure":"False-positive rate","value":"43.1","unit":"%","pdf_page":6,"table_or_figure":"Table 2","row":"Qwen 3.5 397B","column":"Basic / FPR"},
+        {"outcome":"accuracy","measure":"False-positive rate","value":"44.5","unit":"%","pdf_page":6,"table_or_figure":"Table 2","row":"Claude Sonnet 4.5","column":"Basic / FPR"},
+        {"outcome":"accuracy","measure":"False-positive rate","value":"51.5","unit":"%","pdf_page":6,"table_or_figure":"Table 2","row":"GPT-5","column":"Basic / FPR"},
+        {"outcome":"accuracy","measure":"Missed rate (minimum)","value":"6.5","unit":"%","pdf_page":6,"table_or_figure":"Table 2","row":"GPT-5","column":"Basic / Miss"},
+        {"outcome":"accuracy","measure":"False-positive rate 95% CI","value":"[23.7, 34.6]","unit":"%","pdf_page":13,"table_or_figure":"Table B.3","row":"Gemini 3.1 Pro","column":"FPR (%) [95% CI]"},
+        {"outcome":"accuracy","measure":"False-positive rate 95% CI","value":"[45.8, 57.5]","unit":"%","pdf_page":13,"table_or_figure":"Table B.3","row":"GPT-5","column":"FPR (%) [95% CI]"}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text":"Gemini 3.1 Pro 0.901 0.715 29.2 9.6","pdf_page":6},
+        {"text":"GPT-4o 0.867 0.647 31.9 14.9","pdf_page":6},
+        {"text":"Claude Sonnet 4.5 0.888 0.625 44.5 7.7","pdf_page":6},
+        {"text":"GPT-5 0.884 0.581 51.5 6.5","pdf_page":6},
+        {"text":"29.2 [23.7, 34.6]","pdf_page":13}
+      ],
+      "notes": "For Gemini's FPR interval, the prose gives an upper bound of 34.5% on PDF page 5; the table gives 34.6% on PDF page 13. The table value is reported."
+    },
+    {
+      "id": "F8",
+      "found": true,
+      "P": "Scientific abstracts from the multidisciplinary benchmark.",
+      "I": "Few-Shot prompting compared with Basic prompting for the same end-to-end models.",
+      "R": "Adjudicated human causal/non-causal labels.",
+      "D": "Whether an abstract's main conclusion is causal, with emphasis on false-positive causal labels.",
+      "T": "Not reported",
+      "context": "Results, Section 4.3 and Table 2. Changes are Few-Shot minus Basic.",
+      "statement": "Few-Shot prompting reduced false-positive rates for every model. Claude Sonnet had the largest reduction and Llama the smallest. Mean weighted F1 declined slightly.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Mean ΔFPR (FS vs Basic)","value":"-13.3","unit":"percentage points","pdf_page":5,"table_or_figure":"","row":"","column":""},
+        {"outcome":"accuracy","measure":"ΔFPR","value":"-9.2","unit":"percentage points","pdf_page":6,"table_or_figure":"Table 2","row":"Gemini 3.1 Pro","column":"FS / ΔFPR"},
+        {"outcome":"accuracy","measure":"ΔFPR","value":"-13.1","unit":"percentage points","pdf_page":6,"table_or_figure":"Table 2","row":"GPT-4o","column":"FS / ΔFPR"},
+        {"outcome":"accuracy","measure":"ΔFPR","value":"-12.4","unit":"percentage points","pdf_page":6,"table_or_figure":"Table 2","row":"Claude Opus 4.6","column":"FS / ΔFPR"},
+        {"outcome":"accuracy","measure":"ΔFPR","value":"-1.5","unit":"percentage points","pdf_page":6,"table_or_figure":"Table 2","row":"Llama 3.3 70B","column":"FS / ΔFPR"},
+        {"outcome":"accuracy","measure":"ΔFPR","value":"-16.2","unit":"percentage points","pdf_page":6,"table_or_figure":"Table 2","row":"Qwen 3.5 397B","column":"FS / ΔFPR"},
+        {"outcome":"accuracy","measure":"ΔFPR","value":"-28.0","unit":"percentage points","pdf_page":6,"table_or_figure":"Table 2","row":"Claude Sonnet 4.5","column":"FS / ΔFPR"},
+        {"outcome":"accuracy","measure":"ΔFPR","value":"-11.2","unit":"percentage points","pdf_page":6,"table_or_figure":"Table 2","row":"GPT-4o mini","column":"FS / ΔFPR"},
+        {"outcome":"accuracy","measure":"ΔFPR","value":"-15.0","unit":"percentage points","pdf_page":6,"table_or_figure":"Table 2","row":"GPT-5","column":"FS / ΔFPR"},
+        {"outcome":"accuracy","measure":"Mean Δ weighted F1 (FS vs Basic)","value":"-0.007","unit":"proportion","pdf_page":5,"table_or_figure":"","row":"","column":""},
+        {"outcome":"accuracy","measure":"Mean Δ non-causal F1 (FS vs Basic)","value":"+0.026","unit":"proportion","pdf_page":5,"table_or_figure":"","row":"","column":""}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text":"positives by an average of 13.3 percentage points,","pdf_page":5},
+        {"text":"(mean ∆ = +0.026, Table B.1)","pdf_page":5},
+        {"text":"(mean ∆ = −0.007)","pdf_page":5},
+        {"text":"Claude Sonnet 4.5 0.888 0.625 44.5 7.7 +0.002 −28.0","pdf_page":6},
+        {"text":"Llama 3.3 70B 0.892 0.655 40.0 8.1 −0.006 −1.5","pdf_page":6}
+      ],
+      "notes": "The mean changes are reported in the prose. The prose says six models improve non-causal F1; at the displayed precision in Table B.1 on PDF page 13, five improve and GPT-4o is unchanged."
+    },
+    {
+      "id": "F9",
+      "found": true,
+      "P": "Scientific abstracts from the multidisciplinary benchmark.",
+      "I": "Chain-of-Thought prompting compared with Basic prompting for the same end-to-end models.",
+      "R": "Adjudicated human causal/non-causal labels.",
+      "D": "Whether an abstract's main conclusion is causal.",
+      "T": "Not reported",
+      "context": "Results, Section 4.3 and Table 2. Changes are Chain-of-Thought minus Basic.",
+      "statement": "Chain-of-Thought improved weighted F1 for Claude Opus and GPT-4o, but not consistently across models. Claude Sonnet's false-positive rate fell while its missed rate increased.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Δ weighted F1 (CoT vs Basic)","value":"+0.001","unit":"proportion","pdf_page":6,"table_or_figure":"Table 2","row":"Claude Opus 4.6","column":"CoT / ΔF1,w"},
+        {"outcome":"accuracy","measure":"Δ weighted F1 (CoT vs Basic)","value":"+0.017","unit":"proportion","pdf_page":6,"table_or_figure":"Table 2","row":"GPT-4o","column":"CoT / ΔF1,w"},
+        {"outcome":"accuracy","measure":"Δ weighted F1 (CoT vs Basic)","value":"-0.019","unit":"proportion","pdf_page":6,"table_or_figure":"Table 2","row":"Claude Sonnet 4.5","column":"CoT / ΔF1,w"},
+        {"outcome":"accuracy","measure":"ΔFPR (CoT vs Basic)","value":"-30.7","unit":"percentage points","pdf_page":6,"table_or_figure":"Table 2","row":"Claude Sonnet 4.5","column":"CoT / ΔFPR"},
+        {"outcome":"accuracy","measure":"Missed rate (Basic)","value":"7.7","unit":"%","pdf_page":6,"table_or_figure":"Table 2","row":"Claude Sonnet 4.5","column":"Basic / Miss"},
+        {"outcome":"accuracy","measure":"Missed rate (CoT)","value":"0.236","unit":"proportion","pdf_page":5,"table_or_figure":"","row":"","column":""}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text":"its missed rate triples from 0.077","pdf_page":5},
+        {"text":"under Basic to 0.236 under CoT (see Table B.1).","pdf_page":5},
+        {"text":"Claude Opus 4.6 0.895 0.665 39.9 7.4 +0.002 −12.4 +0.001 −5.4","pdf_page":6},
+        {"text":"Claude Sonnet 4.5 0.888 0.625 44.5 7.7 +0.002 −28.0 −0.019 −30.7","pdf_page":6}
+      ],
+      "notes": "The prose on PDF page 5 gives +0.002 for the Claude Opus CoT weighted-F1 change; Table 2 gives +0.001 on PDF page 6. The table value is reported. The Sonnet CoT missed rate is stated in the prose; the cited Table B.1 does not contain a missed-rate column."
+    },
+    {
+      "id": "F10",
+      "found": true,
+      "P": "Scientific abstracts from the multidisciplinary benchmark.",
+      "I": "Self-Refinement: a second pass verifies the Basic label and flips it if judged incorrect.",
+      "R": "Adjudicated human causal/non-causal labels for performance; first-pass model labels for flip rate.",
+      "D": "Whether an abstract's main conclusion is causal.",
+      "T": "Not reported",
+      "context": "Results, Section 4.3 and Table 2. Performance changes are Self-Refinement minus Basic; flip rate is the share of first-pass labels reversed.",
+      "statement": "Self-Refinement sharply reduced Qwen's false-positive rate but lowered its weighted F1. GPT-5's false-positive rate increased, while GPT-4o mini flipped labels most often without changing its net false-positive rate.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"ΔFPR (SR vs Basic)","value":"-32.7","unit":"percentage points","pdf_page":6,"table_or_figure":"Table 2","row":"Qwen 3.5 397B","column":"SR / ΔFPR"},
+        {"outcome":"consistency","measure":"Flip rate","value":"27.4","unit":"%","pdf_page":6,"table_or_figure":"Table 2","row":"Qwen 3.5 397B","column":"SR / Flip"},
+        {"outcome":"accuracy","measure":"Δ weighted F1 (SR vs Basic)","value":"-0.054","unit":"proportion","pdf_page":6,"table_or_figure":"Table 2","row":"Qwen 3.5 397B","column":"SR / ΔF1,w"},
+        {"outcome":"accuracy","measure":"ΔFPR (SR vs Basic)","value":"+8.1","unit":"percentage points","pdf_page":6,"table_or_figure":"Table 2","row":"GPT-5","column":"SR / ΔFPR"},
+        {"outcome":"consistency","measure":"Flip rate","value":"7.5","unit":"%","pdf_page":6,"table_or_figure":"Table 2","row":"GPT-5","column":"SR / Flip"},
+        {"outcome":"accuracy","measure":"Δ weighted F1 (SR vs Basic)","value":"-0.014","unit":"proportion","pdf_page":6,"table_or_figure":"Table 2","row":"GPT-5","column":"SR / ΔF1,w"},
+        {"outcome":"accuracy","measure":"ΔFPR (SR vs Basic)","value":"0.0","unit":"percentage points","pdf_page":6,"table_or_figure":"Table 2","row":"GPT-4o mini","column":"SR / ΔFPR"},
+        {"outcome":"consistency","measure":"Flip rate","value":"40.1","unit":"%","pdf_page":6,"table_or_figure":"Table 2","row":"GPT-4o mini","column":"SR / Flip"},
+        {"outcome":"accuracy","measure":"Δ weighted F1 (SR vs Basic)","value":"-0.088","unit":"proportion","pdf_page":6,"table_or_figure":"Table 2","row":"GPT-4o mini","column":"SR / ΔF1,w"}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text":"−0.054 −32.7 27.4","pdf_page":6},
+        {"text":"−0.014 +8.1 7.5","pdf_page":6},
+        {"text":"−0.088 0.0 40.1","pdf_page":6}
+      ],
+      "notes": "A zero change in false-positive rate does not mean that no labels changed."
+    },
+    {
+      "id": "F13",
+      "found": true,
+      "P": "Benchmark abstracts and their human-annotated conclusions.",
+      "I": "Basic-prompt LLM classification from human-annotated conclusions, compared with end-to-end extraction and classification.",
+      "R": "Adjudicated human causal/non-causal labels. The human conclusion text is an input in the classification-only arm.",
+      "D": "Whether the main conclusion is causal.",
+      "T": "Not reported",
+      "context": "Results, Section 4.4 and Appendix Table B.2.",
+      "statement": "Weighted F1 was lower with human-annotated conclusions than in the end-to-end setting for every evaluated LLM, and the mean declined.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Mean weighted F1 (end-to-end)","value":"0.823","unit":"proportion","pdf_page":13,"table_or_figure":"Table B.2","row":"Mean","column":"E2E"},
+        {"outcome":"accuracy","measure":"Mean weighted F1 (classification-only)","value":"0.801","unit":"proportion","pdf_page":13,"table_or_figure":"Table B.2","row":"Mean","column":"HA input"},
+        {"outcome":"accuracy","measure":"Mean Δ weighted F1 (HA vs E2E)","value":"-0.022","unit":"proportion","pdf_page":13,"table_or_figure":"Table B.2","row":"Mean","column":"∆"}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text":"by 0.022 on average across the eight LLMs.","pdf_page":7},
+        {"text":"Model E2E HA input ∆","pdf_page":13},
+        {"text":"Mean 0.823 0.801 −0.022","pdf_page":13}
+      ],
+      "notes": "The comparison changes the model input; it does not independently establish why performance falls."
+    },
+    {
+      "id": "F14",
+      "found": true,
+      "P": "Benchmark abstracts with human-annotated main conclusions.",
+      "I": "Basic-prompt LLM conclusion extraction and rule-based extraction heuristics.",
+      "R": "Human-annotated conclusion text, compared with extracted text using SBERT cosine similarity.",
+      "D": "How closely an extracted conclusion matches the human-annotated conclusion.",
+      "T": "Not reported",
+      "context": "Results, Section 4.4 and Appendix Table B.6. The comparison concerns extraction, not causal-label classification.",
+      "statement": "Qwen had the highest mean SBERT cosine similarity. The best rule-based extractor selected the final portion of the abstract and scored below every LLM on mean similarity.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Mean SBERT cosine similarity","value":"0.782","unit":"proportion","pdf_page":14,"table_or_figure":"Table B.6","row":"Qwen 3.5 397B","column":"Cos."},
+        {"outcome":"accuracy","measure":"Proportion with SBERT cosine similarity ≥0.7","value":"0.786","unit":"proportion","pdf_page":14,"table_or_figure":"Table B.6","row":"Qwen 3.5 397B","column":"≥0.7"},
+        {"outcome":"accuracy","measure":"Mean SBERT cosine similarity","value":"0.686","unit":"proportion","pdf_page":14,"table_or_figure":"Table B.6","row":"Last 30% of abstract","column":"Cos."},
+        {"outcome":"accuracy","measure":"Proportion with SBERT cosine similarity ≥0.7","value":"0.512","unit":"proportion","pdf_page":14,"table_or_figure":"Table B.6","row":"Last 30% of abstract","column":"≥0.7"},
+        {"outcome":"accuracy","measure":"Difference in mean SBERT cosine similarity (best LLM minus best heuristic)","value":"+0.096","unit":"proportion","pdf_page":14,"table_or_figure":"","row":"","column":""}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text":"Qwen 3.5 397B 0.782 0.786","pdf_page":14},
+        {"text":"Last 30% of abstract 0.686 0.512","pdf_page":14},
+        {"text":"the best heuristic (last 30% of abstract) by 0.096 in","pdf_page":14}
+      ],
+      "notes": "SBERT cosine similarity is a proxy for extraction quality, not a direct measure of causal-content preservation."
+    },
+    {
+      "id": "F15",
+      "found": true,
+      "P": "Human-annotated conclusions from the benchmark abstracts.",
+      "I": "Fine-tuned SciBERT and TF-IDF classifiers compared with Basic-prompt LLMs on classification-only inputs.",
+      "R": "Adjudicated human causal/non-causal labels.",
+      "D": "Whether the supplied human-annotated conclusion is causal.",
+      "T": "Not reported",
+      "context": "Results, Section 4.4 and Table 3. The classifiers receive human-annotated conclusions rather than performing extraction.",
+      "statement": "Fine-tuned SciBERT achieved the highest weighted and non-causal F1 in the classification-only comparison. Gemini had the highest weighted F1 among the LLMs. TF-IDF Logistic Regression and SVM both exceeded GPT-4o mini on weighted F1.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Weighted F1","value":"0.842","unit":"proportion","pdf_page":6,"table_or_figure":"Table 3","row":"SciBERT (fine-tuned)","column":"F1,w"},
+        {"outcome":"accuracy","measure":"Non-causal F1","value":"0.682","unit":"proportion","pdf_page":6,"table_or_figure":"Table 3","row":"SciBERT (fine-tuned)","column":"F1NC"},
+        {"outcome":"accuracy","measure":"Weighted F1","value":"0.820","unit":"proportion","pdf_page":6,"table_or_figure":"Table 3","row":"Gemini 3.1 Pro","column":"F1,w"},
+        {"outcome":"accuracy","measure":"Non-causal F1","value":"0.665","unit":"proportion","pdf_page":6,"table_or_figure":"Table 3","row":"Gemini 3.1 Pro","column":"F1NC"},
+        {"outcome":"accuracy","measure":"Weighted F1","value":"0.749","unit":"proportion","pdf_page":6,"table_or_figure":"Table 3","row":"GPT-4o mini","column":"F1,w"},
+        {"outcome":"accuracy","measure":"Weighted F1","value":"0.778","unit":"proportion","pdf_page":6,"table_or_figure":"Table 3","row":"TF-IDF + LogReg","column":"F1,w"},
+        {"outcome":"accuracy","measure":"Weighted F1","value":"0.775","unit":"proportion","pdf_page":6,"table_or_figure":"Table 3","row":"TF-IDF + SVM","column":"F1,w"},
+        {"outcome":"accuracy","measure":"Weighted F1","value":"0.734","unit":"proportion","pdf_page":6,"table_or_figure":"Table 3","row":"TF-IDF + RandomForest","column":"F1,w"}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text":"SciBERT (fine-tuned) 0.842 0.682 0.358","pdf_page":6},
+        {"text":"Gemini 3.1 Pro 0.820 0.665 0.300","pdf_page":6},
+        {"text":"GPT-4o mini 0.749 0.630 0.127","pdf_page":6},
+        {"text":"TF-IDF + LogReg 0.778 0.571 0.427","pdf_page":6},
+        {"text":"TF-IDF + SVM 0.775 0.552 0.469","pdf_page":6}
+      ],
+      "notes": "The SciBERT result is for classification only, not conclusion extraction or the end-to-end task."
+    },
+    {
+      "id": "F16",
+      "found": true,
+      "P": "Human-annotated conclusions labeled non-causal in the benchmark.",
+      "I": "Fine-tuned SciBERT, Basic-prompt LLMs, and TF-IDF classifiers in the classification-only setting.",
+      "R": "Adjudicated human causal/non-causal labels.",
+      "D": "Incorrectly labeling a human-annotated non-causal conclusion as causal.",
+      "T": "Not reported",
+      "context": "Results, Section 4.4 and Table 3. These false-positive rates are proportions, not percentages.",
+      "statement": "SciBERT had the highest weighted F1 but a higher false-positive rate than every LLM except GPT-5. GPT-4o mini had the lowest false-positive rate; all TF-IDF baselines had higher rates than SciBERT.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"False-positive rate","value":"0.358","unit":"proportion","pdf_page":6,"table_or_figure":"Table 3","row":"SciBERT (fine-tuned)","column":"FPR"},
+        {"outcome":"accuracy","measure":"False-positive rate","value":"0.127","unit":"proportion","pdf_page":6,"table_or_figure":"Table 3","row":"GPT-4o mini","column":"FPR"},
+        {"outcome":"accuracy","measure":"False-positive rate","value":"0.192","unit":"proportion","pdf_page":6,"table_or_figure":"Table 3","row":"GPT-4o","column":"FPR"},
+        {"outcome":"accuracy","measure":"False-positive rate","value":"0.239","unit":"proportion","pdf_page":6,"table_or_figure":"Table 3","row":"Claude Sonnet 4.5","column":"FPR"},
+        {"outcome":"accuracy","measure":"False-positive rate","value":"0.254","unit":"proportion","pdf_page":6,"table_or_figure":"Table 3","row":"Qwen 3.5 397B","column":"FPR"},
+        {"outcome":"accuracy","measure":"False-positive rate","value":"0.265","unit":"proportion","pdf_page":6,"table_or_figure":"Table 3","row":"Claude Opus 4.6","column":"FPR"},
+        {"outcome":"accuracy","measure":"False-positive rate","value":"0.300","unit":"proportion","pdf_page":6,"table_or_figure":"Table 3","row":"Gemini 3.1 Pro","column":"FPR"},
+        {"outcome":"accuracy","measure":"False-positive rate","value":"0.308","unit":"proportion","pdf_page":6,"table_or_figure":"Table 3","row":"Llama 3.3 70B","column":"FPR"},
+        {"outcome":"accuracy","measure":"False-positive rate","value":"0.396","unit":"proportion","pdf_page":6,"table_or_figure":"Table 3","row":"GPT-5","column":"FPR"},
+        {"outcome":"accuracy","measure":"False-positive rate","value":"0.427","unit":"proportion","pdf_page":6,"table_or_figure":"Table 3","row":"TF-IDF + LogReg","column":"FPR"},
+        {"outcome":"accuracy","measure":"False-positive rate","value":"0.469","unit":"proportion","pdf_page":6,"table_or_figure":"Table 3","row":"TF-IDF + SVM","column":"FPR"},
+        {"outcome":"accuracy","measure":"False-positive rate","value":"0.750","unit":"proportion","pdf_page":6,"table_or_figure":"Table 3","row":"TF-IDF + RandomForest","column":"FPR"}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text":"SciBERT (fine-tuned) 0.842 0.682 0.358","pdf_page":6},
+        {"text":"GPT-4o mini 0.749 0.630 0.127","pdf_page":6},
+        {"text":"GPT-4o 0.800 0.667 0.192","pdf_page":6},
+        {"text":"Claude Sonnet 4.5 0.799 0.654 0.239","pdf_page":6},
+        {"text":"GPT-5 0.799 0.611 0.396","pdf_page":6}
+      ],
+      "notes": "Lower false-positive rates alone do not establish better performance across both classes."
+    },
+    {
+      "id": "F19",
+      "found": true,
+      "P": "A discipline-stratified subset of the benchmark abstracts.",
+      "I": "Direct Yes/No classification by GPT-5, Claude Opus 4.6, Gemini 3.1 Pro, and Qwen 3.5 397B without a conclusion-extraction step.",
+      "R": "Adjudicated human causal/non-causal labels.",
+      "D": "Whether the abstract reports a causal conclusion.",
+      "T": "Not reported",
+      "context": "Results, Section 4.5, and Appendix B.7. This was a robustness check on the two-stage pipeline.",
+      "statement": "GPT-5 still had the highest false-positive rate in direct classification, while Qwen was described as the most balanced. The qualitative ordering persisted without an extraction step.",
+      "metrics": [],
+      "numbers": [
+        {"label":"Abstracts in the direct-classification subset","value":"200","unit":"abstracts","pdf_page":7,"table_or_figure":"","row":"","column":""}
+      ],
+      "spans": [
+        {"text":"classified 200 randomly\nsampled abstracts as causal or non-causal without","pdf_page":7},
+        {"text":"with GPT-5 remaining the most biased and Qwen\nthe most calibrated.","pdf_page":7},
+        {"text":"est false positives rate, whereas Qwen achieves\nthe most balanced classification.","pdf_page":15}
+      ],
+      "notes": "Numeric per-model results: Not reported. Section 4.5 points to Appendix B.7, but Appendix B.7 also gives only a qualitative comparison. Table B.7 is about the separate persistent-false-positive case study."
+    },
+    {
+      "id": "F20",
+      "found": true,
+      "P": "Benchmark abstracts grouped by scientific discipline.",
+      "I": "End-to-end LLM predictions aggregated across model–prompt configurations within each discipline.",
+      "R": "Adjudicated human causal/non-causal labels.",
+      "D": "Whether an abstract's main conclusion is causal.",
+      "T": "Not reported",
+      "context": "Results, Section 5 and Figure 1. Each box summarizes configurations within one discipline, not a pooled score for a discipline cluster.",
+      "statement": "Several biomedical disciplines had the highest median weighted F1 and comparatively compact interquartile ranges. Several physical-science disciplines had lower medians and wider variation.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Median weighted F1 (highest-performing biomedical disciplines)","value":"approaching or exceeding 0.9","unit":"proportion","pdf_page":8,"table_or_figure":"Figure 1 and accompanying prose","row":"Selected biomedical disciplines (separate boxes)","column":"Weighted F-1 Score (median)"}
+      ],
+      "numbers": [
+        {"label":"Model–prompt configurations per discipline box","value":"32","unit":"configurations","pdf_page":8,"table_or_figure":"Figure 1 caption","row":"","column":""}
+      ],
+      "spans": [
+        {"text":"achieve the highest median weighted F1 scores,","pdf_page":8},
+        {"text":"or exceeding 0.9 across model-prompt","pdf_page":8},
+        {"text":"Each box aggregates 32 model–prompt\nconfigurations (8 models × 4 prompting strategies).","pdf_page":8}
+      ],
+      "notes": "The paper describes medians as approaching or exceeding the threshold. It does not report an exact pooled biomedical median or claim that every biomedical discipline exceeds it."
+    },
+    {
+      "id": "F21",
+      "found": true,
+      "P": "Human-labeled non-causal abstracts in the biomedical and physical/chemical discipline clusters.",
+      "I": "End-to-end LLM predictions across model–prompt configurations, summarized by discipline cluster.",
+      "R": "Adjudicated human non-causal labels.",
+      "D": "Correct rejection of a causal label for a non-causal conclusion.",
+      "T": "Not reported",
+      "context": "Results, Section 5. Specificity is non-causal recall. The cluster means are reported in prose.",
+      "statement": "Mean specificity was higher in biomedical disciplines than in physical and chemical disciplines. The authors report that the corresponding sensitivity gap was smaller.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Mean specificity (biomedical disciplines)","value":"0.669","unit":"proportion","pdf_page":9,"table_or_figure":"","row":"","column":""},
+        {"outcome":"accuracy","measure":"Mean specificity (physical and chemical disciplines)","value":"0.588","unit":"proportion","pdf_page":9,"table_or_figure":"","row":"","column":""}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text":"biomedical disciplines achieve mean specificity of","pdf_page":8},
+        {"text":"0.669 across model–prompt configurations,","pdf_page":9},
+        {"text":"0.588 for physical and chemical","pdf_page":9}
+      ],
+      "notes": "These are cluster-level means, not estimates for any single discipline."
+    },
+    {
+      "id": "F22",
+      "found": true,
+      "P": "Scientific abstracts sampled for the benchmark.",
+      "I": "One author's pre-adjudication causal/non-causal classification of each abstract.",
+      "R": "The other author's pre-adjudication classification. Neither is treated as a gold standard for agreement.",
+      "D": "Whether the abstract contains a causal conclusion.",
+      "T": "Pre-adjudication; elapsed time not reported.",
+      "context": "Dataset, Section 3. Disagreements were resolved by discussion after agreement was measured.",
+      "statement": "The two annotators achieved Cohen's κ of 0.638 before adjudication for the binary causal/non-causal classification.",
+      "metrics": [
+        {"outcome":"consistency","measure":"Cohen's kappa","value":"0.638","unit":"none","pdf_page":3,"table_or_figure":"","row":"","column":""}
+      ],
+      "numbers": [
+        {"label":"Authors annotating each abstract","value":"2","unit":"annotators","pdf_page":3,"table_or_figure":"","row":"","column":""}
+      ],
+      "spans": [
+        {"text":"Each abstract is annotated by two authors.","pdf_page":3},
+        {"text":"Pre-adjudication Cohen’s κ for the\ncausal/non-causal classification is 0.638, indicating","pdf_page":3}
+      ],
+      "notes": "The kappa is for the causal label, not agreement on the wording of the conclusion summaries."
+    },
+    {
+      "id": "F23",
+      "found": true,
+      "P": "Scientific abstracts sampled from the selected AI4Science discipline clusters.",
+      "I": "Not reported",
+      "R": "Final human consensus annotations.",
+      "D": "Causal versus non-causal main conclusion.",
+      "T": "Not reported",
+      "context": "Dataset, Section 3 and Appendix A, Table A.1. This is a dataset-composition finding, not a test-performance result.",
+      "statement": "The benchmark sampled the same number of abstracts per discipline. Causal conclusions were the majority overall, with the causal share lowest in Materials Science and highest in Organic Chemistry.",
+      "metrics": [],
+      "numbers": [
+        {"label":"Disciplines sampled","value":"20","unit":"disciplines","pdf_page":3,"table_or_figure":"","row":"","column":""},
+        {"label":"Abstracts sampled per discipline","value":"50","unit":"abstracts","pdf_page":12,"table_or_figure":"Table A.1 caption","row":"","column":""},
+        {"label":"Total benchmark size","value":"1000","unit":"abstracts","pdf_page":3,"table_or_figure":"","row":"","column":""},
+        {"label":"Causal abstracts","value":"740","unit":"abstracts","pdf_page":12,"table_or_figure":"Table A.1","row":"Total","column":"Causal"},
+        {"label":"Non-causal abstracts","value":"260","unit":"abstracts","pdf_page":12,"table_or_figure":"Table A.1","row":"Total","column":"Non-causal"},
+        {"label":"Causal share","value":"74.0","unit":"%","pdf_page":12,"table_or_figure":"Table A.1","row":"Total","column":"Causal %"},
+        {"label":"Non-causal share","value":"26.0","unit":"%","pdf_page":12,"table_or_figure":"","row":"","column":""},
+        {"label":"Minimum within-discipline causal share","value":"50","unit":"%","pdf_page":12,"table_or_figure":"Table A.1","row":"Materials Science","column":"Causal %"},
+        {"label":"Maximum within-discipline causal share","value":"98","unit":"%","pdf_page":12,"table_or_figure":"Table A.1","row":"Organic Chemistry","column":"Causal %"},
+        {"label":"Non-causal abstracts in the discipline with the highest causal share","value":"1","unit":"abstracts","pdf_page":12,"table_or_figure":"Table A.1","row":"Organic Chemistry","column":"Non-causal"}
+      ],
+      "spans": [
+        {"text":"50 abstracts per discipline, yielding 1,000 abstracts","pdf_page":3},
+        {"text":"26.0 % (n=260) non-causal.","pdf_page":12},
+        {"text":"Materials Science 25 25 50","pdf_page":12},
+        {"text":"Organic Chemistry 49 1 98","pdf_page":12},
+        {"text":"Total 740 260 74.0","pdf_page":12}
+      ],
+      "notes": "Performance metrics: Not reported for this finding. These are sample counts and label proportions, not estimates of causal-claim prevalence in all scientific literature."
+    }
+  ]
+}

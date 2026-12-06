@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F4",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The evaluation column headers and the accuracy metric label are not visible.",
+      "reason": "The complete RF-1gram (tf-idf) TRAIN row matches the quote and shows all five percentages in the stated order."
+    }
+  ]
+}

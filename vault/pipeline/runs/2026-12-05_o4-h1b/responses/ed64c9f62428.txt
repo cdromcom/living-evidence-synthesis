@@ -1,0 +1,41 @@
+```json
+{
+  "id": "E-F23",
+  "numbers": [
+    {
+      "number": "5",
+      "found_in": "numbers_list",
+      "where": "Subset pairs = 5, Discussion text, p. 22"
+    },
+    {
+      "number": "0.591",
+      "found_in": "span",
+      "where": "highlighted span, Numbers list, and screenshot, p. 22"
+    },
+    {
+      "number": "0.476",
+      "found_in": "screenshot",
+      "where": "screenshot text immediately before the highlighted span, p. 22"
+    }
+  ],
+  "fidelity_problems": [
+    "F1 scores (0.591 vs. 0.476) placed after task-specific retrieval instead of the two prompting approaches",
+    "SPIRIT-CONSORT-TM attributed to the trial-report pairs instead of the task-specific retrieval system"
+  ],
+  "verdict": "corrected",
+  "corrected_statement": "An unnamed model checking 5 trial-report pairs scored higher when it found snippets first than when it answered from full text (F1 score 0.591 vs. 0.476), but still trailed task-specific SPIRIT-CONSORT-TM retrieval.",
+  "changes": [
+    {
+      "old": "5 SPIRIT-CONSORT-TM trial-report pairs",
+      "new": "5 trial-report pairs",
+      "reason": "SPIRIT-CONSORT-TM is the retrieval system, not the trial-report pairs"
+    },
+    {
+      "old": "answered from full text, but still trailed task-specific retrieval (F1 score 0.591 vs. 0.476).",
+      "new": "answered from full text (F1 score 0.591 vs. 0.476), but still trailed task-specific SPIRIT-CONSORT-TM retrieval.",
+      "reason": "attach F1 scores to the two prompting methods and name SPIRIT-CONSORT-TM as the retrieval system"
+    }
+  ],
+  "note": "Moved the F1 comparison (0.591 vs. 0.476; 0.476 is visible in the screenshot just before the highlighted span) to the two prompting methods and moved SPIRIT-CONSORT-TM to the retrieval system."
+}
+```

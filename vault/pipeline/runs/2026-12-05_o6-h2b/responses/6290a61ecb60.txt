@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F11",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "Column headers identifying the minimal prompt, the model and reviewer comparator, and the labels for weighted kappa and the 95% confidence interval.",
+      "reason": "The full highlighted quote matches, and the missing-outcome-data row shows 0.23 (0.02, 0.45), with a point estimate consistent with fair agreement."
+    }
+  ]
+}

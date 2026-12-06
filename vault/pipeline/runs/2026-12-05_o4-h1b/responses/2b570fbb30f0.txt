@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F17",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The exact number of examples in the comparator condition is not specified.",
+      "reason": "The full highlighted quote matches, identifies the 3-shot and 5-shot settings, and states that using more examples degraded overall performance without showing numerical results."
+    }
+  ]
+}

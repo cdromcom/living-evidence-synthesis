@@ -1,0 +1,114 @@
+{
+ "items": [
+  {
+   "label": "Table 1",
+   "kind": "table",
+   "num": "1",
+   "caption": "Accuracy, shown as percent, of the identification of risk of bias, using the ROBIS tool, for 4 LLM chatbots for a sample of systematic reviews (in comparison with human experts).",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Forero-et-al-2025-Automated-analyses-of-risk-of-/caption_crops/table1.png",
+   "page": 2,
+   "body": "Table 1. Accuracy, shown as percent, of the identification of risk of bias, using the ROBIS tool, for 4 LLM chatbots for a sample of systematic reviews (in comparison with human experts). LLM chatbot Domain 1 Domain 2 Domain 3 Domain 4 Overall Gemini 25 55 55 55 58 ChatGPT 15 50 25 25 38 DeepSeek 25 55 10 15 10 QWEN 20 15 25 35 0 Bold values show the accuracy for the overall ROBIS tool.",
+   "method": "text blocks after the caption (no table box found), plus footnote lines",
+   "ranks": {
+    "EmbeddingGemma 2": 2,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 2,
+   "decision": "matches"
+  },
+  {
+   "label": "Table 3",
+   "kind": "table",
+   "num": "3",
+   "caption": "Statistical analysis of the interrater reliability for the overall risk of bias, comparing the outputs of the LLM chatbots for ROBIS to the human experts (Krippendorff’s alpha and Cohen’s kappa).",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Forero-et-al-2025-Automated-analyses-of-risk-of-/caption_crops/table3.png",
+   "page": 3,
+   "body": "Table 3. Statistical analysis of the interrater reliability for the overall risk of bias, comparing the outputs of the LLM chatbots for ROBIS to the human experts (Krippendorff’s alpha and Cohen’s kappa). Comparison Krippendorff’s alpha Cohen’s kappa Gemini–Human experts 0.308 0.297 ChatGPT–Human experts 0.047 0.186 DeepSeek–Human experts −0.176 0.034 QWEN–Human experts −0.423 −0.042",
+   "method": "text blocks after the caption (no table box found), plus footnote lines",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Table 2",
+   "kind": "table",
+   "num": "2",
+   "caption": "Accuracy, shown as percent, of the critical appraisal, using the AMSTAR 2 tool, for 4 LLM chatbots for a sample of systematic reviews (in comparison with human experts).",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Forero-et-al-2025-Automated-analyses-of-risk-of-/caption_crops/table2.png",
+   "page": 3,
+   "body": "Table 2. Accuracy, shown as percent, of the critical appraisal, using the AMSTAR 2 tool, for 4 LLM chatbots for a sample of systematic reviews (in comparison with human experts). LLM chatbot Item 2 Item 4 Item 7 Item 9 Item 11 Item 13 Item 15 Overall Gemini 70 40 45 70 70 75 60 70 QWEN 65 50 60 90 55 85 30 70 ChatGPT 75 40 65 70 55 45 65 58 DeepSeek 65 50 45 75 75 80 80 30 Bold values show the accuracy for the overall AMSTAR 2 tool.",
+   "method": "text blocks after the caption (no table box found), plus footnote lines",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 1",
+   "kind": "figure",
+   "num": "1",
+   "caption": "Overview of the performance of 4 free LLM chatbots for the automated analysis of risk of bias in systematic reviews, using the ROBIS tool. In comparison to results from human experts, green, red, and yellow colors highlight correct, incorrect, and partially correct responses, respectively.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Forero-et-al-2025-Automated-analyses-of-risk-of-/caption_crops/figure1.png",
+   "page": 3,
+   "body": "Figure 1. Overview of the performance of 4 free LLM chatbots for the automated analysis of risk of bias in systematic reviews, using the ROBIS tool. In comparison to results from human experts, green, red, and yellow colors highlight correct, incorrect, and partially correct responses, respectively.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Table 4",
+   "kind": "table",
+   "num": "4",
+   "caption": "Statistical analysis of the interrater reliability for the overall confidence in the results, comparing the outputs of the LLM chatbots for AMSTAR 2 to the human experts (Krippendorff’s alpha and Cohen’s kappa).",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Forero-et-al-2025-Automated-analyses-of-risk-of-/caption_crops/table4.png",
+   "page": 4,
+   "body": "Table 4. Statistical analysis of the interrater reliability for the overall confidence in the results, comparing the outputs of the LLM chatbots for AMSTAR 2 to the human experts (Krippendorff’s alpha and Cohen’s kappa). Comparison Krippendorff’s alpha Cohen’s kappa Gemini–Human experts 0.566 0.560 QWEN–Human experts 0.597 0.605 ChatGPT–Human experts 0.465 0.470 DeepSeek–Human experts 0.060 0.169",
+   "method": "text blocks after the caption (no table box found), plus footnote lines",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 2",
+   "kind": "figure",
+   "num": "2",
+   "caption": "Overview of the performance of 4 free LLM chatbots for the automated analysis of critical appraisal in systematic reviews, using the AMSTAR 2 tool. In comparison to results from human experts, green, red, and yellow colors highlight correct, incorrect, and partially correct responses, respectively.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Forero-et-al-2025-Automated-analyses-of-risk-of-/caption_crops/figure2.png",
+   "page": 4,
+   "body": "Figure 2. Overview of the performance of 4 free LLM chatbots for the automated analysis of critical appraisal in systematic reviews, using the AMSTAR 2 tool. In comparison to results from human experts, green, red, and yellow colors highlight correct, incorrect, and partially correct responses, respectively.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  }
+ ],
+ "untestable": [],
+ "summary": {
+  "items": 6,
+  "tested": 6,
+  "matches": 6,
+  "flagged": [],
+  "no_crop": []
+ }
+}

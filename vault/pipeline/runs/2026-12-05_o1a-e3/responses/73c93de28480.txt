@@ -1,0 +1,245 @@
+{
+  "findings": [
+    {
+      "id": "F1",
+      "found": true,
+      "P": "The full FLAWS benchmark of 713 modified ICML papers paired with inserted errors.",
+      "I": "Each of the five evaluated LLMs, prompted to return ranked excerpts containing serious errors from a modified PDF.",
+      "R": "Ground-truth excerpts for the inserted error, matched by word-level Levenshtein similarity or an LLM judge.",
+      "D": "Successful localization of the inserted error within the top ten candidate excerpts.",
+      "T": "Not reported",
+      "context": "The pooled results combine both insertion-model subsets. These are raw hit rates, not the adjusted logistic regression scores.",
+      "statement": "GPT 5 had the highest pooled top-ten identification accuracy (0.391), followed by DeepSeek Reasoner v3.1 (0.352), Grok 4 (0.234), Claude Sonnet 4.5 (0.215), and Gemini 2.5 Pro (0.198).",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Top-10 error identification accuracy","value":"0.391","unit":"proportion","pdf_page":14,"table_or_figure":"Table 5","row":"Both / GPT 5","column":"k=10"},
+        {"outcome":"accuracy","measure":"Top-10 error identification accuracy","value":"0.352","unit":"proportion","pdf_page":14,"table_or_figure":"Table 5","row":"Both / DeepSeek Reasoner v3.1","column":"k=10"},
+        {"outcome":"accuracy","measure":"Top-10 error identification accuracy","value":"0.234","unit":"proportion","pdf_page":14,"table_or_figure":"Table 5","row":"Both / Grok 4","column":"k=10"},
+        {"outcome":"accuracy","measure":"Top-10 error identification accuracy","value":"0.215","unit":"proportion","pdf_page":14,"table_or_figure":"Table 5","row":"Both / Claude Sonnet 4.5","column":"k=10"},
+        {"outcome":"accuracy","measure":"Top-10 error identification accuracy","value":"0.198","unit":"proportion","pdf_page":14,"table_or_figure":"Table 5","row":"Both / Gemini 2.5 Pro","column":"k=10"}
+      ],
+      "numbers": [
+        {"label":"Pooled benchmark size","value":"713","unit":"paper-error pairs","pdf_page":14,"table_or_figure":"Table 5","row":"Both","column":"Size"}
+      ],
+      "spans": [
+        {"text":"Over the whole benchmark, GPT 5 has the best performance, achieving an identification accuracy of 39.1% at k = 10.","pdf_page":13}
+      ],
+      "notes": "The pooled block includes results where the insertion and identification model are the same; the adjusted analysis in F2 excludes those results."
+    },
+    {
+      "id": "F2",
+      "found": true,
+      "P": "FLAWS paper-error identification outcomes, excluding evaluations in which the insertion and identification model were the same.",
+      "I": "The five identification LLMs compared using their aggregated logistic regression identification coefficients.",
+      "R": "Benchmark hit labels from matches to the inserted-error excerpts; Gemini 2.5 Pro is the reference insertion model in the regression.",
+      "D": "Relative ability to localize an inserted error across the evaluated candidate-list depths.",
+      "T": "Not reported",
+      "context": "The regression includes separate effects for insertion model and identification model. The reported identification score averages each model's fitted coefficients across candidate-list depths.",
+      "statement": "The adjusted identification scores rank GPT 5 first (2.10), followed by DeepSeek Reasoner v3.1 (1.90), Grok 4 (1.68), Claude Sonnet 4.5 (1.47), and Gemini 2.5 Pro (1.41).",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Aggregated logistic regression score β_j","value":"2.10","unit":"log-odds score","pdf_page":15,"table_or_figure":"Table 7(b)","row":"GPT 5","column":"β_j"},
+        {"outcome":"accuracy","measure":"Aggregated logistic regression score β_j","value":"1.90","unit":"log-odds score","pdf_page":15,"table_or_figure":"Table 7(b)","row":"DeepSeek Reasoner v3.1","column":"β_j"},
+        {"outcome":"accuracy","measure":"Aggregated logistic regression score β_j","value":"1.68","unit":"log-odds score","pdf_page":15,"table_or_figure":"Table 7(b)","row":"Grok 4","column":"β_j"},
+        {"outcome":"accuracy","measure":"Aggregated logistic regression score β_j","value":"1.47","unit":"log-odds score","pdf_page":15,"table_or_figure":"Table 7(b)","row":"Claude Sonnet 4.5","column":"β_j"},
+        {"outcome":"accuracy","measure":"Aggregated logistic regression score β_j","value":"1.41","unit":"log-odds score","pdf_page":15,"table_or_figure":"Table 7(b)","row":"Gemini 2.5 Pro","column":"β_j"}
+      ],
+      "numbers": [
+        {"label":"Bootstrap confidence interval for β_j","value":"[1.93, 2.29]","unit":"log-odds score","pdf_page":15,"table_or_figure":"Table 7(b)","row":"GPT 5","column":"95% CI"},
+        {"label":"Bootstrap confidence interval for β_j","value":"[1.71, 2.08]","unit":"log-odds score","pdf_page":15,"table_or_figure":"Table 7(b)","row":"DeepSeek Reasoner v3.1","column":"95% CI"},
+        {"label":"Bootstrap confidence interval for β_j","value":"[1.48, 1.86]","unit":"log-odds score","pdf_page":15,"table_or_figure":"Table 7(b)","row":"Grok 4","column":"95% CI"},
+        {"label":"Bootstrap confidence interval for β_j","value":"[1.26, 1.65]","unit":"log-odds score","pdf_page":15,"table_or_figure":"Table 7(b)","row":"Claude Sonnet 4.5","column":"95% CI"},
+        {"label":"Bootstrap confidence interval for β_j","value":"[1.01, 1.84]","unit":"log-odds score","pdf_page":15,"table_or_figure":"Table 7(b)","row":"Gemini 2.5 Pro","column":"95% CI"}
+      ],
+      "spans": [
+        {"text":"This subset excludes the identification results that used the same insertion and identification LLM to mitigate potential same model biases.","pdf_page":14},
+        {"text":"Overall error identification abilities of LLMs; higher values indicate better performance.","pdf_page":15}
+      ],
+      "notes": "The coefficient bullets on PDF page 13 swap the roles of β and γ relative to the equation on PDF page 14 and Tables 6 and 7 on PDF page 15. This extraction follows the equation and tables: β_j is the identification-model score. The ranking is by point estimate."
+    },
+    {
+      "id": "F5",
+      "found": true,
+      "P": "The main FLAWS benchmark of modified ICML papers.",
+      "I": "The five evaluated LLMs returning ranked candidate error excerpts.",
+      "R": "Ground-truth excerpts for the inserted errors.",
+      "D": "Successful localization of the inserted error.",
+      "T": "Not reported",
+      "context": "The authors distinguish relative model performance from absolute benchmark performance.",
+      "statement": "The authors recommend GPT 5 as the primary model for assisting peer review because it ranked highest overall, while noting that no tested model localized the inserted error in a majority of benchmark cases even with the full candidate allowance.",
+      "metrics": [],
+      "numbers": [
+        {"label":"Identification accuracy threshold not exceeded by any model","value":"50","unit":"percent","pdf_page":15,"table_or_figure":"Results prose","row":"","column":""}
+      ],
+      "spans": [
+        {"text":"For immediate deployment in peer review workflows, we recommend leveraging GPT 5 as the primary error identification LLM, since it demonstrates the strongest performance overall.","pdf_page":15},
+        {"text":"No model surpasses 50% identification accuracy.","pdf_page":15}
+      ],
+      "notes": "No separate metric was specified for F5. The threshold statement begins on PDF page 15 and continues on PDF page 16; the underlying accuracies are in Table 5 on PDF page 14. The deployment recommendation is not a measured peer-review outcome."
+    },
+    {
+      "id": "F6",
+      "found": true,
+      "P": "Candidate excerpt lists returned on the two insertion-model subsets of the main FLAWS benchmark.",
+      "I": "The five evaluated identification LLMs returning ranked error excerpts under the same maximum list-length instruction.",
+      "R": "Ground-truth inserted-error excerpts for the accuracy curves; no reference test is needed to count returned excerpts.",
+      "D": "How candidate-list length relates to the likelihood of locating the inserted error and to the number of excerpts a reviewer would need to check.",
+      "T": "Not reported",
+      "context": "The study uses candidate depth as a proxy for manual review effort; models were allowed to return fewer candidates than the maximum.",
+      "statement": "GPT 5 and DeepSeek Reasoner v3.1 typically returned more excerpts and continued to gain accuracy at larger candidate depths. Gemini 2.5 Pro plateaued around four candidates, whereas Grok 4 and Claude Sonnet 4.5 flattened around six. The authors prefer Grok 4 over DeepSeek Reasoner v3.1 when manual effort is limited.",
+      "metrics": [],
+      "numbers": [
+        {"label":"Median candidates","value":"5","unit":"excerpts","pdf_page":17,"table_or_figure":"Table 8","row":"Gemini 2.5 Pro insertion / Claude Sonnet 4.5 identification","column":"Median"},
+        {"label":"Median candidates","value":"9","unit":"excerpts","pdf_page":17,"table_or_figure":"Table 8","row":"Gemini 2.5 Pro insertion / DeepSeek Reasoner v3.1 identification","column":"Median"},
+        {"label":"Median candidates","value":"4","unit":"excerpts","pdf_page":17,"table_or_figure":"Table 8","row":"Gemini 2.5 Pro insertion / Gemini 2.5 Pro (insertion model) identification","column":"Median"},
+        {"label":"Median candidates","value":"9","unit":"excerpts","pdf_page":17,"table_or_figure":"Table 8","row":"Gemini 2.5 Pro insertion / GPT 5 identification","column":"Median"},
+        {"label":"Median candidates","value":"5","unit":"excerpts","pdf_page":17,"table_or_figure":"Table 8","row":"Gemini 2.5 Pro insertion / Grok 4 identification","column":"Median"},
+        {"label":"Median candidates","value":"5","unit":"excerpts","pdf_page":17,"table_or_figure":"Table 8","row":"GPT 5 insertion / Claude Sonnet 4.5 identification","column":"Median"},
+        {"label":"Median candidates","value":"9","unit":"excerpts","pdf_page":17,"table_or_figure":"Table 8","row":"GPT 5 insertion / DeepSeek Reasoner v3.1 identification","column":"Median"},
+        {"label":"Median candidates","value":"4","unit":"excerpts","pdf_page":17,"table_or_figure":"Table 8","row":"GPT 5 insertion / Gemini 2.5 Pro identification","column":"Median"},
+        {"label":"Median candidates","value":"9","unit":"excerpts","pdf_page":17,"table_or_figure":"Table 8","row":"GPT 5 insertion / GPT 5 (insertion model) identification","column":"Median"},
+        {"label":"Median candidates","value":"4","unit":"excerpts","pdf_page":17,"table_or_figure":"Table 8","row":"GPT 5 insertion / Grok 4 identification","column":"Median"},
+        {"label":"Approximate depth at which accuracy stabilizes","value":"4","unit":"candidates","pdf_page":16,"table_or_figure":"Figure 3(c); accompanying Results prose","row":"Gemini 2.5 Pro","column":"k"},
+        {"label":"Approximate depth at which accuracy flattens","value":"6","unit":"candidates","pdf_page":16,"table_or_figure":"Figure 3(a), Figure 3(d); accompanying Results prose","row":"Claude Sonnet 4.5 and Grok 4","column":"k"}
+      ],
+      "spans": [
+        {"text":"For Gemini 2.5 Pro, accuracy stabilizes almost completely by k = 4, while Grok 4 and Claude Sonnet 4.5 flatten around k = 6.","pdf_page":16},
+        {"text":"When manual effort is limited, Grok 4 is preferred over DeepSeek Reasoner v3.1.","pdf_page":16}
+      ],
+      "notes": "No separate metric was specified for F6. Table 8 shows that Grok 4's median depends on the insertion subset; the prose describes it as around five. Candidate counts are not measurements of reviewer time or cost."
+    },
+    {
+      "id": "F9",
+      "found": true,
+      "P": "The 253 identification judgments with human annotator agreement, restricted to cases in which both annotators deemed the inserted error valid.",
+      "I": "The automated identification evaluator, which counts a hit if either word-level Levenshtein matching or the LLM judge flags it.",
+      "R": "Consensus judgments from the human annotators.",
+      "D": "Whether the identification model successfully localized the inserted error.",
+      "T": "Not reported",
+      "context": "These statistics validate the automated evaluator against human judgments; they are not the identification accuracy of the candidate-generating LLMs.",
+      "statement": "The automated evaluator achieved Krippendorff's alpha of 0.93 against human consensus. For the identified class, its precision was 0.91 and its recall was 0.98.",
+      "metrics": [
+        {"outcome":"consistency","measure":"Krippendorff's alpha (automated vs human)","value":"0.93","unit":"none","pdf_page":13,"table_or_figure":"Section 5.1 prose","row":"","column":""},
+        {"outcome":"accuracy","measure":"Precision (Identified, label 1)","value":"0.91","unit":"proportion","pdf_page":13,"table_or_figure":"Table 4(a)","row":"1","column":"Precision"},
+        {"outcome":"accuracy","measure":"Recall (Identified, label 1)","value":"0.98","unit":"proportion","pdf_page":13,"table_or_figure":"Table 4(a)","row":"1","column":"Recall"},
+        {"outcome":"accuracy","measure":"Precision (Not identified, label 0)","value":"0.99","unit":"proportion","pdf_page":13,"table_or_figure":"Table 4(a)","row":"0","column":"Precision"},
+        {"outcome":"accuracy","measure":"Recall (Not identified, label 0)","value":"0.97","unit":"proportion","pdf_page":13,"table_or_figure":"Table 4(a)","row":"0","column":"Recall"}
+      ],
+      "numbers": [
+        {"label":"95% confidence interval for automated–human Krippendorff's alpha","value":"[0.89, 0.96]","unit":"none","pdf_page":13,"table_or_figure":"Section 5.1 prose","row":"","column":""},
+        {"label":"Identification judgments with annotator agreement","value":"253","unit":"judgments","pdf_page":13,"table_or_figure":"Section 5.1 prose","row":"","column":""},
+        {"label":"Identified-class support","value":"63","unit":"judgments","pdf_page":13,"table_or_figure":"Table 4(a)","row":"1","column":"Support"},
+        {"label":"Not-identified-class support","value":"190","unit":"judgments","pdf_page":13,"table_or_figure":"Table 4(a)","row":"0","column":"Support"}
+      ],
+      "spans": [
+        {"text":"To quantify overall agreement, we compute Krippendorff’s alpha between the automated metric and human annotators, obtaining α = 0.93 with a 95% confidence interval of [0.89, 0.96].","pdf_page":13},
+        {"text":"0 indicates it was not identified; 1 indicates the error was identified.","pdf_page":13}
+      ],
+      "notes": "Precision, recall, and support are taken directly from Table 4(a). The matrix in Table 4(b) is consistent with those values only if rows are human labels and columns are automated labels, the reverse of its displayed axis labels."
+    },
+    {
+      "id": "F10",
+      "found": true,
+      "P": "The 190 verified identification instances from a held-out set of peer-reviewed papers used to choose the evaluation metric.",
+      "I": "Word-level Levenshtein matching, an LLM judge, and the rule that accepts an identification if either method flags it.",
+      "R": "Manual inspection for the precision, recall, and F1 results; the two automated methods are compared directly for their mutual agreement.",
+      "D": "Whether any returned candidate excerpt corresponds to the inserted error.",
+      "T": "Not reported",
+      "context": "Appendix C compares the automated evaluators on papers that are not part of the main benchmark.",
+      "statement": "The two automated methods agreed on 88% of instances. Against manual inspection, accepting a match from either method gave the identified class a precision of 0.68, recall of 0.90, and F1 of 0.78.",
+      "metrics": [
+        {"outcome":"consistency","measure":"Agreement between Levenshtein and LLM-as-a-judge","value":"88","unit":"percent","pdf_page":31,"table_or_figure":"Appendix C prose","row":"","column":""},
+        {"outcome":"accuracy","measure":"Identified F1 (LLM OR Levenshtein)","value":"0.78","unit":"proportion","pdf_page":32,"table_or_figure":"Table 11","row":"Identified","column":"F1"},
+        {"outcome":"accuracy","measure":"Identified Recall (LLM OR Levenshtein)","value":"0.90","unit":"proportion","pdf_page":32,"table_or_figure":"Table 11","row":"Identified","column":"Recall"},
+        {"outcome":"accuracy","measure":"Identified Precision (LLM OR Levenshtein)","value":"0.68","unit":"proportion","pdf_page":32,"table_or_figure":"Table 11","row":"Identified","column":"Precision"},
+        {"outcome":"accuracy","measure":"Overall accuracy (LLM OR Levenshtein)","value":"0.88","unit":"proportion","pdf_page":32,"table_or_figure":"Table 11","row":"Accuracy","column":"F1"},
+        {"outcome":"accuracy","measure":"Identified F1 (Levenshtein alone)","value":"0.73","unit":"proportion","pdf_page":31,"table_or_figure":"Table 9","row":"Identified","column":"F1"},
+        {"outcome":"accuracy","measure":"Identified Recall (Levenshtein alone)","value":"0.79","unit":"proportion","pdf_page":31,"table_or_figure":"Table 9","row":"Identified","column":"Recall"},
+        {"outcome":"accuracy","measure":"Identified F1 (LLM judge alone)","value":"0.63","unit":"proportion","pdf_page":32,"table_or_figure":"Table 10","row":"Identified","column":"F1"},
+        {"outcome":"accuracy","measure":"Identified Recall (LLM judge alone)","value":"0.62","unit":"proportion","pdf_page":32,"table_or_figure":"Table 10","row":"Identified","column":"Recall"}
+      ],
+      "numbers": [
+        {"label":"Instances on which the two automated methods agree","value":"167","unit":"identification instances","pdf_page":31,"table_or_figure":"Appendix C prose","row":"","column":""},
+        {"label":"Verified identification instances","value":"190","unit":"identification instances","pdf_page":31,"table_or_figure":"Appendix C prose","row":"","column":""},
+        {"label":"Identified-class support","value":"42","unit":"identification instances","pdf_page":32,"table_or_figure":"Table 11","row":"Identified","column":"Support"}
+      ],
+      "spans": [
+        {"text":"Across the 190 error instances, we observe that 167 cases (88%) receive consistent predictions from both the Levenshtein-based method and the LLM-based method, indicating strong agreement between the two signals.","pdf_page":31},
+        {"text":"LLM OR Levenshtein vs manual (ground truth) error identification.","pdf_page":32}
+      ],
+      "notes": "The 88% mutual agreement between the automated methods is distinct from the combined method's 0.88 accuracy against manual labels. The combined rule improves identified-class recall and F1 over either method alone, but its overall accuracy ties Levenshtein alone at the reported precision."
+    },
+    {
+      "id": "F13",
+      "found": true,
+      "P": "FLAWS paper-error pairs in the three categories with model estimates in Appendix E.2: errors in assumption, errors in algorithm/proof, and incorrect or incomplete analysis.",
+      "I": "The five identification LLMs, compared using the aggregated identification coefficient β_j within each reported category.",
+      "R": "Ground-truth excerpts for inserted errors, grouped into categories assigned by the insertion model.",
+      "D": "Relative ability to localize an inserted error within a given error category.",
+      "T": "Not reported",
+      "context": "The authors do not report category-specific model estimates for the remaining error types because their samples were too small.",
+      "statement": "GPT 5 had the highest point estimate in every reported category. DeepSeek Reasoner v3.1 was second for errors in assumption and for incorrect or incomplete analysis; Grok 4 was second for errors in algorithm/proof.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"β_j (Errors in Assumption)","value":"1.68","unit":"log-odds score","pdf_page":34,"table_or_figure":"Table 15","row":"GPT 5","column":"β_j"},
+        {"outcome":"accuracy","measure":"β_j (Errors in Assumption)","value":"1.67","unit":"log-odds score","pdf_page":34,"table_or_figure":"Table 15","row":"DeepSeek Reasoner v3.1","column":"β_j"},
+        {"outcome":"accuracy","measure":"β_j (Errors in Assumption)","value":"1.32","unit":"log-odds score","pdf_page":34,"table_or_figure":"Table 15","row":"Claude Sonnet 4.5","column":"β_j"},
+        {"outcome":"accuracy","measure":"β_j (Errors in Assumption)","value":"1.30","unit":"log-odds score","pdf_page":34,"table_or_figure":"Table 15","row":"Grok 4","column":"β_j"},
+        {"outcome":"accuracy","measure":"β_j (Errors in Assumption)","value":"1.18","unit":"log-odds score","pdf_page":34,"table_or_figure":"Table 15","row":"Gemini 2.5 Pro","column":"β_j"},
+        {"outcome":"accuracy","measure":"β_j (Errors in Algorithm/Proof)","value":"2.17","unit":"log-odds score","pdf_page":34,"table_or_figure":"Table 16","row":"GPT 5","column":"β_j"},
+        {"outcome":"accuracy","measure":"β_j (Errors in Algorithm/Proof)","value":"1.51","unit":"log-odds score","pdf_page":34,"table_or_figure":"Table 16","row":"Grok 4","column":"β_j"},
+        {"outcome":"accuracy","measure":"β_j (Errors in Algorithm/Proof)","value":"1.42","unit":"log-odds score","pdf_page":34,"table_or_figure":"Table 16","row":"DeepSeek Reasoner v3.1","column":"β_j"},
+        {"outcome":"accuracy","measure":"β_j (Errors in Algorithm/Proof)","value":"1.23","unit":"log-odds score","pdf_page":34,"table_or_figure":"Table 16","row":"Claude Sonnet 4.5","column":"β_j"},
+        {"outcome":"accuracy","measure":"β_j (Errors in Algorithm/Proof)","value":"1.03","unit":"log-odds score","pdf_page":34,"table_or_figure":"Table 16","row":"Gemini 2.5 Pro","column":"β_j"},
+        {"outcome":"accuracy","measure":"β_j (Incorrect or Incomplete Analysis)","value":"6.59","unit":"log-odds score","pdf_page":35,"table_or_figure":"Table 17","row":"GPT 5","column":"β_j"},
+        {"outcome":"accuracy","measure":"β_j (Incorrect or Incomplete Analysis)","value":"5.58","unit":"log-odds score","pdf_page":35,"table_or_figure":"Table 17","row":"DeepSeek Reasoner v3.1","column":"β_j"},
+        {"outcome":"accuracy","measure":"β_j (Incorrect or Incomplete Analysis)","value":"4.77","unit":"log-odds score","pdf_page":35,"table_or_figure":"Table 17","row":"Grok 4","column":"β_j"},
+        {"outcome":"accuracy","measure":"β_j (Incorrect or Incomplete Analysis)","value":"4.68","unit":"log-odds score","pdf_page":35,"table_or_figure":"Table 17","row":"Gemini 2.5 Pro","column":"β_j"},
+        {"outcome":"accuracy","measure":"β_j (Incorrect or Incomplete Analysis)","value":"4.29","unit":"log-odds score","pdf_page":35,"table_or_figure":"Table 17","row":"Claude Sonnet 4.5","column":"β_j"}
+      ],
+      "numbers": [
+        {"label":"Errors in Assumption inserted by Gemini 2.5 Pro","value":"257","unit":"errors","pdf_page":34,"table_or_figure":"Table 15 caption","row":"","column":""},
+        {"label":"Errors in Assumption inserted by GPT 5","value":"104","unit":"errors","pdf_page":34,"table_or_figure":"Table 15 caption","row":"","column":""},
+        {"label":"Errors in Algorithm/Proof inserted by Gemini 2.5 Pro","value":"106","unit":"errors","pdf_page":34,"table_or_figure":"Table 16 caption","row":"","column":""},
+        {"label":"Errors in Algorithm/Proof inserted by GPT 5","value":"75","unit":"errors","pdf_page":34,"table_or_figure":"Table 16 caption","row":"","column":""},
+        {"label":"Incorrect or Incomplete Analysis errors inserted by Gemini 2.5 Pro","value":"54","unit":"errors","pdf_page":35,"table_or_figure":"Table 17 caption","row":"","column":""},
+        {"label":"Incorrect or Incomplete Analysis errors inserted by GPT 5","value":"43","unit":"errors","pdf_page":35,"table_or_figure":"Table 17 caption","row":"","column":""}
+      ],
+      "spans": [
+        {"text":"Error identification capabilities for Errors in Assumption for 257 Gemini 2.5 Pro and 104 GPT 5 errors.","pdf_page":34},
+        {"text":"Error identification capabilities for Errors in Algorithm/Proof for 106 Gemini 2.5 Pro and 75 GPT 5 errors.","pdf_page":34},
+        {"text":"Error identification capabilities for Incorrect or Incomplete Analysis for 54 Gemini 2.5 Pro and 43 GPT 5 errors.","pdf_page":35}
+      ],
+      "notes": "Appendix E.2 prose on PDF page 33 says DeepSeek follows GPT 5 in each reported category, but Table 16 ranks Grok 4 second and DeepSeek third for algorithm/proof errors. This extraction follows the tables."
+    },
+    {
+      "id": "F14",
+      "found": true,
+      "P": "The 623 source papers entering both insertion-model pipelines for the main FLAWS benchmark.",
+      "I": "The automated claim-invalidating error insertion and filtering pipelines using Gemini 2.5 Pro and GPT 5.",
+      "R": "The original LaTeX source for applying edits and the modified plus localized excerpts for internal identification; an independent reference test for the construction steps is not reported on the indicated pages.",
+      "D": "Retention of a nontrivial, localizable, claim-undermining edit in a compilable paper.",
+      "T": "Not reported",
+      "context": "The pipeline extracts claims, proposes edits, filters invalid or easy errors, localizes affected excerpts, discards internally detected errors, compiles the modified LaTeX, and samples one error per eligible paper within each insertion-model subset.",
+      "statement": "The pipeline yielded 713 paper-error pairs: 448 from the Gemini 2.5 Pro insertion subset and 265 from the GPT 5 insertion subset. These are counts of sampled pairs across the two subsets, not a count of distinct source papers across both subsets.",
+      "metrics": [],
+      "numbers": [
+        {"label":"Papers entering each insertion pipeline","value":"623","unit":"source papers","pdf_page":7,"table_or_figure":"Table 3","row":"Claim Extraction","column":"Gemini 2.5 Pro # Papers; GPT 5 # Papers"},
+        {"label":"Generated candidate errors","value":"4025","unit":"errors","pdf_page":7,"table_or_figure":"Table 3","row":"Error Generation","column":"Gemini 2.5 Pro # Errors"},
+        {"label":"Generated candidate errors","value":"9154","unit":"errors","pdf_page":7,"table_or_figure":"Table 3","row":"Error Generation","column":"GPT 5 # Errors"},
+        {"label":"Candidate errors remaining after internal identification","value":"1560","unit":"errors","pdf_page":7,"table_or_figure":"Table 3","row":"Filtering Easy Errors Stage 2, Internal Identification Filter","column":"Gemini 2.5 Pro # Errors"},
+        {"label":"Candidate errors remaining after internal identification","value":"632","unit":"errors","pdf_page":7,"table_or_figure":"Table 3","row":"Filtering Easy Errors Stage 2, Internal Identification Filter","column":"GPT 5 # Errors"},
+        {"label":"Compiled candidate errors before final sampling","value":"1287","unit":"errors","pdf_page":7,"table_or_figure":"Table 3","row":"PDF Compilation","column":"Gemini 2.5 Pro # Errors"},
+        {"label":"Compiled candidate errors before final sampling","value":"468","unit":"errors","pdf_page":7,"table_or_figure":"Table 3","row":"PDF Compilation","column":"GPT 5 # Errors"},
+        {"label":"Papers in the Gemini insertion subset after compilation","value":"448","unit":"papers within subset","pdf_page":7,"table_or_figure":"Table 3","row":"PDF Compilation","column":"Gemini 2.5 Pro # Papers"},
+        {"label":"Papers in the GPT insertion subset after compilation","value":"265","unit":"papers within subset","pdf_page":7,"table_or_figure":"Table 3","row":"PDF Compilation","column":"GPT 5 # Papers"},
+        {"label":"Similarity threshold for fuzzy replacement","value":"0.9","unit":"none","pdf_page":9,"table_or_figure":"Section 3.2.2 prose","row":"Error insertion","column":""},
+        {"label":"Similarity threshold for a hit in internal identification","value":"0.5","unit":"none","pdf_page":9,"table_or_figure":"Section 3.2.2 prose","row":"Internal identification","column":""},
+        {"label":"Final benchmark size","value":"713","unit":"paper-error pairs","pdf_page":9,"table_or_figure":"Section 3.2.3 prose","row":"","column":""}
+      ],
+      "spans": [
+        {"text":"The process consists of two main stages: claim-invalidating error generation and multi-step error filtration, which together ensure that the inserted errors are meaningful, non-trivial, and properly localized.","pdf_page":7},
+        {"text":"We replace the original with the modified text if the similarity exceeds 0.9.","pdf_page":9},
+        {"text":"For each paper in each subset, if there are multiple compiled error-modified PDFs, we randomly sample one of them. This yields a benchmark of 713 distinct paper-error pairs used to evaluate the identification LLMs.","pdf_page":9}
+      ],
+      "notes": "No separate metric was specified for F14. The reported counts describe dataset construction, and the two similarity values are strict thresholds, not performance estimates. The Gemini internal-identification count follows Table 3, which agrees with Table 18 on PDF page 35; Table 13 on PDF page 32 lists 1650 instead."
+    }
+  ]
+}

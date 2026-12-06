@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F10",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "Table headers, baseline rows, and the w/o retrieval row are not shown, so the claimed outperformance cannot be independently checked from this crop.",
+      "reason": "Both quoted spans are fully visible and match, including the submission count of 255 and all eight values in the full-framework row in the stated order."
+    }
+  ]
+}

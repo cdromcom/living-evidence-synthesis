@@ -1,0 +1,203 @@
+{
+  "findings": [
+    {
+      "id": "F3",
+      "found": true,
+      "P": "English-language randomized controlled trial reports in the SPIRIT-CONSORT-TM CONSORT Validate and CONSORT Test splits.",
+      "I": "General-purpose and reasoning LLMs assessing CONSORT item reporting. Validation compared zero-shot and few-shot prompts across retrieval methods; the selected test configuration used zero-shot prompting without retrieval.",
+      "R": "Human annotations of reporting-item adherence in the SPIRIT-CONSORT-TM corpus.",
+      "D": "Whether each CONSORT checklist item was wholly reported or not wholly reported.",
+      "T": "Not reported",
+      "context": "The prompt comparison used GPT-4o-mini and o3-mini on CONSORT Validate. The selected zero-shot, no-retrieval prompt was carried forward to held-out testing.",
+      "statement": "The Results report no differences in accuracy, precision, or recall between general-purpose and reasoning LLMs in the CONSORT Validate and Test evaluation. In the validation prompt comparison, the authors also describe zero-shot prompting as non-inferior to few-shot prompting for both model types.",
+      "metrics": [],
+      "numbers": [
+        {"label":"CONSORT Validate reports","value":"20","unit":"reports","pdf_page":4,"table_or_figure":"","row":"","column":""},
+        {"label":"CONSORT Test reports","value":"20","unit":"reports","pdf_page":4,"table_or_figure":"","row":"","column":""}
+      ],
+      "spans": [
+        {"text":"Evaluation of AutoReporter on the CONSORT Validate (n=20) and Test (n=20) datasets showed no differences in accuracy, precision, or recall between the generalist and reasoning LLMs, confirming generalizability on hold-out data (Supplementary Figure 3).","pdf_page":4},
+        {"text":"Notably, zero-shot prompting was non-inferior to few-shot for both generalist (Figure 1D) or reasoning (Figure 1E) LLMs.","pdf_page":4},
+        {"text":"Overall, zero-shot with no retrieval was the best-performing engineered prompt and RAG combination based on classification performance and runtime, prompting further testing of the reasoning LLM with this prompt method as the AutoReporter tool.","pdf_page":4}
+      ],
+      "notes": "Numeric results for these qualitative comparisons are not reported on PDF pages 3–4. The Results refer to figures and supplementary material for the comparisons."
+    },
+    {
+      "id": "F4",
+      "found": true,
+      "P": "English-language randomized controlled trial reports in the SPIRIT-CONSORT-TM CONSORT Test split.",
+      "I": "AutoReporter (o3-mini with zero-shot, no-retrieval prompting), compared with o1, GPT-4o, and GPT-4o-mini using the same prompt method and with the PubMedBERT benchmark.",
+      "R": "Human annotations of CONSORT reporting-item adherence.",
+      "D": "Whether each CONSORT checklist item was wholly reported or not wholly reported.",
+      "T": "Not reported",
+      "context": "Held-out CONSORT classification evaluation. Table 1 reports mean classification metrics.",
+      "statement": "On CONSORT Test, o3-mini had higher accuracy than both general-purpose LLMs but lower accuracy than o1. Its macro precision, recall, and F1 exceeded the published PubMedBERT values, while its micro precision, recall, and F1 were lower.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Accuracy","value":"90.090","unit":"%","pdf_page":12,"table_or_figure":"Table 1","row":"Accuracy","column":"o3-mini"},
+        {"outcome":"accuracy","measure":"Macro Precision","value":"91.211","unit":"%","pdf_page":12,"table_or_figure":"Table 1","row":"Macro Precision","column":"o3-mini"},
+        {"outcome":"accuracy","measure":"Macro Recall","value":"86.156","unit":"%","pdf_page":12,"table_or_figure":"Table 1","row":"Macro Recall","column":"o3-mini"},
+        {"outcome":"accuracy","measure":"Macro F1","value":"87.342","unit":"%","pdf_page":12,"table_or_figure":"Table 1","row":"Macro F1","column":"o3-mini"},
+        {"outcome":"accuracy","measure":"Micro Precision","value":"90.090","unit":"%","pdf_page":12,"table_or_figure":"Table 1","row":"Micro Precision","column":"o3-mini"},
+        {"outcome":"accuracy","measure":"Micro Recall","value":"90.090","unit":"%","pdf_page":12,"table_or_figure":"Table 1","row":"Micro Recall","column":"o3-mini"},
+        {"outcome":"accuracy","measure":"Micro F1","value":"90.090","unit":"%","pdf_page":12,"table_or_figure":"Table 1","row":"Micro F1","column":"o3-mini"},
+        {"outcome":"accuracy","measure":"Accuracy","value":"91.650","unit":"%","pdf_page":12,"table_or_figure":"Table 1","row":"Accuracy","column":"o1"},
+        {"outcome":"accuracy","measure":"Macro Precision","value":"92.742","unit":"%","pdf_page":12,"table_or_figure":"Table 1","row":"Macro Precision","column":"o1"},
+        {"outcome":"accuracy","measure":"Macro Recall","value":"88.119","unit":"%","pdf_page":12,"table_or_figure":"Table 1","row":"Macro Recall","column":"o1"},
+        {"outcome":"accuracy","measure":"Macro F1","value":"89.305","unit":"%","pdf_page":12,"table_or_figure":"Table 1","row":"Macro F1","column":"o1"},
+        {"outcome":"accuracy","measure":"Micro Precision","value":"91.650","unit":"%","pdf_page":12,"table_or_figure":"Table 1","row":"Micro Precision","column":"o1"},
+        {"outcome":"accuracy","measure":"Micro Recall","value":"91.650","unit":"%","pdf_page":12,"table_or_figure":"Table 1","row":"Micro Recall","column":"o1"},
+        {"outcome":"accuracy","measure":"Micro F1","value":"91.650","unit":"%","pdf_page":12,"table_or_figure":"Table 1","row":"Micro F1","column":"o1"},
+        {"outcome":"accuracy","measure":"Accuracy","value":"84.630","unit":"%","pdf_page":12,"table_or_figure":"Table 1","row":"Accuracy","column":"GPT-4o"},
+        {"outcome":"accuracy","measure":"Macro Precision","value":"87.625","unit":"%","pdf_page":12,"table_or_figure":"Table 1","row":"Macro Precision","column":"GPT-4o"},
+        {"outcome":"accuracy","measure":"Macro Recall","value":"78.265","unit":"%","pdf_page":12,"table_or_figure":"Table 1","row":"Macro Recall","column":"GPT-4o"},
+        {"outcome":"accuracy","measure":"Macro F1","value":"79.237","unit":"%","pdf_page":12,"table_or_figure":"Table 1","row":"Macro F1","column":"GPT-4o"},
+        {"outcome":"accuracy","measure":"Micro Precision","value":"84.630","unit":"%","pdf_page":12,"table_or_figure":"Table 1","row":"Micro Precision","column":"GPT-4o"},
+        {"outcome":"accuracy","measure":"Micro Recall","value":"84.630","unit":"%","pdf_page":12,"table_or_figure":"Table 1","row":"Micro Recall","column":"GPT-4o"},
+        {"outcome":"accuracy","measure":"Micro F1","value":"84.630","unit":"%","pdf_page":12,"table_or_figure":"Table 1","row":"Micro F1","column":"GPT-4o"},
+        {"outcome":"accuracy","measure":"Accuracy","value":"80.535","unit":"%","pdf_page":12,"table_or_figure":"Table 1","row":"Accuracy","column":"GPT-4o-mini"},
+        {"outcome":"accuracy","measure":"Macro Precision","value":"81.615","unit":"%","pdf_page":12,"table_or_figure":"Table 1","row":"Macro Precision","column":"GPT-4o-mini"},
+        {"outcome":"accuracy","measure":"Macro Recall","value":"74.223","unit":"%","pdf_page":12,"table_or_figure":"Table 1","row":"Macro Recall","column":"GPT-4o-mini"},
+        {"outcome":"accuracy","measure":"Macro F1","value":"74.430","unit":"%","pdf_page":12,"table_or_figure":"Table 1","row":"Macro F1","column":"GPT-4o-mini"},
+        {"outcome":"accuracy","measure":"Micro Precision","value":"80.535","unit":"%","pdf_page":12,"table_or_figure":"Table 1","row":"Micro Precision","column":"GPT-4o-mini"},
+        {"outcome":"accuracy","measure":"Micro Recall","value":"80.535","unit":"%","pdf_page":12,"table_or_figure":"Table 1","row":"Micro Recall","column":"GPT-4o-mini"},
+        {"outcome":"accuracy","measure":"Micro F1","value":"80.535","unit":"%","pdf_page":12,"table_or_figure":"Table 1","row":"Micro F1","column":"GPT-4o-mini"},
+        {"outcome":"accuracy","measure":"Accuracy","value":"Not reported","unit":"%","pdf_page":12,"table_or_figure":"Table 1","row":"Accuracy","column":"SOTA PubMedBERT"},
+        {"outcome":"accuracy","measure":"Macro Precision","value":"87.5","unit":"%","pdf_page":12,"table_or_figure":"Table 1","row":"Macro Precision","column":"SOTA PubMedBERT"},
+        {"outcome":"accuracy","measure":"Macro Recall","value":"85.9","unit":"%","pdf_page":12,"table_or_figure":"Table 1","row":"Macro Recall","column":"SOTA PubMedBERT"},
+        {"outcome":"accuracy","measure":"Macro F1","value":"85.8","unit":"%","pdf_page":12,"table_or_figure":"Table 1","row":"Macro F1","column":"SOTA PubMedBERT"},
+        {"outcome":"accuracy","measure":"Micro Precision","value":"92.4","unit":"%","pdf_page":12,"table_or_figure":"Table 1","row":"Micro Precision","column":"SOTA PubMedBERT"},
+        {"outcome":"accuracy","measure":"Micro Recall","value":"91.8","unit":"%","pdf_page":12,"table_or_figure":"Table 1","row":"Micro Recall","column":"SOTA PubMedBERT"},
+        {"outcome":"accuracy","measure":"Micro F1","value":"92.1","unit":"%","pdf_page":12,"table_or_figure":"Table 1","row":"Micro F1","column":"SOTA PubMedBERT"}
+      ],
+      "numbers": [
+        {"label":"CONSORT Test reports","value":"20","unit":"reports","pdf_page":3,"table_or_figure":"","row":"","column":""}
+      ],
+      "spans": [
+        {"text":"Table 1. Classification and operative metrics of the zero-shot, no RAG retrieval prompt method applied to reasoning (o1, o3-mini) and general-purpose (gpt-4o, gpt-4o-mini) LLMs compared to the state-of-the-art PubMedBERT model using the CONSORT Test and SPIRIT Test dataset splits.","pdf_page":12},
+        {"text":"The o3-mini LLM with zero-shot, no-retrieval prompts consistently matched or surpassed PubMedBERT on both CONSORT (92.7% vs. 87.5% macro precision) and SPIRIT (92.9% vs. 84.6% macro precision, 90.8% vs. 79.3% macro recall, 91.1% vs. 81.0% macro F1) Test evaluations (Table 1).","pdf_page":5}
+      ],
+      "notes": "The Results prose on PDF page 5 attributes 92.7% CONSORT macro precision to o3-mini. Table 1 on PDF page 12 gives 91.211% for o3-mini and 92.742% for o1. The extraction uses the table values."
+    },
+    {
+      "id": "F5",
+      "found": true,
+      "P": "English-language randomized controlled trial reports in the SPIRIT-CONSORT-TM CONSORT Test split.",
+      "I": "AutoReporter (o3-mini with zero-shot, no-retrieval prompting), compared with o1, GPT-4o, and GPT-4o-mini using the same prompt method.",
+      "R": "Not reported for runtime or cost; these are operational measurements.",
+      "D": "Whether each CONSORT checklist item was wholly reported or not wholly reported.",
+      "T": "Not reported",
+      "context": "Mean article-level runtime and cost for CONSORT Test.",
+      "statement": "On CONSORT Test, o3-mini ran faster and cost less than o1. GPT-4o-mini was the fastest and least expensive of the four LLMs.",
+      "metrics": [
+        {"outcome":"time","measure":"Time","value":"617.259","unit":"seconds","pdf_page":12,"table_or_figure":"Table 1","row":"Time (seconds)","column":"o3-mini"},
+        {"outcome":"cost","measure":"Cost","value":"0.676","unit":"USD","pdf_page":12,"table_or_figure":"Table 1","row":"Cost (USD)","column":"o3-mini"},
+        {"outcome":"time","measure":"Time","value":"868.741","unit":"seconds","pdf_page":12,"table_or_figure":"Table 1","row":"Time (seconds)","column":"o1"},
+        {"outcome":"cost","measure":"Cost","value":"5.721","unit":"USD","pdf_page":12,"table_or_figure":"Table 1","row":"Cost (USD)","column":"o1"},
+        {"outcome":"time","measure":"Time","value":"405.529","unit":"seconds","pdf_page":12,"table_or_figure":"Table 1","row":"Time (seconds)","column":"GPT-4o"},
+        {"outcome":"cost","measure":"Cost","value":"1.217","unit":"USD","pdf_page":12,"table_or_figure":"Table 1","row":"Cost (USD)","column":"GPT-4o"},
+        {"outcome":"time","measure":"Time","value":"349.822","unit":"seconds","pdf_page":12,"table_or_figure":"Table 1","row":"Time (seconds)","column":"GPT-4o-mini"},
+        {"outcome":"cost","measure":"Cost","value":"0.308","unit":"USD","pdf_page":12,"table_or_figure":"Table 1","row":"Cost (USD)","column":"GPT-4o-mini"},
+        {"outcome":"time","measure":"Time","value":"Not reported","unit":"seconds","pdf_page":12,"table_or_figure":"Table 1","row":"Time (seconds)","column":"SOTA PubMedBERT"},
+        {"outcome":"cost","measure":"Cost","value":"Not reported","unit":"USD","pdf_page":12,"table_or_figure":"Table 1","row":"Cost (USD)","column":"SOTA PubMedBERT"}
+      ],
+      "numbers": [
+        {"label":"CONSORT Test reports","value":"20","unit":"reports","pdf_page":3,"table_or_figure":"","row":"","column":""}
+      ],
+      "spans": [
+        {"text":"Summary measures of article level means and associated 95 % CIs were reported.","pdf_page":4},
+        {"text":"The o3-mini LLM also performed comparably to the o1 LLM (90.09% vs. 91.65% accuracy) at substantially lower cost (US$0.68 vs. US$5.72).","pdf_page":5}
+      ],
+      "notes": "Table 1 on PDF page 12 gives the unrounded costs. The prose on PDF page 5 rounds them. PubMedBERT runtime and cost are marked N.R."
+    },
+    {
+      "id": "F6",
+      "found": true,
+      "P": "English-language randomized controlled trial protocols in the SPIRIT-CONSORT-TM SPIRIT Test split.",
+      "I": "AutoReporter (o3-mini with zero-shot, no-retrieval prompting), compared with o1, GPT-4o, and GPT-4o-mini using the same prompt method and with the PubMedBERT benchmark.",
+      "R": "Human annotations of SPIRIT reporting-item adherence.",
+      "D": "Whether each SPIRIT checklist item was wholly reported or not wholly reported.",
+      "T": "Not reported",
+      "context": "Held-out SPIRIT classification evaluation. The accuracy, precision, and recall rows are on PDF page 12; the F1 rows continue on PDF page 13.",
+      "statement": "On SPIRIT Test, o3-mini had the highest accuracy among the four LLMs and exceeded PubMedBERT on every precision, recall, and F1 measure reported for both models.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Accuracy","value":"92.071","unit":"%","pdf_page":12,"table_or_figure":"Table 1","row":"Accuracy","column":"o3-mini"},
+        {"outcome":"accuracy","measure":"Macro Precision","value":"92.853","unit":"%","pdf_page":12,"table_or_figure":"Table 1","row":"Macro Precision","column":"o3-mini"},
+        {"outcome":"accuracy","measure":"Macro Recall","value":"90.839","unit":"%","pdf_page":12,"table_or_figure":"Table 1","row":"Macro Recall","column":"o3-mini"},
+        {"outcome":"accuracy","measure":"Macro F1","value":"91.077","unit":"%","pdf_page":13,"table_or_figure":"Table 1","row":"Macro F1","column":"o3-mini"},
+        {"outcome":"accuracy","measure":"Micro Precision","value":"92.071","unit":"%","pdf_page":12,"table_or_figure":"Table 1","row":"Micro Precision","column":"o3-mini"},
+        {"outcome":"accuracy","measure":"Micro Recall","value":"92.071","unit":"%","pdf_page":12,"table_or_figure":"Table 1","row":"Micro Recall","column":"o3-mini"},
+        {"outcome":"accuracy","measure":"Micro F1","value":"92.071","unit":"%","pdf_page":13,"table_or_figure":"Table 1","row":"Micro F1","column":"o3-mini"},
+        {"outcome":"accuracy","measure":"Accuracy","value":"90.336","unit":"%","pdf_page":12,"table_or_figure":"Table 1","row":"Accuracy","column":"o1"},
+        {"outcome":"accuracy","measure":"Macro Precision","value":"90.437","unit":"%","pdf_page":12,"table_or_figure":"Table 1","row":"Macro Precision","column":"o1"},
+        {"outcome":"accuracy","measure":"Macro Recall","value":"89.083","unit":"%","pdf_page":12,"table_or_figure":"Table 1","row":"Macro Recall","column":"o1"},
+        {"outcome":"accuracy","measure":"Macro F1","value":"89.155","unit":"%","pdf_page":13,"table_or_figure":"Table 1","row":"Macro F1","column":"o1"},
+        {"outcome":"accuracy","measure":"Micro Precision","value":"90.336","unit":"%","pdf_page":12,"table_or_figure":"Table 1","row":"Micro Precision","column":"o1"},
+        {"outcome":"accuracy","measure":"Micro Recall","value":"90.336","unit":"%","pdf_page":12,"table_or_figure":"Table 1","row":"Micro Recall","column":"o1"},
+        {"outcome":"accuracy","measure":"Micro F1","value":"90.336","unit":"%","pdf_page":13,"table_or_figure":"Table 1","row":"Micro F1","column":"o1"},
+        {"outcome":"accuracy","measure":"Accuracy","value":"86.978","unit":"%","pdf_page":12,"table_or_figure":"Table 1","row":"Accuracy","column":"GPT-4o"},
+        {"outcome":"accuracy","measure":"Macro Precision","value":"88.597","unit":"%","pdf_page":12,"table_or_figure":"Table 1","row":"Macro Precision","column":"GPT-4o"},
+        {"outcome":"accuracy","measure":"Macro Recall","value":"84.930","unit":"%","pdf_page":12,"table_or_figure":"Table 1","row":"Macro Recall","column":"GPT-4o"},
+        {"outcome":"accuracy","measure":"Macro F1","value":"85.124","unit":"%","pdf_page":13,"table_or_figure":"Table 1","row":"Macro F1","column":"GPT-4o"},
+        {"outcome":"accuracy","measure":"Micro Precision","value":"86.978","unit":"%","pdf_page":12,"table_or_figure":"Table 1","row":"Micro Precision","column":"GPT-4o"},
+        {"outcome":"accuracy","measure":"Micro Recall","value":"86.978","unit":"%","pdf_page":12,"table_or_figure":"Table 1","row":"Micro Recall","column":"GPT-4o"},
+        {"outcome":"accuracy","measure":"Micro F1","value":"86.978","unit":"%","pdf_page":13,"table_or_figure":"Table 1","row":"Micro F1","column":"GPT-4o"},
+        {"outcome":"accuracy","measure":"Accuracy","value":"83.451","unit":"%","pdf_page":12,"table_or_figure":"Table 1","row":"Accuracy","column":"GPT-4o-mini"},
+        {"outcome":"accuracy","measure":"Macro Precision","value":"84.296","unit":"%","pdf_page":12,"table_or_figure":"Table 1","row":"Macro Precision","column":"GPT-4o-mini"},
+        {"outcome":"accuracy","measure":"Macro Recall","value":"81.343","unit":"%","pdf_page":12,"table_or_figure":"Table 1","row":"Macro Recall","column":"GPT-4o-mini"},
+        {"outcome":"accuracy","measure":"Macro F1","value":"81.117","unit":"%","pdf_page":13,"table_or_figure":"Table 1","row":"Macro F1","column":"GPT-4o-mini"},
+        {"outcome":"accuracy","measure":"Micro Precision","value":"83.451","unit":"%","pdf_page":12,"table_or_figure":"Table 1","row":"Micro Precision","column":"GPT-4o-mini"},
+        {"outcome":"accuracy","measure":"Micro Recall","value":"83.451","unit":"%","pdf_page":12,"table_or_figure":"Table 1","row":"Micro Recall","column":"GPT-4o-mini"},
+        {"outcome":"accuracy","measure":"Micro F1","value":"83.451","unit":"%","pdf_page":13,"table_or_figure":"Table 1","row":"Micro F1","column":"GPT-4o-mini"},
+        {"outcome":"accuracy","measure":"Accuracy","value":"Not reported","unit":"%","pdf_page":12,"table_or_figure":"Table 1","row":"Accuracy","column":"SOTA PubMedBERT"},
+        {"outcome":"accuracy","measure":"Macro Precision","value":"84.6","unit":"%","pdf_page":12,"table_or_figure":"Table 1","row":"Macro Precision","column":"SOTA PubMedBERT"},
+        {"outcome":"accuracy","measure":"Macro Recall","value":"79.3","unit":"%","pdf_page":12,"table_or_figure":"Table 1","row":"Macro Recall","column":"SOTA PubMedBERT"},
+        {"outcome":"accuracy","measure":"Macro F1","value":"81.0","unit":"%","pdf_page":13,"table_or_figure":"Table 1","row":"Macro F1","column":"SOTA PubMedBERT"},
+        {"outcome":"accuracy","measure":"Micro Precision","value":"91.7","unit":"%","pdf_page":12,"table_or_figure":"Table 1","row":"Micro Precision","column":"SOTA PubMedBERT"},
+        {"outcome":"accuracy","measure":"Micro Recall","value":"87.1","unit":"%","pdf_page":12,"table_or_figure":"Table 1","row":"Micro Recall","column":"SOTA PubMedBERT"},
+        {"outcome":"accuracy","measure":"Micro F1","value":"89.4","unit":"%","pdf_page":13,"table_or_figure":"Table 1","row":"Micro F1","column":"SOTA PubMedBERT"}
+      ],
+      "numbers": [
+        {"label":"SPIRIT Test protocols","value":"20","unit":"protocols","pdf_page":3,"table_or_figure":"","row":"","column":""}
+      ],
+      "spans": [
+        {"text":"The top-performing zero-shot, no RAG retrieval prompt was tested on CONSORT Test (n = 20) and SPIRIT Test (n = 20) with the general-purpose gpt-4o and gpt 4o mini as well as reasoning o1 and o3 mini LLMs.","pdf_page":3},
+        {"text":"92.071 (89.892 - 94.250)","pdf_page":12},
+        {"text":"91.077 (89.033 - 93.121)","pdf_page":13}
+      ],
+      "notes": "The SPIRIT values cited in the Results prose on PDF page 5 agree with the table after rounding. PubMedBERT accuracy is marked N.R."
+    },
+    {
+      "id": "F7",
+      "found": true,
+      "P": "English-language randomized controlled trial protocols in the SPIRIT-CONSORT-TM SPIRIT Test split.",
+      "I": "AutoReporter (o3-mini with zero-shot, no-retrieval prompting), compared with o1, GPT-4o, and GPT-4o-mini using the same prompt method.",
+      "R": "Not reported for runtime or cost; these are operational measurements.",
+      "D": "Whether each SPIRIT checklist item was wholly reported or not wholly reported.",
+      "T": "Not reported",
+      "context": "Mean article-level runtime and cost for SPIRIT Test, reported in the continuation of Table 1.",
+      "statement": "On SPIRIT Test, o3-mini ran faster and cost less than o1. GPT-4o-mini was the fastest and least expensive of the four LLMs.",
+      "metrics": [
+        {"outcome":"time","measure":"Time","value":"544.512","unit":"seconds","pdf_page":13,"table_or_figure":"Table 1","row":"Time (seconds)","column":"o3-mini"},
+        {"outcome":"cost","measure":"Cost","value":"0.653","unit":"USD","pdf_page":13,"table_or_figure":"Table 1","row":"Cost (USD)","column":"o3-mini"},
+        {"outcome":"time","measure":"Time","value":"884.151","unit":"seconds","pdf_page":13,"table_or_figure":"Table 1","row":"Time (seconds)","column":"o1"},
+        {"outcome":"cost","measure":"Cost","value":"5.710","unit":"USD","pdf_page":13,"table_or_figure":"Table 1","row":"Cost (USD)","column":"o1"},
+        {"outcome":"time","measure":"Time","value":"391.346","unit":"seconds","pdf_page":13,"table_or_figure":"Table 1","row":"Time (seconds)","column":"GPT-4o"},
+        {"outcome":"cost","measure":"Cost","value":"1.164","unit":"USD","pdf_page":13,"table_or_figure":"Table 1","row":"Cost (USD)","column":"GPT-4o"},
+        {"outcome":"time","measure":"Time","value":"335.157","unit":"seconds","pdf_page":13,"table_or_figure":"Table 1","row":"Time (seconds)","column":"GPT-4o-mini"},
+        {"outcome":"cost","measure":"Cost","value":"0.306","unit":"USD","pdf_page":13,"table_or_figure":"Table 1","row":"Cost (USD)","column":"GPT-4o-mini"},
+        {"outcome":"time","measure":"Time","value":"Not reported","unit":"seconds","pdf_page":13,"table_or_figure":"Table 1","row":"Time (seconds)","column":"SOTA PubMedBERT"},
+        {"outcome":"cost","measure":"Cost","value":"Not reported","unit":"USD","pdf_page":13,"table_or_figure":"Table 1","row":"Cost (USD)","column":"SOTA PubMedBERT"}
+      ],
+      "numbers": [
+        {"label":"SPIRIT Test protocols","value":"20","unit":"protocols","pdf_page":3,"table_or_figure":"","row":"","column":""}
+      ],
+      "spans": [
+        {"text":"SPIRIT run-time: 544.51 seconds","pdf_page":2},
+        {"text":"SPIRIT cost: 0.65 USD","pdf_page":2},
+        {"text":"544.512 (484.523 - 604.500)","pdf_page":13},
+        {"text":"0.653 (0.483 - 0.823)","pdf_page":13}
+      ],
+      "notes": "The column labels are on PDF page 12; the SPIRIT runtime and cost rows are on PDF page 13. The abstract on PDF page 2 rounds the o3-mini values. PubMedBERT runtime and cost are marked N.R."
+    }
+  ]
+}

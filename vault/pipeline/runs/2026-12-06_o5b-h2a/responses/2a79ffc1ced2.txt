@@ -1,0 +1,366 @@
+```json
+{
+  "ratings": [
+    {
+      "signal": "tripod-1",
+      "rating": "partial",
+      "page": 1,
+      "quote_start": "A new peer reviewer? Comparing AI with human",
+      "quote_end": "in randomized controlled trial risk-of-bias assessment",
+      "locator": "Title",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-3a",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "Despite these advances, the application of AI to",
+      "quote_end": "when evaluating the methodological rigor of RCTs.",
+      "locator": "Background",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-3b",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "In the context of systematic reviews, AI-assisted screening",
+      "quote_end": "improve the sensitivity of trial detection.",
+      "locator": "Background",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-4",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "This study aimed to compare the performance of",
+      "quote_end": "using the revised JBI critical appraisal tool.",
+      "locator": "Objectives",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5a",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "This retrospective, comparative methodological analysis examined 13 RCTs",
+      "quote_end": "and the Journal of Experimental Orthopaedics (n = 3).",
+      "locator": "Materials and methods, Study design",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-5b",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "The included studies were published between January 2023",
+      "quote_end": "4 from 2024 (10,12,14,21), and 3 from 2025 (13,15,20).",
+      "locator": "Materials and methods, Study selection",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5c",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "The included studies were published between January 2023",
+      "quote_end": "and 3 from 2025 (13,15,20).",
+      "locator": "Materials and methods, Study selection",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5d",
+      "rating": "partial",
+      "page": 3,
+      "quote_start": "To ensure blinding, author names, journal titles, and",
+      "quote_end": "publication details were anonymized prior to assessment.",
+      "locator": "Materials and methods, Data extraction and management",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-5e",
+      "rating": "partial",
+      "page": 2,
+      "quote_start": "Exclusion criteria included observational studies, review articles, and",
+      "quote_end": "articles, and studies lacking sufficient methodological detail.",
+      "locator": "Materials and methods, Study selection",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-6a",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "Thirteen full-text articles were uploaded as *pdf files",
+      "quote_end": "and DeepSeek (DS; Standard R1 2025 version).",
+      "locator": "Materials and methods, AI-based risk assessments",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-6b",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "Thirteen full-text articles were uploaded as *pdf files",
+      "quote_end": "and DeepSeek (DS; Standard R1 2025 version).",
+      "locator": "Materials and methods, AI-based risk assessments",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-6c",
+      "rating": "partial",
+      "page": 3,
+      "quote_start": "In both systems, all deep reasoning functionalities (i.e.,",
+      "quote_end": "and DeepThink in DS) were enabled.",
+      "locator": "Materials and methods, AI-based risk assessments, Table 1",
+      "confidence": "low"
+    },
+    {
+      "signal": "tripod-6d",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "JSON response objects for each JBI domain, including",
+      "quote_end": "JBI domain, including domain, rating, and confidence score",
+      "locator": "Materials and methods, Table 1",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6e",
+      "rating": "not-applicable",
+      "page": 3,
+      "quote_start": "Each domain was classified as Yes, Unclear/Not applicable,",
+      "quote_end": "was classified as Yes, Unclear/Not applicable, or No.",
+      "locator": "Materials and methods, Risk of bias assessment",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7a",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "Both Pearson’s correlation coefficients (r) and Kendall’s tau",
+      "quote_end": "between 0 (Yes) and 2 (No) for the same item.",
+      "locator": "Materials and methods, Statistical analyses",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7b",
+      "rating": "fully",
+      "page": 6,
+      "quote_start": "These are not small discrepancies – they are fundamentally",
+      "quote_end": "raise serious questions about the validity of AI-based assessments.",
+      "locator": "Discussion",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-7c",
+      "rating": "fully",
+      "page": 4,
+      "quote_start": "Table 3 presents the deviations of CGPT, DS,",
+      "quote_end": "R1, which was treated as the reference standard.",
+      "locator": "Results, Deviation from expert reviewer",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7d",
+      "rating": "fully",
+      "page": 7,
+      "quote_start": "Third, the use of a single expert reviewer",
+      "quote_end": "reference standard introduces an element of subjectivity.",
+      "locator": "Discussion, Limitations of the study",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-7e",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "Two independent human reviewers conducted the assessments: 1",
+      "quote_end": "with fewer than 20 completed peer reviews.",
+      "locator": "Materials and methods, Reviewers",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-8a",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "The RoB in the 13 RCTs was assessed",
+      "quote_end": "central to methodological rigor and internal validity.",
+      "locator": "Materials and methods, Risk of bias assessment",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-8b",
+      "rating": "fully",
+      "page": 4,
+      "quote_start": "Agreement between the human reviewers (R1 and R2)",
+      "quote_end": "observed for Q8–Q10 and Q12 (100%; Table 4).",
+      "locator": "Results, Pairwise agreement comparison",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-8c",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "Two independent human reviewers conducted the assessments: 1",
+      "quote_end": "with fewer than 20 completed peer reviews.",
+      "locator": "Materials and methods, Reviewers",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-9a",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "The specific prompt issued to each model was:",
+      "quote_end": "tool for RoB in randomized controlled trials.”",
+      "locator": "Materials and methods, AI-based risk assessments",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-9b",
+      "rating": "not-applicable",
+      "page": 7,
+      "quote_start": "In addition, only a single standardized prompt was",
+      "quote_end": "standardized prompt was used to instruct the AI models.",
+      "locator": "Discussion, Limitations of the study",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-10",
+      "rating": "not-applicable",
+      "page": 3,
+      "quote_start": "Each model subsequently provided domain-level evaluations for all",
+      "quote_end": "Tool for RCTs (Revised Checklist 2023).",
+      "locator": "Materials and methods, AI-based risk assessments",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-11",
+      "rating": "not-applicable",
+      "page": 2,
+      "quote_start": "Thirteen full-text articles were uploaded as *pdf files",
+      "quote_end": "and DeepSeek (DS; Standard R1 2025 version).",
+      "locator": "Materials and methods, AI-based risk assessments",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-12",
+      "rating": "not-reported",
+      "page": 7,
+      "quote_start": "Fourth, the study did not evaluate practical workflow",
+      "quote_end": "limits its applicability to real-world implementation.",
+      "locator": "Discussion, Limitations of the study",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-13",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14a",
+      "rating": "fully",
+      "page": 1,
+      "quote_start": "Funding sources None declared",
+      "quote_end": "Funding sources None declared",
+      "locator": "Title page, Funding sources",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14b",
+      "rating": "fully",
+      "page": 1,
+      "quote_start": "Conflict of interest None declared",
+      "quote_end": "Conflict of interest None declared",
+      "locator": "Title page, Conflict of interest",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14c",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14d",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14e",
+      "rating": "fully",
+      "page": 7,
+      "quote_start": "The datasets supporting the findings of the current",
+      "quote_end": "in Figshare at https://doi.org/10.6084/m9.figshare.31382911.",
+      "locator": "Data Availability Statement",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14f",
+      "rating": "partial",
+      "page": 3,
+      "quote_start": "The specific prompt issued to each model was:",
+      "quote_end": "tool for RoB in randomized controlled trials.”",
+      "locator": "Materials and methods, AI-based risk assessments",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-15",
+      "rating": "not-applicable",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-16a",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-16b",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "The included studies were published between January 2023",
+      "quote_end": "and 3 from 2025 (13,15,20).",
+      "locator": "Materials and methods, Study selection",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-16c",
+      "rating": "not-applicable",
+      "page": 2,
+      "quote_start": "This retrospective, comparative methodological analysis examined 13 RCTs",
+      "quote_end": "and the Journal of Experimental Orthopaedics (n = 3).",
+      "locator": "Materials and methods, Study design",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-16d",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "Overall deviation from R1 was calculated for each",
+      "quote_end": "rating matrix (13 domains × 13 trials = 169 observations).",
+      "locator": "Materials and methods, Statistical analyses",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-18",
+      "rating": "partial",
+      "page": 7,
+      "quote_start": "Finally, given the rapid evolution of AI systems",
+      "quote_end": "these findings represent a temporal snapshot.",
+      "locator": "Discussion, Limitations of the study",
+      "confidence": "medium"
+    }
+  ]
+}
+```

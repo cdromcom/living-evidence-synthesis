@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F1",
+      "whole_quote": false,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "cannot_verify",
+      "unseen": "The third quoted span about the 50% ceiling, the total of 713 pairs, the other models’ scores and ranking, and the full k=1 accuracy range.",
+      "reason": "The visible highlights match the first two quoted spans and confirm GPT 5 leads at k=10 with 0.391 accuracy, but the third quoted span is not in the crop."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+```json
+{"ratings": [
+{"signal": "construct-validity", "rating": "some-concerns", "page": 4, "quote_start": "The ICLR source contributes positives only.", "quote_end": "The survey source supplies both positives and dimension-specific negatives.", "locator": "Section 3.2 Data Construction", "confidence": "medium"},
+{"signal": "internal-validity", "rating": "some-concerns", "page": 22, "quote_start": "Pairwise agreement is 79–83% with κ = 0.52–0.62.", "quote_end": "lowest value for method, as shown in Tables 19 and 20.", "locator": "Appendix K.3, Tables 19-20", "confidence": "medium"},
+{"signal": "external-validity", "rating": "some-concerns", "page": 9, "quote_start": "Domain scope. All data derives from ICLR and", "quote_end": "CS arXiv surveys. Cross-disciplinary generalization is untested.", "locator": "Limitations", "confidence": "medium"},
+{"signal": "statistical-rigor", "rating": "some-concerns", "page": 9, "quote_start": "Negative samples are uneven across dimensions, with the", "quote_end": "yielding wider variance in F1 estimates.", "locator": "Limitations", "confidence": "medium"},
+{"signal": "reproducibility", "rating": "low-risk", "page": 29, "quote_start": "We include these prompts to support reproducibility", "quote_end": "be adapted to evaluate novelty in new domains or dimensions).", "locator": "Appendix P Prompt Templates", "confidence": "medium"},
+{"signal": "baseline-adequacy", "rating": "partial", "page": 11, "quote_start": "We evaluate 18 LLMs in three groups.", "quote_end": "We evaluate 18 LLMs in three groups.", "locator": "Appendix B.1 Model Coverage", "confidence": "medium"},
+{"signal": "human-baseline", "rating": "not-addressed", "page": null, "quote_start": "none", "quote_end": "", "locator": "Results", "confidence": "medium"},
+{"signal": "train-dev-test", "rating": "partial", "page": 15, "quote_start": "The benchmark’s human-review effort prioritized a test-heavy 2026 split,", "quote_end": "training split that is not released with this benchmark.", "locator": "Appendix D.8", "confidence": "medium"},
+{"signal": "ablation-experiments", "rating": "addressed", "page": 6, "quote_start": "This experiment tests whether more paper context improves novelty judgment.", "quote_end": "abstract plus introduction, and full paper.", "locator": "Section 4.2 Granularity Ablation", "confidence": "high"},
+{"signal": "confidence-intervals", "rating": "partial", "page": 18, "quote_start": "Values are mean ± std across the n=3 inference samples", "quote_end": "(same samples used to compute Table 3).", "locator": "Appendix H, Table 11", "confidence": "high"},
+{"signal": "chance-corrected-metrics", "rating": "partial", "page": 6, "quote_start": "A human validation study on 100 non-hallucinated positive", "quote_end": "Cohen’s κ = 0.74 (details in Appendix K).", "locator": "Section 4.4 Implementation Details", "confidence": "medium"},
+{"signal": "multiple-comparisons", "rating": "not-addressed", "page": null, "quote_start": "none", "quote_end": "", "locator": "Results", "confidence": "medium"},
+{"signal": "data-leakage", "rating": "not-addressed", "page": null, "quote_start": "none", "quote_end": "", "locator": "Methods, Limitations", "confidence": "medium"},
+{"signal": "statistical-power", "rating": "not-justified", "page": 15, "quote_start": "The 236 released pairs are a deliberately selected,", "quote_end": "of all novelty-overlap concerns in ICLR.", "locator": "Appendix D.9, Table 9", "confidence": "low"},
+{"signal": "effect-size", "rating": "addressed", "page": 7, "quote_start": "Raw F1 increases for 13 of 18 models,", "quote_end": "with a mean loss of 5.0 points.", "locator": "Section 5.2 Granularity Results", "confidence": "medium"},
+{"signal": "exact-p-values", "rating": "not-addressed", "page": null, "quote_start": "none", "quote_end": "", "locator": "Results", "confidence": "high"},
+{"signal": "spin", "rating": "partial", "page": 8, "quote_start": "Our evaluation of 18 LLMs reveals that accuracy", "quote_end": "reveals that accuracy is a misleading metric.", "locator": "Section 6 Conclusion", "confidence": "low"},
+{"signal": "study-type", "rating": "exploratory", "page": null, "quote_start": "none", "quote_end": "", "locator": "Introduction, Methods", "confidence": "high"}
+]}
+```

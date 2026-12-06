@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F15",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": false,
+      "direction_right": true,
+      "overall": "cannot_verify",
+      "unseen": "Table 13's column headers and caption, including the labels for the reward-weight pair and the Detection@all and Detection@1 metrics.",
+      "reason": "The three-seed results match exactly and the visible table entries give the stated ranges, but the missing headers prevent verification of which F1 column belongs to each detection setting."
+    }
+  ]
+}

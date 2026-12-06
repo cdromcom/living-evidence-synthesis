@@ -1,0 +1,85 @@
+> [!success] **Summary**
+> The paper asks whether vision-language models can tell if figures and captions from research reports support, contradict, or provide no evidence for a scientific claim.
+>
+> The authors built a benchmark from published figures and claims, then tested models on verification, panel selection, visual reading, and sensitivity to changes in claims.
+>
+> Most models struggled and were more likely to recognize support than contradiction. Asking models to explain their decisions helped some and hurt others. Giving models the relevant panel names improved their judgments.
+>
+> The benchmark used English-language reports and supplied captions rather than full articles. The diagnostic suite focused on biology and did not fully test the top-scoring models.
+
+### ❓ Questions
+- [[Q-Q1]] How accurately can models tell whether a research figure and its caption support a scientific claim?
+- [[Q-Q3]] How accurately can models check scientific claims against figures from research reports?
+- [[Q-Q4]] How well can vision-language models find, read, and interpret the parts of a figure that matter for a claim?
+
+### 🔬 Methods
+- **Design.** MuSciClaims is a benchmark that tests whether a figure and its caption support a claim, contradict it, or provide no relevant evidence.
+- **Tools.**
+  - GPT-4o-mini, a smaller OpenAI vision-language model (Appendix A, p. 12).
+  - GPT-4o, an OpenAI model that accepts text and images (Appendix A, p. 12).
+  - Claude 3.5 Sonnet, an Anthropic vision-language model (Appendix A, p. 12).
+  - o3, an OpenAI reasoning model that can analyze images (Appendix A, p. 12).
+  - o4-mini, a smaller OpenAI reasoning model that can analyze images (Appendix A, p. 12).
+  - Phi-4 Multimodal Instruct, a model that accepts images, text, and audio (Appendix A, p. 12).
+  - Llava-Next, a model trained on images and text, including charts.
+  - Llama-3.2 Vision Instruct, a Llama model adapted to analyze images (Appendix A, p. 12).
+  - Molmo, an open-source vision-language model.
+  - InternVL3, an open-source model that can handle long visual inputs (Appendix A, p. 12).
+  - Qwen2.5-VL, a model that can identify regions within images (Appendix A, p. 12).
+  - DeepSeek-VL2-small, a model designed to read text, tables, and charts in images (Appendix A, pp. 12–13).
+  - Python, the language used for data collection and experiments.
+  - Hugging Face Transformers, a library used to run open-source models.
+  - vLLM, software used to run open-source models.
+- **Sample.** The authors excluded claims that referred to multiple figures or supplementary figures. They did not report how many candidates they screened or excluded.
+  - The final dataset contained 1,515 claim and figure pairs: 918 from biology, 309 from chemistry, and 288 from physics (Section 3.4, p. 5).
+  - Each label had 505 pairs: support, contradict, and neutral (Section 3.4, p. 5).
+- **Scoring.** F1 balances precision, the share of predictions for a label that are correct, and recall, the share of that label’s items detected (Section 5, p. 6). Macro F1 gives each label equal weight (Section 5, p. 6). Exact match counts answers that match the reference answer (Section 4.1, p. 5).
+- **Procedure.**
+  1. Extract main-text figures and captions from open-access research reports.
+  2. Find sentences in the results that refer to a single main-text figure.
+  3. Keep claims that the associated figures clearly support.
+  4. Edit supported claims by hand to create contradictions.
+  5. Pair claims with unrelated figures from the same report to create neutral examples.
+  6. Record relevant panels and add questions that test basic figure reading.
+  7. Ask models for a direct judgment or for a brief explanation before judging, without giving them examples in the main evaluation.
+  8. Run biology diagnostics on panel selection, figure reading, use of captions and figures, and responses to edited claims.
+
+**Table 13, p. 20.** Selected rows comparing benchmark designs.
+
+| Dataset | Scientific? | Multimodal? | Claim Verification? | Heterogeneous Figures? | Real? | Complex? |
+| --- | --- | --- | --- | --- | --- | --- |
+| ChartCheck | × | ✓ | ✓ | × | ✓ | × |
+| SciFact | ✓ | × | ✓ | × | × | × |
+| MuSciClaims | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+
+### 📊 Findings
+- [[E-F1]] **Direct judgments varied widely across models.** Primary evidence. InternVL3 led on verification with macro F1 of 0.70, ahead of Sonnet at 0.64 and Qwen2.5 at 0.63 (Table 1, p. 6). Llava-Next scored lowest at 0.33 (Table 1, p. 6). The full extracted comparison is not yet confirmed by a human.
+- [[E-F2]] **Reasoning models tied for the lead.** Primary evidence. o3 and o4-mini tied at 0.72 macro F1, compared with InternVL3’s best direct-judgment score of 0.70 (Table 1, p. 6). On contradiction, o3 scored 0.70 F1 and o4-mini scored 0.69 (Table 1, p. 6).
+- [[E-F3]] **Contradictions were harder to detect than support.** Primary evidence. With direct judgments, Llava-Next scored 0.01 F1 on contradiction versus 0.53 on support (Table 1, p. 6). InternVL3 showed a smaller gap, scoring 0.67 on contradiction versus 0.70 on support (Table 1, p. 6).
+- **Top scores differed across scientific fields.** Primary evidence. The best macro F1 was 0.57 in physics, 0.72 in chemistry, and 0.77 in biology (Table 6, p. 16). The full extracted comparison is not yet confirmed by a human.
+- [[E-F7]] **Picking panels first did not help.** Primary evidence. On biology claims, asking models to select panels before judging lowered verification F1 from 0.46 to 0.40 for GPT-4o-mini and from 0.56 to 0.47 for GPT-4o (Table 2, p. 7). Sonnet stayed at 0.70 and InternVL3 at 0.58 (Table 2, p. 7). The full extracted comparison is not yet confirmed by a human.
+- [[E-F8]] **Models selected too many irrelevant panels.** Primary evidence. Against the reference panel labels, Sonnet led with panel selection F1 of 0.70, followed by GPT-4o at 0.61, InternVL3 at 0.55, and GPT-4o-mini at 0.50 (Table 3, p. 7). For every model, panel selection precision was lower than recall (Table 3, p. 7). The full extracted comparison is not yet confirmed by a human.
+- [[E-F10]] **Even the best model misread figures.** Primary evidence. Sonnet led the tested models, matching the reference answers on about 78% of basic biology figure questions (Figure 3, p. 8). The full extracted comparison is not yet confirmed by a human.
+- [[E-F11]] **Captions alone sometimes beat both inputs.** Primary evidence. GPT-4o-mini scored 0.46 macro F1 with captions alone versus 0.42 with both inputs on direct biology judgments (Table 4, p. 8). With reasoning first, it scored 0.50 versus 0.46 (Table 4, p. 8). Sonnet showed the opposite pattern with reasoning: 0.70 with both inputs, versus 0.64 with the figure alone and 0.51 with the caption alone (Table 4, p. 8).
+- **Models often kept their original judgment.** Primary evidence. When edits changed both the observation and inference, only direct-judgment InternVL3 changed any labels, at 50% versus 0% in the other settings (Table 5, p. 8). This test counted label changes, not whether the new label was correct. The full extracted comparison is not yet confirmed by a human.
+- [[E-F4]] **Asking for reasoning helped some models.** Secondary evidence. Reasoning prompts raised macro F1 from 0.51 to 0.55 for GPT-4o and from 0.33 to 0.38 for Llava-Next (Table 1, p. 6). They lowered InternVL3’s score from 0.70 to 0.55 (Table 1, p. 6). The full extracted comparison is not yet confirmed by a human.
+- [[E-F9]] **Correct panel hints improved claim judgments.** Secondary evidence. On a sample of 101 biology items, giving the correct panel names improved verification compared with asking models to locate panels themselves (Figure 2, p. 7). Showing only the relevant panels generally helped more, although Sonnet’s plotted score appears slightly lower than with panel names (Figure 2, p. 7).
+- [[E-F14]] **Domain knowledge was the largest error category.** Secondary evidence. Among 100 sampled o3 verification errors, the authors attributed 27% to domain expertise, compared with 23% each to visual understanding and visual perception (Appendix F, p. 17). They attributed 17% to combining figure and caption information and 10% to other causes (Appendix F, p. 17). The full extracted comparison is not yet confirmed by a human.
+- [[E-F16]] **Merging labels did not eliminate missed cases.** Secondary evidence. With reasoning first, Sonnet scored 0.71 macro F1 when neutral and contradict were merged, compared with 0.70 on the original biology task (Table 10, p. 19; Table 9, p. 19). In the merged task, Sonnet recalled 0.58 of nonsupport cases versus 0.95 of support cases (Table 10, p. 19). The full extracted comparison is not yet confirmed by a human.
+
+### 💡 Claim supported
+- [[C-C1a]] Most tested vision-language models struggled to verify scientific claims from figures and captions without task-specific training.
+- [[C-C1b]] Asking models to reason before judging yielded modest gains at best and made some models worse.
+- [[C-C2]] Models generally detected supporting evidence more readily than contradicting or unrelated evidence.
+- [[C-C3]] Models struggled to isolate the relevant panels. They often included irrelevant panels rather than selecting only the evidence they needed.
+- [[C-C4]] Models did not consistently gain much from seeing figures and captions together compared with seeing just one of them.
+- [[C-C5]] Models sometimes misread basic visual features needed to judge a claim, even when the reading task required no complex reasoning.
+
+### 🚧 Caveats
+- [[V-V1]] **Limited model coverage.** The comparison does not establish how models with different designs or training would perform. "However, we acknowledge that we can try more models across a spectrum of architectures, training paradigms and sizes." (p. 9)
+- [[V-V2]] **No task-specific training.** The study tested prompting, not whether training on this task would improve verification. "we are unable to train models for this task." (p. 9)
+- [[V-V3]] **Captions only.** Models did not receive the methods or other parts of the research reports as evidence. "But our dataset is limited to using captions as the textual part of the input to models." (p. 9)
+- [[V-V4]] **Limited review of model reasoning.** The authors did not assess the quality of the explanations at scale. "Such evaluation requires experts with incredibly specific domain expertise." (p. 9)
+- [[V-V5]] **English only.** The results do not show how models would handle research reports in other languages. "Our work only investigates English-language documents and this limits the generalizability of our findings to other languages" (p. 9)
+- [[V-V6]] **Narrow diagnostic coverage.** The main diagnostics used biology items, and cost kept the top-scoring models from completing the full suite. "we are unable to analyze it across the full spectrum of our diagnostics." (p. 9)
+- [[V-V7]] **Annotation expertise.** Graduate students created the contradiction examples and avoided edits that required more subject knowledge than they had. "Our annotators are graduate students who are experts at reading figures but have limited domain knowledge." (p. 13)

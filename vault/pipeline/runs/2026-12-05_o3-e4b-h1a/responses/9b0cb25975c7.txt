@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F13",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The crop does not verify the full breakdown of the four affected trials: two excluded for post-recruitment registration, one excluded after GROBID failed to process a Letter-format paper, and one partially excluded after a protocol ingestion failure.",
+      "reason": "The quoted spans are visible and support the progression from 67 original trials to 62 validation trials after five were used for development, with issues affecting four validation trials and 59 trials ultimately analysed (40 registration-based and 19 protocol-based)."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F13",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The crop does not identify Claude Sonnet 4.6 as the source of the outputs or explicitly state that the contested-record accuracies were measured against human labels.",
+      "reason": "Both highlighted quotes are complete and match the supplied text, and the reported figures support the agreement ranges and GPT-5.2's higher accuracy on the contested records."
+    }
+  ]
+}

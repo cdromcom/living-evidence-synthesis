@@ -1,0 +1,782 @@
+{"paper": {"title": "A Pilot Study on Generative Artificial Intelligence’s Reliability in Qualitative Research Quality Appraisal Using CASP and JBI Checklists", "authors": "Hisba Shereefdeen, Abhinand Thaivalappil, Ian Young, Melissa MacKay", "year": "2025", "venue": "INQUIRY: The Journal of Health Care Organization, Provision, and Financing", "doi": "10.1177/00469580251399374", "version": "published", "task_type": "Risk-of-bias and critical appraisal"},
+ "questions": [
+  {"id": "Q1", "original_wording": "This pilot study aims to evaluate the degree to which ChatGPT appraises qualitative research using popular appraisal tools compared to human assessments.", "kind": "aim", "section": "Abstract", "pdf_page": 1, "reframed": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"},
+  {"id": "Q2", "original_wording": "Therefore, this pilot study aims to evaluate ChatGPT’s appraisals of qualitative research by assessing areas of alignment and divergence with human reviewers and evaluating the potential applications and limitations of genAI in qualitative quality appraisal.", "kind": "aim", "section": "Introduction", "pdf_page": 2, "reframed": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"},
+  {"id": "Q3", "original_wording": "1. Develop a systematic process for using ChatGPT to conduct quality appraisal using the CASP and JBI qualitative checklists; and", "kind": "aim", "section": "Introduction", "pdf_page": 2, "reframed": "How can a systematic prompting process be developed for LLMs to conduct quality appraisal of qualitative research using the CASP and JBI checklists?"},
+  {"id": "Q4", "original_wording": "2. Assess the level of agreement between AI and human-conducted quality appraisals.", "kind": "aim", "section": "Introduction", "pdf_page": 2, "reframed": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"}
+ ],
+ "findings": [
+  {"id": "F1", "tier": "primary", "tier_reason": "Directly reports overall human-AI agreement range across the CASP qualitative checklist.", "answers_QUE": ["Q1", "Q2", "Q4"], "supports": [], "section": "Results", "statement": "Across 21 qualitative studies, Cohen's kappa between ChatGPT (GPT-5) and human reviewers ranged from <0.00 to 0.46 (none to moderate agreement) across CASP items, and crude percent agreement ranged from 23.8% (lowest, appropriate research design) to 100% (highest, value of research).", "P": "21 peer-reviewed qualitative studies (published 2020–2022) on stakeholder beliefs regarding AI in healthcare from Fazakarley et al. (2024)", "I": "ChatGPT (GPT-5) given an iteratively developed prompt with exact CASP item descriptions and full-text PDF in a new chat per study", "R": "Human consensus ratings from two independent reviewers (among three authors) applying the 10-item CASP qualitative checklist", "D": "Overall item-level methodological quality judgments across the 10-item CASP qualitative checklist (Yes, No, Unclear/Can't tell)", "T": "Studies published 2020–2022; ChatGPT 4o pretested June 2025; ChatGPT (GPT-5) run and version dates not reported (received August 2025, revised November 2025)", "context": "Summary across all 10 CASP checklist items",
+   "metrics": [
+    {"outcome": "consistency", "measure": "Cohen's kappa (range across CASP items)", "value": "<0.00-0.46", "unit": "none", "pdf_page": 4, "table_or_figure": "Text (Results) / Table 4", "row": "CASP items 1-10", "column": "CASP κ"},
+    {"outcome": "consistency", "measure": "Crude percent agreement (range across CASP items)", "value": "23.8-100", "unit": "%", "pdf_page": 4, "table_or_figure": "Text (Results) / Table 4", "row": "CASP items 1-10", "column": "CASP Crude agreement (%)"}
+   ],
+   "numbers": [
+    {"label": "Number of included studies", "value": "21", "unit": "studies", "pdf_page": 3, "table_or_figure": "Text (Results)", "row": "", "column": ""},
+    {"label": "CASP Cohen's kappa range", "value": "<0.00-0.46", "unit": "none", "pdf_page": 4, "table_or_figure": "Text (Results)", "row": "", "column": ""},
+    {"label": "CASP crude percent agreement minimum (item 3)", "value": "23.8", "unit": "%", "pdf_page": 4, "table_or_figure": "Text (Results) / Table 4", "row": "3", "column": "CASP Crude agreement (%)"},
+    {"label": "CASP crude percent agreement maximum (item 10)", "value": "100", "unit": "%", "pdf_page": 4, "table_or_figure": "Text (Results) / Table 4", "row": "10", "column": "CASP Crude agreement (%)"},
+    {"label": "CASP crude percent agreement range", "value": "23.8-100", "unit": "%", "pdf_page": 4, "table_or_figure": "Text (Results) / Table 4", "row": "CASP items 1-10", "column": "CASP Crude agreement (%)"}
+   ],
+   "spans": [
+    {"text": "Cohen’s kappa coefficients indicated levels of agreement between ChatGPT (GPT-5) and the human reviewers ranging from none to moderate (<0.00-0.46) for CASP items and none to substantial (<0.00-0.83) for JBI items (Table 4).", "pdf_page": 4},
+    {"text": "crude percent agreement was also reported, spanning from as low as 23.8% to as high as 100% across CASP items, and from 4.8% to 95.2% across JBI items.", "pdf_page": 4}
+   ], "multi_page": true, "confidence": "high", "notes": "Kappa could not be calculated (N/A) for CASP item 10 due to homogeneous responses across studies."},
+
+  {"id": "F2", "tier": "primary", "tier_reason": "Directly reports overall human-AI agreement range across the JBI qualitative checklist.", "answers_QUE": ["Q1", "Q2", "Q4"], "supports": [], "section": "Results", "statement": "Across 21 qualitative studies, Cohen's kappa between ChatGPT (GPT-5) and human reviewers ranged from <0.00 to 0.83 (none to substantial agreement) across JBI items, and crude percent agreement ranged from 4.8% (lowest, worldview-methodology congruity) to 95.2% (highest, tied across items 3, 8, and 10 in Table 4).", "P": "21 peer-reviewed qualitative studies (published 2020–2022) on stakeholder beliefs regarding AI in healthcare from Fazakarley et al. (2024)", "I": "ChatGPT (GPT-5) given an iteratively developed prompt with exact JBI item descriptions and full-text PDF in a new chat per study", "R": "Human consensus ratings from two independent reviewers (among three authors) applying the 10-item JBI qualitative checklist", "D": "Overall item-level methodological quality judgments across the 10-item JBI qualitative checklist (Yes, No, Unclear/Unsure)", "T": "Studies published 2020–2022; ChatGPT 4o pretested June 2025; ChatGPT (GPT-5) run and version dates not reported (received August 2025, revised November 2025)", "context": "Summary across all 10 JBI checklist items",
+   "metrics": [
+    {"outcome": "consistency", "measure": "Cohen's kappa (range across JBI items)", "value": "<0.00-0.83", "unit": "none", "pdf_page": 4, "table_or_figure": "Text (Results) / Table 4", "row": "JBI items 1-10", "column": "JBI κ"},
+    {"outcome": "consistency", "measure": "Crude percent agreement (range across JBI items)", "value": "4.8-95.2", "unit": "%", "pdf_page": 4, "table_or_figure": "Text (Results) / Table 4", "row": "JBI items 1-10", "column": "JBI Crude agreement (%)"}
+   ],
+   "numbers": [
+    {"label": "Number of included studies", "value": "21", "unit": "studies", "pdf_page": 3, "table_or_figure": "Text (Results)", "row": "", "column": ""},
+    {"label": "JBI Cohen's kappa range", "value": "<0.00-0.83", "unit": "none", "pdf_page": 4, "table_or_figure": "Text (Results)", "row": "", "column": ""},
+    {"label": "JBI crude percent agreement minimum (item 1)", "value": "4.8", "unit": "%", "pdf_page": 4, "table_or_figure": "Text (Results) / Table 4", "row": "1", "column": "JBI Crude agreement (%)"},
+    {"label": "JBI crude percent agreement maximum (items 3, 8, and 10)", "value": "95.2", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 4", "row": "3, 8, 10", "column": "JBI Crude agreement (%)"},
+    {"label": "JBI crude percent agreement range", "value": "4.8-95.2", "unit": "%", "pdf_page": 4, "table_or_figure": "Text (Results) / Table 4", "row": "JBI items 1-10", "column": "JBI Crude agreement (%)"}
+   ],
+   "spans": [
+    {"text": "Highest crude agreement was observed for CASP item 10 (value of research, 100%) and JBI items 3 (Design and data collection method congruity) and 8 (Participant voices represented, 95.2%), while the lowest was seen for CASP item 3 (Appropriate research design, 23.8%) and JBI item 1 (Worldview-methodology congruity, 4.8%).", "pdf_page": 4},
+    {"text": "10 N/A 100 0 95.2", "pdf_page": 5}
+   ], "multi_page": true, "confidence": "high", "notes": "Text-table discrepancy: Results prose on page 4 names only JBI items 3 and 8 as having the highest crude agreement (95.2%), omitting JBI item 10 (Relationship of conclusion to analysis), which also has 95.2% crude agreement in Table 4."},
+
+  {"id": "F3", "tier": "primary", "tier_reason": "Reports human-AI agreement for CASP item 1 (Statement of aims).", "answers_QUE": ["Q1", "Q2", "Q4"], "supports": [], "section": "Results", "statement": "On CASP item 1 (Statement of aims) across 21 qualitative studies, ChatGPT (GPT-5) and human reviewers achieved Cohen's kappa of .00 and crude percent agreement of 95.2%.", "P": "21 peer-reviewed qualitative studies (published 2020–2022) on stakeholder beliefs regarding AI in healthcare from Fazakarley et al. (2024)", "I": "ChatGPT (GPT-5) given an iteratively developed prompt with exact CASP item descriptions and full-text PDF in a new chat per study", "R": "Human consensus ratings from two independent reviewers (among three authors) applying the CASP qualitative checklist", "D": "CASP item 1: Statement of aims (Yes, No, Unclear/Can't tell)", "T": "Studies published 2020–2022; ChatGPT 4o pretested June 2025; ChatGPT (GPT-5) run and version dates not reported (received August 2025, revised November 2025)", "context": "CASP item 1",
+   "metrics": [
+    {"outcome": "consistency", "measure": "Cohen's kappa", "value": ".00", "unit": "none", "pdf_page": 5, "table_or_figure": "Table 4", "row": "1", "column": "CASP κ"},
+    {"outcome": "consistency", "measure": "Crude percent agreement", "value": "95.2", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 4", "row": "1", "column": "CASP Crude agreement (%)"}
+   ],
+   "numbers": [
+    {"label": "Number of studies", "value": "21", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q1: Statement of aims", "column": "Total"},
+    {"label": "CASP item 1 Cohen's kappa", "value": ".00", "unit": "none", "pdf_page": 5, "table_or_figure": "Table 4", "row": "1", "column": "CASP κ"},
+    {"label": "CASP item 1 crude agreement", "value": "95.2", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 4", "row": "1", "column": "CASP Crude agreement (%)"}
+   ],
+   "spans": [{"text": "1 .00 95.2 .00 4.8", "pdf_page": 5}], "multi_page": false, "confidence": "high", "notes": "Kappa is .00 despite 95.2% crude agreement because ChatGPT rated all 21 studies as Yes (homogeneous responses)."},
+
+  {"id": "F4", "tier": "primary", "tier_reason": "Reports human-AI agreement for CASP item 2 (Appropriate methodology).", "answers_QUE": ["Q1", "Q2", "Q4"], "supports": [], "section": "Results", "statement": "On CASP item 2 (Appropriate methodology) across 21 qualitative studies, ChatGPT (GPT-5) and human reviewers achieved Cohen's kappa of .20 and crude percent agreement of 76.2%.", "P": "21 peer-reviewed qualitative studies (published 2020–2022) on stakeholder beliefs regarding AI in healthcare from Fazakarley et al. (2024)", "I": "ChatGPT (GPT-5) given an iteratively developed prompt with exact CASP item descriptions and full-text PDF in a new chat per study", "R": "Human consensus ratings from two independent reviewers (among three authors) applying the CASP qualitative checklist", "D": "CASP item 2: Appropriate methodology (Yes, No, Unclear/Can't tell)", "T": "Studies published 2020–2022; ChatGPT 4o pretested June 2025; ChatGPT (GPT-5) run and version dates not reported (received August 2025, revised November 2025)", "context": "CASP item 2",
+   "metrics": [
+    {"outcome": "consistency", "measure": "Cohen's kappa", "value": ".20", "unit": "none", "pdf_page": 5, "table_or_figure": "Table 4", "row": "2", "column": "CASP κ"},
+    {"outcome": "consistency", "measure": "Crude percent agreement", "value": "76.2", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 4", "row": "2", "column": "CASP Crude agreement (%)"}
+   ],
+   "numbers": [
+    {"label": "Number of studies", "value": "21", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q2: Appropriate methodology", "column": "Total"},
+    {"label": "CASP item 2 Cohen's kappa", "value": ".20", "unit": "none", "pdf_page": 5, "table_or_figure": "Table 4", "row": "2", "column": "CASP κ"},
+    {"label": "CASP item 2 crude agreement", "value": "76.2", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 4", "row": "2", "column": "CASP Crude agreement (%)"}
+   ],
+   "spans": [{"text": "2 .20 76.2 <.00 76.2", "pdf_page": 5}], "multi_page": false, "confidence": "high", "notes": ""},
+
+  {"id": "F5", "tier": "primary", "tier_reason": "Reports human-AI agreement for CASP item 3 (Appropriate research design).", "answers_QUE": ["Q1", "Q2", "Q4"], "supports": [], "section": "Results", "statement": "On CASP item 3 (Appropriate research design) across 21 qualitative studies, ChatGPT (GPT-5) and human reviewers achieved Cohen's kappa of .03 and crude percent agreement of 23.8%, the lowest crude agreement among CASP items.", "P": "21 peer-reviewed qualitative studies (published 2020–2022) on stakeholder beliefs regarding AI in healthcare from Fazakarley et al. (2024)", "I": "ChatGPT (GPT-5) given an iteratively developed prompt with exact CASP item descriptions and full-text PDF in a new chat per study", "R": "Human consensus ratings from two independent reviewers (among three authors) applying the CASP qualitative checklist", "D": "CASP item 3: Appropriate research design (Yes, No, Unclear/Can't tell)", "T": "Studies published 2020–2022; ChatGPT 4o pretested June 2025; ChatGPT (GPT-5) run and version dates not reported (received August 2025, revised November 2025)", "context": "CASP item 3",
+   "metrics": [
+    {"outcome": "consistency", "measure": "Cohen's kappa", "value": ".03", "unit": "none", "pdf_page": 5, "table_or_figure": "Table 4", "row": "3", "column": "CASP κ"},
+    {"outcome": "consistency", "measure": "Crude percent agreement", "value": "23.8", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 4", "row": "3", "column": "CASP Crude agreement (%)"}
+   ],
+   "numbers": [
+    {"label": "Number of studies", "value": "21", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q3: Appropriate research design", "column": "Total"},
+    {"label": "CASP item 3 Cohen's kappa", "value": ".03", "unit": "none", "pdf_page": 5, "table_or_figure": "Table 4", "row": "3", "column": "CASP κ"},
+    {"label": "CASP item 3 crude agreement", "value": "23.8", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 4", "row": "3", "column": "CASP Crude agreement (%)"}
+   ],
+   "spans": [{"text": "3 .03 23.8 .83 95.2", "pdf_page": 5}], "multi_page": false, "confidence": "high", "notes": ""},
+
+  {"id": "F6", "tier": "primary", "tier_reason": "Reports human-AI agreement for CASP item 4 (Appropriate recruitment strategy).", "answers_QUE": ["Q1", "Q2", "Q4"], "supports": [], "section": "Results", "statement": "On CASP item 4 (Appropriate recruitment strategy) across 21 qualitative studies, ChatGPT (GPT-5) and human reviewers achieved Cohen's kappa of .46 (the highest kappa among CASP items) and crude percent agreement of 66.7%.", "P": "21 peer-reviewed qualitative studies (published 2020–2022) on stakeholder beliefs regarding AI in healthcare from Fazakarley et al. (2024)", "I": "ChatGPT (GPT-5) given an iteratively developed prompt with exact CASP item descriptions and full-text PDF in a new chat per study", "R": "Human consensus ratings from two independent reviewers (among three authors) applying the CASP qualitative checklist", "D": "CASP item 4: Appropriate recruitment strategy (Yes, No, Unclear/Can't tell)", "T": "Studies published 2020–2022; ChatGPT 4o pretested June 2025; ChatGPT (GPT-5) run and version dates not reported (received August 2025, revised November 2025)", "context": "CASP item 4",
+   "metrics": [
+    {"outcome": "consistency", "measure": "Cohen's kappa", "value": ".46", "unit": "none", "pdf_page": 5, "table_or_figure": "Table 4", "row": "4", "column": "CASP κ"},
+    {"outcome": "consistency", "measure": "Crude percent agreement", "value": "66.7", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 4", "row": "4", "column": "CASP Crude agreement (%)"}
+   ],
+   "numbers": [
+    {"label": "Number of studies", "value": "21", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q4: Appropriate recruitment strategy", "column": "Total"},
+    {"label": "CASP item 4 Cohen's kappa", "value": ".46", "unit": "none", "pdf_page": 5, "table_or_figure": "Table 4", "row": "4", "column": "CASP κ"},
+    {"label": "CASP item 4 crude agreement", "value": "66.7", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 4", "row": "4", "column": "CASP Crude agreement (%)"}
+   ],
+   "spans": [{"text": "4 .46 66.7 .24 61.9", "pdf_page": 5}], "multi_page": false, "confidence": "high", "notes": ""},
+
+  {"id": "F7", "tier": "primary", "tier_reason": "Reports human-AI agreement for CASP item 5 (Appropriate data collection).", "answers_QUE": ["Q1", "Q2", "Q4"], "supports": [], "section": "Results", "statement": "On CASP item 5 (Appropriate data collection) across 21 qualitative studies, ChatGPT (GPT-5) and human reviewers achieved Cohen's kappa of .25 and crude percent agreement of 81.0%.", "P": "21 peer-reviewed qualitative studies (published 2020–2022) on stakeholder beliefs regarding AI in healthcare from Fazakarley et al. (2024)", "I": "ChatGPT (GPT-5) given an iteratively developed prompt with exact CASP item descriptions and full-text PDF in a new chat per study", "R": "Human consensus ratings from two independent reviewers (among three authors) applying the CASP qualitative checklist", "D": "CASP item 5: Appropriate data collection (Yes, No, Unclear/Can't tell)", "T": "Studies published 2020–2022; ChatGPT 4o pretested June 2025; ChatGPT (GPT-5) run and version dates not reported (received August 2025, revised November 2025)", "context": "CASP item 5",
+   "metrics": [
+    {"outcome": "consistency", "measure": "Cohen's kappa", "value": ".25", "unit": "none", "pdf_page": 5, "table_or_figure": "Table 4", "row": "5", "column": "CASP κ"},
+    {"outcome": "consistency", "measure": "Crude percent agreement", "value": "81.0", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 4", "row": "5", "column": "CASP Crude agreement (%)"}
+   ],
+   "numbers": [
+    {"label": "Number of studies", "value": "21", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q5: Appropriate data collection", "column": "Total"},
+    {"label": "CASP item 5 Cohen's kappa", "value": ".25", "unit": "none", "pdf_page": 5, "table_or_figure": "Table 4", "row": "5", "column": "CASP κ"},
+    {"label": "CASP item 5 crude agreement", "value": "81.0", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 4", "row": "5", "column": "CASP Crude agreement (%)"}
+   ],
+   "spans": [{"text": "5 .25 81.0 .19 71.4", "pdf_page": 5}], "multi_page": false, "confidence": "high", "notes": ""},
+
+  {"id": "F8", "tier": "primary", "tier_reason": "Reports human-AI agreement for CASP item 6 (Researcher-participant relationship).", "answers_QUE": ["Q1", "Q2", "Q4"], "supports": [], "section": "Results", "statement": "On CASP item 6 (Researcher-participant relationship) across 21 qualitative studies, ChatGPT (GPT-5) and human reviewers achieved Cohen's kappa of .06 and crude percent agreement of 28.6%.", "P": "21 peer-reviewed qualitative studies (published 2020–2022) on stakeholder beliefs regarding AI in healthcare from Fazakarley et al. (2024)", "I": "ChatGPT (GPT-5) given an iteratively developed prompt with exact CASP item descriptions and full-text PDF in a new chat per study", "R": "Human consensus ratings from two independent reviewers (among three authors) applying the CASP qualitative checklist", "D": "CASP item 6: Researcher-participant relationship (Yes, No, Unclear/Can't tell)", "T": "Studies published 2020–2022; ChatGPT 4o pretested June 2025; ChatGPT (GPT-5) run and version dates not reported (received August 2025, revised November 2025)", "context": "CASP item 6",
+   "metrics": [
+    {"outcome": "consistency", "measure": "Cohen's kappa", "value": ".06", "unit": "none", "pdf_page": 5, "table_or_figure": "Table 4", "row": "6", "column": "CASP κ"},
+    {"outcome": "consistency", "measure": "Crude percent agreement", "value": "28.6", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 4", "row": "6", "column": "CASP Crude agreement (%)"}
+   ],
+   "numbers": [
+    {"label": "Number of studies", "value": "21", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q6: Researcher-participant relationship", "column": "Total"},
+    {"label": "CASP item 6 Cohen's kappa", "value": ".06", "unit": "none", "pdf_page": 5, "table_or_figure": "Table 4", "row": "6", "column": "CASP κ"},
+    {"label": "CASP item 6 crude agreement", "value": "28.6", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 4", "row": "6", "column": "CASP Crude agreement (%)"}
+   ],
+   "spans": [{"text": "6 .06 28.6 .37 61.9", "pdf_page": 5}], "multi_page": false, "confidence": "high", "notes": ""},
+
+  {"id": "F9", "tier": "primary", "tier_reason": "Reports human-AI agreement for CASP item 7 (Ethics).", "answers_QUE": ["Q1", "Q2", "Q4"], "supports": [], "section": "Results", "statement": "On CASP item 7 (Ethics) across 21 qualitative studies, ChatGPT (GPT-5) and human reviewers achieved Cohen's kappa of .43 and crude percent agreement of 81.0%.", "P": "21 peer-reviewed qualitative studies (published 2020–2022) on stakeholder beliefs regarding AI in healthcare from Fazakarley et al. (2024)", "I": "ChatGPT (GPT-5) given an iteratively developed prompt with exact CASP item descriptions and full-text PDF in a new chat per study", "R": "Human consensus ratings from two independent reviewers (among three authors) applying the CASP qualitative checklist", "D": "CASP item 7: Ethics (Yes, No, Unclear/Can't tell)", "T": "Studies published 2020–2022; ChatGPT 4o pretested June 2025; ChatGPT (GPT-5) run and version dates not reported (received August 2025, revised November 2025)", "context": "CASP item 7",
+   "metrics": [
+    {"outcome": "consistency", "measure": "Cohen's kappa", "value": ".43", "unit": "none", "pdf_page": 5, "table_or_figure": "Table 4", "row": "7", "column": "CASP κ"},
+    {"outcome": "consistency", "measure": "Crude percent agreement", "value": "81.0", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 4", "row": "7", "column": "CASP Crude agreement (%)"}
+   ],
+   "numbers": [
+    {"label": "Number of studies", "value": "21", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q7: Ethics", "column": "Total"},
+    {"label": "CASP item 7 Cohen's kappa", "value": ".43", "unit": "none", "pdf_page": 5, "table_or_figure": "Table 4", "row": "7", "column": "CASP κ"},
+    {"label": "CASP item 7 crude agreement", "value": "81.0", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 4", "row": "7", "column": "CASP Crude agreement (%)"}
+   ],
+   "spans": [{"text": "7 .43 81.0 .10 28.6", "pdf_page": 5}], "multi_page": false, "confidence": "high", "notes": ""},
+
+  {"id": "F10", "tier": "primary", "tier_reason": "Reports human-AI agreement for CASP item 8 (Rigorous data analysis).", "answers_QUE": ["Q1", "Q2", "Q4"], "supports": [], "section": "Results", "statement": "On CASP item 8 (Rigorous data analysis) across 21 qualitative studies, ChatGPT (GPT-5) and human reviewers achieved Cohen's kappa of .05 and crude percent agreement of 42.9%.", "P": "21 peer-reviewed qualitative studies (published 2020–2022) on stakeholder beliefs regarding AI in healthcare from Fazakarley et al. (2024)", "I": "ChatGPT (GPT-5) given an iteratively developed prompt with exact CASP item descriptions and full-text PDF in a new chat per study", "R": "Human consensus ratings from two independent reviewers (among three authors) applying the CASP qualitative checklist", "D": "CASP item 8: Rigorous data analysis (Yes, No, Unclear/Can't tell)", "T": "Studies published 2020–2022; ChatGPT 4o pretested June 2025; ChatGPT (GPT-5) run and version dates not reported (received August 2025, revised November 2025)", "context": "CASP item 8",
+   "metrics": [
+    {"outcome": "consistency", "measure": "Cohen's kappa", "value": ".05", "unit": "none", "pdf_page": 5, "table_or_figure": "Table 4", "row": "8", "column": "CASP κ"},
+    {"outcome": "consistency", "measure": "Crude percent agreement", "value": "42.9", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 4", "row": "8", "column": "CASP Crude agreement (%)"}
+   ],
+   "numbers": [
+    {"label": "Number of studies", "value": "21", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q8: Rigorous data analysis", "column": "Total"},
+    {"label": "CASP item 8 Cohen's kappa", "value": ".05", "unit": "none", "pdf_page": 5, "table_or_figure": "Table 4", "row": "8", "column": "CASP κ"},
+    {"label": "CASP item 8 crude agreement", "value": "42.9", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 4", "row": "8", "column": "CASP Crude agreement (%)"}
+   ],
+   "spans": [{"text": "8 .05 42.9 .81 95.2", "pdf_page": 5}], "multi_page": false, "confidence": "high", "notes": ""},
+
+  {"id": "F11", "tier": "primary", "tier_reason": "Reports human-AI agreement for CASP item 9 (Statement of findings).", "answers_QUE": ["Q1", "Q2", "Q4"], "supports": [], "section": "Results", "statement": "On CASP item 9 (Statement of findings) across 21 qualitative studies, ChatGPT (GPT-5) and human reviewers achieved Cohen's kappa of <.00 and crude percent agreement of 81.0%.", "P": "21 peer-reviewed qualitative studies (published 2020–2022) on stakeholder beliefs regarding AI in healthcare from Fazakarley et al. (2024)", "I": "ChatGPT (GPT-5) given an iteratively developed prompt with exact CASP item descriptions and full-text PDF in a new chat per study", "R": "Human consensus ratings from two independent reviewers (among three authors) applying the CASP qualitative checklist", "D": "CASP item 9: Statement of findings (Yes, No, Unclear/Can't tell)", "T": "Studies published 2020–2022; ChatGPT 4o pretested June 2025; ChatGPT (GPT-5) run and version dates not reported (received August 2025, revised November 2025)", "context": "CASP item 9",
+   "metrics": [
+    {"outcome": "consistency", "measure": "Cohen's kappa", "value": "<.00", "unit": "none", "pdf_page": 5, "table_or_figure": "Table 4", "row": "9", "column": "CASP κ"},
+    {"outcome": "consistency", "measure": "Crude percent agreement", "value": "81.0", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 4", "row": "9", "column": "CASP Crude agreement (%)"}
+   ],
+   "numbers": [
+    {"label": "Number of studies", "value": "21", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q9: Statement of findings", "column": "Total"},
+    {"label": "CASP item 9 Cohen's kappa", "value": "<.00", "unit": "none", "pdf_page": 5, "table_or_figure": "Table 4", "row": "9", "column": "CASP κ"},
+    {"label": "CASP item 9 crude agreement", "value": "81.0", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 4", "row": "9", "column": "CASP Crude agreement (%)"}
+   ],
+   "spans": [{"text": "9 <.00 81.0 .20 85.7", "pdf_page": 5}], "multi_page": false, "confidence": "high", "notes": ""},
+
+  {"id": "F12", "tier": "primary", "tier_reason": "Reports human-AI agreement for CASP item 10 (Value of research).", "answers_QUE": ["Q1", "Q2", "Q4"], "supports": [], "section": "Results", "statement": "On CASP item 10 (Value of research) across 21 qualitative studies, ChatGPT (GPT-5) and human reviewers achieved 100% crude percent agreement, while Cohen's kappa could not be calculated (N/A) due to homogeneous responses.", "P": "21 peer-reviewed qualitative studies (published 2020–2022) on stakeholder beliefs regarding AI in healthcare from Fazakarley et al. (2024)", "I": "ChatGPT (GPT-5) given an iteratively developed prompt with exact CASP item descriptions and full-text PDF in a new chat per study", "R": "Human consensus ratings from two independent reviewers (among three authors) applying the CASP qualitative checklist", "D": "CASP item 10: Value of research (Yes, No, Unclear/Can't tell)", "T": "Studies published 2020–2022; ChatGPT 4o pretested June 2025; ChatGPT (GPT-5) run and version dates not reported (received August 2025, revised November 2025)", "context": "CASP item 10",
+   "metrics": [
+    {"outcome": "consistency", "measure": "Crude percent agreement", "value": "100", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 4", "row": "10", "column": "CASP Crude agreement (%)"}
+   ],
+   "numbers": [
+    {"label": "Number of studies", "value": "21", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q10: Value of research", "column": "Total"},
+    {"label": "CASP item 10 crude agreement", "value": "100", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 4", "row": "10", "column": "CASP Crude agreement (%)"}
+   ],
+   "spans": [
+    {"text": "10 N/A 100 0 95.2", "pdf_page": 5},
+    {"text": "Some interrater reliability measures could not be calculated due to homogeneous responses across studies.", "pdf_page": 5}
+   ], "multi_page": false, "confidence": "high", "notes": "Table 4 lists Cohen's kappa as N/A because both human reviewers and ChatGPT rated all 21 studies as Yes."},
+
+  {"id": "F13", "tier": "primary", "tier_reason": "Reports human-AI agreement for JBI item 1 (Worldview-methodology congruity).", "answers_QUE": ["Q1", "Q2", "Q4"], "supports": [], "section": "Results", "statement": "On JBI item 1 (Worldview-methodology congruity) across 21 qualitative studies, ChatGPT (GPT-5) and human reviewers achieved Cohen's kappa of .00 and crude percent agreement of 4.8%, the lowest crude agreement among JBI items.", "P": "21 peer-reviewed qualitative studies (published 2020–2022) on stakeholder beliefs regarding AI in healthcare from Fazakarley et al. (2024)", "I": "ChatGPT (GPT-5) given an iteratively developed prompt with exact JBI item descriptions and full-text PDF in a new chat per study", "R": "Human consensus ratings from two independent reviewers (among three authors) applying the JBI qualitative checklist", "D": "JBI item 1: Worldview-methodology congruity (Yes, No, Unclear/Unsure)", "T": "Studies published 2020–2022; ChatGPT 4o pretested June 2025; ChatGPT (GPT-5) run and version dates not reported (received August 2025, revised November 2025)", "context": "JBI item 1",
+   "metrics": [
+    {"outcome": "consistency", "measure": "Cohen's kappa", "value": ".00", "unit": "none", "pdf_page": 5, "table_or_figure": "Table 4", "row": "1", "column": "JBI κ"},
+    {"outcome": "consistency", "measure": "Crude percent agreement", "value": "4.8", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 4", "row": "1", "column": "JBI Crude agreement (%)"}
+   ],
+   "numbers": [
+    {"label": "Number of studies", "value": "21", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q1: Worldview-methodology congruity", "column": "Total"},
+    {"label": "JBI item 1 Cohen's kappa", "value": ".00", "unit": "none", "pdf_page": 5, "table_or_figure": "Table 4", "row": "1", "column": "JBI κ"},
+    {"label": "JBI item 1 crude agreement", "value": "4.8", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 4", "row": "1", "column": "JBI Crude agreement (%)"}
+   ],
+   "spans": [{"text": "1 .00 95.2 .00 4.8", "pdf_page": 5}], "multi_page": false, "confidence": "high", "notes": ""},
+
+  {"id": "F14", "tier": "primary", "tier_reason": "Reports human-AI agreement for JBI item 2 (Objective and method congruity).", "answers_QUE": ["Q1", "Q2", "Q4"], "supports": [], "section": "Results", "statement": "On JBI item 2 (Objective and method congruity) across 21 qualitative studies, ChatGPT (GPT-5) and human reviewers achieved Cohen's kappa of <.00 and crude percent agreement of 76.2%.", "P": "21 peer-reviewed qualitative studies (published 2020–2022) on stakeholder beliefs regarding AI in healthcare from Fazakarley et al. (2024)", "I": "ChatGPT (GPT-5) given an iteratively developed prompt with exact JBI item descriptions and full-text PDF in a new chat per study", "R": "Human consensus ratings from two independent reviewers (among three authors) applying the JBI qualitative checklist", "D": "JBI item 2: Objective and method congruity (Yes, No, Unclear/Unsure)", "T": "Studies published 2020–2022; ChatGPT 4o pretested June 2025; ChatGPT (GPT-5) run and version dates not reported (received August 2025, revised November 2025)", "context": "JBI item 2",
+   "metrics": [
+    {"outcome": "consistency", "measure": "Cohen's kappa", "value": "<.00", "unit": "none", "pdf_page": 5, "table_or_figure": "Table 4", "row": "2", "column": "JBI κ"},
+    {"outcome": "consistency", "measure": "Crude percent agreement", "value": "76.2", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 4", "row": "2", "column": "JBI Crude agreement (%)"}
+   ],
+   "numbers": [
+    {"label": "Number of studies", "value": "21", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q2: Objective and method congruity", "column": "Total"},
+    {"label": "JBI item 2 Cohen's kappa", "value": "<.00", "unit": "none", "pdf_page": 5, "table_or_figure": "Table 4", "row": "2", "column": "JBI κ"},
+    {"label": "JBI item 2 crude agreement", "value": "76.2", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 4", "row": "2", "column": "JBI Crude agreement (%)"}
+   ],
+   "spans": [{"text": "2 .20 76.2 <.00 76.2", "pdf_page": 5}], "multi_page": false, "confidence": "high", "notes": ""},
+
+  {"id": "F15", "tier": "primary", "tier_reason": "Reports human-AI agreement for JBI item 3 (Design and data collection method congruity).", "answers_QUE": ["Q1", "Q2", "Q4"], "supports": [], "section": "Results", "statement": "On JBI item 3 (Design and data collection method congruity) across 21 qualitative studies, ChatGPT (GPT-5) and human reviewers achieved Cohen's kappa of .83 (the highest kappa across both checklists) and crude percent agreement of 95.2%.", "P": "21 peer-reviewed qualitative studies (published 2020–2022) on stakeholder beliefs regarding AI in healthcare from Fazakarley et al. (2024)", "I": "ChatGPT (GPT-5) given an iteratively developed prompt with exact JBI item descriptions and full-text PDF in a new chat per study", "R": "Human consensus ratings from two independent reviewers (among three authors) applying the JBI qualitative checklist", "D": "JBI item 3: Design and data collection method congruity (Yes, No, Unclear/Unsure)", "T": "Studies published 2020–2022; ChatGPT 4o pretested June 2025; ChatGPT (GPT-5) run and version dates not reported (received August 2025, revised November 2025)", "context": "JBI item 3",
+   "metrics": [
+    {"outcome": "consistency", "measure": "Cohen's kappa", "value": ".83", "unit": "none", "pdf_page": 5, "table_or_figure": "Table 4", "row": "3", "column": "JBI κ"},
+    {"outcome": "consistency", "measure": "Crude percent agreement", "value": "95.2", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 4", "row": "3", "column": "JBI Crude agreement (%)"}
+   ],
+   "numbers": [
+    {"label": "Number of studies", "value": "21", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q3: Design and data collection method congruity", "column": "Total"},
+    {"label": "JBI item 3 Cohen's kappa", "value": ".83", "unit": "none", "pdf_page": 5, "table_or_figure": "Table 4", "row": "3", "column": "JBI κ"},
+    {"label": "JBI item 3 crude agreement", "value": "95.2", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 4", "row": "3", "column": "JBI Crude agreement (%)"}
+   ],
+   "spans": [{"text": "3 .03 23.8 .83 95.2", "pdf_page": 5}], "multi_page": false, "confidence": "high", "notes": ""},
+
+  {"id": "F16", "tier": "primary", "tier_reason": "Reports human-AI agreement for JBI item 4 (Design and analysis congruity).", "answers_QUE": ["Q1", "Q2", "Q4"], "supports": [], "section": "Results", "statement": "On JBI item 4 (Design and analysis congruity) across 21 qualitative studies, ChatGPT (GPT-5) and human reviewers achieved Cohen's kappa of .24 and crude percent agreement of 61.9%.", "P": "21 peer-reviewed qualitative studies (published 2020–2022) on stakeholder beliefs regarding AI in healthcare from Fazakarley et al. (2024)", "I": "ChatGPT (GPT-5) given an iteratively developed prompt with exact JBI item descriptions and full-text PDF in a new chat per study", "R": "Human consensus ratings from two independent reviewers (among three authors) applying the JBI qualitative checklist", "D": "JBI item 4: Design and analysis congruity (Yes, No, Unclear/Unsure)", "T": "Studies published 2020–2022; ChatGPT 4o pretested June 2025; ChatGPT (GPT-5) run and version dates not reported (received August 2025, revised November 2025)", "context": "JBI item 4",
+   "metrics": [
+    {"outcome": "consistency", "measure": "Cohen's kappa", "value": ".24", "unit": "none", "pdf_page": 5, "table_or_figure": "Table 4", "row": "4", "column": "JBI κ"},
+    {"outcome": "consistency", "measure": "Crude percent agreement", "value": "61.9", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 4", "row": "4", "column": "JBI Crude agreement (%)"}
+   ],
+   "numbers": [
+    {"label": "Number of studies", "value": "21", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q4: Design and analysis congruity", "column": "Total"},
+    {"label": "JBI item 4 Cohen's kappa", "value": ".24", "unit": "none", "pdf_page": 5, "table_or_figure": "Table 4", "row": "4", "column": "JBI κ"},
+    {"label": "JBI item 4 crude agreement", "value": "61.9", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 4", "row": "4", "column": "JBI Crude agreement (%)"}
+   ],
+   "spans": [{"text": "4 .46 66.7 .24 61.9", "pdf_page": 5}], "multi_page": false, "confidence": "high", "notes": ""},
+
+  {"id": "F17", "tier": "primary", "tier_reason": "Reports human-AI agreement for JBI item 5 (Method and interpretation of results congruity).", "answers_QUE": ["Q1", "Q2", "Q4"], "supports": [], "section": "Results", "statement": "On JBI item 5 (Method and interpretation of results congruity) across 21 qualitative studies, ChatGPT (GPT-5) and human reviewers achieved Cohen's kappa of .19 and crude percent agreement of 71.4%.", "P": "21 peer-reviewed qualitative studies (published 2020–2022) on stakeholder beliefs regarding AI in healthcare from Fazakarley et al. (2024)", "I": "ChatGPT (GPT-5) given an iteratively developed prompt with exact JBI item descriptions and full-text PDF in a new chat per study", "R": "Human consensus ratings from two independent reviewers (among three authors) applying the JBI qualitative checklist", "D": "JBI item 5: Method and interpretation of results congruity (Yes, No, Unclear/Unsure)", "T": "Studies published 2020–2022; ChatGPT 4o pretested June 2025; ChatGPT (GPT-5) run and version dates not reported (received August 2025, revised November 2025)", "context": "JBI item 5",
+   "metrics": [
+    {"outcome": "consistency", "measure": "Cohen's kappa", "value": ".19", "unit": "none", "pdf_page": 5, "table_or_figure": "Table 4", "row": "5", "column": "JBI κ"},
+    {"outcome": "consistency", "measure": "Crude percent agreement", "value": "71.4", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 4", "row": "5", "column": "JBI Crude agreement (%)"}
+   ],
+   "numbers": [
+    {"label": "Number of studies", "value": "21", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q5: Method and interpretation of results congruity", "column": "Total"},
+    {"label": "JBI item 5 Cohen's kappa", "value": ".19", "unit": "none", "pdf_page": 5, "table_or_figure": "Table 4", "row": "5", "column": "JBI κ"},
+    {"label": "JBI item 5 crude agreement", "value": "71.4", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 4", "row": "5", "column": "JBI Crude agreement (%)"}
+   ],
+   "spans": [{"text": "5 .25 81.0 .19 71.4", "pdf_page": 5}], "multi_page": false, "confidence": "high", "notes": ""},
+
+  {"id": "F18", "tier": "primary", "tier_reason": "Reports human-AI agreement for JBI item 6 (Researcher orientation).", "answers_QUE": ["Q1", "Q2", "Q4"], "supports": [], "section": "Results", "statement": "On JBI item 6 (Researcher orientation) across 21 qualitative studies, ChatGPT (GPT-5) and human reviewers achieved Cohen's kappa of .37 and crude percent agreement of 61.9%.", "P": "21 peer-reviewed qualitative studies (published 2020–2022) on stakeholder beliefs regarding AI in healthcare from Fazakarley et al. (2024)", "I": "ChatGPT (GPT-5) given an iteratively developed prompt with exact JBI item descriptions and full-text PDF in a new chat per study", "R": "Human consensus ratings from two independent reviewers (among three authors) applying the JBI qualitative checklist", "D": "JBI item 6: Researcher orientation (Yes, No, Unclear/Unsure)", "T": "Studies published 2020–2022; ChatGPT 4o pretested June 2025; ChatGPT (GPT-5) run and version dates not reported (received August 2025, revised November 2025)", "context": "JBI item 6",
+   "metrics": [
+    {"outcome": "consistency", "measure": "Cohen's kappa", "value": ".37", "unit": "none", "pdf_page": 5, "table_or_figure": "Table 4", "row": "6", "column": "JBI κ"},
+    {"outcome": "consistency", "measure": "Crude percent agreement", "value": "61.9", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 4", "row": "6", "column": "JBI Crude agreement (%)"}
+   ],
+   "numbers": [
+    {"label": "Number of studies", "value": "21", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q6: Researcher orientation", "column": "Total"},
+    {"label": "JBI item 6 Cohen's kappa", "value": ".37", "unit": "none", "pdf_page": 5, "table_or_figure": "Table 4", "row": "6", "column": "JBI κ"},
+    {"label": "JBI item 6 crude agreement", "value": "61.9", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 4", "row": "6", "column": "JBI Crude agreement (%)"}
+   ],
+   "spans": [{"text": "6 .06 28.6 .37 61.9", "pdf_page": 5}], "multi_page": false, "confidence": "high", "notes": ""},
+
+  {"id": "F19", "tier": "primary", "tier_reason": "Reports human-AI agreement for JBI item 7 (Influence of researcher on research).", "answers_QUE": ["Q1", "Q2", "Q4"], "supports": [], "section": "Results", "statement": "On JBI item 7 (Influence of researcher on research) across 21 qualitative studies, ChatGPT (GPT-5) and human reviewers achieved Cohen's kappa of .10 and crude percent agreement of 28.6%.", "P": "21 peer-reviewed qualitative studies (published 2020–2022) on stakeholder beliefs regarding AI in healthcare from Fazakarley et al. (2024)", "I": "ChatGPT (GPT-5) given an iteratively developed prompt with exact JBI item descriptions and full-text PDF in a new chat per study", "R": "Human consensus ratings from two independent reviewers (among three authors) applying the JBI qualitative checklist", "D": "JBI item 7: Influence of researcher on research (Yes, No, Unclear/Unsure)", "T": "Studies published 2020–2022; ChatGPT 4o pretested June 2025; ChatGPT (GPT-5) run and version dates not reported (received August 2025, revised November 2025)", "context": "JBI item 7",
+   "metrics": [
+    {"outcome": "consistency", "measure": "Cohen's kappa", "value": ".10", "unit": "none", "pdf_page": 5, "table_or_figure": "Table 4", "row": "7", "column": "JBI κ"},
+    {"outcome": "consistency", "measure": "Crude percent agreement", "value": "28.6", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 4", "row": "7", "column": "JBI Crude agreement (%)"}
+   ],
+   "numbers": [
+    {"label": "Number of studies", "value": "21", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q7: Influence of researcher on research", "column": "Total"},
+    {"label": "JBI item 7 Cohen's kappa", "value": ".10", "unit": "none", "pdf_page": 5, "table_or_figure": "Table 4", "row": "7", "column": "JBI κ"},
+    {"label": "JBI item 7 crude agreement", "value": "28.6", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 4", "row": "7", "column": "JBI Crude agreement (%)"}
+   ],
+   "spans": [{"text": "7 .43 81.0 .10 28.6", "pdf_page": 5}], "multi_page": false, "confidence": "high", "notes": ""},
+
+  {"id": "F20", "tier": "primary", "tier_reason": "Reports human-AI agreement for JBI item 8 (Participant voices represented).", "answers_QUE": ["Q1", "Q2", "Q4"], "supports": [], "section": "Results", "statement": "On JBI item 8 (Participant voices represented) across 21 qualitative studies, ChatGPT (GPT-5) and human reviewers achieved Cohen's kappa of .81 and crude percent agreement of 95.2%.", "P": "21 peer-reviewed qualitative studies (published 2020–2022) on stakeholder beliefs regarding AI in healthcare from Fazakarley et al. (2024)", "I": "ChatGPT (GPT-5) given an iteratively developed prompt with exact JBI item descriptions and full-text PDF in a new chat per study", "R": "Human consensus ratings from two independent reviewers (among three authors) applying the JBI qualitative checklist", "D": "JBI item 8: Participant voices represented (Yes, No, Unclear/Unsure)", "T": "Studies published 2020–2022; ChatGPT 4o pretested June 2025; ChatGPT (GPT-5) run and version dates not reported (received August 2025, revised November 2025)", "context": "JBI item 8",
+   "metrics": [
+    {"outcome": "consistency", "measure": "Cohen's kappa", "value": ".81", "unit": "none", "pdf_page": 5, "table_or_figure": "Table 4", "row": "8", "column": "JBI κ"},
+    {"outcome": "consistency", "measure": "Crude percent agreement", "value": "95.2", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 4", "row": "8", "column": "JBI Crude agreement (%)"}
+   ],
+   "numbers": [
+    {"label": "Number of studies", "value": "21", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q8: Participant voices represented", "column": "Total"},
+    {"label": "JBI item 8 Cohen's kappa", "value": ".81", "unit": "none", "pdf_page": 5, "table_or_figure": "Table 4", "row": "8", "column": "JBI κ"},
+    {"label": "JBI item 8 crude agreement", "value": "95.2", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 4", "row": "8", "column": "JBI Crude agreement (%)"}
+   ],
+   "spans": [{"text": "8 .05 42.9 .81 95.2", "pdf_page": 5}], "multi_page": false, "confidence": "high", "notes": ""},
+
+  {"id": "F21", "tier": "primary", "tier_reason": "Reports human-AI agreement for JBI item 9 (Ethical approval).", "answers_QUE": ["Q1", "Q2", "Q4"], "supports": [], "section": "Results", "statement": "On JBI item 9 (Ethical approval) across 21 qualitative studies, ChatGPT (GPT-5) and human reviewers achieved Cohen's kappa of .20 and crude percent agreement of 85.7%.", "P": "21 peer-reviewed qualitative studies (published 2020–2022) on stakeholder beliefs regarding AI in healthcare from Fazakarley et al. (2024)", "I": "ChatGPT (GPT-5) given an iteratively developed prompt with exact JBI item descriptions and full-text PDF in a new chat per study", "R": "Human consensus ratings from two independent reviewers (among three authors) applying the JBI qualitative checklist", "D": "JBI item 9: Ethical approval (Yes, No, Unclear/Unsure)", "T": "Studies published 2020–2022; ChatGPT 4o pretested June 2025; ChatGPT (GPT-5) run and version dates not reported (received August 2025, revised November 2025)", "context": "JBI item 9",
+   "metrics": [
+    {"outcome": "consistency", "measure": "Cohen's kappa", "value": ".20", "unit": "none", "pdf_page": 5, "table_or_figure": "Table 4", "row": "9", "column": "JBI κ"},
+    {"outcome": "consistency", "measure": "Crude percent agreement", "value": "85.7", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 4", "row": "9", "column": "JBI Crude agreement (%)"}
+   ],
+   "numbers": [
+    {"label": "Number of studies", "value": "21", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q9: Ethical approval", "column": "Total"},
+    {"label": "JBI item 9 Cohen's kappa", "value": ".20", "unit": "none", "pdf_page": 5, "table_or_figure": "Table 4", "row": "9", "column": "JBI κ"},
+    {"label": "JBI item 9 crude agreement", "value": "85.7", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 4", "row": "9", "column": "JBI Crude agreement (%)"}
+   ],
+   "spans": [{"text": "9 <.00 81.0 .20 85.7", "pdf_page": 5}], "multi_page": false, "confidence": "high", "notes": ""},
+
+  {"id": "F22", "tier": "primary", "tier_reason": "Reports human-AI agreement for JBI item 10 (Relationship of conclusion to analysis).", "answers_QUE": ["Q1", "Q2", "Q4"], "supports": [], "section": "Results", "statement": "On JBI item 10 (Relationship of conclusion to analysis) across 21 qualitative studies, ChatGPT (GPT-5) and human reviewers achieved Cohen's kappa of 0 and crude percent agreement of 95.2%.", "P": "21 peer-reviewed qualitative studies (published 2020–2022) on stakeholder beliefs regarding AI in healthcare from Fazakarley et al. (2024)", "I": "ChatGPT (GPT-5) given an iteratively developed prompt with exact JBI item descriptions and full-text PDF in a new chat per study", "R": "Human consensus ratings from two independent reviewers (among three authors) applying the JBI qualitative checklist", "D": "JBI item 10: Relationship of conclusion to analysis (Yes, No, Unclear/Unsure)", "T": "Studies published 2020–2022; ChatGPT 4o pretested June 2025; ChatGPT (GPT-5) run and version dates not reported (received August 2025, revised November 2025)", "context": "JBI item 10",
+   "metrics": [
+    {"outcome": "consistency", "measure": "Cohen's kappa", "value": "0", "unit": "none", "pdf_page": 5, "table_or_figure": "Table 4", "row": "10", "column": "JBI κ"},
+    {"outcome": "consistency", "measure": "Crude percent agreement", "value": "95.2", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 4", "row": "10", "column": "JBI Crude agreement (%)"}
+   ],
+   "numbers": [
+    {"label": "Number of studies", "value": "21", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q10: Relationship of conclusion to analysis", "column": "Total"},
+    {"label": "JBI item 10 Cohen's kappa", "value": "0", "unit": "none", "pdf_page": 5, "table_or_figure": "Table 4", "row": "10", "column": "JBI κ"},
+    {"label": "JBI item 10 crude agreement", "value": "95.2", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 4", "row": "10", "column": "JBI Crude agreement (%)"}
+   ],
+   "spans": [{"text": "10 N/A 100 0 95.2", "pdf_page": 5}], "multi_page": false, "confidence": "high", "notes": "Kappa is 0 despite 95.2% crude agreement because human reviewers rated all 21 studies as Yes."},
+
+  {"id": "F23", "tier": "primary", "tier_reason": "Directly answers objective 1 (Q3) on developing a systematic prompting process for ChatGPT quality appraisal.", "answers_QUE": ["Q3"], "supports": ["F1", "F2"], "section": "Methods", "statement": "Pretesting on 3 qualitative studies with ChatGPT 4o in June 2025 led to 3 iteratively developed prompts specifying a 4-column table output and explicit Yes/No/Can't tell criteria; observations noted agreement on most CASP items, minor disagreements on partial answers, and that full-text articles must be attached because citations alone did not grant full-study access.", "P": "3 peer-reviewed qualitative studies on AI in healthcare (Buck et al. 2022, Goetz et al. 2020, Thenral & Annamalai 2020) from Fazakarley et al. (2024)", "I": "ChatGPT 4o evaluated across 3 iterative CASP appraisal prompts (run June 8, June 9, and June 12, 2025)", "R": "Single human reviewer (HS) applying the 10-item CASP qualitative checklist", "D": "Prompt adequacy and qualitative quality appraisal concordance on the 10-item CASP checklist", "T": "Pretesting conducted June 8–12, 2025 using ChatGPT 4o; included studies published 2020–2022", "context": "Pretest and iterative prompt development phase",
+   "metrics": [],
+   "numbers": [
+    {"label": "Number of pretested studies", "value": "3", "unit": "studies", "pdf_page": 3, "table_or_figure": "Text (Methods)", "row": "", "column": ""},
+    {"label": "Number of iterative prompts developed", "value": "3", "unit": "prompts", "pdf_page": 12, "table_or_figure": "Supplement", "row": "Observations", "column": ""},
+    {"label": "Number of table columns required in prompt", "value": "4", "unit": "columns", "pdf_page": 3, "table_or_figure": "Text (Methods)", "row": "", "column": ""}
+   ],
+   "spans": [
+    {"text": "Prior to data analysis, a pretest was conducted to: (i) critically appraise 3 studies via a human reviewer (HS) and (ii) assess genAI’s ability to perform comparable quality appraisals on the same studies. This pretesting guided the iterative development of prompts provided to ChatGPT 4o in June 2025 (Supplemental File 1).", "pdf_page": 3},
+    {"text": "Iterative development of prompts: 3 prompts were developed to improve specificity and mirror the human assessor’s decision-making.", "pdf_page": 12},
+    {"text": "Articles must be attached for full appraisal; If citations are provided, the full study is not accessed", "pdf_page": 12}
+   ], "multi_page": true, "confidence": "high", "notes": "Evidence spans main Methods (page 3) and Supplementary File 1 (pages 11–12)."},
+
+  {"id": "F24", "tier": "secondary", "tier_reason": "Provides the human versus ChatGPT response distribution explaining high crude agreement and zero kappa on CASP item 1.", "answers_QUE": [], "supports": ["F1", "F3"], "section": "Results", "statement": "For CASP item 1 (Statement of aims) across 21 studies, human reviewers rated 20 (95.2%) Yes, 1 (4.8%) No, and 0 (0%) Unclear, whereas ChatGPT (GPT-5) rated 21 (100%) Yes, 0 (0%) No, and 0 (0%) Unclear.", "P": "21 peer-reviewed qualitative studies (published 2020–2022) on stakeholder beliefs regarding AI in healthcare from Fazakarley et al. (2024)", "I": "ChatGPT (GPT-5) given an iteratively developed prompt with exact CASP item descriptions and full-text PDF in a new chat per study", "R": "Human consensus ratings from two independent reviewers (among three authors) applying the CASP qualitative checklist", "D": "Response category distribution (Yes, No, Unclear) for CASP item 1: Statement of aims", "T": "Studies published 2020–2022; ChatGPT 4o pretested June 2025; ChatGPT (GPT-5) run and version dates not reported (received August 2025, revised November 2025)", "context": "CASP item 1 response distribution",
+   "metrics": [],
+   "numbers": [
+    {"label": "Total studies", "value": "21", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q1: Statement of aims", "column": "Total"},
+    {"label": "Human Yes count", "value": "20", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q1: Statement of aims", "column": "Human assessment Yes n"},
+    {"label": "Human Yes %", "value": "95.2", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q1: Statement of aims", "column": "Human assessment Yes (%)"},
+    {"label": "Human No count", "value": "1", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q1: Statement of aims", "column": "Human assessment No n"},
+    {"label": "Human No %", "value": "4.8", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q1: Statement of aims", "column": "Human assessment No (%)"},
+    {"label": "Human Unclear count", "value": "0", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q1: Statement of aims", "column": "Human assessment Unclear n"},
+    {"label": "Human Unclear %", "value": "0", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q1: Statement of aims", "column": "Human assessment Unclear (%)"},
+    {"label": "ChatGPT Yes count", "value": "21", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q1: Statement of aims", "column": "ChatGPT (GPT-5) Yes n"},
+    {"label": "ChatGPT Yes %", "value": "100", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q1: Statement of aims", "column": "ChatGPT (GPT-5) Yes (%)"},
+    {"label": "ChatGPT No count", "value": "0", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q1: Statement of aims", "column": "ChatGPT (GPT-5) No n"},
+    {"label": "ChatGPT No %", "value": "0", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q1: Statement of aims", "column": "ChatGPT (GPT-5) No (%)"},
+    {"label": "ChatGPT Unclear count", "value": "0", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q1: Statement of aims", "column": "ChatGPT (GPT-5) Unclear n"},
+    {"label": "ChatGPT Unclear %", "value": "0", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q1: Statement of aims", "column": "ChatGPT (GPT-5) Unclear (%)"}
+   ],
+   "spans": [{"text": "Q1: Statement of aims 20 (95.2) 1 (4.8) 0 (0) 21 (100) 0 (0) 0 (0)", "pdf_page": 5}], "multi_page": false, "confidence": "high", "notes": ""},
+
+  {"id": "F25", "tier": "secondary", "tier_reason": "Provides the human versus ChatGPT response distribution for CASP item 2.", "answers_QUE": [], "supports": ["F1", "F4"], "section": "Results", "statement": "For CASP item 2 (Appropriate methodology) across 21 studies, human reviewers rated 16 (76.2%) Yes, 2 (9.5%) No, and 3 (14.3%) Unclear, whereas ChatGPT (GPT-5) rated 19 (90.5%) Yes, 0 (0%) No, and 2 (9.5%) Unclear.", "P": "21 peer-reviewed qualitative studies (published 2020–2022) on stakeholder beliefs regarding AI in healthcare from Fazakarley et al. (2024)", "I": "ChatGPT (GPT-5) given an iteratively developed prompt with exact CASP item descriptions and full-text PDF in a new chat per study", "R": "Human consensus ratings from two independent reviewers (among three authors) applying the CASP qualitative checklist", "D": "Response category distribution (Yes, No, Unclear) for CASP item 2: Appropriate methodology", "T": "Studies published 2020–2022; ChatGPT 4o pretested June 2025; ChatGPT (GPT-5) run and version dates not reported (received August 2025, revised November 2025)", "context": "CASP item 2 response distribution",
+   "metrics": [],
+   "numbers": [
+    {"label": "Total studies", "value": "21", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q2: Appropriate methodology", "column": "Total"},
+    {"label": "Human Yes count", "value": "16", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q2: Appropriate methodology", "column": "Human assessment Yes n"},
+    {"label": "Human Yes %", "value": "76.2", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q2: Appropriate methodology", "column": "Human assessment Yes (%)"},
+    {"label": "Human No count", "value": "2", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q2: Appropriate methodology", "column": "Human assessment No n"},
+    {"label": "Human No %", "value": "9.5", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q2: Appropriate methodology", "column": "Human assessment No (%)"},
+    {"label": "Human Unclear count", "value": "3", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q2: Appropriate methodology", "column": "Human assessment Unclear n"},
+    {"label": "Human Unclear %", "value": "14.3", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q2: Appropriate methodology", "column": "Human assessment Unclear (%)"},
+    {"label": "ChatGPT Yes count", "value": "19", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q2: Appropriate methodology", "column": "ChatGPT (GPT-5) Yes n"},
+    {"label": "ChatGPT Yes %", "value": "90.5", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q2: Appropriate methodology", "column": "ChatGPT (GPT-5) Yes (%)"},
+    {"label": "ChatGPT No count", "value": "0", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q2: Appropriate methodology", "column": "ChatGPT (GPT-5) No n"},
+    {"label": "ChatGPT No %", "value": "0", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q2: Appropriate methodology", "column": "ChatGPT (GPT-5) No (%)"},
+    {"label": "ChatGPT Unclear count", "value": "2", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q2: Appropriate methodology", "column": "ChatGPT (GPT-5) Unclear n"},
+    {"label": "ChatGPT Unclear %", "value": "9.5", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q2: Appropriate methodology", "column": "ChatGPT (GPT-5) Unclear (%)"}
+   ],
+   "spans": [{"text": "Q2: Appropriate methodology 16 (76.2) 2 (9.5) 3 (14.3) 19 (90.5) 0 (0) 2 (9.5)", "pdf_page": 5}], "multi_page": false, "confidence": "high", "notes": ""},
+
+  {"id": "F26", "tier": "secondary", "tier_reason": "Explains the major divergence on CASP item 3 where humans mostly chose Unclear while ChatGPT mostly chose Yes.", "answers_QUE": [], "supports": ["F1", "F5"], "section": "Results", "statement": "For CASP item 3 (Appropriate research design) across 21 studies, human reviewers rated 1 (4.8%) Yes, 1 (4.8%) No, and 19 (90.5%) Unclear, whereas ChatGPT (GPT-5) rated 17 (81.0%) Yes, 0 (0%) No, and 4 (19.0%) Unclear.", "P": "21 peer-reviewed qualitative studies (published 2020–2022) on stakeholder beliefs regarding AI in healthcare from Fazakarley et al. (2024)", "I": "ChatGPT (GPT-5) given an iteratively developed prompt with exact CASP item descriptions and full-text PDF in a new chat per study", "R": "Human consensus ratings from two independent reviewers (among three authors) applying the CASP qualitative checklist", "D": "Response category distribution (Yes, No, Unclear) for CASP item 3: Appropriate research design", "T": "Studies published 2020–2022; ChatGPT 4o pretested June 2025; ChatGPT (GPT-5) run and version dates not reported (received August 2025, revised November 2025)", "context": "CASP item 3 response distribution",
+   "metrics": [],
+   "numbers": [
+    {"label": "Total studies", "value": "21", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q3: Appropriate research design", "column": "Total"},
+    {"label": "Human Yes count", "value": "1", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q3: Appropriate research design", "column": "Human assessment Yes n"},
+    {"label": "Human Yes %", "value": "4.8", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q3: Appropriate research design", "column": "Human assessment Yes (%)"},
+    {"label": "Human No count", "value": "1", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q3: Appropriate research design", "column": "Human assessment No n"},
+    {"label": "Human No %", "value": "4.8", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q3: Appropriate research design", "column": "Human assessment No (%)"},
+    {"label": "Human Unclear count", "value": "19", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q3: Appropriate research design", "column": "Human assessment Unclear n"},
+    {"label": "Human Unclear %", "value": "90.5", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q3: Appropriate research design", "column": "Human assessment Unclear (%)"},
+    {"label": "ChatGPT Yes count", "value": "17", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q3: Appropriate research design", "column": "ChatGPT (GPT-5) Yes n"},
+    {"label": "ChatGPT Yes %", "value": "81.0", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q3: Appropriate research design", "column": "ChatGPT (GPT-5) Yes (%)"},
+    {"label": "ChatGPT No count", "value": "0", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q3: Appropriate research design", "column": "ChatGPT (GPT-5) No n"},
+    {"label": "ChatGPT No %", "value": "0", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q3: Appropriate research design", "column": "ChatGPT (GPT-5) No (%)"},
+    {"label": "ChatGPT Unclear count", "value": "4", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q3: Appropriate research design", "column": "ChatGPT (GPT-5) Unclear n"},
+    {"label": "ChatGPT Unclear %", "value": "19.0", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q3: Appropriate research design", "column": "ChatGPT (GPT-5) Unclear (%)"}
+   ],
+   "spans": [{"text": "Q3: Appropriate research design 1 (4.8) 1 (4.8) 19 (90.5) 17 (81.0) 0 (0) 4 (19.0)", "pdf_page": 5}], "multi_page": false, "confidence": "high", "notes": ""},
+
+  {"id": "F27", "tier": "secondary", "tier_reason": "Provides the human versus ChatGPT response distribution for CASP item 4.", "answers_QUE": [], "supports": ["F1", "F6"], "section": "Results", "statement": "For CASP item 4 (Appropriate recruitment strategy) across 21 studies, human reviewers rated 18 (85.7%) Yes, 0 (0%) No, and 3 (14.3%) Unclear, whereas ChatGPT (GPT-5) rated 13 (61.9%) Yes, 0 (0%) No, and 8 (38.1%) Unclear.", "P": "21 peer-reviewed qualitative studies (published 2020–2022) on stakeholder beliefs regarding AI in healthcare from Fazakarley et al. (2024)", "I": "ChatGPT (GPT-5) given an iteratively developed prompt with exact CASP item descriptions and full-text PDF in a new chat per study", "R": "Human consensus ratings from two independent reviewers (among three authors) applying the CASP qualitative checklist", "D": "Response category distribution (Yes, No, Unclear) for CASP item 4: Appropriate recruitment strategy", "T": "Studies published 2020–2022; ChatGPT 4o pretested June 2025; ChatGPT (GPT-5) run and version dates not reported (received August 2025, revised November 2025)", "context": "CASP item 4 response distribution",
+   "metrics": [],
+   "numbers": [
+    {"label": "Total studies", "value": "21", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q4: Appropriate recruitment strategy", "column": "Total"},
+    {"label": "Human Yes count", "value": "18", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q4: Appropriate recruitment strategy", "column": "Human assessment Yes n"},
+    {"label": "Human Yes %", "value": "85.7", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q4: Appropriate recruitment strategy", "column": "Human assessment Yes (%)"},
+    {"label": "Human No count", "value": "0", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q4: Appropriate recruitment strategy", "column": "Human assessment No n"},
+    {"label": "Human No %", "value": "0", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q4: Appropriate recruitment strategy", "column": "Human assessment No (%)"},
+    {"label": "Human Unclear count", "value": "3", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q4: Appropriate recruitment strategy", "column": "Human assessment Unclear n"},
+    {"label": "Human Unclear %", "value": "14.3", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q4: Appropriate recruitment strategy", "column": "Human assessment Unclear (%)"},
+    {"label": "ChatGPT Yes count", "value": "13", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q4: Appropriate recruitment strategy", "column": "ChatGPT (GPT-5) Yes n"},
+    {"label": "ChatGPT Yes %", "value": "61.9", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q4: Appropriate recruitment strategy", "column": "ChatGPT (GPT-5) Yes (%)"},
+    {"label": "ChatGPT No count", "value": "0", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q4: Appropriate recruitment strategy", "column": "ChatGPT (GPT-5) No n"},
+    {"label": "ChatGPT No %", "value": "0", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q4: Appropriate recruitment strategy", "column": "ChatGPT (GPT-5) No (%)"},
+    {"label": "ChatGPT Unclear count", "value": "8", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q4: Appropriate recruitment strategy", "column": "ChatGPT (GPT-5) Unclear n"},
+    {"label": "ChatGPT Unclear %", "value": "38.1", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q4: Appropriate recruitment strategy", "column": "ChatGPT (GPT-5) Unclear (%)"}
+   ],
+   "spans": [{"text": "Q4: Appropriate recruitment strategy 18 (85.7) 0 (0) 3 (14.3) 13 (61.9) 0 (0) 8 (38.1)", "pdf_page": 5}], "multi_page": false, "confidence": "high", "notes": ""},
+
+  {"id": "F28", "tier": "secondary", "tier_reason": "Provides the human versus ChatGPT response distribution for CASP item 5.", "answers_QUE": [], "supports": ["F1", "F7"], "section": "Results", "statement": "For CASP item 5 (Appropriate data collection) across 21 studies, human reviewers rated 17 (81.0%) Yes, 1 (4.8%) No, and 3 (14.3%) Unclear, whereas ChatGPT (GPT-5) rated 19 (90.5%) Yes, 0 (0%) No, and 2 (9.5%) Unclear.", "P": "21 peer-reviewed qualitative studies (published 2020–2022) on stakeholder beliefs regarding AI in healthcare from Fazakarley et al. (2024)", "I": "ChatGPT (GPT-5) given an iteratively developed prompt with exact CASP item descriptions and full-text PDF in a new chat per study", "R": "Human consensus ratings from two independent reviewers (among three authors) applying the CASP qualitative checklist", "D": "Response category distribution (Yes, No, Unclear) for CASP item 5: Appropriate data collection", "T": "Studies published 2020–2022; ChatGPT 4o pretested June 2025; ChatGPT (GPT-5) run and version dates not reported (received August 2025, revised November 2025)", "context": "CASP item 5 response distribution",
+   "metrics": [],
+   "numbers": [
+    {"label": "Total studies", "value": "21", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q5: Appropriate data collection", "column": "Total"},
+    {"label": "Human Yes count", "value": "17", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q5: Appropriate data collection", "column": "Human assessment Yes n"},
+    {"label": "Human Yes %", "value": "81.0", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q5: Appropriate data collection", "column": "Human assessment Yes (%)"},
+    {"label": "Human No count", "value": "1", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q5: Appropriate data collection", "column": "Human assessment No n"},
+    {"label": "Human No %", "value": "4.8", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q5: Appropriate data collection", "column": "Human assessment No (%)"},
+    {"label": "Human Unclear count", "value": "3", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q5: Appropriate data collection", "column": "Human assessment Unclear n"},
+    {"label": "Human Unclear %", "value": "14.3", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q5: Appropriate data collection", "column": "Human assessment Unclear (%)"},
+    {"label": "ChatGPT Yes count", "value": "19", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q5: Appropriate data collection", "column": "ChatGPT (GPT-5) Yes n"},
+    {"label": "ChatGPT Yes %", "value": "90.5", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q5: Appropriate data collection", "column": "ChatGPT (GPT-5) Yes (%)"},
+    {"label": "ChatGPT No count", "value": "0", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q5: Appropriate data collection", "column": "ChatGPT (GPT-5) No n"},
+    {"label": "ChatGPT No %", "value": "0", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q5: Appropriate data collection", "column": "ChatGPT (GPT-5) No (%)"},
+    {"label": "ChatGPT Unclear count", "value": "2", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q5: Appropriate data collection", "column": "ChatGPT (GPT-5) Unclear n"},
+    {"label": "ChatGPT Unclear %", "value": "9.5", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q5: Appropriate data collection", "column": "ChatGPT (GPT-5) Unclear (%)"}
+   ],
+   "spans": [{"text": "Q5: Appropriate data collection 17 (81.0) 1 (4.8) 3 (14.3) 19 (90.5) 0 (0) 2 (9.5)", "pdf_page": 5}], "multi_page": false, "confidence": "high", "notes": ""},
+
+  {"id": "F29", "tier": "secondary", "tier_reason": "Explains major divergence on CASP item 6 where humans mostly rated No while ChatGPT mostly shifted to Unclear.", "answers_QUE": [], "supports": ["F1", "F8"], "section": "Results", "statement": "For CASP item 6 (Researcher-participant relationship) across 21 studies, human reviewers rated 2 (9.5%) Yes, 18 (85.7%) No, and 1 (4.8%) Unclear, whereas ChatGPT (GPT-5) rated 1 (4.8%) Yes, 5 (23.8%) No, and 15 (71.4%) Unclear.", "P": "21 peer-reviewed qualitative studies (published 2020–2022) on stakeholder beliefs regarding AI in healthcare from Fazakarley et al. (2024)", "I": "ChatGPT (GPT-5) given an iteratively developed prompt with exact CASP item descriptions and full-text PDF in a new chat per study", "R": "Human consensus ratings from two independent reviewers (among three authors) applying the CASP qualitative checklist", "D": "Response category distribution (Yes, No, Unclear) for CASP item 6: Researcher-participant relationship", "T": "Studies published 2020–2022; ChatGPT 4o pretested June 2025; ChatGPT (GPT-5) run and version dates not reported (received August 2025, revised November 2025)", "context": "CASP item 6 response distribution",
+   "metrics": [],
+   "numbers": [
+    {"label": "Total studies", "value": "21", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q6: Researcher-participant relationship", "column": "Total"},
+    {"label": "Human Yes count", "value": "2", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q6: Researcher-participant relationship", "column": "Human assessment Yes n"},
+    {"label": "Human Yes %", "value": "9.5", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q6: Researcher-participant relationship", "column": "Human assessment Yes (%)"},
+    {"label": "Human No count", "value": "18", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q6: Researcher-participant relationship", "column": "Human assessment No n"},
+    {"label": "Human No %", "value": "85.7", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q6: Researcher-participant relationship", "column": "Human assessment No (%)"},
+    {"label": "Human Unclear count", "value": "1", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q6: Researcher-participant relationship", "column": "Human assessment Unclear n"},
+    {"label": "Human Unclear %", "value": "4.8", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q6: Researcher-participant relationship", "column": "Human assessment Unclear (%)"},
+    {"label": "ChatGPT Yes count", "value": "1", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q6: Researcher-participant relationship", "column": "ChatGPT (GPT-5) Yes n"},
+    {"label": "ChatGPT Yes %", "value": "4.8", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q6: Researcher-participant relationship", "column": "ChatGPT (GPT-5) Yes (%)"},
+    {"label": "ChatGPT No count", "value": "5", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q6: Researcher-participant relationship", "column": "ChatGPT (GPT-5) No n"},
+    {"label": "ChatGPT No %", "value": "23.8", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q6: Researcher-participant relationship", "column": "ChatGPT (GPT-5) No (%)"},
+    {"label": "ChatGPT Unclear count", "value": "15", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q6: Researcher-participant relationship", "column": "ChatGPT (GPT-5) Unclear n"},
+    {"label": "ChatGPT Unclear %", "value": "71.4", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q6: Researcher-participant relationship", "column": "ChatGPT (GPT-5) Unclear (%)"}
+   ],
+   "spans": [{"text": "Q6: Researcher-participant relationship 2 (9.5) 18 (85.7) 1 (4.8) 1 (4.8) 5 (23.8) 15 (71.4)", "pdf_page": 5}], "multi_page": false, "confidence": "high", "notes": ""},
+
+  {"id": "F30", "tier": "secondary", "tier_reason": "Provides the human versus ChatGPT response distribution for CASP item 7 (Ethics).", "answers_QUE": [], "supports": ["F1", "F9"], "section": "Results", "statement": "For CASP item 7 (Ethics) across 21 studies, human reviewers rated 17 (81.0%) Yes, 3 (14.3%) No, and 1 (4.8%) Unclear, whereas ChatGPT (GPT-5) rated 17 (81.0%) Yes, 0 (0%) No, and 4 (19.0%) Unclear.", "P": "21 peer-reviewed qualitative studies (published 2020–2022) on stakeholder beliefs regarding AI in healthcare from Fazakarley et al. (2024)", "I": "ChatGPT (GPT-5) given an iteratively developed prompt with exact CASP item descriptions and full-text PDF in a new chat per study", "R": "Human consensus ratings from two independent reviewers (among three authors) applying the CASP qualitative checklist", "D": "Response category distribution (Yes, No, Unclear) for CASP item 7: Ethics", "T": "Studies published 2020–2022; ChatGPT 4o pretested June 2025; ChatGPT (GPT-5) run and version dates not reported (received August 2025, revised November 2025)", "context": "CASP item 7 response distribution",
+   "metrics": [],
+   "numbers": [
+    {"label": "Total studies", "value": "21", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q7: Ethics", "column": "Total"},
+    {"label": "Human Yes count", "value": "17", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q7: Ethics", "column": "Human assessment Yes n"},
+    {"label": "Human Yes %", "value": "81.0", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q7: Ethics", "column": "Human assessment Yes (%)"},
+    {"label": "Human No count", "value": "3", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q7: Ethics", "column": "Human assessment No n"},
+    {"label": "Human No %", "value": "14.3", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q7: Ethics", "column": "Human assessment No (%)"},
+    {"label": "Human Unclear count", "value": "1", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q7: Ethics", "column": "Human assessment Unclear n"},
+    {"label": "Human Unclear %", "value": "4.8", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q7: Ethics", "column": "Human assessment Unclear (%)"},
+    {"label": "ChatGPT Yes count", "value": "17", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q7: Ethics", "column": "ChatGPT (GPT-5) Yes n"},
+    {"label": "ChatGPT Yes %", "value": "81.0", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q7: Ethics", "column": "ChatGPT (GPT-5) Yes (%)"},
+    {"label": "ChatGPT No count", "value": "0", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q7: Ethics", "column": "ChatGPT (GPT-5) No n"},
+    {"label": "ChatGPT No %", "value": "0", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q7: Ethics", "column": "ChatGPT (GPT-5) No (%)"},
+    {"label": "ChatGPT Unclear count", "value": "4", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q7: Ethics", "column": "ChatGPT (GPT-5) Unclear n"},
+    {"label": "ChatGPT Unclear %", "value": "19.0", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q7: Ethics", "column": "ChatGPT (GPT-5) Unclear (%)"}
+   ],
+   "spans": [{"text": "Q7: Ethics 17 (81.0) 3 (14.3) 1 (4.8) 17 (81.0) 0 (0) 4 (19.0)", "pdf_page": 5}], "multi_page": false, "confidence": "high", "notes": ""},
+
+  {"id": "F31", "tier": "secondary", "tier_reason": "Provides the human versus ChatGPT response distribution for CASP item 8 (Rigorous data analysis).", "answers_QUE": [], "supports": ["F1", "F10"], "section": "Results", "statement": "For CASP item 8 (Rigorous data analysis) across 21 studies, human reviewers rated 9 (42.9%) Yes, 5 (23.8%) No, and 7 (33.3%) Unclear, whereas ChatGPT (GPT-5) rated 14 (66.7%) Yes, 0 (0%) No, and 7 (33.3%) Unclear.", "P": "21 peer-reviewed qualitative studies (published 2020–2022) on stakeholder beliefs regarding AI in healthcare from Fazakarley et al. (2024)", "I": "ChatGPT (GPT-5) given an iteratively developed prompt with exact CASP item descriptions and full-text PDF in a new chat per study", "R": "Human consensus ratings from two independent reviewers (among three authors) applying the CASP qualitative checklist", "D": "Response category distribution (Yes, No, Unclear) for CASP item 8: Rigorous data analysis", "T": "Studies published 2020–2022; ChatGPT 4o pretested June 2025; ChatGPT (GPT-5) run and version dates not reported (received August 2025, revised November 2025)", "context": "CASP item 8 response distribution",
+   "metrics": [],
+   "numbers": [
+    {"label": "Total studies", "value": "21", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q8: Rigorous data analysis", "column": "Total"},
+    {"label": "Human Yes count", "value": "9", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q8: Rigorous data analysis", "column": "Human assessment Yes n"},
+    {"label": "Human Yes %", "value": "42.9", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q8: Rigorous data analysis", "column": "Human assessment Yes (%)"},
+    {"label": "Human No count", "value": "5", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q8: Rigorous data analysis", "column": "Human assessment No n"},
+    {"label": "Human No %", "value": "23.8", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q8: Rigorous data analysis", "column": "Human assessment No (%)"},
+    {"label": "Human Unclear count", "value": "7", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q8: Rigorous data analysis", "column": "Human assessment Unclear n"},
+    {"label": "Human Unclear %", "value": "33.3", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q8: Rigorous data analysis", "column": "Human assessment Unclear (%)"},
+    {"label": "ChatGPT Yes count", "value": "14", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q8: Rigorous data analysis", "column": "ChatGPT (GPT-5) Yes n"},
+    {"label": "ChatGPT Yes %", "value": "66.7", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q8: Rigorous data analysis", "column": "ChatGPT (GPT-5) Yes (%)"},
+    {"label": "ChatGPT No count", "value": "0", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q8: Rigorous data analysis", "column": "ChatGPT (GPT-5) No n"},
+    {"label": "ChatGPT No %", "value": "0", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q8: Rigorous data analysis", "column": "ChatGPT (GPT-5) No (%)"},
+    {"label": "ChatGPT Unclear count", "value": "7", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q8: Rigorous data analysis", "column": "ChatGPT (GPT-5) Unclear n"},
+    {"label": "ChatGPT Unclear %", "value": "33.3", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q8: Rigorous data analysis", "column": "ChatGPT (GPT-5) Unclear (%)"}
+   ],
+   "spans": [{"text": "Q8: Rigorous data analysis 9 (42.9) 5 (23.8) 7 (33.3) 14 (66.7) 0 (0) 7 (33.3)", "pdf_page": 5}], "multi_page": false, "confidence": "high", "notes": ""},
+
+  {"id": "F32", "tier": "secondary", "tier_reason": "Provides the human versus ChatGPT response distribution for CASP item 9 (Statement of findings).", "answers_QUE": [], "supports": ["F1", "F11"], "section": "Results", "statement": "For CASP item 9 (Statement of findings) across 21 studies, human reviewers rated 20 (95.2%) Yes, 1 (4.8%) No, and 0 (0%) Unclear, whereas ChatGPT (GPT-5) rated 18 (85.7%) Yes, 0 (0%) No, and 3 (14.3%) Unclear.", "P": "21 peer-reviewed qualitative studies (published 2020–2022) on stakeholder beliefs regarding AI in healthcare from Fazakarley et al. (2024)", "I": "ChatGPT (GPT-5) given an iteratively developed prompt with exact CASP item descriptions and full-text PDF in a new chat per study", "R": "Human consensus ratings from two independent reviewers (among three authors) applying the CASP qualitative checklist", "D": "Response category distribution (Yes, No, Unclear) for CASP item 9: Statement of findings", "T": "Studies published 2020–2022; ChatGPT 4o pretested June 2025; ChatGPT (GPT-5) run and version dates not reported (received August 2025, revised November 2025)", "context": "CASP item 9 response distribution",
+   "metrics": [],
+   "numbers": [
+    {"label": "Total studies", "value": "21", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q9: Statement of findings", "column": "Total"},
+    {"label": "Human Yes count", "value": "20", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q9: Statement of findings", "column": "Human assessment Yes n"},
+    {"label": "Human Yes %", "value": "95.2", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q9: Statement of findings", "column": "Human assessment Yes (%)"},
+    {"label": "Human No count", "value": "1", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q9: Statement of findings", "column": "Human assessment No n"},
+    {"label": "Human No %", "value": "4.8", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q9: Statement of findings", "column": "Human assessment No (%)"},
+    {"label": "Human Unclear count", "value": "0", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q9: Statement of findings", "column": "Human assessment Unclear n"},
+    {"label": "Human Unclear %", "value": "0", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q9: Statement of findings", "column": "Human assessment Unclear (%)"},
+    {"label": "ChatGPT Yes count", "value": "18", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q9: Statement of findings", "column": "ChatGPT (GPT-5) Yes n"},
+    {"label": "ChatGPT Yes %", "value": "85.7", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q9: Statement of findings", "column": "ChatGPT (GPT-5) Yes (%)"},
+    {"label": "ChatGPT No count", "value": "0", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q9: Statement of findings", "column": "ChatGPT (GPT-5) No n"},
+    {"label": "ChatGPT No %", "value": "0", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q9: Statement of findings", "column": "ChatGPT (GPT-5) No (%)"},
+    {"label": "ChatGPT Unclear count", "value": "3", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q9: Statement of findings", "column": "ChatGPT (GPT-5) Unclear n"},
+    {"label": "ChatGPT Unclear %", "value": "14.3", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q9: Statement of findings", "column": "ChatGPT (GPT-5) Unclear (%)"}
+   ],
+   "spans": [{"text": "Q9: Statement of findings 20 (95.2) 1 (4.8) 0 (0) 18 (85.7) 0 (0) 3 (14.3)", "pdf_page": 5}], "multi_page": false, "confidence": "high", "notes": ""},
+
+  {"id": "F33", "tier": "secondary", "tier_reason": "Explains 100% crude agreement and uncalculable kappa on CASP item 10 due to complete homogeneity.", "answers_QUE": [], "supports": ["F1", "F12"], "section": "Results", "statement": "For CASP item 10 (Value of research) across 21 studies, both human reviewers and ChatGPT (GPT-5) rated 21 (100%) Yes, 0 (0%) No, and 0 (0%) Unclear.", "P": "21 peer-reviewed qualitative studies (published 2020–2022) on stakeholder beliefs regarding AI in healthcare from Fazakarley et al. (2024)", "I": "ChatGPT (GPT-5) given an iteratively developed prompt with exact CASP item descriptions and full-text PDF in a new chat per study", "R": "Human consensus ratings from two independent reviewers (among three authors) applying the CASP qualitative checklist", "D": "Response category distribution (Yes, No, Unclear) for CASP item 10: Value of research", "T": "Studies published 2020–2022; ChatGPT 4o pretested June 2025; ChatGPT (GPT-5) run and version dates not reported (received August 2025, revised November 2025)", "context": "CASP item 10 response distribution",
+   "metrics": [],
+   "numbers": [
+    {"label": "Total studies", "value": "21", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q10: Value of research", "column": "Total"},
+    {"label": "Human Yes count", "value": "21", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q10: Value of research", "column": "Human assessment Yes n"},
+    {"label": "Human Yes %", "value": "100", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q10: Value of research", "column": "Human assessment Yes (%)"},
+    {"label": "Human No count", "value": "0", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q10: Value of research", "column": "Human assessment No n"},
+    {"label": "Human No %", "value": "0", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q10: Value of research", "column": "Human assessment No (%)"},
+    {"label": "Human Unclear count", "value": "0", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q10: Value of research", "column": "Human assessment Unclear n"},
+    {"label": "Human Unclear %", "value": "0", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q10: Value of research", "column": "Human assessment Unclear (%)"},
+    {"label": "ChatGPT Yes count", "value": "21", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q10: Value of research", "column": "ChatGPT (GPT-5) Yes n"},
+    {"label": "ChatGPT Yes %", "value": "100", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q10: Value of research", "column": "ChatGPT (GPT-5) Yes (%)"},
+    {"label": "ChatGPT No count", "value": "0", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q10: Value of research", "column": "ChatGPT (GPT-5) No n"},
+    {"label": "ChatGPT No %", "value": "0", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q10: Value of research", "column": "ChatGPT (GPT-5) No (%)"},
+    {"label": "ChatGPT Unclear count", "value": "0", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q10: Value of research", "column": "ChatGPT (GPT-5) Unclear n"},
+    {"label": "ChatGPT Unclear %", "value": "0", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Q10: Value of research", "column": "ChatGPT (GPT-5) Unclear (%)"}
+   ],
+   "spans": [{"text": "Q10: Value of research 21 (100) 0 (0) 0 (0) 21 (100) 0 (0) 0 (0)", "pdf_page": 5}], "multi_page": false, "confidence": "high", "notes": ""},
+
+  {"id": "F34", "tier": "secondary", "tier_reason": "Explains the extreme divergence on JBI item 1 where humans rated all studies No while ChatGPT mostly chose Yes or Unclear.", "answers_QUE": [], "supports": ["F2", "F13"], "section": "Results", "statement": "For JBI item 1 (Worldview-methodology congruity) across 21 studies, human reviewers rated 0 (0%) Yes, 21 (100%) No, and 0 (0%) Unclear, whereas ChatGPT (GPT-5) rated 9 (42.9%) Yes, 1 (4.8%) No, and 11 (52.4%) Unclear.", "P": "21 peer-reviewed qualitative studies (published 2020–2022) on stakeholder beliefs regarding AI in healthcare from Fazakarley et al. (2024)", "I": "ChatGPT (GPT-5) given an iteratively developed prompt with exact JBI item descriptions and full-text PDF in a new chat per study", "R": "Human consensus ratings from two independent reviewers (among three authors) applying the JBI qualitative checklist", "D": "Response category distribution (Yes, No, Unclear) for JBI item 1: Worldview-methodology congruity", "T": "Studies published 2020–2022; ChatGPT 4o pretested June 2025; ChatGPT (GPT-5) run and version dates not reported (received August 2025, revised November 2025)", "context": "JBI item 1 response distribution",
+   "metrics": [],
+   "numbers": [
+    {"label": "Total studies", "value": "21", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q1: Worldview-methodology congruity", "column": "Total"},
+    {"label": "Human Yes count", "value": "0", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q1: Worldview-methodology congruity", "column": "Human assessment Yes n"},
+    {"label": "Human Yes %", "value": "0", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q1: Worldview-methodology congruity", "column": "Human assessment Yes (%)"},
+    {"label": "Human No count", "value": "21", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q1: Worldview-methodology congruity", "column": "Human assessment No n"},
+    {"label": "Human No %", "value": "100", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q1: Worldview-methodology congruity", "column": "Human assessment No (%)"},
+    {"label": "Human Unclear count", "value": "0", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q1: Worldview-methodology congruity", "column": "Human assessment Unclear n"},
+    {"label": "Human Unclear %", "value": "0", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q1: Worldview-methodology congruity", "column": "Human assessment Unclear (%)"},
+    {"label": "ChatGPT Yes count", "value": "9", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q1: Worldview-methodology congruity", "column": "ChatGPT (GPT-5) Yes n"},
+    {"label": "ChatGPT Yes %", "value": "42.9", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q1: Worldview-methodology congruity", "column": "ChatGPT (GPT-5) Yes (%)"},
+    {"label": "ChatGPT No count", "value": "1", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q1: Worldview-methodology congruity", "column": "ChatGPT (GPT-5) No n"},
+    {"label": "ChatGPT No %", "value": "4.8", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q1: Worldview-methodology congruity", "column": "ChatGPT (GPT-5) No (%)"},
+    {"label": "ChatGPT Unclear count", "value": "11", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q1: Worldview-methodology congruity", "column": "ChatGPT (GPT-5) Unclear n"},
+    {"label": "ChatGPT Unclear %", "value": "52.4", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q1: Worldview-methodology congruity", "column": "ChatGPT (GPT-5) Unclear (%)"}
+   ],
+   "spans": [{"text": "Q1: Worldview-methodology congruity 0 (0) 21 (100) 0 (0) 9 (42.9) 1 (4.8) 11 (52.4)", "pdf_page": 5}], "multi_page": false, "confidence": "high", "notes": ""},
+
+  {"id": "F35", "tier": "secondary", "tier_reason": "Provides the human versus ChatGPT response distribution for JBI item 2.", "answers_QUE": [], "supports": ["F2", "F14"], "section": "Results", "statement": "For JBI item 2 (Objective and method congruity) across 21 studies, human reviewers rated 17 (81.0%) Yes, 3 (14.3%) No, and 1 (4.8%) Unclear, whereas ChatGPT (GPT-5) rated 20 (95.2%) Yes, 0 (0%) No, and 1 (4.8%) Unclear.", "P": "21 peer-reviewed qualitative studies (published 2020–2022) on stakeholder beliefs regarding AI in healthcare from Fazakarley et al. (2024)", "I": "ChatGPT (GPT-5) given an iteratively developed prompt with exact JBI item descriptions and full-text PDF in a new chat per study", "R": "Human consensus ratings from two independent reviewers (among three authors) applying the JBI qualitative checklist", "D": "Response category distribution (Yes, No, Unclear) for JBI item 2: Objective and method congruity", "T": "Studies published 2020–2022; ChatGPT 4o pretested June 2025; ChatGPT (GPT-5) run and version dates not reported (received August 2025, revised November 2025)", "context": "JBI item 2 response distribution",
+   "metrics": [],
+   "numbers": [
+    {"label": "Total studies", "value": "21", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q2: Objective and method congruity", "column": "Total"},
+    {"label": "Human Yes count", "value": "17", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q2: Objective and method congruity", "column": "Human assessment Yes n"},
+    {"label": "Human Yes %", "value": "81.0", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q2: Objective and method congruity", "column": "Human assessment Yes (%)"},
+    {"label": "Human No count", "value": "3", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q2: Objective and method congruity", "column": "Human assessment No n"},
+    {"label": "Human No %", "value": "14.3", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q2: Objective and method congruity", "column": "Human assessment No (%)"},
+    {"label": "Human Unclear count", "value": "1", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q2: Objective and method congruity", "column": "Human assessment Unclear n"},
+    {"label": "Human Unclear %", "value": "4.8", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q2: Objective and method congruity", "column": "Human assessment Unclear (%)"},
+    {"label": "ChatGPT Yes count", "value": "20", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q2: Objective and method congruity", "column": "ChatGPT (GPT-5) Yes n"},
+    {"label": "ChatGPT Yes %", "value": "95.2", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q2: Objective and method congruity", "column": "ChatGPT (GPT-5) Yes (%)"},
+    {"label": "ChatGPT No count", "value": "0", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q2: Objective and method congruity", "column": "ChatGPT (GPT-5) No n"},
+    {"label": "ChatGPT No %", "value": "0", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q2: Objective and method congruity", "column": "ChatGPT (GPT-5) No (%)"},
+    {"label": "ChatGPT Unclear count", "value": "1", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q2: Objective and method congruity", "column": "ChatGPT (GPT-5) Unclear n"},
+    {"label": "ChatGPT Unclear %", "value": "4.8", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q2: Objective and method congruity", "column": "ChatGPT (GPT-5) Unclear (%)"}
+   ],
+   "spans": [{"text": "Q2: Objective and method congruity 17 (81.0) 3 (14.3) 1 (4.8) 20 (95.2) 0 (0) 1 (4.8)", "pdf_page": 5}], "multi_page": false, "confidence": "high", "notes": ""},
+
+  {"id": "F36", "tier": "secondary", "tier_reason": "Provides the human versus ChatGPT response distribution explaining high agreement on JBI item 3.", "answers_QUE": [], "supports": ["F2", "F15"], "section": "Results", "statement": "For JBI item 3 (Design and data collection method congruity) across 21 studies, human reviewers rated 18 (85.7%) Yes, 0 (0%) No, and 3 (14.3%) Unclear, whereas ChatGPT (GPT-5) rated 17 (81.0%) Yes, 0 (0%) No, and 4 (19.0%) Unclear.", "P": "21 peer-reviewed qualitative studies (published 2020–2022) on stakeholder beliefs regarding AI in healthcare from Fazakarley et al. (2024)", "I": "ChatGPT (GPT-5) given an iteratively developed prompt with exact JBI item descriptions and full-text PDF in a new chat per study", "R": "Human consensus ratings from two independent reviewers (among three authors) applying the JBI qualitative checklist", "D": "Response category distribution (Yes, No, Unclear) for JBI item 3: Design and data collection method congruity", "T": "Studies published 2020–2022; ChatGPT 4o pretested June 2025; ChatGPT (GPT-5) run and version dates not reported (received August 2025, revised November 2025)", "context": "JBI item 3 response distribution",
+   "metrics": [],
+   "numbers": [
+    {"label": "Total studies", "value": "21", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q3: Design and data collection method congruity", "column": "Total"},
+    {"label": "Human Yes count", "value": "18", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q3: Design and data collection method congruity", "column": "Human assessment Yes n"},
+    {"label": "Human Yes %", "value": "85.7", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q3: Design and data collection method congruity", "column": "Human assessment Yes (%)"},
+    {"label": "Human No count", "value": "0", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q3: Design and data collection method congruity", "column": "Human assessment No n"},
+    {"label": "Human No %", "value": "0", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q3: Design and data collection method congruity", "column": "Human assessment No (%)"},
+    {"label": "Human Unclear count", "value": "3", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q3: Design and data collection method congruity", "column": "Human assessment Unclear n"},
+    {"label": "Human Unclear %", "value": "14.3", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q3: Design and data collection method congruity", "column": "Human assessment Unclear (%)"},
+    {"label": "ChatGPT Yes count", "value": "17", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q3: Design and data collection method congruity", "column": "ChatGPT (GPT-5) Yes n"},
+    {"label": "ChatGPT Yes %", "value": "81.0", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q3: Design and data collection method congruity", "column": "ChatGPT (GPT-5) Yes (%)"},
+    {"label": "ChatGPT No count", "value": "0", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q3: Design and data collection method congruity", "column": "ChatGPT (GPT-5) No n"},
+    {"label": "ChatGPT No %", "value": "0", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q3: Design and data collection method congruity", "column": "ChatGPT (GPT-5) No (%)"},
+    {"label": "ChatGPT Unclear count", "value": "4", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q3: Design and data collection method congruity", "column": "ChatGPT (GPT-5) Unclear n"},
+    {"label": "ChatGPT Unclear %", "value": "19.0", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q3: Design and data collection method congruity", "column": "ChatGPT (GPT-5) Unclear (%)"}
+   ],
+   "spans": [{"text": "Q3: Design and data collection method congruity 18 (85.7) 0 (0) 3 (14.3) 17 (81.0) 0 (0) 4 (19.0)", "pdf_page": 5}], "multi_page": false, "confidence": "high", "notes": ""},
+
+  {"id": "F37", "tier": "secondary", "tier_reason": "Shows how ChatGPT over-classified JBI item 4 as Yes compared to human reviewers.", "answers_QUE": [], "supports": ["F2", "F16"], "section": "Results", "statement": "For JBI item 4 (Design and analysis congruity) across 21 studies, human reviewers rated 11 (52.4%) Yes, 5 (23.8%) No, and 5 (23.8%) Unclear, whereas ChatGPT (GPT-5) rated 19 (90.5%) Yes, 0 (0%) No, and 2 (9.5%) Unclear.", "P": "21 peer-reviewed qualitative studies (published 2020–2022) on stakeholder beliefs regarding AI in healthcare from Fazakarley et al. (2024)", "I": "ChatGPT (GPT-5) given an iteratively developed prompt with exact JBI item descriptions and full-text PDF in a new chat per study", "R": "Human consensus ratings from two independent reviewers (among three authors) applying the JBI qualitative checklist", "D": "Response category distribution (Yes, No, Unclear) for JBI item 4: Design and analysis congruity", "T": "Studies published 2020–2022; ChatGPT 4o pretested June 2025; ChatGPT (GPT-5) run and version dates not reported (received August 2025, revised November 2025)", "context": "JBI item 4 response distribution",
+   "metrics": [],
+   "numbers": [
+    {"label": "Total studies", "value": "21", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q4: Design and analysis congruity", "column": "Total"},
+    {"label": "Human Yes count", "value": "11", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q4: Design and analysis congruity", "column": "Human assessment Yes n"},
+    {"label": "Human Yes %", "value": "52.4", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q4: Design and analysis congruity", "column": "Human assessment Yes (%)"},
+    {"label": "Human No count", "value": "5", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q4: Design and analysis congruity", "column": "Human assessment No n"},
+    {"label": "Human No %", "value": "23.8", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q4: Design and analysis congruity", "column": "Human assessment No (%)"},
+    {"label": "Human Unclear count", "value": "5", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q4: Design and analysis congruity", "column": "Human assessment Unclear n"},
+    {"label": "Human Unclear %", "value": "23.8", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q4: Design and analysis congruity", "column": "Human assessment Unclear (%)"},
+    {"label": "ChatGPT Yes count", "value": "19", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q4: Design and analysis congruity", "column": "ChatGPT (GPT-5) Yes n"},
+    {"label": "ChatGPT Yes %", "value": "90.5", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q4: Design and analysis congruity", "column": "ChatGPT (GPT-5) Yes (%)"},
+    {"label": "ChatGPT No count", "value": "0", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q4: Design and analysis congruity", "column": "ChatGPT (GPT-5) No n"},
+    {"label": "ChatGPT No %", "value": "0", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q4: Design and analysis congruity", "column": "ChatGPT (GPT-5) No (%)"},
+    {"label": "ChatGPT Unclear count", "value": "2", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q4: Design and analysis congruity", "column": "ChatGPT (GPT-5) Unclear n"},
+    {"label": "ChatGPT Unclear %", "value": "9.5", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q4: Design and analysis congruity", "column": "ChatGPT (GPT-5) Unclear (%)"}
+   ],
+   "spans": [{"text": "Q4: Design and analysis congruity 11 (52.4) 5 (23.8) 5 (23.8) 19 (90.5) 0 (0) 2 (9.5)", "pdf_page": 5}], "multi_page": false, "confidence": "high", "notes": ""},
+
+  {"id": "F38", "tier": "secondary", "tier_reason": "Provides the human versus ChatGPT response distribution for JBI item 5.", "answers_QUE": [], "supports": ["F2", "F17"], "section": "Results", "statement": "For JBI item 5 (Method and interpretation of results congruity) across 21 studies, human reviewers rated 14 (66.7%) Yes, 2 (9.5%) No, and 5 (23.8%) Unclear, whereas ChatGPT (GPT-5) rated 20 (95.2%) Yes, 0 (0%) No, and 1 (4.8%) Unclear.", "P": "21 peer-reviewed qualitative studies (published 2020–2022) on stakeholder beliefs regarding AI in healthcare from Fazakarley et al. (2024)", "I": "ChatGPT (GPT-5) given an iteratively developed prompt with exact JBI item descriptions and full-text PDF in a new chat per study", "R": "Human consensus ratings from two independent reviewers (among three authors) applying the JBI qualitative checklist", "D": "Response category distribution (Yes, No, Unclear) for JBI item 5: Method and interpretation of results congruity", "T": "Studies published 2020–2022; ChatGPT 4o pretested June 2025; ChatGPT (GPT-5) run and version dates not reported (received August 2025, revised November 2025)", "context": "JBI item 5 response distribution",
+   "metrics": [],
+   "numbers": [
+    {"label": "Total studies", "value": "21", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q5: Method and interpretation of results congruity", "column": "Total"},
+    {"label": "Human Yes count", "value": "14", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q5: Method and interpretation of results congruity", "column": "Human assessment Yes n"},
+    {"label": "Human Yes %", "value": "66.7", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q5: Method and interpretation of results congruity", "column": "Human assessment Yes (%)"},
+    {"label": "Human No count", "value": "2", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q5: Method and interpretation of results congruity", "column": "Human assessment No n"},
+    {"label": "Human No %", "value": "9.5", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q5: Method and interpretation of results congruity", "column": "Human assessment No (%)"},
+    {"label": "Human Unclear count", "value": "5", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q5: Method and interpretation of results congruity", "column": "Human assessment Unclear n"},
+    {"label": "Human Unclear %", "value": "23.8", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q5: Method and interpretation of results congruity", "column": "Human assessment Unclear (%)"},
+    {"label": "ChatGPT Yes count", "value": "20", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q5: Method and interpretation of results congruity", "column": "ChatGPT (GPT-5) Yes n"},
+    {"label": "ChatGPT Yes %", "value": "95.2", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q5: Method and interpretation of results congruity", "column": "ChatGPT (GPT-5) Yes (%)"},
+    {"label": "ChatGPT No count", "value": "0", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q5: Method and interpretation of results congruity", "column": "ChatGPT (GPT-5) No n"},
+    {"label": "ChatGPT No %", "value": "0", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q5: Method and interpretation of results congruity", "column": "ChatGPT (GPT-5) No (%)"},
+    {"label": "ChatGPT Unclear count", "value": "1", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q5: Method and interpretation of results congruity", "column": "ChatGPT (GPT-5) Unclear n"},
+    {"label": "ChatGPT Unclear %", "value": "4.8", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q5: Method and interpretation of results congruity", "column": "ChatGPT (GPT-5) Unclear (%)"}
+   ],
+   "spans": [{"text": "Q5: Method and interpretation of results congruity 14 (66.7) 2 (9.5) 5 (23.8) 20 (95.2) 0 (0) 1 (4.8)", "pdf_page": 5}], "multi_page": false, "confidence": "high", "notes": ""},
+
+  {"id": "F39", "tier": "secondary", "tier_reason": "Shows how ChatGPT shifted some human No ratings to Unclear on JBI item 6.", "answers_QUE": [], "supports": ["F2", "F18"], "section": "Results", "statement": "For JBI item 6 (Researcher orientation) across 21 studies, human reviewers rated 5 (23.8%) Yes, 16 (76.2%) No, and 0 (0%) Unclear, whereas ChatGPT (GPT-5) rated 3 (14.3%) Yes, 10 (47.6%) No, and 8 (38.1%) Unclear.", "P": "21 peer-reviewed qualitative studies (published 2020–2022) on stakeholder beliefs regarding AI in healthcare from Fazakarley et al. (2024)", "I": "ChatGPT (GPT-5) given an iteratively developed prompt with exact JBI item descriptions and full-text PDF in a new chat per study", "R": "Human consensus ratings from two independent reviewers (among three authors) applying the JBI qualitative checklist", "D": "Response category distribution (Yes, No, Unclear) for JBI item 6: Researcher orientation", "T": "Studies published 2020–2022; ChatGPT 4o pretested June 2025; ChatGPT (GPT-5) run and version dates not reported (received August 2025, revised November 2025)", "context": "JBI item 6 response distribution",
+   "metrics": [],
+   "numbers": [
+    {"label": "Total studies", "value": "21", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q6: Researcher orientation", "column": "Total"},
+    {"label": "Human Yes count", "value": "5", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q6: Researcher orientation", "column": "Human assessment Yes n"},
+    {"label": "Human Yes %", "value": "23.8", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q6: Researcher orientation", "column": "Human assessment Yes (%)"},
+    {"label": "Human No count", "value": "16", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q6: Researcher orientation", "column": "Human assessment No n"},
+    {"label": "Human No %", "value": "76.2", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q6: Researcher orientation", "column": "Human assessment No (%)"},
+    {"label": "Human Unclear count", "value": "0", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q6: Researcher orientation", "column": "Human assessment Unclear n"},
+    {"label": "Human Unclear %", "value": "0", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q6: Researcher orientation", "column": "Human assessment Unclear (%)"},
+    {"label": "ChatGPT Yes count", "value": "3", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q6: Researcher orientation", "column": "ChatGPT (GPT-5) Yes n"},
+    {"label": "ChatGPT Yes %", "value": "14.3", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q6: Researcher orientation", "column": "ChatGPT (GPT-5) Yes (%)"},
+    {"label": "ChatGPT No count", "value": "10", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q6: Researcher orientation", "column": "ChatGPT (GPT-5) No n"},
+    {"label": "ChatGPT No %", "value": "47.6", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q6: Researcher orientation", "column": "ChatGPT (GPT-5) No (%)"},
+    {"label": "ChatGPT Unclear count", "value": "8", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q6: Researcher orientation", "column": "ChatGPT (GPT-5) Unclear n"},
+    {"label": "ChatGPT Unclear %", "value": "38.1", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q6: Researcher orientation", "column": "ChatGPT (GPT-5) Unclear (%)"}
+   ],
+   "spans": [{"text": "Q6: Researcher orientation 5 (23.8) 16 (76.2) 0 (0) 3 (14.3) 10 (47.6) 8 (38.1)", "pdf_page": 5}], "multi_page": false, "confidence": "high", "notes": ""},
+
+  {"id": "F40", "tier": "secondary", "tier_reason": "Explains poor agreement on JBI item 7 where humans mostly rated No while ChatGPT mostly shifted to Unclear or Yes.", "answers_QUE": [], "supports": ["F2", "F19"], "section": "Results", "statement": "For JBI item 7 (Influence of researcher on research) across 21 studies, human reviewers rated 3 (14.3%) Yes, 18 (85.7%) No, and 0 (0%) Unclear, whereas ChatGPT (GPT-5) rated 6 (28.6%) Yes, 4 (19.0%) No, and 11 (52.4%) Unclear.", "P": "21 peer-reviewed qualitative studies (published 2020–2022) on stakeholder beliefs regarding AI in healthcare from Fazakarley et al. (2024)", "I": "ChatGPT (GPT-5) given an iteratively developed prompt with exact JBI item descriptions and full-text PDF in a new chat per study", "R": "Human consensus ratings from two independent reviewers (among three authors) applying the JBI qualitative checklist", "D": "Response category distribution (Yes, No, Unclear) for JBI item 7: Influence of researcher on research", "T": "Studies published 2020–2022; ChatGPT 4o pretested June 2025; ChatGPT (GPT-5) run and version dates not reported (received August 2025, revised November 2025)", "context": "JBI item 7 response distribution",
+   "metrics": [],
+   "numbers": [
+    {"label": "Total studies", "value": "21", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q7: Influence of researcher on research", "column": "Total"},
+    {"label": "Human Yes count", "value": "3", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q7: Influence of researcher on research", "column": "Human assessment Yes n"},
+    {"label": "Human Yes %", "value": "14.3", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q7: Influence of researcher on research", "column": "Human assessment Yes (%)"},
+    {"label": "Human No count", "value": "18", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q7: Influence of researcher on research", "column": "Human assessment No n"},
+    {"label": "Human No %", "value": "85.7", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q7: Influence of researcher on research", "column": "Human assessment No (%)"},
+    {"label": "Human Unclear count", "value": "0", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q7: Influence of researcher on research", "column": "Human assessment Unclear n"},
+    {"label": "Human Unclear %", "value": "0", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q7: Influence of researcher on research", "column": "Human assessment Unclear (%)"},
+    {"label": "ChatGPT Yes count", "value": "6", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q7: Influence of researcher on research", "column": "ChatGPT (GPT-5) Yes n"},
+    {"label": "ChatGPT Yes %", "value": "28.6", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q7: Influence of researcher on research", "column": "ChatGPT (GPT-5) Yes (%)"},
+    {"label": "ChatGPT No count", "value": "4", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q7: Influence of researcher on research", "column": "ChatGPT (GPT-5) No n"},
+    {"label": "ChatGPT No %", "value": "19.0", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q7: Influence of researcher on research", "column": "ChatGPT (GPT-5) No (%)"},
+    {"label": "ChatGPT Unclear count", "value": "11", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q7: Influence of researcher on research", "column": "ChatGPT (GPT-5) Unclear n"},
+    {"label": "ChatGPT Unclear %", "value": "52.4", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q7: Influence of researcher on research", "column": "ChatGPT (GPT-5) Unclear (%)"}
+   ],
+   "spans": [{"text": "Q7: Influence of researcher on research 3 (14.3) 18 (85.7) 0 (0) 6 (28.6) 4 (19.0) 11 (52.4)", "pdf_page": 5}], "multi_page": false, "confidence": "high", "notes": ""},
+
+  {"id": "F41", "tier": "secondary", "tier_reason": "Provides the human versus ChatGPT response distribution explaining substantial agreement on JBI item 8.", "answers_QUE": [], "supports": ["F2", "F20"], "section": "Results", "statement": "For JBI item 8 (Participant voices represented) across 21 studies, human reviewers rated 18 (85.7%) Yes, 3 (14.3%) No, and 0 (0%) Unclear, whereas ChatGPT (GPT-5) rated 18 (85.7%) Yes, 2 (9.5%) No, and 1 (4.8%) Unclear.", "P": "21 peer-reviewed qualitative studies (published 2020–2022) on stakeholder beliefs regarding AI in healthcare from Fazakarley et al. (2024)", "I": "ChatGPT (GPT-5) given an iteratively developed prompt with exact JBI item descriptions and full-text PDF in a new chat per study", "R": "Human consensus ratings from two independent reviewers (among three authors) applying the JBI qualitative checklist", "D": "Response category distribution (Yes, No, Unclear) for JBI item 8: Participant voices represented", "T": "Studies published 2020–2022; ChatGPT 4o pretested June 2025; ChatGPT (GPT-5) run and version dates not reported (received August 2025, revised November 2025)", "context": "JBI item 8 response distribution",
+   "metrics": [],
+   "numbers": [
+    {"label": "Total studies", "value": "21", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q8: Participant voices represented", "column": "Total"},
+    {"label": "Human Yes count", "value": "18", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q8: Participant voices represented", "column": "Human assessment Yes n"},
+    {"label": "Human Yes %", "value": "85.7", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q8: Participant voices represented", "column": "Human assessment Yes (%)"},
+    {"label": "Human No count", "value": "3", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q8: Participant voices represented", "column": "Human assessment No n"},
+    {"label": "Human No %", "value": "14.3", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q8: Participant voices represented", "column": "Human assessment No (%)"},
+    {"label": "Human Unclear count", "value": "0", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q8: Participant voices represented", "column": "Human assessment Unclear n"},
+    {"label": "Human Unclear %", "value": "0", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q8: Participant voices represented", "column": "Human assessment Unclear (%)"},
+    {"label": "ChatGPT Yes count", "value": "18", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q8: Participant voices represented", "column": "ChatGPT (GPT-5) Yes n"},
+    {"label": "ChatGPT Yes %", "value": "85.7", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q8: Participant voices represented", "column": "ChatGPT (GPT-5) Yes (%)"},
+    {"label": "ChatGPT No count", "value": "2", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q8: Participant voices represented", "column": "ChatGPT (GPT-5) No n"},
+    {"label": "ChatGPT No %", "value": "9.5", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q8: Participant voices represented", "column": "ChatGPT (GPT-5) No (%)"},
+    {"label": "ChatGPT Unclear count", "value": "1", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q8: Participant voices represented", "column": "ChatGPT (GPT-5) Unclear n"},
+    {"label": "ChatGPT Unclear %", "value": "4.8", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q8: Participant voices represented", "column": "ChatGPT (GPT-5) Unclear (%)"}
+   ],
+   "spans": [{"text": "Q8: Participant voices represented 18 (85.7) 3 (14.3) 0 (0) 18 (85.7) 2 (9.5) 1 (4.8)", "pdf_page": 5}], "multi_page": false, "confidence": "high", "notes": ""},
+
+  {"id": "F42", "tier": "secondary", "tier_reason": "Provides the human versus ChatGPT response distribution for JBI item 9 (Ethical approval).", "answers_QUE": [], "supports": ["F2", "F21"], "section": "Results", "statement": "For JBI item 9 (Ethical approval) across 21 studies, human reviewers rated 18 (85.7%) Yes, 2 (9.5%) No, and 1 (4.8%) Unclear, whereas ChatGPT (GPT-5) rated 20 (95.2%) Yes, 1 (4.8%) No, and 0 (0%) Unclear.", "P": "21 peer-reviewed qualitative studies (published 2020–2022) on stakeholder beliefs regarding AI in healthcare from Fazakarley et al. (2024)", "I": "ChatGPT (GPT-5) given an iteratively developed prompt with exact JBI item descriptions and full-text PDF in a new chat per study", "R": "Human consensus ratings from two independent reviewers (among three authors) applying the JBI qualitative checklist", "D": "Response category distribution (Yes, No, Unclear) for JBI item 9: Ethical approval", "T": "Studies published 2020–2022; ChatGPT 4o pretested June 2025; ChatGPT (GPT-5) run and version dates not reported (received August 2025, revised November 2025)", "context": "JBI item 9 response distribution",
+   "metrics": [],
+   "numbers": [
+    {"label": "Total studies", "value": "21", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q9: Ethical approval", "column": "Total"},
+    {"label": "Human Yes count", "value": "18", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q9: Ethical approval", "column": "Human assessment Yes n"},
+    {"label": "Human Yes %", "value": "85.7", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q9: Ethical approval", "column": "Human assessment Yes (%)"},
+    {"label": "Human No count", "value": "2", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q9: Ethical approval", "column": "Human assessment No n"},
+    {"label": "Human No %", "value": "9.5", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q9: Ethical approval", "column": "Human assessment No (%)"},
+    {"label": "Human Unclear count", "value": "1", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q9: Ethical approval", "column": "Human assessment Unclear n"},
+    {"label": "Human Unclear %", "value": "4.8", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q9: Ethical approval", "column": "Human assessment Unclear (%)"},
+    {"label": "ChatGPT Yes count", "value": "20", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q9: Ethical approval", "column": "ChatGPT (GPT-5) Yes n"},
+    {"label": "ChatGPT Yes %", "value": "95.2", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q9: Ethical approval", "column": "ChatGPT (GPT-5) Yes (%)"},
+    {"label": "ChatGPT No count", "value": "1", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q9: Ethical approval", "column": "ChatGPT (GPT-5) No n"},
+    {"label": "ChatGPT No %", "value": "4.8", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q9: Ethical approval", "column": "ChatGPT (GPT-5) No (%)"},
+    {"label": "ChatGPT Unclear count", "value": "0", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q9: Ethical approval", "column": "ChatGPT (GPT-5) Unclear n"},
+    {"label": "ChatGPT Unclear %", "value": "0", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q9: Ethical approval", "column": "ChatGPT (GPT-5) Unclear (%)"}
+   ],
+   "spans": [{"text": "Q9: Ethical approval 18 (85.7) 2 (9.5) 1 (4.8) 20 (95.2) 1 (4.8) 0 (0)", "pdf_page": 5}], "multi_page": false, "confidence": "high", "notes": ""},
+
+  {"id": "F43", "tier": "secondary", "tier_reason": "Explains 95.2% crude agreement and zero kappa on JBI item 10 due to homogeneous human responses.", "answers_QUE": [], "supports": ["F2", "F22"], "section": "Results", "statement": "For JBI item 10 (Relationship of conclusion to analysis) across 21 studies, human reviewers rated 21 (100%) Yes, 0 (0%) No, and 0 (0%) Unclear, whereas ChatGPT (GPT-5) rated 20 (95.2%) Yes, 0 (0%) No, and 1 (4.8%) Unclear.", "P": "21 peer-reviewed qualitative studies (published 2020–2022) on stakeholder beliefs regarding AI in healthcare from Fazakarley et al. (2024)", "I": "ChatGPT (GPT-5) given an iteratively developed prompt with exact JBI item descriptions and full-text PDF in a new chat per study", "R": "Human consensus ratings from two independent reviewers (among three authors) applying the JBI qualitative checklist", "D": "Response category distribution (Yes, No, Unclear) for JBI item 10: Relationship of conclusion to analysis", "T": "Studies published 2020–2022; ChatGPT 4o pretested June 2025; ChatGPT (GPT-5) run and version dates not reported (received August 2025, revised November 2025)", "context": "JBI item 10 response distribution",
+   "metrics": [],
+   "numbers": [
+    {"label": "Total studies", "value": "21", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q10: Relationship of conclusion to analysis", "column": "Total"},
+    {"label": "Human Yes count", "value": "21", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q10: Relationship of conclusion to analysis", "column": "Human assessment Yes n"},
+    {"label": "Human Yes %", "value": "100", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q10: Relationship of conclusion to analysis", "column": "Human assessment Yes (%)"},
+    {"label": "Human No count", "value": "0", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q10: Relationship of conclusion to analysis", "column": "Human assessment No n"},
+    {"label": "Human No %", "value": "0", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q10: Relationship of conclusion to analysis", "column": "Human assessment No (%)"},
+    {"label": "Human Unclear count", "value": "0", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q10: Relationship of conclusion to analysis", "column": "Human assessment Unclear n"},
+    {"label": "Human Unclear %", "value": "0", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q10: Relationship of conclusion to analysis", "column": "Human assessment Unclear (%)"},
+    {"label": "ChatGPT Yes count", "value": "20", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q10: Relationship of conclusion to analysis", "column": "ChatGPT (GPT-5) Yes n"},
+    {"label": "ChatGPT Yes %", "value": "95.2", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q10: Relationship of conclusion to analysis", "column": "ChatGPT (GPT-5) Yes (%)"},
+    {"label": "ChatGPT No count", "value": "0", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q10: Relationship of conclusion to analysis", "column": "ChatGPT (GPT-5) No n"},
+    {"label": "ChatGPT No %", "value": "0", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q10: Relationship of conclusion to analysis", "column": "ChatGPT (GPT-5) No (%)"},
+    {"label": "ChatGPT Unclear count", "value": "1", "unit": "studies", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q10: Relationship of conclusion to analysis", "column": "ChatGPT (GPT-5) Unclear n"},
+    {"label": "ChatGPT Unclear %", "value": "4.8", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 3", "row": "Q10: Relationship of conclusion to analysis", "column": "ChatGPT (GPT-5) Unclear (%)"}
+   ],
+   "spans": [{"text": "Q10: Relationship of conclusion to analysis 21 (100) 0 (0) 0 (0) 20 (95.2) 0 (0) 1 (4.8)", "pdf_page": 5}], "multi_page": false, "confidence": "high", "notes": ""},
+
+  {"id": "F44", "tier": "secondary", "tier_reason": "Reports prompt sensitivity observation showing that adding full checklist explanatory notes produced only minor item-level changes.", "answers_QUE": [], "supports": ["F1", "F2"], "section": "Discussion", "statement": "Even when provided with the full explanatory notes from the CASP and JBI checklists, ChatGPT (GPT-5) remained inconsistent with only minor changes observed in item-level outputs.", "P": "21 peer-reviewed qualitative studies (published 2020–2022) on stakeholder beliefs regarding AI in healthcare from Fazakarley et al. (2024)", "I": "ChatGPT (GPT-5) prompted with full explanatory notes from the CASP and JBI checklists", "R": "Human consensus ratings and baseline prompt outputs without full explanatory notes", "D": "Sensitivity of qualitative quality appraisal consistency to detailed checklist explanatory notes in prompts", "T": "Studies published 2020–2022; ChatGPT (GPT-5) run and version dates not reported (received August 2025, revised November 2025)", "context": "Prompt sensitivity observation",
+   "metrics": [],
+   "numbers": [],
+   "spans": [{"text": "Even when provided with the full explanatory notes from the CASP and JBI checklists, ChatGPT (GPT-5) remained inconsistent, with only minor changes observed in item-level outputs.", "pdf_page": 6}], "multi_page": false, "confidence": "medium", "notes": "Reported qualitatively in Discussion without quantitative before-and-after metrics."},
+
+  {"id": "F45", "tier": "tertiary", "tier_reason": "Descriptive statistics of the included study corpus (sample size, access status, publication years, and participant counts).", "answers_QUE": [], "supports": [], "section": "Results", "statement": "The corpus comprised 21 peer-reviewed qualitative studies (19 open-access and 2 restricted-access) published between 2020 and 2022—4 (19.0%) in 2020, 13 (61.9%) in 2021, and 4 (19.0%) in 2022—with a median of 28 participants (range: 12–475).", "P": "21 peer-reviewed qualitative studies on stakeholder beliefs regarding AI in healthcare from Fazakarley et al. (2024)", "I": "Not reported", "R": "Not reported", "D": "Corpus descriptive characteristics (access status, publication year, and participant sample size)", "T": "Included studies published 2020–2022 (source review published 2024)", "context": "Corpus descriptive statistics",
+   "metrics": [],
+   "numbers": [
+    {"label": "Total included studies", "value": "21", "unit": "studies", "pdf_page": 3, "table_or_figure": "Text (Results)", "row": "", "column": ""},
+    {"label": "Open-access articles", "value": "19", "unit": "studies", "pdf_page": 2, "table_or_figure": "Text (Methods)", "row": "", "column": ""},
+    {"label": "Restricted-access articles", "value": "2", "unit": "studies", "pdf_page": 2, "table_or_figure": "Text (Methods)", "row": "", "column": ""},
+    {"label": "Published in 2020 count", "value": "4", "unit": "studies", "pdf_page": 4, "table_or_figure": "Table 1", "row": "Publication year: 2020", "column": "n"},
+    {"label": "Published in 2020 %", "value": "19.0", "unit": "%", "pdf_page": 4, "table_or_figure": "Table 1", "row": "Publication year: 2020", "column": "%"},
+    {"label": "Published in 2021 count", "value": "13", "unit": "studies", "pdf_page": 4, "table_or_figure": "Table 1", "row": "Publication year: 2021", "column": "n"},
+    {"label": "Published in 2021 %", "value": "61.9", "unit": "%", "pdf_page": 4, "table_or_figure": "Table 1", "row": "Publication year: 2021", "column": "%"},
+    {"label": "Published in 2022 count", "value": "4", "unit": "studies", "pdf_page": 4, "table_or_figure": "Table 1", "row": "Publication year: 2022", "column": "n"},
+    {"label": "Published in 2022 %", "value": "19.0", "unit": "%", "pdf_page": 4, "table_or_figure": "Table 1", "row": "Publication year: 2022", "column": "%"},
+    {"label": "Median participants per study", "value": "28", "unit": "participants", "pdf_page": 4, "table_or_figure": "Text (Results)", "row": "", "column": ""},
+    {"label": "Participant count range", "value": "12-475", "unit": "participants", "pdf_page": 4, "table_or_figure": "Text (Results)", "row": "", "column": ""}
+   ],
+   "spans": [
+    {"text": "The qualitative synthesis identified 19 open-access articles, and 2 articles with restricted access.", "pdf_page": 2},
+    {"text": "The 21 articles included in this pilot study, drawn from a published review of qualitative research, were published between 2020 and 2022, and had a median number of participants of 28 (range: 12-475).", "pdf_page": 3},
+    {"text": "2020 4 19.0", "pdf_page": 4},
+    {"text": "2021 13 61.9", "pdf_page": 4},
+    {"text": "2022 4 19.0", "pdf_page": 4}
+   ], "multi_page": true, "confidence": "high", "notes": "The sentence describing median participants starts on PDF page 3 and finishes on PDF page 4."},
+
+  {"id": "F46", "tier": "tertiary", "tier_reason": "Descriptive statistics of the included study corpus (geographic study locations).", "answers_QUE": [], "supports": [], "section": "Results", "statement": "Across the 21 included studies, 6 (28.6%) were conducted in the United Kingdom, 2 (9.5%) each in Australia, India, Canada, and Germany, and 7 (33.3%) in other locations (1 study each in Africa, Denmark, France, Global, Italy, Jordan, and Switzerland).", "P": "21 peer-reviewed qualitative studies (published 2020–2022) on stakeholder beliefs regarding AI in healthcare from Fazakarley et al. (2024)", "I": "Not reported", "R": "Not reported", "D": "Corpus geographic distribution", "T": "Included studies published 2020–2022", "context": "Corpus descriptive statistics",
+   "metrics": [],
+   "numbers": [
+    {"label": "Total studies", "value": "21", "unit": "studies", "pdf_page": 4, "table_or_figure": "Table 1", "row": "Study location", "column": "Total"},
+    {"label": "United Kingdom count", "value": "6", "unit": "studies", "pdf_page": 4, "table_or_figure": "Table 1", "row": "United Kingdom", "column": "n"},
+    {"label": "United Kingdom %", "value": "28.6", "unit": "%", "pdf_page": 4, "table_or_figure": "Table 1", "row": "United Kingdom", "column": "%"},
+    {"label": "Australia count", "value": "2", "unit": "studies", "pdf_page": 4, "table_or_figure": "Table 1", "row": "Australia", "column": "n"},
+    {"label": "Australia %", "value": "9.5", "unit": "%", "pdf_page": 4, "table_or_figure": "Table 1", "row": "Australia", "column": "%"},
+    {"label": "India count", "value": "2", "unit": "studies", "pdf_page": 4, "table_or_figure": "Table 1", "row": "India", "column": "n"},
+    {"label": "India %", "value": "9.5", "unit": "%", "pdf_page": 4, "table_or_figure": "Table 1", "row": "India", "column": "%"},
+    {"label": "Canada count", "value": "2", "unit": "studies", "pdf_page": 4, "table_or_figure": "Table 1", "row": "Canada", "column": "n"},
+    {"label": "Canada %", "value": "9.5", "unit": "%", "pdf_page": 4, "table_or_figure": "Table 1", "row": "Canada", "column": "%"},
+    {"label": "Germany count", "value": "2", "unit": "studies", "pdf_page": 4, "table_or_figure": "Table 1", "row": "Germany", "column": "n"},
+    {"label": "Germany %", "value": "9.5", "unit": "%", "pdf_page": 4, "table_or_figure": "Table 1", "row": "Germany", "column": "%"},
+    {"label": "Other locations count", "value": "7", "unit": "studies", "pdf_page": 4, "table_or_figure": "Table 1", "row": "Other", "column": "n"},
+    {"label": "Other locations %", "value": "33.3", "unit": "%", "pdf_page": 4, "table_or_figure": "Table 1", "row": "Other", "column": "%"},
+    {"label": "Studies per individual location in Other category", "value": "1", "unit": "study", "pdf_page": 4, "table_or_figure": "Table 1 footnote a", "row": "Other", "column": ""}
+   ],
+   "spans": [
+    {"text": "United Kingdom 6 28.6", "pdf_page": 4},
+    {"text": "Othera 7 33.3", "pdf_page": 4},
+    {"text": "This category included 1 study from each of the following: Africa, Denmark, France, Global, Italy, Jordan, and Switzerland.", "pdf_page": 4}
+   ], "multi_page": false, "confidence": "high", "notes": ""},
+
+  {"id": "F47", "tier": "tertiary", "tier_reason": "Descriptive statistics of the included study corpus (data analysis methods and data collection tools).", "answers_QUE": [], "supports": [], "section": "Results", "statement": "Across the 21 included studies, data analysis methods were thematic analysis (9, 42.9%), content analysis (4, 19.0%), grounded theory analysis (3, 14.3%), nominal group technique (2, 9.5%), and other methods (3, 14.3%), while data collection tools included semi-structured interviews (11, 52.4%), focus groups (6, 28.6%), and surveys with open-ended questions (5, 23.8%).", "P": "21 peer-reviewed qualitative studies (published 2020–2022) on stakeholder beliefs regarding AI in healthcare from Fazakarley et al. (2024)", "I": "Not reported", "R": "Not reported", "D": "Corpus qualitative data analysis methods and data collection tools", "T": "Included studies published 2020–2022", "context": "Corpus descriptive statistics; studies could use multiple methods",
+   "metrics": [],
+   "numbers": [
+    {"label": "Total studies", "value": "21", "unit": "studies", "pdf_page": 4, "table_or_figure": "Table 1", "row": "Total", "column": "n"},
+    {"label": "Thematic analysis count", "value": "9", "unit": "studies", "pdf_page": 4, "table_or_figure": "Table 1", "row": "Thematic analysis", "column": "n"},
+    {"label": "Thematic analysis %", "value": "42.9", "unit": "%", "pdf_page": 4, "table_or_figure": "Table 1", "row": "Thematic analysis", "column": "%"},
+    {"label": "Content analysis count", "value": "4", "unit": "studies", "pdf_page": 4, "table_or_figure": "Table 1", "row": "Content analysis", "column": "n"},
+    {"label": "Content analysis %", "value": "19.0", "unit": "%", "pdf_page": 4, "table_or_figure": "Table 1", "row": "Content analysis", "column": "%"},
+    {"label": "Grounded theory analysis count", "value": "3", "unit": "studies", "pdf_page": 4, "table_or_figure": "Table 1", "row": "Grounded theory analysis", "column": "n"},
+    {"label": "Grounded theory analysis %", "value": "14.3", "unit": "%", "pdf_page": 4, "table_or_figure": "Table 1", "row": "Grounded theory analysis", "column": "%"},
+    {"label": "Nominal group technique count", "value": "2", "unit": "studies", "pdf_page": 4, "table_or_figure": "Table 1", "row": "Nominal group technique", "column": "n"},
+    {"label": "Nominal group technique %", "value": "9.5", "unit": "%", "pdf_page": 4, "table_or_figure": "Table 1", "row": "Nominal group technique", "column": "%"},
+    {"label": "Other data analysis methods count", "value": "3", "unit": "studies", "pdf_page": 4, "table_or_figure": "Table 1", "row": "Otherb", "column": "n"},
+    {"label": "Other data analysis methods %", "value": "14.3", "unit": "%", "pdf_page": 4, "table_or_figure": "Table 1", "row": "Otherb", "column": "%"},
+    {"label": "Semi-structured interviews count", "value": "11", "unit": "studies", "pdf_page": 4, "table_or_figure": "Table 1", "row": "Semi-structured interviews", "column": "n"},
+    {"label": "Semi-structured interviews %", "value": "52.4", "unit": "%", "pdf_page": 4, "table_or_figure": "Table 1", "row": "Semi-structured interviews", "column": "%"},
+    {"label": "Survey (open-ended questions included) count", "value": "5", "unit": "studies", "pdf_page": 4, "table_or_figure": "Table 1", "row": "Survey (open-ended questions included)", "column": "n"},
+    {"label": "Survey (open-ended questions included) %", "value": "23.8", "unit": "%", "pdf_page": 4, "table_or_figure": "Table 1", "row": "Survey (open-ended questions included)", "column": "%"},
+    {"label": "Focus groups count", "value": "6", "unit": "studies", "pdf_page": 4, "table_or_figure": "Table 1", "row": "Focus groups", "column": "n"},
+    {"label": "Focus groups %", "value": "28.6", "unit": "%", "pdf_page": 4, "table_or_figure": "Table 1", "row": "Focus groups", "column": "%"}
+   ],
+   "spans": [
+    {"text": "Thematic analysis 9 42.9", "pdf_page": 4},
+    {"text": "Semi-structured interviews 11 52.4", "pdf_page": 4},
+    {"text": "Survey (open-ended questions included) 5 23.8", "pdf_page": 4},
+    {"text": "Focus groups 6 28.6", "pdf_page": 4}
+   ], "multi_page": false, "confidence": "high", "notes": "Table 1 footnote c notes studies could employ more than one method so percentages may exceed 100%."}
+ ],
+ "caveats": [
+  {"id": "V1", "section": "Methods", "text": "Crude percent agreement does not account for agreement due to chance, and Cohen's kappa could not be calculated for some checklist items due to homogeneous responses across studies.", "applies_to": ["F1", "F2", "F3", "F12", "F13", "F22"], "span": {"text": "This crude measure reflects the proportion of results that agree between the human reviewer and ChatGPT (GPT-5) but does not account for agreement due to chance.", "pdf_page": 3}},
+  {"id": "V2", "section": "Discussion", "text": "Only one LLM (ChatGPT, GPT-5) was evaluated in the main analysis; performance patterns across other large language models were not assessed.", "applies_to": ["F1", "F2", "F3", "F4", "F5", "F6", "F7", "F8", "F9", "F10", "F11", "F12", "F13", "F14", "F15", "F16", "F17", "F18", "F19", "F20", "F21", "F22"], "span": {"text": "Future research should compare ChatGPT with other large language models to assess performance patterns.", "pdf_page": 6}},
+  {"id": "V3", "section": "Discussion", "text": "The authors did not analyze or qualitatively code the 1-sentence justifications generated by ChatGPT (GPT-5) for accuracy, relevance, and depth.", "applies_to": ["F1", "F2", "F44"], "span": {"text": "While our analysis focused on agreement across checklist items, we did not conduct a qualitative coding of the 1-sentence justifications generated by ChatGPT (GPT-5).", "pdf_page": 7}},
+  {"id": "V4", "section": "Discussion", "text": "This is a small pilot study drawn from a single review topic (AI in healthcare); additional evaluation is needed across a wider variety of review topics, contexts, and settings.", "applies_to": ["F1", "F2", "F45", "F46", "F47"], "span": {"text": "Additional testing and evaluation are needed to examine how such tools perform across a wider variety of review topics and contexts.", "pdf_page": 7}},
+  {"id": "V5", "section": "Discussion", "text": "The subjective nature and fixed response options of the CASP and JBI checklists, which were not designed to accommodate genAI, may constrain AI contextual judgment.", "applies_to": ["F1", "F2", "F5", "F8", "F13", "F16", "F19", "F44"], "span": {"text": "Current quality appraisal frameworks were not designed to accommodate the application of genAI.", "pdf_page": 7}},
+  {"id": "V6", "section": "Discussion", "text": "Uploading non-open-access, copyrighted, or unpublished full-text studies to public AI platforms poses data privacy, ethical, and legal risks.", "applies_to": ["F23", "F45"], "span": {"text": "Caution is warranted when adopting genAI tools in qualitative research, as uploading non-open-access or unpublished full-text studies may compromise privacy and pose ethical risks.", "pdf_page": 7}}
+ ],
+ "claims": [
+  {"id": "C1", "section": "Discussion", "text": "ChatGPT (GPT-5) performs well on simpler, descriptive, reporting-based checklist items (such as study aims, value of research, participant voices, ethical approval, and conclusions) and may best support researchers in reporting-based assessments.", "answers_QUE": ["Q1", "Q2", "Q4"], "supports": ["F1", "F2", "F3", "F9", "F12", "F20", "F21", "F22", "F24", "F30", "F33", "F41", "F42", "F43"], "span": {"text": "Our findings demonstrate that ChatGPT (GPT-5) makes sound decisions when identifying simpler, descriptive components.", "pdf_page": 6}},
+  {"id": "C2", "section": "Discussion", "text": "ChatGPT (GPT-5) performs poorly and inconsistently on interpretive, context-dependent checklist items (such as appropriate research design, researcher-participant relationship, worldview-methodology congruity, and design-analysis congruity), and these limitations are not solely prompt-dependent.", "answers_QUE": ["Q1", "Q2", "Q4"], "supports": ["F1", "F2", "F5", "F8", "F13", "F16", "F19", "F26", "F29", "F34", "F37", "F40", "F44"], "span": {"text": "This suggests that limitations are not solely prompt-dependent but instead reflect challenges with applying nuanced, interpretive judgment.", "pdf_page": 6}},
+  {"id": "C3", "section": "Discussion", "text": "Tool-based differences between CASP (more reporting-focused, none-to-moderate agreement) and JBI (greater emphasis on methodological congruity, none-to-substantial agreement) shape AI alignment with human reviewers.", "answers_QUE": ["Q1", "Q2", "Q4"], "supports": ["F1", "F2", "F15", "F20"], "span": {"text": "These distinctions may help explain why agreement ranged from none to moderate for CASP, but from none to substantial for JBI.", "pdf_page": 6}},
+  {"id": "C4", "section": "Conclusions", "text": "Generative AI is too inconsistent to replace human quality appraisal in qualitative research and should only be used alongside qualified human oversight, with its greatest current utility likely in rapid review contexts.", "answers_QUE": ["Q1", "Q2"], "supports": ["F1", "F2", "F44"], "span": {"text": "This pilot study reveals that genAI may not be an appropriate standalone replacement for quality appraisal of qualitative research using existing qualitative checklists.", "pdf_page": 7}},
+  {"id": "C5", "section": "Discussion", "text": "Developing validated, genAI-compatible quality appraisal tools that reduce ambiguity in interpretation—beginning with rapid reviews—alongside transparent reporting and data privacy safeguards is recommended.", "answers_QUE": ["Q2", "Q3"], "supports": ["F1", "F2", "F23", "F44"], "span": {"text": "Therefore, we recommend exploring the development of validated quality appraisal tools for rapid reviews as a first step that prioritizes AI compatibility.", "pdf_page": 7}}
+ ],
+ "not_reported": [
+  "Exact run date and model version/release date of ChatGPT (GPT-5) used for the main 21-study evaluation",
+  "Model hyperparameters (such as temperature) and ChatGPT interface tier or settings",
+  "Interrater reliability (kappa or agreement) between the two independent human reviewers prior to consensus discussion and number of conflicts resolved",
+  "Run-to-run consistency or test-retest reliability of ChatGPT (GPT-5) across repeated appraisals",
+  "Time or duration required for ChatGPT (GPT-5) versus human reviewers to complete quality appraisals",
+  "Monetary cost or token usage for running the ChatGPT (GPT-5) appraisals",
+  "Quantitative evaluation of the accuracy or completeness of ChatGPT's 1-sentence justifications and reported text locations",
+  "Confidence intervals or p-values for Cohen's kappa and crude percent agreement estimates",
+  "Overall pooled Cohen's kappa or pooled crude percent agreement across all 10 items of CASP or JBI"
+ ]}

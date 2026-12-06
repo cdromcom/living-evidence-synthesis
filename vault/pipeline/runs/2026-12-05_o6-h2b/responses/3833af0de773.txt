@@ -1,0 +1,494 @@
+{
+  "findings": [
+    {
+      "id": "F1",
+      "found": true,
+      "P": "Parallel randomized trials from Cochrane reviews; the primary analysis used the highest-priority eligible result from each trial.",
+      "I": "ChatGPT-4 using the optimized prompt",
+      "R": "Consensus RoB 2.0 judgments reported by Cochrane reviewers",
+      "D": "Overall risk of bias",
+      "T": "ChatGPT assessments were performed in September–October 2023 (PDF page 11).",
+      "context": "Primary analysis of agreement between ChatGPT and Cochrane reviewers.",
+      "statement": "The optimized prompt showed slight agreement with Cochrane reviewers on overall risk of bias.",
+      "metrics": [
+        {"outcome":"consistency","measure":"Weighted kappa","value":"0.17","unit":"none","pdf_page":16,"table_or_figure":"Table 3","row":"Overall risk of bias rating","column":"Optimized prompt"}
+      ],
+      "numbers": [
+        {"label":"95% CI lower bound","value":"0.02","unit":"none","pdf_page":16,"table_or_figure":"Table 3","row":"Overall risk of bias rating","column":"Optimized prompt"},
+        {"label":"95% CI upper bound","value":"0.32","unit":"none","pdf_page":16,"table_or_figure":"Table 3","row":"Overall risk of bias rating","column":"Optimized prompt"}
+      ],
+      "spans": [
+        {"text":"0.17 (0.02, 0.32)","pdf_page":16},
+        {"text":"0.17 (95% CI: 0.02 to 0.32) for the minimal and optimized prompts,","pdf_page":8}
+      ],
+      "notes":"The prose reports the minimal and optimized estimates in that order and links them to the prompts with “respectively.”"
+    },
+    {
+      "id": "F2",
+      "found": true,
+      "P": "Parallel randomized trials from Cochrane reviews; the primary analysis used the highest-priority eligible result from each trial.",
+      "I": "ChatGPT-4 using the minimal prompt",
+      "R": "Consensus RoB 2.0 judgments reported by Cochrane reviewers",
+      "D": "Overall risk of bias",
+      "T": "ChatGPT assessments were performed in September–October 2023 (PDF page 11).",
+      "context": "Primary analysis of agreement between ChatGPT and Cochrane reviewers.",
+      "statement": "The minimal prompt showed slight agreement with Cochrane reviewers on overall risk of bias; the confidence interval included zero.",
+      "metrics": [
+        {"outcome":"consistency","measure":"Weighted kappa","value":"0.11","unit":"none","pdf_page":16,"table_or_figure":"Table 3","row":"Overall risk of bias rating","column":"Minimal prompt"}
+      ],
+      "numbers": [
+        {"label":"95% CI lower bound","value":"-0.04","unit":"none","pdf_page":16,"table_or_figure":"Table 3","row":"Overall risk of bias rating","column":"Minimal prompt"},
+        {"label":"95% CI upper bound","value":"0.27","unit":"none","pdf_page":16,"table_or_figure":"Table 3","row":"Overall risk of bias rating","column":"Minimal prompt"}
+      ],
+      "spans": [
+        {"text":"0.11 (-0.04, 0.27)","pdf_page":16},
+        {"text":"0.11 (95% CI: -0.04 to 0.27)","pdf_page":8}
+      ],
+      "notes":""
+    },
+    {
+      "id": "F3",
+      "found": true,
+      "P": "Parallel randomized trials from Cochrane reviews; the primary analysis used the highest-priority eligible result from each trial.",
+      "I": "ChatGPT-4 using the maximal prompt",
+      "R": "Consensus RoB 2.0 judgments reported by Cochrane reviewers",
+      "D": "Overall risk of bias",
+      "T": "ChatGPT assessments were performed in September–October 2023 (PDF page 11).",
+      "context": "Primary analysis of agreement between ChatGPT and Cochrane reviewers.",
+      "statement": "The maximal prompt showed slight agreement with Cochrane reviewers on overall risk of bias.",
+      "metrics": [
+        {"outcome":"consistency","measure":"Weighted kappa","value":"0.16","unit":"none","pdf_page":16,"table_or_figure":"Table 3","row":"Overall risk of bias rating","column":"Maximal prompt"}
+      ],
+      "numbers": [
+        {"label":"95% CI lower bound","value":"0.01","unit":"none","pdf_page":16,"table_or_figure":"Table 3","row":"Overall risk of bias rating","column":"Maximal prompt"},
+        {"label":"95% CI upper bound","value":"0.3","unit":"none","pdf_page":16,"table_or_figure":"Table 3","row":"Overall risk of bias rating","column":"Maximal prompt"}
+      ],
+      "spans": [
+        {"text":"0.16 (0.01, 0.3)","pdf_page":16},
+        {"text":"0.16 (95% CI: 0.01 to","pdf_page":2},
+        {"text":"0.3) for the maximal ChatGPT prompt","pdf_page":2}
+      ],
+      "notes":""
+    },
+    {
+      "id": "F5",
+      "found": true,
+      "P": "Parallel randomized trials from Cochrane reviews; the primary analysis used one result per trial.",
+      "I": "ChatGPT-4 using the minimal prompt",
+      "R": "Consensus RoB 2.0 judgments reported by Cochrane reviewers",
+      "D": "Risk of bias due to randomization",
+      "T": "ChatGPT assessments were performed in September–October 2023 (PDF page 11).",
+      "context": "Domain-level agreement in the primary analysis.",
+      "statement": "The minimal prompt showed slight agreement with Cochrane reviewers on bias due to randomization.",
+      "metrics": [
+        {"outcome":"consistency","measure":"Weighted kappa","value":"0.09","unit":"none","pdf_page":16,"table_or_figure":"Table 3","row":"Risk of bias due to randomization","column":"Minimal prompt"}
+      ],
+      "numbers": [
+        {"label":"95% CI lower bound","value":"-0.16","unit":"none","pdf_page":16,"table_or_figure":"Table 3","row":"Risk of bias due to randomization","column":"Minimal prompt"},
+        {"label":"95% CI upper bound","value":"0.33","unit":"none","pdf_page":16,"table_or_figure":"Table 3","row":"Risk of bias due to randomization","column":"Minimal prompt"}
+      ],
+      "spans": [
+        {"text":"Risk of bias due to randomization","pdf_page":16},
+        {"text":"0.09 (-0.16, 0.33)","pdf_page":16}
+      ],
+      "notes":"The minimal and maximal prompts have the same point estimate but different confidence intervals."
+    },
+    {
+      "id": "F6",
+      "found": true,
+      "P": "Parallel randomized trials from Cochrane reviews; the primary analysis used one result per trial.",
+      "I": "ChatGPT-4 using the maximal prompt",
+      "R": "Consensus RoB 2.0 judgments reported by Cochrane reviewers",
+      "D": "Risk of bias due to randomization",
+      "T": "ChatGPT assessments were performed in September–October 2023 (PDF page 11).",
+      "context": "Domain-level agreement in the primary analysis.",
+      "statement": "The maximal prompt showed slight agreement with Cochrane reviewers on bias due to randomization.",
+      "metrics": [
+        {"outcome":"consistency","measure":"Weighted kappa","value":"0.09","unit":"none","pdf_page":16,"table_or_figure":"Table 3","row":"Risk of bias due to randomization","column":"Maximal prompt"}
+      ],
+      "numbers": [
+        {"label":"95% CI lower bound","value":"-0.15","unit":"none","pdf_page":16,"table_or_figure":"Table 3","row":"Risk of bias due to randomization","column":"Maximal prompt"},
+        {"label":"95% CI upper bound","value":"0.34","unit":"none","pdf_page":16,"table_or_figure":"Table 3","row":"Risk of bias due to randomization","column":"Maximal prompt"}
+      ],
+      "spans": [
+        {"text":"Risk of bias due to randomization","pdf_page":16},
+        {"text":"0.09 (-0.15, 0.34)","pdf_page":16}
+      ],
+      "notes":"The minimal and maximal prompts have the same point estimate but different confidence intervals."
+    },
+    {
+      "id": "F7",
+      "found": true,
+      "P": "Parallel randomized trials from Cochrane reviews; the primary analysis used one result per trial.",
+      "I": "ChatGPT-4 using the optimized prompt",
+      "R": "Consensus RoB 2.0 judgments reported by Cochrane reviewers",
+      "D": "Risk of bias due to deviations from the intended intervention",
+      "T": "ChatGPT assessments were performed in September–October 2023 (PDF page 11).",
+      "context": "Domain-level agreement in the primary analysis.",
+      "statement": "Deviations from the intended intervention had the lowest agreement of the domains assessed with the optimized prompt.",
+      "metrics": [
+        {"outcome":"consistency","measure":"Weighted kappa","value":"0.11","unit":"none","pdf_page":16,"table_or_figure":"Table 3","row":"Risk of bias due to deviations from the intended intervention","column":"Optimized prompt"}
+      ],
+      "numbers": [
+        {"label":"95% CI lower bound","value":"-0.11","unit":"none","pdf_page":16,"table_or_figure":"Table 3","row":"Risk of bias due to deviations from the intended intervention","column":"Optimized prompt"},
+        {"label":"95% CI upper bound","value":"0.33","unit":"none","pdf_page":16,"table_or_figure":"Table 3","row":"Risk of bias due to deviations from the intended intervention","column":"Optimized prompt"}
+      ],
+      "spans": [
+        {"text":"0.11 (-0.11, 0.33)","pdf_page":16},
+        {"text":"For the optimized prompt, agreement ranged between 0.11 (95% CI: -0.11 to 0.33)","pdf_page":9},
+        {"text":"agreement for the deviations from the intended intervention domain","pdf_page":9}
+      ],
+      "notes":""
+    },
+    {
+      "id": "F8",
+      "found": true,
+      "P": "Parallel randomized trials from Cochrane reviews; the primary analysis used one result per trial.",
+      "I": "ChatGPT-4 using the minimal prompt",
+      "R": "Consensus RoB 2.0 judgments reported by Cochrane reviewers",
+      "D": "Risk of bias due to deviations from the intended intervention",
+      "T": "ChatGPT assessments were performed in September–October 2023 (PDF page 11).",
+      "context": "Domain-level agreement in the primary analysis.",
+      "statement": "The minimal prompt showed slight agreement with Cochrane reviewers on bias due to deviations from the intended intervention.",
+      "metrics": [
+        {"outcome":"consistency","measure":"Weighted kappa","value":"0.12","unit":"none","pdf_page":16,"table_or_figure":"Table 3","row":"Risk of bias due to deviations from the intended intervention","column":"Minimal prompt"}
+      ],
+      "numbers": [
+        {"label":"95% CI lower bound","value":"-0.12","unit":"none","pdf_page":16,"table_or_figure":"Table 3","row":"Risk of bias due to deviations from the intended intervention","column":"Minimal prompt"},
+        {"label":"95% CI upper bound","value":"0.37","unit":"none","pdf_page":16,"table_or_figure":"Table 3","row":"Risk of bias due to deviations from the intended intervention","column":"Minimal prompt"}
+      ],
+      "spans": [
+        {"text":"0.12 (-0.12, 0.37)","pdf_page":16}
+      ],
+      "notes":"The minimal and maximal prompts have the same point estimate but different confidence intervals."
+    },
+    {
+      "id": "F9",
+      "found": true,
+      "P": "Parallel randomized trials from Cochrane reviews; the primary analysis used one result per trial.",
+      "I": "ChatGPT-4 using the maximal prompt",
+      "R": "Consensus RoB 2.0 judgments reported by Cochrane reviewers",
+      "D": "Risk of bias due to deviations from the intended intervention",
+      "T": "ChatGPT assessments were performed in September–October 2023 (PDF page 11).",
+      "context": "Domain-level agreement in the primary analysis.",
+      "statement": "The maximal prompt showed slight agreement with Cochrane reviewers on bias due to deviations from the intended intervention.",
+      "metrics": [
+        {"outcome":"consistency","measure":"Weighted kappa","value":"0.12","unit":"none","pdf_page":16,"table_or_figure":"Table 3","row":"Risk of bias due to deviations from the intended intervention","column":"Maximal prompt"}
+      ],
+      "numbers": [
+        {"label":"95% CI lower bound","value":"-0.13","unit":"none","pdf_page":16,"table_or_figure":"Table 3","row":"Risk of bias due to deviations from the intended intervention","column":"Maximal prompt"},
+        {"label":"95% CI upper bound","value":"0.36","unit":"none","pdf_page":16,"table_or_figure":"Table 3","row":"Risk of bias due to deviations from the intended intervention","column":"Maximal prompt"}
+      ],
+      "spans": [
+        {"text":"0.12 (-0.13, 0.36)","pdf_page":16}
+      ],
+      "notes":"The minimal and maximal prompts have the same point estimate but different confidence intervals."
+    },
+    {
+      "id": "F10",
+      "found": true,
+      "P": "Parallel randomized trials from Cochrane reviews; the primary analysis used one result per trial.",
+      "I": "ChatGPT-4 using the optimized prompt",
+      "R": "Consensus RoB 2.0 judgments reported by Cochrane reviewers",
+      "D": "Risk of bias due to missing outcome data",
+      "T": "ChatGPT assessments were performed in September–October 2023 (PDF page 11).",
+      "context": "Domain-level agreement in the primary analysis.",
+      "statement": "Missing outcome data had the highest agreement of the domains assessed with the optimized prompt; the point estimate indicated fair agreement.",
+      "metrics": [
+        {"outcome":"consistency","measure":"Weighted kappa","value":"0.29","unit":"none","pdf_page":16,"table_or_figure":"Table 3","row":"Risk of bias due to missing outcome data","column":"Optimized prompt"}
+      ],
+      "numbers": [
+        {"label":"95% CI lower bound","value":"0.14","unit":"none","pdf_page":16,"table_or_figure":"Table 3","row":"Risk of bias due to missing outcome data","column":"Optimized prompt"},
+        {"label":"95% CI upper bound","value":"0.44","unit":"none","pdf_page":16,"table_or_figure":"Table 3","row":"Risk of bias due to missing outcome data","column":"Optimized prompt"}
+      ],
+      "spans": [
+        {"text":"0.29 (0.14, 0.44)","pdf_page":16},
+        {"text":"the highest agreement for the missing outcome data domain.","pdf_page":9}
+      ],
+      "notes":""
+    },
+    {
+      "id": "F12",
+      "found": true,
+      "P": "Parallel randomized trials from Cochrane reviews; the primary analysis used one result per trial.",
+      "I": "ChatGPT-4 using the maximal prompt",
+      "R": "Consensus RoB 2.0 judgments reported by Cochrane reviewers",
+      "D": "Risk of bias due to missing outcome data",
+      "T": "ChatGPT assessments were performed in September–October 2023 (PDF page 11).",
+      "context": "Domain-level agreement in the primary analysis.",
+      "statement": "The maximal prompt showed slight agreement with Cochrane reviewers on bias due to missing outcome data.",
+      "metrics": [
+        {"outcome":"consistency","measure":"Weighted kappa","value":"0.16","unit":"none","pdf_page":16,"table_or_figure":"Table 3","row":"Risk of bias due to missing outcome data","column":"Maximal prompt"}
+      ],
+      "numbers": [
+        {"label":"95% CI lower bound","value":"-0.05","unit":"none","pdf_page":16,"table_or_figure":"Table 3","row":"Risk of bias due to missing outcome data","column":"Maximal prompt"},
+        {"label":"95% CI upper bound","value":"0.36","unit":"none","pdf_page":16,"table_or_figure":"Table 3","row":"Risk of bias due to missing outcome data","column":"Maximal prompt"}
+      ],
+      "spans": [
+        {"text":"0.16 (-0.05, 0.36)","pdf_page":16}
+      ],
+      "notes":""
+    },
+    {
+      "id": "F13",
+      "found": true,
+      "P": "Parallel randomized trials from Cochrane reviews; the primary analysis used one result per trial.",
+      "I": "ChatGPT-4 using the optimized prompt",
+      "R": "Consensus RoB 2.0 judgments reported by Cochrane reviewers",
+      "D": "Risk of bias due to measurement of the outcome",
+      "T": "ChatGPT assessments were performed in September–October 2023 (PDF page 11).",
+      "context": "Domain-level agreement in the primary analysis.",
+      "statement": "The optimized prompt showed slight agreement with Cochrane reviewers on bias due to outcome measurement.",
+      "metrics": [
+        {"outcome":"consistency","measure":"Weighted kappa","value":"0.14","unit":"none","pdf_page":16,"table_or_figure":"Table 3","row":"Risk of bias due to measurement of the outcome","column":"Optimized prompt"}
+      ],
+      "numbers": [
+        {"label":"95% CI lower bound","value":"-0.13","unit":"none","pdf_page":16,"table_or_figure":"Table 3","row":"Risk of bias due to measurement of the outcome","column":"Optimized prompt"},
+        {"label":"95% CI upper bound","value":"0.41","unit":"none","pdf_page":16,"table_or_figure":"Table 3","row":"Risk of bias due to measurement of the outcome","column":"Optimized prompt"}
+      ],
+      "spans": [
+        {"text":"0.14 (-0.13, 0.41)","pdf_page":16}
+      ],
+      "notes":""
+    },
+    {
+      "id": "F14",
+      "found": true,
+      "P": "Parallel randomized trials from Cochrane reviews; the primary analysis used one result per trial.",
+      "I": "ChatGPT-4 using the minimal prompt",
+      "R": "Consensus RoB 2.0 judgments reported by Cochrane reviewers",
+      "D": "Risk of bias due to measurement of the outcome",
+      "T": "ChatGPT assessments were performed in September–October 2023 (PDF page 11).",
+      "context": "Domain-level agreement in the primary analysis.",
+      "statement": "The minimal prompt showed slight agreement with Cochrane reviewers on bias due to outcome measurement.",
+      "metrics": [
+        {"outcome":"consistency","measure":"Weighted kappa","value":"0.04","unit":"none","pdf_page":16,"table_or_figure":"Table 3","row":"Risk of bias due to measurement of the outcome","column":"Minimal prompt"}
+      ],
+      "numbers": [
+        {"label":"95% CI lower bound","value":"-0.18","unit":"none","pdf_page":16,"table_or_figure":"Table 3","row":"Risk of bias due to measurement of the outcome","column":"Minimal prompt"},
+        {"label":"95% CI upper bound","value":"0.25","unit":"none","pdf_page":16,"table_or_figure":"Table 3","row":"Risk of bias due to measurement of the outcome","column":"Minimal prompt"}
+      ],
+      "spans": [
+        {"text":"0.04 (-0.18, 0.25)","pdf_page":16}
+      ],
+      "notes":""
+    },
+    {
+      "id": "F15",
+      "found": true,
+      "P": "Parallel randomized trials from Cochrane reviews; the primary analysis used one result per trial.",
+      "I": "ChatGPT-4 using the maximal prompt",
+      "R": "Consensus RoB 2.0 judgments reported by Cochrane reviewers",
+      "D": "Risk of bias due to measurement of the outcome",
+      "T": "ChatGPT assessments were performed in September–October 2023 (PDF page 11).",
+      "context": "Domain-level agreement in the primary analysis.",
+      "statement": "The maximal prompt showed slight agreement with Cochrane reviewers on bias due to outcome measurement.",
+      "metrics": [
+        {"outcome":"consistency","measure":"Weighted kappa","value":"0.05","unit":"none","pdf_page":16,"table_or_figure":"Table 3","row":"Risk of bias due to measurement of the outcome","column":"Maximal prompt"}
+      ],
+      "numbers": [
+        {"label":"95% CI lower bound","value":"-0.18","unit":"none","pdf_page":16,"table_or_figure":"Table 3","row":"Risk of bias due to measurement of the outcome","column":"Maximal prompt"},
+        {"label":"95% CI upper bound","value":"0.28","unit":"none","pdf_page":16,"table_or_figure":"Table 3","row":"Risk of bias due to measurement of the outcome","column":"Maximal prompt"}
+      ],
+      "spans": [
+        {"text":"0.05 (-0.18, 0.28)","pdf_page":16}
+      ],
+      "notes":""
+    },
+    {
+      "id": "F16",
+      "found": true,
+      "P": "Parallel randomized trials from Cochrane reviews; the primary analysis used one result per trial.",
+      "I": "ChatGPT-4 using the optimized prompt",
+      "R": "Consensus RoB 2.0 judgments reported by Cochrane reviewers",
+      "D": "Risk of bias due to selective reporting",
+      "T": "ChatGPT assessments were performed in September–October 2023 (PDF page 11).",
+      "context": "Domain-level agreement in the primary analysis.",
+      "statement": "The optimized prompt showed slight agreement with Cochrane reviewers on bias due to selective reporting.",
+      "metrics": [
+        {"outcome":"consistency","measure":"Weighted kappa","value":"0.17","unit":"none","pdf_page":16,"table_or_figure":"Table 3","row":"Risk of bias due to selective reporting","column":"Optimized prompt"}
+      ],
+      "numbers": [
+        {"label":"95% CI lower bound","value":"-0.03","unit":"none","pdf_page":16,"table_or_figure":"Table 3","row":"Risk of bias due to selective reporting","column":"Optimized prompt"},
+        {"label":"95% CI upper bound","value":"0.37","unit":"none","pdf_page":16,"table_or_figure":"Table 3","row":"Risk of bias due to selective reporting","column":"Optimized prompt"}
+      ],
+      "spans": [
+        {"text":"Risk of bias due to selective reporting","pdf_page":16},
+        {"text":"0.17 (-0.03, 0.37)","pdf_page":16}
+      ],
+      "notes":""
+    },
+    {
+      "id": "F22",
+      "found": true,
+      "P": "Parallel randomized trials from Cochrane reviews, stratified by intervention, target effect, outcome objectivity, and outcome type.",
+      "I": "ChatGPT-4 RoB 2.0 assessments",
+      "R": "Consensus RoB 2.0 judgments reported by Cochrane reviewers",
+      "D": "Agreement within subgroups expected to require fewer subjective judgments",
+      "T": "ChatGPT assessments were performed in September–October 2023 (PDF page 11).",
+      "context": "Secondary stratified analyses considered pharmacologic interventions, assignment rather than adherence, objective outcomes, and dichotomous outcomes.",
+      "statement": "The authors found no evidence of importantly different agreement in the stratified analyses. Agreement remained slight to fair.",
+      "metrics": [],
+      "numbers": [],
+      "spans": [
+        {"text":"assignment rather than adherence to the intervention, objective outcomes, and dichotomous outcomes.","pdf_page":9},
+        {"text":"evidence that ChatGPT had importantly different reliability in these stratified analyses","pdf_page":9},
+        {"text":"ChatGPT showed “slight” to “fair” agreement for these subgroups.","pdf_page":9}
+      ],
+      "notes":"Numerical subgroup estimates are not reported on PDF page 9; the paper refers to supplements not included in the supplied PDF."
+    },
+    {
+      "id": "F23",
+      "found": true,
+      "P": "Parallel randomized trials from Cochrane reviews",
+      "I": "ChatGPT-4 RoB 2.0 judgments recoded into low risk versus some concerns or high risk",
+      "R": "Consensus Cochrane RoB 2.0 judgments recoded using the same categories",
+      "D": "Agreement after collapsing the two higher risk-of-bias categories",
+      "T": "ChatGPT assessments were performed in September–October 2023 (PDF page 11).",
+      "context": "Secondary analysis using a binary classification.",
+      "statement": "Combining “some concerns” and “high risk of bias” into a single category still yielded only slight to fair agreement.",
+      "metrics": [],
+      "numbers": [],
+      "spans": [
+        {"text":"Likewise, we performed a secondary analysis in which we collapsed ratings of “some concerns” and","pdf_page":9},
+        {"text":"“high risk of bias” into a single category. This secondary analysis also showed “slight” to “fair”","pdf_page":9}
+      ],
+      "notes":"A numerical agreement estimate is not reported on PDF page 9; the paper refers to a supplement not included in the supplied PDF."
+    },
+    {
+      "id": "F24",
+      "found": true,
+      "P": "Trial results for which ChatGPT and Cochrane reviewers made discrepant risk-of-bias judgments",
+      "I": "Justifications generated by ChatGPT-4 using the optimized prompt",
+      "R": "Cochrane reviewer judgments, interpreted alongside the trial reports and RoB 2.0 guidance",
+      "D": "Problems in ChatGPT's explanations for discrepant risk-of-bias judgments",
+      "T": "Not reported for the qualitative review.",
+      "context": "Qualitative review of explanations, not a formal qualitative analysis or a quantitative error-rate study.",
+      "statement": "The authors identified problems distinguishing low- from high-risk trial features, making reasonable assumptions, applying RoB 2.0 procedures, and avoiding errors such as overlooking reported blinding.",
+      "metrics": [],
+      "numbers": [
+        {"label":"Major types of problems identified","value":"four","unit":"types","pdf_page":9,"table_or_figure":"","row":"","column":""}
+      ],
+      "spans": [
+        {"text":"qualitatively reviewed justifications provided by the optimized ChatGPT prompt to support its judgments","pdf_page":9},
+        {"text":"An analysis of the justifications provided by ChatGPT suggests four","pdf_page":9},
+        {"text":"Second, ChatGPT was unable to make reasonable assumptions about risk of bias.","pdf_page":9},
+        {"text":"Third, ChatGPT made errors that suggested that it was unfamiliar with recommended processes for risk","pdf_page":9},
+        {"text":"Finally, ChatGPT made random errors in assessing risk of bias.","pdf_page":10}
+      ],
+      "notes":"Frequencies for the individual problem types are not reported."
+    },
+    {
+      "id": "F25",
+      "found": true,
+      "P": "Included randomized trials assessed by the study team using ChatGPT",
+      "I": "ChatGPT-4-assisted RoB 2.0 assessment workflow",
+      "R": "No timed human comparator in this study; the authors referred to previously published evidence on reviewer assessment and consensus time.",
+      "D": "Time spent using ChatGPT to assess risk of bias per trial",
+      "T": "Per trial; exact durations were not recorded.",
+      "context": "Discussion estimate, not a prospectively measured maximum.",
+      "statement": "The authors estimated that using ChatGPT took no longer than 15 minutes per trial.",
+      "metrics": [
+        {"outcome":"time","measure":"Estimated maximum duration per trial","value":"<=15","unit":"minutes","pdf_page":12,"table_or_figure":"","row":"","column":""}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text":"While we did not record the exact duration our team spent using ChatGPT, we estimate that each trial","pdf_page":12},
+        {"text":"took no longer than 15 minutes—less time than on average required for a reviewer to conduct an","pdf_page":12}
+      ],
+      "notes":"The authors did not measure the maximum, mean, or distribution of assessment times."
+    },
+    {
+      "id": "F26",
+      "found": true,
+      "P": "Randomized trials in the primary analysis, with one result per trial",
+      "I": "Not applicable to the distribution of reference judgments.",
+      "R": "Consensus RoB 2.0 judgments reported by Cochrane reviewers",
+      "D": "Distribution of overall and domain-level reference risk-of-bias judgments",
+      "T": "Not reported as a common trial follow-up period.",
+      "context": "Descriptive results for the primary analysis.",
+      "statement": "Cochrane reviewers most often judged overall risk of bias as some concerns. Selective reporting had the most judgments of some concerns or high risk among the individual domains.",
+      "metrics": [],
+      "numbers": [
+        {"label":"Trials in the primary analysis","value":"157","unit":"trials","pdf_page":8,"table_or_figure":"","row":"","column":""},
+        {"label":"Overall low risk of bias","value":"45","unit":"trials","pdf_page":8,"table_or_figure":"","row":"","column":""},
+        {"label":"Overall some concerns","value":"75","unit":"trials","pdf_page":8,"table_or_figure":"","row":"","column":""},
+        {"label":"Overall high risk of bias","value":"37","unit":"trials","pdf_page":8,"table_or_figure":"","row":"","column":""},
+        {"label":"Randomization: some concerns or high risk","value":"52","unit":"trials","pdf_page":8,"table_or_figure":"","row":"","column":""},
+        {"label":"Deviations from intended intervention: some concerns or high risk","value":"37","unit":"trials","pdf_page":8,"table_or_figure":"","row":"","column":""},
+        {"label":"Missing outcome data: some concerns or high risk","value":"23","unit":"trials","pdf_page":8,"table_or_figure":"","row":"","column":""},
+        {"label":"Outcome measurement: some concerns or high risk","value":"29","unit":"trials","pdf_page":8,"table_or_figure":"","row":"","column":""},
+        {"label":"Selective reporting: some concerns or high risk","value":"72","unit":"trials","pdf_page":8,"table_or_figure":"","row":"","column":""}
+      ],
+      "spans": [
+        {"text":"Our primary analysis included data","pdf_page":8},
+        {"text":"from 157 trials. Of these, 45 (28.7%) were rated at low risk of bias by Cochrane systematic reviewers, 75","pdf_page":8},
+        {"text":"(47.8%) at some concerns, and 37 (24.6%) at high risk of bias.","pdf_page":8},
+        {"text":"of the outcome, and 72 (45.9%) for selective reporting.","pdf_page":8}
+      ],
+      "notes":"These are descriptive counts, not agreement metrics. The overall high-risk count on PDF page 8 agrees with the high-risk column total in Table 2 on PDF page 15. The percentage printed in the prose does not match that count and denominator, so the count is reported."
+    },
+    {
+      "id": "F27",
+      "found": true,
+      "P": "Cochrane systematic reviews screened for eligibility and the parallel randomized trials included from those reviews",
+      "I": "ChatGPT-4 RoB 2.0 assessments of the included trials",
+      "R": "Consensus RoB 2.0 judgments from the included Cochrane reviews",
+      "D": "Selection of the sample used to evaluate risk-of-bias agreement",
+      "T": "The Cochrane catalogue was screened backward starting in August 2023 (PDF pages 4 and 18).",
+      "context": "Review screening and trial sample assembly.",
+      "statement": "The study screened Cochrane records, extracted data from eligible reviews until the trial sample target was reached, and included 157 trials from 34 reviews.",
+      "metrics": [],
+      "numbers": [
+        {"label":"Records screened","value":"372","unit":"records","pdf_page":18,"table_or_figure":"Figure 2","row":"Records screened","column":""},
+        {"label":"Records excluded","value":"336","unit":"records","pdf_page":18,"table_or_figure":"Figure 2","row":"Records excluded","column":""},
+        {"label":"Eligible records","value":"36","unit":"records","pdf_page":18,"table_or_figure":"Figure 2","row":"Eligible records","column":""},
+        {"label":"Eligible reviews not extracted after reaching target","value":"2","unit":"reviews","pdf_page":18,"table_or_figure":"Figure 2","row":"2 review not extracted as we already reached trial sample size target","column":""},
+        {"label":"Reviews extracted","value":"34","unit":"reviews","pdf_page":18,"table_or_figure":"Figure 2","row":"Records extracted","column":""},
+        {"label":"Trials included","value":"157","unit":"trials","pdf_page":8,"table_or_figure":"","row":"","column":""}
+      ],
+      "spans": [
+        {"text":"We included 157 trials from 34 systematic reviews. Figure 2 presents the selection of systematic","pdf_page":8},
+        {"text":"Eligible records = 36","pdf_page":18},
+        {"text":"2 review not extracted as we already reached","pdf_page":18},
+        {"text":"Records extracted","pdf_page":18}
+      ],
+      "notes":"These are screening and inclusion counts, not performance metrics. Figure 2 on PDF page 18 is the screening flow diagram; its listed exclusion reasons sum to one more than the displayed exclusion total."
+    },
+    {
+      "id": "F28",
+      "found": true,
+      "P": "Included Cochrane systematic reviews, trials, and assessed outcomes",
+      "I": "ChatGPT-4 RoB 2.0 assessments",
+      "R": "Consensus RoB 2.0 judgments reported by Cochrane reviewers",
+      "D": "Characteristics of the evidence sample used to evaluate risk-of-bias agreement",
+      "T": "Included reviews were published in 2022–2023 (Table 1, PDF page 14).",
+      "context": "Sample characteristics; the outcome counts in Table 1 cover multiple outcomes per review, not just the primary-analysis result per trial.",
+      "statement": "More than half of the reviews addressed pharmacologic interventions. Infectious, ophthalmologic, and respiratory conditions were the most frequent. Reviews assessed assignment to intervention or did not specify the target effect. Most assessed outcomes were dichotomous and most were definitely or probably objective.",
+      "metrics": [],
+      "numbers": [
+        {"label":"Pharmacologic intervention reviews","value":"18","unit":"reviews","pdf_page":14,"table_or_figure":"Table 1","row":"Pharmacologic","column":"Unlabeled value column"},
+        {"label":"Infectious disease reviews","value":"9","unit":"reviews","pdf_page":14,"table_or_figure":"Table 1","row":"Infectious diseases","column":"Unlabeled value column"},
+        {"label":"Ophthalmologic reviews","value":"7","unit":"reviews","pdf_page":14,"table_or_figure":"Table 1","row":"Ophthalmologic","column":"Unlabeled value column"},
+        {"label":"Respiratory reviews","value":"4","unit":"reviews","pdf_page":14,"table_or_figure":"Table 1","row":"Respiratory","column":"Unlabeled value column"},
+        {"label":"Assignment to the intervention","value":"24","unit":"reviews","pdf_page":14,"table_or_figure":"Table 1","row":"Assignment to the intervention","column":"Unlabeled value column"},
+        {"label":"Adherence to the intervention","value":"0","unit":"reviews","pdf_page":14,"table_or_figure":"Table 1","row":"Adherence to the intervention","column":"Unlabeled value column"},
+        {"label":"Target effect not reported","value":"10","unit":"reviews","pdf_page":14,"table_or_figure":"Table 1","row":"Not reported","column":"Unlabeled value column"},
+        {"label":"Dichotomous outcomes","value":"179","unit":"outcomes","pdf_page":14,"table_or_figure":"Table 1","row":"Dichotomous","column":"Unlabeled value column"},
+        {"label":"Continuous outcomes","value":"95","unit":"outcomes","pdf_page":14,"table_or_figure":"Table 1","row":"Continuous","column":"Unlabeled value column"},
+        {"label":"Definitely objective outcomes","value":"108","unit":"outcomes","pdf_page":14,"table_or_figure":"Table 1","row":"Definitely objective","column":"Unlabeled value column"},
+        {"label":"Probably objective outcomes","value":"54","unit":"outcomes","pdf_page":14,"table_or_figure":"Table 1","row":"Probably objective","column":"Unlabeled value column"},
+        {"label":"Probably subjective outcomes","value":"64","unit":"outcomes","pdf_page":14,"table_or_figure":"Table 1","row":"Probably subjective","column":"Unlabeled value column"},
+        {"label":"Definitely subjective outcomes","value":"48","unit":"outcomes","pdf_page":14,"table_or_figure":"Table 1","row":"Definitely subjective","column":"Unlabeled value column"}
+      ],
+      "spans": [
+        {"text":"More than half of reviews were published in 2023 and addressed pharmacologic interventions.","pdf_page":8},
+        {"text":"most commonly addressed infectious, ophthalmologic, and respiratory conditions.","pdf_page":8},
+        {"text":"dichotomous and rated as either definitely or probably objective.","pdf_page":8},
+        {"text":"179 (65.3%)","pdf_page":14},
+        {"text":"*For each review, we included data on more than one outcome.","pdf_page":14}
+      ],
+      "notes":"These are sample characteristics, not performance metrics. Table 1 reports counts but leaves the percentages blank for assignment to the intervention and target effect not reported."
+    }
+  ]
+}

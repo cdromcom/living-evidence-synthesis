@@ -1,0 +1,489 @@
+{
+ "run_id": "batch1-dryrun-2026-12-05",
+ "created_utc": "2026-12-05T10:49:39+00:00",
+ "status": "dry-run",
+ "screening": null,
+ "jp_review": "pending",
+ "mode": "batch",
+ "cap_usd": 15.0,
+ "max_papers": 5,
+ "overrun_factor": 1.5,
+ "max_span_miss": 0.25,
+ "spent_usd": 0.0,
+ "question": "In benchmarking experiments, how accurately, quickly, and cost-effectively can Large Language Models (LLMs), Pretrained Language Models (PLMs), other NLP models, fine-tuned systems, and AI agents evaluate scholarly abstracts, preprints, and full research reports (including journal articles, conference proceedings, scholarly coursework, research proposals and ethics-review materials), across broad tasks such as peer review and narrower tasks such as error and limitation detection, critical appraisal, risk-of-bias assessment, reporting-guideline compliance, claim checking, novelty assessment, replicability prediction, ethics and style compliance, protocol and registration concordance, plagiarism and duplicate-publication detection, and distinguishing human-written from AI-generated scholarly writing? Evidence: empirical comparisons of AI judgments against human experts or another reference standard with quantitative results, plus time and cost where reported.",
+ "flag_medium": false,
+ "extract_effort": "high",
+ "models": {
+  "picost": "gemini-4-neon",
+  "recheck": "gpt-6.2-sol",
+  "adjudicate": "claude-sonnet-5-5"
+ },
+ "prompts": {
+  "picost": "pipeline/prompts/pirdot-v1.md",
+  "recheck": "pipeline/prompts/recheck-v3.md",
+  "adjudicate": "pipeline/prompts/adjudicate-v2.md"
+ },
+ "environment": {
+  "python": "3.14.3",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "packages": {
+   "anthropic": "0.96.0",
+   "openai": "2.29.0",
+   "pymupdf": "1.27.2.3"
+  },
+  "scripts_sha256": {
+   "lives_run.py": "7ca7794298e9e437",
+   "llm_batch.py": "481c1578a1a61607",
+   "call_logger.py": "362c2bb5ad867505",
+   "pdf_pages.py": "98f28ef9f108376a"
+  },
+  "prompts_sha256": {
+   "pirdot-v1.md": "bc6abb15e45f25f9",
+   "recheck-v3.md": "948fc33a0d71f967",
+   "adjudicate-v2.md": "e8b001bfc3b5e281"
+  }
+ },
+ "papers": {
+  "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal": {
+   "sha256": "a753e856a913741b3fffd99b40458cdcf28c5001df9fe6e70806a9fe7c00edcc",
+   "stages": {},
+   "pdf": "~/living-synthesis/sysrev/dgraph/source/pdfs/off-shoot-papers/open-data/E1-novelty-assessment/Mostafa et al. - 2026 - Novelty Reviewer A Large-Scale Dataset and Model for Reviewer-Aligned Novelty Assessment.pdf",
+   "preflight": {
+    "pages": 14,
+    "chars_per_page": 2929,
+    "text_layer": true,
+    "page_map": [
+     {
+      "pdf": 1,
+      "printed": "1",
+      "source": "offset"
+     },
+     {
+      "pdf": 2,
+      "printed": "2",
+      "source": "text"
+     },
+     {
+      "pdf": 3,
+      "printed": "2",
+      "source": "text"
+     },
+     {
+      "pdf": 4,
+      "printed": "4",
+      "source": "text"
+     },
+     {
+      "pdf": 5,
+      "printed": "1",
+      "source": "text"
+     },
+     {
+      "pdf": 6,
+      "printed": "4",
+      "source": "text"
+     },
+     {
+      "pdf": 7,
+      "printed": "7",
+      "source": "text"
+     },
+     {
+      "pdf": 8,
+      "printed": "8",
+      "source": "text"
+     },
+     {
+      "pdf": 9,
+      "printed": "9",
+      "source": "text"
+     },
+     {
+      "pdf": 10,
+      "printed": "10",
+      "source": "text"
+     },
+     {
+      "pdf": 11,
+      "printed": "11",
+      "source": "text"
+     },
+     {
+      "pdf": 12,
+      "printed": "12",
+      "source": "text"
+     },
+     {
+      "pdf": 13,
+      "printed": "13",
+      "source": "text"
+     },
+     {
+      "pdf": 14,
+      "printed": "14",
+      "source": "text"
+     }
+    ],
+    "printed_page_source": "offset",
+    "size_mb": 0.61
+   },
+   "source_pdf": "Mostafa et al. - 2026 - Novelty Reviewer A Large-Scale Dataset and Model for Reviewer-Aligned Novelty Assessment.pdf"
+  },
+  "Brian-et-al-2026-Large-language-models-detect-me": {
+   "sha256": "be1564749830a9e1b4329ec965044efaf1224fd82a40cd0e2c47c73d2f1b5b23",
+   "stages": {},
+   "pdf": "~/living-synthesis/sysrev/dgraph/source/pdfs/off-shoot-papers/open-data/E3-error-detection/Brian et al. - 2026 - Large language models detect methodological errors that human peer review misses in clinical trials.pdf",
+   "preflight": {
+    "pages": 19,
+    "chars_per_page": 2620,
+    "text_layer": true,
+    "page_map": [
+     {
+      "pdf": 1,
+      "printed": "1",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 2,
+      "printed": "2",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 3,
+      "printed": "3",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 4,
+      "printed": "4",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 5,
+      "printed": "5",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 6,
+      "printed": "6",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 7,
+      "printed": "7",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 8,
+      "printed": "8",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 9,
+      "printed": "9",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 10,
+      "printed": "10",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 11,
+      "printed": "11",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 12,
+      "printed": "12",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 13,
+      "printed": "13",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 14,
+      "printed": "14",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 15,
+      "printed": "15",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 16,
+      "printed": "16",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 17,
+      "printed": "17",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 18,
+      "printed": "18",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 19,
+      "printed": "19",
+      "source": "pdf-position"
+     }
+    ],
+    "printed_page_source": "pdf-position",
+    "size_mb": 1.85
+   },
+   "source_pdf": "Brian et al. - 2026 - Large language models detect methodological errors that human peer review misses in clinical trials.pdf"
+  },
+  "Chen-et-al-2025-AutoReporter-Development-and-val": {
+   "sha256": "a5b8601f27453d9aa8dca42c2be7b74d29870272b06556de1bed1200f836ab84",
+   "stages": {},
+   "pdf": "~/living-synthesis/sysrev/dgraph/source/pdfs/off-shoot-papers/open-data/H1-reporting-guidelines-and-misreporting/Chen et al. - 2025 - AutoReporter Development and validation of an LLM-based tool for automated research reporting.pdf",
+   "preflight": {
+    "pages": 17,
+    "chars_per_page": 2324,
+    "text_layer": true,
+    "page_map": [
+     {
+      "pdf": 1,
+      "printed": "1",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 2,
+      "printed": "2",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 3,
+      "printed": "3",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 4,
+      "printed": "4",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 5,
+      "printed": "5",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 6,
+      "printed": "6",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 7,
+      "printed": "7",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 8,
+      "printed": "8",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 9,
+      "printed": "9",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 10,
+      "printed": "10",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 11,
+      "printed": "11",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 12,
+      "printed": "12",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 13,
+      "printed": "13",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 14,
+      "printed": "14",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 15,
+      "printed": "15",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 16,
+      "printed": "16",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 17,
+      "printed": "17",
+      "source": "pdf-position"
+     }
+    ],
+    "printed_page_source": "pdf-position",
+    "size_mb": 1.46
+   },
+   "source_pdf": "Chen et al. - 2025 - AutoReporter Development and validation of an LLM-based tool for automated research reporting.pdf"
+  },
+  "Nguyen-et-al-2026-ReplicatorBench-Benchmarking-L": {
+   "sha256": "4ffb3350a425e159eb85caebab2de8293348a2abb0e31619e1381065bf1145f3",
+   "stages": {},
+   "pdf": "~/living-synthesis/sysrev/dgraph/source/pdfs/off-shoot-papers/open-data/M1-replication-and-reproducibility/Nguyen et al. - 2026 - ReplicatorBench Benchmarking LLM Agents for Replicability in Social and Behavioral Sciences.pdf",
+   "preflight": {
+    "pages": 12,
+    "chars_per_page": 5717,
+    "text_layer": true,
+    "page_map": [
+     {
+      "pdf": 1,
+      "printed": "1",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 2,
+      "printed": "2",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 3,
+      "printed": "3",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 4,
+      "printed": "4",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 5,
+      "printed": "5",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 6,
+      "printed": "6",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 7,
+      "printed": "7",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 8,
+      "printed": "8",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 9,
+      "printed": "9",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 10,
+      "printed": "10",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 11,
+      "printed": "11",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 12,
+      "printed": "12",
+      "source": "pdf-position"
+     }
+    ],
+    "printed_page_source": "pdf-position",
+    "size_mb": 0.84
+   },
+   "source_pdf": "Nguyen et al. - 2026 - ReplicatorBench Benchmarking LLM Agents for Replicability in Social and Behavioral Sciences.pdf"
+  },
+  "Li-et-al-2025-Unveiling-the-Merits-and-Defects-o": {
+   "sha256": "c04c05444d82f280573a0d51ecc80e96a221feca711678db641f3c7d4bb982de",
+   "stages": {},
+   "pdf": "~/living-synthesis/sysrev/dgraph/source/pdfs/off-shoot-papers/open-data/M4-review-generation/Li et al. - 2025 - Unveiling the Merits and Defects of LLMs in Automatic Review Generation for Scientific Papers.pdf",
+   "preflight": {
+    "pages": 11,
+    "chars_per_page": 5631,
+    "text_layer": true,
+    "page_map": [
+     {
+      "pdf": 1,
+      "printed": "1",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 2,
+      "printed": "2",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 3,
+      "printed": "3",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 4,
+      "printed": "4",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 5,
+      "printed": "5",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 6,
+      "printed": "6",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 7,
+      "printed": "7",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 8,
+      "printed": "8",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 9,
+      "printed": "9",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 10,
+      "printed": "10",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 11,
+      "printed": "11",
+      "source": "pdf-position"
+     }
+    ],
+    "printed_page_source": "pdf-position",
+    "size_mb": 3.97
+   },
+   "source_pdf": "Li et al. - 2025 - Unveiling the Merits and Defects of LLMs in Automatic Review Generation for Scientific Papers.pdf"
+  }
+ },
+ "stage_log": {}
+}

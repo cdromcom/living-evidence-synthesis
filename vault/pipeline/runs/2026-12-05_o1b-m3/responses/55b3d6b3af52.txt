@@ -1,0 +1,890 @@
+{"paper": {"title": "A Benchmark Dataset to Distinguish Human-Written and Machine-Generated Scientific Papers", "authors": "Mohamed Hesham Ibrahim Abdalla, Simon Malberg, Daryna Dementieva, Edoardo Mosca, Georg Groh", "year": "2023", "venue": "Information", "doi": "10.3390/info14100522", "version": "published", "task_type": "Plagiarism and AI-generated text detection"},
+ "questions": [
+  {"id": "Q1", "original_wording": "We also experiment with several types of classifiers—linguistic-based and transformer-based—for detecting the authorship of scientific text.", "kind": "aim", "section": "Abstract", "pdf_page": 1, "reframed": "How accurately can automated classifiers distinguish human-written from machine-generated scientific papers?"},
+  {"id": "Q2", "original_wording": "A strong focus is put on generalization capabilities and explainability to highlight the strengths and weaknesses of these detectors.", "kind": "aim", "section": "Abstract", "pdf_page": 1, "reframed": "How well do authorship detectors generalize across domains and what explainability insights reveal their strengths and weaknesses?"},
+  {"id": "Q3", "original_wording": "We experiment with several classifiers—bag-of-words-based classifiers, RoBERTa [17], Galactica [16], GPT-3 [1], DetectGPT [18], ChatGPT [8], and a proposed novel classifier learning features using an LLM and Random Forest [19]—assessing their performance in differentiating between human-written and machine-generated content.", "kind": "aim", "section": "Introduction", "pdf_page": 2, "reframed": "How accurately can different detectors distinguish human-written from machine-generated scientific papers?"},
+  {"id": "Q4", "original_wording": "We also assess each classifier’s generalization capabilities on out-of-domain data and human–machine co-created papers to obtain a more accurate estimate of the likely real-world performance of the different classifiers.", "kind": "aim", "section": "Introduction", "pdf_page": 2, "reframed": "How accurately can authorship detectors generalize to unseen generators, differently parsed human papers, and human–machine co-created papers?"},
+  {"id": "Q5", "original_wording": "We explore explainability insights from different classifiers ranging from word-level explanations to more abstract concepts to identify typical differences between human-written and machine-generated scientific papers.", "kind": "aim", "section": "Introduction", "pdf_page": 2, "reframed": "What word-level, token-level, and abstract features distinguish human-written from machine-generated scientific papers?"}
+ ],
+ "findings": [
+  {"id": "F1", "tier": "primary", "tier_reason": "Evaluates a baseline linguistic classifier on in-domain, out-of-domain, and co-created paper detection.", "answers_QUE": ["Q1", "Q2", "Q3", "Q4"], "supports": [], "section": "Results", "statement": "Logistic Regression on TF-IDF unigrams trained on TRAIN achieved 95.3% accuracy on TEST, 4.0% on OOD-GPT3, 94.6% on OOD-REAL, 96.1% on TECG, and 7.8% on TEST-CC.",
+   "P": "Five test sets of arXiv papers (abstract, introduction, conclusion): TEST (8k), OOD-GPT3 (1k), OOD-REAL (4k), TECG (1k), TEST-CC (4k).",
+   "I": "scikit-learn Logistic Regression on 1-gram TF-IDF features (default hyperparameters), trained on TRAIN (16k papers).",
+   "R": "Ground-truth authorship labels (human-written arXiv papers versus machine-generated or ChatGPT-paraphrased papers).",
+   "D": "Whether a scientific paper's abstract, introduction, and conclusion are human-written or machine-generated/co-created.",
+   "T": "arXiv papers up to November 2022; Kaggle/generator sources accessed April 2023; ChatGPT Dec 2022 and gpt-3.5-turbo-0613.",
+   "context": "OOD-GPT3, OOD-REAL, and TEST-CC are out-of-domain splits.",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "95.3", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "LR-1gram (tf-idf) (our) | TRAIN", "column": "TEST"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "4.0", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "LR-1gram (tf-idf) (our) | TRAIN", "column": "OOD-GPT3"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "94.6", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "LR-1gram (tf-idf) (our) | TRAIN", "column": "OOD-REAL"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "96.1", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "LR-1gram (tf-idf) (our) | TRAIN", "column": "TECG"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "7.8", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "LR-1gram (tf-idf) (our) | TRAIN", "column": "TEST-CC"}
+   ],
+   "numbers": [
+    {"label": "TEST accuracy", "value": "95.3", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "LR-1gram (tf-idf) (our) | TRAIN", "column": "TEST"},
+    {"label": "OOD-GPT3 accuracy", "value": "4.0", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "LR-1gram (tf-idf) (our) | TRAIN", "column": "OOD-GPT3"},
+    {"label": "OOD-REAL accuracy", "value": "94.6", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "LR-1gram (tf-idf) (our) | TRAIN", "column": "OOD-REAL"},
+    {"label": "TECG accuracy", "value": "96.1", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "LR-1gram (tf-idf) (our) | TRAIN", "column": "TECG"},
+    {"label": "TEST-CC accuracy", "value": "7.8", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "LR-1gram (tf-idf) (our) | TRAIN", "column": "TEST-CC"}
+   ],
+   "spans": [{"text": "LR-1gram (tf-idf) (our) TRAIN 95.3% 4.0% 94.6% 96.1% 7.8%", "pdf_page": 12}], "multi_page": false, "confidence": "high", "notes": ""},
+
+  {"id": "F2", "tier": "primary", "tier_reason": "Evaluates Logistic Regression trained with GPT-3 examples across all five benchmark test sets.", "answers_QUE": ["Q1", "Q2", "Q3", "Q4"], "supports": [], "section": "Results", "statement": "Logistic Regression on TF-IDF unigrams trained on TRAIN + GPT3 achieved 94.6% accuracy on TEST, 86.5% on OOD-GPT3, 86.2% on OOD-REAL, 97.8% on TECG, and 13.7% on TEST-CC.",
+   "P": "Five test sets of arXiv papers (abstract, introduction, conclusion): TEST (8k), OOD-GPT3 (1k), OOD-REAL (4k), TECG (1k), TEST-CC (4k).",
+   "I": "scikit-learn Logistic Regression on 1-gram TF-IDF features (default hyperparameters), trained on TRAIN + GPT3 (17.2k papers).",
+   "R": "Ground-truth authorship labels (human-written arXiv papers versus machine-generated or ChatGPT-paraphrased papers).",
+   "D": "Whether a scientific paper's abstract, introduction, and conclusion are human-written or machine-generated/co-created.",
+   "T": "arXiv papers up to November 2022; Kaggle/generator sources accessed April 2023; ChatGPT Dec 2022 and gpt-3.5-turbo-0613.",
+   "context": "OOD-REAL and TEST-CC are out-of-domain splits; GPT-3 is seen during training.",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "94.6", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "LR-1gram (tf-idf) (our) | TRAIN + GPT3", "column": "TEST"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "86.5", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "LR-1gram (tf-idf) (our) | TRAIN + GPT3", "column": "OOD-GPT3"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "86.2", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "LR-1gram (tf-idf) (our) | TRAIN + GPT3", "column": "OOD-REAL"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "97.8", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "LR-1gram (tf-idf) (our) | TRAIN + GPT3", "column": "TECG"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "13.7", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "LR-1gram (tf-idf) (our) | TRAIN + GPT3", "column": "TEST-CC"}
+   ],
+   "numbers": [
+    {"label": "TEST accuracy", "value": "94.6", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "LR-1gram (tf-idf) (our) | TRAIN + GPT3", "column": "TEST"},
+    {"label": "OOD-GPT3 accuracy", "value": "86.5", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "LR-1gram (tf-idf) (our) | TRAIN + GPT3", "column": "OOD-GPT3"},
+    {"label": "OOD-REAL accuracy", "value": "86.2", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "LR-1gram (tf-idf) (our) | TRAIN + GPT3", "column": "OOD-REAL"},
+    {"label": "TECG accuracy", "value": "97.8", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "LR-1gram (tf-idf) (our) | TRAIN + GPT3", "column": "TECG"},
+    {"label": "TEST-CC accuracy", "value": "13.7", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "LR-1gram (tf-idf) (our) | TRAIN + GPT3", "column": "TEST-CC"}
+   ],
+   "spans": [{"text": "LR-1gram (tf-idf) (our) TRAIN + GPT3 94.6% 86.5% 86.2% 97.8% 13.7%", "pdf_page": 12}], "multi_page": false, "confidence": "high", "notes": ""},
+
+  {"id": "F3", "tier": "primary", "tier_reason": "Evaluates Logistic Regression trained without ChatGPT examples to test generalization to unseen generators.", "answers_QUE": ["Q1", "Q2", "Q3", "Q4"], "supports": [], "section": "Results", "statement": "Logistic Regression on TF-IDF unigrams trained on TRAIN-CG achieved 86.6% accuracy on TEST, 0.8% on OOD-GPT3, 97.8% on OOD-REAL, 32.6% on TECG, and 1.2% on TEST-CC.",
+   "P": "Five test sets of arXiv papers (abstract, introduction, conclusion): TEST (8k), OOD-GPT3 (1k), OOD-REAL (4k), TECG (1k), TEST-CC (4k).",
+   "I": "scikit-learn Logistic Regression on 1-gram TF-IDF features (default hyperparameters), trained on TRAIN-CG (14k papers, excluding ChatGPT).",
+   "R": "Ground-truth authorship labels (human-written arXiv papers versus machine-generated or ChatGPT-paraphrased papers).",
+   "D": "Whether a scientific paper's abstract, introduction, and conclusion are human-written or machine-generated/co-created.",
+   "T": "arXiv papers up to November 2022; Kaggle/generator sources accessed April 2023; ChatGPT Dec 2022 and gpt-3.5-turbo-0613.",
+   "context": "OOD-GPT3, OOD-REAL, TECG, and TEST-CC are out-of-domain splits.",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "86.6", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "LR-1gram (tf-idf) (our) | TRAIN-CG", "column": "TEST"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "0.8", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "LR-1gram (tf-idf) (our) | TRAIN-CG", "column": "OOD-GPT3"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "97.8", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "LR-1gram (tf-idf) (our) | TRAIN-CG", "column": "OOD-REAL"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "32.6", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "LR-1gram (tf-idf) (our) | TRAIN-CG", "column": "TECG"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "1.2", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "LR-1gram (tf-idf) (our) | TRAIN-CG", "column": "TEST-CC"}
+   ],
+   "numbers": [
+    {"label": "TEST accuracy", "value": "86.6", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "LR-1gram (tf-idf) (our) | TRAIN-CG", "column": "TEST"},
+    {"label": "OOD-GPT3 accuracy", "value": "0.8", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "LR-1gram (tf-idf) (our) | TRAIN-CG", "column": "OOD-GPT3"},
+    {"label": "OOD-REAL accuracy", "value": "97.8", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "LR-1gram (tf-idf) (our) | TRAIN-CG", "column": "OOD-REAL"},
+    {"label": "TECG accuracy", "value": "32.6", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "LR-1gram (tf-idf) (our) | TRAIN-CG", "column": "TECG"},
+    {"label": "TEST-CC accuracy", "value": "1.2", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "LR-1gram (tf-idf) (our) | TRAIN-CG", "column": "TEST-CC"}
+   ],
+   "spans": [{"text": "LR-1gram (tf-idf) (our) TRAIN-CG 86.6% 0.8% 97.8% 32.6% 1.2%", "pdf_page": 12}], "multi_page": false, "confidence": "high", "notes": ""},
+
+  {"id": "F4", "tier": "primary", "tier_reason": "Evaluates Random Forest trained on TRAIN across in-domain, out-of-domain, and co-created test sets.", "answers_QUE": ["Q1", "Q2", "Q3", "Q4"], "supports": [], "section": "Results", "statement": "Random Forest on TF-IDF unigrams trained on TRAIN achieved 94.8% accuracy on TEST, 24.7% on OOD-GPT3, 87.3% on OOD-REAL, 100.0% on TECG, and 8.1% on TEST-CC.",
+   "P": "Five test sets of arXiv papers (abstract, introduction, conclusion): TEST (8k), OOD-GPT3 (1k), OOD-REAL (4k), TECG (1k), TEST-CC (4k).",
+   "I": "scikit-learn Random Forest on 1-gram TF-IDF features (default hyperparameters), trained on TRAIN (16k papers).",
+   "R": "Ground-truth authorship labels (human-written arXiv papers versus machine-generated or ChatGPT-paraphrased papers).",
+   "D": "Whether a scientific paper's abstract, introduction, and conclusion are human-written or machine-generated/co-created.",
+   "T": "arXiv papers up to November 2022; Kaggle/generator sources accessed April 2023; ChatGPT Dec 2022 and gpt-3.5-turbo-0613.",
+   "context": "OOD-GPT3, OOD-REAL, and TEST-CC are out-of-domain splits.",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "94.8", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "RF-1gram (tf-idf) (our) | TRAIN", "column": "TEST"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "24.7", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "RF-1gram (tf-idf) (our) | TRAIN", "column": "OOD-GPT3"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "87.3", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "RF-1gram (tf-idf) (our) | TRAIN", "column": "OOD-REAL"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "100.0", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "RF-1gram (tf-idf) (our) | TRAIN", "column": "TECG"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "8.1", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "RF-1gram (tf-idf) (our) | TRAIN", "column": "TEST-CC"}
+   ],
+   "numbers": [
+    {"label": "TEST accuracy", "value": "94.8", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "RF-1gram (tf-idf) (our) | TRAIN", "column": "TEST"},
+    {"label": "OOD-GPT3 accuracy", "value": "24.7", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "RF-1gram (tf-idf) (our) | TRAIN", "column": "OOD-GPT3"},
+    {"label": "OOD-REAL accuracy", "value": "87.3", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "RF-1gram (tf-idf) (our) | TRAIN", "column": "OOD-REAL"},
+    {"label": "TECG accuracy", "value": "100.0", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "RF-1gram (tf-idf) (our) | TRAIN", "column": "TECG"},
+    {"label": "TEST-CC accuracy", "value": "8.1", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "RF-1gram (tf-idf) (our) | TRAIN", "column": "TEST-CC"}
+   ],
+   "spans": [{"text": "RF-1gram (tf-idf) (our) TRAIN 94.8% 24.7% 87.3% 100.0% 8.1%", "pdf_page": 12}], "multi_page": false, "confidence": "high", "notes": "Tied for highest accuracy on TECG (100.0%) in Table 3."},
+
+  {"id": "F5", "tier": "primary", "tier_reason": "Evaluates Random Forest trained with GPT-3 examples across all five benchmark test sets.", "answers_QUE": ["Q1", "Q2", "Q3", "Q4"], "supports": [], "section": "Results", "statement": "Random Forest on TF-IDF unigrams trained on TRAIN + GPT3 achieved 91.7% accuracy on TEST, 95.0% on OOD-GPT3, 69.3% on OOD-REAL, 100.0% on TECG, and 15.1% on TEST-CC.",
+   "P": "Five test sets of arXiv papers (abstract, introduction, conclusion): TEST (8k), OOD-GPT3 (1k), OOD-REAL (4k), TECG (1k), TEST-CC (4k).",
+   "I": "scikit-learn Random Forest on 1-gram TF-IDF features (default hyperparameters), trained on TRAIN + GPT3 (17.2k papers).",
+   "R": "Ground-truth authorship labels (human-written arXiv papers versus machine-generated or ChatGPT-paraphrased papers).",
+   "D": "Whether a scientific paper's abstract, introduction, and conclusion are human-written or machine-generated/co-created.",
+   "T": "arXiv papers up to November 2022; Kaggle/generator sources accessed April 2023; ChatGPT Dec 2022 and gpt-3.5-turbo-0613.",
+   "context": "OOD-REAL and TEST-CC are out-of-domain splits; GPT-3 is seen during training.",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "91.7", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "RF-1gram (tf-idf) (our) | TRAIN + GPT3", "column": "TEST"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "95.0", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "RF-1gram (tf-idf) (our) | TRAIN + GPT3", "column": "OOD-GPT3"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "69.3", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "RF-1gram (tf-idf) (our) | TRAIN + GPT3", "column": "OOD-REAL"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "100.0", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "RF-1gram (tf-idf) (our) | TRAIN + GPT3", "column": "TECG"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "15.1", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "RF-1gram (tf-idf) (our) | TRAIN + GPT3", "column": "TEST-CC"}
+   ],
+   "numbers": [
+    {"label": "TEST accuracy", "value": "91.7", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "RF-1gram (tf-idf) (our) | TRAIN + GPT3", "column": "TEST"},
+    {"label": "OOD-GPT3 accuracy", "value": "95.0", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "RF-1gram (tf-idf) (our) | TRAIN + GPT3", "column": "OOD-GPT3"},
+    {"label": "OOD-REAL accuracy", "value": "69.3", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "RF-1gram (tf-idf) (our) | TRAIN + GPT3", "column": "OOD-REAL"},
+    {"label": "TECG accuracy", "value": "100.0", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "RF-1gram (tf-idf) (our) | TRAIN + GPT3", "column": "TECG"},
+    {"label": "TEST-CC accuracy", "value": "15.1", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "RF-1gram (tf-idf) (our) | TRAIN + GPT3", "column": "TEST-CC"}
+   ],
+   "spans": [{"text": "RF-1gram (tf-idf) (our) TRAIN + GPT3 91.7% 95.0% 69.3% 100.0% 15.1%", "pdf_page": 12}], "multi_page": false, "confidence": "high", "notes": "Tied for highest accuracy on TECG (100.0%) in Table 3."},
+
+  {"id": "F6", "tier": "primary", "tier_reason": "Evaluates Random Forest trained without ChatGPT examples to assess generalization to unseen generators.", "answers_QUE": ["Q1", "Q2", "Q3", "Q4"], "supports": [], "section": "Results", "statement": "Random Forest on TF-IDF unigrams trained on TRAIN-CG achieved 97.6% accuracy on TEST, 7.0% on OOD-GPT3, 95.0% on OOD-REAL, 57.0% on TECG, and 1.7% on TEST-CC.",
+   "P": "Five test sets of arXiv papers (abstract, introduction, conclusion): TEST (8k), OOD-GPT3 (1k), OOD-REAL (4k), TECG (1k), TEST-CC (4k).",
+   "I": "scikit-learn Random Forest on 1-gram TF-IDF features (default hyperparameters), trained on TRAIN-CG (14k papers, excluding ChatGPT).",
+   "R": "Ground-truth authorship labels (human-written arXiv papers versus machine-generated or ChatGPT-paraphrased papers).",
+   "D": "Whether a scientific paper's abstract, introduction, and conclusion are human-written or machine-generated/co-created.",
+   "T": "arXiv papers up to November 2022; Kaggle/generator sources accessed April 2023; ChatGPT Dec 2022 and gpt-3.5-turbo-0613.",
+   "context": "OOD-GPT3, OOD-REAL, TECG, and TEST-CC are out-of-domain splits.",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "97.6", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "RF-1gram (tf-idf) (our) | TRAIN-CG", "column": "TEST"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "7.0", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "RF-1gram (tf-idf) (our) | TRAIN-CG", "column": "OOD-GPT3"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "95.0", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "RF-1gram (tf-idf) (our) | TRAIN-CG", "column": "OOD-REAL"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "57.0", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "RF-1gram (tf-idf) (our) | TRAIN-CG", "column": "TECG"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "1.7", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "RF-1gram (tf-idf) (our) | TRAIN-CG", "column": "TEST-CC"}
+   ],
+   "numbers": [
+    {"label": "TEST accuracy", "value": "97.6", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "RF-1gram (tf-idf) (our) | TRAIN-CG", "column": "TEST"},
+    {"label": "OOD-GPT3 accuracy", "value": "7.0", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "RF-1gram (tf-idf) (our) | TRAIN-CG", "column": "OOD-GPT3"},
+    {"label": "OOD-REAL accuracy", "value": "95.0", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "RF-1gram (tf-idf) (our) | TRAIN-CG", "column": "OOD-REAL"},
+    {"label": "TECG accuracy", "value": "57.0", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "RF-1gram (tf-idf) (our) | TRAIN-CG", "column": "TECG"},
+    {"label": "TEST-CC accuracy", "value": "1.7", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "RF-1gram (tf-idf) (our) | TRAIN-CG", "column": "TEST-CC"}
+   ],
+   "spans": [{"text": "RF-1gram (tf-idf) (our) TRAIN-CG 97.6% 7.0% 95.0% 57.0% 1.7%", "pdf_page": 12}], "multi_page": false, "confidence": "high", "notes": ""},
+
+  {"id": "F7", "tier": "primary", "tier_reason": "Evaluates fine-tuned Galactica-mini on standard, out-of-domain, and co-created detection.", "answers_QUE": ["Q1", "Q2", "Q3", "Q4"], "supports": [], "section": "Results", "statement": "Fine-tuned Galactica-mini trained on TRAIN achieved 98.4% accuracy on TEST, 25.9% on OOD-GPT3, 95.5% on OOD-REAL, 84.0% on TECG, and 6.8% on TEST-CC.",
+   "P": "Five test sets of arXiv papers (abstract, introduction, conclusion): TEST (8k), OOD-GPT3 (1k), OOD-REAL (4k), TECG (1k), TEST-CC (4k).",
+   "I": "Galactica-mini (facebook/galactica-125m) adapted to binary classification (2048-token limit), fine-tuned on TRAIN (16k papers).",
+   "R": "Ground-truth authorship labels (human-written arXiv papers versus machine-generated or ChatGPT-paraphrased papers).",
+   "D": "Whether a scientific paper's abstract, introduction, and conclusion are human-written or machine-generated/co-created.",
+   "T": "arXiv papers up to Nov 2022; galactica-125m accessed 24 April 2023; ChatGPT Dec 2022 and gpt-3.5-turbo-0613.",
+   "context": "OOD-GPT3, OOD-REAL, and TEST-CC are out-of-domain splits.",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "98.4", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "Galactica (our) | TRAIN", "column": "TEST"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "25.9", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "Galactica (our) | TRAIN", "column": "OOD-GPT3"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "95.5", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "Galactica (our) | TRAIN", "column": "OOD-REAL"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "84.0", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "Galactica (our) | TRAIN", "column": "TECG"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "6.8", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "Galactica (our) | TRAIN", "column": "TEST-CC"}
+   ],
+   "numbers": [
+    {"label": "TEST accuracy", "value": "98.4", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "Galactica (our) | TRAIN", "column": "TEST"},
+    {"label": "OOD-GPT3 accuracy", "value": "25.9", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "Galactica (our) | TRAIN", "column": "OOD-GPT3"},
+    {"label": "OOD-REAL accuracy", "value": "95.5", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "Galactica (our) | TRAIN", "column": "OOD-REAL"},
+    {"label": "TECG accuracy", "value": "84.0", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "Galactica (our) | TRAIN", "column": "TECG"},
+    {"label": "TEST-CC accuracy", "value": "6.8", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "Galactica (our) | TRAIN", "column": "TEST-CC"}
+   ],
+   "spans": [{"text": "Galactica (our) TRAIN 98.4% 25.9% 95.5% 84.0% 6.8%", "pdf_page": 12}], "multi_page": false, "confidence": "high", "notes": ""},
+
+  {"id": "F8", "tier": "primary", "tier_reason": "Evaluates fine-tuned Galactica-mini trained with GPT-3 examples across all five test sets.", "answers_QUE": ["Q1", "Q2", "Q3", "Q4"], "supports": [], "section": "Results", "statement": "Fine-tuned Galactica-mini trained on TRAIN + GPT3 achieved 98.5% accuracy on TEST, 71.2% on OOD-GPT3, 95.1% on OOD-REAL, 84.0% on TECG, and 12.0% on TEST-CC.",
+   "P": "Five test sets of arXiv papers (abstract, introduction, conclusion): TEST (8k), OOD-GPT3 (1k), OOD-REAL (4k), TECG (1k), TEST-CC (4k).",
+   "I": "Galactica-mini (facebook/galactica-125m) adapted to binary classification (2048-token limit), fine-tuned on TRAIN + GPT3 (17.2k papers).",
+   "R": "Ground-truth authorship labels (human-written arXiv papers versus machine-generated or ChatGPT-paraphrased papers).",
+   "D": "Whether a scientific paper's abstract, introduction, and conclusion are human-written or machine-generated/co-created.",
+   "T": "arXiv papers up to Nov 2022; galactica-125m accessed 24 April 2023; ChatGPT Dec 2022 and gpt-3.5-turbo-0613.",
+   "context": "OOD-REAL and TEST-CC are out-of-domain splits; GPT-3 is seen during training.",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "98.5", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "Galactica (our) | TRAIN + GPT3", "column": "TEST"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "71.2", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "Galactica (our) | TRAIN + GPT3", "column": "OOD-GPT3"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "95.1", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "Galactica (our) | TRAIN + GPT3", "column": "OOD-REAL"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "84.0", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "Galactica (our) | TRAIN + GPT3", "column": "TECG"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "12.0", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "Galactica (our) | TRAIN + GPT3", "column": "TEST-CC"}
+   ],
+   "numbers": [
+    {"label": "TEST accuracy", "value": "98.5", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "Galactica (our) | TRAIN + GPT3", "column": "TEST"},
+    {"label": "OOD-GPT3 accuracy", "value": "71.2", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "Galactica (our) | TRAIN + GPT3", "column": "OOD-GPT3"},
+    {"label": "OOD-REAL accuracy", "value": "95.1", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "Galactica (our) | TRAIN + GPT3", "column": "OOD-REAL"},
+    {"label": "TECG accuracy", "value": "84.0", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "Galactica (our) | TRAIN + GPT3", "column": "TECG"},
+    {"label": "TEST-CC accuracy", "value": "12.0", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "Galactica (our) | TRAIN + GPT3", "column": "TEST-CC"}
+   ],
+   "spans": [{"text": "Galactica (our) TRAIN + GPT3 98.5% 71.2% 95.1% 84.0% 12.0%", "pdf_page": 12}], "multi_page": false, "confidence": "high", "notes": "Prose on page 12 rounds OOD-GPT3 accuracy from 71.2% to 71%."},
+
+  {"id": "F9", "tier": "primary", "tier_reason": "Evaluates fine-tuned Galactica-mini trained without ChatGPT examples on out-of-domain generalization.", "answers_QUE": ["Q1", "Q2", "Q3", "Q4"], "supports": [], "section": "Results", "statement": "Fine-tuned Galactica-mini trained on TRAIN-CG achieved 96.4% accuracy on TEST, 12.4% on OOD-GPT3, 97.6% on OOD-REAL, 61.3% on TECG, and 2.4% on TEST-CC.",
+   "P": "Five test sets of arXiv papers (abstract, introduction, conclusion): TEST (8k), OOD-GPT3 (1k), OOD-REAL (4k), TECG (1k), TEST-CC (4k).",
+   "I": "Galactica-mini (facebook/galactica-125m) adapted to binary classification (2048-token limit), fine-tuned on TRAIN-CG (14k papers, excluding ChatGPT).",
+   "R": "Ground-truth authorship labels (human-written arXiv papers versus machine-generated or ChatGPT-paraphrased papers).",
+   "D": "Whether a scientific paper's abstract, introduction, and conclusion are human-written or machine-generated/co-created.",
+   "T": "arXiv papers up to Nov 2022; galactica-125m accessed 24 April 2023; ChatGPT Dec 2022 and gpt-3.5-turbo-0613.",
+   "context": "OOD-GPT3, OOD-REAL, TECG, and TEST-CC are out-of-domain splits.",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "96.4", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "Galactica (our) | TRAIN-CG", "column": "TEST"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "12.4", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "Galactica (our) | TRAIN-CG", "column": "OOD-GPT3"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "97.6", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "Galactica (our) | TRAIN-CG", "column": "OOD-REAL"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "61.3", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "Galactica (our) | TRAIN-CG", "column": "TECG"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "2.4", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "Galactica (our) | TRAIN-CG", "column": "TEST-CC"}
+   ],
+   "numbers": [
+    {"label": "TEST accuracy", "value": "96.4", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "Galactica (our) | TRAIN-CG", "column": "TEST"},
+    {"label": "OOD-GPT3 accuracy", "value": "12.4", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "Galactica (our) | TRAIN-CG", "column": "OOD-GPT3"},
+    {"label": "OOD-REAL accuracy", "value": "97.6", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "Galactica (our) | TRAIN-CG", "column": "OOD-REAL"},
+    {"label": "TECG accuracy", "value": "61.3", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "Galactica (our) | TRAIN-CG", "column": "TECG"},
+    {"label": "TEST-CC accuracy", "value": "2.4", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "Galactica (our) | TRAIN-CG", "column": "TEST-CC"}
+   ],
+   "spans": [{"text": "Galactica (our) TRAIN-CG 96.4% 12.4% 97.6% 61.3% 2.4%", "pdf_page": 12}], "multi_page": false, "confidence": "high", "notes": ""},
+
+  {"id": "F10", "tier": "primary", "tier_reason": "Evaluates the fine-tuned RoBERTa majority-vote ensemble trained on TRAIN across all five test sets.", "answers_QUE": ["Q1", "Q2", "Q3", "Q4"], "supports": [], "section": "Results", "statement": "Fine-tuned RoBERTa base (three per-section classifiers with majority vote) trained on TRAIN achieved 72.3% accuracy on TEST, 55.5% on OOD-GPT3, 50.0% on OOD-REAL, 100.0% on TECG, and 63.5% on TEST-CC.",
+   "P": "Five test sets of arXiv papers (abstract, introduction, conclusion): TEST (8k), OOD-GPT3 (1k), OOD-REAL (4k), TECG (1k), TEST-CC (4k).",
+   "I": "Three separate RoBERTa-base (125M) section classifiers (512-token limit each) combined by majority vote, fine-tuned on TRAIN (16k papers).",
+   "R": "Ground-truth authorship labels (human-written arXiv papers versus machine-generated or ChatGPT-paraphrased papers).",
+   "D": "Whether a scientific paper's abstract, introduction, and conclusion are human-written or machine-generated/co-created.",
+   "T": "arXiv papers up to Nov 2022; roberta-base accessed 24 April 2023; ChatGPT Dec 2022 and gpt-3.5-turbo-0613.",
+   "context": "OOD-GPT3, OOD-REAL, and TEST-CC are out-of-domain splits.",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "72.3", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "RoBERTa (our) | TRAIN", "column": "TEST"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "55.5", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "RoBERTa (our) | TRAIN", "column": "OOD-GPT3"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "50.0", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "RoBERTa (our) | TRAIN", "column": "OOD-REAL"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "100.0", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "RoBERTa (our) | TRAIN", "column": "TECG"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "63.5", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "RoBERTa (our) | TRAIN", "column": "TEST-CC"}
+   ],
+   "numbers": [
+    {"label": "TEST accuracy", "value": "72.3", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "RoBERTa (our) | TRAIN", "column": "TEST"},
+    {"label": "OOD-GPT3 accuracy", "value": "55.5", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "RoBERTa (our) | TRAIN", "column": "OOD-GPT3"},
+    {"label": "OOD-REAL accuracy", "value": "50.0", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "RoBERTa (our) | TRAIN", "column": "OOD-REAL"},
+    {"label": "TECG accuracy", "value": "100.0", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "RoBERTa (our) | TRAIN", "column": "TECG"},
+    {"label": "TEST-CC accuracy", "value": "63.5", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "RoBERTa (our) | TRAIN", "column": "TEST-CC"}
+   ],
+   "spans": [{"text": "RoBERTa (our) TRAIN 72.3% 55.5% 50.0% 100.0% 63.5%", "pdf_page": 12}], "multi_page": false, "confidence": "high", "notes": "Tied for highest accuracy on TECG (100.0%) in Table 3; highest out-of-domain accuracy on OOD-GPT3 among models not trained on GPT-3."},
+
+  {"id": "F11", "tier": "primary", "tier_reason": "Evaluates the fine-tuned RoBERTa ensemble trained with GPT-3 examples across all five test sets.", "answers_QUE": ["Q1", "Q2", "Q3", "Q4"], "supports": [], "section": "Results", "statement": "Fine-tuned RoBERTa base trained on TRAIN + GPT3 achieved 65.7% accuracy on TEST, 100.0% on OOD-GPT3, 29.1% on OOD-REAL, 100.0% on TECG, and 75.0% on TEST-CC.",
+   "P": "Five test sets of arXiv papers (abstract, introduction, conclusion): TEST (8k), OOD-GPT3 (1k), OOD-REAL (4k), TECG (1k), TEST-CC (4k).",
+   "I": "Three separate RoBERTa-base (125M) section classifiers (512-token limit each) combined by majority vote, fine-tuned on TRAIN + GPT3 (17.2k papers).",
+   "R": "Ground-truth authorship labels (human-written arXiv papers versus machine-generated or ChatGPT-paraphrased papers).",
+   "D": "Whether a scientific paper's abstract, introduction, and conclusion are human-written or machine-generated/co-created.",
+   "T": "arXiv papers up to Nov 2022; roberta-base accessed 24 April 2023; ChatGPT Dec 2022 and gpt-3.5-turbo-0613.",
+   "context": "OOD-REAL and TEST-CC are out-of-domain splits; GPT-3 is seen during training.",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "65.7", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "RoBERTa (our) | TRAIN + GPT3", "column": "TEST"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "100.0", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "RoBERTa (our) | TRAIN + GPT3", "column": "OOD-GPT3"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "29.1", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "RoBERTa (our) | TRAIN + GPT3", "column": "OOD-REAL"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "100.0", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "RoBERTa (our) | TRAIN + GPT3", "column": "TECG"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "75.0", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "RoBERTa (our) | TRAIN + GPT3", "column": "TEST-CC"}
+   ],
+   "numbers": [
+    {"label": "TEST accuracy", "value": "65.7", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "RoBERTa (our) | TRAIN + GPT3", "column": "TEST"},
+    {"label": "OOD-GPT3 accuracy", "value": "100.0", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "RoBERTa (our) | TRAIN + GPT3", "column": "OOD-GPT3"},
+    {"label": "OOD-REAL accuracy", "value": "29.1", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "RoBERTa (our) | TRAIN + GPT3", "column": "OOD-REAL"},
+    {"label": "TECG accuracy", "value": "100.0", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "RoBERTa (our) | TRAIN + GPT3", "column": "TECG"},
+    {"label": "TEST-CC accuracy", "value": "75.0", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "RoBERTa (our) | TRAIN + GPT3", "column": "TEST-CC"}
+   ],
+   "spans": [{"text": "RoBERTa (our) TRAIN + GPT3 65.7% 100.0% 29.1% 100.0% 75.0%", "pdf_page": 12}], "multi_page": false, "confidence": "high", "notes": "Highest accuracy in Table 3 on OOD-GPT3 (100.0%, in-domain for this model), TECG (tied 100.0%), and TEST-CC (75.0%), though authors attribute this to a high-recall bias."},
+
+  {"id": "F12", "tier": "primary", "tier_reason": "Evaluates the fine-tuned RoBERTa ensemble trained without ChatGPT examples on generalization to unseen generators.", "answers_QUE": ["Q1", "Q2", "Q3", "Q4"], "supports": [], "section": "Results", "statement": "Fine-tuned RoBERTa base trained on TRAIN-CG achieved 86.0% accuracy on TEST, 2.0% on OOD-GPT3, 92.5% on OOD-REAL, 76.5% on TECG, and 9.2% on TEST-CC.",
+   "P": "Five test sets of arXiv papers (abstract, introduction, conclusion): TEST (8k), OOD-GPT3 (1k), OOD-REAL (4k), TECG (1k), TEST-CC (4k).",
+   "I": "Three separate RoBERTa-base (125M) section classifiers (512-token limit each) combined by majority vote, fine-tuned on TRAIN-CG (14k papers, excluding ChatGPT).",
+   "R": "Ground-truth authorship labels (human-written arXiv papers versus machine-generated or ChatGPT-paraphrased papers).",
+   "D": "Whether a scientific paper's abstract, introduction, and conclusion are human-written or machine-generated/co-created.",
+   "T": "arXiv papers up to Nov 2022; roberta-base accessed 24 April 2023; ChatGPT Dec 2022 and gpt-3.5-turbo-0613.",
+   "context": "OOD-GPT3, OOD-REAL, TECG, and TEST-CC are out-of-domain splits.",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "86.0", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "RoBERTa (our) | TRAIN-CG", "column": "TEST"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "2.0", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "RoBERTa (our) | TRAIN-CG", "column": "OOD-GPT3"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "92.5", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "RoBERTa (our) | TRAIN-CG", "column": "OOD-REAL"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "76.5", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "RoBERTa (our) | TRAIN-CG", "column": "TECG"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "9.2", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "RoBERTa (our) | TRAIN-CG", "column": "TEST-CC"}
+   ],
+   "numbers": [
+    {"label": "TEST accuracy", "value": "86.0", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "RoBERTa (our) | TRAIN-CG", "column": "TEST"},
+    {"label": "OOD-GPT3 accuracy", "value": "2.0", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "RoBERTa (our) | TRAIN-CG", "column": "OOD-GPT3"},
+    {"label": "OOD-REAL accuracy", "value": "92.5", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "RoBERTa (our) | TRAIN-CG", "column": "OOD-REAL"},
+    {"label": "TECG accuracy", "value": "76.5", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "RoBERTa (our) | TRAIN-CG", "column": "TECG"},
+    {"label": "TEST-CC accuracy", "value": "9.2", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "RoBERTa (our) | TRAIN-CG", "column": "TEST-CC"}
+   ],
+   "spans": [{"text": "RoBERTa (our) TRAIN-CG 86.0% 2.0% 92.5% 76.5% 9.2%", "pdf_page": 12}], "multi_page": false, "confidence": "high", "notes": "Prose on page 13 rounds TECG accuracy from 76.5% to 77%."},
+
+  {"id": "F13", "tier": "primary", "tier_reason": "Evaluates fine-tuned GPT-3 Ada on standard and out-of-domain scientific paper detection.", "answers_QUE": ["Q1", "Q2", "Q3", "Q4"], "supports": [], "section": "Results", "statement": "Fine-tuned GPT-3 Ada trained on TRAIN-SUB achieved 100.0% accuracy on TEST, 25.9% on OOD-GPT3, 99.0% on OOD-REAL, and 100.0% on TECG, and was not evaluated on TEST-CC.",
+   "P": "Four test sets of arXiv papers (abstract, introduction, conclusion): TEST (8k), OOD-GPT3 (1k), OOD-REAL (4k), TECG (1k).",
+   "I": "Fine-tuned GPT-3 Ada (text-ada-001, 350M parameters, 2048-token limit, default API hyperparameters) trained on TRAIN-SUB (8k papers).",
+   "R": "Ground-truth authorship labels (human-written arXiv papers versus machine-generated papers).",
+   "D": "Whether a scientific paper's abstract, introduction, and conclusion are human-written or machine-generated.",
+   "T": "arXiv papers up to Nov 2022; GPT-3 text-ada-001 fine-tuned via OpenAI API in 2023; ChatGPT Dec 2022.",
+   "context": "OOD-GPT3 and OOD-REAL are out-of-domain splits; TEST-CC excluded due to API credit limits.",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "100.0", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "GPT-3 (our) | TRAIN-SUB", "column": "TEST"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "25.9", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "GPT-3 (our) | TRAIN-SUB", "column": "OOD-GPT3"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "99.0", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "GPT-3 (our) | TRAIN-SUB", "column": "OOD-REAL"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "100.0", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "GPT-3 (our) | TRAIN-SUB", "column": "TECG"}
+   ],
+   "numbers": [
+    {"label": "TEST accuracy", "value": "100.0", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "GPT-3 (our) | TRAIN-SUB", "column": "TEST"},
+    {"label": "OOD-GPT3 accuracy", "value": "25.9", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "GPT-3 (our) | TRAIN-SUB", "column": "OOD-GPT3"},
+    {"label": "OOD-REAL accuracy", "value": "99.0", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "GPT-3 (our) | TRAIN-SUB", "column": "OOD-REAL"},
+    {"label": "TECG accuracy", "value": "100.0", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "GPT-3 (our) | TRAIN-SUB", "column": "TECG"}
+   ],
+   "spans": [{"text": "GPT-3 (our) TRAIN-SUB 100.0% 25.9% 99.0% 100.0% N/A", "pdf_page": 12}], "multi_page": false, "confidence": "high", "notes": "Highest accuracy on TEST (100.0%) and tied highest on TECG (100.0%) in Table 3."},
+
+  {"id": "F14", "tier": "primary", "tier_reason": "Evaluates the zero-shot DetectGPT baseline on four scientific paper test sets.", "answers_QUE": ["Q1", "Q2", "Q3", "Q4"], "supports": [], "section": "Results", "statement": "Zero-shot DetectGPT achieved 61.5% accuracy on TEST, 0.0% on OOD-GPT3, 99.9% on OOD-REAL, and 68.7% on TECG, and was not evaluated on TEST-CC.",
+   "P": "Four test sets of arXiv papers (abstract, introduction, conclusion): TEST (8k), OOD-GPT3 (1k), OOD-REAL (4k), TECG (1k).",
+   "I": "DetectGPT zero-shot detector using default configuration and code (BurhanUlTayyab/DetectGPT, no task-specific training).",
+   "R": "Ground-truth authorship labels (human-written arXiv papers versus machine-generated papers).",
+   "D": "Whether a scientific paper's abstract, introduction, and conclusion are human-written or machine-generated.",
+   "T": "arXiv papers up to Nov 2022; DetectGPT code accessed 15 May 2023; ChatGPT Dec 2022.",
+   "context": "Zero-shot evaluation (all test sets out-of-domain); TEST-CC excluded due to limited computing resources.",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "61.5", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "DetectGPT | -", "column": "TEST"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "0.0", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "DetectGPT | -", "column": "OOD-GPT3"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "99.9", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "DetectGPT | -", "column": "OOD-REAL"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "68.7", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "DetectGPT | -", "column": "TECG"}
+   ],
+   "numbers": [
+    {"label": "TEST accuracy", "value": "61.5", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "DetectGPT | -", "column": "TEST"},
+    {"label": "OOD-GPT3 accuracy", "value": "0.0", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "DetectGPT | -", "column": "OOD-GPT3"},
+    {"label": "OOD-REAL accuracy", "value": "99.9", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "DetectGPT | -", "column": "OOD-REAL"},
+    {"label": "TECG accuracy", "value": "68.7", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "DetectGPT | -", "column": "TECG"}
+   ],
+   "spans": [{"text": "DetectGPT - 61.5% 0.0% 99.9% 68.7% N/A", "pdf_page": 12}, {"text": "DetectGPT notably overfits papers generated with GPT-2 and deems most samples coming from a different source as real. Indeed, it performs well on OOD-REAL (100%) and poorly on OOD-GPT3 (0%).", "pdf_page": 13}], "multi_page": true, "confidence": "high", "notes": "Highest accuracy on OOD-REAL (99.9%) in Table 3; prose on page 13 rounds 99.9% to 100% and notes DetectGPT overfits GPT-2 and labels most non-GPT-2 samples as real."},
+
+  {"id": "F15", "tier": "primary", "tier_reason": "Evaluates zero-shot ChatGPT with Input-Output prompting across all five test sets.", "answers_QUE": ["Q1", "Q2", "Q3", "Q4"], "supports": [], "section": "Results", "statement": "Zero-shot ChatGPT with Input-Output prompting evaluated on 100 randomly sampled papers per test set achieved 69.0% accuracy on TEST, 49.0% on OOD-GPT3, 89.0% on OOD-REAL, 0.0% on TECG, and 3.0% on TEST-CC.",
+   "P": "Randomly sampled subsets of 100 arXiv papers each from five test sets: TEST, OOD-GPT3, OOD-REAL, TECG, and TEST-CC.",
+   "I": "OpenAI gpt-3.5-turbo-0613 (temperature 0.7, no fine-tuning) with Input-Output (IO) prompting returning prediction then explanation.",
+   "R": "Ground-truth authorship labels (human-written arXiv papers versus machine-generated or ChatGPT-paraphrased papers).",
+   "D": "Whether a scientific paper's abstract, introduction, and conclusion are human-written or machine-generated/co-created.",
+   "T": "arXiv papers up to Nov 2022; gpt-3.5-turbo-0613 (June 2023); ChatGPT fake papers from Dec 2022 release.",
+   "context": "Zero-shot evaluation on 100-paper subsets per test set due to API limits.",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "69.0", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "ChatGPT-IO (our) (*) | -", "column": "TEST"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "49.0", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "ChatGPT-IO (our) (*) | -", "column": "OOD-GPT3"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "89.0", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "ChatGPT-IO (our) (*) | -", "column": "OOD-REAL"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "0.0", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "ChatGPT-IO (our) (*) | -", "column": "TECG"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "3.0", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "ChatGPT-IO (our) (*) | -", "column": "TEST-CC"}
+   ],
+   "numbers": [
+    {"label": "Sample size per test set", "value": "100", "unit": "papers", "pdf_page": 12, "table_or_figure": "Table 3 caption", "row": "Not reported", "column": "Not reported"},
+    {"label": "TEST accuracy", "value": "69.0", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "ChatGPT-IO (our) (*) | -", "column": "TEST"},
+    {"label": "OOD-GPT3 accuracy", "value": "49.0", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "ChatGPT-IO (our) (*) | -", "column": "OOD-GPT3"},
+    {"label": "OOD-REAL accuracy", "value": "89.0", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "ChatGPT-IO (our) (*) | -", "column": "OOD-REAL"},
+    {"label": "TECG accuracy", "value": "0.0", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "ChatGPT-IO (our) (*) | -", "column": "TECG"},
+    {"label": "TEST-CC accuracy", "value": "3.0", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "ChatGPT-IO (our) (*) | -", "column": "TEST-CC"}
+   ],
+   "spans": [{"text": "ChatGPT-IO (our) (*) - 69.0% 49.0% 89.0% 0.0% 3.0%", "pdf_page": 12}, {"text": "(*) ChatGPT-IO and LLMFE accuracies have been evaluated on randomly sampled subsets of 100 scientific papers per test set due to API limits.", "pdf_page": 12}], "multi_page": false, "confidence": "high", "notes": "Best overall prompting style for ChatGPT on TEST; notably scores 0.0% on ChatGPT-generated papers (TECG)."},
+
+  {"id": "F16", "tier": "primary", "tier_reason": "Evaluates the proposed LLMFE explainable classifier across all five benchmark test sets.", "answers_QUE": ["Q1", "Q2", "Q3", "Q4"], "supports": [], "section": "Results", "statement": "LLMFE trained on 600 papers from TRAIN + GPT3 and evaluated on 100 randomly sampled papers per test set achieved 80.0% accuracy on TEST, 62.0% on OOD-GPT3, 70.0% on OOD-REAL, 90.0% on TECG, and 33.0% on TEST-CC.",
+   "P": "Randomly sampled subsets of 100 arXiv papers each from five test sets: TEST, OOD-GPT3, OOD-REAL, TECG, and TEST-CC.",
+   "I": "LLMFE: gpt-3.5-turbo-0613 feature engineering, text-embedding-ada-002 clustering, gpt-3.5-turbo-16k-0613 scoring (temp 0.0), and scikit-learn Random Forest on 600 papers.",
+   "R": "Ground-truth authorship labels (human-written arXiv papers versus machine-generated or ChatGPT-paraphrased papers).",
+   "D": "Whether a scientific paper's abstract, introduction, and conclusion are human-written or machine-generated/co-created.",
+   "T": "arXiv papers up to Nov 2022; gpt-3.5-turbo-0613 and gpt-3.5-turbo-16k-0613 (June 2023); text-embedding-ada-002.",
+   "context": "Evaluated on 100-paper subsets per test set due to API limits; OOD-REAL and TEST-CC are out-of-domain.",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "80.0", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "LLMFE (our) (*) | TRAIN + GPT3", "column": "TEST"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "62.0", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "LLMFE (our) (*) | TRAIN + GPT3", "column": "OOD-GPT3"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "70.0", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "LLMFE (our) (*) | TRAIN + GPT3", "column": "OOD-REAL"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "90.0", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "LLMFE (our) (*) | TRAIN + GPT3", "column": "TECG"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "33.0", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "LLMFE (our) (*) | TRAIN + GPT3", "column": "TEST-CC"}
+   ],
+   "numbers": [
+    {"label": "Training sample size", "value": "600", "unit": "papers", "pdf_page": 12, "table_or_figure": "Section 4.2.7 text", "row": "Not reported", "column": "Not reported"},
+    {"label": "Test sample size per test set", "value": "100", "unit": "papers", "pdf_page": 12, "table_or_figure": "Table 3 caption", "row": "Not reported", "column": "Not reported"},
+    {"label": "TEST accuracy", "value": "80.0", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "LLMFE (our) (*) | TRAIN + GPT3", "column": "TEST"},
+    {"label": "OOD-GPT3 accuracy", "value": "62.0", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "LLMFE (our) (*) | TRAIN + GPT3", "column": "OOD-GPT3"},
+    {"label": "OOD-REAL accuracy", "value": "70.0", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "LLMFE (our) (*) | TRAIN + GPT3", "column": "OOD-REAL"},
+    {"label": "TECG accuracy", "value": "90.0", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "LLMFE (our) (*) | TRAIN + GPT3", "column": "TECG"},
+    {"label": "TEST-CC accuracy", "value": "33.0", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "LLMFE (our) (*) | TRAIN + GPT3", "column": "TEST-CC"}
+   ],
+   "spans": [{"text": "LLMFE (our) (*) TRAIN + GPT3 80.0% 62.0% 70.0% 90.0% 33.0%", "pdf_page": 12}, {"text": "We finally trained a Random Forest classifier with scikit-learn’s [60] default hyperparameters on 600 papers from the TRAIN dataset (300 real papers and 60 fake papers from each generator).", "pdf_page": 12}], "multi_page": false, "confidence": "high", "notes": "Text on page 12 refers to 600 papers from TRAIN (300 real + 60 from each of five generators), while Table 3 lists TRAIN + GPT3, which includes GPT-3 as the fifth generator. Outperforms ChatGPT-IO on all test sets except OOD-REAL."},
+
+  {"id": "F17", "tier": "primary", "tier_reason": "Provides word-level explainability findings distinguishing human-written and machine-generated papers.", "answers_QUE": ["Q2", "Q5"], "supports": [], "section": "Results", "statement": "Logistic Regression coefficients and Random Forest feature importances show that real papers use more diverse words and refer more often to sections (\"section\"), citations (\"et\", \"al\"), and recent trends (\"recently\"), whereas fake papers rely more on generic terms such as \"method\", \"approach\", and \"implications\".",
+   "P": "Training sets of real arXiv papers and fake machine-generated papers (TRAIN, TRAIN + GPT3, TRAIN-CG).",
+   "I": "scikit-learn Logistic Regression coefficients and Random Forest feature importance on 1-gram TF-IDF features.",
+   "R": "Ground-truth authorship labels (real versus fake papers).",
+   "D": "Word-level lexical features distinguishing human-written from machine-generated scientific papers.",
+   "T": "arXiv papers up to Nov 2022; models trained and analyzed in 2023.",
+   "context": "Figure 5a shows TRAIN + GPT3; Figures A4-A6 show all three training splits.",
+   "metrics": [],
+   "numbers": [],
+   "spans": [{"text": "The coefficients learned by LR (see Figure 5a) and feature importance learned by RF indicate that real papers draw from a diverse set of words and—more often than fake papers—make references to specific sections (“section”), other papers (“et” and “al”), or recent trends (“recently”).", "pdf_page": 13}, {"text": "In contrast, fake papers tend to rely on one-size-fits-all vocabulary such as “method”, “approach”, or “implications” more than real papers.", "pdf_page": 13}], "multi_page": true, "confidence": "high", "notes": "Qualitative summary supported by bar charts in Figures 5a (p. 14) and A4-A6 (pp. 27-28)."},
+
+  {"id": "F18", "tier": "primary", "tier_reason": "Provides token- and phrase-level LIME and SHAP explainability findings for fine-tuned transformer detectors.", "answers_QUE": ["Q2", "Q5"], "supports": [], "section": "Results", "statement": "LIME and SHAP explanations show that RoBERTa and Galactica tend to classify papers with infrequent words, adverb-initial sentences, and uniformly low Shapley values as real, while marking papers with formulaic openings (\"In this paper, ...\", \"In this work, ...\", \"In this study, ...\"), repeated words, spelling mistakes, word fragments, incoherence, or unnaturally short sections as fake.",
+   "P": "Selected real and machine-generated scientific papers from the benchmark dataset.",
+   "I": "Post-hoc LIME and SHAP explanations applied to fine-tuned RoBERTa-base and Galactica-mini classifiers.",
+   "R": "Ground-truth authorship labels and classifier predictions.",
+   "D": "Token-, phrase-, and artifact-level features driving transformer classification of real versus fake scientific papers.",
+   "T": "arXiv papers up to Nov 2022; fine-tuned RoBERTa and Galactica inspected in 2023.",
+   "context": "GPT-3 classifier excluded from LIME/SHAP analysis due to paid API cost.",
+   "metrics": [],
+   "numbers": [],
+   "spans": [{"text": "Often, RoBERTa and Galactica models tend to classify papers as real when the papers include infrequent words and sentences starting with adverbs. In addition, we notice that SHAP explanations corresponding to real papers have all words with low Shapley values.", "pdf_page": 13}, {"text": "On the other hand, papers whose sections begin with “In this paper, . . . ”, “In this work, . . . ”, or “In this study, . . . ” are often marked as fake. The same goes for those containing repeated words, spelling mistakes, or word fragments such as “den”, “oly”, “um”.", "pdf_page": 13}], "multi_page": false, "confidence": "high", "notes": "Illustrative examples are provided in Appendix C Figures A7-A21 (pp. 28-30)."},
+
+  {"id": "F19", "tier": "primary", "tier_reason": "Provides abstract conceptual explainability findings from the novel LLMFE classifier.", "answers_QUE": ["Q2", "Q5"], "supports": [], "section": "Results", "statement": "LLMFE identifies high-level distinguishing features—with the top eight by Random Forest importance being grammar and syntax, mathematical formalism, use of domain-specific terminology, abstract clarity, conclusion length, use of passive voice, emotive language, and cohesion—where real papers exhibit narrower score distributions than fake papers while sharing the same mode on many features.",
+   "P": "Real arXiv papers and multi-generator fake papers scored by LLMFE.",
+   "I": "LLMFE (gpt-3.5-turbo-0613 feature extraction, gpt-3.5-turbo-16k-0613 scoring on 0-10 scale, Random Forest feature importance).",
+   "R": "Comparison of feature score distributions between real and fake papers.",
+   "D": "High-level conceptual and stylistic features distinguishing human-written from machine-generated scientific papers.",
+   "T": "arXiv papers up to Nov 2022; gpt-3.5-turbo-0613 and 16k-0613 (June 2023).",
+   "context": "Top eight features visualized in Figure 5b.",
+   "metrics": [],
+   "numbers": [],
+   "spans": [{"text": "LLMFE identifies more abstract features such as grammar and syntax, use of domain-specific terminology, or cohesion as shown in Figure 5b. We observe that score distributions of real papers tend to be narrower than those of fake papers.", "pdf_page": 14}, {"text": "For many features, the distributions of real and fake papers have the same mode, suggesting that collectively our dataset of machine-generated papers resembles real papers quite well.", "pdf_page": 14}], "multi_page": false, "confidence": "high", "notes": "All eight top feature names are read directly from Figure 5b subplots on page 14."},
+
+  {"id": "F20", "tier": "secondary", "tier_reason": "Prompting-style sensitivity analysis for ChatGPT using Chain-of-Thought prompting.", "answers_QUE": [], "supports": ["F15"], "section": "Appendix B.3", "statement": "Zero-shot ChatGPT with Chain-of-Thought prompting evaluated on 100 randomly sampled papers per test set achieved 63% accuracy on TEST, 2% on OOD-GPT3, 70% on OOD-REAL, 3% on TECG, and 1% on TEST-CC.",
+   "P": "Randomly sampled subsets of 100 arXiv papers each from five test sets: TEST, OOD-GPT3, OOD-REAL, TECG, and TEST-CC.",
+   "I": "OpenAI gpt-3.5-turbo-0613 (temperature 0.7, zero-shot) with Chain-of-Thought (CoT) prompting.",
+   "R": "Ground-truth authorship labels (human-written arXiv papers versus machine-generated or ChatGPT-paraphrased papers).",
+   "D": "Whether a scientific paper's abstract, introduction, and conclusion are human-written or machine-generated/co-created.",
+   "T": "arXiv papers up to Nov 2022; gpt-3.5-turbo-0613 (June 2023).",
+   "context": "Prompting ablation on 100-paper subsets; \"unknown\" refusals scored as incorrect.",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "63", "unit": "%", "pdf_page": 26, "table_or_figure": "Table A3", "row": "ChatGPT-CoT (*) | -", "column": "TEST"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "2", "unit": "%", "pdf_page": 26, "table_or_figure": "Table A3", "row": "ChatGPT-CoT (*) | -", "column": "OOD-GPT3"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "70", "unit": "%", "pdf_page": 26, "table_or_figure": "Table A3", "row": "ChatGPT-CoT (*) | -", "column": "OOD-REAL"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "3", "unit": "%", "pdf_page": 26, "table_or_figure": "Table A3", "row": "ChatGPT-CoT (*) | -", "column": "TECG"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "1", "unit": "%", "pdf_page": 26, "table_or_figure": "Table A3", "row": "ChatGPT-CoT (*) | -", "column": "TEST-CC"}
+   ],
+   "numbers": [
+    {"label": "Sample size per test set", "value": "100", "unit": "papers", "pdf_page": 26, "table_or_figure": "Table A3 caption", "row": "Not reported", "column": "Not reported"},
+    {"label": "TEST accuracy", "value": "63", "unit": "%", "pdf_page": 26, "table_or_figure": "Table A3", "row": "ChatGPT-CoT (*) | -", "column": "TEST"},
+    {"label": "OOD-GPT3 accuracy", "value": "2", "unit": "%", "pdf_page": 26, "table_or_figure": "Table A3", "row": "ChatGPT-CoT (*) | -", "column": "OOD-GPT3"},
+    {"label": "OOD-REAL accuracy", "value": "70", "unit": "%", "pdf_page": 26, "table_or_figure": "Table A3", "row": "ChatGPT-CoT (*) | -", "column": "OOD-REAL"},
+    {"label": "TECG accuracy", "value": "3", "unit": "%", "pdf_page": 26, "table_or_figure": "Table A3", "row": "ChatGPT-CoT (*) | -", "column": "TECG"},
+    {"label": "TEST-CC accuracy", "value": "1", "unit": "%", "pdf_page": 26, "table_or_figure": "Table A3", "row": "ChatGPT-CoT (*) | -", "column": "TEST-CC"}
+   ],
+   "spans": [{"text": "ChatGPT-CoT (*) - 63% 2% 70% 3% 1%", "pdf_page": 26}], "multi_page": false, "confidence": "high", "notes": ""},
+
+  {"id": "F21", "tier": "secondary", "tier_reason": "Failure analysis explaining low accuracy under ChatGPT Chain-of-Thought prompting.", "answers_QUE": [], "supports": ["F15", "F20"], "section": "Results", "statement": "Under Chain-of-Thought prompting, ChatGPT refused to return a definite real or fake class label in a large number of instances—outputting \"unknown\" instead—which was scored as incorrect and did not occur with IO, IP, or FS prompting.",
+   "P": "Randomly sampled subsets of 100 arXiv papers each from five test sets: TEST, OOD-GPT3, OOD-REAL, TECG, and TEST-CC.",
+   "I": "OpenAI gpt-3.5-turbo-0613 with Chain-of-Thought (CoT) prompting versus IO, IP, and FS prompting.",
+   "R": "Requirement to output a definite binary authorship label (real or fake).",
+   "D": "Classifier abstention/refusal behavior when detecting machine-generated scientific papers.",
+   "T": "arXiv papers up to Nov 2022; gpt-3.5-turbo-0613 and 16k-0613 (June 2023).",
+   "context": "Exact count of \"unknown\" responses not reported.",
+   "metrics": [],
+   "numbers": [],
+   "spans": [{"text": "When using CoT prompting, there is a large number of instances where ChatGPT refuses to return a definite class label (real or fake) but instead returns unknown. We treat these results as incorrect answers and thus observe low accuracy scores for CoT prompting. We did not observe this behavior for the other prompting styles.", "pdf_page": 10}], "multi_page": false, "confidence": "high", "notes": "Reported in Section 4.2.6 (p. 10)."},
+
+  {"id": "F22", "tier": "secondary", "tier_reason": "Prompting-style sensitivity analysis for ChatGPT using Indicator Prompting.", "answers_QUE": [], "supports": ["F15"], "section": "Appendix B.3", "statement": "Zero-shot ChatGPT with Indicator Prompting evaluated on 100 randomly sampled papers per test set achieved 57% accuracy on TEST, 18% on OOD-GPT3, 92% on OOD-REAL, 7% on TECG, and 5% on TEST-CC.",
+   "P": "Randomly sampled subsets of 100 arXiv papers each from five test sets: TEST, OOD-GPT3, OOD-REAL, TECG, and TEST-CC.",
+   "I": "OpenAI gpt-3.5-turbo-0613 (temperature 0.7, zero-shot) with Indicator Prompting (IP).",
+   "R": "Ground-truth authorship labels (human-written arXiv papers versus machine-generated or ChatGPT-paraphrased papers).",
+   "D": "Whether a scientific paper's abstract, introduction, and conclusion are human-written or machine-generated/co-created.",
+   "T": "arXiv papers up to Nov 2022; gpt-3.5-turbo-0613 (June 2023).",
+   "context": "Prompting ablation on 100-paper subsets; highest among ChatGPT styles on TECG and TEST-CC.",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "57", "unit": "%", "pdf_page": 26, "table_or_figure": "Table A3", "row": "ChatGPT-IP (*) | -", "column": "TEST"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "18", "unit": "%", "pdf_page": 26, "table_or_figure": "Table A3", "row": "ChatGPT-IP (*) | -", "column": "OOD-GPT3"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "92", "unit": "%", "pdf_page": 26, "table_or_figure": "Table A3", "row": "ChatGPT-IP (*) | -", "column": "OOD-REAL"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "7", "unit": "%", "pdf_page": 26, "table_or_figure": "Table A3", "row": "ChatGPT-IP (*) | -", "column": "TECG"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "5", "unit": "%", "pdf_page": 26, "table_or_figure": "Table A3", "row": "ChatGPT-IP (*) | -", "column": "TEST-CC"}
+   ],
+   "numbers": [
+    {"label": "Sample size per test set", "value": "100", "unit": "papers", "pdf_page": 26, "table_or_figure": "Table A3 caption", "row": "Not reported", "column": "Not reported"},
+    {"label": "TEST accuracy", "value": "57", "unit": "%", "pdf_page": 26, "table_or_figure": "Table A3", "row": "ChatGPT-IP (*) | -", "column": "TEST"},
+    {"label": "OOD-GPT3 accuracy", "value": "18", "unit": "%", "pdf_page": 26, "table_or_figure": "Table A3", "row": "ChatGPT-IP (*) | -", "column": "OOD-GPT3"},
+    {"label": "OOD-REAL accuracy", "value": "92", "unit": "%", "pdf_page": 26, "table_or_figure": "Table A3", "row": "ChatGPT-IP (*) | -", "column": "OOD-REAL"},
+    {"label": "TECG accuracy", "value": "7", "unit": "%", "pdf_page": 26, "table_or_figure": "Table A3", "row": "ChatGPT-IP (*) | -", "column": "TECG"},
+    {"label": "TEST-CC accuracy", "value": "5", "unit": "%", "pdf_page": 26, "table_or_figure": "Table A3", "row": "ChatGPT-IP (*) | -", "column": "TEST-CC"}
+   ],
+   "spans": [{"text": "ChatGPT-IP (*) - 57% 18% 92% 7% 5%", "pdf_page": 26}], "multi_page": false, "confidence": "high", "notes": "Highest among ChatGPT prompting styles on TECG (7%) and TEST-CC (5%) in Table A3."},
+
+  {"id": "F23", "tier": "secondary", "tier_reason": "Prompting-style sensitivity analysis for ChatGPT using 6-shot Few-Shot Prompting.", "answers_QUE": [], "supports": ["F15"], "section": "Appendix B.3", "statement": "Few-shot ChatGPT (with 6 annotated examples from TRAIN + GPT3) evaluated on 100 randomly sampled papers per test set achieved 59% accuracy on TEST, 2% on OOD-GPT3, 100% on OOD-REAL, 0% on TECG, and 0% on TEST-CC.",
+   "P": "Randomly sampled subsets of 100 arXiv papers each from five test sets: TEST, OOD-GPT3, OOD-REAL, TECG, and TEST-CC.",
+   "I": "OpenAI gpt-3.5-turbo-16k-0613 (temperature 0.7) with Few-Shot (FS) prompting containing 6 annotated examples from TRAIN + GPT3.",
+   "R": "Ground-truth authorship labels (human-written arXiv papers versus machine-generated or ChatGPT-paraphrased papers).",
+   "D": "Whether a scientific paper's abstract, introduction, and conclusion are human-written or machine-generated/co-created.",
+   "T": "arXiv papers up to Nov 2022; gpt-3.5-turbo-16k-0613 (June 2023).",
+   "context": "Prompting ablation on 100-paper subsets; achieves 100% on OOD-REAL but 0% on TECG and TEST-CC.",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "59", "unit": "%", "pdf_page": 26, "table_or_figure": "Table A3", "row": "ChatGPT-FS (*) | TRAIN + GPT3", "column": "TEST"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "2", "unit": "%", "pdf_page": 26, "table_or_figure": "Table A3", "row": "ChatGPT-FS (*) | TRAIN + GPT3", "column": "OOD-GPT3"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "100", "unit": "%", "pdf_page": 26, "table_or_figure": "Table A3", "row": "ChatGPT-FS (*) | TRAIN + GPT3", "column": "OOD-REAL"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "0", "unit": "%", "pdf_page": 26, "table_or_figure": "Table A3", "row": "ChatGPT-FS (*) | TRAIN + GPT3", "column": "TECG"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "0", "unit": "%", "pdf_page": 26, "table_or_figure": "Table A3", "row": "ChatGPT-FS (*) | TRAIN + GPT3", "column": "TEST-CC"}
+   ],
+   "numbers": [
+    {"label": "Few-shot examples count", "value": "6", "unit": "examples", "pdf_page": 10, "table_or_figure": "Section 4.2.6 text", "row": "Not reported", "column": "Not reported"},
+    {"label": "Sample size per test set", "value": "100", "unit": "papers", "pdf_page": 26, "table_or_figure": "Table A3 caption", "row": "Not reported", "column": "Not reported"},
+    {"label": "TEST accuracy", "value": "59", "unit": "%", "pdf_page": 26, "table_or_figure": "Table A3", "row": "ChatGPT-FS (*) | TRAIN + GPT3", "column": "TEST"},
+    {"label": "OOD-GPT3 accuracy", "value": "2", "unit": "%", "pdf_page": 26, "table_or_figure": "Table A3", "row": "ChatGPT-FS (*) | TRAIN + GPT3", "column": "OOD-GPT3"},
+    {"label": "OOD-REAL accuracy", "value": "100", "unit": "%", "pdf_page": 26, "table_or_figure": "Table A3", "row": "ChatGPT-FS (*) | TRAIN + GPT3", "column": "OOD-REAL"},
+    {"label": "TECG accuracy", "value": "0", "unit": "%", "pdf_page": 26, "table_or_figure": "Table A3", "row": "ChatGPT-FS (*) | TRAIN + GPT3", "column": "TECG"},
+    {"label": "TEST-CC accuracy", "value": "0", "unit": "%", "pdf_page": 26, "table_or_figure": "Table A3", "row": "ChatGPT-FS (*) | TRAIN + GPT3", "column": "TEST-CC"}
+   ],
+   "spans": [{"text": "ChatGPT-FS (*) TRAIN + GPT3 59% 2% 100% 0% 0%", "pdf_page": 26}], "multi_page": true, "confidence": "high", "notes": "Highest among ChatGPT prompting styles on OOD-REAL (100%), suggesting strong bias toward predicting real."},
+
+  {"id": "F24", "tier": "secondary", "tier_reason": "N-gram feature sensitivity analysis for Logistic Regression trained on TRAIN.", "answers_QUE": [], "supports": ["F1"], "section": "Appendix B.1", "statement": "Logistic Regression on TF-IDF bigrams trained on TRAIN achieved 89.1% accuracy on TEST, 0.5% on OOD-GPT3, 96.5% on OOD-REAL, 91.3% on TECG, and 6.4% on TEST-CC.",
+   "P": "Five test sets of arXiv papers (abstract, introduction, conclusion): TEST (8k), OOD-GPT3 (1k), OOD-REAL (4k), TECG (1k), TEST-CC (4k).",
+   "I": "scikit-learn Logistic Regression on 2-gram TF-IDF features (default hyperparameters), trained on TRAIN (16k papers).",
+   "R": "Ground-truth authorship labels (human-written arXiv papers versus machine-generated or ChatGPT-paraphrased papers).",
+   "D": "Whether a scientific paper's abstract, introduction, and conclusion are human-written or machine-generated/co-created.",
+   "T": "arXiv papers up to Nov 2022; Kaggle/generator sources accessed April 2023; ChatGPT Dec 2022 and gpt-3.5-turbo-0613.",
+   "context": "N-gram sensitivity ablation; OOD-GPT3, OOD-REAL, and TEST-CC are out-of-domain.",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "89.1", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "LR-2gram (tf-idf) | TRAIN", "column": "TEST"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "0.5", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "LR-2gram (tf-idf) | TRAIN", "column": "OOD-GPT3"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "96.5", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "LR-2gram (tf-idf) | TRAIN", "column": "OOD-REAL"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "91.3", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "LR-2gram (tf-idf) | TRAIN", "column": "TECG"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "6.4", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "LR-2gram (tf-idf) | TRAIN", "column": "TEST-CC"}
+   ],
+   "numbers": [
+    {"label": "TEST accuracy", "value": "89.1", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "LR-2gram (tf-idf) | TRAIN", "column": "TEST"},
+    {"label": "OOD-GPT3 accuracy", "value": "0.5", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "LR-2gram (tf-idf) | TRAIN", "column": "OOD-GPT3"},
+    {"label": "OOD-REAL accuracy", "value": "96.5", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "LR-2gram (tf-idf) | TRAIN", "column": "OOD-REAL"},
+    {"label": "TECG accuracy", "value": "91.3", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "LR-2gram (tf-idf) | TRAIN", "column": "TECG"},
+    {"label": "TEST-CC accuracy", "value": "6.4", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "LR-2gram (tf-idf) | TRAIN", "column": "TEST-CC"}
+   ],
+   "spans": [{"text": "LR-2gram (tf-idf) TRAIN 89.1% 0.5% 96.5% 91.3% 6.4%", "pdf_page": 25}], "multi_page": false, "confidence": "high", "notes": ""},
+
+  {"id": "F25", "tier": "secondary", "tier_reason": "N-gram feature sensitivity analysis for Logistic Regression trained on TRAIN + GPT3.", "answers_QUE": [], "supports": ["F2"], "section": "Appendix B.1", "statement": "Logistic Regression on TF-IDF bigrams trained on TRAIN + GPT3 achieved 90.0% accuracy on TEST, 89.7% on OOD-GPT3, 86.1% on OOD-REAL, 97.3% on TECG, and 15.7% on TEST-CC.",
+   "P": "Five test sets of arXiv papers (abstract, introduction, conclusion): TEST (8k), OOD-GPT3 (1k), OOD-REAL (4k), TECG (1k), TEST-CC (4k).",
+   "I": "scikit-learn Logistic Regression on 2-gram TF-IDF features (default hyperparameters), trained on TRAIN + GPT3 (17.2k papers).",
+   "R": "Ground-truth authorship labels (human-written arXiv papers versus machine-generated or ChatGPT-paraphrased papers).",
+   "D": "Whether a scientific paper's abstract, introduction, and conclusion are human-written or machine-generated/co-created.",
+   "T": "arXiv papers up to Nov 2022; Kaggle/generator sources accessed April 2023; ChatGPT Dec 2022 and gpt-3.5-turbo-0613.",
+   "context": "N-gram sensitivity ablation; OOD-REAL and TEST-CC are out-of-domain.",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "90.0", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "LR-2gram (tf-idf) | TRAIN + GPT3", "column": "TEST"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "89.7", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "LR-2gram (tf-idf) | TRAIN + GPT3", "column": "OOD-GPT3"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "86.1", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "LR-2gram (tf-idf) | TRAIN + GPT3", "column": "OOD-REAL"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "97.3", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "LR-2gram (tf-idf) | TRAIN + GPT3", "column": "TECG"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "15.7", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "LR-2gram (tf-idf) | TRAIN + GPT3", "column": "TEST-CC"}
+   ],
+   "numbers": [
+    {"label": "TEST accuracy", "value": "90.0", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "LR-2gram (tf-idf) | TRAIN + GPT3", "column": "TEST"},
+    {"label": "OOD-GPT3 accuracy", "value": "89.7", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "LR-2gram (tf-idf) | TRAIN + GPT3", "column": "OOD-GPT3"},
+    {"label": "OOD-REAL accuracy", "value": "86.1", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "LR-2gram (tf-idf) | TRAIN + GPT3", "column": "OOD-REAL"},
+    {"label": "TECG accuracy", "value": "97.3", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "LR-2gram (tf-idf) | TRAIN + GPT3", "column": "TECG"},
+    {"label": "TEST-CC accuracy", "value": "15.7", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "LR-2gram (tf-idf) | TRAIN + GPT3", "column": "TEST-CC"}
+   ],
+   "spans": [{"text": "LR-2gram (tf-idf) TRAIN + GPT3 90.0% 89.7% 86.1% 97.3% 15.7%", "pdf_page": 25}], "multi_page": false, "confidence": "high", "notes": ""},
+
+  {"id": "F26", "tier": "secondary", "tier_reason": "N-gram feature sensitivity analysis for Logistic Regression trained on TRAIN-CG.", "answers_QUE": [], "supports": ["F3"], "section": "Appendix B.1", "statement": "Logistic Regression on TF-IDF bigrams trained on TRAIN-CG achieved 73.3% accuracy on TEST, 0.0% on OOD-GPT3, 99.6% on OOD-REAL, 1.4% on TECG, and 0.6% on TEST-CC.",
+   "P": "Five test sets of arXiv papers (abstract, introduction, conclusion): TEST (8k), OOD-GPT3 (1k), OOD-REAL (4k), TECG (1k), TEST-CC (4k).",
+   "I": "scikit-learn Logistic Regression on 2-gram TF-IDF features (default hyperparameters), trained on TRAIN-CG (14k papers, excluding ChatGPT).",
+   "R": "Ground-truth authorship labels (human-written arXiv papers versus machine-generated or ChatGPT-paraphrased papers).",
+   "D": "Whether a scientific paper's abstract, introduction, and conclusion are human-written or machine-generated/co-created.",
+   "T": "arXiv papers up to Nov 2022; Kaggle/generator sources accessed April 2023; ChatGPT Dec 2022 and gpt-3.5-turbo-0613.",
+   "context": "N-gram sensitivity ablation; highest bag-of-words accuracy on OOD-REAL (99.6%).",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "73.3", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "LR-2gram (tf-idf) | TRAIN-CG", "column": "TEST"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "0.0", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "LR-2gram (tf-idf) | TRAIN-CG", "column": "OOD-GPT3"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "99.6", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "LR-2gram (tf-idf) | TRAIN-CG", "column": "OOD-REAL"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "1.4", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "LR-2gram (tf-idf) | TRAIN-CG", "column": "TECG"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "0.6", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "LR-2gram (tf-idf) | TRAIN-CG", "column": "TEST-CC"}
+   ],
+   "numbers": [
+    {"label": "TEST accuracy", "value": "73.3", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "LR-2gram (tf-idf) | TRAIN-CG", "column": "TEST"},
+    {"label": "OOD-GPT3 accuracy", "value": "0.0", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "LR-2gram (tf-idf) | TRAIN-CG", "column": "OOD-GPT3"},
+    {"label": "OOD-REAL accuracy", "value": "99.6", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "LR-2gram (tf-idf) | TRAIN-CG", "column": "OOD-REAL"},
+    {"label": "TECG accuracy", "value": "1.4", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "LR-2gram (tf-idf) | TRAIN-CG", "column": "TECG"},
+    {"label": "TEST-CC accuracy", "value": "0.6", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "LR-2gram (tf-idf) | TRAIN-CG", "column": "TEST-CC"}
+   ],
+   "spans": [{"text": "LR-2gram (tf-idf) TRAIN-CG 73.3% 0.0% 99.6% 1.4% 0.6%", "pdf_page": 25}], "multi_page": false, "confidence": "high", "notes": "Highest OOD-REAL accuracy (99.6%) among all bag-of-words models in Table A2, surpassing 1-grams despite page 9 stating 1-grams yielded the highest accuracy scores."},
+
+  {"id": "F27", "tier": "secondary", "tier_reason": "N-gram feature sensitivity analysis for Logistic Regression with unigrams and bigrams trained on TRAIN.", "answers_QUE": [], "supports": ["F1"], "section": "Appendix B.1", "statement": "Logistic Regression on TF-IDF unigrams and bigrams trained on TRAIN achieved 94.8% accuracy on TEST, 0.2% on OOD-GPT3, 97.8% on OOD-REAL, 94.6% on TECG, and 2.7% on TEST-CC.",
+   "P": "Five test sets of arXiv papers (abstract, introduction, conclusion): TEST (8k), OOD-GPT3 (1k), OOD-REAL (4k), TECG (1k), TEST-CC (4k).",
+   "I": "scikit-learn Logistic Regression on (1,2)-gram TF-IDF features (default hyperparameters), trained on TRAIN (16k papers).",
+   "R": "Ground-truth authorship labels (human-written arXiv papers versus machine-generated or ChatGPT-paraphrased papers).",
+   "D": "Whether a scientific paper's abstract, introduction, and conclusion are human-written or machine-generated/co-created.",
+   "T": "arXiv papers up to Nov 2022; Kaggle/generator sources accessed April 2023; ChatGPT Dec 2022 and gpt-3.5-turbo-0613.",
+   "context": "N-gram sensitivity ablation; OOD-GPT3, OOD-REAL, and TEST-CC are out-of-domain.",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "94.8", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "LR-(1,2)gram (tf-idf) | TRAIN", "column": "TEST"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "0.2", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "LR-(1,2)gram (tf-idf) | TRAIN", "column": "OOD-GPT3"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "97.8", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "LR-(1,2)gram (tf-idf) | TRAIN", "column": "OOD-REAL"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "94.6", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "LR-(1,2)gram (tf-idf) | TRAIN", "column": "TECG"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "2.7", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "LR-(1,2)gram (tf-idf) | TRAIN", "column": "TEST-CC"}
+   ],
+   "numbers": [
+    {"label": "TEST accuracy", "value": "94.8", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "LR-(1,2)gram (tf-idf) | TRAIN", "column": "TEST"},
+    {"label": "OOD-GPT3 accuracy", "value": "0.2", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "LR-(1,2)gram (tf-idf) | TRAIN", "column": "OOD-GPT3"},
+    {"label": "OOD-REAL accuracy", "value": "97.8", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "LR-(1,2)gram (tf-idf) | TRAIN", "column": "OOD-REAL"},
+    {"label": "TECG accuracy", "value": "94.6", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "LR-(1,2)gram (tf-idf) | TRAIN", "column": "TECG"},
+    {"label": "TEST-CC accuracy", "value": "2.7", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "LR-(1,2)gram (tf-idf) | TRAIN", "column": "TEST-CC"}
+   ],
+   "spans": [{"text": "LR-(1,2)gram (tf-idf) TRAIN 94.8% 0.2% 97.8% 94.6% 2.7%", "pdf_page": 25}], "multi_page": false, "confidence": "high", "notes": ""},
+
+  {"id": "F28", "tier": "secondary", "tier_reason": "N-gram feature sensitivity analysis for Logistic Regression with unigrams and bigrams trained on TRAIN + GPT3.", "answers_QUE": [], "supports": ["F2"], "section": "Appendix B.1", "statement": "Logistic Regression on TF-IDF unigrams and bigrams trained on TRAIN + GPT3 achieved 95.1% accuracy on TEST, 83.3% on OOD-GPT3, 92.6% on OOD-REAL, 97.8% on TECG, and 5.9% on TEST-CC.",
+   "P": "Five test sets of arXiv papers (abstract, introduction, conclusion): TEST (8k), OOD-GPT3 (1k), OOD-REAL (4k), TECG (1k), TEST-CC (4k).",
+   "I": "scikit-learn Logistic Regression on (1,2)-gram TF-IDF features (default hyperparameters), trained on TRAIN + GPT3 (17.2k papers).",
+   "R": "Ground-truth authorship labels (human-written arXiv papers versus machine-generated or ChatGPT-paraphrased papers).",
+   "D": "Whether a scientific paper's abstract, introduction, and conclusion are human-written or machine-generated/co-created.",
+   "T": "arXiv papers up to Nov 2022; Kaggle/generator sources accessed April 2023; ChatGPT Dec 2022 and gpt-3.5-turbo-0613.",
+   "context": "N-gram sensitivity ablation; OOD-REAL and TEST-CC are out-of-domain.",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "95.1", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "LR-(1,2)gram (tf-idf) | TRAIN + GPT3", "column": "TEST"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "83.3", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "LR-(1,2)gram (tf-idf) | TRAIN + GPT3", "column": "OOD-GPT3"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "92.6", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "LR-(1,2)gram (tf-idf) | TRAIN + GPT3", "column": "OOD-REAL"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "97.8", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "LR-(1,2)gram (tf-idf) | TRAIN + GPT3", "column": "TECG"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "5.9", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "LR-(1,2)gram (tf-idf) | TRAIN + GPT3", "column": "TEST-CC"}
+   ],
+   "numbers": [
+    {"label": "TEST accuracy", "value": "95.1", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "LR-(1,2)gram (tf-idf) | TRAIN + GPT3", "column": "TEST"},
+    {"label": "OOD-GPT3 accuracy", "value": "83.3", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "LR-(1,2)gram (tf-idf) | TRAIN + GPT3", "column": "OOD-GPT3"},
+    {"label": "OOD-REAL accuracy", "value": "92.6", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "LR-(1,2)gram (tf-idf) | TRAIN + GPT3", "column": "OOD-REAL"},
+    {"label": "TECG accuracy", "value": "97.8", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "LR-(1,2)gram (tf-idf) | TRAIN + GPT3", "column": "TECG"},
+    {"label": "TEST-CC accuracy", "value": "5.9", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "LR-(1,2)gram (tf-idf) | TRAIN + GPT3", "column": "TEST-CC"}
+   ],
+   "spans": [{"text": "LR-(1,2)gram (tf-idf) TRAIN + GPT3 95.1% 83.3% 92.6% 97.8% 5.9%", "pdf_page": 25}], "multi_page": false, "confidence": "high", "notes": ""},
+
+  {"id": "F29", "tier": "secondary", "tier_reason": "N-gram feature sensitivity analysis for Logistic Regression with unigrams and bigrams trained on TRAIN-CG.", "answers_QUE": [], "supports": ["F3"], "section": "Appendix B.1", "statement": "Logistic Regression on TF-IDF unigrams and bigrams trained on TRAIN-CG achieved 83.3% accuracy on TEST, 0.2% on OOD-GPT3, 99.3% on OOD-REAL, 1.7% on TECG, and 0.3% on TEST-CC.",
+   "P": "Five test sets of arXiv papers (abstract, introduction, conclusion): TEST (8k), OOD-GPT3 (1k), OOD-REAL (4k), TECG (1k), TEST-CC (4k).",
+   "I": "scikit-learn Logistic Regression on (1,2)-gram TF-IDF features (default hyperparameters), trained on TRAIN-CG (14k papers, excluding ChatGPT).",
+   "R": "Ground-truth authorship labels (human-written arXiv papers versus machine-generated or ChatGPT-paraphrased papers).",
+   "D": "Whether a scientific paper's abstract, introduction, and conclusion are human-written or machine-generated/co-created.",
+   "T": "arXiv papers up to Nov 2022; Kaggle/generator sources accessed April 2023; ChatGPT Dec 2022 and gpt-3.5-turbo-0613.",
+   "context": "N-gram sensitivity ablation; OOD-GPT3, OOD-REAL, TECG, and TEST-CC are out-of-domain.",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "83.3", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "LR-(1,2)gram (tf-idf) | TRAIN-CG", "column": "TEST"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "0.2", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "LR-(1,2)gram (tf-idf) | TRAIN-CG", "column": "OOD-GPT3"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "99.3", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "LR-(1,2)gram (tf-idf) | TRAIN-CG", "column": "OOD-REAL"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "1.7", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "LR-(1,2)gram (tf-idf) | TRAIN-CG", "column": "TECG"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "0.3", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "LR-(1,2)gram (tf-idf) | TRAIN-CG", "column": "TEST-CC"}
+   ],
+   "numbers": [
+    {"label": "TEST accuracy", "value": "83.3", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "LR-(1,2)gram (tf-idf) | TRAIN-CG", "column": "TEST"},
+    {"label": "OOD-GPT3 accuracy", "value": "0.2", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "LR-(1,2)gram (tf-idf) | TRAIN-CG", "column": "OOD-GPT3"},
+    {"label": "OOD-REAL accuracy", "value": "99.3", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "LR-(1,2)gram (tf-idf) | TRAIN-CG", "column": "OOD-REAL"},
+    {"label": "TECG accuracy", "value": "1.7", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "LR-(1,2)gram (tf-idf) | TRAIN-CG", "column": "TECG"},
+    {"label": "TEST-CC accuracy", "value": "0.3", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "LR-(1,2)gram (tf-idf) | TRAIN-CG", "column": "TEST-CC"}
+   ],
+   "spans": [{"text": "LR-(1,2)gram (tf-idf) TRAIN-CG 83.3% 0.2% 99.3% 1.7% 0.3%", "pdf_page": 25}], "multi_page": false, "confidence": "high", "notes": ""},
+
+  {"id": "F30", "tier": "secondary", "tier_reason": "N-gram feature sensitivity analysis for Random Forest with bigrams trained on TRAIN.", "answers_QUE": [], "supports": ["F4"], "section": "Appendix B.1", "statement": "Random Forest on TF-IDF bigrams trained on TRAIN achieved 90.8% accuracy on TEST, 12.4% on OOD-GPT3, 76.8% on OOD-REAL, 99.3% on TECG, and 29.9% on TEST-CC.",
+   "P": "Five test sets of arXiv papers (abstract, introduction, conclusion): TEST (8k), OOD-GPT3 (1k), OOD-REAL (4k), TECG (1k), TEST-CC (4k).",
+   "I": "scikit-learn Random Forest on 2-gram TF-IDF features (default hyperparameters), trained on TRAIN (16k papers).",
+   "R": "Ground-truth authorship labels (human-written arXiv papers versus machine-generated or ChatGPT-paraphrased papers).",
+   "D": "Whether a scientific paper's abstract, introduction, and conclusion are human-written or machine-generated/co-created.",
+   "T": "arXiv papers up to Nov 2022; Kaggle/generator sources accessed April 2023; ChatGPT Dec 2022 and gpt-3.5-turbo-0613.",
+   "context": "N-gram sensitivity ablation; OOD-GPT3, OOD-REAL, and TEST-CC are out-of-domain.",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "90.8", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "RF-2gram (tf-idf) | TRAIN", "column": "TEST"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "12.4", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "RF-2gram (tf-idf) | TRAIN", "column": "OOD-GPT3"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "76.8", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "RF-2gram (tf-idf) | TRAIN", "column": "OOD-REAL"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "99.3", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "RF-2gram (tf-idf) | TRAIN", "column": "TECG"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "29.9", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "RF-2gram (tf-idf) | TRAIN", "column": "TEST-CC"}
+   ],
+   "numbers": [
+    {"label": "TEST accuracy", "value": "90.8", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "RF-2gram (tf-idf) | TRAIN", "column": "TEST"},
+    {"label": "OOD-GPT3 accuracy", "value": "12.4", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "RF-2gram (tf-idf) | TRAIN", "column": "OOD-GPT3"},
+    {"label": "OOD-REAL accuracy", "value": "76.8", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "RF-2gram (tf-idf) | TRAIN", "column": "OOD-REAL"},
+    {"label": "TECG accuracy", "value": "99.3", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "RF-2gram (tf-idf) | TRAIN", "column": "TECG"},
+    {"label": "TEST-CC accuracy", "value": "29.9", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "RF-2gram (tf-idf) | TRAIN", "column": "TEST-CC"}
+   ],
+   "spans": [{"text": "RF-2gram (tf-idf) TRAIN 90.8% 12.4% 76.8% 99.3% 29.9%", "pdf_page": 25}], "multi_page": false, "confidence": "high", "notes": ""},
+
+  {"id": "F31", "tier": "secondary", "tier_reason": "N-gram feature sensitivity analysis for Random Forest with bigrams trained on TRAIN + GPT3.", "answers_QUE": [], "supports": ["F5"], "section": "Appendix B.1", "statement": "Random Forest on TF-IDF bigrams trained on TRAIN + GPT3 achieved 87.7% accuracy on TEST, 96.8% on OOD-GPT3, 54.6% on OOD-REAL, 99.9% on TECG, and 44.0% on TEST-CC.",
+   "P": "Five test sets of arXiv papers (abstract, introduction, conclusion): TEST (8k), OOD-GPT3 (1k), OOD-REAL (4k), TECG (1k), TEST-CC (4k).",
+   "I": "scikit-learn Random Forest on 2-gram TF-IDF features (default hyperparameters), trained on TRAIN + GPT3 (17.2k papers).",
+   "R": "Ground-truth authorship labels (human-written arXiv papers versus machine-generated or ChatGPT-paraphrased papers).",
+   "D": "Whether a scientific paper's abstract, introduction, and conclusion are human-written or machine-generated/co-created.",
+   "T": "arXiv papers up to Nov 2022; Kaggle/generator sources accessed April 2023; ChatGPT Dec 2022 and gpt-3.5-turbo-0613.",
+   "context": "N-gram sensitivity ablation; highest bag-of-words accuracy on OOD-GPT3 (96.8%) and TEST-CC (44.0%).",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "87.7", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "RF-2gram (tf-idf) | TRAIN + GPT3", "column": "TEST"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "96.8", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "RF-2gram (tf-idf) | TRAIN + GPT3", "column": "OOD-GPT3"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "54.6", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "RF-2gram (tf-idf) | TRAIN + GPT3", "column": "OOD-REAL"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "99.9", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "RF-2gram (tf-idf) | TRAIN + GPT3", "column": "TECG"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "44.0", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "RF-2gram (tf-idf) | TRAIN + GPT3", "column": "TEST-CC"}
+   ],
+   "numbers": [
+    {"label": "TEST accuracy", "value": "87.7", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "RF-2gram (tf-idf) | TRAIN + GPT3", "column": "TEST"},
+    {"label": "OOD-GPT3 accuracy", "value": "96.8", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "RF-2gram (tf-idf) | TRAIN + GPT3", "column": "OOD-GPT3"},
+    {"label": "OOD-REAL accuracy", "value": "54.6", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "RF-2gram (tf-idf) | TRAIN + GPT3", "column": "OOD-REAL"},
+    {"label": "TECG accuracy", "value": "99.9", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "RF-2gram (tf-idf) | TRAIN + GPT3", "column": "TECG"},
+    {"label": "TEST-CC accuracy", "value": "44.0", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "RF-2gram (tf-idf) | TRAIN + GPT3", "column": "TEST-CC"}
+   ],
+   "spans": [{"text": "RF-2gram (tf-idf) TRAIN + GPT3 87.7% 96.8% 54.6% 99.9% 44.0%", "pdf_page": 25}], "multi_page": false, "confidence": "high", "notes": "Exceeds all 1-gram bag-of-words models on OOD-GPT3 (96.8%) and TEST-CC (44.0%, also exceeding LLMFE's 33.0% in Table 3), though page 9 text states 1-grams yielded the highest accuracy scores."},
+
+  {"id": "F32", "tier": "secondary", "tier_reason": "N-gram feature sensitivity analysis for Random Forest with bigrams trained on TRAIN-CG.", "answers_QUE": [], "supports": ["F6"], "section": "Appendix B.1", "statement": "Random Forest on TF-IDF bigrams trained on TRAIN-CG achieved 85.8% accuracy on TEST, 3.4% on OOD-GPT3, 88.8% on OOD-REAL, 44.1% on TECG, and 8.5% on TEST-CC.",
+   "P": "Five test sets of arXiv papers (abstract, introduction, conclusion): TEST (8k), OOD-GPT3 (1k), OOD-REAL (4k), TECG (1k), TEST-CC (4k).",
+   "I": "scikit-learn Random Forest on 2-gram TF-IDF features (default hyperparameters), trained on TRAIN-CG (14k papers, excluding ChatGPT).",
+   "R": "Ground-truth authorship labels (human-written arXiv papers versus machine-generated or ChatGPT-paraphrased papers).",
+   "D": "Whether a scientific paper's abstract, introduction, and conclusion are human-written or machine-generated/co-created.",
+   "T": "arXiv papers up to Nov 2022; Kaggle/generator sources accessed April 2023; ChatGPT Dec 2022 and gpt-3.5-turbo-0613.",
+   "context": "N-gram sensitivity ablation; OOD-GPT3, OOD-REAL, TECG, and TEST-CC are out-of-domain.",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "85.8", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "RF-2gram (tf-idf) | TRAIN-CG", "column": "TEST"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "3.4", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "RF-2gram (tf-idf) | TRAIN-CG", "column": "OOD-GPT3"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "88.8", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "RF-2gram (tf-idf) | TRAIN-CG", "column": "OOD-REAL"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "44.1", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "RF-2gram (tf-idf) | TRAIN-CG", "column": "TECG"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "8.5", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "RF-2gram (tf-idf) | TRAIN-CG", "column": "TEST-CC"}
+   ],
+   "numbers": [
+    {"label": "TEST accuracy", "value": "85.8", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "RF-2gram (tf-idf) | TRAIN-CG", "column": "TEST"},
+    {"label": "OOD-GPT3 accuracy", "value": "3.4", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "RF-2gram (tf-idf) | TRAIN-CG", "column": "OOD-GPT3"},
+    {"label": "OOD-REAL accuracy", "value": "88.8", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "RF-2gram (tf-idf) | TRAIN-CG", "column": "OOD-REAL"},
+    {"label": "TECG accuracy", "value": "44.1", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "RF-2gram (tf-idf) | TRAIN-CG", "column": "TECG"},
+    {"label": "TEST-CC accuracy", "value": "8.5", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "RF-2gram (tf-idf) | TRAIN-CG", "column": "TEST-CC"}
+   ],
+   "spans": [{"text": "RF-2gram (tf-idf) TRAIN-CG 85.8% 3.4% 88.8% 44.1% 8.5%", "pdf_page": 25}], "multi_page": false, "confidence": "high", "notes": ""},
+
+  {"id": "F33", "tier": "secondary", "tier_reason": "N-gram feature sensitivity analysis for Random Forest with unigrams and bigrams trained on TRAIN.", "answers_QUE": [], "supports": ["F4"], "section": "Appendix B.1", "statement": "Random Forest on TF-IDF unigrams and bigrams trained on TRAIN achieved 95.4% accuracy on TEST, 22.4% on OOD-GPT3, 87.8% on OOD-REAL, 93.8% on TECG, and 9.1% on TEST-CC.",
+   "P": "Five test sets of arXiv papers (abstract, introduction, conclusion): TEST (8k), OOD-GPT3 (1k), OOD-REAL (4k), TECG (1k), TEST-CC (4k).",
+   "I": "scikit-learn Random Forest on (1,2)-gram TF-IDF features (default hyperparameters), trained on TRAIN (16k papers).",
+   "R": "Ground-truth authorship labels (human-written arXiv papers versus machine-generated or ChatGPT-paraphrased papers).",
+   "D": "Whether a scientific paper's abstract, introduction, and conclusion are human-written or machine-generated/co-created.",
+   "T": "arXiv papers up to Nov 2022; Kaggle/generator sources accessed April 2023; ChatGPT Dec 2022 and gpt-3.5-turbo-0613.",
+   "context": "N-gram sensitivity ablation; OOD-GPT3, OOD-REAL, and TEST-CC are out-of-domain.",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "95.4", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "RF-(1,2)gram (tf-idf) | TRAIN", "column": "TEST"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "22.4", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "RF-(1,2)gram (tf-idf) | TRAIN", "column": "OOD-GPT3"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "87.8", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "RF-(1,2)gram (tf-idf) | TRAIN", "column": "OOD-REAL"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "93.8", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "RF-(1,2)gram (tf-idf) | TRAIN", "column": "TECG"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "9.1", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "RF-(1,2)gram (tf-idf) | TRAIN", "column": "TEST-CC"}
+   ],
+   "numbers": [
+    {"label": "TEST accuracy", "value": "95.4", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "RF-(1,2)gram (tf-idf) | TRAIN", "column": "TEST"},
+    {"label": "OOD-GPT3 accuracy", "value": "22.4", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "RF-(1,2)gram (tf-idf) | TRAIN", "column": "OOD-GPT3"},
+    {"label": "OOD-REAL accuracy", "value": "87.8", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "RF-(1,2)gram (tf-idf) | TRAIN", "column": "OOD-REAL"},
+    {"label": "TECG accuracy", "value": "93.8", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "RF-(1,2)gram (tf-idf) | TRAIN", "column": "TECG"},
+    {"label": "TEST-CC accuracy", "value": "9.1", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "RF-(1,2)gram (tf-idf) | TRAIN", "column": "TEST-CC"}
+   ],
+   "spans": [{"text": "RF-(1,2)gram (tf-idf) TRAIN 95.4% 22.4% 87.8% 93.8% 9.1%", "pdf_page": 25}], "multi_page": false, "confidence": "high", "notes": ""},
+
+  {"id": "F34", "tier": "secondary", "tier_reason": "N-gram feature sensitivity analysis for Random Forest with unigrams and bigrams trained on TRAIN + GPT3.", "answers_QUE": [], "supports": ["F5"], "section": "Appendix B.1", "statement": "Random Forest on TF-IDF unigrams and bigrams trained on TRAIN + GPT3 achieved 93.8% accuracy on TEST, 96.0% on OOD-GPT3, 66.6% on OOD-REAL, 100.0% on TECG, and 19.7% on TEST-CC.",
+   "P": "Five test sets of arXiv papers (abstract, introduction, conclusion): TEST (8k), OOD-GPT3 (1k), OOD-REAL (4k), TECG (1k), TEST-CC (4k).",
+   "I": "scikit-learn Random Forest on (1,2)-gram TF-IDF features (default hyperparameters), trained on TRAIN + GPT3 (17.2k papers).",
+   "R": "Ground-truth authorship labels (human-written arXiv papers versus machine-generated or ChatGPT-paraphrased papers).",
+   "D": "Whether a scientific paper's abstract, introduction, and conclusion are human-written or machine-generated/co-created.",
+   "T": "arXiv papers up to Nov 2022; Kaggle/generator sources accessed April 2023; ChatGPT Dec 2022 and gpt-3.5-turbo-0613.",
+   "context": "N-gram sensitivity ablation; OOD-REAL and TEST-CC are out-of-domain.",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "93.8", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "RF-(1,2)gram (tf-idf) | TRAIN + GPT3", "column": "TEST"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "96.0", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "RF-(1,2)gram (tf-idf) | TRAIN + GPT3", "column": "OOD-GPT3"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "66.6", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "RF-(1,2)gram (tf-idf) | TRAIN + GPT3", "column": "OOD-REAL"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "100.0", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "RF-(1,2)gram (tf-idf) | TRAIN + GPT3", "column": "TECG"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "19.7", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "RF-(1,2)gram (tf-idf) | TRAIN + GPT3", "column": "TEST-CC"}
+   ],
+   "numbers": [
+    {"label": "TEST accuracy", "value": "93.8", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "RF-(1,2)gram (tf-idf) | TRAIN + GPT3", "column": "TEST"},
+    {"label": "OOD-GPT3 accuracy", "value": "96.0", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "RF-(1,2)gram (tf-idf) | TRAIN + GPT3", "column": "OOD-GPT3"},
+    {"label": "OOD-REAL accuracy", "value": "66.6", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "RF-(1,2)gram (tf-idf) | TRAIN + GPT3", "column": "OOD-REAL"},
+    {"label": "TECG accuracy", "value": "100.0", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "RF-(1,2)gram (tf-idf) | TRAIN + GPT3", "column": "TECG"},
+    {"label": "TEST-CC accuracy", "value": "19.7", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "RF-(1,2)gram (tf-idf) | TRAIN + GPT3", "column": "TEST-CC"}
+   ],
+   "spans": [{"text": "RF-(1,2)gram (tf-idf) TRAIN + GPT3 93.8% 96.0% 66.6% 100.0% 19.7%", "pdf_page": 25}], "multi_page": false, "confidence": "high", "notes": "Tied highest on TECG (100.0%) in Table A2."},
+
+  {"id": "F35", "tier": "secondary", "tier_reason": "N-gram feature sensitivity analysis for Random Forest with unigrams and bigrams trained on TRAIN-CG.", "answers_QUE": [], "supports": ["F6"], "section": "Appendix B.1", "statement": "Random Forest on TF-IDF unigrams and bigrams trained on TRAIN-CG achieved 87.8% accuracy on TEST, 1.9% on OOD-GPT3, 96.8% on OOD-REAL, 43.8% on TECG, and 1.1% on TEST-CC.",
+   "P": "Five test sets of arXiv papers (abstract, introduction, conclusion): TEST (8k), OOD-GPT3 (1k), OOD-REAL (4k), TECG (1k), TEST-CC (4k).",
+   "I": "scikit-learn Random Forest on (1,2)-gram TF-IDF features (default hyperparameters), trained on TRAIN-CG (14k papers, excluding ChatGPT).",
+   "R": "Ground-truth authorship labels (human-written arXiv papers versus machine-generated or ChatGPT-paraphrased papers).",
+   "D": "Whether a scientific paper's abstract, introduction, and conclusion are human-written or machine-generated/co-created.",
+   "T": "arXiv papers up to Nov 2022; Kaggle/generator sources accessed April 2023; ChatGPT Dec 2022 and gpt-3.5-turbo-0613.",
+   "context": "N-gram sensitivity ablation; OOD-GPT3, OOD-REAL, TECG, and TEST-CC are out-of-domain.",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "87.8", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "RF-(1,2)gram (tf-idf) | TRAIN-CG", "column": "TEST"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "1.9", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "RF-(1,2)gram (tf-idf) | TRAIN-CG", "column": "OOD-GPT3"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "96.8", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "RF-(1,2)gram (tf-idf) | TRAIN-CG", "column": "OOD-REAL"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "43.8", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "RF-(1,2)gram (tf-idf) | TRAIN-CG", "column": "TECG"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "1.1", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "RF-(1,2)gram (tf-idf) | TRAIN-CG", "column": "TEST-CC"}
+   ],
+   "numbers": [
+    {"label": "TEST accuracy", "value": "87.8", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "RF-(1,2)gram (tf-idf) | TRAIN-CG", "column": "TEST"},
+    {"label": "OOD-GPT3 accuracy", "value": "1.9", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "RF-(1,2)gram (tf-idf) | TRAIN-CG", "column": "OOD-GPT3"},
+    {"label": "OOD-REAL accuracy", "value": "96.8", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "RF-(1,2)gram (tf-idf) | TRAIN-CG", "column": "OOD-REAL"},
+    {"label": "TECG accuracy", "value": "43.8", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "RF-(1,2)gram (tf-idf) | TRAIN-CG", "column": "TECG"},
+    {"label": "TEST-CC accuracy", "value": "1.1", "unit": "%", "pdf_page": 25, "table_or_figure": "Table A2", "row": "RF-(1,2)gram (tf-idf) | TRAIN-CG", "column": "TEST-CC"}
+   ],
+   "spans": [{"text": "RF-(1,2)gram (tf-idf) TRAIN-CG 87.8% 1.9% 96.8% 43.8% 1.1%", "pdf_page": 25}], "multi_page": false, "confidence": "high", "notes": ""},
+
+  {"id": "F36", "tier": "secondary", "tier_reason": "Reports intermediate feature-engineering and consolidation statistics underlying LLMFE.", "answers_QUE": [], "supports": ["F16", "F19"], "section": "Methods", "statement": "LLMFE feature engineering across 100 real-fake paper pairs generated 884 candidate features, which agglomerative clustering at cosine distance threshold 0.05 consolidated into 83 final features.",
+   "P": "100 contrastive pairs of one real arXiv paper and one machine-generated paper.",
+   "I": "OpenAI gpt-3.5-turbo-0613 (temp 0.7) for feature generation and text-embedding-ada-002 with SciPy average-linkage cosine clustering.",
+   "R": "Manual inspection of the cluster dendrogram to balance deduplication and semantic diversity.",
+   "D": "Human-understandable features distinguishing real from fake scientific papers.",
+   "T": "gpt-3.5-turbo-0613 (June 2023) and text-embedding-ada-002.",
+   "context": "Feature engineering and consolidation stages of LLMFE.",
+   "metrics": [],
+   "numbers": [
+    {"label": "Contrastive paper pairs (n_pairs)", "value": "100", "unit": "pairs", "pdf_page": 11, "table_or_figure": "Section 4.2.7 text", "row": "Not reported", "column": "Not reported"},
+    {"label": "Extracted candidate features", "value": "884", "unit": "features", "pdf_page": 11, "table_or_figure": "Section 4.2.7 text", "row": "Not reported", "column": "Not reported"},
+    {"label": "Cosine distance threshold (d_thres)", "value": "0.05", "unit": "none", "pdf_page": 12, "table_or_figure": "Section 4.2.7 text", "row": "Not reported", "column": "Not reported"},
+    {"label": "Consolidated final features", "value": "83", "unit": "features", "pdf_page": 12, "table_or_figure": "Section 4.2.7 text", "row": "Not reported", "column": "Not reported"}
+   ],
+   "spans": [{"text": "We set n_pairs=100 and obtained 884 features from the Feature Engineering step.", "pdf_page": 11}, {"text": "We chose d_thres=0.05 as this resulted in a convenient balance between de-duplication and semantic feature diversity, yielding a final set of 83 features.", "pdf_page": 12}], "multi_page": true, "confidence": "high", "notes": "Dendrogram extract shown in Figure A3 (p. 26)."},
+
+  {"id": "F37", "tier": "secondary", "tier_reason": "Failure analysis diagnosing high-recall bias behind RoBERTa's strong TEST-CC performance.", "answers_QUE": [], "supports": ["F10", "F11"], "section": "Results", "statement": "RoBERTa trained on TRAIN + GPT3 exhibits a high-recall bias toward predicting fake, achieving 75.0% accuracy on TEST-CC and 100.0% on fake-only sets (OOD-GPT3, TECG) while dropping to 65.7% on TEST and 29.1% on OOD-REAL.",
+   "P": "Five test sets of arXiv papers (abstract, introduction, conclusion): TEST (8k), OOD-GPT3 (1k), OOD-REAL (4k), TECG (1k), TEST-CC (4k).",
+   "I": "Three separate RoBERTa-base (125M) section classifiers combined by majority vote, fine-tuned on TRAIN + GPT3.",
+   "R": "Comparison of accuracy on fake-only datasets (OOD-GPT3, TECG, TEST-CC) versus datasets containing real papers (TEST, OOD-REAL).",
+   "D": "Class-prediction bias (high recall for fake at the expense of real-paper specificity).",
+   "T": "arXiv papers up to Nov 2022; roberta-base accessed 24 April 2023.",
+   "context": "Qualifies RoBERTa's top accuracy on TEST-CC.",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "75.0", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "RoBERTa (our) | TRAIN + GPT3", "column": "TEST-CC"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "100.0", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "RoBERTa (our) | TRAIN + GPT3", "column": "OOD-GPT3"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "100.0", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "RoBERTa (our) | TRAIN + GPT3", "column": "TECG"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "65.7", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "RoBERTa (our) | TRAIN + GPT3", "column": "TEST"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "29.1", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "RoBERTa (our) | TRAIN + GPT3", "column": "OOD-REAL"}
+   ],
+   "numbers": [
+    {"label": "TEST-CC accuracy", "value": "75.0", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "RoBERTa (our) | TRAIN + GPT3", "column": "TEST-CC"},
+    {"label": "OOD-GPT3 accuracy", "value": "100.0", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "RoBERTa (our) | TRAIN + GPT3", "column": "OOD-GPT3"},
+    {"label": "TECG accuracy", "value": "100.0", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "RoBERTa (our) | TRAIN + GPT3", "column": "TECG"},
+    {"label": "TEST accuracy", "value": "65.7", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "RoBERTa (our) | TRAIN + GPT3", "column": "TEST"},
+    {"label": "OOD-REAL accuracy", "value": "29.1", "unit": "%", "pdf_page": 12, "table_or_figure": "Table 3", "row": "RoBERTa (our) | TRAIN + GPT3", "column": "OOD-REAL"}
+   ],
+   "spans": [{"text": "RoBERTa still achieves an accuracy of 75%, which is remarkable given that many examples only contain a relatively low share of machine-generated text. This seems to be due to a high-recall bias of the trained RoBERTa model, which achieves comparatively high accuracy scores on datasets that only contain fake papers (i.e., OOD-GPT3, TECG) but lower scores on the remaining datasets that also contain real papers.", "pdf_page": 12}], "multi_page": false, "confidence": "high", "notes": ""},
+
+  {"id": "F38", "tier": "tertiary", "tier_reason": "Descriptive corpus statistics for the newly constructed IDMGSP benchmark dataset.", "answers_QUE": [], "supports": [], "section": "Methods", "statement": "The benchmark dataset contains 33k scientific papers totaling 28.5M tokens, comprising 16k real arXiv papers (16.6M tokens), 13k fake papers from SCIgen, GPT-2, Galactica, ChatGPT, and GPT-3 (8.4M tokens), and 4k co-created ChatGPT-paraphrased papers (3.5M tokens).",
+   "P": "33k scientific paper documents (abstract, introduction, conclusion) derived from arXiv papers and five text generators plus ChatGPT paraphrasing.",
+   "I": "SCIgen, fine-tuned GPT-2 base (124M), Galactica base (1.3B), ChatGPT (Dec 2022), fine-tuned GPT-3 (text-curie-001, 6.7B), and gpt-3.5-turbo-0613 paraphraser.",
+   "R": "Human-written arXiv papers published up to November 2022 (12k parsing 1 and 4k parsing 2).",
+   "D": "Corpus size and token volume across human-written, machine-generated, and co-created sources.",
+   "T": "arXiv papers up to Nov 2022; Kaggle/models accessed April 2023; ChatGPT Dec 2022 and gpt-3.5-turbo-0613.",
+   "context": "Dataset released publicly as tum-nlp/IDMGSP.",
+   "metrics": [],
+   "numbers": [
+    {"label": "Total papers", "value": "33k", "unit": "papers", "pdf_page": 4, "table_or_figure": "Table 1", "row": "Total", "column": "Quantity"},
+    {"label": "Total tokens", "value": "28.5M", "unit": "tokens", "pdf_page": 4, "table_or_figure": "Table 1", "row": "Total", "column": "Tokens"},
+    {"label": "Total real papers", "value": "16k", "unit": "papers", "pdf_page": 4, "table_or_figure": "Table 1", "row": "Total real (extraction)", "column": "Quantity"},
+    {"label": "Total real tokens", "value": "16.6M", "unit": "tokens", "pdf_page": 4, "table_or_figure": "Table 1", "row": "Total real (extraction)", "column": "Tokens"},
+    {"label": "Total fake papers", "value": "13k", "unit": "papers", "pdf_page": 4, "table_or_figure": "Table 1", "row": "Total fake (generators)", "column": "Quantity"},
+    {"label": "Total fake tokens", "value": "8.4M", "unit": "tokens", "pdf_page": 4, "table_or_figure": "Table 1", "row": "Total fake (generators)", "column": "Tokens"},
+    {"label": "Total co-created papers", "value": "4k", "unit": "papers", "pdf_page": 4, "table_or_figure": "Table 1", "row": "Total co-created (paraphrased)", "column": "Quantity"},
+    {"label": "Total co-created tokens", "value": "3.5M", "unit": "tokens", "pdf_page": 4, "table_or_figure": "Table 1", "row": "Total co-created (paraphrased)", "column": "Tokens"}
+   ],
+   "spans": [{"text": "Total real (extraction) 16 k 16.6 M", "pdf_page": 4}, {"text": "Total fake (generators) 13 k 8.4 M", "pdf_page": 4}, {"text": "Total co-created (paraphrased) 4 k 3.5 M", "pdf_page": 4}, {"text": "Total 33 k 28.5 M", "pdf_page": 4}], "multi_page": false, "confidence": "high", "notes": "Internal discrepancy noted: Table 1 (p. 4) lists 1k GPT-3 (fake) papers, whereas Table 2 (p. 8) uses 1.2k GPT-3 papers in TRAIN + GPT3 and 1k in OOD-GPT3."},
+
+  {"id": "F39", "tier": "tertiary", "tier_reason": "Descriptive linguistic comparison of readability metrics across generators and real papers.", "answers_QUE": [], "supports": [], "section": "Results", "statement": "Flesch–Kincaid Grade Level and Gunning Fog readability distributions show that machine-generated papers are representative of real papers, with a slight increase in writing sophistication from SCIgen and GPT-2 to ChatGPT and GPT-3 and Galactica as the median.",
+   "P": "Real arXiv papers, machine-generated papers (SCIgen, GPT-2, Galactica, ChatGPT, GPT-3), and co-created papers (CC).",
+   "I": "py-readability-metrics computing Flesch–Kincaid Grade Level and Gunning Fog scores.",
+   "R": "Readability distributions of real human-written arXiv papers.",
+   "D": "Technical difficulty and readability of machine-generated versus human-written scientific papers.",
+   "T": "arXiv papers up to Nov 2022; generators run in 2023.",
+   "context": "Distributions plotted in Figure 6 without numeric summary tables.",
+   "metrics": [],
+   "numbers": [],
+   "spans": [{"text": "The comparison confirms our observation that our machine-generated papers are representative of real papers with a slight increase in writing sophistication from SCIgen and GPT-2 to ChatGPT and GPT-3 generators, with Galactica being the median.", "pdf_page": 14}], "multi_page": false, "confidence": "high", "notes": "Only violin plots are presented in Figure 6 (p. 14); exact numerical means and medians are not reported."},
+
+  {"id": "F40", "tier": "tertiary", "tier_reason": "Descriptive corpus analysis comparing section token lengths across generators and real papers.", "answers_QUE": [], "supports": [], "section": "Results", "statement": "Machine-generated abstract, introduction, and conclusion sections are on average shorter and less varied in token length than real paper sections across generators, except GPT-2 abstracts and conclusions which are slightly longer than real ones on average.",
+   "P": "Real arXiv papers, machine-generated papers (SCIgen, GPT-2, Galactica, ChatGPT, GPT-3), and co-created papers (CC).",
+   "I": "Section token-count distributions across five text generators and ChatGPT paraphrasing.",
+   "R": "Section token-count distributions of real arXiv papers.",
+   "D": "Length and length variability of generated scientific paper sections compared with human-written sections.",
+   "T": "arXiv papers up to Nov 2022; generators run in 2023.",
+   "context": "Distributions plotted in Figure 7 without numeric summary tables.",
+   "metrics": [],
+   "numbers": [],
+   "spans": [{"text": "On average, machine-generated sections from all generators are shorter than sections from real papers—the only exception being abstracts and conclusions generated by GPT-2, which are slightly longer than real abstracts and conclusions, on average. For most generators, we also see less length variety compared to real papers.", "pdf_page": 15}], "multi_page": false, "confidence": "high", "notes": "Only boxplots are presented in Figure 7 (p. 15); exact numerical token-count statistics are not reported."},
+
+  {"id": "F41", "tier": "tertiary", "tier_reason": "Descriptive analysis of length-constraint adherence when ChatGPT paraphrases real scientific paper sections.", "answers_QUE": [], "supports": [], "section": "Results", "statement": "When paraphrasing real paper sections to create co-created papers, ChatGPT produced abstracts of roughly the same length as originals but often significantly shorter introductions and conclusions despite prompts requesting similar length or exact word count.",
+   "P": "4k real arXiv papers from TEST whose abstract, introduction, and conclusion sections were paraphrased.",
+   "I": "OpenAI gpt-3.5-turbo-0613 (temperature 1.0) prompted per section to paraphrase with similar length or exact word count.",
+   "R": "Original token counts of the corresponding human-written arXiv paper sections.",
+   "D": "Adherence to length constraints during LLM paraphrasing of scientific text.",
+   "T": "arXiv papers up to Nov 2022; gpt-3.5-turbo-0613 (June 2023).",
+   "context": "Scatterplots shown in Figure 8 (p. 16).",
+   "metrics": [],
+   "numbers": [],
+   "spans": [{"text": "While paraphrased abstracts have roughly the same length as their originals, paraphrased introductions, and conclusions sections are often significantly shorter, as shown in Figure 8. We conclude that ChatGPT does not reliably follow length constraints when confronted with a paraphrasing task on longer texts.", "pdf_page": 15}], "multi_page": true, "confidence": "high", "notes": "Visualized in Figure 8 on page 16; exact numerical compression ratios are not reported."}
+ ],
+ "caveats": [
+  {"id": "V1", "section": "Methods", "text": "Although arXiv papers published after November 2022 were excluded to avoid ChatGPT leakage, a small number of earlier papers in the real dataset could still be machine-generated.", "applies_to": ["F1", "F2", "F3", "F4", "F5", "F6", "F7", "F8", "F9", "F10", "F11", "F12", "F13", "F14", "F15", "F16", "F38"], "span": {"text": "While it is still possible that some of the remaining papers were machine-generated, we deem this to be highly unlikely and only affect a negligibly small number of papers, if at all, given the lower accessibility and quality of generators before ChatGPT.", "pdf_page": 5}},
+  {"id": "V2", "section": "Results", "text": "Limited OpenAI API credits and computing resources restricted GPT-3 training to TRAIN-SUB (excluding TRAIN + GPT3 and TRAIN-CG), prevented evaluating GPT-3 and DetectGPT on TEST-CC, and prevented generating LIME/SHAP explanations for GPT-3.", "applies_to": ["F13", "F14", "F18"], "span": {"text": "We exclude experiments entailing training GPT-3 on TRAIN + GPT3 and TRAIN-CG due to limited OpenAI API credits.", "pdf_page": 12}},
+  {"id": "V3", "section": "Results", "text": "Due to OpenAI API limitations, all ChatGPT prompting styles and LLMFE were evaluated on randomly sampled subsets of only 100 papers per test set rather than the full test splits.", "applies_to": ["F15", "F16", "F20", "F22", "F23"], "span": {"text": "Due to API limitations, we classify only 100 randomly sampled papers from each test set using each of the four prompting styles.", "pdf_page": 10}},
+  {"id": "V4", "section": "Limitations and Future Work", "text": "Due to PDF parsing complexity and computational constraints, the benchmark and all experiments are restricted to three fixed sections (abstract, introduction, conclusion) rather than complete papers.", "applies_to": ["F1", "F2", "F3", "F4", "F5", "F6", "F7", "F8", "F9", "F10", "F11", "F12", "F13", "F14", "F15", "F16", "F17", "F18", "F19", "F38"], "span": {"text": "Due to the complexity of parsing PDFs, we are currently limited to specific sections (abstract, introduction, conclusion) instead of complete papers. Moreover, processing entire publications would require substantial computational efforts.", "pdf_page": 16}},
+  {"id": "V5", "section": "Limitations and Future Work", "text": "Other zero-shot detectors such as GPTZero could not be evaluated because they were not available for experiments at scale at the time of writing.", "applies_to": ["F14"], "span": {"text": "Beyond DetectGPT [18], other zero-shot text detectors such as GPTZero (https://gptzero.me) (accessed on 31 July 2023) present promising solutions worth testing on our benchmark dataset. However, at the time of writing, such solutions are not available for experiments at scale.", "pdf_page": 16}},
+  {"id": "V6", "section": "Discussion", "text": "Machine-generated paper detectors and the benchmark dataset remain vulnerable to potential adversarial attacks and dataset biases.", "applies_to": ["F1", "F2", "F3", "F4", "F5", "F6", "F7", "F8", "F9", "F10", "F11", "F12", "F13", "F14", "F15", "F16", "F38"], "span": {"text": "However, potential challenges include adversarial attacks and dataset biases [72,73]. It is essential to develop robust countermeasures and strive for a diverse, representative dataset.", "pdf_page": 16}}
+ ],
+ "claims": [
+  {"id": "C1", "section": "Results", "text": "Distinguishing real from fake scientific papers is easy to learn in-domain when trained on comparable papers, but classifier accuracy drops sharply on out-of-domain generators such as GPT-3 curie.", "answers_QUE": ["Q1", "Q2", "Q3", "Q4"], "supports": ["F1", "F4", "F7", "F10", "F13"], "span": {"text": "Our simplest models, LR and RF, already achieve accuracy scores greater than 90% on the TEST dataset, suggesting that the classification task of distinguishing real and fake scientific papers is rather easy to learn if trained on comparable scientific papers. However, evaluated against out-of-domain scientific papers, accuracy scores drop significantly.", "pdf_page": 12}},
+  {"id": "C2", "section": "Results", "text": "All tested detectors except RoBERTa perform poorly on human–machine co-created papers, and including ChatGPT or GPT-3 papers in training improves co-created paper detection.", "answers_QUE": ["Q2", "Q4"], "supports": ["F1", "F2", "F3", "F4", "F5", "F6", "F7", "F8", "F9", "F10", "F11", "F12", "F15", "F16", "F37"], "span": {"text": "All models, except RoBERTa, perform poorly when detecting human–machine co-created papers (TEST-CC). Seeing papers generated by ChatGPT and GPT-3 during training each noticeably improves the detection accuracy for all models, presumably because these examples are most similar to the ChatGPT-paraphrased papers that are part of the TEST-CC dataset.", "pdf_page": 12}},
+  {"id": "C3", "section": "Results", "text": "Non-fine-tuned detectors (DetectGPT and ChatGPT) perform noticeably worse than fine-tuned classifiers, while systematic prompting and high-level feature extraction in LLMFE substantially improve ChatGPT's detection abilities on all test sets except OOD-REAL.", "answers_QUE": ["Q1", "Q2", "Q3", "Q4"], "supports": ["F14", "F15", "F16"], "span": {"text": "Models that were not fine-tuned to the classification task, DetectGPT and ChatGPT, perform noticeably worse than the fine-tuned models. Our ChatGPT-based LLMFE outperforms ChatGPT on all test datasets except OOD-REAL, indicating that LLM’s detection abilities can be enhanced with a systematic prompting approach and guidance.", "pdf_page": 13}},
+  {"id": "C4", "section": "Results", "text": "Strong classifier performance on differently parsed real papers (OOD-REAL) indicates that models are not exploiting spurious PDF parsing artifacts.", "answers_QUE": ["Q2", "Q4"], "supports": ["F1", "F2", "F3", "F4", "F5", "F6", "F7", "F8", "F9", "F12", "F13", "F15", "F16"], "span": {"text": "The overall good results on OOD-REAL—i.e., real paper processed with a different parser—indicate that our models are not exploiting any spurious artifact introduced during the parsing procedure.", "pdf_page": 13}},
+  {"id": "C5", "section": "Results", "text": "ChatGPT does not reliably follow length constraints when paraphrasing longer scientific text sections.", "answers_QUE": ["Q5"], "supports": ["F41"], "span": {"text": "We conclude that ChatGPT does not reliably follow length constraints when confronted with a paraphrasing task on longer texts.", "pdf_page": 15}},
+  {"id": "C6", "section": "Conclusions", "text": "Baseline detection models achieve varying degrees of success—performing remarkably well on specific in-domain subsets while struggling with out-of-domain data—underscoring the need for more robust detection methods.", "answers_QUE": ["Q1", "Q2", "Q3", "Q4"], "supports": ["F1", "F2", "F3", "F4", "F5", "F6", "F7", "F8", "F9", "F10", "F11", "F12", "F13", "F14", "F15", "F16"], "span": {"text": "The results demonstrated varying degrees of success, with some models showing remarkable performance on specific subsets while sometimes struggling with out-of-domain data.", "pdf_page": 17}}
+ ],
+ "not_reported": [
+  "Precision, recall, F1 score, ROC-AUC, and confusion matrices for all classifiers (only accuracy is reported)",
+  "Confidence intervals, variance across random seeds, and statistical significance tests comparing classifiers",
+  "Inference time, latency, and throughput per paper for detectors",
+  "Exact API or compute cost (USD or tokens billed) for paper generation, fine-tuning, and classification",
+  "Exact count or proportion of 'unknown' refusals under ChatGPT Chain-of-Thought prompting",
+  "Distribution of arXiv scientific fields/categories across dataset splits",
+  "Exact numerical summary statistics (means, medians, standard deviations) for Flesch-Kincaid, Gunning Fog, and section token-length distributions",
+  "Performance of fine-tuned GPT-3 and DetectGPT on TEST-CC (co-created papers)",
+  "Performance of fine-tuned GPT-3 trained on TRAIN + GPT3 or TRAIN-CG",
+  "Resolution of the GPT-3 fake paper count discrepancy between Table 1 (1k) and Table 2 (1.2k in TRAIN + GPT3 plus 1k in OOD-GPT3)"
+ ]
+}

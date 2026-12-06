@@ -1,0 +1,1871 @@
+[
+ {
+  "ck": "Jiang-et-al-2024-CONSORT-TM-Text-classification-",
+  "id": "F1",
+  "tier": "primary",
+  "statement": "Over 5-fold cross-validation on 50 RCT articles, baseline PubMedBERT using target sentences alone achieved 0.66 (SD 0.03) precision, 0.64 (SD 0.04) recall, 0.65 (SD 0.03) micro-F1, 0.59 (SD 0.02) macro-F1, and 0.94 (SD 0.01) AUC.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9841764336475894,
+    "fidelity": 0.9873926686006911,
+    "numbers_in_source": 0.9964526725787594,
+    "table_cell_matches": 0.9864901372831584,
+    "_tokens": 1108
+   },
+   "liquid": {
+    "relevancy": 0.9255334083483534,
+    "fidelity": 0.9528232557911299,
+    "numbers_in_source": 0.982007857882663,
+    "table_cell_matches": 0.924732767515995,
+    "_tokens": 1013
+   },
+   "baseten": {
+    "relevancy": 0.9706877692486436,
+    "fidelity": 0.9770226300899744,
+    "numbers_in_source": 0.9046505351008906,
+    "table_cell_matches": 0.9046505351008906,
+    "_tokens": 1281
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.96,
+    "fidelity": 0.972,
+    "numbers_in_source": 0.961,
+    "table_cell_matches": 0.939
+   },
+   "score": 0.939,
+   "spread": 0.092
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2024-CONSORT-TM-Text-classification-/crops/F1.png",
+  "sol": {
+   "id": "F1",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Five-fold cross-validation, the corpus of 50 RCT articles, and the use of target sentences alone.",
+   "reason": "The full highlighted Baseline PubMedBERT [A] row matches the quote and all five reported metric values and standard deviations, and the finding makes no directional comparison."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Jiang-et-al-2024-CONSORT-TM-Text-classification-",
+  "id": "F2",
+  "tier": "primary",
+  "statement": "Prepending innermost section headers to baseline PubMedBERT significantly improved performance (McNemar's test p < 0.0001), achieving 0.69 (SD 0.03) precision, 0.66 (SD 0.04) recall, 0.68 (SD 0.03) micro-F1, 0.60 (SD 0.02) macro-F1, and 0.95 (SD 0.01) AUC.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.990020760126847,
+    "fidelity": 0.9757426447816142,
+    "numbers_in_source": 0.9950308044208133,
+    "table_cell_matches": 0.9814767693897487,
+    "_tokens": 1128
+   },
+   "liquid": {
+    "relevancy": 0.9098614678986585,
+    "fidelity": 0.9019840695403523,
+    "numbers_in_source": 0.9784313262048653,
+    "table_cell_matches": 0.9591368234671851,
+    "_tokens": 1020
+   },
+   "baseten": {
+    "relevancy": 0.9890130573694068,
+    "fidelity": 0.9770226300899744,
+    "numbers_in_source": 0.8519528019683106,
+    "table_cell_matches": 0.8519528019683106,
+    "_tokens": 1303
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.963,
+    "fidelity": 0.952,
+    "numbers_in_source": 0.942,
+    "table_cell_matches": 0.931
+   },
+   "score": 0.931,
+   "spread": 0.143
+  },
+  "why_vision": [
+   "flagged: number_not_in_pdf_text"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2024-CONSORT-TM-Text-classification-/crops/F2.png",
+  "sol": {
+   "id": "F2",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": false,
+   "overall": "cannot_verify",
+   "unseen": "The baseline scores and the caption defining the asterisk and reporting McNemar’s p < 0.0001.",
+   "reason": "The full quoted row and all five metric–SD pairs match, but the row alone does not establish a statistically significant improvement over baseline."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Jiang-et-al-2024-CONSORT-TM-Text-classification-",
+  "id": "F3",
+  "tier": "primary",
+  "statement": "Prepending outermost section headers to baseline PubMedBERT significantly improved performance (McNemar's test p < 0.0001), achieving 0.70 (SD 0.04) precision, 0.67 (SD 0.04) recall, 0.69 (SD 0.04) micro-F1, 0.62 (SD 0.01) macro-F1, and 0.95 (SD 0.01) AUC.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9884457341410698,
+    "fidelity": 0.9744881862603514,
+    "numbers_in_source": 0.9954649578376112,
+    "table_cell_matches": 0.9820485576810892,
+    "_tokens": 1128
+   },
+   "liquid": {
+    "relevancy": 0.8978194776494809,
+    "fidelity": 0.8667675105929582,
+    "numbers_in_source": 0.9707615360197982,
+    "table_cell_matches": 0.9528232399335145,
+    "_tokens": 1020
+   },
+   "baseten": {
+    "relevancy": 0.9770226300899744,
+    "fidelity": 0.9740426428022031,
+    "numbers_in_source": 0.8519528019683106,
+    "table_cell_matches": 0.8354835371034369,
+    "_tokens": 1303
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.954,
+    "fidelity": 0.938,
+    "numbers_in_source": 0.939,
+    "table_cell_matches": 0.923
+   },
+   "score": 0.923,
+   "spread": 0.147
+  },
+  "why_vision": [
+   "flagged: number_not_in_pdf_text"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2024-CONSORT-TM-Text-classification-/crops/F3.png",
+  "sol": {
+   "id": "F3",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The baseline PubMedBERT results and the Table 2 caption reporting McNemar’s test p < 0.0001.",
+   "reason": "The complete highlighted row matches the quote and all five metric values and standard deviations attributed to it."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Jiang-et-al-2024-CONSORT-TM-Text-classification-",
+  "id": "F4",
+  "tier": "primary",
+  "statement": "Prepending all nested section headers to PubMedBERT significantly outperformed baseline (p < 0.0001) and single-header variants, yielding 0.71 (SD 0.02) precision, 0.69 (SD 0.04) recall, 0.70 (SD 0.03) micro-F1, 0.63 (SD 0.03) macro-F1, and 0.96 (SD 0.00) AUC.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9889930598308214,
+    "fidelity": 0.8891275778736447,
+    "numbers_in_source": 0.9933658294539776,
+    "table_cell_matches": 0.9832719557475775,
+    "_tokens": 1150
+   },
+   "liquid": {
+    "relevancy": 0.8978194452860394,
+    "fidelity": 0.6819920731984267,
+    "numbers_in_source": 0.9553544005013258,
+    "table_cell_matches": 0.9709251534982377,
+    "_tokens": 1053
+   },
+   "baseten": {
+    "relevancy": 0.9890130573694068,
+    "fidelity": 0.9465966702001757,
+    "numbers_in_source": 0.9149009549929797,
+    "table_cell_matches": 0.9046505351008906,
+    "_tokens": 1336
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.959,
+    "fidelity": 0.839,
+    "numbers_in_source": 0.955,
+    "table_cell_matches": 0.953
+   },
+   "score": 0.839,
+   "spread": 0.265
+  },
+  "why_vision": [
+   "flagged: number_not_in_pdf_text"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2024-CONSORT-TM-Text-classification-/crops/F4.png",
+  "sol": {
+   "id": "F4",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not show the baseline or single-header rows, the caption reporting McNemar’s p < 0.0001, or the model name PubMedBERT.",
+   "reason": "The complete highlighted row matches the quote and all five metric values with their standard deviations; the comparison and its significance are not independently verifiable from this row."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Jiang-et-al-2024-CONSORT-TM-Text-classification-",
+  "id": "F5",
+  "tier": "primary",
+  "statement": "Adding absolute sentence position embeddings to PubMedBERT with all section headers yielded 0.72 (SD 0.03) precision, 0.69 (SD 0.03) recall, 0.71 (SD 0.03) micro-F1, 0.62 (SD 0.03) macro-F1, and 0.95 (SD 0.00) AUC (p < 0.0001 vs baseline), without improving overall results over section headers alone.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9805552841016942,
+    "fidelity": 0.9159510191259623,
+    "numbers_in_source": 0.9926137821833806,
+    "table_cell_matches": 0.9799506053693335,
+    "_tokens": 1110
+   },
+   "liquid": {
+    "relevancy": 0.9189035143750847,
+    "fidelity": 0.9345473896976751,
+    "numbers_in_source": 0.9813847724219231,
+    "table_cell_matches": 0.8988750644761276,
+    "_tokens": 1018
+   },
+   "baseten": {
+    "relevancy": 0.9840936082881853,
+    "fidelity": 0.9241418199787566,
+    "numbers_in_source": 0.9241418199787566,
+    "table_cell_matches": 0.8670357598021706,
+    "_tokens": 1298
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.961,
+    "fidelity": 0.925,
+    "numbers_in_source": 0.966,
+    "table_cell_matches": 0.915
+   },
+   "score": 0.915,
+   "spread": 0.113
+  },
+  "why_vision": [
+   "flagged: multi_page,number_not_in_pdf_text"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2024-CONSORT-TM-Text-classification-/crops/F5.png",
+  "sol": {
+   "id": "F5",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The Table 2 caption reporting p < 0.0001 versus baseline, the definition of model (B), and the results for section headers alone.",
+   "reason": "The full highlighted quote is legible, all five metric values and their standard deviations match, and the highlighted prose states that positional information did not improve results."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Jiang-et-al-2024-CONSORT-TM-Text-classification-",
+  "id": "F6",
+  "tier": "primary",
+  "statement": "Adding binned relative sentence position embeddings to PubMedBERT with all section headers achieved 0.71 (SD 0.02) precision, 0.69 (SD 0.03) recall, 0.70 (SD 0.02) micro-F1, 0.63 (SD 0.01) macro-F1, and 0.95 (SD 0.01) AUC (p < 0.0001 vs baseline).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9925255412922105,
+    "fidelity": 0.9606960094750742,
+    "numbers_in_source": 0.9831944466047351,
+    "table_cell_matches": 0.9692788224813056,
+    "_tokens": 1098
+   },
+   "liquid": {
+    "relevancy": 0.9231076961181082,
+    "fidelity": 0.9393264018497585,
+    "numbers_in_source": 0.9800744759945055,
+    "table_cell_matches": 0.9050075616367264,
+    "_tokens": 1002
+   },
+   "baseten": {
+    "relevancy": 0.9875683491468141,
+    "fidelity": 0.9525741268224334,
+    "numbers_in_source": 0.9046505351008906,
+    "table_cell_matches": 0.8519528019683106,
+    "_tokens": 1285
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.968,
+    "fidelity": 0.951,
+    "numbers_in_source": 0.956,
+    "table_cell_matches": 0.909
+   },
+   "score": 0.909,
+   "spread": 0.117
+  },
+  "why_vision": [
+   "flagged: number_not_in_pdf_text"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2024-CONSORT-TM-Text-classification-/crops/F6.png",
+  "sol": {
+   "id": "F6",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not show the column headers, the full definition of model (B), or the caption identifying the baseline comparison and reporting p < 0.0001.",
+   "reason": "The complete highlighted row matches the quote and all five metric values and standard deviations, and the asterisk is consistent with the reported significance."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Jiang-et-al-2024-CONSORT-TM-Text-classification-",
+  "id": "F7",
+  "tier": "primary",
+  "statement": "Fine-tuned PubMedBERT using all nested section headers and surrounding (preceding and trailing) sentences achieved the best overall sentence-level performance (p < 0.0001 vs baseline): 0.72 (SD 0.02) precision, 0.71 (SD 0.03) recall, 0.71 (SD 0.02) micro-F1, 0.64 (SD 0.02) macro-F1, and 0.96 (SD 0.01) AUC.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9903187126091731,
+    "fidelity": 0.9477922707353161,
+    "numbers_in_source": 0.9927008093297941,
+    "table_cell_matches": 0.985957065931602,
+    "_tokens": 1099
+   },
+   "liquid": {
+    "relevancy": 0.9214505697180045,
+    "fidelity": 0.8923938078141637,
+    "numbers_in_source": 0.975301214824918,
+    "table_cell_matches": 0.8978194776494809,
+    "_tokens": 1005
+   },
+   "baseten": {
+    "relevancy": 0.9940889311437562,
+    "fidelity": 0.9324533088603709,
+    "numbers_in_source": 0.8933094060543487,
+    "table_cell_matches": 0.7772998611746911,
+    "_tokens": 1287
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.969,
+    "fidelity": 0.924,
+    "numbers_in_source": 0.954,
+    "table_cell_matches": 0.887
+   },
+   "score": 0.887,
+   "spread": 0.209
+  },
+  "why_vision": [
+   "flagged: number_not_in_pdf_text"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2024-CONSORT-TM-Text-classification-/crops/F7.png",
+  "sol": {
+   "id": "F7",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not show the model and context settings, the other rows used to establish best overall performance, or the caption reporting McNemar’s test against baseline (p < 0.0001).",
+   "reason": "The complete highlighted row matches the quote and all five metric–SD pairs, and the bold scores are consistent with the reported best performance."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Jiang-et-al-2024-CONSORT-TM-Text-classification-",
+  "id": "F8",
+  "tier": "primary",
+  "statement": "Fine-tuned BioGPT achieved 0.68 precision, 0.68 recall, 0.68 micro-F1, and 0.55 macro-F1 (p < 0.0001 vs baseline PubMedBERT), outperforming sentence-only baseline PubMedBERT in micro-F1 but trailing PubMedBERT models with richer input representations.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9909706583774212,
+    "fidelity": 0.9121234090060647,
+    "numbers_in_source": 0.9926137716953473,
+    "table_cell_matches": 0.972034403434602,
+    "_tokens": 833
+   },
+   "liquid": {
+    "relevancy": 0.9393263817443065,
+    "fidelity": 0.8092224473775081,
+    "numbers_in_source": 0.9750212116224746,
+    "table_cell_matches": 0.8912787155306776,
+    "_tokens": 756
+   },
+   "baseten": {
+    "relevancy": 0.9902915235185259,
+    "fidelity": 0.9465966702001757,
+    "numbers_in_source": 0.9149009549929797,
+    "table_cell_matches": 0.8933094060543487,
+    "_tokens": 1018
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.974,
+    "fidelity": 0.889,
+    "numbers_in_source": 0.961,
+    "table_cell_matches": 0.919
+   },
+   "score": 0.889,
+   "spread": 0.137
+  },
+  "why_vision": [
+   "flagged: multi_page,number_not_in_pdf_text,quote_differs_from_print"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2024-CONSORT-TM-Text-classification-/crops/F8.png",
+  "sol": {
+   "id": "F8",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": true,
+   "overall": "cannot_verify",
+   "unseen": "Table 2 column headers and caption reporting p < 0.0001; comparator scores and the sentence-only baseline description.",
+   "reason": "The highlighted text and BioGPT row match the quoted spans and support the reported performance ordering, but the crop omits the headers and caption needed to verify the metric assignments and p-value."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Jiang-et-al-2024-CONSORT-TM-Text-classification-",
+  "id": "F9",
+  "tier": "primary",
+  "statement": "Zero-shot in-context learning with GPT-4 on 10 randomly sampled RCT articles yielded 0.48 precision, 0.54 recall, 0.51 micro-F1, and 0.49 macro-F1, underperforming all fine-tuned PubMedBERT and BioGPT models.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9831695944546232,
+    "fidelity": 0.35942342753059087,
+    "numbers_in_source": 0.9817944017854495,
+    "table_cell_matches": 0.9182042647698944,
+    "_tokens": 848
+   },
+   "liquid": {
+    "relevancy": 0.9089089403659519,
+    "fidelity": 0.7230130779686815,
+    "numbers_in_source": 0.9621930613958001,
+    "table_cell_matches": 0.9189035143750847,
+    "_tokens": 783
+   },
+   "baseten": {
+    "relevancy": 0.9875683491468141,
+    "fidelity": 0.8519528019683106,
+    "numbers_in_source": 0.9046505351008906,
+    "table_cell_matches": 0.7057850278370112,
+    "_tokens": 1031
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.96,
+    "fidelity": 0.645,
+    "numbers_in_source": 0.95,
+    "table_cell_matches": 0.848
+   },
+   "score": 0.645,
+   "spread": 0.493
+  },
+  "why_vision": [
+   "checks disagree",
+   "flagged: multi_page,quote_differs_from_print"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2024-CONSORT-TM-Text-classification-/crops/F9.png",
+  "sol": {
+   "id": "F9",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The articles' RCT status, the table column headers, and the fine-tuned PubMedBERT and BioGPT results needed to verify the comparison.",
+   "reason": "The crop shows the full quoted passage, confirms the random sample of 10 articles, and displays all four reported scores in order in the GPT-4 (zero-shot) row."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F9",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Column headers (precision, recall, micro-F1, macro-F1) are not in the crop, so the metric labels rest on the usual column order. The crop also does not show that the articles are RCTs, or the fine-tuned PubMedBERT and BioGPT scores that the underperformance claim compares against.",
+   "reason": "The highlighted sentence and the GPT-4 (zero-shot) row match the quote, the 10-article random sample and the values 0.48, 0.54, 0.51 and 0.49 are shown, and the 'only modest performance' wording is consistent with the underperformance direction."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Jiang-et-al-2024-CONSORT-TM-Text-classification-",
+  "id": "F10",
+  "tier": "primary",
+  "statement": "One-shot in-context learning with GPT-4 on 10 sampled RCT articles achieved 0.50 precision, 0.45 recall, 0.48 micro-F1, and 0.48 macro-F1, degrading performance relative to zero-shot prompting.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9841506749708397,
+    "fidelity": 0.9686174543234292,
+    "numbers_in_source": 0.9917281986609813,
+    "table_cell_matches": 0.9511461655207253,
+    "_tokens": 801
+   },
+   "liquid": {
+    "relevancy": 0.9108050697522632,
+    "fidelity": 0.931661596911407,
+    "numbers_in_source": 0.9796179341324797,
+    "table_cell_matches": 0.8867164275257219,
+    "_tokens": 741
+   },
+   "baseten": {
+    "relevancy": 0.9890130573694068,
+    "fidelity": 0.9525741268224334,
+    "numbers_in_source": 0.8670357598021706,
+    "table_cell_matches": 0.6513548646660542,
+    "_tokens": 990
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.961,
+    "fidelity": 0.951,
+    "numbers_in_source": 0.946,
+    "table_cell_matches": 0.83
+   },
+   "score": 0.83,
+   "spread": 0.3
+  },
+  "why_vision": [
+   "flagged: multi_page,quote_differs_from_print"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2024-CONSORT-TM-Text-classification-/crops/F10.png",
+  "sol": {
+   "id": "F10",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The sample of 10 RCT articles and the zero-shot baseline scores are not shown.",
+   "reason": "The one-shot row shows all four reported scores in order, and the highlighted text states that adding examples degraded GPT-4 performance."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Jiang-et-al-2024-CONSORT-TM-Text-classification-",
+  "id": "F11",
+  "tier": "primary",
+  "statement": "Five-shot in-context learning with GPT-4 on 10 sampled RCT articles achieved 0.50 precision, 0.42 recall, 0.46 micro-F1, and 0.47 macro-F1, showing further degradation compared to zero-shot and one-shot prompting.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9815919650138748,
+    "fidelity": 0.4750980106334919,
+    "numbers_in_source": 0.9414772801479824,
+    "table_cell_matches": 0.940372364311969,
+    "_tokens": 783
+   },
+   "liquid": {
+    "relevancy": 0.8967541050973658,
+    "fidelity": 0.6135807421946962,
+    "numbers_in_source": 0.9461812043890735,
+    "table_cell_matches": 0.932393922058789,
+    "_tokens": 723
+   },
+   "baseten": {
+    "relevancy": 0.9840936082881853,
+    "fidelity": 0.8175744761936437,
+    "numbers_in_source": 0.8175744761936437,
+    "table_cell_matches": 0.679178699175393,
+    "_tokens": 974
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.954,
+    "fidelity": 0.635,
+    "numbers_in_source": 0.902,
+    "table_cell_matches": 0.851
+   },
+   "score": 0.635,
+   "spread": 0.342
+  },
+  "why_vision": [
+   "flagged: multi_page,quote_differs_from_print"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2024-CONSORT-TM-Text-classification-/crops/F11.png",
+  "sol": {
+   "id": "F11",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The sample of 10 RCT articles and the zero-shot and one-shot results needed to verify the reported degradation.",
+   "reason": "The crop shows the complete GPT-4 (five-shot) row with all four reported scores in order; the comparison is outside the crop."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Jiang-et-al-2024-CONSORT-TM-Text-classification-",
+  "id": "F12",
+  "tier": "primary",
+  "statement": "At the sentence level across 34 CONSORT items, the best-performing PubMedBERT model exceeded 0.8 F1 on 8 items (all with over 100 instances) and scored below 0.5 F1 on 9 items, including 0.00 F1 on Changes to Trial Design (3b) and Changes to Outcomes (6b).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9902062699342362,
+    "fidelity": 0.9846224762587639,
+    "numbers_in_source": 0.9935118656480129,
+    "table_cell_matches": 0.9130204831446639,
+    "_tokens": 1004
+   },
+   "liquid": {
+    "relevancy": 0.928658189421905,
+    "fidelity": 0.9484877985402825,
+    "numbers_in_source": 0.9729728474384891,
+    "table_cell_matches": 0.7868847525691391,
+    "_tokens": 900
+   },
+   "baseten": {
+    "relevancy": 0.9902915235185259,
+    "fidelity": 0.9626731126558706,
+    "numbers_in_source": 0.9046505351008906,
+    "table_cell_matches": 0.6224593312018546,
+    "_tokens": 1189
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.97,
+    "fidelity": 0.965,
+    "numbers_in_source": 0.957,
+    "table_cell_matches": 0.774
+   },
+   "score": 0.774,
+   "spread": 0.291
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2024-CONSORT-TM-Text-classification-/crops/F12.png",
+  "sol": {
+   "id": "F12",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": true,
+   "overall": "cannot_verify",
+   "unseen": "The table headers identifying the sentence-level F1 column.",
+   "reason": "The highlighted prose confirms the counts and thresholds, and both named rows display 0.00, but without the column headers the crop does not establish that those values are sentence-level F1 scores."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Jiang-et-al-2024-CONSORT-TM-Text-classification-",
+  "id": "F13",
+  "tier": "primary",
+  "statement": "Sentence-level performance of the best-performing PubMedBERT model was highest for Introduction item 2b (0.89 F1), followed by Methods items (0.75 F1) and lowest for Results items (0.62 F1), while non-section-specific items (23-25) averaged over 0.8 F1 (0.88, 0.83, and 0.79 F1 individually).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9851094594899645,
+    "fidelity": 0.4668923575707534,
+    "numbers_in_source": 0.7819816766005296,
+    "table_cell_matches": 0.5036222301027552,
+    "_tokens": 1011
+   },
+   "liquid": {
+    "relevancy": 0.9009572970700096,
+    "fidelity": 0.674423964190487,
+    "numbers_in_source": 0.7849398511984766,
+    "table_cell_matches": 0.6080849482771642,
+    "_tokens": 897
+   },
+   "baseten": {
+    "relevancy": 0.9796676466573412,
+    "fidelity": 0.8519528019683106,
+    "numbers_in_source": 0.7549149868676283,
+    "table_cell_matches": 0.6224593312018546,
+    "_tokens": 1194
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.955,
+    "fidelity": 0.664,
+    "numbers_in_source": 0.774,
+    "table_cell_matches": 0.578
+   },
+   "score": 0.578,
+   "spread": 0.385
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree",
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2024-CONSORT-TM-Text-classification-/crops/F13.png",
+  "sol": {
+   "id": "F13",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The model identity and best-performing designation, the individual F1 scores for items 23 and 24, and the supplementary table's column headers.",
+   "reason": "The full highlighted quote matches, and the crop supports the Introduction–Methods–Results ranking, the above-0.8 summary for items 23–25, and the 0.79 value in the Funding row."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F13",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Column headers for the Funding row, so the 0.79 as F1 for item 25 rests on the third column being F1. Also not shown: the individual values for items 23 (0.88) and 24 (0.83), that these are sentence-level results, and that the model is the best-performing PubMedBERT.",
+   "reason": "The highlighted text matches the quote and gives the same values (0.89, 0.75, 0.62, over 0.8). The ordering of Introduction, then Methods, then Results is right, and the Funding row's 0.79 is consistent with the statement."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Jiang-et-al-2024-CONSORT-TM-Text-classification-",
+  "id": "F14",
+  "tier": "primary",
+  "statement": "Combining the best-performing PubMedBERT model (items 2b-25) with rule-based classification (items 1a-1b) achieved 0.95 (SD 0.01) article-level micro-F1 and 0.79 (SD 0.03) macro-F1 across 36 CONSORT items, with 26 of 36 items reaching 0.8 F1 or higher.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9898186236780478,
+    "fidelity": 0.9769822172495493,
+    "numbers_in_source": 0.9892597367729562,
+    "table_cell_matches": 0.8634906768774858,
+    "_tokens": 966
+   },
+   "liquid": {
+    "relevancy": 0.9373196027831473,
+    "fidelity": 0.9591368372936168,
+    "numbers_in_source": 0.9726671973157198,
+    "table_cell_matches": 0.839301546563893,
+    "_tokens": 874
+   },
+   "baseten": {
+    "relevancy": 0.991422514586288,
+    "fidelity": 0.9465966702001757,
+    "numbers_in_source": 0.9324533088603709,
+    "table_cell_matches": 0.8670357598021706,
+    "_tokens": 1168
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.973,
+    "fidelity": 0.961,
+    "numbers_in_source": 0.965,
+    "table_cell_matches": 0.857
+   },
+   "score": 0.857,
+   "spread": 0.057
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2024-CONSORT-TM-Text-classification-/crops/F14.png",
+  "sol": {
+   "id": "F14",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not explicitly name CONSORT or show the table header defining the parenthetical values as standard deviations.",
+   "reason": "The highlighted text confirms the combined methods, the 0.95 micro-F1, and the 26-of-36 count at F1 ≥ 0.8, while the final MICRO and MACRO cells show 0.95 (0.01) and 0.79 (0.03), respectively."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Jiang-et-al-2024-CONSORT-TM-Text-classification-",
+  "id": "F15",
+  "tier": "primary",
+  "statement": "Simple rule-based methods achieved 1.00 article-level F1 for both Title Randomized (1a) and Structured Abstract (1b) across the 50 RCT publications.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9463166535754012,
+    "fidelity": 0.9839379536696484,
+    "numbers_in_source": 0.9916810554252405,
+    "table_cell_matches": 0.9377931449669525,
+    "_tokens": 690
+   },
+   "liquid": {
+    "relevancy": 0.8819879672337663,
+    "fidelity": 0.9126654660316914,
+    "numbers_in_source": 0.9661807038668853,
+    "table_cell_matches": 0.8667674698539626,
+    "_tokens": 624
+   },
+   "baseten": {
+    "relevancy": 0.9525741268224334,
+    "fidelity": 0.9740426428022031,
+    "numbers_in_source": 0.9241418199787566,
+    "table_cell_matches": 0.9149009549929797,
+    "_tokens": 877
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.927,
+    "fidelity": 0.957,
+    "numbers_in_source": 0.961,
+    "table_cell_matches": 0.906
+   },
+   "score": 0.906,
+   "spread": 0.071
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2024-CONSORT-TM-Text-classification-/crops/F15.png",
+  "sol": {
+   "id": "F15",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The sample of 50 RCT publications and the Article-Level F1 column header.",
+   "reason": "The crop shows 1.00 in the rightmost column for both named rows and states that simple rules recognize both items accurately."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Jiang-et-al-2024-CONSORT-TM-Text-classification-",
+  "id": "F16",
+  "tier": "primary",
+  "statement": "Across 34 CONSORT items, fine-tuned BioGPT achieved 0.59 macro-precision, 0.55 macro-recall, and 0.55 macro-F1, performing strongly on common items such as 4b (0.95 F1), 23 (0.91 F1), 4a (0.90 F1), and 7a (0.90 F1), while scoring 0.00 F1 on 6 items (3b, 6b, 7b, 11b, 14b, and 24).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9799819474815509,
+    "fidelity": 0.8279683833858681,
+    "numbers_in_source": 0.9629134136803759,
+    "table_cell_matches": 0.850734999258247,
+    "_tokens": 1136
+   },
+   "liquid": {
+    "relevancy": 0.9171639399213841,
+    "fidelity": 0.7829819758035936,
+    "numbers_in_source": 0.861336635412339,
+    "table_cell_matches": 0.8230927818605746,
+    "_tokens": 1037
+   },
+   "baseten": {
+    "relevancy": 0.9859363729567544,
+    "fidelity": 0.9626731126558706,
+    "numbers_in_source": 0.8670357598021706,
+    "table_cell_matches": 0.8933094060543487,
+    "_tokens": 1309
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.961,
+    "fidelity": 0.858,
+    "numbers_in_source": 0.897,
+    "table_cell_matches": 0.856
+   },
+   "score": 0.856,
+   "spread": 0.18
+  },
+  "why_vision": [
+   "flagged: multi_page,number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2024-CONSORT-TM-Text-classification-/crops/F16.png",
+  "sol": {
+   "id": "F16",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The 34-item total, the fine-tuned BioGPT model identification, item frequencies, the F1 scores for items 23 and 4a, and the full set of six zero-F1 items (only 6b is visible).",
+   "reason": "All three quoted rows are fully visible and match the stated values, with items 4b and 7a scoring above the macro-F1 and item 6b scoring 0.00."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Jiang-et-al-2024-CONSORT-TM-Text-classification-",
+  "id": "F17",
+  "tier": "primary",
+  "statement": "On 10 sampled articles, zero-shot GPT-4 achieved 0.47 macro-precision, 0.58 macro-recall, and 0.49 macro-F1, outperforming best-performing PubMedBERT on rare items 7b (1.00 F1 vs 0.48) and 9 (0.74 F1 vs 0.40), reaching 0.50 F1 on 11b, scoring lower on common items 6a (0.58 F1) and 12a (0.61 F1), and scoring 0.00 F1 on 3b, 6b, 14b, and 17b.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9665628420512095,
+    "fidelity": 0.8794947936188102,
+    "numbers_in_source": 0.9800818865428895,
+    "table_cell_matches": 0.8516092967019099,
+    "_tokens": 1392
+   },
+   "liquid": {
+    "relevancy": 0.8934988298516644,
+    "fidelity": 0.9089089111584988,
+    "numbers_in_source": 0.9642403849351132,
+    "table_cell_matches": 0.8056276388970715,
+    "_tokens": 1282
+   },
+   "baseten": {
+    "relevancy": 0.9859363729567544,
+    "fidelity": 0.8933094060543487,
+    "numbers_in_source": 0.9149009549929797,
+    "table_cell_matches": 0.7772998611746911,
+    "_tokens": 1543
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.949,
+    "fidelity": 0.894,
+    "numbers_in_source": 0.953,
+    "table_cell_matches": 0.812
+   },
+   "score": 0.812,
+   "spread": 0.092
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2024-CONSORT-TM-Text-classification-/crops/F17.png",
+  "sol": {
+   "id": "F17",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The 10-article sample, zero-shot setting, PubMedBERT's best-performing status and comparator scores (0.48 for 7b and 0.40 for 9), and GPT-4's exact F1 scores for 11b (0.50), 6a (0.58), 12a (0.61), and 3b, 6b, 14b, and 17b (0.00 each).",
+   "reason": "The full highlighted quote and all quoted table values match, and the text supports the reported direction of better recognition on the named rare items and lower performance on the named common items."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Jiang-et-al-2024-CONSORT-TM-Text-classification-",
+  "id": "F18",
+  "tier": "primary",
+  "statement": "Adding GPT-4 generative synthetic data (100 instances per rare item) to baseline PubMedBERT yielded 0.65 precision, 0.63 recall, 0.64 micro-F1, and 0.59 macro-F1 versus 0.65, 0.64, 0.64, and 0.59 for the original baseline model (difference not statistically significant).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9892316582738434,
+    "fidelity": 0.8383093660942731,
+    "numbers_in_source": 0.9798397566168364,
+    "table_cell_matches": 0.9746410190366128,
+    "_tokens": 1038
+   },
+   "liquid": {
+    "relevancy": 0.8557212340642013,
+    "fidelity": 0.557542448315492,
+    "numbers_in_source": 0.862711480675699,
+    "table_cell_matches": 0.8733018486343728,
+    "_tokens": 950
+   },
+   "baseten": {
+    "relevancy": 0.9840936082881853,
+    "fidelity": 0.9706877692486436,
+    "numbers_in_source": 0.8519528019683106,
+    "table_cell_matches": 0.7772998611746911,
+    "_tokens": 1198
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.943,
+    "fidelity": 0.789,
+    "numbers_in_source": 0.898,
+    "table_cell_matches": 0.875
+   },
+   "score": 0.789,
+   "spread": 0.413
+  },
+  "why_vision": [
+   "checks disagree",
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2024-CONSORT-TM-Text-classification-/crops/F18.png",
+  "sol": {
+   "id": "F18",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The 100 generated instances per rare item, the column headers identifying the baseline PubMedBERT metrics, and the statistical significance assessment.",
+   "reason": "Both quoted rows are visible and match the supplied values, with recall decreasing from 0.64 to 0.63 and the other three reported metrics unchanged."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F18",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "cannot_verify",
+   "unseen": "Sample size and the 100-instances-per-rare-item setup, the model identity, and the significance test are outside the crop. None of these affects the result.",
+   "reason": "Both rows are complete and every value matches, but the column headers are cut off at the top of the crop, so the crop cannot confirm that the first four columns are precision, recall, micro-F1 and macro-F1 rather than some other metrics. The second four columns could be a different set, and the crop does not say."
+  },
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Jiang-et-al-2024-CONSORT-TM-Text-classification-",
+  "id": "F19",
+  "tier": "primary",
+  "statement": "Adding GPT-4 rephrased data (6 rephrasings per rare-item instance) to baseline PubMedBERT yielded 0.66 precision, 0.64 recall, 0.65 micro-F1, and 0.59 macro-F1 (not statistically significant vs original baseline).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9857167905687906,
+    "fidelity": 0.8104690938405603,
+    "numbers_in_source": 0.8919032093654483,
+    "table_cell_matches": 0.9472536343289151,
+    "_tokens": 843
+   },
+   "liquid": {
+    "relevancy": 0.9040091525055919,
+    "fidelity": 0.8680968356175076,
+    "numbers_in_source": 0.9582210137695713,
+    "table_cell_matches": 0.86941481543974,
+    "_tokens": 772
+   },
+   "baseten": {
+    "relevancy": 0.9859363729567544,
+    "fidelity": 0.8933094060543487,
+    "numbers_in_source": 0.9046505351008906,
+    "table_cell_matches": 0.7981867777396212,
+    "_tokens": 1030
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.959,
+    "fidelity": 0.857,
+    "numbers_in_source": 0.918,
+    "table_cell_matches": 0.872
+   },
+   "score": 0.857,
+   "spread": 0.149
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2024-CONSORT-TM-Text-classification-/crops/F19.png",
+  "sol": {
+   "id": "F19",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Six rephrasings per rare-item instance, the column headers identifying the baseline PubMedBERT metrics, and the statistical significance comparison with the original baseline.",
+   "reason": "The full quoted row is visible, its first four values match the reported metrics in order, and nothing in the crop contradicts the finding."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Jiang-et-al-2024-CONSORT-TM-Text-classification-",
+  "id": "F20",
+  "tier": "primary",
+  "statement": "Adding EDA augmented data (6 variations per single-label rare-item instance) to baseline PubMedBERT yielded 0.66 precision, 0.64 recall, 0.65 micro-F1, and 0.59 macro-F1 (not statistically significant vs original baseline).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9722906834782277,
+    "fidelity": 0.8070849584154949,
+    "numbers_in_source": 0.7852339655819732,
+    "table_cell_matches": 0.8867392679812933,
+    "_tokens": 794
+   },
+   "liquid": {
+    "relevancy": 0.8783302924599061,
+    "fidelity": 0.8127661158748886,
+    "numbers_in_source": 0.9393264018497585,
+    "table_cell_matches": 0.8127661695592121,
+    "_tokens": 724
+   },
+   "baseten": {
+    "relevancy": 0.9840936082881853,
+    "fidelity": 0.8933094060543487,
+    "numbers_in_source": 0.9241418199787566,
+    "table_cell_matches": 0.7772998611746911,
+    "_tokens": 976
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.945,
+    "fidelity": 0.838,
+    "numbers_in_source": 0.883,
+    "table_cell_matches": 0.826
+   },
+   "score": 0.826,
+   "spread": 0.154
+  },
+  "why_vision": [
+   "flagged: multi_page,quote_differs_from_print"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2024-CONSORT-TM-Text-classification-/crops/F20.png",
+  "sol": {
+   "id": "F20",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The column headers, the six EDA variations per single-label rare-item instance, and the statistical significance comparison with the original baseline.",
+   "reason": "The full + EDA row matches the quote, and its first four values match the reported scores in order."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Jiang-et-al-2024-CONSORT-TM-Text-classification-",
+  "id": "F21",
+  "tier": "primary",
+  "statement": "Adding UMLS-EDA data produced the largest gain for baseline PubMedBERT (2 percentage points in micro-F1, not statistically significant), achieving 0.67 precision, 0.65 recall, 0.66 micro-F1, and 0.60 macro-F1.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9805988217327954,
+    "fidelity": 0.5454129281920563,
+    "numbers_in_source": 0.966210369386456,
+    "table_cell_matches": 0.9285460382444596,
+    "_tokens": 832
+   },
+   "liquid": {
+    "relevancy": 0.8978194776494809,
+    "fidelity": 0.4538924720299415,
+    "numbers_in_source": 0.9030013126019737,
+    "table_cell_matches": 0.8745753728572261,
+    "_tokens": 781
+   },
+   "baseten": {
+    "relevancy": 0.9902915235185259,
+    "fidelity": 0.9399133498259924,
+    "numbers_in_source": 0.9324533088603709,
+    "table_cell_matches": 0.679178699175393,
+    "_tokens": 1021
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.956,
+    "fidelity": 0.646,
+    "numbers_in_source": 0.934,
+    "table_cell_matches": 0.827
+   },
+   "score": 0.646,
+   "spread": 0.486
+  },
+  "why_vision": [
+   "checks disagree",
+   "flagged: quote_differs_from_print"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2024-CONSORT-TM-Text-classification-/crops/F21.png",
+  "sol": {
+   "id": "F21",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "",
+   "reason": "The highlighted text and Table 3 show the largest baseline micro-F1 gain (0.64 to 0.66), confirm all four reported scores, and the caption states that the augmentation differences were not statistically significant."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F21",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Any table rows below the UMLS-EDA row are cut off, but the highlighted sentence itself says UMLS-EDA improves the baseline most.",
+   "reason": "The highlighted UMLS-EDA row shows 0.67/0.65/0.66/0.60 for the baseline, micro-F1 rises from 0.64 (Original) to 0.66 (2 points) and is the largest gain among the rows shown, and the caption says the differences are not statistically significant."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Jiang-et-al-2024-CONSORT-TM-Text-classification-",
+  "id": "F22",
+  "tier": "primary",
+  "statement": "Adding GPT-4 generative synthetic data to the best-performing PubMedBERT model yielded 0.71 precision, 0.71 recall, 0.71 micro-F1, and 0.63 macro-F1 versus 0.72, 0.71, 0.71, and 0.64 without augmentation (not statistically significant).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9848691651065332,
+    "fidelity": 0.9306743546777826,
+    "numbers_in_source": 0.9641565982990389,
+    "table_cell_matches": 0.7804161448943442,
+    "_tokens": 983
+   },
+   "liquid": {
+    "relevancy": 0.9399818810585857,
+    "fidelity": 0.9654170668715873,
+    "numbers_in_source": 0.9577557784368992,
+    "table_cell_matches": 0.8599501721592256,
+    "_tokens": 904
+   },
+   "baseten": {
+    "relevancy": 0.9840936082881853,
+    "fidelity": 0.9740426428022031,
+    "numbers_in_source": 0.9046505351008906,
+    "table_cell_matches": 0.8354835371034369,
+    "_tokens": 1156
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.97,
+    "fidelity": 0.957,
+    "numbers_in_source": 0.942,
+    "table_cell_matches": 0.825
+   },
+   "score": 0.825,
+   "spread": 0.08
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2024-CONSORT-TM-Text-classification-/crops/F22.png",
+  "sol": {
+   "id": "F22",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop labels the comparator group 'Best-performing model' without identifying it as PubMedBERT, and labels the F1 column without specifying micro-averaging.",
+   "reason": "Both quoted spans are visible, all eight values match the reported rows and columns, and the caption confirms that the differences are not statistically significant."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Jiang-et-al-2024-CONSORT-TM-Text-classification-",
+  "id": "F23",
+  "tier": "primary",
+  "statement": "Adding GPT-4 rephrased data to the best-performing PubMedBERT model yielded 0.72 precision, 0.70 recall, 0.71 micro-F1, and 0.62 macro-F1 (not statistically significant vs original model).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9883196467525762,
+    "fidelity": 0.7895725029918129,
+    "numbers_in_source": 0.9801272985631995,
+    "table_cell_matches": 0.9756610472582848,
+    "_tokens": 823
+   },
+   "liquid": {
+    "relevancy": 0.935947445061867,
+    "fidelity": 0.8733018486343728,
+    "numbers_in_source": 0.9815947889423727,
+    "table_cell_matches": 0.931661574450847,
+    "_tokens": 749
+   },
+   "baseten": {
+    "relevancy": 0.9902915235185259,
+    "fidelity": 0.9669140216112958,
+    "numbers_in_source": 0.9324533088603709,
+    "table_cell_matches": 0.8354835371034369,
+    "_tokens": 1013
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.972,
+    "fidelity": 0.877,
+    "numbers_in_source": 0.965,
+    "table_cell_matches": 0.914
+   },
+   "score": 0.877,
+   "spread": 0.177
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2024-CONSORT-TM-Text-classification-/crops/F23.png",
+  "sol": {
+   "id": "F23",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The column headers, the PubMedBERT model identification, the original-model results, and the statistical significance test are not visible.",
+   "reason": "The full highlighted row matches the quote and shows 0.72, 0.70, 0.71, and 0.62 in the expected order; the comparison with the original model is outside the crop."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Jiang-et-al-2024-CONSORT-TM-Text-classification-",
+  "id": "F24",
+  "tier": "primary",
+  "statement": "Adding EDA augmented data to the best-performing PubMedBERT model yielded 0.73 precision, 0.70 recall, 0.71 micro-F1, and 0.64 macro-F1 (not statistically significant vs original model).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9802852220341354,
+    "fidelity": 0.7644230886294948,
+    "numbers_in_source": 0.9820419323546138,
+    "table_cell_matches": 0.9642923665218172,
+    "_tokens": 776
+   },
+   "liquid": {
+    "relevancy": 0.9117397234636518,
+    "fidelity": 0.8145189406340985,
+    "numbers_in_source": 0.9626113493465944,
+    "table_cell_matches": 0.9206097969372273,
+    "_tokens": 704
+   },
+   "baseten": {
+    "relevancy": 0.9820137900379085,
+    "fidelity": 0.9324533088603709,
+    "numbers_in_source": 0.8933094060543487,
+    "table_cell_matches": 0.8354835371034369,
+    "_tokens": 962
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.958,
+    "fidelity": 0.837,
+    "numbers_in_source": 0.946,
+    "table_cell_matches": 0.907
+   },
+   "score": 0.837,
+   "spread": 0.168
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2024-CONSORT-TM-Text-classification-/crops/F24.png",
+  "sol": {
+   "id": "F24",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The column headers, the PubMedBERT model identification, and the statistical comparison with the original model.",
+   "reason": "The complete + EDA row matches the quoted span and contains 0.73, 0.70, 0.71, and 0.64 in the reported order."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Jiang-et-al-2024-CONSORT-TM-Text-classification-",
+  "id": "F25",
+  "tier": "primary",
+  "statement": "Adding UMLS-EDA augmented data to the best-performing PubMedBERT model yielded 0.72 precision, 0.71 recall, 0.71 micro-F1, and 0.66 macro-F1 (higher macro-F1 than GPT-4 augmentation, but difference from original model not statistically significant).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9833237980783877,
+    "fidelity": 0.5056922360591318,
+    "numbers_in_source": 0.9308721602772461,
+    "table_cell_matches": 0.9417459424810362,
+    "_tokens": 803
+   },
+   "liquid": {
+    "relevancy": 0.8831858240020358,
+    "fidelity": 0.3488210610003692,
+    "numbers_in_source": 0.862711480675699,
+    "table_cell_matches": 0.9255334083483534,
+    "_tokens": 748
+   },
+   "baseten": {
+    "relevancy": 0.9840936082881853,
+    "fidelity": 0.8354835371034369,
+    "numbers_in_source": 0.8933094060543487,
+    "table_cell_matches": 0.8933094060543487,
+    "_tokens": 996
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.95,
+    "fidelity": 0.563,
+    "numbers_in_source": 0.896,
+    "table_cell_matches": 0.92
+   },
+   "score": 0.563,
+   "spread": 0.487
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree",
+   "flagged: quote_differs_from_print"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2024-CONSORT-TM-Text-classification-/crops/F25.png",
+  "sol": {
+   "id": "F25",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Column headers identifying the best-performing PubMedBERT model and its metrics, the GPT-4 augmentation macro-F1, and the statistical significance comparison with the original model.",
+   "reason": "The full UMLS-EDA row matches the quote and shows the four reported scores in order, with no visible evidence contradicting the comparisons."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F25",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": null,
+   "direction_right": null,
+   "overall": "cannot_verify",
+   "unseen": "The comparison with GPT-4 augmentation and the significance test against the original model are outside the crop, which is acceptable.",
+   "reason": "The row text matches, but the crop has no column headers, so it cannot confirm that the last four values (0.72, 0.71, 0.71, 0.66) are precision, recall, micro-F1 and macro-F1 for PubMedBERT rather than the other four-column group."
+  },
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Jiang-et-al-2024-CONSORT-TM-Text-classification-",
+  "id": "F26",
+  "tier": "primary",
+  "statement": "On Methods sentences, a Methods-specific PubMedBERT model achieved higher precision (0.79 vs 0.71) and micro-F1 (0.79 vs 0.75), identical recall (0.78 vs 0.78), and lower macro-F1 (0.61 vs 0.63) than the single model trained on full articles.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9946738634375604,
+    "fidelity": 0.983531291814745,
+    "numbers_in_source": 0.9942972841362172,
+    "table_cell_matches": 0.930934913522541,
+    "_tokens": 991
+   },
+   "liquid": {
+    "relevancy": 0.9501560801671002,
+    "fidelity": 0.9830011260998982,
+    "numbers_in_source": 0.9867677375915495,
+    "table_cell_matches": 0.8923938078141637,
+    "_tokens": 919
+   },
+   "baseten": {
+    "relevancy": 0.9796676466573412,
+    "fidelity": 0.9770226300899744,
+    "numbers_in_source": 0.9465966702001757,
+    "table_cell_matches": 0.7981867777396212,
+    "_tokens": 1200
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.975,
+    "fidelity": 0.981,
+    "numbers_in_source": 0.976,
+    "table_cell_matches": 0.874
+   },
+   "score": 0.874,
+   "spread": 0.133
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2024-CONSORT-TM-Text-classification-/crops/F26.png",
+  "sol": {
+   "id": "F26",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The column headers, model identity (PubMedBERT), and training setup are not visible in the crop.",
+   "reason": "The full highlighted Methods row matches the quote and all eight values, showing higher precision and micro-F1, equal recall, and lower macro-F1 in the stated column order."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Jiang-et-al-2024-CONSORT-TM-Text-classification-",
+  "id": "F27",
+  "tier": "primary",
+  "statement": "On Results sentences, a Results-specific PubMedBERT model achieved higher precision (0.64 vs 0.59) and micro-F1 (0.63 vs 0.62) but lower recall (0.62 vs 0.65) and macro-F1 (0.59 vs 0.64) than the single full-article model.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9948375270278307,
+    "fidelity": 0.9819414353119141,
+    "numbers_in_source": 0.9924816199645881,
+    "table_cell_matches": 0.9150878795501229,
+    "_tokens": 989
+   },
+   "liquid": {
+    "relevancy": 0.9399818810585857,
+    "fidelity": 0.9726671973157198,
+    "numbers_in_source": 0.9776872116207627,
+    "table_cell_matches": 0.883185860397317,
+    "_tokens": 917
+   },
+   "baseten": {
+    "relevancy": 0.9890130573694068,
+    "fidelity": 0.9796676466573412,
+    "numbers_in_source": 0.9399133498259924,
+    "table_cell_matches": 0.8354835371034369,
+    "_tokens": 1199
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.975,
+    "fidelity": 0.978,
+    "numbers_in_source": 0.97,
+    "table_cell_matches": 0.878
+   },
+   "score": 0.878,
+   "spread": 0.08
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2024-CONSORT-TM-Text-classification-/crops/F27.png",
+  "sol": {
+   "id": "F27",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The column headers and model descriptions are not visible in the crop.",
+   "reason": "The highlighted Results row matches the full quote, and the values in the supplied column order support all four comparison directions."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Jiang-et-al-2024-CONSORT-TM-Text-classification-",
+  "id": "F28",
+  "tier": "primary",
+  "statement": "On Discussion sentences, a Discussion-specific PubMedBERT model achieved higher precision (0.70 vs 0.64) and micro-F1 (0.68 vs 0.67) but slightly lower recall (0.67 vs 0.68) and lower macro-F1 (0.57 vs 0.60) than the single full-article model.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9960439671043159,
+    "fidelity": 0.9847628304790438,
+    "numbers_in_source": 0.9938361686810048,
+    "table_cell_matches": 0.9339706330004813,
+    "_tokens": 990
+   },
+   "liquid": {
+    "relevancy": 0.940630706756146,
+    "fidelity": 0.9776872039250055,
+    "numbers_in_source": 0.9861501992447856,
+    "table_cell_matches": 0.8934988298516644,
+    "_tokens": 918
+   },
+   "baseten": {
+    "relevancy": 0.9840936082881853,
+    "fidelity": 0.9706877692486436,
+    "numbers_in_source": 0.9525741268224334,
+    "table_cell_matches": 0.7310585786300049,
+    "_tokens": 1200
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.974,
+    "fidelity": 0.978,
+    "numbers_in_source": 0.978,
+    "table_cell_matches": 0.853
+   },
+   "score": 0.853,
+   "spread": 0.203
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2024-CONSORT-TM-Text-classification-/crops/F28.png",
+  "sol": {
+   "id": "F28",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The column headers and the model identities and training setups are not visible in the crop.",
+   "reason": "The highlighted Discussion row contains the complete quoted sequence, and the values in the supplied column order show higher precision and micro-F1 but lower recall and macro-F1 for the section-specific model."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Jiang-et-al-2024-CONSORT-TM-Text-classification-",
+  "id": "F29",
+  "tier": "secondary",
+  "statement": "The CONSORT-TM corpus contains 50 RCT publications and 10,709 sentences, of which 4,845 (45%) carry 5,246 multi-label annotations across 37 CONSORT items (mean 27.5 items per article), with Background (2a) excluded to evaluate 36 items.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.381693226971197,
+    "fidelity": 0.4153797768683802,
+    "numbers_in_source": 0.6958041295019711,
+    "_tokens": 750
+   },
+   "liquid": {
+    "relevancy": 0.3130150373310856,
+    "fidelity": 0.6919349466462972,
+    "numbers_in_source": 0.8831858240020358,
+    "_tokens": 656
+   },
+   "baseten": {
+    "relevancy": 0.29421497216298875,
+    "fidelity": 0.9706877692486436,
+    "numbers_in_source": 0.9149009549929797,
+    "_tokens": 889
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.33,
+    "fidelity": 0.693,
+    "numbers_in_source": 0.831
+   },
+   "score": 0.33,
+   "spread": 0.555
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree",
+   "flagged: number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2024-CONSORT-TM-Text-classification-/crops/F29.png",
+  "sol": {
+   "id": "F29",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The evaluation count of 36 is not stated explicitly; it follows from excluding Background (2a) from the 37 checklist items.",
+   "reason": "The highlighted text matches the full quote and confirms all corpus statistics, and the adjacent text confirms the exclusion of Background (2a)."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F29",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The exclusion of Background (2a) is only partly visible, because the sentence is cut off after '(2a)'. The figure of 36 items evaluated is not stated in the crop. Both lie outside the highlighted quote.",
+   "reason": "All three highlighted spans match the quote, and 50, 37, 10,709, 4,845 (45%), 5,246 and 27.5 all appear with the same values and in the same context as the statement."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Jiang-et-al-2024-CONSORT-TM-Text-classification-",
+  "id": "F30",
+  "tier": "secondary",
+  "statement": "Manual inspection of augmented training samples showed that GPT-4 generated coherent sentences and largely preserved semantic content when rephrasing, whereas EDA and UMLS-EDA did not preserve meaning (e.g., inserting spurious tokens such as '[mental process]').",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.2472110365331351,
+    "fidelity": 0.8910132852963618,
+    "numbers_in_source": 0.6398971541594821,
+    "_tokens": 556
+   },
+   "liquid": {
+    "relevancy": 0.2150601488015234,
+    "fidelity": 0.9171639399213842,
+    "numbers_in_source": 0.7065192923744559,
+    "_tokens": 516
+   },
+   "baseten": {
+    "relevancy": 0.22270013882530884,
+    "fidelity": 0.9525741268224334,
+    "numbers_in_source": 0.7549149868676283,
+    "_tokens": 704
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.228,
+    "fidelity": 0.92,
+    "numbers_in_source": 0.7
+   },
+   "score": 0.228,
+   "spread": 0.115
+  },
+  "why_vision": [
+   "low check score",
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2024-CONSORT-TM-Text-classification-/crops/F30.png",
+  "sol": {
+   "id": "F30",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": "not applicable",
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not explicitly state that the samples were manually inspected or that they were training samples.",
+   "reason": "The highlighted text supports the finding that GPT-4 generated coherent sentences and largely preserved meaning when rephrasing, whereas EDA and UMLS-EDA did not, with '[mental process]' shown as a UMLS-EDA insertion."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F30",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": "not applicable",
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "That the inspection was 'manual' is not stated in the crop; it only says samples are presented in Table S5 and describes them. The sample table itself, and the EDA example ('randomisation' token), are only partly visible.",
+   "reason": "Both highlighted spans appear in full and match the quote, and they support GPT-4 preserving meaning while EDA and UMLS-EDA do not, with '[mental process]' shown as a UMLS-EDA insertion."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Jiang-et-al-2024-CONSORT-TM-Text-classification-",
+  "id": "F31",
+  "tier": "secondary",
+  "statement": "In error analysis of the best-performing PubMedBERT model, 37.2% of errors predicted a different CONSORT label (including 15.7% partial-overlap errors: 8.3% extra labels, 6.3% missed labels, 1.1% both), 29.3% were false positives on negative sentences, and 33.5% were completely missed positive sentences.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.8449745036730468,
+    "fidelity": 0.9240161687808948,
+    "numbers_in_source": 0.98269719707,
+    "_tokens": 1050
+   },
+   "liquid": {
+    "relevancy": 0.6135806585520052,
+    "fidelity": 0.9700981531584895,
+    "numbers_in_source": 0.9876434450475623,
+    "_tokens": 985
+   },
+   "baseten": {
+    "relevancy": 0.37754066879814546,
+    "fidelity": 0.9399133498259924,
+    "numbers_in_source": 0.9740426428022031,
+    "_tokens": 1207
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.612,
+    "fidelity": 0.945,
+    "numbers_in_source": 0.981
+   },
+   "score": 0.612,
+   "spread": 0.467
+  },
+  "why_vision": [
+   "checks disagree",
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2024-CONSORT-TM-Text-classification-/crops/F31.png",
+  "sol": {
+   "id": "F31",
+   "whole_quote": false,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "cannot_verify",
+   "unseen": "The quoted continuation reporting 15.7% total partial-overlap errors, 29.3% false positives on negative sentences, and 33.5% positive sentences with no predicted label.",
+   "reason": "The visible highlighted text and its four percentages match, but the crop cuts off the final quoted passage after “These types of.”"
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Jiang-et-al-2024-CONSORT-TM-Text-classification-",
+  "id": "F32",
+  "tier": "secondary",
+  "statement": "Confusion matrix analysis of the best-performing PubMedBERT model showed the highest inter-class confusion between Outcome Results (17a) and Binary Outcome Results (17b)/Ancillary Analyses (18), followed by Statistical Methods for Outcomes (12a) and Statistical Methods for Other Analyses (12b), while Interpretation (22) was most often completely missed or falsely predicted.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.802552369369215,
+    "fidelity": 0.8967730505668065,
+    "numbers_in_source": 0.8426294594771008,
+    "_tokens": 626
+   },
+   "liquid": {
+    "relevancy": 0.5575425353410942,
+    "fidelity": 0.968375190682821,
+    "numbers_in_source": 0.9206097969372273,
+    "_tokens": 559
+   },
+   "baseten": {
+    "relevancy": 0.34864513533394575,
+    "fidelity": 0.9626731126558706,
+    "numbers_in_source": 0.9324533088603709,
+    "_tokens": 775
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.57,
+    "fidelity": 0.943,
+    "numbers_in_source": 0.899
+   },
+   "score": 0.57,
+   "spread": 0.454
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree",
+   "flagged: number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2024-CONSORT-TM-Text-classification-/crops/F32.png",
+  "sol": {
+   "id": "F32",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": "not applicable",
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The confusion matrix itself (Figure S1) is not shown.",
+   "reason": "Both quoted spans are fully visible and match the highlights, and the text confirms the stated ranking of confusions and identifies Interpretation (22) as the label most often missed or incorrectly predicted."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F32",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The confusion matrix in Figure S1 is not shown, so the ranking of confusions rests on the paper's text description alone.",
+   "reason": "Both highlighted spans are fully visible and match the quotes, the item codes (17a, 17b, 18, 12a, 12b, 22) match, and the text states the same order of confusion and that Interpretation (22) was most often missed or incorrectly predicted."
+  },
+  "final": "pass"
+ }
+]

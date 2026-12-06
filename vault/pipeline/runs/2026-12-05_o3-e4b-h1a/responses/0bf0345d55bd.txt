@@ -1,0 +1,366 @@
+```json
+{
+  "ratings": [
+    {
+      "signal": "tripod-1",
+      "rating": "partial",
+      "page": 1,
+      "quote_start": "Automating clinical trial outcome identification and misreporting",
+      "quote_end": "outcome identification and misreporting detection using RegCheck",
+      "locator": "Title",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-3a",
+      "rating": "fully",
+      "page": 6,
+      "quote_start": "Recent advances in natural language processing and generative large",
+      "quote_end": "complex and unstructured textual information across multiple documents.",
+      "locator": "Introduction",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-3b",
+      "rating": "fully",
+      "page": 6,
+      "quote_start": "In principle, such an LLM-based workflow could provide rapid",
+      "quote_end": "further review by editors, reviewers, or authors.",
+      "locator": "Introduction",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-4",
+      "rating": "fully",
+      "page": 7,
+      "quote_start": "We focused on four research questions: how accurately RegCheck",
+      "quote_end": "how much it cost to run per paper.",
+      "locator": "Introduction",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5a",
+      "rating": "fully",
+      "page": 7,
+      "quote_start": "The original COMPare Trials project examined 67 clinical trials.",
+      "quote_end": "validation sample of 62 trials for the main analysis.",
+      "locator": "Methods, Sample",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5b",
+      "rating": "fully",
+      "page": 13,
+      "quote_start": "This meant that our final, analysed sample consisted of",
+      "quote_end": "and 19 reports were based on the study protocol.",
+      "locator": "Results, Sample Characteristics",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5c",
+      "rating": "partial",
+      "page": 21,
+      "quote_start": "First, COMPare, although highly rigorous, was conducted on trials",
+      "quote_end": "reflect how outcomes are reported and discussed today.",
+      "locator": "Discussion, Strengths and Limitations",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-5d",
+      "rating": "fully",
+      "page": 8,
+      "quote_start": "Second, the published trial report was ingested from the",
+      "quote_end": "most relevant excerpts were retrieved for downstream queries (15).",
+      "locator": "Methods, RegCheck Workflow",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5e",
+      "rating": "fully",
+      "page": 13,
+      "quote_start": "Additionally, two trials in the original COMPare study (Trial",
+      "quote_end": "consisted of a total of 59 clinical trials.",
+      "locator": "Results, Sample Characteristics",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6a",
+      "rating": "fully",
+      "page": 8,
+      "quote_start": "Fourth, all distinct outcomes from the registration or protocol",
+      "quote_end": "an LLM (gpt-5.1-2025-11-13 on high reasoning effort).",
+      "locator": "Methods, RegCheck Workflow",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6b",
+      "rating": "fully",
+      "page": 9,
+      "quote_start": "The workflow was developed and refined on the five",
+      "quote_end": "noted for this specific type of pipeline design.",
+      "locator": "Methods, Development and Piloting",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6c",
+      "rating": "partial",
+      "page": 8,
+      "quote_start": "Fourth, all distinct outcomes from the registration or protocol",
+      "quote_end": "once again using distinct calls to the LLM.",
+      "locator": "Methods, RegCheck Workflow",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-6d",
+      "rating": "partial",
+      "page": 8,
+      "quote_start": "Fourth, all distinct outcomes from the registration or protocol",
+      "quote_end": "method of measurement, and the time frame (8).",
+      "locator": "Methods, RegCheck Workflow",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-6e",
+      "rating": "fully",
+      "page": 10,
+      "quote_start": "For these cases, we prespecified the following amalgamation rule:",
+      "quote_end": "concatenated outcome would be coded as incorrectly reported.",
+      "locator": "Methods, Outcome Harmonisation",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7a",
+      "rating": "fully",
+      "page": 11,
+      "quote_start": "For RQ1, we estimated the proportion of COMPare outcomes",
+      "quote_end": "categories: primary, secondary, and non-prespecified.",
+      "locator": "Methods, Statistical Analysis",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7b",
+      "rating": "fully",
+      "page": 20,
+      "quote_start": "This is encouraging because these tasks form the foundation",
+      "quote_end": "prespecified status, it cannot meaningfully assess reporting accuracy.",
+      "locator": "Discussion, Interpretation",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7c",
+      "rating": "fully",
+      "page": 7,
+      "quote_start": "To do this, we used the COMPare Trials dataset",
+      "quote_end": "RegCheck’s output concorded with the original COMPare reports.",
+      "locator": "Introduction",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7d",
+      "rating": "fully",
+      "page": 16,
+      "quote_start": "We performed manual adjudication of these discrepancies in the",
+      "quote_end": "cases were discussed until mutual agreement was found.",
+      "locator": "Results, RQ3: Misreporting Detection Accuracy",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7e",
+      "rating": "fully",
+      "page": 7,
+      "quote_start": "We conducted a validation study comparing outputs from RegCheck",
+      "quote_end": "with COMPare treated as an alloyed gold standard.",
+      "locator": "Methods, Study Design",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-8a",
+      "rating": "partial",
+      "page": 16,
+      "quote_start": "We performed manual adjudication of these discrepancies in the",
+      "quote_end": "cases were discussed until mutual agreement was found.",
+      "locator": "Results, RQ3: Misreporting Detection Accuracy",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-8b",
+      "rating": "partial",
+      "page": 16,
+      "quote_start": "We performed manual adjudication of these discrepancies in the",
+      "quote_end": "cases were discussed until mutual agreement was found.",
+      "locator": "Results, RQ3: Misreporting Detection Accuracy",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-8c",
+      "rating": "not-reported",
+      "page": 1,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Not reported",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-9a",
+      "rating": "fully",
+      "page": 9,
+      "quote_start": "Full prompts are reported in the study registration and",
+      "quote_end": "used in the current study is available at https://osf.io/mxacq.",
+      "locator": "Methods, RegCheck Workflow",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-9b",
+      "rating": "fully",
+      "page": 7,
+      "quote_start": "As registered, we used five trials as material for",
+      "quote_end": "validation sample of 62 trials for the main analysis.",
+      "locator": "Methods, Sample",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-10",
+      "rating": "not-applicable",
+      "page": 8,
+      "quote_start": "Fourth, all distinct outcomes from the registration or protocol",
+      "quote_end": "once again using distinct calls to the LLM.",
+      "locator": "Methods, RegCheck Workflow",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-11",
+      "rating": "not-applicable",
+      "page": 8,
+      "quote_start": "Fourth, all distinct outcomes from the registration or protocol",
+      "quote_end": "an LLM (gpt-5.1-2025-11-13 on high reasoning effort).",
+      "locator": "Methods, RegCheck Workflow",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-12",
+      "rating": "partial",
+      "page": 17,
+      "quote_start": "The cost of running the RegCheck workflow across all",
+      "quote_end": "cost of approximately 5.94 USD per paper.",
+      "locator": "Results, RQ4: Cost",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-13",
+      "rating": "fully",
+      "page": 24,
+      "quote_start": "This study involved analysis of publicly available trial registrations,",
+      "quote_end": "published articles, thus no ethical approval was required.",
+      "locator": "Declarations, Ethical approval",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14a",
+      "rating": "fully",
+      "page": 24,
+      "quote_start": "JC and ME are supported by a joint grant",
+      "quote_end": "the Swiss National Science Foundation (#100014E_225145).",
+      "locator": "Declarations, Funding",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14b",
+      "rating": "fully",
+      "page": 24,
+      "quote_start": "JC is the developer of RegCheck. All other authors",
+      "quote_end": "All other authors declare no conflict of interest.",
+      "locator": "Declarations, Competing interests",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14c",
+      "rating": "fully",
+      "page": 24,
+      "quote_start": "The study registration, data, processing and analysis code, and",
+      "quote_end": "via the Open Science Framework (https://osf.io/mxacq).",
+      "locator": "Declarations, Data availability",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14d",
+      "rating": "fully",
+      "page": 24,
+      "quote_start": "The study registration, data, processing and analysis code, and",
+      "quote_end": "via the Open Science Framework (https://osf.io/mxacq).",
+      "locator": "Declarations, Data availability",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14e",
+      "rating": "fully",
+      "page": 24,
+      "quote_start": "The study registration, data, processing and analysis code, and",
+      "quote_end": "via the Open Science Framework (https://osf.io/mxacq).",
+      "locator": "Declarations, Data availability",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14f",
+      "rating": "fully",
+      "page": 9,
+      "quote_start": "The code for RegCheck is open source and the",
+      "quote_end": "the current study is available at https://osf.io/mxacq.",
+      "locator": "Methods, RegCheck Workflow",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-15",
+      "rating": "fully",
+      "page": 12,
+      "quote_start": "Patients and members of the public were not involved",
+      "quote_end": "or dissemination plans of this methodological validation study.",
+      "locator": "Methods, Patient and Public Involvement",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-16a",
+      "rating": "fully",
+      "page": 7,
+      "quote_start": "The original COMPare Trials project examined 67 clinical trials.",
+      "quote_end": "final sample of 59 clinical trials for analysis.",
+      "locator": "Methods, Sample",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-16b",
+      "rating": "partial",
+      "page": 13,
+      "quote_start": "Across these trials, prespecification sources varied as either being",
+      "quote_end": "and 19 reports were based on the study protocol.",
+      "locator": "Results, Sample Characteristics",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-16c",
+      "rating": "not-reported",
+      "page": 1,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Not reported",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-16d",
+      "rating": "fully",
+      "page": 14,
+      "quote_start": "Metric Point estimate 95% CI Counts/denominator",
+      "quote_end": "91.2% 86.8 to 94.9 1195/1311",
+      "locator": "Results, Table 1",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-18",
+      "rating": "not-reported",
+      "page": 1,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Not reported",
+      "confidence": "medium"
+    }
+  ]
+}
+```

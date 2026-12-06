@@ -1,0 +1,46 @@
+{
+ "items": [
+  {
+   "label": "Figure 1",
+   "kind": "figure",
+   "num": "1",
+   "caption": "Language models find most of the inserted errors that human reviewers missed on the original trial manuscripts. a, Design. The same 14 error types are present in the three original trial manuscripts (inserted by the investigators of the original inserted-error study) and in 58 randomized trials published in 2026 (inserted by us with scripted edits); unmodified copies of the 2026 trials serve as controls. Fifteen models from six developers each reviewed the original manuscripts and a subset of three 2026 trials four times under the reviewer guidance used in that study, without tools; 12 of them reviewed 55 further trials once, and every unmodified manuscript was reviewed once. Two models acting as blinded judges scored each review against the answer key with the 1 / 0.5 / 0 scheme used in that study (Cohen's κ between judges 0.93 on the original trial manuscripts and 0.94 to 0.97 on the 2026 trials). b, Percentage of major (filled circles) and minor (open circles) inserted errors found per review on the three original trial manuscripts by the human reviewers in the original inserted- error study (grey; n = 491 reviews; lines span the three papers) and by the 15 models (n = 12 reviews per model; lines are 95% confidence intervals from a bootstrap that resamples manuscripts and then runs). Human and model values refer to the same three manuscripts and the same answer key. c, Detection of each of the 14 errors: the mean of the two judges' 1 / 0.5 / 0 scores over reviews, in percent, so that a partial credit counts as half; the human row is the untrained control group of that study, in which a reviewer counted as detecting an error if either coder gave any credit. In b and c, and in every figure, human reviewers are shown first and the models are ordered from the fewest to the most errors found in the set of papers shown; slate, proprietary models; rose, open-weight models.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Brian-et-al-2026-Large-language-models-detect-me/caption_crops/figure1.png",
+   "page": 6,
+   "body": "Fig. 1: Language models find most of the inserted errors that human reviewers missed on the original trial manuscripts. a, Design. The same 14 error types are present in the three original trial manuscripts (inserted by the investigators of the original inserted-error study) and in 58 randomized trials published in 2026 (inserted by us with scripted edits); unmodified copies of the 2026 trials serve as controls. Fifteen models from six developers each reviewed the original manuscripts and a subset of three 2026 trials four times under the reviewer guidance used in that study, without tools; 12 of them reviewed 55 further trials once, and every unmodified manuscript was reviewed once. Two models acting as blinded judges scored each review against the answer key with the 1 / 0.5 / 0 scheme used in that study (Cohen's κ between judges 0.93 on the original trial manuscripts and 0.94 to 0.97 on the 2026 trials). b, Percentage of major (filled circles) and minor (open circles) inserted errors found per review on the three original trial manuscripts by the human reviewers in the original inserted- error study (grey; n = 491 reviews; lines span the three papers) and by the 15 models (n = 12 reviews per model; lines are 95% confidence intervals from a bootstrap that resamples manuscripts and then runs). Human and model values refer to the same three manuscripts and the same answer key. c, Detection of each of the 14 errors: the mean of the two judges' 1 / 0.5 / 0 scores over reviews, ",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 2",
+   "kind": "figure",
+   "num": "2",
+   "caption": "LLMs identify inserted errors in trials published in 2026, and models that find more inserted errors are more critical of unmodified trials. a, Percentage of major (filled) and minor (open) inserted errors found per review on the 58 trials published in 2026, or on the subset of three trials for the models marked †, with 95% confidence intervals; the human values are those of the original inserted-error study, on different manuscripts with the same 14 error types. b, Detection of each error on the 2026 trials, computed as in Fig. 1c. c, How often each error type was flagged, as the mean judge score in percent averaged over the 15 models, on the error-seeded manuscripts (green; n = 840 reviews) and on the unmodified manuscripts (purple; n = 704 reviews). Major and minor errors are each ordered by detection on the error-seeded manuscripts. The Hawthorne item was flagged more often on the unmodified manuscripts, which state this limitation. d, Sensitivity against specificity for each model. Sensitivity is the share of the 14 inserted errors a model found over its reviews of the error-seeded manuscripts; specificity is the share of the 14 error types it did not flag over its reviews of the unmodified manuscripts (one per trial). A model in the top right corner would find every inserted error and raise none of these concerns on the unmodified papers; across the 15 models the two measures were inversely related (Spearman ρ = −0.76). Thin lines are 95% confidence intervals from the trial-level bootstrap; the dashed line marks the approximate detection rate of the human reviewers on the original trial manuscripts (27.0%; Supplementary Methods), whose specificity could not be measured because the original inserted-error study had no unmodified papers. Because a concern raised on an unmodified published trial may be justified, specificity is a lower bound. Slate, proprietary models; rose, open-weight models; †, tested on the subset of three trials only.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Brian-et-al-2026-Large-language-models-detect-me/caption_crops/figure2.png",
+   "page": 11,
+   "body": "Fig. 2: LLMs identify inserted errors in trials published in 2026, and models that find more inserted errors are more critical of unmodified trials. a, Percentage of major (filled) and minor (open) inserted errors found per review on the 58 trials published in 2026, or on the subset of three trials for the models marked †, with 95% confidence intervals; the human values are those of the original inserted-error study, on different manuscripts with the same 14 error types. b, Detection of each error on the 2026 trials, computed as in Fig. 1c. c, How often each error type was flagged, as the mean judge score in percent averaged over the 15 models, on the error-seeded manuscripts (green; n = 840 reviews) and on the unmodified manuscripts (purple; n = 704 reviews). Major and minor errors are each ordered by detection on the error-seeded manuscripts. The Hawthorne item was flagged more often on the unmodified manuscripts, which state this limitation. d, Sensitivity against specificity for each model. Sensitivity is the share of the 14 inserted errors a model found over its reviews of the error-seeded manuscripts; specificity is the share of the 14 error types it did not flag over its reviews of the unmodified manuscripts (one per trial). A model in the top right corner would find every inserted error and raise none of these concerns on the unmodified papers; across the 15 models the two measures were inversely related (Spearman ρ = −0.76). Thin lines are 95% confidence intervals fr",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 2,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 2,
+   "decision": "matches"
+  }
+ ],
+ "untestable": [],
+ "summary": {
+  "items": 2,
+  "tested": 2,
+  "matches": 2,
+  "flagged": [],
+  "no_crop": []
+ }
+}

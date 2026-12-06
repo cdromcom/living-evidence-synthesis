@@ -1,0 +1,366 @@
+```json
+{
+  "ratings": [
+    {
+      "signal": "tripod-1",
+      "rating": "fully",
+      "page": 1,
+      "quote_start": "Large language models for risk-of-bias assessment in",
+      "quote_end": "randomised clinical trials—a comparative validation study",
+      "locator": "Title",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-3a",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "Although interest in AI integration is increasing, thorough comparative studies",
+      "quote_end": "time and resource demands while maintaining methodological rigour.",
+      "locator": "Introduction",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-3b",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "These findings are intended to report the feasibility and limitations",
+      "quote_end": "of incorporating advanced LLMs into systematic review workflows.",
+      "locator": "Introduction",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-4",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "To address this gap, we evaluated the performance of four",
+      "quote_end": "conducting RoB assessments on published randomised controlled trials.",
+      "locator": "Introduction",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5a",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "Human expert-generated RoB assessments were obtained from the original Cochrane",
+      "quote_end": "used as the gold standard reference for accuracy parameters.",
+      "locator": "Methods, Data sources and selection criteria",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5b",
+      "rating": "fully",
+      "page": 4,
+      "quote_start": "Across all models, low-risk judgements predominated, although the",
+      "quote_end": "although the absolute distribution varied (eTable 3).",
+      "locator": "Results, Study selection and characteristics",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-5c",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "This comparative reliability study assessed the accuracy of LLMs",
+      "quote_end": "between 11 March 2025 and 19 May 2025.",
+      "locator": "Methods, Study design",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5d",
+      "rating": "partial",
+      "page": 3,
+      "quote_start": "The full RoB extraction dataset was independently checked by",
+      "quote_end": "reviews and meta-analyses and no discrepancies were found.",
+      "locator": "Methods, Data sources and selection criteria",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-5e",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "A sensitivity analysis tested whether missing protocol information affected",
+      "quote_end": "imputed and the overall Domain 6 judgement recalculated.",
+      "locator": "Methods, Statistics",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6a",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "The evaluated LLMs were ChatGPT o3 (OpenAI, May 2025",
+      "quote_end": "interface used and access dates are listed in eTable 1.",
+      "locator": "Methods, Large language models evaluated",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6b",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "All models were used in their base mode though",
+      "quote_end": "web chat with no additional features enabled.",
+      "locator": "Methods, Large language models evaluated",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6c",
+      "rating": "partial",
+      "page": 3,
+      "quote_start": "Model IDs, token limits, context window, interface used and",
+      "quote_end": "web chat with no additional features enabled.",
+      "locator": "Methods, Large language models evaluated",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-6d",
+      "rating": "partial",
+      "page": 3,
+      "quote_start": "RoB assessments were categorised for all seven RoB 1",
+      "quote_end": "to the overall domain, totalling 2600 assessments.",
+      "locator": "Methods, Assessment procedures",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-6e",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "For RoB 1, PPV was defined as any domain",
+      "quote_end": "similar definitions using solely the overall domain D6.",
+      "locator": "Methods, Statistics",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-7a",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "Agreement metrics and diagnostic accuracy estimates are summarised in",
+      "quote_end": "interobserver reliability, measured with unweighted Cohen κ.",
+      "locator": "Methods, Statistics",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7b",
+      "rating": "fully",
+      "page": 4,
+      "quote_start": "Sensitivity, specificity, PPV Ability to flag high-risk trials",
+      "quote_end": "flag high-risk trials Point estimate with 95% CIs",
+      "locator": "Methods, Table 1",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7c",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "Human expert-generated RoB assessments were obtained from the original Cochrane",
+      "quote_end": "used as the gold standard reference for accuracy parameters.",
+      "locator": "Methods, Data sources and selection criteria",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7d",
+      "rating": "not-applicable",
+      "page": 3,
+      "quote_start": "Cochrane Risk of Bias 1.0 tool (RoB 1) classifies",
+      "quote_end": "some concerns, or low risk of bias.",
+      "locator": "Methods, Assessment procedures",
+      "confidence": "low"
+    },
+    {
+      "signal": "tripod-7e",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "To assess interobserver reliability, each LLM independently completed a",
+      "quote_end": "compared with the corresponding human expert assessment.",
+      "locator": "Methods, Assessment procedures",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-8a",
+      "rating": "not-applicable",
+      "page": 3,
+      "quote_start": "Human expert-generated RoB assessments were obtained from the original Cochrane",
+      "quote_end": "used as the gold standard reference for accuracy parameters.",
+      "locator": "Methods, Data sources and selection criteria",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-8b",
+      "rating": "not-applicable",
+      "page": 3,
+      "quote_start": "We did not audit the internal assessment procedures of",
+      "quote_end": "meta-analyses and no discrepancies were found.",
+      "locator": "Methods, Data sources and selection criteria",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-8c",
+      "rating": "not-applicable",
+      "page": 3,
+      "quote_start": "Human expert-generated RoB assessments were obtained from the original Cochrane",
+      "quote_end": "used as the gold standard reference for accuracy parameters.",
+      "locator": "Methods, Data sources and selection criteria",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-9a",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "We adapted a standardised prompt from Lai et al.",
+      "quote_end": "The full prompt text is provided in eAppendix 2.",
+      "locator": "Methods, Prompt development and standardisation",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-9b",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "none",
+      "confidence": "low"
+    },
+    {
+      "signal": "tripod-10",
+      "rating": "not-applicable",
+      "page": 2,
+      "quote_start": "To address this gap, we evaluated the performance of four",
+      "quote_end": "conducting RoB assessments on published randomised controlled trials.",
+      "locator": "Introduction",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-11",
+      "rating": "not-applicable",
+      "page": 3,
+      "quote_start": "All models were used in their base mode though",
+      "quote_end": "web chat with no additional features enabled.",
+      "locator": "Methods, Large language models evaluated",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-12",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "none",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-13",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "Ethical approval or informed consent was not required, as",
+      "quote_end": "human participants or any new primary data.",
+      "locator": "Methods, Ethics",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14a",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "This study received no financial support.",
+      "quote_end": "This study received no financial support.",
+      "locator": "Methods, Role of funders",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14b",
+      "rating": "fully",
+      "page": 7,
+      "quote_start": "No conflicts of interest exist.",
+      "quote_end": "No conflicts of interest exist.",
+      "locator": "Declaration of interests",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14c",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "The protocol was preregistered on the Open Science Framework",
+      "quote_end": "10.17605/OSF.IO/K45C7) and is reproduced in eAppendix 1.",
+      "locator": "Methods, Study design",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14d",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "The protocol was preregistered on the Open Science Framework",
+      "quote_end": "10.17605/OSF.IO/K45C7) and is reproduced in eAppendix 1.",
+      "locator": "Methods, Study design",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14e",
+      "rating": "fully",
+      "page": 7,
+      "quote_start": "All data and code used in this study are",
+      "quote_end": "in the OSF repository at https://doi.org/10.17605/OSF.IO/K45C7.",
+      "locator": "Data sharing statement",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14f",
+      "rating": "fully",
+      "page": 7,
+      "quote_start": "All data and code used in this study are",
+      "quote_end": "in the OSF repository at https://doi.org/10.17605/OSF.IO/K45C7.",
+      "locator": "Data sharing statement",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-15",
+      "rating": "not-applicable",
+      "page": 3,
+      "quote_start": "Ethical approval or informed consent was not required, as",
+      "quote_end": "human participants or any new primary data.",
+      "locator": "Methods, Ethics",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-16a",
+      "rating": "partial",
+      "page": 3,
+      "quote_start": "For RoB 1 analysis, we included a total of",
+      "quote_end": "100 RCTs and 700 individual RoB assessments.",
+      "locator": "Results, Study selection and characteristics",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-16b",
+      "rating": "fully",
+      "page": 4,
+      "quote_start": "For RoB 2 analysis, two reviews were from the",
+      "quote_end": "although the absolute distribution varied (eTable 3).",
+      "locator": "Results, Study selection and characteristics",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-16c",
+      "rating": "not-applicable",
+      "page": 3,
+      "quote_start": "All models were used in their base mode though",
+      "quote_end": "web chat with no additional features enabled.",
+      "locator": "Methods, Large language models evaluated",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-16d",
+      "rating": "partial",
+      "page": 3,
+      "quote_start": "For RoB 1 analysis, we included a total of",
+      "quote_end": "100 RCTs and 700 individual RoB assessments.",
+      "locator": "Results, Study selection and characteristics",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-18",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "none",
+      "confidence": "medium"
+    }
+  ]
+}
+```

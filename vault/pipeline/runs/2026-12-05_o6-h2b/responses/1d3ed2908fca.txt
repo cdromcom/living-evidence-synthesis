@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F6",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": false,
+      "direction_right": true,
+      "overall": "cannot_verify",
+      "unseen": "The Gemini-2.5-flash row (54.6% accuracy and 54.4% macro-averaged F1) and the Figure 3 panel title confirming the count of six Google models.",
+      "reason": "All quoted spans and visible scores match, and the five visible rows support the stated ordering, but the Gemini-2.5-flash row is cut off and its scores cannot be verified."
+    }
+  ]
+}

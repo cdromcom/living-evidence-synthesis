@@ -1,0 +1,261 @@
+```json
+{
+  "checks": [
+    {
+      "node": "E-F4",
+      "details": [
+        {
+          "detail": "o3-mini zero-shot checked 20 SPIRIT-CONSORT-TM trial reports for CONSORT",
+          "verdict": "supported",
+          "words": "20 English RCT reports from SPIRIT-CONSORT-TM CONSORT Test split; Zero-shot, no-retrieval prompt with o3-mini"
+        },
+        {
+          "detail": "trailing o1",
+          "verdict": "partly",
+          "words": "Macro F1 ... 89.305 (85.331 - 93.280) 87.342 (84.434 - 90.251); comparable to o1 (91.650% accuracy, 92.742% macro precision, 88.119% macro recall, 89.305% macro F1) — point estimate is lower, but the extraction describes them as comparable and 95% CIs overlap"
+        },
+        {
+          "detail": "beating GPT-4o, GPT-4o-mini and PubMedBERT overall (F1 score: 87.3% vs. 89.3%, 79.2%, 74.4%, 85.8%)",
+          "verdict": "partly",
+          "words": "Macro F1 79.237 (75.533 - 82.940) 74.430 (71.627 - 77.233) 89.305 (85.331 - 93.280) 87.342 (84.434 - 90.251) 85.8 — numbers match rounded Macro F1, but calling Macro F1 'overall (F1 score)' omits the 'macro' qualifier"
+        },
+        {
+          "detail": "pooled items vs. PubMedBERT: 90.1% vs. 92.1%",
+          "verdict": "supported",
+          "words": "o3-mini CONSORT Micro F1: 90.090%; PubMedBERT CONSORT Micro F1: 92.1%"
+        }
+      ],
+      "overall": "minor",
+      "fix": "Specify 'macro F1' instead of 'overall (F1 score)' and note that o3-mini was comparable to (slightly below on point estimate) o1."
+    },
+    {
+      "node": "E-F6",
+      "details": [
+        {
+          "detail": "o3-mini zero-shot checked 20 SPIRIT-CONSORT-TM trial protocols for SPIRIT adherence",
+          "verdict": "supported",
+          "words": "20 English RCT protocols from SPIRIT-CONSORT-TM SPIRIT Test split; Zero-shot, no-retrieval prompt with o3-mini"
+        },
+        {
+          "detail": "beating o1, GPT-4o, GPT-4o-mini and PubMedBERT",
+          "verdict": "supported",
+          "words": "outperforming o1 (90.336% accuracy, 89.155% macro F1), GPT-4o (86.978% accuracy, 85.124% macro F1), GPT-4o-mini (83.451% accuracy, 81.117% macro F1), and SOTA PubMedBERT (84.6% macro precision, 79.3% macro recall, 81.0% macro F1, 89.4% micro F1)"
+        },
+        {
+          "detail": "F1 score: 91.1% vs. 89.2%, 85.1%, 81.1% and 81.0%, respectively",
+          "verdict": "partly",
+          "words": "Macro F1 85.124 (83.263 - 86.985) 81.117 (78.690 - 83.544) 89.155 (86.648 - 91.662) 91.077 (89.033 - 93.121) 81.0 — numbers match rounded values, but omits the 'macro' qualifier"
+        }
+      ],
+      "overall": "minor",
+      "fix": "Specify 'macro F1' instead of 'F1 score'."
+    },
+    {
+      "node": "E-F8",
+      "details": [
+        {
+          "detail": "AutoReporter used o3-mini zero-shot to check reporting in 506 clinical research reports from BenchReport",
+          "verdict": "supported",
+          "words": "AutoReporter (o3-mini with zero-shot, no-retrieval prompt); 506 English articles in 10 systematic reviews (10,710 human ratings) across 10 guidelines, 7 clinical domains, and 6 article types"
+        },
+        {
+          "detail": "largely agreed with human raters (weighted accuracy: 91.8%; Cohen's kappa above 0.6 in 9 of 10 reviews)",
+          "verdict": "supported",
+          "words": "substantial agreement with human raters (Cohen’s κ>0.6) in 9 of 10 reviews (Table 2), with an overall weighted mean accuracy of 91.8%"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F9",
+      "details": [
+        {
+          "detail": "AutoReporter used o3-mini zero-shot to check reporting in 506 clinical research reports from BenchReport",
+          "verdict": "supported",
+          "words": "AutoReporter (o3-mini with zero-shot, no-retrieval prompt); 506 English articles across 10 systematic reviews in BenchReport"
+        },
+        {
+          "detail": "agreement against human ratings varying by review (Cohen's kappa: 0.590-0.957)",
+          "verdict": "supported",
+          "words": "Cohen's Kappa ... 0.590 (0.546 - 0.633) 0.957 (0.930 - 0.984)"
+        },
+        {
+          "detail": "F1 score: 0.791-0.978",
+          "verdict": "partly",
+          "words": "McCord 2021 Macro F1: 0.791; Sucha 2020 Macro F1: 0.978 — omits the 'macro' qualifier"
+        }
+      ],
+      "overall": "minor",
+      "fix": "Specify 'macro F1: 0.791-0.978' instead of 'F1 score: 0.791-0.978'."
+    },
+    {
+      "node": "E-F11",
+      "details": [
+        {
+          "detail": "AutoReporter used o3-mini zero-shot to check 10 systematic reviews for PRISMA adherence",
+          "verdict": "supported",
+          "words": "AutoReporter (o3-mini with zero-shot, no-retrieval prompt); we sampled 10 systematic reviews with a mean PRISMA adherence of 73.10% (95% CI 62.72–83.47%) assessed by AutoReporter."
+        },
+        {
+          "detail": "rated all revised reports higher than its own initial mean (100% after revision vs. 73.10% before)",
+          "verdict": "supported",
+          "words": "mean PRISMA adherence of 73.10% (95% CI 62.72–83.47%) assessed by AutoReporter; AutoReporter assessed all revised manuscripts to have 100% PRISMA adherence"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F1",
+      "details": [
+        {
+          "detail": "gpt-o3-mini and gpt-4o-mini checked 20 SPIRIT-CONSORT-TM trial reports for CONSORT",
+          "verdict": "supported",
+          "words": "On the CONSORT Validate set (n=20), we evaluated eight combinations ... with generalist (gpt-4o-mini) and reasoning (gpt-o3-mini) LLMs"
+        },
+        {
+          "detail": "zero-shot was non-inferior to few-shot",
+          "verdict": "supported",
+          "words": "Notably, zero-shot prompting was non-inferior to few-shot for both generalist (Figure 1D) or reasoning (Figure 1E) LLMs."
+        },
+        {
+          "detail": "no retrieval beat BM25S and hybrid and matched contextual for gpt-o3-mini, with no accuracy gap for gpt-4o-mini",
+          "verdict": "supported",
+          "words": "For the reasoning LLM, no retrieval outperformed BM25S and hybrid retrieval but was comparable to contextual retrieval (Figure 1B), whereas the generalist LLM showed no differences in accuracy (Figure 1C)."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F2",
+      "details": [
+        {
+          "detail": "gpt-o3-mini and gpt-4o-mini zero-shot checked 20 SPIRIT-CONSORT-TM trial reports for CONSORT",
+          "verdict": "supported",
+          "words": "20 English RCT reports from SPIRIT-CONSORT-TM CONSORT Validate split; gpt-o3-mini and gpt-4o-mini with zero-shot prompting across 4 RAG modes"
+        },
+        {
+          "detail": "no retrieval cost most but ran fastest for gpt-o3-mini",
+          "verdict": "supported",
+          "words": "The reasoning LLM with no retrieval had the highest cost but the lowest run time"
+        },
+        {
+          "detail": "contextual and hybrid used more resources than no retrieval or BM25S for gpt-4o-mini",
+          "verdict": "supported",
+          "words": "while for the generalist LLM, contextual and hybrid retrieval were more resource-intensive than no retrieval or BM25S (Figure 1F)."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F3",
+      "details": [
+        {
+          "detail": "gpt-4o-mini and gpt-o3-mini scored similarly when checking CONSORT on two sets of 20 SPIRIT-CONSORT-TM trial reports",
+          "verdict": "unsupported",
+          "words": "Extraction statement: 'Evaluation on CONSORT Validate (n=20) and CONSORT Test (n=20) showed no differences in accuracy, precision, or recall between splits'; Span: 'showed no differences in accuracy, precision, or recall between the generalist and reasoning LLMs, confirming generalizability on hold-out data'. Although the paper's span is awkwardly phrased, F3's finding is about no differences between the Validate and Test splits (hold-out generalizability), not that gpt-4o-mini and gpt-o3-mini scored similarly to each other (F4 shows o3-mini outperformed GPT-4o-mini by ~10 percentage points on CONSORT Test)."
+        },
+        {
+          "detail": "zero-shot was non-inferior to few-shot for CONSORT reports and SPIRIT protocols",
+          "verdict": "supported",
+          "words": "Zero-shot remained non-inferior to few-shot across both the CONSORT (Supplementary Figure 4A, Supplementary Table 2) and SPIRIT (Supplementary Figure 4B, Supplementary Table 3) Test datasets"
+        }
+      ],
+      "overall": "fail",
+      "fix": "Change the first clause to state that accuracy, precision, and recall did not differ between the CONSORT Validate (n=20) and Test (n=20) splits for gpt-4o-mini and gpt-o3-mini, rather than saying the two models scored similarly to each other."
+    },
+    {
+      "node": "E-F5",
+      "details": [
+        {
+          "detail": "GPT-4o-mini, GPT-4o, o3-mini and o1 zero-shot checked 20 SPIRIT-CONSORT-TM trial reports for CONSORT",
+          "verdict": "supported",
+          "words": "20 English RCT reports from SPIRIT-CONSORT-TM CONSORT Test split; Zero-shot, no-retrieval prompt with o3-mini, o1, GPT-4o, and GPT-4o-mini"
+        },
+        {
+          "detail": "GPT-4o-mini was fastest and cheapest",
+          "verdict": "supported",
+          "words": "Time (seconds) 405.529 ... 349.822 ... 868.741 ... 617.259; Cost (USD) 1.217 ... 0.308 ... 5.721 ... 0.676"
+        },
+        {
+          "detail": "seconds and USD: 349.822 and 0.308; 405.529 and 1.217; 617.259 and 0.676; 868.741 and 5.721",
+          "verdict": "partly",
+          "words": "Time (seconds) 405.529 ... 349.822 ... 868.741 ... 617.259; Cost (USD) 1.217 ... 0.308 ... 5.721 ... 0.676 — all numbers match, but omits 'mean per report/article'"
+        }
+      ],
+      "overall": "minor",
+      "fix": "Clarify that the time and cost figures are mean values per report."
+    },
+    {
+      "node": "E-F7",
+      "details": [
+        {
+          "detail": "GPT-4o-mini, GPT-4o, o3-mini and o1 zero-shot checked 20 SPIRIT-CONSORT-TM trial protocols for SPIRIT",
+          "verdict": "supported",
+          "words": "20 English RCT protocols from SPIRIT-CONSORT-TM SPIRIT Test split; Zero-shot, no-retrieval prompt with o3-mini, o1, GPT-4o, and GPT-4o-mini"
+        },
+        {
+          "detail": "GPT-4o-mini was fastest and cheapest",
+          "verdict": "supported",
+          "words": "Time (seconds) 391.346 ... 335.157 ... 884.151 ... 544.512; Cost (USD) 1.164 ... 0.306 ... 5.710 ... 0.653"
+        },
+        {
+          "detail": "seconds and USD: 335.157 and 0.306; 391.346 and 1.164; 544.512 and 0.653; 884.151 and 5.710",
+          "verdict": "partly",
+          "words": "Time (seconds) 391.346 ... 335.157 ... 884.151 ... 544.512; Cost (USD) 1.164 ... 0.306 ... 5.710 ... 0.653 — all numbers match, but omits 'mean per protocol/article'"
+        }
+      ],
+      "overall": "minor",
+      "fix": "Clarify that the time and cost figures are mean values per protocol."
+    },
+    {
+      "node": "E-F10",
+      "details": [
+        {
+          "detail": "o3-mini zero-shot checked biomedical research reports from 10 BenchReport reviews for guideline adherence",
+          "verdict": "supported",
+          "words": "AutoReporter (o3-mini with zero-shot, no-retrieval prompt); 506 English articles across 10 systematic reviews in BenchReport"
+        },
+        {
+          "detail": "mean time and cost per report varied across reviews (62.785-596.373 seconds; 0.020-0.505 USD)",
+          "verdict": "supported",
+          "words": "Time (seconds) ... 596.373 ... 62.785; Cost (USD) ... 0.505 ... 0.020"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C1a",
+      "details": [
+        {
+          "detail": "Zero-shot LLMs can match few-shot LLMs when checking adherence to reporting guidelines",
+          "verdict": "supported",
+          "words": "Zero-shot prompting with no RAG retrieval paired with gpt-o3-mini delivers the optimal balance of classification performance, cost, and runtime, outperforming few-shot and RAG pipelines; zero-shot prompting was non-inferior to few-shot"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C1b",
+      "details": [
+        {
+          "detail": "Reasoning LLMs can check reporting adherence as accurately without retrieval as with it",
+          "verdict": "supported",
+          "words": "a zero-shot, no RAG retrieval strategy paired with the reasoning gpt-o3-mini LLM delivers the optimal balance of classification performance, cost, and runtime; For the reasoning LLM, no retrieval outperformed BM25S and hybrid retrieval but was comparable to contextual retrieval"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C1c",
+      "details": [
+        {
+          "detail": "Compact reasoning LLMs can check reporting guidelines faster than other reasoning models",
+          "verdict": "supported",
+          "words": "a zero-shot, no RAG retrieval strategy paired with the reasoning gpt-o3-mini LLM delivers the optimal balance of classification performance, cost, and runtime; o3-mini averaged 617.259 seconds ... compared with 8

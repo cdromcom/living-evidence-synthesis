@@ -1,0 +1,85 @@
+{
+  "ratings": [
+    {
+      "signal": "reproducibility",
+      "rating": "some-concerns",
+      "page": 6,
+      "quote_start": "During testing on NovBench, we used greedy decoding",
+      "quote_end": "4096 to guarantee output determinism and prevent truncation.",
+      "locator": "Section 4.1, Baselines Selection",
+      "reason": "The paper links a public repository and reports prompts and decoding settings, but it does not pin the closed-source API snapshots or give the values of the settings left at their defaults."
+    },
+    {
+      "signal": "human-baseline",
+      "rating": "partial",
+      "page": 6,
+      "quote_start": "Human refers to the performance of human reviewers",
+      "quote_end": "the performance of human reviewers on our evaluation metrics.",
+      "locator": "Table 2, caption and Human row",
+      "reason": "Table 2 provides a human baseline only for Relevance; the four NLP evaluators and their agreement in Section 4.3 belong to a separate study in which humans ranked model outputs."
+    },
+    {
+      "signal": "data-leakage",
+      "rating": "partial",
+      "page": 16,
+      "quote_start": "For the few-shot setting, the model receives the extracted",
+      "quote_end": "two analogous examples selected from our dataset as demonstrations.",
+      "locator": "Appendix E, Experiment Implementation Details",
+      "reason": "Appendix H.1 reports indirect contamination checks, but they do not rule out training overlap, and Appendix E does not specify a held-out split for the few-shot demonstrations."
+    },
+    {
+      "signal": "exact-p-values",
+      "rating": "not-addressed",
+      "page": 7,
+      "quote_start": "Our proposed automatic metrics demonstrated a high correlation",
+      "quote_end": "judgments (Spearman ρ is 0.61, with p < 0.001).",
+      "locator": "Section 4.3, Human Agreement with Automatic Metrics",
+      "reason": "The reported p < 0.001 is a bound, not an exact p-value."
+    },
+    {
+      "signal": "spin",
+      "rating": "partial",
+      "page": 7,
+      "quote_start": "This result confirms that our metrics are capable",
+      "quote_end": "consistent with human preference (Agreement = 78%).",
+      "locator": "Section 4.3, Human Agreement with Automatic Metrics",
+      "reason": "The abstract and conclusion are broadly cautious, but the validation discussion presents 78% agreement on a sampled comparison as confirmation rather than evidence limited to that setting."
+    },
+    {
+      "signal": "tripod-5b",
+      "rating": "partial",
+      "page": 4,
+      "quote_start": "Table 1: Dataset statistics of Novbench and COLING",
+      "quote_end": "and average novelty evaluations (Avg. Nov Eval) count.",
+      "locator": "Section 3.1.4, Table 1",
+      "reason": "The paper reports paper counts and mean numbers of novelty descriptions and evaluations, but does not give a complete numerical breakdown of the benchmark by sentiment or paper type."
+    },
+    {
+      "signal": "tripod-5c",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "Subsequently, we adopted a strategy of annotating a small",
+      "quote_end": "the large dataset (EMNLP 2023, 1,684 papers).",
+      "locator": "Section 3.1.1, Automatic Extraction of Novelty Descriptions from Introduction",
+      "reason": "The paper identifies the source years of both the manually annotated subset and the main benchmark as COLING 2020 and EMNLP 2023, respectively."
+    },
+    {
+      "signal": "tripod-6d",
+      "rating": "fully",
+      "page": 4,
+      "quote_start": "In this work, we define the task as follows:",
+      "quote_end": "a structured output based on sentiment polarity.",
+      "locator": "Section 3.2, Dataset Evaluation Protocol",
+      "reason": "The prompts specify how to format positive, neutral, and negative evaluations, and the scoring protocol explains how the generated sentences and sentiment categories are used."
+    },
+    {
+      "signal": "tripod-16b",
+      "rating": "partial",
+      "page": 4,
+      "quote_start": "Table 1: Dataset statistics of Novbench and COLING",
+      "quote_end": "and average novelty evaluations (Avg. Nov Eval) count.",
+      "locator": "Section 3.1.4, Table 1",
+      "reason": "The paper characterizes the venue, text sources, and average entry sizes, but gives limited detail on the composition of the benchmark, including no counts by paper type or acceptance status."
+    }
+  ]
+}

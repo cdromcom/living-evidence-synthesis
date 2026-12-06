@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F19",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": false,
+      "direction_right": false,
+      "overall": "cannot_verify",
+      "unseen": "Column headers identifying SpinnerChief and the three datasets, the caption defining ** and the p < 0.05 threshold, and the few-shot and F1-macro labels.",
+      "reason": "The highlighted row matches the quote and shows all three scores, but the missing headers and caption prevent verification of the dataset assignments and the claimed significance threshold."
+    }
+  ]
+}

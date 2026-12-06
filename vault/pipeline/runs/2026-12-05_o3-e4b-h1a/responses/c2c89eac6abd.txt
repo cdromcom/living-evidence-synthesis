@@ -1,0 +1,11 @@
+{
+  "slots": {
+    "P": "yes",
+    "I": "unsure",
+    "R": "unsure",
+    "D": "yes",
+    "O": "no",
+    "T": "unsure"
+  },
+  "reason": "I: the passage does not confirm TF-IDF retrieval with k=3 or the use of RoBERTa-large for rationale selection; R: it confirms gold labels and rationales but not that experts annotated them; O: the values match precision, recall, and F1 rather than accuracy, and the 28% gain is derivable from page 7 but not verifiable on the cited page 8; T: the passage does not establish the October 2020 preprint date or the 2019 RoBERTa-large date."
+}

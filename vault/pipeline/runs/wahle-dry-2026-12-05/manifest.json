@@ -1,0 +1,124 @@
+{
+ "run_id": "wahle-dry-2026-12-05",
+ "created_utc": "2026-12-05T07:32:59+00:00",
+ "status": "dry-run",
+ "screening": null,
+ "jp_review": "pending",
+ "mode": "batch",
+ "cap_usd": 12.0,
+ "max_papers": 5,
+ "overrun_factor": 1.5,
+ "max_span_miss": 0.25,
+ "spent_usd": 0.0,
+ "question": "In benchmarking experiments, how accurately, quickly, and cost-effectively can Large Language Models (LLMs), Pretrained Language Models (PLMs), other NLP models, fine-tuned systems, and AI agents evaluate scholarly abstracts, preprints, and full research reports (including journal articles, conference proceedings, scholarly coursework, research proposals and ethics-review materials), across broad tasks such as peer review and narrower tasks such as error and limitation detection, critical appraisal, risk-of-bias assessment, reporting-guideline compliance, claim checking, novelty assessment, replicability prediction, ethics and style compliance, protocol and registration concordance, plagiarism and duplicate-publication detection, and distinguishing human-written from AI-generated scholarly writing? Evidence: empirical comparisons of AI judgments against human experts or another reference standard with quantitative results, plus time and cost where reported.",
+ "flag_medium": false,
+ "extract_effort": "high",
+ "models": {
+  "picost": "gemini-4-neon",
+  "recheck": "gpt-6.2-sol",
+  "adjudicate": "claude-sonnet-5-5"
+ },
+ "prompts": {
+  "picost": "pipeline/prompts/pirdot-v1.md",
+  "recheck": "pipeline/prompts/recheck-v3.md",
+  "adjudicate": "pipeline/prompts/adjudicate-v2.md"
+ },
+ "environment": {
+  "python": "3.14.3",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "packages": {
+   "anthropic": "0.96.0",
+   "openai": "2.29.0",
+   "pymupdf": "1.27.2.3"
+  },
+  "scripts_sha256": {
+   "lives_run.py": "41a2cb45f0c21796",
+   "llm_batch.py": "2c95a46df9245644",
+   "call_logger.py": "362c2bb5ad867505",
+   "pdf_pages.py": "86c870482ff350a7"
+  },
+  "prompts_sha256": {
+   "pirdot-v1.md": "bc6abb15e45f25f9",
+   "recheck-v3.md": "948fc33a0d71f967",
+   "adjudicate-v2.md": "e8b001bfc3b5e281"
+  }
+ },
+ "papers": {
+  "Wahle-et-al-2022-How-Large-Language-Models-are-T": {
+   "sha256": "5151ee97e3d0036431dcb36bf71241df9080eb279f266b18ebe2c844db63034a",
+   "stages": {},
+   "pdf": "~/living-synthesis/sysrev/dgraph/source/pdfs/off-shoot-papers/open-data/Wahle et al. - 2022 - How Large Language Models are Transforming Machine-Paraphrase Plagiarism.pdf",
+   "preflight": {
+    "pages": 12,
+    "chars_per_page": 4192,
+    "text_layer": true,
+    "page_map": [
+     {
+      "pdf": 1,
+      "printed": "952",
+      "source": "label"
+     },
+     {
+      "pdf": 2,
+      "printed": "953",
+      "source": "label"
+     },
+     {
+      "pdf": 3,
+      "printed": "954",
+      "source": "label"
+     },
+     {
+      "pdf": 4,
+      "printed": "955",
+      "source": "label"
+     },
+     {
+      "pdf": 5,
+      "printed": "956",
+      "source": "label"
+     },
+     {
+      "pdf": 6,
+      "printed": "957",
+      "source": "label"
+     },
+     {
+      "pdf": 7,
+      "printed": "958",
+      "source": "label"
+     },
+     {
+      "pdf": 8,
+      "printed": "959",
+      "source": "label"
+     },
+     {
+      "pdf": 9,
+      "printed": "960",
+      "source": "label"
+     },
+     {
+      "pdf": 10,
+      "printed": "961",
+      "source": "label"
+     },
+     {
+      "pdf": 11,
+      "printed": "962",
+      "source": "label"
+     },
+     {
+      "pdf": 12,
+      "printed": "963",
+      "source": "label"
+     }
+    ],
+    "printed_page_source": "label",
+    "size_mb": 3.6
+   },
+   "source_pdf": "Wahle et al. - 2022 - How Large Language Models are Transforming Machine-Paraphrase Plagiarism.pdf"
+  }
+ },
+ "stage_log": {}
+}

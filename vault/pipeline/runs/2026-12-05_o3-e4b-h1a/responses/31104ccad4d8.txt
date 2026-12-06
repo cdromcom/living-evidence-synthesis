@@ -1,0 +1,366 @@
+```json
+{
+  "ratings": [
+    {
+      "signal": "tripod-1",
+      "rating": "fully",
+      "page": 1,
+      "quote_start": "AutoReporter: Development and validation of an LLM-based tool",
+      "quote_end": "tool for automated research reporting guideline assessment",
+      "locator": "Title",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-3a",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "Concerns about scientific reproducibility have underscored the importance of",
+      "quote_end": "endorsement and widespread adoption of reporting guidelines.",
+      "locator": "Introduction",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-3b",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "We developed AutoReporter, a generalizable LLM system that automates",
+      "quote_end": "of reporting completeness for journal editorial teams.",
+      "locator": "Introduction",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-4",
+      "rating": "partial",
+      "page": 3,
+      "quote_start": "We developed AutoReporter, a generalizable LLM system that automates",
+      "quote_end": "of reporting completeness for journal editorial teams.",
+      "locator": "Introduction",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-5a",
+      "rating": "partial",
+      "page": 3,
+      "quote_start": "The SPIRIT-CONSORT-TM corpus contains 100 English RCT reports and",
+      "quote_end": "or supervised by H.C.Y.W. (n=5) or M.S.F.L (n=5).",
+      "locator": "Methods, Datasets",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-5b",
+      "rating": "partial",
+      "page": 3,
+      "quote_start": "The SPIRIT-CONSORT-TM corpus contains 100 English RCT reports and",
+      "quote_end": "6 article types 22–29 (Supplementary Table 1, Supplementary Figure 1).",
+      "locator": "Methods, Datasets",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5c",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5d",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5e",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6a",
+      "rating": "partial",
+      "page": 3,
+      "quote_start": "We evaluated two general-purpose (gpt-4o, gpt-4o-mini) 30 and two",
+      "quote_end": "LLMs via the OpenAI API with default parameters.",
+      "locator": "Methods, LLM and Prompt Method Design",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6b",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "We evaluated two general-purpose (gpt-4o, gpt-4o-mini) 30 and two",
+      "quote_end": "LLMs via the OpenAI API with default parameters.",
+      "locator": "Methods, LLM and Prompt Method Design",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6c",
+      "rating": "partial",
+      "page": 3,
+      "quote_start": "We evaluated two general-purpose (gpt-4o, gpt-4o-mini) 30 and two",
+      "quote_end": "no RAG, BM25, Contextual, and Hybrid RAG methods.",
+      "locator": "Methods, LLM and Prompt Method Design",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6d",
+      "rating": "partial",
+      "page": 3,
+      "quote_start": "The output of the LLM included the binary rating",
+      "quote_end": "a suggestion to address the reporting deficiency.",
+      "locator": "Methods, LLM and Prompt Method Design",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-6e",
+      "rating": "not-applicable",
+      "page": 3,
+      "quote_start": "The output of the LLM included the binary rating",
+      "quote_end": "a suggestion to address the reporting deficiency.",
+      "locator": "Methods, LLM and Prompt Method Design",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7a",
+      "rating": "partial",
+      "page": 4,
+      "quote_start": "Automated assessments of reporting guideline adherence were compared against",
+      "quote_end": "and operative metrics including cost and run-time.",
+      "locator": "Methods, Outcomes",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7b",
+      "rating": "partial",
+      "page": 6,
+      "quote_start": "The iterative design AutoReporter shows that a zero-shot, no",
+      "quote_end": "balance of classification performance, cost, and runtime.",
+      "locator": "Discussion",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-7c",
+      "rating": "partial",
+      "page": 4,
+      "quote_start": "Automated assessments of reporting guideline adherence were compared against",
+      "quote_end": "and operative metrics including cost and run-time.",
+      "locator": "Methods, Outcomes",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-7d",
+      "rating": "not-applicable",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-7e",
+      "rating": "fully",
+      "page": 12,
+      "quote_start": "Table 1. Classification and operative metrics of the zero-shot,",
+      "quote_end": "the CONSORT Test and SPIRIT Test dataset splits.",
+      "locator": "Results, Table 1",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-8a",
+      "rating": "not-applicable",
+      "page": 3,
+      "quote_start": "BenchReport is a novel benchmark dataset that aggregates 10,710",
+      "quote_end": "6 article types 22–29 (Supplementary Table 1, Supplementary Figure 1).",
+      "locator": "Methods, Datasets",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-8b",
+      "rating": "not-applicable",
+      "page": 3,
+      "quote_start": "BenchReport is a novel benchmark dataset that aggregates 10,710",
+      "quote_end": "6 article types 22–29 (Supplementary Table 1, Supplementary Figure 1).",
+      "locator": "Methods, Datasets",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-8c",
+      "rating": "not-applicable",
+      "page": 3,
+      "quote_start": "BenchReport is a novel benchmark dataset that aggregates 10,710",
+      "quote_end": "6 article types 22–29 (Supplementary Table 1, Supplementary Figure 1).",
+      "locator": "Methods, Datasets",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-9a",
+      "rating": "partial",
+      "page": 4,
+      "quote_start": "Through iterative testing of prompt engineering and RAG methods",
+      "quote_end": "and zero- or few-shot reporting examples (Figure 1A).",
+      "locator": "Results",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-9b",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "The template prompt structure was empirically tested on the",
+      "quote_end": "as well as reasoning o1 and o3-mini LLMs.",
+      "locator": "Methods, Evaluation Procedure",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-10",
+      "rating": "not-applicable",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-11",
+      "rating": "not-applicable",
+      "page": 3,
+      "quote_start": "We evaluated two general-purpose (gpt-4o, gpt-4o-mini) 30 and two",
+      "quote_end": "LLMs via the OpenAI API with default parameters.",
+      "locator": "Methods, LLM and Prompt Method Design",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-12",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "Benchmarks of reasoning and general-purpose LLMs across eight prompt-engineered",
+      "quote_end": "cost (CONSORT cost: 0.68 USD; SPIRIT cost: 0.65 USD).",
+      "locator": "Abstract, Table 1, Table 2",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-13",
+      "rating": "fully",
+      "page": 4,
+      "quote_start": "This study did not require institutional review board (IRB)",
+      "quote_end": "No human subjects were directly involved.",
+      "locator": "Methods, Ethics",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14a",
+      "rating": "fully",
+      "page": 7,
+      "quote_start": "Funding: None.",
+      "quote_end": "Funding: None.",
+      "locator": "Funding",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14b",
+      "rating": "fully",
+      "page": 7,
+      "quote_start": "Disclosures: There are no conflicts of interest related to",
+      "quote_end": "no conflicts of interest related to this work.",
+      "locator": "Disclosures",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14c",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14d",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14e",
+      "rating": "fully",
+      "page": 7,
+      "quote_start": "Data generated and used in this study is available",
+      "quote_end": "study is available at https://github.com/davidchen0420/AutoReporter-Data/tree/main.",
+      "locator": "Data Availability",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14f",
+      "rating": "fully",
+      "page": 7,
+      "quote_start": "Code generated and used in this study is available",
+      "quote_end": "this study is available at https://github.com/patrickli53/autoreporter.",
+      "locator": "Code Availability",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-15",
+      "rating": "not-applicable",
+      "page": 4,
+      "quote_start": "This study did not require institutional review board (IRB)",
+      "quote_end": "No human subjects were directly involved.",
+      "locator": "Methods, Ethics",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-16a",
+      "rating": "partial",
+      "page": 3,
+      "quote_start": "The template prompt structure was empirically tested on the",
+      "quote_end": "as well as reasoning o1 and o3-mini LLMs.",
+      "locator": "Methods, Evaluation Procedure",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-16b",
+      "rating": "partial",
+      "page": 3,
+      "quote_start": "BenchReport is a novel benchmark dataset that aggregates 10,710",
+      "quote_end": "6 article types 22–29 (Supplementary Table 1, Supplementary Figure 1).",
+      "locator": "Methods, Datasets",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-16c",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-16d",
+      "rating": "fully",
+      "page": 4,
+      "quote_start": "Evaluation of AutoReporter on the CONSORT Validate (n=20) and",
+      "quote_end": "confirming generalizability on hold-out data (Supplementary Figure 3).",
+      "locator": "Results, Figure 3",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-18",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    }
+  ]
+}
+```

@@ -1,0 +1,363 @@
+{
+  "findings": [
+    {
+      "id": "F1",
+      "found": true,
+      "P": "Held-out randomized trial protocol and results publications from SPIRIT-CONSORT-TM",
+      "I": "GPT-5 (gpt-5-chat-latest) with SPIRIT-CONSORT-TM evidence retrieval, a hand-crafted prompt with chain-of-thought, and no in-context examples",
+      "R": "SPIRIT-CONSORT-ELM expert element-level annotations",
+      "D": "Element-level reporting completeness",
+      "T": "Experiments conducted February 3–20, 2026 (PDF page 12)",
+      "context": "Results; primary end-to-end evaluation, Table 3.",
+      "statement": "GPT-5 achieved an F1 of 0.822, accuracy of 0.852, and Gwet's AC1 of 0.796, taking 2.35 minutes per article (PDF page 15).",
+      "metrics": [
+        {"outcome":"accuracy","measure":"F1","value":"0.822","unit":"proportion","pdf_page":15,"table_or_figure":"Table 3","row":"GPT-5 (gpt-5-chat-latest)","column":"F1 (95% CI)"},
+        {"outcome":"accuracy","measure":"Accuracy","value":"0.852","unit":"proportion","pdf_page":15,"table_or_figure":"Table 3","row":"GPT-5 (gpt-5-chat-latest)","column":"Accuracy (95% CI)"},
+        {"outcome":"consistency","measure":"Gwet's AC1","value":"0.796","unit":"none","pdf_page":15,"table_or_figure":"Table 3","row":"GPT-5 (gpt-5-chat-latest)","column":"Gwet’s AC1 (95% CI)"},
+        {"outcome":"time","measure":"Processing time","value":"2.35","unit":"minutes per article","pdf_page":15,"table_or_figure":"Table 3","row":"GPT-5 (gpt-5-chat-latest)","column":"Time (mins/article)"}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text":"GPT-5                         0.822 (0.794–         0.852 (0.826–         0.796 (0.76–0.829)       2.35             1.45","pdf_page":15},
+        {"text":"All experiments were conducted from February 3,\n    2026 to February 20, 2026.","pdf_page":12}
+      ],
+      "notes": "Table 3 values were used. The prose on PDF page 15 states larger GPT-5–Qwen differences than the table implies."
+    },
+    {
+      "id": "F2",
+      "found": true,
+      "P": "Held-out randomized trial protocol and results publications from SPIRIT-CONSORT-TM",
+      "I": "Locally run Qwen-2.5 (qwen2.5-72b-instruct) with SPIRIT-CONSORT-TM evidence retrieval and the same prompting setup as GPT-5",
+      "R": "SPIRIT-CONSORT-ELM expert element-level annotations",
+      "D": "Element-level reporting completeness",
+      "T": "Experiments conducted February 3–20, 2026 (PDF page 12)",
+      "context": "Results; primary end-to-end evaluation, Table 3, continued onto PDF page 16.",
+      "statement": "Qwen-2.5 achieved an F1 of 0.803, accuracy of 0.835, and Gwet's AC1 of 0.773, taking 5.33 minutes per article (PDF page 16).",
+      "metrics": [
+        {"outcome":"accuracy","measure":"F1","value":"0.803","unit":"proportion","pdf_page":16,"table_or_figure":"Table 3","row":"Qwen-2.5 (qwen2.5-72b-instruct)","column":"F1 (95% CI)"},
+        {"outcome":"accuracy","measure":"Accuracy","value":"0.835","unit":"proportion","pdf_page":16,"table_or_figure":"Table 3","row":"Qwen-2.5 (qwen2.5-72b-instruct)","column":"Accuracy (95% CI)"},
+        {"outcome":"consistency","measure":"Gwet's AC1","value":"0.773","unit":"none","pdf_page":16,"table_or_figure":"Table 3","row":"Qwen-2.5 (qwen2.5-72b-instruct)","column":"Gwet’s AC1 (95% CI)"},
+        {"outcome":"time","measure":"Processing time","value":"5.33","unit":"minutes per article","pdf_page":16,"table_or_figure":"Table 3","row":"Qwen-2.5 (qwen2.5-72b-instruct)","column":"Time (mins/article)"}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text":"Qwen-2.5                      0.803 (0.773–         0.835 (0.807–         0.773 (0.731–            5.33             Negligible†","pdf_page":16},
+        {"text":"(qwen2.5-72b-instruct)","pdf_page":16}
+      ],
+      "notes": "The column headers are on PDF page 15. Table 3 values were used rather than deriving values from the prose comparison on PDF page 15."
+    },
+    {
+      "id": "F3",
+      "found": true,
+      "P": "Held-out randomized trial protocol and results publications from SPIRIT-CONSORT-TM",
+      "I": "Per-question majority-class baseline; the most frequent option in the non-test pairs was assigned to corresponding test instances",
+      "R": "SPIRIT-CONSORT-ELM expert element-level annotations",
+      "D": "Element-level reporting completeness",
+      "T": "Experiments conducted February 3–20, 2026 (PDF page 12)",
+      "context": "Results; baseline comparison in Table 3.",
+      "statement": "The majority-class baseline achieved an F1 of 0.712, accuracy of 0.780, and Gwet's AC1 of 0.693; processing time was listed as Negligible (PDF page 16).",
+      "metrics": [
+        {"outcome":"accuracy","measure":"F1","value":"0.712","unit":"proportion","pdf_page":16,"table_or_figure":"Table 3","row":"Majority class","column":"F1 (95% CI)"},
+        {"outcome":"accuracy","measure":"Accuracy","value":"0.780","unit":"proportion","pdf_page":16,"table_or_figure":"Table 3","row":"Majority class","column":"Accuracy (95% CI)"},
+        {"outcome":"consistency","measure":"Gwet's AC1","value":"0.693","unit":"none","pdf_page":16,"table_or_figure":"Table 3","row":"Majority class","column":"Gwet’s AC1 (95% CI)"},
+        {"outcome":"time","measure":"Processing time","value":"Negligible","unit":"minutes per article","pdf_page":16,"table_or_figure":"Table 3","row":"Majority class","column":"Time (mins/article)"}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text":"Majority class                0.712 (0.670–         0.780 (0.742–         0.693 (0.631–            Negligible       -","pdf_page":16},
+        {"text":"the most frequent option was determined from the 80 article pairs excluded from","pdf_page":13},
+        {"text":"the test set and assigned to all corresponding test instances.","pdf_page":13}
+      ],
+      "notes": "The time column is labeled minutes per article on PDF page 15, but the baseline time is qualitative, not a numeric zero."
+    },
+    {
+      "id": "F4",
+      "found": true,
+      "P": "Held-out randomized trial protocol and results publications from SPIRIT-CONSORT-TM",
+      "I": "GPT-5 given expert-annotated item-level evidence snippets instead of automatically retrieved snippets",
+      "R": "SPIRIT-CONSORT-ELM expert element-level annotations",
+      "D": "Element-level reporting completeness",
+      "T": "Experiments conducted February 3–20, 2026 (PDF page 12)",
+      "context": "Results; evidence retrieval comparison, Table 5.",
+      "statement": "With expert-annotated snippets, GPT-5 achieved an F1 of 0.893, accuracy of 0.912, and Gwet's AC1 of 0.877, taking 1.89 minutes per article (PDF page 17).",
+      "metrics": [
+        {"outcome":"accuracy","measure":"F1","value":"0.893","unit":"proportion","pdf_page":17,"table_or_figure":"Table 5","row":"Expert-annotated snippets","column":"F1 (95% CI)"},
+        {"outcome":"accuracy","measure":"Accuracy","value":"0.912","unit":"proportion","pdf_page":17,"table_or_figure":"Table 5","row":"Expert-annotated snippets","column":"Accuracy (95% CI)"},
+        {"outcome":"consistency","measure":"Gwet's AC1","value":"0.877","unit":"none","pdf_page":17,"table_or_figure":"Table 5","row":"Expert-annotated snippets","column":"Gwet’s AC1 (95% CI)"},
+        {"outcome":"time","measure":"Processing time","value":"1.89","unit":"minutes per article","pdf_page":17,"table_or_figure":"Table 5","row":"Expert-annotated snippets","column":"Time (mins/article)"}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text":"Using these snippets, GPT-5 achieves 0.893 F1, 0.912 accuracy, 0.877 Gwet’s AC1, higher","pdf_page":16},
+        {"text":"Expert-annotated snippets        0.893 (0.872–       0.912 (0.893–      0.877 (0.849– 1.89                 1.09","pdf_page":17}
+      ],
+      "notes": "Expert-annotated snippets are inputs to the index test in this evaluation; they are distinct from the element-level reference judgments."
+    },
+    {
+      "id": "F5",
+      "found": true,
+      "P": "SPIRIT-CONSORT-ELM corpus of paired randomized trial protocol and results publications",
+      "I": "Manual element-level assessment with the SPIRIT-CONSORT-ELM questionnaire",
+      "R": "Not reported",
+      "D": "Availability of evidence and applicability for element-level reporting questions",
+      "T": "Not reported",
+      "context": "Results; dataset annotation coverage in Table 2, with the annotation design described in the abstract.",
+      "statement": "The corpus comprised 200 articles, including 50 independently assessed by two annotators and 150 assessed by one annotator (PDF page 2). Annotators explicitly answered 9,892 of 19,500 potential questions (51%); the other cases had no relevant text or were not applicable (PDF page 14).",
+      "metrics": [],
+      "numbers": [
+        {"label":"Corpus size","value":"200","unit":"articles","pdf_page":2,"table_or_figure":"","row":"","column":""},
+        {"label":"Independently double-annotated articles","value":"50","unit":"articles","pdf_page":2,"table_or_figure":"","row":"","column":""},
+        {"label":"Single-annotated articles","value":"150","unit":"articles","pdf_page":2,"table_or_figure":"","row":"","column":""},
+        {"label":"Potential article-question instances","value":"19,500","unit":"instances","pdf_page":14,"table_or_figure":"","row":"","column":""},
+        {"label":"Explicitly answered instances","value":"9,892","unit":"instances","pdf_page":14,"table_or_figure":"Table 2","row":"Human answered questions","column":"Total number of questions"},
+        {"label":"Explicitly answered share","value":"51","unit":"%","pdf_page":14,"table_or_figure":"Table 2","row":"Human answered questions","column":"Total number of questions"},
+        {"label":"Instances in the no relevant text category","value":"9,608","unit":"instances","pdf_page":14,"table_or_figure":"Table 2","row":"No relevant text","column":"Total number of questions"},
+        {"label":"Share in the no relevant text category","value":"49","unit":"%","pdf_page":14,"table_or_figure":"Table 2","row":"No relevant text","column":"Total number of questions"}
+      ],
+      "spans": [
+        {"text":"Using the 200 articles","pdf_page":2},
+        {"text":"questions for\n    50 articles (25 protocol-results pairs) and resolved any discrepancies through discussion; the\n    remaining 150 articles (75 protocol-results pairs) were assessed by a single annotator.","pdf_page":2},
+        {"text":"Across the dataset, annotators explicitly responded to 9,892 questions out of 19,500 potential","pdf_page":14},
+        {"text":"No relevant text                       9,608 (49%)","pdf_page":14},
+        {"text":"either no relevant text was available for","pdf_page":14},
+        {"text":"annotation or the question was not applicable.","pdf_page":14}
+      ],
+      "notes": "No performance metric was specified for this finding. The extracted counts describe annotation coverage, not model performance."
+    },
+    {
+      "id": "F11",
+      "found": true,
+      "P": "Held-out randomized trial protocol and results publications from SPIRIT-CONSORT-TM",
+      "I": "GPT-5 with SPIRIT-CONSORT-TM-retrieved snippets and random in-context example selection",
+      "R": "SPIRIT-CONSORT-ELM expert element-level annotations",
+      "D": "Element-level reporting completeness",
+      "T": "Experiments conducted February 3–20, 2026 (PDF page 12)",
+      "context": "Results; example-selection ablation in the automatically retrieved evidence block of Table 7.",
+      "statement": "With automatically retrieved evidence and random example selection, GPT-5 achieved an F1 of 0.828, accuracy of 0.857, and Gwet's AC1 of 0.805, taking 1.67 minutes per article (PDF page 18).",
+      "metrics": [
+        {"outcome":"accuracy","measure":"F1","value":"0.828","unit":"proportion","pdf_page":18,"table_or_figure":"Table 7","row":"SPIRIT-CONSORT-TM-identified snippets + random selection","column":"F1 (95% CI)"},
+        {"outcome":"accuracy","measure":"Accuracy","value":"0.857","unit":"proportion","pdf_page":18,"table_or_figure":"Table 7","row":"SPIRIT-CONSORT-TM-identified snippets + random selection","column":"Accuracy (95% CI)"},
+        {"outcome":"consistency","measure":"Gwet's AC1","value":"0.805","unit":"none","pdf_page":18,"table_or_figure":"Table 7","row":"SPIRIT-CONSORT-TM-identified snippets + random selection","column":"Gwet’s AC1 (95% CI)"},
+        {"outcome":"time","measure":"Processing time","value":"1.67","unit":"minutes per article","pdf_page":18,"table_or_figure":"Table 7","row":"SPIRIT-CONSORT-TM-identified snippets + random selection","column":"Time (mins/article)"}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text":"+ random selection                       0.828 (0.802–        0.857 (0.832–       0.805 (0.771–       1.67","pdf_page":18}
+      ],
+      "notes": ""
+    },
+    {
+      "id": "F12",
+      "found": true,
+      "P": "Held-out randomized trial protocol and results publications from SPIRIT-CONSORT-TM",
+      "I": "GPT-5 with SPIRIT-CONSORT-TM-retrieved snippets and in-context examples selected by semantic similarity using SPIRIT-CONSORT-TM embeddings",
+      "R": "SPIRIT-CONSORT-ELM expert element-level annotations",
+      "D": "Element-level reporting completeness",
+      "T": "Experiments conducted February 3–20, 2026 (PDF page 12)",
+      "context": "Results; example-selection ablation in the automatically retrieved evidence block of Table 7.",
+      "statement": "With automatically retrieved evidence and SPIRIT-CONSORT-TM embedding-based example selection, GPT-5 achieved an F1 of 0.826, accuracy of 0.855, and Gwet's AC1 of 0.800, taking 2.39 minutes per article (PDF page 18).",
+      "metrics": [
+        {"outcome":"accuracy","measure":"F1","value":"0.826","unit":"proportion","pdf_page":18,"table_or_figure":"Table 7","row":"SPIRIT-CONSORT-TM-identified snippets + semantic similarity (SPIRIT-CONSORT-TM)","column":"F1 (95% CI)"},
+        {"outcome":"accuracy","measure":"Accuracy","value":"0.855","unit":"proportion","pdf_page":18,"table_or_figure":"Table 7","row":"SPIRIT-CONSORT-TM-identified snippets + semantic similarity (SPIRIT-CONSORT-TM)","column":"Accuracy (95% CI)"},
+        {"outcome":"consistency","measure":"Gwet's AC1","value":"0.800","unit":"none","pdf_page":18,"table_or_figure":"Table 7","row":"SPIRIT-CONSORT-TM-identified snippets + semantic similarity (SPIRIT-CONSORT-TM)","column":"Gwet’s AC1 (95% CI)"},
+        {"outcome":"time","measure":"Processing time","value":"2.39","unit":"minutes per article","pdf_page":18,"table_or_figure":"Table 7","row":"SPIRIT-CONSORT-TM-identified snippets + semantic similarity (SPIRIT-CONSORT-TM)","column":"Time (mins/article)"}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text":"+ semantic similarity (SPIRIT-           0.826 (0.800–        0.855 (0.830–       0.800 (0.766–       2.39","pdf_page":18}
+      ],
+      "notes": ""
+    },
+    {
+      "id": "F13",
+      "found": true,
+      "P": "Held-out randomized trial protocol and results publications from SPIRIT-CONSORT-TM",
+      "I": "GPT-5 with SPIRIT-CONSORT-TM-retrieved snippets and in-context examples selected by semantic similarity using Qwen-8B-Embedding",
+      "R": "SPIRIT-CONSORT-ELM expert element-level annotations",
+      "D": "Element-level reporting completeness",
+      "T": "Experiments conducted February 3–20, 2026 (PDF page 12)",
+      "context": "Results; example-selection ablation in the automatically retrieved evidence block of Table 7.",
+      "statement": "With automatically retrieved evidence and Qwen-8B-Embedding example selection, GPT-5 achieved an F1 of 0.830, accuracy of 0.858, and Gwet's AC1 of 0.801, taking 6.49 minutes per article (PDF page 18).",
+      "metrics": [
+        {"outcome":"accuracy","measure":"F1","value":"0.830","unit":"proportion","pdf_page":18,"table_or_figure":"Table 7","row":"SPIRIT-CONSORT-TM-identified snippets + semantic similarity (Qwen-8B-Embedding)","column":"F1 (95% CI)"},
+        {"outcome":"accuracy","measure":"Accuracy","value":"0.858","unit":"proportion","pdf_page":18,"table_or_figure":"Table 7","row":"SPIRIT-CONSORT-TM-identified snippets + semantic similarity (Qwen-8B-Embedding)","column":"Accuracy (95% CI)"},
+        {"outcome":"consistency","measure":"Gwet's AC1","value":"0.801","unit":"none","pdf_page":18,"table_or_figure":"Table 7","row":"SPIRIT-CONSORT-TM-identified snippets + semantic similarity (Qwen-8B-Embedding)","column":"Gwet’s AC1 (95% CI)"},
+        {"outcome":"time","measure":"Processing time","value":"6.49","unit":"minutes per article","pdf_page":18,"table_or_figure":"Table 7","row":"SPIRIT-CONSORT-TM-identified snippets + semantic similarity (Qwen-8B-Embedding)","column":"Time (mins/article)"}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text":"+ semantic similarity (Qwen-8B-          0.830 (0.804–        0.858 (0.834–       0.801 (0.765–       6.49","pdf_page":18},
+        {"text":"Qwen-8B embedding model yields the best F1 and accuracy","pdf_page":17}
+      ],
+      "notes": "Qwen-8B-Embedding selects the examples; GPT-5 answers the questions."
+    },
+    {
+      "id": "F14",
+      "found": true,
+      "P": "Held-out randomized trial protocol and results publications from SPIRIT-CONSORT-TM",
+      "I": "GPT-5 with expert-annotated evidence snippets and random in-context example selection",
+      "R": "SPIRIT-CONSORT-ELM expert element-level annotations",
+      "D": "Element-level reporting completeness",
+      "T": "Experiments conducted February 3–20, 2026 (PDF page 12)",
+      "context": "Results; example-selection ablation in the expert-annotated evidence block of Table 7.",
+      "statement": "With expert-annotated evidence and random example selection, GPT-5 achieved an F1 of 0.895, accuracy of 0.914, and Gwet's AC1 of 0.879, taking 2.10 minutes per article (PDF page 18).",
+      "metrics": [
+        {"outcome":"accuracy","measure":"F1","value":"0.895","unit":"proportion","pdf_page":18,"table_or_figure":"Table 7","row":"Expert-annotated snippets + random selection","column":"F1 (95% CI)"},
+        {"outcome":"accuracy","measure":"Accuracy","value":"0.914","unit":"proportion","pdf_page":18,"table_or_figure":"Table 7","row":"Expert-annotated snippets + random selection","column":"Accuracy (95% CI)"},
+        {"outcome":"consistency","measure":"Gwet's AC1","value":"0.879","unit":"none","pdf_page":18,"table_or_figure":"Table 7","row":"Expert-annotated snippets + random selection","column":"Gwet’s AC1 (95% CI)"},
+        {"outcome":"time","measure":"Processing time","value":"2.10","unit":"minutes per article","pdf_page":18,"table_or_figure":"Table 7","row":"Expert-annotated snippets + random selection","column":"Time (mins/article)"}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text":"+ random selection                      0.895 (0.874–        0.914 (0.896–       0.879 (0.851–       2.10","pdf_page":18}
+      ],
+      "notes": ""
+    },
+    {
+      "id": "F15",
+      "found": true,
+      "P": "Held-out randomized trial protocol and results publications from SPIRIT-CONSORT-TM",
+      "I": "GPT-5 with expert-annotated evidence snippets and in-context examples selected by semantic similarity using SPIRIT-CONSORT-TM embeddings",
+      "R": "SPIRIT-CONSORT-ELM expert element-level annotations",
+      "D": "Element-level reporting completeness",
+      "T": "Experiments conducted February 3–20, 2026 (PDF page 12)",
+      "context": "Results; example-selection ablation in the expert-annotated evidence block of Table 7.",
+      "statement": "With expert-annotated evidence and SPIRIT-CONSORT-TM embedding-based example selection, GPT-5 achieved an F1 of 0.903, accuracy of 0.920, and Gwet's AC1 of 0.889, taking 2.44 minutes per article (PDF page 18).",
+      "metrics": [
+        {"outcome":"accuracy","measure":"F1","value":"0.903","unit":"proportion","pdf_page":18,"table_or_figure":"Table 7","row":"Expert-annotated snippets + semantic similarity (SPIRIT-CONSORT-TM)","column":"F1 (95% CI)"},
+        {"outcome":"accuracy","measure":"Accuracy","value":"0.920","unit":"proportion","pdf_page":18,"table_or_figure":"Table 7","row":"Expert-annotated snippets + semantic similarity (SPIRIT-CONSORT-TM)","column":"Accuracy (95% CI)"},
+        {"outcome":"consistency","measure":"Gwet's AC1","value":"0.889","unit":"none","pdf_page":18,"table_or_figure":"Table 7","row":"Expert-annotated snippets + semantic similarity (SPIRIT-CONSORT-TM)","column":"Gwet’s AC1 (95% CI)"},
+        {"outcome":"time","measure":"Processing time","value":"2.44","unit":"minutes per article","pdf_page":18,"table_or_figure":"Table 7","row":"Expert-annotated snippets + semantic similarity (SPIRIT-CONSORT-TM)","column":"Time (mins/article)"}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text":"+ semantic similarity (SPIRIT-          0.903 (0.884–        0.920 (0.903–       0.889 (0.864–       2.44","pdf_page":18},
+        {"text":"achieved by selecting semantically similar examples based on SPIRIT-CONSORT-TM","pdf_page":18}
+      ],
+      "notes": ""
+    },
+    {
+      "id": "F20",
+      "found": true,
+      "P": "Independently double-annotated test-set protocol and results publications with reconciled judgments",
+      "I": "Automated second-assessor pipeline using automatically identified evidence snippets",
+      "R": "Reconciled human element-level annotations",
+      "D": "Agreement on element-level reporting judgments",
+      "T": "Not reported separately for the exploratory analysis",
+      "context": "Discussion; exploratory evaluation of the automated pipeline as a second assessor, spanning PDF pages 21–22.",
+      "statement": "With automatically identified snippets, the pipeline achieved 80.2% agreement and mean Gwet's AC1 of 0.684 against reconciled annotations (PDF page 21). Human inter-annotator agreement on the same subset was 0.841 (PDF page 22).",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Percent agreement vs reconciled","value":"80.2","unit":"%","pdf_page":21,"table_or_figure":"","row":"","column":""},
+        {"outcome":"consistency","measure":"Mean Gwet's AC1 vs reconciled","value":"0.684","unit":"none","pdf_page":21,"table_or_figure":"","row":"","column":""},
+        {"outcome":"consistency","measure":"Inter-annotator agreement on subset","value":"0.841","unit":"none","pdf_page":22,"table_or_figure":"","row":"","column":""}
+      ],
+      "numbers": [
+        {"label":"Subset size","value":"6","unit":"articles","pdf_page":21,"table_or_figure":"","row":"","column":""},
+        {"label":"Subset size in protocol–results pairs","value":"3","unit":"pairs","pdf_page":21,"table_or_figure":"","row":"","column":""}
+      ],
+      "spans": [
+        {"text":"was based on six articles (three pairs) in the test set that had been independently annotated","pdf_page":21},
+        {"text":"the\n    automated approach achieved 80.2% agreement with the reconciled annotations and a mean\n    Gwet’s AC1 of 0.684.","pdf_page":21},
+        {"text":"still below inter-annotator agreement on this set (0.841)","pdf_page":22}
+      ],
+      "notes": "The human inter-annotator value is a comparator for the subset, not a model-versus-reference result."
+    },
+    {
+      "id": "F21",
+      "found": true,
+      "P": "Independently double-annotated test-set protocol and results publications with reconciled judgments",
+      "I": "Automated second-assessor pipeline supplied with expert-annotated evidence sentences",
+      "R": "Reconciled human element-level annotations",
+      "D": "Agreement on element-level reporting judgments",
+      "T": "Not reported separately for the exploratory analysis",
+      "context": "Discussion; expert-evidence condition of the exploratory second-assessor evaluation.",
+      "statement": "With expert-annotated sentences as input, the pipeline achieved 85.3% agreement and mean Gwet's AC1 of 0.763 against the reconciled annotations (PDF page 22).",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Percent agreement vs reconciled","value":"85.3","unit":"%","pdf_page":22,"table_or_figure":"","row":"","column":""},
+        {"outcome":"consistency","measure":"Mean Gwet's AC1 vs reconciled","value":"0.763","unit":"none","pdf_page":22,"table_or_figure":"","row":"","column":""}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text":"When expert-annotated sentences were provided to the","pdf_page":21},
+        {"text":"model instead, agreement increased to 85.3% with a mean Gwet’s AC1 or 0.763.","pdf_page":22}
+      ],
+      "notes": "The source uses 'or' where the sentence calls for 'of'; the metric and value are clear."
+    },
+    {
+      "id": "F25",
+      "found": true,
+      "P": "Individual randomized trial articles processed for element-level reporting assessment",
+      "I": "GPT-5 via API and Qwen-2.5 via the Together AI API",
+      "R": "Not reported",
+      "D": "Element-level reporting completeness",
+      "T": "Not reported for the API cost comparison",
+      "context": "Discussion; Practical considerations for model selection.",
+      "statement": "The reported per-article API costs were USD 1.45 for GPT-5 and USD 0.45 for Qwen-2.5 via Together AI (PDF page 24).",
+      "metrics": [
+        {"outcome":"cost","measure":"API cost (GPT-5)","value":"1.45","unit":"USD per article","pdf_page":24,"table_or_figure":"","row":"","column":""},
+        {"outcome":"cost","measure":"API cost (Qwen-2.5 via Together AI)","value":"0.45","unit":"USD per article","pdf_page":24,"table_or_figure":"","row":"","column":""}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text":"For individual articles, API-based use is relatively inexpensive ($1.45 for GPT-5 vs.\n    $0.45 for Qwen-2.5 via the Together AI API;","pdf_page":24}
+      ],
+      "notes": "The Together AI cost is for hosted API access, not the locally run Qwen-2.5 configuration in Table 3."
+    },
+    {
+      "id": "F26",
+      "found": true,
+      "P": "Element-level reporting questions in SPIRIT-CONSORT-ELM",
+      "I": "Structured questionnaire covering SPIRIT and CONSORT reporting elements",
+      "R": "Not reported",
+      "D": "Question format, conditional dependence, and applicability to publication types",
+      "T": "Not reported",
+      "context": "Results; descriptive statistics on PDF pages 13–14, including Table 2.",
+      "statement": "Of 119 questions, 85 were check-one, 34 were check-all-that-apply, and 26 were conditional (PDF page 13). Table 2 lists 15 protocol-only questions, 28 results-only questions, and 76 applicable to both (PDF page 14).",
+      "metrics": [],
+      "numbers": [
+        {"label":"Total questions","value":"119","unit":"questions","pdf_page":13,"table_or_figure":"","row":"","column":""},
+        {"label":"Check-one questions","value":"85","unit":"questions","pdf_page":14,"table_or_figure":"Table 2","row":"Check-one","column":"Number of questions"},
+        {"label":"Check-all-that-apply questions","value":"34","unit":"questions","pdf_page":14,"table_or_figure":"Table 2","row":"Check-all-that-apply","column":"Number of questions"},
+        {"label":"Mean options selected for check-all-that-apply","value":"1.63","unit":"options per question","pdf_page":14,"table_or_figure":"Table 2","row":"Check-all-that-apply","column":"Average number of selected options (SD)"},
+        {"label":"Conditionally dependent questions","value":"26","unit":"questions","pdf_page":13,"table_or_figure":"","row":"","column":""},
+        {"label":"SPIRIT-associated questions","value":"95","unit":"questions","pdf_page":14,"table_or_figure":"Table 2","row":"SPIRIT","column":"Number of questions"},
+        {"label":"CONSORT-associated questions","value":"71","unit":"questions","pdf_page":14,"table_or_figure":"Table 2","row":"CONSORT","column":"Number of questions"},
+        {"label":"Protocol-only questions","value":"15","unit":"questions","pdf_page":14,"table_or_figure":"Table 2","row":"Protocol-only","column":"Number of questions"},
+        {"label":"Results-only questions","value":"28","unit":"questions","pdf_page":14,"table_or_figure":"Table 2","row":"Results-only","column":"Number of questions"},
+        {"label":"Questions applicable to both publication types","value":"76","unit":"questions","pdf_page":14,"table_or_figure":"Table 2","row":"Both","column":"Number of questions"}
+      ],
+      "spans": [
+        {"text":"26 questions are conditionally\n    dependent on the responses to preceding questions.","pdf_page":13},
+        {"text":"Of the 119 questions, 89 are associated with SPIRIT and 63 to CONSORT.","pdf_page":13},
+        {"text":"SPIRIT                                 95 (80%)","pdf_page":14},
+        {"text":"CONSORT                                71 (60%)","pdf_page":14},
+        {"text":"76\n    questions (64%) apply to both protocol and results publications, whereas 15 questions (13%)\n    are specific to protocols and 28 (24%) to results publications.","pdf_page":14}
+      ],
+      "notes": "No performance metric was specified. For the guideline-association counts, Table 2 on PDF page 14 was used because the prose on PDF page 13 gives different values."
+    },
+    {
+      "id": "F27",
+      "found": true,
+      "P": "Randomized trial protocol and results publications in SPIRIT-CONSORT-ELM",
+      "I": "Manual element-level questionnaire responses",
+      "R": "Not reported",
+      "D": "Skew in reporting responses across publications",
+      "T": "Not reported",
+      "context": "Results; descriptive response distributions spanning PDF pages 14–15.",
+      "statement": "Responses were often concentrated in one option. The informed-consent-form appendix question was answered No for 198 articles (99%, PDF page 14), whereas the question about where ethics approval was obtained or would be sought was answered Yes for 194 articles (97%, PDF page 15).",
+      "metrics": [],
+      "numbers": [
+        {"label":"No informed consent form included as an appendix","value":"198","unit":"articles","pdf_page":14,"table_or_figure":"","row":"","column":""},
+        {"label":"Share answering No to the consent-form appendix question","value":"99","unit":"%","pdf_page":14,"table_or_figure":"","row":"","column":""},
+        {"label":"Specified where ethics approval was obtained or would be sought","value":"194","unit":"articles","pdf_page":15,"table_or_figure":"","row":"","column":""},
+        {"label":"Share answering Yes to the ethics approval question","value":"97","unit":"%","pdf_page":15,"table_or_figure":"","row":"","column":""}
+      ],
+      "spans": [
+        {"text":"For most questions, the responses tend to be highly skewed toward a single response, often","pdf_page":14},
+        {"text":"“No” response was selected for 198 articles (99%).","pdf_page":14},
+        {"text":"assessing whether the manuscript specified where ethics approval has been obtained, or\n    plans to seek such approval, “Yes” was selected for 194 articles (97%).","pdf_page":15}
+      ],
+      "notes": "No performance metric was specified. These percentages are frequencies of annotation responses, not measures of accuracy or agreement."
+    }
+  ]
+}

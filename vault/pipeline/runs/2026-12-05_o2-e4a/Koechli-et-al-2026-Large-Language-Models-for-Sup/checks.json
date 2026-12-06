@@ -1,0 +1,867 @@
+[
+ {
+  "ck": "Koechli-et-al-2026-Large-Language-Models-for-Sup",
+  "id": "F1",
+  "tier": "primary",
+  "statement": "On 250 oncology RCTs using only the abstract conclusion, GPT-3.5 Turbo achieved an accuracy of 0.87 (95% CI 0.83–0.91), precision of 0.86 (95% CI 0.82–0.90), recall of 0.93 (95% CI 0.90–0.96), and F1 score of 0.89 (95% CI 0.86–0.93). Its confusion matrix comprised 136 true positives (54.4%), 82 true negatives (32.8%), 22 false positives (8.8%), and 10 false negatives (4.0%).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9935434451941585,
+    "fidelity": 0.9818458437016737,
+    "numbers_in_source": 0.9919715985589709,
+    "table_cell_matches": 0.9268051365527552,
+    "_tokens": 1661
+   },
+   "liquid": {
+    "relevancy": 0.9600333820725031,
+    "fidelity": 0.9848286672952424,
+    "numbers_in_source": 0.9939271631076753,
+    "table_cell_matches": 0.9294202844677104,
+    "_tokens": 1535
+   },
+   "baseten": {
+    "relevancy": 0.9978172835546547,
+    "fidelity": 0.9669140216112958,
+    "numbers_in_source": 0.9399133498259924,
+    "table_cell_matches": 0.8807970779778823,
+    "_tokens": 1789
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.984,
+    "fidelity": 0.978,
+    "numbers_in_source": 0.975,
+    "table_cell_matches": 0.912
+   },
+   "score": 0.912,
+   "spread": 0.054
+  },
+  "why_vision": [
+   "flagged: multi_page,number_not_in_pdf_text"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Koechli-et-al-2026-Large-Language-Models-for-Sup/crops/F1.png",
+  "sol": {
+   "id": "F1",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": true,
+   "overall": "cannot_verify",
+   "unseen": "The sample size, oncology RCT context, conclusion-only input label, metric column headers, 95% confidence level, and confusion-matrix cells.",
+   "reason": "The highlighted quotes and all four metric values and interval bounds match, but the crop shows only the confusion-matrix caption, so the reported cell counts and percentages cannot be verified."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Koechli-et-al-2026-Large-Language-Models-for-Sup",
+  "id": "F2",
+  "tier": "primary",
+  "statement": "On 250 oncology RCTs using only the abstract conclusion, GPT-4o achieved an accuracy of 0.87 (95% CI 0.83–0.91), precision of 0.91 (95% CI 0.87–0.94), recall of 0.87 (95% CI 0.83–0.91), and F1 score of 0.89 (95% CI 0.85–0.93). Its confusion matrix comprised 127 true positives (50.8%), 91 true negatives (36.4%), 13 false positives (5.2%), and 19 false negatives (7.6%).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9937687409464026,
+    "fidelity": 0.9881960439033559,
+    "numbers_in_source": 0.9939121572187545,
+    "table_cell_matches": 0.9572086757794248,
+    "_tokens": 1619
+   },
+   "liquid": {
+    "relevancy": 0.9572856077790237,
+    "fidelity": 0.9837567520546987,
+    "numbers_in_source": 0.9921823596737591,
+    "table_cell_matches": 0.9600334091439263,
+    "_tokens": 1466
+   },
+   "baseten": {
+    "relevancy": 0.9968273171575148,
+    "fidelity": 0.9465966702001757,
+    "numbers_in_source": 0.9399133498259924,
+    "table_cell_matches": 0.9046505351008906,
+    "_tokens": 1749
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.983,
+    "fidelity": 0.973,
+    "numbers_in_source": 0.975,
+    "table_cell_matches": 0.941
+   },
+   "score": 0.941,
+   "spread": 0.055
+  },
+  "why_vision": [
+   "flagged: multi_page,number_not_in_pdf_text"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Koechli-et-al-2026-Large-Language-Models-for-Sup/crops/F2.png",
+  "sol": {
+   "id": "F2",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": true,
+   "overall": "cannot_verify",
+   "unseen": "The 250-trial oncology RCT sample, the 95% confidence level, and the four confusion-matrix counts and percentages.",
+   "reason": "Both quoted spans and all four metric estimates and interval bounds match, but the crop shows only the Figure 1 caption, not the matrix cells needed to verify the reported counts and percentages."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Koechli-et-al-2026-Large-Language-Models-for-Sup",
+  "id": "F3",
+  "tier": "primary",
+  "statement": "On 250 oncology RCTs using only the abstract conclusion, o1 achieved the highest performance among the three models with an accuracy of 0.92 (95% CI 0.89–0.95), precision of 0.92 (95% CI 0.89–0.95), recall of 0.95 (95% CI 0.92–0.97), and F1 score of 0.93 (95% CI 0.90–0.96). Its confusion matrix comprised 138 true positives (55.2%), 92 true negatives (36.8%), 12 false positives (4.8%), and 8 false negatives (3.2%).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.990329203610893,
+    "fidelity": 0.8584809994560275,
+    "numbers_in_source": 0.9858382227028931,
+    "table_cell_matches": 0.9399740750996839,
+    "_tokens": 1557
+   },
+   "liquid": {
+    "relevancy": 0.9399818810585857,
+    "fidelity": 0.8092223929156144,
+    "numbers_in_source": 0.9512396472575343,
+    "table_cell_matches": 0.9247327429621359,
+    "_tokens": 1403
+   },
+   "baseten": {
+    "relevancy": 0.9992903296008995,
+    "fidelity": 0.9465966702001757,
+    "numbers_in_source": 0.8519528019683106,
+    "table_cell_matches": 0.8933094060543487,
+    "_tokens": 1712
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.977,
+    "fidelity": 0.871,
+    "numbers_in_source": 0.93,
+    "table_cell_matches": 0.919
+   },
+   "score": 0.871,
+   "spread": 0.137
+  },
+  "why_vision": [
+   "flagged: multi_page,number_not_in_pdf_text"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Koechli-et-al-2026-Large-Language-Models-for-Sup/crops/F3.png",
+  "sol": {
+   "id": "F3",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The sample size of 250 oncology RCTs, the exact number of models compared, the table’s column headers and 95% confidence-level label, and the confusion-matrix counts and percentages.",
+   "reason": "Both quoted spans are visible, the o1 row matches the reported metrics and interval bounds, and the highlighted text identifies o1 as the best performer, with a conclusion-only F1 of 0.932 that rounds to 0.93."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Koechli-et-al-2026-Large-Language-Models-for-Sup",
+  "id": "F4",
+  "tier": "primary",
+  "statement": "On 250 oncology RCTs using the methods and conclusion of the abstract, GPT-3.5 Turbo achieved an accuracy of 0.90 (95% CI 0.86–0.94), precision of 0.90 (95% CI 0.86–0.93), recall of 0.94 (95% CI 0.91–0.97), and F1 score of 0.92 (95% CI 0.88–0.95). Its confusion matrix comprised 137 true positives (54.8%), 88 true negatives (35.2%), 16 false positives (6.4%), and 9 false negatives (3.6%).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9925629803713265,
+    "fidelity": 0.9840884124311791,
+    "numbers_in_source": 0.9892650500756471,
+    "table_cell_matches": 0.9487763623020221,
+    "_tokens": 1703
+   },
+   "liquid": {
+    "relevancy": 0.9630251621625656,
+    "fidelity": 0.9784313262048653,
+    "numbers_in_source": 0.9914314067978597,
+    "table_cell_matches": 0.9009572970700096,
+    "_tokens": 1579
+   },
+   "baseten": {
+    "relevancy": 0.9982992775885648,
+    "fidelity": 0.9740426428022031,
+    "numbers_in_source": 0.9324533088603709,
+    "table_cell_matches": 0.9046505351008906,
+    "_tokens": 1831
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.985,
+    "fidelity": 0.979,
+    "numbers_in_source": 0.971,
+    "table_cell_matches": 0.918
+   },
+   "score": 0.918,
+   "spread": 0.059
+  },
+  "why_vision": [
+   "flagged: multi_page,number_not_in_pdf_text"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Koechli-et-al-2026-Large-Language-Models-for-Sup/crops/F4.png",
+  "sol": {
+   "id": "F4",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": true,
+   "overall": "cannot_verify",
+   "unseen": "The confusion-matrix counts and percentages, the sample size of 250 oncology RCTs, the Methods + Conclusion section label, and the 95% confidence level.",
+   "reason": "The quoted caption and GPT-3.5 Turbo row are visible and the four metric values and interval bounds match, but the crop shows only the figure caption, not the confusion matrix needed to verify its counts and percentages."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Koechli-et-al-2026-Large-Language-Models-for-Sup",
+  "id": "F5",
+  "tier": "primary",
+  "statement": "On 250 oncology RCTs using the methods and conclusion of the abstract, GPT-4o achieved an accuracy of 0.90 (95% CI 0.86–0.94), precision of 0.94 (95% CI 0.91–0.97), recall of 0.88 (95% CI 0.84–0.92), and F1 score of 0.91 (95% CI 0.88–0.95). Its confusion matrix comprised 129 true positives (51.6%), 96 true negatives (38.4%), 8 false positives (3.2%), and 17 false negatives (6.8%).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9946173575178271,
+    "fidelity": 0.9847356894838001,
+    "numbers_in_source": 0.9922166139951651,
+    "table_cell_matches": 0.9487733032239346,
+    "_tokens": 1660
+   },
+   "liquid": {
+    "relevancy": 0.961770292641714,
+    "fidelity": 0.9747381250088389,
+    "numbers_in_source": 0.9791511615184875,
+    "table_cell_matches": 0.8843731882883168,
+    "_tokens": 1510
+   },
+   "baseten": {
+    "relevancy": 0.9989677689632452,
+    "fidelity": 0.9770226300899744,
+    "numbers_in_source": 0.9399133498259924,
+    "table_cell_matches": 0.9046505351008906,
+    "_tokens": 1790
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.985,
+    "fidelity": 0.979,
+    "numbers_in_source": 0.97,
+    "table_cell_matches": 0.913
+   },
+   "score": 0.913,
+   "spread": 0.064
+  },
+  "why_vision": [
+   "flagged: multi_page,number_not_in_pdf_text"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Koechli-et-al-2026-Large-Language-Models-for-Sup/crops/F5.png",
+  "sol": {
+   "id": "F5",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": true,
+   "overall": "cannot_verify",
+   "unseen": "The sample size of 250 oncology RCTs, the 95% confidence level, the full Methods + conclusion row label, and the four confusion-matrix counts and percentages.",
+   "reason": "The visible GPT-4o row matches all four metric values and interval bounds, but the crop shows only the figure caption, not the confusion matrix needed to verify the counts and percentages."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Koechli-et-al-2026-Large-Language-Models-for-Sup",
+  "id": "F6",
+  "tier": "primary",
+  "statement": "On 250 oncology RCTs using the methods and conclusion of the abstract, o1 achieved the highest performance among the three models with an accuracy of 0.95 (95% CI 0.93–0.98), precision of 0.95 (95% CI 0.93–0.98), recall of 0.97 (95% CI 0.94–0.99), and F1 score of 0.96 (95% CI 0.93–0.98). Its confusion matrix comprised 141 true positives (56.4%), 97 true negatives (38.8%), 7 false positives (2.8%), and 5 false negatives (2.0%).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9930545869242351,
+    "fidelity": 0.9396116198240593,
+    "numbers_in_source": 0.988245389005735,
+    "table_cell_matches": 0.9450832787006768,
+    "_tokens": 1591
+   },
+   "liquid": {
+    "relevancy": 0.9345474112763977,
+    "fidelity": 0.7499178209473625,
+    "numbers_in_source": 0.9479200511294898,
+    "table_cell_matches": 0.9050075616367264,
+    "_tokens": 1443
+   },
+   "baseten": {
+    "relevancy": 0.9986749775827868,
+    "fidelity": 0.9399133498259924,
+    "numbers_in_source": 0.9046505351008906,
+    "table_cell_matches": 0.8670357598021706,
+    "_tokens": 1745
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.975,
+    "fidelity": 0.876,
+    "numbers_in_source": 0.947,
+    "table_cell_matches": 0.906
+   },
+   "score": 0.876,
+   "spread": 0.19
+  },
+  "why_vision": [
+   "flagged: multi_page,number_not_in_pdf_text"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Koechli-et-al-2026-Large-Language-Models-for-Sup/crops/F6.png",
+  "sol": {
+   "id": "F6",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The sample of 250 oncology RCTs, the methods-plus-conclusion heading, the 95% confidence level, the other models’ scores needed to verify o1’s ranking, and the confusion-matrix counts and percentages.",
+   "reason": "The complete highlighted caption and o1 row match the quoted spans, and the four displayed estimates and interval bounds match the finding."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Koechli-et-al-2026-Large-Language-Models-for-Sup",
+  "id": "F7",
+  "tier": "primary",
+  "statement": "On 250 oncology RCTs using the methods, results, and conclusion of the abstract, GPT-3.5 Turbo achieved an accuracy of 0.90 (95% CI 0.86–0.93), precision of 0.91 (95% CI 0.88–0.95), recall of 0.91 (95% CI 0.88–0.95), and F1 score of 0.91 (95% CI 0.88–0.95). Its confusion matrix comprised 133 true positives (53.2%), 91 true negatives (36.4%), 13 false positives (5.2%), and 13 false negatives (5.2%).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9917565959185707,
+    "fidelity": 0.9749726526243677,
+    "numbers_in_source": 0.9894226319243594,
+    "table_cell_matches": 0.9226022152708548,
+    "_tokens": 1754
+   },
+   "liquid": {
+    "relevancy": 0.9523009050989402,
+    "fidelity": 0.9714106646234706,
+    "numbers_in_source": 0.989470311386135,
+    "table_cell_matches": 0.8999209937750798,
+    "_tokens": 1628
+   },
+   "baseten": {
+    "relevancy": 0.9947798743064417,
+    "fidelity": 0.9706877692486436,
+    "numbers_in_source": 0.9525741268224334,
+    "table_cell_matches": 0.9149009549929797,
+    "_tokens": 1882
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.98,
+    "fidelity": 0.972,
+    "numbers_in_source": 0.977,
+    "table_cell_matches": 0.912
+   },
+   "score": 0.912,
+   "spread": 0.042
+  },
+  "why_vision": [
+   "flagged: multi_page,number_not_in_pdf_text,quote_differs_from_print"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Koechli-et-al-2026-Large-Language-Models-for-Sup/crops/F7.png",
+  "sol": {
+   "id": "F7",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": true,
+   "overall": "cannot_verify",
+   "unseen": "The sample size of 250 oncology RCTs, the full abstract-section row label, the metric column headers, the 95% confidence-level label, and the confusion-matrix counts and percentages.",
+   "reason": "Both quoted spans and all four metric estimates and interval bounds are visible and match, but the crop omits the full row label, column headers, and confusion-matrix cells needed to verify the numerical breakdown."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Koechli-et-al-2026-Large-Language-Models-for-Sup",
+  "id": "F8",
+  "tier": "primary",
+  "statement": "On 250 oncology RCTs using the methods, results, and conclusion of the abstract, GPT-4o achieved an accuracy of 0.94 (95% CI 0.91–0.97), precision of 0.99 (95% CI 0.97–1.00), recall of 0.90 (95% CI 0.87–0.94), and F1 score of 0.94 (95% CI 0.91–0.97). Its confusion matrix comprised 132 true positives (52.8%), 102 true negatives (40.8%), 2 false positives (0.8%), and 14 false negatives (5.6%).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9938608721391934,
+    "fidelity": 0.9797379462489519,
+    "numbers_in_source": 0.9889660247816857,
+    "table_cell_matches": 0.9373950072199053,
+    "_tokens": 1712
+   },
+   "liquid": {
+    "relevancy": 0.9634345813541488,
+    "fidelity": 0.9723581887958076,
+    "numbers_in_source": 0.9851702546606453,
+    "table_cell_matches": 0.8733018486343728,
+    "_tokens": 1559
+   },
+   "baseten": {
+    "relevancy": 0.9978172835546547,
+    "fidelity": 0.9465966702001757,
+    "numbers_in_source": 0.8807970779778823,
+    "table_cell_matches": 0.8175744761936437,
+    "_tokens": 1842
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.985,
+    "fidelity": 0.966,
+    "numbers_in_source": 0.952,
+    "table_cell_matches": 0.876
+   },
+   "score": 0.876,
+   "spread": 0.12
+  },
+  "why_vision": [
+   "flagged: multi_page,number_not_in_pdf_text"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Koechli-et-al-2026-Large-Language-Models-for-Sup/crops/F8.png",
+  "sol": {
+   "id": "F8",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": true,
+   "overall": "fail",
+   "unseen": "Sample size, oncology RCT design, confidence level, and confusion-matrix counts and percentages.",
+   "reason": "The four metric values and interval bounds match, but the visible GPT-4o row is labeled “results + conclusion,” not “methods + results + conclusion.”"
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F8",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "fail",
+   "unseen": "The 250-trial sample size, the column headers (accuracy, precision, recall, F1), and the confusion-matrix counts (132 TP, 102 TN, 2 FP, 14 FN) and their percentages are not in the crop.",
+   "reason": "The four GPT-4o values and their intervals match the crop, but the row is labeled 'results + conclusion' and the finding says 'methods, results, and conclusion', so the stated input sections contradict what the crop shows."
+  },
+  "final": "fail"
+ },
+ {
+  "ck": "Koechli-et-al-2026-Large-Language-Models-for-Sup",
+  "id": "F9",
+  "tier": "primary",
+  "statement": "On 250 oncology RCTs using the methods, results, and conclusion of the abstract, o1 achieved the highest F1 score across all models and input rounds at 0.98 (95% CI 0.96–0.99), with accuracy of 0.97 (95% CI 0.95–0.99), precision of 0.98 (95% CI 0.96–1.00), and recall of 0.97 (95% CI 0.95–0.99). Its confusion matrix comprised 142 true positives (56.8%), 101 true negatives (40.4%), 3 false positives (1.2%), and 4 false negatives (1.6%).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9923764453639324,
+    "fidelity": 0.9279270930778538,
+    "numbers_in_source": 0.988794042999185,
+    "table_cell_matches": 0.9452852697685423,
+    "_tokens": 1643
+   },
+   "liquid": {
+    "relevancy": 0.932393922058789,
+    "fidelity": 0.7230130779686816,
+    "numbers_in_source": 0.9366369659693654,
+    "table_cell_matches": 0.9373195613309968,
+    "_tokens": 1492
+   },
+   "baseten": {
+    "relevancy": 0.9986749775827868,
+    "fidelity": 0.9324533088603709,
+    "numbers_in_source": 0.9241418199787566,
+    "table_cell_matches": 0.9324533088603709,
+    "_tokens": 1797
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.974,
+    "fidelity": 0.861,
+    "numbers_in_source": 0.95,
+    "table_cell_matches": 0.938
+   },
+   "score": 0.861,
+   "spread": 0.209
+  },
+  "why_vision": [
+   "flagged: multi_page,number_not_in_pdf_text"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Koechli-et-al-2026-Large-Language-Models-for-Sup/crops/F9.png",
+  "sol": {
+   "id": "F9",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The 250-trial oncology RCT sample, the specific abstract sections used for this row, the 95% confidence level, the other model and input-round scores needed to confirm the highest F1 ranking, and the confusion-matrix counts and percentages.",
+   "reason": "The highlighted caption and o1 row match both quoted spans, and all four reported metric values and interval bounds appear in the stated order."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Koechli-et-al-2026-Large-Language-Models-for-Sup",
+  "id": "F10",
+  "tier": "primary",
+  "statement": "On 250 oncology RCTs using the title and full abstract, GPT-3.5 Turbo achieved an accuracy of 0.90 (95% CI 0.86–0.93), precision of 0.90 (95% CI 0.86–0.94), recall of 0.92 (95% CI 0.89–0.96), and F1 score of 0.91 (95% CI 0.88–0.95). Its confusion matrix comprised 135 true positives (54.0%), 89 true negatives (35.6%), 15 false positives (6.0%), and 11 false negatives (4.4%).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9909628940359404,
+    "fidelity": 0.9739726012230703,
+    "numbers_in_source": 0.9889251244840674,
+    "table_cell_matches": 0.9077416833669718,
+    "_tokens": 1702
+   },
+   "liquid": {
+    "relevancy": 0.9553544155480027,
+    "fidelity": 0.9822109721912676,
+    "numbers_in_source": 0.9897084845756065,
+    "table_cell_matches": 0.9162813987472517,
+    "_tokens": 1576
+   },
+   "baseten": {
+    "relevancy": 0.9971990730328789,
+    "fidelity": 0.9740426428022031,
+    "numbers_in_source": 0.9399133498259924,
+    "table_cell_matches": 0.8933094060543487,
+    "_tokens": 1830
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.981,
+    "fidelity": 0.977,
+    "numbers_in_source": 0.973,
+    "table_cell_matches": 0.906
+   },
+   "score": 0.906,
+   "spread": 0.05
+  },
+  "why_vision": [
+   "flagged: multi_page,number_not_in_pdf_text"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Koechli-et-al-2026-Large-Language-Models-for-Sup/crops/F10.png",
+  "sol": {
+   "id": "F10",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The sample of 250 oncology RCTs, the title-and-full-abstract input condition, the 95% confidence level, and the confusion-matrix counts and percentages.",
+   "reason": "Both quoted spans are fully visible, and the GPT-3.5 Turbo row shows all four reported point estimates and interval bounds in the stated order."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Koechli-et-al-2026-Large-Language-Models-for-Sup",
+  "id": "F11",
+  "tier": "primary",
+  "statement": "On 250 oncology RCTs using the title and full abstract, GPT-4o achieved an accuracy of 0.93 (95% CI 0.90–0.96), precision of 0.96 (95% CI 0.94–0.99), recall of 0.91 (95% CI 0.88–0.95), and F1 score of 0.94 (95% CI 0.91–0.97). Its confusion matrix comprised 133 true positives (53.2%), 99 true negatives (39.6%), 5 false positives (2.0%), and 13 false negatives (5.2%).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9945364907431592,
+    "fidelity": 0.9842736477336241,
+    "numbers_in_source": 0.9935122621446519,
+    "table_cell_matches": 0.9386964214252373,
+    "_tokens": 1658
+   },
+   "liquid": {
+    "relevancy": 0.9600334091439261,
+    "fidelity": 0.9796179341324797,
+    "numbers_in_source": 0.9883292903167407,
+    "table_cell_matches": 0.9098614968309737,
+    "_tokens": 1507
+   },
+   "baseten": {
+    "relevancy": 0.9994472213630764,
+    "fidelity": 0.9706877692486436,
+    "numbers_in_source": 0.9579122720843811,
+    "table_cell_matches": 0.9149009549929797,
+    "_tokens": 1788
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.985,
+    "fidelity": 0.978,
+    "numbers_in_source": 0.98,
+    "table_cell_matches": 0.921
+   },
+   "score": 0.921,
+   "spread": 0.039
+  },
+  "why_vision": [
+   "flagged: multi_page,number_not_in_pdf_text"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Koechli-et-al-2026-Large-Language-Models-for-Sup/crops/F11.png",
+  "sol": {
+   "id": "F11",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": true,
+   "overall": "cannot_verify",
+   "unseen": "The confusion matrix counts and percentages, the 250-trial oncology RCT sample, the full input label (title plus full abstract), and the 95% confidence level.",
+   "reason": "The crop shows both quoted spans and matches all four GPT-4o metrics and interval bounds, but it shows only the Figure 1 caption, not the confusion matrix needed to verify the reported counts and percentages."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Koechli-et-al-2026-Large-Language-Models-for-Sup",
+  "id": "F12",
+  "tier": "primary",
+  "statement": "On 250 oncology RCTs using the title and full abstract, o1 achieved the highest performance among the three models with an accuracy of 0.97 (95% CI 0.95–0.99), precision of 0.98 (95% CI 0.96–1.00), recall of 0.97 (95% CI 0.94–0.99), and F1 score of 0.97 (95% CI 0.95–0.99). Its confusion matrix comprised 141 true positives (56.4%), 101 true negatives (40.4%), 3 false positives (1.2%), and 5 false negatives (2.0%).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9936340771267892,
+    "fidelity": 0.9466758712862674,
+    "numbers_in_source": 0.9920152089199945,
+    "table_cell_matches": 0.9674944281317392,
+    "_tokens": 1591
+   },
+   "liquid": {
+    "relevancy": 0.935947445061867,
+    "fidelity": 0.706519438669971,
+    "numbers_in_source": 0.9479200685451397,
+    "table_cell_matches": 0.9577557784368994,
+    "_tokens": 1440
+   },
+   "baseten": {
+    "relevancy": 0.9978172835546547,
+    "fidelity": 0.9525741268224334,
+    "numbers_in_source": 0.9324533088603709,
+    "table_cell_matches": 0.9046505351008906,
+    "_tokens": 1745
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.976,
+    "fidelity": 0.869,
+    "numbers_in_source": 0.957,
+    "table_cell_matches": 0.943
+   },
+   "score": 0.869,
+   "spread": 0.246
+  },
+  "why_vision": [
+   "flagged: multi_page,number_not_in_pdf_text,quote_differs_from_print"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Koechli-et-al-2026-Large-Language-Models-for-Sup/crops/F12.png",
+  "sol": {
+   "id": "F12",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The 250-trial oncology RCT sample, the title-plus-full-abstract row label, the 95% confidence level, the other models’ scores needed to verify o1’s ranking, and the confusion-matrix counts and percentages.",
+   "reason": "Both quoted spans are fully visible and match, and the o1 row shows all four reported metric values and interval bounds."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Koechli-et-al-2026-Large-Language-Models-for-Sup",
+  "id": "F13",
+  "tier": "primary",
+  "statement": "Among the 10 negative trials that o1 incorrectly predicted as positive from the conclusion alone but correctly predicted as negative from the title and abstract, 6 did not mention the primary endpoint in the conclusion, 1 reported a subgroup improvement in the primary endpoint, 1 reported improved secondary endpoints alongside the unimproved primary endpoint without distinguishing them, and 2 stated that one arm was superior without specifying it was the control arm.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9807650573908753,
+    "fidelity": 0.9733683539539695,
+    "numbers_in_source": 0.9789942614830741,
+    "table_cell_matches": 0.4330020401322525,
+    "_tokens": 873
+   },
+   "liquid": {
+    "relevancy": 0.9144907845780351,
+    "fidelity": 0.9621930613958001,
+    "numbers_in_source": 0.982806875807919,
+    "table_cell_matches": 0.7411463290621053,
+    "_tokens": 795
+   },
+   "baseten": {
+    "relevancy": 0.9924227587321393,
+    "fidelity": 0.9669140216112958,
+    "numbers_in_source": 0.9626731126558706,
+    "table_cell_matches": 0.8175744761936437,
+    "_tokens": 1042
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.963,
+    "fidelity": 0.967,
+    "numbers_in_source": 0.975,
+    "table_cell_matches": 0.664
+   },
+   "score": 0.664,
+   "spread": 0.385
+  },
+  "why_vision": [
+   "checks disagree",
+   "flagged: multi_page,quote_differs_from_print"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Koechli-et-al-2026-Large-Language-Models-for-Sup/crops/F13.png",
+  "sol": {
+   "id": "F13",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The individual Table 2 rows and columns are not shown.",
+   "reason": "The highlighted paragraph gives all five counts, and the Table 2 caption confirms that o1 incorrectly predicted positive outcomes from the conclusions alone but predicted correctly from the titles and abstracts."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F13",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not state that the ten trials are 'negative' trials. This is only implied by the caption saying o1 incorrectly predicted them as positive. The Table 2 contents are not shown.",
+   "reason": "The highlighted paragraph gives ten trials split 6, 1, 1 and 2 as the statement says, and the Table 2 caption confirms they were wrongly predicted positive from the conclusion alone but correctly predicted from the title and abstract."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Koechli-et-al-2026-Large-Language-Models-for-Sup",
+  "id": "F14",
+  "tier": "secondary",
+  "statement": "Human annotators initially disagreed on 2.8% (n=7) of the 250 oncology RCTs, and all disagreements stemmed from simple mistakes and were resolved through discussion without requiring third-author adjudication.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.6469343537125638,
+    "fidelity": 0.8935910267612365,
+    "numbers_in_source": 0.9756301609971505,
+    "_tokens": 628
+   },
+   "liquid": {
+    "relevancy": 0.5346236671691871,
+    "fidelity": 0.8680967952231283,
+    "numbers_in_source": 0.9750212030306975,
+    "_tokens": 572
+   },
+   "baseten": {
+    "relevancy": 0.6224593312018546,
+    "fidelity": 0.9324533088603709,
+    "numbers_in_source": 0.9399133498259924,
+    "_tokens": 777
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.601,
+    "fidelity": 0.898,
+    "numbers_in_source": 0.964
+   },
+   "score": 0.601,
+   "spread": 0.112
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Koechli-et-al-2026-Large-Language-Models-for-Sup/crops/F14.png",
+  "sol": {
+   "id": "F14",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The total of 250 trials, their classification as oncology RCTs, and the identification of the adjudicator as the third author.",
+   "reason": "Both quoted spans are visible and match, and the crop reports 7 initial disagreements (2.8%), all due to simple mistakes and resolved through discussion without adjudication."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Koechli-et-al-2026-Large-Language-Models-for-Sup",
+  "id": "F15",
+  "tier": "secondary",
+  "statement": "In the final human-annotated dataset of 250 oncology RCTs, 58.4% (n=146) were classified as positive and 41.6% (n=104) were classified as negative.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.6875482569403774,
+    "fidelity": 0.9783915032708523,
+    "numbers_in_source": 0.9844021624520434,
+    "_tokens": 634
+   },
+   "liquid": {
+    "relevancy": 0.32052024404595053,
+    "fidelity": 0.9406307461572498,
+    "numbers_in_source": 0.9826104510661325,
+    "_tokens": 556
+   },
+   "baseten": {
+    "relevancy": 0.29421497216298875,
+    "fidelity": 0.9933071490757153,
+    "numbers_in_source": 0.9740426428022031,
+    "_tokens": 779
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.434,
+    "fidelity": 0.971,
+    "numbers_in_source": 0.98
+   },
+   "score": 0.434,
+   "spread": 0.393
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree",
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Koechli-et-al-2026-Large-Language-Models-for-Sup/crops/F15.png",
+  "sol": {
+   "id": "F15",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The total of 250 trials is not explicitly stated in the crop, and the crop does not identify the trials as oncology RCTs or specify that the annotators were human.",
+   "reason": "The full highlighted quote matches and shows that more trials were annotated positive (58.4%, n=146) than negative (41.6%, n=104)."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F15",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The total of 250 trials, the oncology RCT setting, and the fact that this is the final human-annotated dataset are not shown in the crop. The two counts (146 + 104) do add up to 250.",
+   "reason": "The highlighted sentence is fully visible and matches the quote, and 58.4% (n=146) positive and 41.6% (n=104) negative match the statement, with more trials positive than negative."
+  },
+  "final": "pass"
+ }
+]

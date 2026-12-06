@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F7",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": false,
+      "direction_right": true,
+      "overall": "cannot_verify",
+      "unseen": "The sample size of 250 oncology RCTs, the full abstract-section row label, the metric column headers, the 95% confidence-level label, and the confusion-matrix counts and percentages.",
+      "reason": "Both quoted spans and all four metric estimates and interval bounds are visible and match, but the crop omits the full row label, column headers, and confusion-matrix cells needed to verify the numerical breakdown."
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "ratings": [
+    {
+      "signal": "train-dev-test",
+      "rating": "partial",
+      "page": 3,
+      "quote_start": "We use the claims from the SCIFACT-ORIG test",
+      "quote_end": "test set as our claims for SCIFACT-OPEN.",
+      "locator": "Section 3, The SCIFACT-OPEN dataset",
+      "reason": "The paper identifies the source of the held-out test claims but does not separately describe the training and development splits."
+    },
+    {
+      "signal": "effect-size",
+      "rating": "addressed",
+      "page": 6,
+      "quote_start": "Model performance drops by 15 to 30 F1",
+      "quote_end": "generalizing to large corpora unseen during training.",
+      "locator": "Section 4, Model performance on SCIFACT-OPEN; Table 5",
+      "reason": "The paper quantifies the performance drop in F1 points and provides the scores for each model on both benchmarks."
+    },
+    {
+      "signal": "tripod-6b",
+      "rating": "fully",
+      "page": 12,
+      "quote_start": "For pooled annotation collection, we used all models achieving",
+      "quote_end": "early summer 2021, when annotation collection began.",
+      "locator": "Appendix A.4, Models",
+      "reason": "The paper identifies the existing model checkpoints used and describes the training adaptation for the MultiVerS variant, including its negative sampling ratio."
+    },
+    {
+      "signal": "tripod-16c",
+      "rating": "partial",
+      "page": 3,
+      "quote_start": "Unlike SCIFACT-ORIG (which is skewed toward highly-cited articles",
+      "quote_end": "real-world resources like S2ORC, arXiv, or PubMed Central.",
+      "locator": "Section 3, The SCIFACT-OPEN dataset; Appendix B.1, Figure 8",
+      "reason": "The paper contrasts the original and expanded corpora, but its quantitative evidence comparison is between two sources of test annotations, not between development and evaluation splits."
+    },
+    {
+      "signal": "tripod-18",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "none",
+      "locator": "Not reported",
+      "reason": "Checkpoint availability is reported, but the paper does not state whether model versions changed during the study, whether drift was monitored, or how either was handled."
+    }
+  ]
+}

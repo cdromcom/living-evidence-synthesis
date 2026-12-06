@@ -1,0 +1,366 @@
+```json
+{
+  "ratings": [
+    {
+      "signal": "tripod-1",
+      "rating": "partial",
+      "page": 1,
+      "quote_start": "Large Language Models for Supporting Clear Writing and Detecting",
+      "quote_end": "Spin in Randomized Controlled Trials in Oncology",
+      "locator": "Title",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-3a",
+      "rating": "fully",
+      "page": 6,
+      "quote_start": "The growing capabilities of large language models (LLMs) could",
+      "quote_end": "likely to contain some form of spin.",
+      "locator": "Introduction",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-3b",
+      "rating": "fully",
+      "page": 5,
+      "quote_start": "This approach could serve as a valuable supplementary tool",
+      "quote_end": "especially for trials with more complex designs.",
+      "locator": "Abstract",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-4",
+      "rating": "fully",
+      "page": 4,
+      "quote_start": "Objective: To determine whether large language models (LLMs) can",
+      "quote_end": "assessing their utility in identifying potential spin in conclusions.",
+      "locator": "Abstract",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5a",
+      "rating": "partial",
+      "page": 7,
+      "quote_start": "Randomized controlled oncology trials from seven major medical journals",
+      "quote_end": "published between 2005 and 2023 were randomly sampled.",
+      "locator": "Methods",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-5b",
+      "rating": "fully",
+      "page": 9,
+      "quote_start": "Ultimately, 58.4% (n=146) of trials were annotated",
+      "quote_end": "as positive and 41.6% (n=104) as negative.",
+      "locator": "Results",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5c",
+      "rating": "fully",
+      "page": 7,
+      "quote_start": "Randomized controlled oncology trials from seven major medical journals",
+      "quote_end": "published between 2005 and 2023 were randomly sampled.",
+      "locator": "Methods",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5d",
+      "rating": "partial",
+      "page": 7,
+      "quote_start": "To avoid edge cases for this feasibility study, the",
+      "quote_end": "with exactly two arms and one primary endpoint.",
+      "locator": "Methods",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-5e",
+      "rating": "partial",
+      "page": 7,
+      "quote_start": "We used the abstract for annotation if it clearly",
+      "quote_end": "referred to the full publication or protocol.",
+      "locator": "Methods",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-6a",
+      "rating": "fully",
+      "page": 7,
+      "quote_start": "The respective model snapshots were gpt-3.5-turbo-0125, gpt-4o-2024-11-20, and",
+      "quote_end": "interface (API) with the temperature parameter set to 1.",
+      "locator": "Methods",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6b",
+      "rating": "fully",
+      "page": 7,
+      "quote_start": "Three commercially available LLMs, namely Generative Pretrained Transformer (GPT)",
+      "quote_end": "classifying the trial as positive or negative.",
+      "locator": "Methods",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6c",
+      "rating": "fully",
+      "page": 7,
+      "quote_start": "The LLMs were called via the application programming interface",
+      "quote_end": "(API) with the temperature parameter set to 1.",
+      "locator": "Methods",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-6d",
+      "rating": "partial",
+      "page": 8,
+      "quote_start": "Your response should be either the word POSITIVE (in",
+      "quote_end": "all caps) or NEGATIVE (in all caps).”",
+      "locator": "Methods",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-6e",
+      "rating": "not-applicable",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-7a",
+      "rating": "fully",
+      "page": 8,
+      "quote_start": "The results were evaluated against the ground truth by",
+      "quote_end": "confidence intervals were estimated using normal approximation intervals.",
+      "locator": "Methods",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7b",
+      "rating": "partial",
+      "page": 14,
+      "quote_start": "Therefore, our approach is likely not suitable as a",
+      "quote_end": "alike of potential spin or unclear writing.",
+      "locator": "Discussion",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-7c",
+      "rating": "fully",
+      "page": 8,
+      "quote_start": "Your task will be to classify if the trial",
+      "quote_end": "if it did not meet its primary endpoint.",
+      "locator": "Methods",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7d",
+      "rating": "partial",
+      "page": 8,
+      "quote_start": "For the best performing model, we further analyzed and",
+      "quote_end": "when provided with the title and abstract.",
+      "locator": "Methods",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-7e",
+      "rating": "fully",
+      "page": 7,
+      "quote_start": "The three models were chosen to investigate whether the",
+      "quote_end": "explicit language to correctly identify trials).",
+      "locator": "Methods",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-8a",
+      "rating": "partial",
+      "page": 7,
+      "quote_start": "We used the abstract for annotation if it clearly",
+      "quote_end": "referred to the full publication or protocol.",
+      "locator": "Methods",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-8b",
+      "rating": "fully",
+      "page": 9,
+      "quote_start": "Annotators disagreed on 2.8% of trials (n=7). All disagreements",
+      "quote_end": "could be easily resolved during the discussion.",
+      "locator": "Results",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-8c",
+      "rating": "partial",
+      "page": 7,
+      "quote_start": "Two authors (C.K. and P.W.) then manually classified",
+      "quote_end": "250 trials in a two-step process.",
+      "locator": "Methods",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-9a",
+      "rating": "fully",
+      "page": 8,
+      "quote_start": "The following system prompt was used: “You will be",
+      "quote_end": "word POSITIVE (in all caps) or NEGATIVE (in all caps).”",
+      "locator": "Methods",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-9b",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-10",
+      "rating": "not-applicable",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-11",
+      "rating": "not-applicable",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-12",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-13",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "Ethics approval and consent to participate: Not applicable",
+      "quote_end": "Ethics approval and consent to participate: Not applicable",
+      "locator": "Declarations",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14a",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "Funding: No funding was received for this project.",
+      "quote_end": "Funding: No funding was received for this project.",
+      "locator": "Declarations",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14b",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "Competing interests: The authors declare no conflict of interest.",
+      "quote_end": "Competing interests: The authors declare no conflict of interest.",
+      "locator": "Declarations",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14c",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14d",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14e",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "Availability of data and materials: All data and code",
+      "quote_end": "have been uploaded to https://github.com/windisch-paul/positive_negative.",
+      "locator": "Declarations",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14f",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "Availability of data and materials: All data and code",
+      "quote_end": "have been uploaded to https://github.com/windisch-paul/positive_negative.",
+      "locator": "Declarations",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-15",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-16a",
+      "rating": "partial",
+      "page": 7,
+      "quote_start": "To avoid edge cases for this feasibility study, the",
+      "quote_end": "manually classified 250 trials in a two-step process.",
+      "locator": "Methods",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-16b",
+      "rating": "partial",
+      "page": 4,
+      "quote_start": "Participants: 250 two-arm, single primary endpoint oncology RCT reports",
+      "quote_end": "selected from the specified journals and publication years.",
+      "locator": "Abstract",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-16c",
+      "rating": "not-applicable",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-16d",
+      "rating": "fully",
+      "page": 10,
+      "quote_start": "Figure 1. Confusion matrices. Classification performance of GPT-3.5 Turbo",
+      "quote_end": "based on different sections of the abstract.",
+      "locator": "Results, Figure 1",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-18",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "medium"
+    }
+  ]
+}
+```

@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F29",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The crop does not specify that the reviews were official, that the novelty scale had four points, or how the LLM aggregated the reviews.",
+      "reason": "Both highlighted spans are fully visible and match the supplied quotes, confirming a separate sample of 500 papers and exact agreement between the expert and the LLM in 83% of cases."
+    }
+  ]
+}

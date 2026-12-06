@@ -1,0 +1,413 @@
+{
+  "nodes": [
+    {
+      "id": "E-F9",
+      "type": "EVD",
+      "source_id": "F9",
+      "tier": "secondary",
+      "statement": "Claude Opus 4.1 checked PRISMA adherence on 5 Suda emergency medicine reviews with similar accuracy for checklist-first vs. manuscript-first prompts (accuracy 80.4% vs. 79.6%; sensitivity 91.7% vs. 88.1%; specificity 50.0% vs. 56.9%).",
+      "quote": "Reversing the order produced minimal change in overall accuracy (80.4% vs 79.6%), sensitivity (91.7% vs 88.1%), and specificity (50.0% vs 56.9%).",
+      "page": 4,
+      "answers_QUE": [],
+      "supports_EVD": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5"],
+      "link_reasons": {
+        "E-F1": "The pilot checked whether placing checklist guidance before or after the manuscript affected accuracy.",
+        "E-F2": "The order test isolated a prompt choice distinct from checklist format.",
+        "E-F3": "The order test informed the manuscript-first setup used in the development benchmark.",
+        "E-F4": "The order test informed the shared prompt layout used to compare models.",
+        "E-F5": "The order test informed the prompt layout carried into validation."
+      }
+    },
+    {
+      "id": "E-F10",
+      "type": "EVD",
+      "source_id": "F10",
+      "tier": "secondary",
+      "statement": "Claude Opus 4.1 checked PRISMA adherence on 5 Suda emergency medicine reviews without steady accuracy gains as the thinking budget rose (79.0%, 82.9%, 76.1% and 80.5% at 24,000, 28,000, 30,000 and 31,000 tokens, respectively).",
+      "quote": "At 28 000 tokens, accuracy was 82.9% with specificity 87.1% and sensitivity 91.9%.",
+      "page": 4,
+      "answers_QUE": [],
+      "supports_EVD": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5"],
+      "link_reasons": {
+        "E-F1": "The pilot showed that reported accuracy for this model varied with its thinking budget as well as its input.",
+        "E-F2": "The pilot tested a model setting separately from the checklist format.",
+        "E-F3": "The budget sweep showed why this model's development results pertain to a fixed setting.",
+        "E-F4": "The budget sweep showed that comparisons involving this model depend on its configured thinking budget.",
+        "E-F5": "The pilot established that the validation result for this model pertains to a fixed thinking budget."
+      }
+    },
+    {
+      "id": "E-F11",
+      "type": "EVD",
+      "source_id": "F11",
+      "tier": "secondary",
+      "statement": "GPT-5 checking PRISMA adherence on 5 Suda emergency medicine systematic reviews returned complete structured results at high reasoning effort, but not at minimal or medium effort.",
+      "quote": "Minimal and medium settings failed to return complete structured outputs.",
+      "page": 4,
+      "answers_QUE": [],
+      "supports_EVD": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5"],
+      "link_reasons": {
+        "E-F1": "The pilot identified the reasoning setting needed for this model to return complete adherence judgments.",
+        "E-F2": "The pilot identified a reason for incomplete results other than checklist format.",
+        "E-F3": "The development evaluation used high reasoning effort after lower settings returned incomplete results.",
+        "E-F4": "The model comparisons used high reasoning effort for this model because lower settings returned incomplete results.",
+        "E-F5": "Validation retained the high effort setting that produced complete results in the pilot."
+      }
+    },
+    {
+      "id": "E-F12",
+      "type": "EVD",
+      "source_id": "F12",
+      "tier": "secondary",
+      "statement": "GPT-4o checked PRISMA adherence on 10 Suda emergency medicine systematic reviews faster than GPT-5 with a Markdown checklist (mean time per review: 31.7 vs. 282.4 seconds).",
+      "quote": "GPT-4o 31.7 0.047",
+      "page": 8,
+      "answers_QUE": [],
+      "supports_EVD": ["E-F3"],
+      "link_reasons": {
+        "E-F3": "The timing comparison shows how much model speed varied in the Markdown development benchmark."
+      }
+    },
+    {
+      "id": "E-F13",
+      "type": "EVD",
+      "source_id": "F13",
+      "tier": "secondary",
+      "statement": "GPT-OSS-120B checked PRISMA adherence on 10 Suda emergency medicine systematic reviews at lower cost than Claude Opus 4.1 with a Markdown checklist (mean API cost per review: $0.002 vs. $0.598).",
+      "quote": "Mean API cost per review ranged from $0.002 (GPT-OSS-120B) to $0.60 (Claude Opus 4.1), with most models below $0.20 (Table 2).",
+      "page": 5,
+      "answers_QUE": [],
+      "supports_EVD": ["E-F3"],
+      "link_reasons": {
+        "E-F3": "The cost comparison shows how much model charges varied in the Markdown development benchmark."
+      }
+    },
+    {
+      "id": "E-F14",
+      "type": "EVD",
+      "source_id": "F14",
+      "tier": "secondary",
+      "statement": "Grok-4 Fast checked PRISMA adherence on 10 Tsuge rehabilitation systematic reviews faster than Claude Sonnet 4.5 with a Markdown checklist (mean time per review: 27.0 vs. 207.8 seconds).",
+      "quote": "Processing time per SR varied, ranging from 27.0 s (Grok-4 Fast) to 207.8 s (Claude Sonnet 4.5).",
+      "page": 8,
+      "answers_QUE": [],
+      "supports_EVD": ["E-F5"],
+      "link_reasons": {
+        "E-F5": "The timing comparison shows how much model speed varied in the independent rehabilitation benchmark."
+      }
+    },
+    {
+      "id": "E-F15",
+      "type": "EVD",
+      "source_id": "F15",
+      "tier": "secondary",
+      "statement": "GPT-OSS-120B checked PRISMA adherence on 10 Tsuge rehabilitation systematic reviews at lower cost than Claude Opus 4.1 with a Markdown checklist (mean API cost per review: $0.002 vs. $0.562).",
+      "quote": "Mean API cost per review ranged from $0.002 (GPT-OSS-120B) to $0.562 (Claude Opus 4.1) (Table 3).",
+      "page": 8,
+      "answers_QUE": [],
+      "supports_EVD": ["E-F5"],
+      "link_reasons": {
+        "E-F5": "The cost comparison shows how much model charges varied in the independent rehabilitation benchmark."
+      }
+    },
+    {
+      "id": "E-F16",
+      "type": "EVD",
+      "source_id": "F16",
+      "tier": "secondary",
+      "statement": "Qwen3-Max had similar PRISMA results on 68 Creative Commons-licensed vs. 52 unlicensed Tsuge rehabilitation reviews (accuracy 78.1% vs. 78.5%; sensitivity 95.1% for both; specificity 49.0% vs. 50.0%).",
+      "quote": "Performance was comparable between Creative Commons-licensed articles (n=68; accuracy 78.1%, sensitivity 95.1%, specificity 49.0%) and non-licensed articles (n=52; accuracy 78.5%, sensitivity 95.1%, specificity 50.0%).",
+      "page": 9,
+      "answers_QUE": [],
+      "supports_EVD": ["E-F5", "E-F6"],
+      "link_reasons": {
+        "E-F5": "The subgroup comparison checked whether this model performed similarly outside the licensed rehabilitation subset.",
+        "E-F6": "The subgroup results show how this model's accuracy, sensitivity and specificity varied by license status."
+      }
+    },
+    {
+      "id": "E-F17",
+      "type": "EVD",
+      "source_id": "F17",
+      "tier": "tertiary",
+      "statement": "Benchmark screening found Creative Commons licenses more often in Tsuge rehabilitation reviews than in Suda emergency medicine reviews (68 of 120, 56.7%, vs. 40 of 137, 29.2%; 108 eligible reviews).",
+      "quote": "From two source datasets—Suda et al. (emergency medicine; 137 records) (3) and Tsuge et al. (rehabilitation; 120 records) (4)—we identified 40 articles (29.2%) and 68 articles (56.7%), respectively, with Creative Commons licenses eligible for public release, totaling 108 SRs.",
+      "page": 4,
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "link_reasons": {}
+    },
+    {
+      "id": "E-F18",
+      "type": "EVD",
+      "source_id": "F18",
+      "tier": "tertiary",
+      "statement": "Human raters found fewer PRISMA items met in abstracts than in main bodies of 108 Suda emergency medicine and Tsuge rehabilitation reviews (median 5 of 12 vs. 28 of 41); abstracts were shorter (median 264 vs. 4,674 words).",
+      "quote": "Abstract checklist adherence had a median of 5 of 12 items (interquartile range 4–6; Suda median 6; Tsuge median 5). Main body checklist adherence had a median of 28 of 41 items (interquartile range 25–32; Suda median 28; Tsuge median 28).",
+      "page": 4,
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "link_reasons": {}
+    },
+    {
+      "id": "Q-Q1",
+      "type": "QUE",
+      "source_id": "Q1",
+      "title": "How accurately can LLMs check whether research reports follow reporting guidelines when given different checklist formats?",
+      "original_wording": "To address the lack of shareable benchmarks, we constructed a copyright-aware benchmark of 108 Creative Commons-licensed systematic reviews and evaluated ten large language models (LLMs) across five input formats."
+    },
+    {
+      "id": "Q-Q2",
+      "type": "QUE",
+      "source_id": "Q2",
+      "title": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines?",
+      "original_wording": "This study systematically evaluates LLM performance in PRISMA 2020 adherence assessment."
+    },
+    {
+      "id": "Q-Q3",
+      "type": "QUE",
+      "source_id": "Q3",
+      "title": "How does checklist format affect how accurately LLMs check adherence to reporting guidelines?",
+      "original_wording": "We compared checklist input formats (Markdown, JSON, XML, plain text, control) to identify optimal representations,"
+    },
+    {
+      "id": "Q-Q4",
+      "type": "QUE",
+      "source_id": "Q4",
+      "title": "How does the accuracy of LLM reporting checks vary by model across clinical fields?",
+      "original_wording": "then evaluated ten LLM models using the selected format, extended the validation phase to twelve models by adding Gemini 3 Pro and GPT-5.1,"
+    },
+    {
+      "id": "Q-Q5",
+      "type": "QUE",
+      "source_id": "Q5",
+      "title": "How accurately do LLMs check individual reporting checklist items?",
+      "original_wording": "and examined item-level accuracy profiles for individual PRISMA checklist items."
+    },
+    {
+      "id": "C-C1a",
+      "type": "CLM",
+      "source_id": "C1",
+      "statement": "LLMs check reporting adherence more accurately with a structured checklist than with the report alone.",
+      "quote": "Providing structured checklists—regardless of specific format (Markdown, JSON, XML, or plain text)—substantially improved evaluation performance compared with manuscript-only input without checklist guidance.",
+      "answers_QUE": ["Q-Q1", "Q-Q3"],
+      "supports": ["E-F1", "E-F2"],
+      "link_reasons": {
+        "Q-Q1": "The claim identifies a way to improve accuracy when checking reporting adherence.",
+        "Q-Q3": "The claim distinguishes the effect of supplying a checklist from the choice of format.",
+        "E-F1": "The comparison with manuscript-only input tests whether checklist guidance improves adherence judgments.",
+        "E-F2": "The format comparison includes a control without checklist guidance."
+      }
+    },
+    {
+      "id": "C-C1b",
+      "type": "CLM",
+      "source_id": "C1",
+      "statement": "LLMs check reporting adherence with similar accuracy across structured checklist formats.",
+      "quote": "regardless of specific format (Markdown, JSON, XML, or plain text)",
+      "answers_QUE": ["Q-Q1", "Q-Q3"],
+      "supports": ["E-F1", "E-F2"],
+      "link_reasons": {
+        "Q-Q1": "The claim says that adherence checks were similarly accurate across the tested checklist formats.",
+        "Q-Q3": "The claim describes how little accuracy varies among structured formats.",
+        "E-F1": "The input comparisons put differences among formats in context alongside the no-checklist control.",
+        "E-F2": "The checklist format comparison directly tests whether representation changes accuracy."
+      }
+    },
+    {
+      "id": "C-C2",
+      "type": "CLM",
+      "source_id": "C2",
+      "statement": "LLMs differ in how well they detect reported and missing checklist items, even across clinical fields.",
+      "quote": "Model-level performance varied considerably, with distinct sensitivity-specificity trade-offs. These performance patterns persisted in a different clinical domain in the validation phase.",
+      "answers_QUE": ["Q-Q2", "Q-Q4"],
+      "supports": ["E-F3", "E-F4", "E-F5"],
+      "link_reasons": {
+        "Q-Q2": "The claim explains why accuracy depends on whether a checklist item was reported or missing.",
+        "Q-Q4": "The claim says model differences in detecting adherence and omissions persist across clinical fields.",
+        "E-F3": "The development benchmark shows that models differ in their sensitivity and specificity.",
+        "E-F4": "The model comparison shows that models balance sensitivity and specificity differently.",
+        "E-F5": "The rehabilitation benchmark checks whether the model trade-offs persist in another clinical field."
+      }
+    },
+    {
+      "id": "C-C3a",
+      "type": "CLM",
+      "source_id": "C3",
+      "statement": "LLMs often miss reported details such as funding sources and data availability.",
+      "quote": "false negatives concentrated in metadata items such as data availability and funding sources",
+      "answers_QUE": ["Q-Q5"],
+      "supports": ["E-F7"],
+      "link_reasons": {
+        "Q-Q5": "The claim identifies the types of checklist items that models tend to miss when they are reported.",
+        "E-F7": "The item-level analysis identifies where models gave negative judgments despite reporting."
+      }
+    },
+    {
+      "id": "C-C3b",
+      "type": "CLM",
+      "source_id": "C3",
+      "statement": "LLMs can mistakenly credit research reports with describing methods they did not report.",
+      "quote": "false positives distributed across methodological detail items including process descriptions and analysis methods.",
+      "answers_QUE": ["Q-Q5"],
+      "supports": ["E-F8"],
+      "link_reasons": {
+        "Q-Q5": "The claim identifies the types of checklist items that models tend to credit when they are missing.",
+        "E-F8": "The item-level analysis shows false positives across several types of methodological detail."
+      }
+    },
+    {
+      "id": "C-C4",
+      "type": "CLM",
+      "source_id": "C4",
+      "statement": "LLMs can assist human reviewers with reporting checklist assessments but cannot replace them.",
+      "quote": "While current performance remains insufficient for fully automated human replacement, our findings suggest that LLMs can effectively assist PRISMA 2020 compliance evaluation within a human-in-the-loop framework(7).",
+      "answers_QUE": ["Q-Q2", "Q-Q4"],
+      "supports": ["E-F3", "E-F5", "E-F6"],
+      "link_reasons": {
+        "Q-Q2": "The claim explains what the observed accuracy is sufficient for in practice.",
+        "Q-Q4": "The claim draws a shared limit on standalone use from model comparisons across clinical fields.",
+        "E-F3": "Development results show that detecting reported items well does not guarantee reliable detection of omissions.",
+        "E-F5": "Validation results show that the same trade-off persists in another clinical field.",
+        "E-F6": "The expanded evaluation shows why even a model with high sensitivity still needs human oversight."
+      }
+    },
+    {
+      "id": "C-C5",
+      "type": "CLM",
+      "source_id": "C5",
+      "statement": "Readable, machine-readable checklists such as Markdown serve both human reviewers and LLMs.",
+      "quote": "Given comparable LLM performance across structured formats, Markdown offers particular advantages as the single format that maintains both human readability for manual verification and machine parseability for automated evaluation (19).",
+      "answers_QUE": ["Q-Q3"],
+      "supports": ["E-F1", "E-F2"],
+      "link_reasons": {
+        "Q-Q3": "The claim explains the practical value of a format that both people and software can read.",
+        "E-F1": "The input comparison establishes that a readable checklist can work well for automated checking.",
+        "E-F2": "Similar model accuracy across formats makes readability a useful reason to choose a format."
+      }
+    },
+    {
+      "id": "V-V1",
+      "type": "CVT",
+      "source_id": "V1",
+      "limitation": "The benchmark covered only emergency medicine and rehabilitation systematic reviews, so results may not generalize to other specialties.",
+      "quote": "First, our domain scope is limited to emergency medicine and rehabilitation, which may affect generalizability to other medical specialties.",
+      "applies_to": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5", "E-F6", "E-F7", "E-F8"],
+      "link_reasons": {
+        "E-F1": "The effect of supplying a checklist may differ in other specialties.",
+        "E-F2": "Checklist format results may differ in other specialties.",
+        "E-F3": "The development model rankings may not transfer to other specialties.",
+        "E-F4": "Model trade-offs may differ in other specialties.",
+        "E-F5": "Validation in rehabilitation does not establish performance in other specialties.",
+        "E-F6": "The broader sample still does not establish performance in other specialties.",
+        "E-F7": "The items most often missed may differ in other specialties.",
+        "E-F8": "Other specialties may show different patterns of unwarranted credit."
+      }
+    },
+    {
+      "id": "V-V2",
+      "type": "CVT",
+      "source_id": "V2",
+      "limitation": "Human reference labels may still contain inconsistencies that affect measured model performance.",
+      "quote": "Second, human reference labels may retain residual inconsistencies despite standardized annotation protocols, potentially affecting the accuracy of performance metrics.",
+      "applies_to": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5", "E-F6", "E-F7", "E-F8"],
+      "link_reasons": {
+        "E-F1": "Inconsistent reference labels may affect the measured gain from adding a checklist.",
+        "E-F2": "Inconsistent reference labels may affect measured differences among formats.",
+        "E-F3": "Development performance was measured against human labels that may contain inconsistencies.",
+        "E-F4": "Reference label inconsistencies may affect comparisons between models.",
+        "E-F5": "Validation performance was measured against human labels that may contain inconsistencies.",
+        "E-F6": "Human label inconsistencies may affect the estimates from the expanded sample.",
+        "E-F7": "A mislabeled reference item may appear to be a model false negative.",
+        "E-F8": "A mislabeled reference item may appear to be a model false positive."
+      }
+    },
+    {
+      "id": "V-V3",
+      "type": "CVT",
+      "source_id": "V3",
+      "limitation": "Model performance is not reliable enough to check PRISMA adherence without human oversight.",
+      "quote": "Third, current performance remains insufficient for fully automated evaluation.",
+      "applies_to": ["E-F1", "E-F3", "E-F5", "E-F6"],
+      "link_reasons": {
+        "E-F1": "Better performance with checklist guidance does not establish that human oversight can be removed.",
+        "E-F3": "Development benchmark performance does not justify standalone use.",
+        "E-F5": "Validation benchmark performance does not justify standalone use.",
+        "E-F6": "Performance on the expanded sample does not justify standalone use."
+      }
+    },
+    {
+      "id": "V-V4",
+      "type": "CVT",
+      "source_id": "V4",
+      "limitation": "False positives make expert verification necessary before model judgments inform editorial or review decisions.",
+      "quote": "However, given the observed proportion of false positives, human expert review remains essential for verification of flagged items before making decisions.",
+      "applies_to": ["E-F3", "E-F5", "E-F6", "E-F8"],
+      "link_reasons": {
+        "E-F3": "False positives in the development benchmark limit use without expert verification.",
+        "E-F5": "False positives in the validation benchmark limit use without expert verification.",
+        "E-F6": "False positives in the expanded sample remain a reason to verify model judgments.",
+        "E-F8": "Items the model wrongly credits show why experts should verify judgments before decisions."
+      }
+    },
+    {
+      "id": "V-V5",
+      "type": "CVT",
+      "source_id": "V5",
+      "limitation": "Models can miss reported data availability, funding and information sources, so reviewers should check those items carefully.",
+      "quote": "The identified false negative-prone items (data availability, funding sources, information sources) warrant particular human attention during review.",
+      "applies_to": ["E-F7"],
+      "link_reasons": {
+        "E-F7": "The concentration of false negatives identifies which checklist items need closer human review."
+      }
+    },
+    {
+      "id": "V-V6",
+      "type": "CVT",
+      "source_id": "V6",
+      "limitation": "Running the benchmark workflow can be difficult for users without API or coding experience.",
+      "quote": "ployment poses challenges for users lacking API or coding expertise. However, our prompt enables evaluation of individual papers using ChatGPT (GPT-4o) without programmatic setup (22).",
+      "applies_to": ["E-F3", "E-F5", "E-F12", "E-F13", "E-F14", "E-F15"],
+      "link_reasons": {
+        "E-F3": "Replicating the development workflow can require API or coding skills.",
+        "E-F5": "Replicating the validation workflow can require API or coding skills.",
+        "E-F12": "Fast processing does not remove the technical barrier to running the development workflow.",
+        "E-F13": "Low API charges do not remove the technical barrier to running the development workflow.",
+        "E-F14": "Fast processing does not remove the technical barrier to running the validation workflow.",
+        "E-F15": "Low API charges do not remove the technical barrier to running the validation workflow."
+      }
+    }
+  ],
+  "dropped_links": [
+    {
+      "node": "E-F16",
+      "link": "E-F1",
+      "reason": "The licensing comparison held checklist input fixed and did not test the effect of adding a checklist."
+    },
+    {
+      "node": "E-F16",
+      "link": "E-F3",
+      "reason": "The rehabilitation licensing comparison does not qualify the development comparison across models in emergency medicine."
+    },
+    {
+      "node": "C-C3a",
+      "link": "E-F8",
+      "reason": "This evidence concerns false positives, not missed reporting."
+    },
+    {
+      "node": "C-C3b",
+      "link": "E-F7",
+      "reason": "This evidence concerns missed reporting, not unwarranted credit."
+    },
+    {
+      "node": "C-C4",
+      "link": "E-F13",
+      "reason": "API charges alone do not show whether models can assist or replace human reviewers."
+    },
+    {
+      "node": "C-C4",
+      "link": "E-F15",
+      "reason": "API charges alone do not show whether models can assist or replace human reviewers."
+    }
+  ]
+}

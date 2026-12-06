@@ -1,0 +1,11 @@
+{
+  "slots": {
+    "P": "no",
+    "I": "no",
+    "R": "no",
+    "D": "yes",
+    "O": "yes",
+    "T": "no"
+  },
+  "reason": "P adds Wikipedia evidence articles not specified for this evaluation, I adds a RoBERTa-large encoder not confirmed for the FEVER run, R treats the DeYoung score comparison as a reference test and adds FEVER gold annotations not explicitly identified, and T adds dates not stated in the supplied material."
+}

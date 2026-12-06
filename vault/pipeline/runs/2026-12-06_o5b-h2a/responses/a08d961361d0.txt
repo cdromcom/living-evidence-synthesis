@@ -1,0 +1,80 @@
+> [!success] **Summary**
+> Adam and colleagues ask how closely large language models can reproduce expert judgments about bias in observational research on environmental exposures and health.
+>
+> The authors gave models passages chosen by human reviewers and Navigation Guide criteria, then compared model ratings with expert consensus on studies of environmental chemicals.
+>
+> Models agreed with experts more often on whether risk was low or high than on the exact rating. The authors suggest using model ratings to flag cases, not to replace an independent reviewer.
+>
+> The benchmark came from one systematic review and contained mostly low-risk ratings. Model judgments varied across bias domains and across repeated runs.
+
+### ❓ Questions
+- [[Q-Q1]] How accurately can large language models assess risk of bias in observational environmental health research reports?
+- [[Q-Q2]] How closely can models reproduce expert ratings when given the same passages the experts used?
+
+### 🔬 Methods
+- **Design.** This proof-of-concept study compared large language model (LLM) ratings with human consensus, then tested repeatability and a separate full-text workflow.
+- **Tools.** GPT-5-mini was the primary model, accessed through Azure OpenAI.
+- **Tools.** Gemini-3 was a sensitivity check, not part of a formal head-to-head comparison.
+- **Tools.** The Navigation Guide (NavGuide) provided domain-specific questions and rating criteria adapted to per- and polyfluoroalkyl substances (PFAS).
+- **Tools.** The all-MiniLM-L6-v2 model represented passages as vectors to compare them by meaning.
+- **Sample.** The authors included 128 open-access research reports from the 139 studies in the National Academies of Sciences PFAS review (Reference Standard Creation, p. 2).
+- **Sample.** Missing or misformatted passages prevented assessment in at least one domain for 12 reports, leaving 1,007 assessed report-domain pairs (Citations Assessed and Estimated Costs, p. 4).
+- **Procedure.**
+  1. Have experienced reviewers independently rate each report and record the passages and reasons supporting their judgments.
+  2. Use the reviewers’ adjudicated ratings as the reference standard.
+  3. Give each model the combined passages and NavGuide criteria, but withhold the reviewers’ reasons and full reports.
+  4. Ask each model for a structured rating and justification without task examples.
+  5. Compare first-run ratings with consensus for exact labels and for agreement in direction, such as low and probably low.
+  6. Test repeatability across independent runs and compare majority-vote ratings with human consensus.
+  7. Run a separate analysis in which models locate their own supporting passages in the full reports.
+  8. Have a subject expert reconsider cases where GPT-5-mini and human consensus placed risk on opposite sides of the scale.
+
+**Table 1, p. 3.** Navigation Guide questions used in the model evaluation, selected rows.
+
+| Domain | Name | Question |
+| --- | --- | --- |
+| 1 | Selection bias | Are the study groups at risk of not representing their source populations in a manner that might introduce selection bias? |
+| 2 | Blinding | Was knowledge of the group assignments inadequately prevented (ie, blinded or masked) during the study, potentially leading to subjective measurement of either exposure or outcome? |
+| 3 | Exposure assessment | Were exposure assessment methods lacking accuracy? |
+| 4 | Outcome assessment | Were outcome assessment methods lacking accuracy? |
+| 5 | Confounding | Was potential confounding inadequately incorporated? |
+| 6 | Incomplete outcome data | Were incomplete outcome data inadequately addressed? |
+| 7 | Selective outcome reporting | Does the study report appear to have selective outcome reporting? |
+| 8 | Conflict of interest | Did the study receive any support from a company, study author, or other entity having a financial interest in any of the exposures studied? |
+
+### 📊 Findings
+- **GPT-5-mini matched many but not most expert labels closely.** Primary result: GPT-5-mini exactly matched human consensus on 64.5% of NavGuide ratings across 1,003 report-domain pairs (Table 2, p. 4). Cohen’s kappa and Gwet AC2 adjust agreement for chance, and AC2 is less sensitive to uneven category sizes. Macro F1 balances precision and recall and gives each category equal weight. Against consensus, GPT-5-mini’s exact-label NavGuide scores were weighted kappa 0.199, Gwet AC2 0.882, and macro F1 0.311 (Table 2, p. 4).
+- **Gemini-3 matched fewer exact expert labels.** Primary result, sensitivity check: Gemini-3 exactly matched human consensus on 50.7% of NavGuide ratings across 1,007 report-domain pairs (Table 2, p. 4). Its exact-label NavGuide scores against consensus were weighted kappa 0.164, Gwet AC2 0.891, and macro F1 0.250 (Table 2, p. 4).
+- **GPT-5-mini more often matched risk direction.** Primary result: GPT-5-mini agreed with human consensus on NavGuide risk direction in 91.9% of cases across 1,003 report-domain pairs (Table 3, p. 4). For this comparison, weighted kappa was 0.241, Gwet AC2 was 0.910, and macro F1 was 0.614 (Table 3, p. 4). The Results prose instead reports 91.4% directional agreement for GPT-5-mini against human consensus (Overall Performance, p. 4).
+- **Gemini-3 usually matched expert risk direction.** Primary result, sensitivity check: Gemini-3 agreed with human consensus on NavGuide risk direction in 95.6% of cases across 1,007 report-domain pairs (Table 3, p. 4). For this comparison, weighted kappa was 0.269, Gwet AC2 was 0.954, and macro F1 was 0.634 (Table 3, p. 4).
+- **Selection bias was hardest to match.** Primary result: GPT-5-mini’s exact NavGuide agreement with human consensus ranged from 28.1% for selection bias to 90.5% for outcome assessment (Performance by Domain, p. 5). Its directional agreement with consensus ranged from 75.6% for selection bias to 99.2% for exposure assessment (Performance by Domain, p. 5).
+- [[E-F8]] **The first reviewer matched consensus more often.** Secondary benchmark: The first reviewer exactly matched human consensus on 87.5% of NavGuide ratings across 1,007 report-domain pairs (Table 2, p. 4). That reviewer matched consensus on NavGuide risk direction in 97.9% of cases (Table 3, p. 4).
+- [[E-F9]] **The second reviewer also matched more often.** Secondary benchmark: The second reviewer exactly matched human consensus on 91.4% of NavGuide ratings across 1,006 report-domain pairs (Table 2, p. 4). That reviewer matched consensus on NavGuide risk direction in 98.6% of cases (Table 3, p. 5). The human reviewers’ own ratings contributed to the consensus used to judge them.
+- **The human reviewers often agreed independently.** Secondary benchmark: The reviewers exactly matched each other on 81.2% of NavGuide ratings across 1,006 report-domain pairs (Table 2, p. 4). They agreed with each other on NavGuide risk direction in 97.5% of cases (Table 3, p. 5).
+- [[E-F14]] **GPT-5-mini usually rated mismatches more strictly.** Secondary result: GPT-5-mini rated NavGuide risk higher than human consensus in 32.6% of cases and lower in 2.9% (Overall Performance, p. 5). A higher rating does not by itself show that the reviewers missed a bias.
+- **Agreement dropped for less common ratings.** Secondary result: GPT-5-mini matched human consensus on NavGuide risk direction in 93.6% of low-risk cases and 72.4% of probably low-risk cases (Performance by Human RoB Assessment, p. 5). It matched the consensus direction in 60% of probably high-risk cases (Performance by Human RoB Assessment, p. 5).
+- [[E-F18]] **GPT-5-mini varied across repeated assessments.** Secondary result: Across five runs, GPT-5-mini matched its own NavGuide labels exactly in 62% of cases and matched its own risk direction in 90% (Table 4, p. 6). Its exact repeatability ranged from 32% for selection bias to 90% for conflicts of interest (Table 4, p. 6). The domain-level range is not yet confirmed by a human.
+- [[E-F19]] **Gemini-3 also varied across repeated assessments.** Secondary result: Across five runs, Gemini-3 matched its own NavGuide labels exactly in 59% of cases and matched its own risk direction in 95% (Table 4, p. 6).
+- [[E-F20]] **Voting gave GPT-5-mini little benefit.** Secondary result: The GPT-5-mini majority vote exactly matched NavGuide consensus in 64% of cases, while at least one run matched in 78% (Table 4, p. 6). For NavGuide risk direction, the vote matched consensus in 89% of cases, compared with 94% for at least one run (Table 4, p. 6).
+- [[E-F21]] **Voting gave Gemini-3 little benefit.** Secondary result: The Gemini-3 majority vote exactly matched NavGuide consensus in 54% of cases, while at least one run matched in 75% (Table 4, p. 6). For NavGuide risk direction, the vote matched consensus in 96% of cases, compared with 97% for at least one run (Table 4, p. 6). Knowing that a run matched does not tell reviewers which output to choose.
+- **Model retrieval found some similar evidence.** Secondary result: The median best-match cosine similarity between GPT-5-mini and human-selected passages was 0.92 on the NavGuide evidence retrieval task (Secondary Analysis: Full-Text Assessment, p. 6). Cosine similarity here compares passage meaning, and the best-match score does not show whether the model found all relevant evidence.
+- [[E-F23]] **Model-selected passages yielded higher exact agreement.** Secondary result: With its own extracted passages, GPT-5-mini exactly matched human NavGuide consensus on 74.4% of ratings across 1,006 pairs (Secondary Analysis: Full-Text Assessment, p. 6). With human-selected passages, its exact agreement with NavGuide consensus was 64.5% (Table 2, p. 4).
+- [[E-F24]] **Directional agreement changed little after retrieval.** Secondary result: With its own passages, GPT-5-mini agreed with human NavGuide consensus on risk direction in 92.4% of cases (Secondary Analysis: Full-Text Assessment, p. 6). With human-selected passages, its directional agreement with NavGuide consensus was 91.9% (Table 3, p. 4).
+- [[E-F25]] **Expert reconsideration sometimes favored the model.** Secondary result: GPT-5-mini and human consensus disagreed on NavGuide risk direction in 85 of 1,007 cases (Table 5, p. 7). After reviewing both justifications, the expert exactly matched the human rating in 47.0% of those cases and the model in 30.6% (Table 5, p. 7). The expert chose a rating between the original labels in 22.4% of those NavGuide disagreements (Table 5, p. 7).
+- [[E-F26]] **Missing details often prompted higher ratings.** Secondary result: The qualitative review linked GPT-5-mini’s stricter NavGuide ratings to missing information in an average of 40% of conflicts with human reviewers (Qualitative Assessment of GPT-5-Mini Justifications, p. 7). For selective outcome reporting, the model rated 52 of 54 same-direction cases more strictly because it found no explicit prespecified protocol (Qualitative Assessment of GPT-5-Mini Justifications, p. 7). This breakdown is not yet confirmed by a human.
+- **Estimated API costs differed by model.** Secondary result: The authors estimated NavGuide assessment costs of US $0.25 per report for GPT-5-mini and US $0.011 for Gemini-3 Flash (Citations Assessed and Estimated Costs, p. 4). These estimates do not show whether model assistance saves reviewer time.
+
+### 💡 Claim supported
+- [[C-C1a]] The authors suggest using model ratings to flag cases for human adjudication or consistency checks. The study did not test whether that workflow saves time or improves final ratings.
+- [[C-C1b]] The models did not reproduce exact expert ratings reliably enough to act as independent second reviewers. Exact labels also varied across repeated runs.
+- [[C-C2]] A stricter model rating can prompt a reviewer to revisit a potentially lenient judgment. The expert sometimes sided with the model, but more often retained the original human rating.
+- [[C-C4]] Full-report retrieval produced higher exact agreement for GPT-5-mini, but little change in directional agreement. The authors did not take the secondary analysis as evidence that models could appraise reports independently.
+- [[C-C5]] Voting across repeated runs did not consistently improve agreement with human consensus over the first-run results. A match in at least one run does not establish a way to select the right rating.
+
+### 🚧 Caveats
+- [[V-V1]] **Narrow study sample.** The benchmark used open-access observational PFAS reports from a single review. "We are thus unable to generalize our findings to other topics or study designs." (p. 8)
+- [[V-V3]] **Few higher-risk cases.** The class imbalance makes overall agreement a weak guide to performance where bias is more likely. "Third, for this review, the preponderance of study-domain pairs was labeled as “low” RoB, with few “probably low” or “probably high” assessments and no “high” assessments." (p. 8)
+- [[V-V4]] **Possible training overlap.** The study could not rule out prior exposure to the data as a source of GPT-5-mini’s agreement with reviewers. "However, for GPT-5-mini, there is no indication as to whether it is repeating from training data." (p. 8)
+- [[V-V5]] **Not a model ranking.** Gemini-3 served as a sensitivity check, and the authors did not analyze its justifications in the same depth. "Fifth, we did not run a full analysis of the Gemini-3 output, and this paper is not designed as a comparison of the two models." (p. 8)
+- [[V-V6]] **Justifications cannot establish causes.** The qualitative reviewers knew who produced the ratings, and the model’s explanations do not establish why it chose a label. "Therefore, these results should be interpreted as possible explanations for the discrepant assessments rather than definitive causes." (p. 8)
+- [[V-V7]] **Reconsideration covered only directional disagreements.** The expert did not revisit cases where ratings differed in severity but pointed in the same direction. "Because we did not re-evaluate the partial matches, we were unable to rerun the analyses with the new gold standard citations." (p. 8)

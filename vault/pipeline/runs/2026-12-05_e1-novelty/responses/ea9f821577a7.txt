@@ -1,0 +1,366 @@
+```json
+{
+  "ratings": [
+    {
+      "signal": "tripod-1",
+      "rating": "fully",
+      "page": 1,
+      "quote_start": "NovGauge: A Fine-Grained Benchmark for Diagnosing LLMs’ Capability",
+      "quote_end": "Diagnosing LLMs’ Capability in Paper Novelty Assessment",
+      "locator": "Title",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-3a",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "These results confirm that LLM novelty assessment is",
+      "quote_end": "not which aspect of novelty it misjudges.",
+      "locator": "Section 1 Introduction",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-3b",
+      "rating": "fully",
+      "page": 1,
+      "quote_start": "Large language models already shape peer review at",
+      "quote_end": "LLM-generated (Liang et al., 2024a; Shen and Wang, 2026).",
+      "locator": "Section 1 Introduction",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-4",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "We introduce NOVGAUGE, a benchmark designed to enable",
+      "quote_end": "designed to enable fine-grained diagnosis of novelty judgment.",
+      "locator": "Section 1 Introduction",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5a",
+      "rating": "fully",
+      "page": 4,
+      "quote_start": "We process 42,682 ICLR 2023–2026 OpenReview forums through",
+      "quote_end": "claims from official reviews and author rebuttals.",
+      "locator": "Section 3.2 Data Construction, Table 2",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5b",
+      "rating": "fully",
+      "page": 4,
+      "quote_start": "At the paper-pair level, the pairwise subset contains",
+      "quote_end": "positive labels and 226 carry negative labels.",
+      "locator": "Section 3.2 Data Construction, Table 2, Table 15",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5c",
+      "rating": "fully",
+      "page": 4,
+      "quote_start": "We extract similarity groupings from 459 CS arXiv",
+      "quote_end": "groupings from 459 CS arXiv surveys (2023–2024).",
+      "locator": "Section 3.2 Data Construction, Table 6",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5d",
+      "rating": "fully",
+      "page": 4,
+      "quote_start": "To verify label consistency, we audited a random",
+      "quote_end": "yielding 93.3% agreement with the original annotations.",
+      "locator": "Section 3.2 Data Construction, Appendix D, Appendix E, Appendix F.1",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5e",
+      "rating": "fully",
+      "page": 9,
+      "quote_start": "Per-dimension negative imbalance. Negative samples are uneven across",
+      "quote_end": "negatives, yielding wider variance in F1 estimates.",
+      "locator": "Limitations, Appendix D.7, Appendix D.8, Appendix E.5",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6a",
+      "rating": "fully",
+      "page": 11,
+      "quote_start": "The frontier group contains 12 systems: GPT-5.5, GPT-5.4-mini,",
+      "quote_end": "GLM-5.1, Qwen3.6-Plus, DeepSeek-V4-Pro, DeepSeek-V4-Flash, and MiniMax-M2.7.",
+      "locator": "Appendix B.1 Model Coverage",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-6b",
+      "rating": "fully",
+      "page": 11,
+      "quote_start": "All models are run with their maximum reasoning",
+      "quote_end": "when the API or local runtime exposes one.",
+      "locator": "Appendix B.2 Inference Settings",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6c",
+      "rating": "fully",
+      "page": 6,
+      "quote_start": "Each input and dimension is decoded three times",
+      "quote_end": "judge at temperature 0.2 (prompt in Appendix P).",
+      "locator": "Section 4.4 Implementation Details, Appendix B.2, Appendix P",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6d",
+      "rating": "fully",
+      "page": 5,
+      "quote_start": "Output: a structured JSON record judging similarity on",
+      "quote_end": "similarity on d and grounding it in verbatim evidence:",
+      "locator": "Section 3.3 Evaluation Formulation",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6e",
+      "rating": "fully",
+      "page": 17,
+      "quote_start": "Soft match threshold. A sentence is admitted as",
+      "quote_end": "its 4-gram recall is at least 0.75.",
+      "locator": "Appendix F.2 Character-Level 4-Gram Recall",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7a",
+      "rating": "fully",
+      "page": 11,
+      "quote_start": "This section provides formal definitions for the three",
+      "quote_end": "problem, method) and averaged across independent samples.",
+      "locator": "Section 3.4 Cascading Evaluation Protocol, Appendix C Metric Definitions",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7b",
+      "rating": "fully",
+      "page": 5,
+      "quote_start": "A model may produce a correct label with",
+      "quote_end": "filtering the outputs of the previous stage.",
+      "locator": "Section 3.4 Cascading Evaluation Protocol",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7c",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "Every label is anchored in explicit expert evidence.",
+      "quote_end": "distinct similarity groups within the same sentence.",
+      "locator": "Section 3.1 Design Principles, Section 3.2 Data Construction",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7d",
+      "rating": "fully",
+      "page": 6,
+      "quote_start": "The mismatch stage uses an LLM judge at",
+      "quote_end": "Cohen’s κ = 0.74 (details in Appendix K).",
+      "locator": "Section 4.4 Implementation Details, Appendix K",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7e",
+      "rating": "fully",
+      "page": 5,
+      "quote_start": "We evaluate 18 LLMs spanning frontier systems, mid-scale",
+      "quote_end": "mid-scale open-weight models, and specialised peer-review models.",
+      "locator": "Section 4.1 Pairwise Judgment, Appendix B.1",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-8a",
+      "rating": "fully",
+      "page": 14,
+      "quote_start": "Adjudication checklist. For each pair, the primary annotator",
+      "quote_end": "the number of reviewers and any author concession.",
+      "locator": "Appendix D.6 Human Adjudication Protocol, Appendix E.4",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-8b",
+      "rating": "fully",
+      "page": 14,
+      "quote_start": "For the consistency audit in Section 3.2, we",
+      "quote_end": "in total. Table 5 reports 93.3% overall agreement.",
+      "locator": "Appendix D.6 Human Adjudication Protocol, Table 5",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-8c",
+      "rating": "fully",
+      "page": 14,
+      "quote_start": "Three PhD-level annotators adjudicate every candidate pair. All",
+      "quote_end": "All three have research experience in NLP or ML.",
+      "locator": "Appendix D.6 Human Adjudication Protocol",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-9a",
+      "rating": "fully",
+      "page": 29,
+      "quote_start": "This section provides the complete prompt templates used",
+      "quote_end": "templates used for all evaluation tasks in NoveltyBench.",
+      "locator": "Appendix P Prompt Templates",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-9b",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "none",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-10",
+      "rating": "not-applicable",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "none",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-11",
+      "rating": "not-applicable",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "none",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-12",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "none",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-13",
+      "rating": "partial",
+      "page": 9,
+      "quote_start": "All data derives from publicly available OpenReview submissions",
+      "quote_end": "author names on public papers is included.",
+      "locator": "Ethics Statement",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-14a",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "none",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14b",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "none",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14c",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "none",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14d",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "none",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14e",
+      "rating": "fully",
+      "page": 1,
+      "quote_start": "https://huggingface.co/datasets/ZitaGo/NovGauge",
+      "quote_end": "https://huggingface.co/datasets/ZitaGo/NovGauge",
+      "locator": "Title block",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14f",
+      "rating": "fully",
+      "page": 1,
+      "quote_start": "https://github.com/Zita-Go/NovGauge",
+      "quote_end": "https://github.com/Zita-Go/NovGauge",
+      "locator": "Title block, Appendix P",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-15",
+      "rating": "not-applicable",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "none",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-16a",
+      "rating": "fully",
+      "page": 15,
+      "quote_start": "Table 9: ICLR construction funnel from raw forums",
+      "quote_end": "construction funnel from raw forums to final test set.",
+      "locator": "Appendix D.9, Table 9, Section 3.2",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-16b",
+      "rating": "fully",
+      "page": 19,
+      "quote_start": "Tables 13 and 14 report the overall and",
+      "quote_end": "Computer science accounts for 86.6% of the papers.",
+      "locator": "Appendix G.4 Paper Type and Domain Coverage, Table 13, Table 14",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-16c",
+      "rating": "not-applicable",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "none",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-16d",
+      "rating": "fully",
+      "page": 20,
+      "quote_start": "The 619 paper-pair records yield 875 pairwise evaluation",
+      "quote_end": "including 649 positive and 226 negative labels.",
+      "locator": "Appendix H, Table 15, Section 3.3, Table 4, Table 17",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-18",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "none",
+      "confidence": "high"
+    }
+  ]
+}
+```

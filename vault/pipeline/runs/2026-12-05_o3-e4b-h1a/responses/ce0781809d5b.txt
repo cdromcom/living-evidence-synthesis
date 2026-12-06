@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F2",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": "not applicable",
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "CONSORT Validate split, sample size (n=20), and the specific model names gpt-o3-mini and gpt-4o-mini.",
+      "reason": "The full highlighted quote matches and supports both comparisons: no retrieval had the highest cost and lowest runtime for the reasoning LLM, while contextual and hybrid retrieval were more resource-intensive than no retrieval or BM25S for the generalist LLM."
+    }
+  ]
+}

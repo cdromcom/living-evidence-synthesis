@@ -1,0 +1,135 @@
+{
+ "Brian-et-al-2026-Large-language-models-detect-me": {
+  "links": {
+   "E-F6|C-C2": {
+    "verdict": "weak",
+    "stance": "supports",
+    "why": "Shows leading models detect more errors than weaker ones, but not that they find nearly all of them."
+   },
+   "E-F7|C-C1a": {
+    "verdict": "weak",
+    "stance": "supports",
+    "why": "Open-weight models found many inserted errors; there is no comparison with human reviewers."
+   },
+   "E-F12|C-C2": {
+    "verdict": "weak",
+    "stance": "supports",
+    "why": "The top model found more errors than the others; this does not show near-complete detection."
+   },
+   "E-F15|C-C2": {
+    "verdict": "keep",
+    "stance": "refutes",
+    "why": "Detection of the missing justification was only 46-92% even for leading models, so not nearly all."
+   },
+   "E-F1|C-C1a": {
+    "verdict": "remove",
+    "stance": "supports",
+    "why": "Agreement between scoring judges checks the measuring tool, not error-finding ability."
+   },
+   "E-F2|C-C1a": {
+    "verdict": "remove",
+    "stance": "supports",
+    "why": "Rescoring by other judges validates the scoring method, not the claim."
+   },
+   "E-F3|C-C1a": {
+    "verdict": "remove",
+    "stance": "supports",
+    "why": "Robustness to reworded scoring prompts is a tool check, unrelated to the claim."
+   },
+   "E-F17|C-C4": {
+    "verdict": "weak",
+    "stance": "supports",
+    "why": "Sensitivity trades off against false flags, which favours a complementary rather than standalone role."
+   },
+   "E-F18|C-C4": {
+    "verdict": "weak",
+    "stance": "supports",
+    "why": "Frequent flags on unmodified reports suggest outputs need human judgment, consistent with complementing."
+   }
+  },
+  "unlinked": {
+   "E-F21": {
+    "clm": null,
+    "stance": "",
+    "why": "Checks whether review length confounds the scores; no listed claim addresses this."
+   }
+  }
+ },
+ "Tu-et-al-2026-PaperAudit-Bench-Benchmarking-Erro": {
+  "links": {
+   "E-F6|C-C1a": {
+    "verdict": "weak",
+    "stance": "supports",
+    "why": "Lower coverage of distortion and rhetoric errors hints at harder diffuse errors, but scattering is not tested directly."
+   },
+   "E-F8|C-C1a": {
+    "verdict": "weak",
+    "stance": "supports",
+    "why": "All models stay under 50% average F1, which suggests a struggle, but the item mainly ranks the models."
+   },
+   "E-F15|C-C1d": {
+    "verdict": "weak",
+    "stance": "supports",
+    "why": "Shows the post-trained model is stable across seeds, but gives no baseline to show the gain from training."
+   }
+  },
+  "unlinked": {
+   "E-F2": {
+    "clm": null,
+    "stance": "",
+    "why": "A cost estimate for inference and adjudication bears on no claim."
+   },
+   "E-F7": {
+    "clm": null,
+    "stance": "",
+    "why": "Human validation of whether injected errors can be identified checks the benchmark, not a claim."
+   },
+   "E-F16": {
+    "clm": null,
+    "stance": "",
+    "why": "Training compute times are a cost figure, not evidence for a claim."
+   },
+   "E-F17": {
+    "clm": null,
+    "stance": "",
+    "why": "Dataset description: report and error counts after filtering."
+   }
+  }
+ },
+ "Xi-et-al-2025-FLAWS-A-Benchmark-for-Error-Identi": {
+  "links": {
+   "E-F3|C-C2": {
+    "verdict": "keep",
+    "stance": "supports",
+    "why": "GPT 5 outperforms DeepSeek at error localization, showing LLMs differ in accuracy."
+   },
+   "E-F13|C-C2": {
+    "verdict": "keep",
+    "stance": "supports",
+    "why": "GPT 5 leads peers across error categories, showing differences between LLMs."
+   }
+  },
+  "unlinked": {
+   "E-F5": {
+    "clm": null,
+    "stance": "",
+    "why": "About how hard each inserting model's errors are to find, not about detector models; needs a new claim."
+   },
+   "E-F7": {
+    "clm": null,
+    "stance": "",
+    "why": "Human check of the validity of inserted errors; a quality check of the benchmark."
+   },
+   "E-F12": {
+    "clm": null,
+    "stance": "",
+    "why": "Filtering and retention rates for the non-ML dataset; a dataset description."
+   },
+   "E-F14": {
+    "clm": null,
+    "stance": "",
+    "why": "Filtering and compilation counts for the ICML benchmark; a dataset description."
+   }
+  }
+ }
+}

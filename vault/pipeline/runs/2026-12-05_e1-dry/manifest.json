@@ -1,0 +1,514 @@
+{
+ "run_id": "2026-12-05_e1-dry",
+ "created_utc": "2026-12-05T19:07:07+00:00",
+ "status": "dry-run",
+ "screening": null,
+ "jp_review": "pending",
+ "mode": "batch",
+ "cap_usd": 15.0,
+ "max_papers": 5,
+ "overrun_factor": 1.5,
+ "max_span_miss": 0.25,
+ "spent_usd": 0.0,
+ "question": "In benchmarking experiments, how accurately, quickly, and cost-effectively can Large Language Models (LLMs), Pretrained Language Models (PLMs), other NLP models, fine-tuned systems, and AI agents evaluate scholarly abstracts, preprints, and full research reports (including journal articles, conference proceedings, scholarly coursework, research proposals and ethics-review materials), across broad tasks such as peer review and narrower tasks such as error and limitation detection, critical appraisal, risk-of-bias assessment, reporting-guideline compliance, claim checking, novelty assessment, replicability prediction, ethics and style compliance, protocol and registration concordance, plagiarism and duplicate-publication detection, and distinguishing human-written from AI-generated scholarly writing? Evidence: empirical comparisons of AI judgments against human experts or another reference standard with quantitative results, plus time and cost where reported.",
+ "flag_medium": false,
+ "extract_effort": "high",
+ "models": {
+  "picost": "gemini-4-neon",
+  "recheck": "gpt-6.2-sol",
+  "adjudicate": "claude-sonnet-5-5"
+ },
+ "prompts": {
+  "picost": "pipeline/prompts/pirdot-v1.md",
+  "recheck": "pipeline/prompts/recheck-v3.md",
+  "adjudicate": "pipeline/prompts/adjudicate-v2.md"
+ },
+ "environment": {
+  "python": "3.14.3",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "packages": {
+   "anthropic": "0.96.0",
+   "openai": "2.29.0",
+   "pymupdf": "1.27.2.3"
+  },
+  "scripts_sha256": {
+   "lives_run.py": "7ca7794298e9e437",
+   "llm_batch.py": "481c1578a1a61607",
+   "call_logger.py": "362c2bb5ad867505",
+   "pdf_pages.py": "98f28ef9f108376a"
+  },
+  "prompts_sha256": {
+   "pirdot-v1.md": "bc6abb15e45f25f9",
+   "recheck-v3.md": "948fc33a0d71f967",
+   "adjudicate-v2.md": "e8b001bfc3b5e281"
+  }
+ },
+ "papers": {
+  "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal": {
+   "sha256": "a753e856a913741b3fffd99b40458cdcf28c5001df9fe6e70806a9fe7c00edcc",
+   "stages": {},
+   "pdf": "~/living-synthesis/sysrev/dgraph/source/pdfs/off-shoot-papers/open-data/E1-novelty-assessment/Mostafa et al. - 2026 - Novelty Reviewer A Large-Scale Dataset and Model for Reviewer-Aligned Novelty Assessment.pdf",
+   "preflight": {
+    "pages": 14,
+    "chars_per_page": 2929,
+    "text_layer": true,
+    "page_map": [
+     {
+      "pdf": 1,
+      "printed": "1",
+      "source": "offset"
+     },
+     {
+      "pdf": 2,
+      "printed": "2",
+      "source": "text"
+     },
+     {
+      "pdf": 3,
+      "printed": "2",
+      "source": "text"
+     },
+     {
+      "pdf": 4,
+      "printed": "4",
+      "source": "text"
+     },
+     {
+      "pdf": 5,
+      "printed": "1",
+      "source": "text"
+     },
+     {
+      "pdf": 6,
+      "printed": "4",
+      "source": "text"
+     },
+     {
+      "pdf": 7,
+      "printed": "7",
+      "source": "text"
+     },
+     {
+      "pdf": 8,
+      "printed": "8",
+      "source": "text"
+     },
+     {
+      "pdf": 9,
+      "printed": "9",
+      "source": "text"
+     },
+     {
+      "pdf": 10,
+      "printed": "10",
+      "source": "text"
+     },
+     {
+      "pdf": 11,
+      "printed": "11",
+      "source": "text"
+     },
+     {
+      "pdf": 12,
+      "printed": "12",
+      "source": "text"
+     },
+     {
+      "pdf": 13,
+      "printed": "13",
+      "source": "text"
+     },
+     {
+      "pdf": 14,
+      "printed": "14",
+      "source": "text"
+     }
+    ],
+    "printed_page_source": "offset",
+    "size_mb": 0.61
+   },
+   "source_pdf": "Mostafa et al. - 2026 - Novelty Reviewer A Large-Scale Dataset and Model for Reviewer-Aligned Novelty Assessment.pdf"
+  },
+  "Wu-et-al-2026-NovBench-Evaluating-Large-Language": {
+   "sha256": "1f445827ed4312338a19c4ef8adca1f979d9bc3a02047f9ca3dbfbe3a486417c",
+   "stages": {},
+   "supplements": [
+    {
+     "file": "Wu et al. - 2026 - Supplementary - 1.pdf",
+     "pages": 2
+    }
+   ],
+   "main_pages": 31,
+   "supplement_sha256": [
+    "ae8a6116ea51eecf"
+   ],
+   "pdf": "~/living-synthesis/pipeline/runs/2026-12-05_e1-dry/Wu-et-al-2026-NovBench-Evaluating-Large-Language/combined.pdf",
+   "preflight": {
+    "pages": 33,
+    "chars_per_page": 4005,
+    "text_layer": true,
+    "page_map": [
+     {
+      "pdf": 1,
+      "printed": "1",
+      "source": "text"
+     },
+     {
+      "pdf": 2,
+      "printed": "2",
+      "source": "text"
+     },
+     {
+      "pdf": 3,
+      "printed": "3",
+      "source": "text"
+     },
+     {
+      "pdf": 4,
+      "printed": "4",
+      "source": "text"
+     },
+     {
+      "pdf": 5,
+      "printed": "5",
+      "source": "text"
+     },
+     {
+      "pdf": 6,
+      "printed": "6",
+      "source": "text"
+     },
+     {
+      "pdf": 7,
+      "printed": "7",
+      "source": "text"
+     },
+     {
+      "pdf": 8,
+      "printed": "8",
+      "source": "text"
+     },
+     {
+      "pdf": 9,
+      "printed": "9",
+      "source": "text"
+     },
+     {
+      "pdf": 10,
+      "printed": "10",
+      "source": "text"
+     },
+     {
+      "pdf": 11,
+      "printed": "11",
+      "source": "text"
+     },
+     {
+      "pdf": 12,
+      "printed": "12",
+      "source": "text"
+     },
+     {
+      "pdf": 13,
+      "printed": "13",
+      "source": "text"
+     },
+     {
+      "pdf": 14,
+      "printed": "14",
+      "source": "text"
+     },
+     {
+      "pdf": 15,
+      "printed": "15",
+      "source": "text"
+     },
+     {
+      "pdf": 16,
+      "printed": "16",
+      "source": "text"
+     },
+     {
+      "pdf": 17,
+      "printed": "17",
+      "source": "text"
+     },
+     {
+      "pdf": 18,
+      "printed": "18",
+      "source": "text"
+     },
+     {
+      "pdf": 19,
+      "printed": "19",
+      "source": "text"
+     },
+     {
+      "pdf": 20,
+      "printed": "20",
+      "source": "text"
+     },
+     {
+      "pdf": 21,
+      "printed": "21",
+      "source": "text"
+     },
+     {
+      "pdf": 22,
+      "printed": "22",
+      "source": "text"
+     },
+     {
+      "pdf": 23,
+      "printed": "23",
+      "source": "text"
+     },
+     {
+      "pdf": 24,
+      "printed": "24",
+      "source": "text"
+     },
+     {
+      "pdf": 25,
+      "printed": "25",
+      "source": "text"
+     },
+     {
+      "pdf": 26,
+      "printed": "26",
+      "source": "text"
+     },
+     {
+      "pdf": 27,
+      "printed": "27",
+      "source": "text"
+     },
+     {
+      "pdf": 28,
+      "printed": "28",
+      "source": "text"
+     },
+     {
+      "pdf": 29,
+      "printed": "29",
+      "source": "text"
+     },
+     {
+      "pdf": 30,
+      "printed": "30",
+      "source": "text"
+     },
+     {
+      "pdf": 31,
+      "printed": "31",
+      "source": "text"
+     },
+     {
+      "pdf": 32,
+      "printed": "1",
+      "source": "text"
+     },
+     {
+      "pdf": 33,
+      "printed": "4",
+      "source": "text"
+     }
+    ],
+    "printed_page_source": "text",
+    "size_mb": 2.91
+   },
+   "source_pdf": "Wu et al. - 2026 - NovBench Evaluating Large Language Models on Academic Paper Novelty Assessment.pdf"
+  },
+  "Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma": {
+   "sha256": "c4f3b6d141062f613d92029ccb536c77f3c0e10945929f86b5f4cb101fdb0a3a",
+   "stages": {},
+   "pdf": "~/living-synthesis/sysrev/dgraph/source/pdfs/off-shoot-papers/open-data/E1-novelty-assessment/Zhang et al. - 2026 - NovGauge A Fine-Grained Benchmark for Diagnosing LLMs' Capability in Paper Novelty Assessment.pdf",
+   "preflight": {
+    "pages": 35,
+    "chars_per_page": 3337,
+    "text_layer": true,
+    "page_map": [
+     {
+      "pdf": 1,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 2,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 3,
+      "printed": "2",
+      "source": "text"
+     },
+     {
+      "pdf": 4,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 5,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 6,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 7,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 8,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 9,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 10,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 11,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 12,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 13,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 14,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 15,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 16,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 17,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 18,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 19,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 20,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 21,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 22,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 23,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 24,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 25,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 26,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 27,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 28,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 29,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 30,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 31,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 32,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 33,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 34,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 35,
+      "printed": null,
+      "source": null
+     }
+    ],
+    "printed_page_source": null,
+    "size_mb": 1.12
+   },
+   "source_pdf": "Zhang et al. - 2026 - NovGauge A Fine-Grained Benchmark for Diagnosing LLMs' Capability in Paper Novelty Assessment.pdf"
+  }
+ },
+ "stage_log": {}
+}

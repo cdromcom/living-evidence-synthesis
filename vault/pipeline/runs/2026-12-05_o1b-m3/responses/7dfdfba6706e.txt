@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F15",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The crop does not explicitly define IO as Input-Output or state that the prompting was zero-shot.",
+      "reason": "The highlighted row reports all five accuracies in the stated columns, and the highlighted note confirms that 100 scientific papers were randomly sampled per test set."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+label	page	decision	models whose best caption is its own (of 3)	rank of its own caption, EmbeddingGemma 2	rank of its own caption, DNA-VL-STEER-2B	rank of its own caption, harrier-oss-v1-0.6b	caption
+Figure 1	2	matches	3	1	1	1	Example CLAIM-BENCH annotation from Vaswani et al. (2017). The highlighted claim (Exper- iments on two machine translation tasks show these models to be superio
+Table 1		no crop: no table box found next to the caption					
+Figure 2	4	matches	3	1	1	1	Three methods to prompt LLMs to analyze the papers. Single-Pass: Full paper processing with one prompt. Three-Pass: Sequential claim →evidence →conclusion extra
+Figure 3	6	matches	3	1	1	1	Precision vs. Recall for claim (solid markers) and evidence (transparent markers) identification across models and strategies (shapes: Single-Pass •, Three-Pass
+Figure 4	6	matches	3	1	1	1	Sentence distance distribution (box plots) between claims and linked evidence vs. Human baseline (leftmost). LLMs, especially with iterative strategies, link ov
+Table 2		no crop: no table box found next to the caption					
+Table 3		no crop: no table box found next to the caption					
+Table 4		no crop: no table box found next to the caption					
+Figure 5	20	matches	3	1	1	1	The custom annotation tool interface used for CLAIM-BENCH dataset creation, enabling direct PDF text selection and structured labeling (e.g., “Add as Claim” but
+Figure 6		no crop: no image or drawing found next to the caption					
+Table 5	23	not tested (only one table)					Evidence Categorization: Percentage (and Rank) across Models and Strategies
+Figure 7		no crop: no image or drawing found next to the caption					
+Figure 8	25	matches	3	1	1	1	Aggregated statistics of the sentence_gap metric Count, Max, Mean, and Variance (Var)—for each model under the three prompting strategies (Three-Pass, One-pass,

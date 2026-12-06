@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F2",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The column header, the SCIFACT dev-set context and its 300 claims, the use of gold rationales from cited abstracts, the RoBERTa-large model, the three-way label setup, and the pretraining and fine-tuning order.",
+      "reason": "All four quoted rows are visible and match, and the FEVER + SCIFACT value of 81.9 is higher than the other three values in the rightmost column."
+    }
+  ]
+}

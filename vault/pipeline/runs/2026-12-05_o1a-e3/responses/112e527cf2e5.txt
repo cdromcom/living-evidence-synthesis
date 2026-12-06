@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F7",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The crop does not identify the papers as ICML 2025 papers, establish that validation was performed by humans, or show that no surface-level inconsistencies were observed.",
+      "reason": "The complete highlighted quote matches and reports a higher valid-error rate for GPT 5 (57/59, 97%) than for Gemini 2.5 Pro (53/59, 90%)."
+    }
+  ]
+}

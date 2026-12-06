@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F16",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The SpinnerChief and dataset column headers, the F1-macro metric label, and the percent unit are not visible.",
+      "reason": "The full highlighted RoBERTa row matches the quote, its first three scores are 66.00, 58.24, and 58.94 in the stated order, and the finding makes no directional comparison."
+    }
+  ]
+}

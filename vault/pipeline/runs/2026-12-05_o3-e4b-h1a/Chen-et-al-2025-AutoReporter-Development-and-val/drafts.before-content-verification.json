@@ -1,0 +1,2458 @@
+{
+ "authors": {
+  "sol": {
+   "r0": {
+    "E-F4": {
+     "id": "E-F4",
+     "type": "EVD",
+     "source_id": "F4",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "o3-mini zero-shot checked 20 SPIRIT-CONSORT-TM trial reports for CONSORT, trailing o1 but beating GPT-4o, GPT-4o-mini and PubMedBERT overall (F1 score: 87.3% vs. 89.3%, 79.2%, 74.4%, 85.8%; pooled items vs. PubMedBERT: 90.1% vs. 92.1%).",
+     "quote": "Macro F1 79.237 (75.533 - 82.940) 74.430 (71.627 - 77.233) 89.305 (85.331 - 93.280) 87.342 (84.434 - 90.251) 85.8",
+     "page": 12
+    },
+    "E-F6": {
+     "id": "E-F6",
+     "type": "EVD",
+     "source_id": "F6",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "o3-mini zero-shot checked 20 SPIRIT-CONSORT-TM trial protocols for SPIRIT adherence, beating o1, GPT-4o, GPT-4o-mini and PubMedBERT (F1 score: 91.1% vs. 89.2%, 85.1%, 81.1% and 81.0%, respectively).",
+     "quote": "Macro F1 85.124 (83.263 - 86.985) 81.117 (78.690 - 83.544) 89.155 (86.648 - 91.662) 91.077 (89.033 - 93.121) 81.0",
+     "page": 13
+    },
+    "E-F8": {
+     "id": "E-F8",
+     "type": "EVD",
+     "source_id": "F8",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "AutoReporter used o3-mini zero-shot to check reporting in 506 clinical research reports from BenchReport and largely agreed with human raters (weighted accuracy: 91.8%; Cohen's kappa above 0.6 in 9 of 10 reviews).",
+     "quote": "AutoReporter achieved over 90% accuracy in 8 of 10 reviews and substantial agreement with human raters (Cohen’s κ>0.6) in 9 of 10 reviews (Table 2), with an overall weighted mean accuracy of 91.8%, macro precision of 90.0%, and macro recall of 91.9% (Figure 3).",
+     "page": 5
+    },
+    "E-F9": {
+     "id": "E-F9",
+     "type": "EVD",
+     "source_id": "F9",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "AutoReporter used o3-mini zero-shot to check reporting in 506 clinical research reports from BenchReport, with agreement against human ratings varying by review (Cohen's kappa: 0.590-0.957; F1 score: 0.791-0.978).",
+     "quote": "Cohen's Kappa 0.878 (0.819 - 0.936) 0.626 (0.401 - 0.852) 0.741 (0.706 - 0.775) 0.812 (0.756 - 0.868) 0.731 (0.684 - 0.779) 0.861 (0.842 - 0.880) 0.883 (0.813 - 0.953) 0.590 (0.546 - 0.633) 0.957 (0.930 - 0.984) 0.773 (0.702 - 0.843)",
+     "page": 14
+    },
+    "E-F11": {
+     "id": "E-F11",
+     "type": "EVD",
+     "source_id": "F11",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "AutoReporter used o3-mini zero-shot to check 10 systematic reviews for PRISMA adherence and rated all revised reports higher than its own initial mean (100% after revision vs. 73.10% before).",
+     "quote": "AutoReporter assessed all revised manuscripts to have 100% PRISMA adherence, confirming that the tool can effectively detect the edits made to address item-specific reporting deficiencies.",
+     "page": 5
+    }
+   },
+   "r0_writing_rules": {
+    "E-F4": {
+     "chars": 236,
+     "length_ok": true,
+     "numbers_not_on_card": [
+      "74.4",
+      "79.2",
+      "87.3",
+      "89.3",
+      "90.1"
+     ],
+     "parentheses_ok": true,
+     "caps_words": [
+      "SPIRIT"
+     ],
+     "caps_ok": false,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F6": {
+     "chars": 198,
+     "length_ok": true,
+     "numbers_not_on_card": [
+      "81.1",
+      "85.1",
+      "89.2",
+      "91.1"
+     ],
+     "parentheses_ok": true,
+     "caps_words": [
+      "SPIRIT"
+     ],
+     "caps_ok": false,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F8": {
+     "chars": 213,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F9": {
+     "chars": 213,
+     "length_ok": true,
+     "numbers_not_on_card": [
+      "-0.957",
+      "-0.978"
+     ],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F11": {
+     "chars": 191,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    }
+   },
+   "dropped_links": [
+    {
+     "node": "E-F4",
+     "link": "Q-Q1",
+     "reason": "The extraction lists the question ID but provides no question node or intervening claim."
+    },
+    {
+     "node": "E-F4",
+     "link": "Q-Q2",
+     "reason": "The extraction lists the question ID but provides no question node or intervening claim."
+    },
+    {
+     "node": "E-F6",
+     "link": "Q-Q1",
+     "reason": "The extraction lists the question ID but provides no question node or intervening claim."
+    },
+    {
+     "node": "E-F6",
+     "link": "Q-Q2",
+     "reason": "The extraction lists the question ID but provides no question node or intervening claim."
+    },
+    {
+     "node": "E-F8",
+     "link": "Q-Q1",
+     "reason": "The extraction lists the question ID but provides no question node or intervening claim."
+    },
+    {
+     "node": "E-F8",
+     "link": "Q-Q2",
+     "reason": "The extraction lists the question ID but provides no question node or intervening claim."
+    },
+    {
+     "node": "E-F9",
+     "link": "Q-Q1",
+     "reason": "The extraction lists the question ID but provides no question node or intervening claim."
+    },
+    {
+     "node": "E-F9",
+     "link": "Q-Q2",
+     "reason": "The extraction lists the question ID but provides no question node or intervening claim."
+    },
+    {
+     "node": "E-F11",
+     "link": "Q-Q1",
+     "reason": "The extraction lists the question ID but provides no question node or intervening claim."
+    },
+    {
+     "node": "E-F11",
+     "link": "Q-Q2",
+     "reason": "The extraction lists the question ID but provides no question node or intervening claim."
+    }
+   ],
+   "r1": {
+    "E-F4": {
+     "id": "E-F4",
+     "type": "EVD",
+     "source_id": "F4",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "o3-mini zero-shot checked 20 SPIRIT-CONSORT-TM trial reports for CONSORT, trailing o1 but beating GPT-4o, GPT-4o-mini and PubMedBERT overall (F1 score: 87.3% vs. 89.3%, 79.2%, 74.4%, 85.8%; pooled items vs. PubMedBERT: 90.1% vs. 92.1%).",
+     "quote": "Macro F1 79.237 (75.533 - 82.940) 74.430 (71.627 - 77.233) 89.305 (85.331 - 93.280) 87.342 (84.434 - 90.251) 85.8",
+     "page": 12
+    },
+    "E-F6": {
+     "id": "E-F6",
+     "type": "EVD",
+     "source_id": "F6",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "o3-mini zero-shot checked 20 SPIRIT-CONSORT-TM trial protocols for SPIRIT adherence, beating o1, GPT-4o, GPT-4o-mini and PubMedBERT (F1 score: 91.1% vs. 89.2%, 85.1%, 81.1% and 81.0%, respectively).",
+     "quote": "Macro F1 85.124 (83.263 - 86.985) 81.117 (78.690 - 83.544) 89.155 (86.648 - 91.662) 91.077 (89.033 - 93.121) 81.0",
+     "page": 13
+    },
+    "E-F8": {
+     "id": "E-F8",
+     "type": "EVD",
+     "source_id": "F8",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "AutoReporter used o3-mini zero-shot to check reporting in 506 clinical research reports from BenchReport and largely agreed with human raters (weighted accuracy: 91.8%; Cohen's kappa above 0.6 in 9 of 10 reviews).",
+     "quote": "AutoReporter achieved over 90% accuracy in 8 of 10 reviews and substantial agreement with human raters (Cohen’s κ>0.6) in 9 of 10 reviews (Table 2), with an overall weighted mean accuracy of 91.8%, macro precision of 90.0%, and macro recall of 91.9% (Figure 3).",
+     "page": 5
+    },
+    "E-F9": {
+     "id": "E-F9",
+     "type": "EVD",
+     "source_id": "F9",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "AutoReporter used o3-mini zero-shot to check reporting in 506 clinical research reports from BenchReport, with agreement against human ratings varying by review (Cohen's kappa: 0.590-0.957; F1 score: 0.791-0.978).",
+     "quote": "Cohen's Kappa 0.878 (0.819 - 0.936) 0.626 (0.401 - 0.852) 0.741 (0.706 - 0.775) 0.812 (0.756 - 0.868) 0.731 (0.684 - 0.779) 0.861 (0.842 - 0.880) 0.883 (0.813 - 0.953) 0.590 (0.546 - 0.633) 0.957 (0.930 - 0.984) 0.773 (0.702 - 0.843)",
+     "page": 14
+    },
+    "E-F11": {
+     "id": "E-F11",
+     "type": "EVD",
+     "source_id": "F11",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "AutoReporter used o3-mini zero-shot to check 10 systematic reviews for PRISMA adherence and rated all revised reports higher than its own initial mean (100% after revision vs. 73.10% before).",
+     "quote": "AutoReporter assessed all revised manuscripts to have 100% PRISMA adherence, confirming that the tool can effectively detect the edits made to address item-specific reporting deficiencies.",
+     "page": 5
+    }
+   },
+   "r1_writing_rules": {
+    "E-F4": {
+     "chars": 236,
+     "length_ok": true,
+     "numbers_not_on_card": [
+      "74.4",
+      "79.2",
+      "87.3",
+      "89.3",
+      "90.1"
+     ],
+     "parentheses_ok": true,
+     "caps_words": [
+      "SPIRIT"
+     ],
+     "caps_ok": false,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F6": {
+     "chars": 198,
+     "length_ok": true,
+     "numbers_not_on_card": [
+      "81.1",
+      "85.1",
+      "89.2",
+      "91.1"
+     ],
+     "parentheses_ok": true,
+     "caps_words": [
+      "SPIRIT"
+     ],
+     "caps_ok": false,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F8": {
+     "chars": 213,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F9": {
+     "chars": 213,
+     "length_ok": true,
+     "numbers_not_on_card": [
+      "-0.957",
+      "-0.978"
+     ],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F11": {
+     "chars": 191,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    }
+   },
+   "critiques": []
+  }
+ },
+ "single": {
+  "author": "sol",
+  "nodes": {
+   "E-F1": {
+    "id": "E-F1",
+    "type": "EVD",
+    "source_id": "F1",
+    "tier": "secondary",
+    "statement": "gpt-o3-mini and gpt-4o-mini checked 20 SPIRIT-CONSORT-TM trial reports for CONSORT: zero-shot was non-inferior to few-shot; no retrieval beat BM25S and hybrid and matched contextual for gpt-o3-mini, with no accuracy gap for gpt-4o-mini.",
+    "quote": "For the reasoning LLM, no retrieval outperformed BM25S and hybrid retrieval but was comparable to contextual retrieval (Figure 1B), whereas the generalist LLM showed no differences in accuracy (Figure 1C).",
+    "page": 4,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F4",
+     "E-F6"
+    ],
+    "link_reasons": {
+     "E-F4": "The CONSORT validation results show how prompting and retrieval affected accuracy before the test comparison.",
+     "E-F6": "The CONSORT validation results explain why the SPIRIT test used zero-shot prompting without retrieval."
+    }
+   },
+   "E-F2": {
+    "id": "E-F2",
+    "type": "EVD",
+    "source_id": "F2",
+    "tier": "secondary",
+    "statement": "gpt-o3-mini and gpt-4o-mini zero-shot checked 20 SPIRIT-CONSORT-TM trial reports for CONSORT: no retrieval cost most but ran fastest for gpt-o3-mini; contextual and hybrid used more resources than no retrieval or BM25S for gpt-4o-mini.",
+    "quote": "The reasoning LLM with no retrieval had the highest cost but the lowest run time, while for the generalist LLM, contextual and hybrid retrieval were more resource-intensive than no retrieval or BM25S (Figure 1F).",
+    "page": 4,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F4",
+     "E-F6"
+    ],
+    "link_reasons": {
+     "E-F4": "The validation comparison describes the cost and speed trade-off of the setup used for CONSORT testing.",
+     "E-F6": "The validation comparison describes the cost and speed trade-off of the setup later used for SPIRIT testing."
+    }
+   },
+   "E-F3": {
+    "id": "E-F3",
+    "type": "EVD",
+    "source_id": "F3",
+    "tier": "secondary",
+    "statement": "gpt-4o-mini and gpt-o3-mini scored similarly when checking CONSORT on two sets of 20 SPIRIT-CONSORT-TM trial reports, and zero-shot was non-inferior to few-shot for CONSORT reports and SPIRIT protocols.",
+    "quote": "Evaluation of AutoReporter on the CONSORT Validate (n=20) and Test (n=20) datasets showed no differences in accuracy, precision, or recall between the generalist and reasoning LLMs, confirming generalizability on hold-out data (Supplementary Figure 3).",
+    "page": 4,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F4",
+     "E-F6"
+    ],
+    "link_reasons": {
+     "E-F4": "The held-out CONSORT test checks whether the validation result for zero-shot prompting persists.",
+     "E-F6": "The SPIRIT test checks whether zero-shot prompting remains non-inferior to few-shot on trial protocols."
+    }
+   },
+   "E-F5": {
+    "id": "E-F5",
+    "type": "EVD",
+    "source_id": "F5",
+    "tier": "secondary",
+    "statement": "GPT-4o-mini, GPT-4o, o3-mini and o1 zero-shot checked 20 SPIRIT-CONSORT-TM trial reports for CONSORT; GPT-4o-mini was fastest and cheapest (seconds and USD: 349.822 and 0.308; 405.529 and 1.217; 617.259 and 0.676; 868.741 and 5.721).",
+    "quote": "Time (seconds) 405.529 (318.383 - 492.675) 349.822 (267.194 - 432.450) 868.741 (725.497 - 1011.985) 617.259 (499.517 - 735.000) N.R.",
+    "page": 12,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F4"
+    ],
+    "link_reasons": {
+     "E-F4": "The time and cost comparison puts the CONSORT classification results in context."
+    }
+   },
+   "E-F7": {
+    "id": "E-F7",
+    "type": "EVD",
+    "source_id": "F7",
+    "tier": "secondary",
+    "statement": "GPT-4o-mini, GPT-4o, o3-mini and o1 zero-shot checked 20 SPIRIT-CONSORT-TM trial protocols for SPIRIT; GPT-4o-mini was fastest and cheapest (seconds and USD: 335.157 and 0.306; 391.346 and 1.164; 544.512 and 0.653; 884.151 and 5.710).",
+    "quote": "Time (seconds) 391.346 (333.110 - 449.582) 335.157 (285.157 - 385.157) 884.151 (793.774 - 974.528) 544.512 (484.523 - 604.500) N.R.",
+    "page": 13,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F6"
+    ],
+    "link_reasons": {
+     "E-F6": "The time and cost comparison puts the SPIRIT classification results in context."
+    }
+   },
+   "E-F10": {
+    "id": "E-F10",
+    "type": "EVD",
+    "source_id": "F10",
+    "tier": "secondary",
+    "statement": "o3-mini zero-shot checked biomedical research reports from 10 BenchReport reviews for guideline adherence; mean time and cost per report varied across reviews (62.785-596.373 seconds; 0.020-0.505 USD).",
+    "quote": "Time (seconds) 235.723 (208.403 - 263.044) 596.373 (549.995 - 642.750) 332.939 (314.704 - 351.174) 161.617 (138.127 - 185.107) 82.747 (78.929 - 86.565) 62.785 (60.853 - 64.716) 171.716 (147.568 - 195.865) 125.084 (119.118 - 131.051) 186.723 (166.927 - 206.519) 234.863 (208.154 - 261.572)",
+    "page": 14,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F8",
+     "E-F9"
+    ],
+    "link_reasons": {
+     "E-F8": "The range shows how much time and cost varied across the reviews used to test reporting assessment.",
+     "E-F9": "The range puts the BenchReport results in context by showing variation in resource use across reviews."
+    }
+   },
+   "Q-Q1": {
+    "id": "Q-Q1",
+    "type": "QUE",
+    "source_id": "Q1",
+    "title": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines?",
+    "original_wording": "To address this task, we created AutoReporter, a large language model–based system that automates item-wise assessment of reporting guideline adherence."
+   },
+   "Q-Q2": {
+    "id": "Q-Q2",
+    "type": "QUE",
+    "source_id": "Q2",
+    "title": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines?",
+    "original_wording": "We developed AutoReporter, a generalizable LLM system that automates reporting guideline adherence of manuscripts, delivering real-time feedback for authors and scalable bulk screening of reporting completeness for journal editorial teams."
+   },
+   "C-C1a": {
+    "id": "C-C1a",
+    "type": "CLM",
+    "source_id": "C1",
+    "statement": "Zero-shot LLMs can match few-shot LLMs when checking adherence to reporting guidelines.",
+    "quote": "a zero-shot, no RAG retrieval strategy paired with the reasoning gpt-o3-mini LLM delivers the optimal balance of classification performance, cost, and runtime.",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2"
+    ],
+    "supports": [
+     "E-F1",
+     "E-F3"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim says that examples in the prompt need not improve the accuracy of reporting checks.",
+     "Q-Q2": "The claim says that LLMs can assess manuscript reporting just as well without examples in the prompt.",
+     "E-F1": "Zero-shot prompting was non-inferior to few-shot prompting on the CONSORT validation set.",
+     "E-F3": "The zero-shot comparison also held on the CONSORT and SPIRIT test sets."
+    }
+   },
+   "C-C1b": {
+    "id": "C-C1b",
+    "type": "CLM",
+    "source_id": "C1",
+    "statement": "Reasoning LLMs can check reporting adherence as accurately without retrieval as with it.",
+    "quote": "a zero-shot, no RAG retrieval strategy paired with the reasoning gpt-o3-mini LLM delivers the optimal balance of classification performance, cost, and runtime.",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2"
+    ],
+    "supports": [
+     "E-F1"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim identifies a setup that can preserve the accuracy of reporting checks without retrieval.",
+     "Q-Q2": "The claim says that retrieval need not improve the accuracy of manuscript reporting checks.",
+     "E-F1": "No retrieval beat BM25S and hybrid retrieval and was comparable to contextual retrieval for the reasoning model."
+    }
+   },
+   "C-C1c": {
+    "id": "C-C1c",
+    "type": "CLM",
+    "source_id": "C1",
+    "statement": "Compact reasoning LLMs can check reporting guidelines faster than other reasoning models.",
+    "quote": "a zero-shot, no RAG retrieval strategy paired with the reasoning gpt-o3-mini LLM delivers the optimal balance of classification performance, cost, and runtime.",
+    "answers_QUE": [],
+    "supports": [
+     "E-F5",
+     "E-F7"
+    ],
+    "link_reasons": {
+     "E-F5": "The mini reasoning model processed CONSORT reports faster than o1.",
+     "E-F7": "The mini reasoning model processed SPIRIT protocols faster than o1."
+    }
+   },
+   "C-C1d": {
+    "id": "C-C1d",
+    "type": "CLM",
+    "source_id": "C1",
+    "statement": "Compact reasoning LLMs can check reporting guidelines at lower cost than other reasoning models.",
+    "quote": "a zero-shot, no RAG retrieval strategy paired with the reasoning gpt-o3-mini LLM delivers the optimal balance of classification performance, cost, and runtime.",
+    "answers_QUE": [],
+    "supports": [
+     "E-F5",
+     "E-F7"
+    ],
+    "link_reasons": {
+     "E-F5": "The mini reasoning model cost less per CONSORT report than o1.",
+     "E-F7": "The mini reasoning model cost less per SPIRIT protocol than o1."
+    }
+   },
+   "C-C2": {
+    "id": "C-C2",
+    "type": "CLM",
+    "source_id": "C2",
+    "statement": "LLMs without fine-tuning can match fine-tuned models at checking reporting adherence.",
+    "quote": "In both the CONSORT and SPIRIT test sets, our prompt strategy outperformed more complex fewshot and RAG techniques and matched—or exceeded—the stateoftheart PubMedBERT finetuned approach 21, while foregoing the need for large annotated data or resourceintensive training.",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2"
+    ],
+    "supports": [
+     "E-F4",
+     "E-F6"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim compares reporting assessment performance with that of a fine-tuned model.",
+     "Q-Q2": "The claim says LLMs can match a fine-tuned model at assessing manuscript reporting.",
+     "E-F4": "The CONSORT comparison tests the LLM against fine-tuned PubMedBERT on trial reports.",
+     "E-F6": "The SPIRIT comparison tests the LLM against fine-tuned PubMedBERT on trial protocols."
+    }
+   },
+   "C-C3": {
+    "id": "C-C3",
+    "type": "CLM",
+    "source_id": "C3",
+    "statement": "LLMs can assess reporting adherence accurately across biomedical guidelines, fields, and article types.",
+    "quote": "Applied to the BenchReport corpus, AutoReporter reliably achieved high classification performance across diverse reporting guidelines, clinical domains, and article types, underscoring the system’s generalizability in real-world biomedical literature.",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2"
+    ],
+    "supports": [
+     "E-F8",
+     "E-F9"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim says that accurate reporting checks can extend beyond a single guideline or article type.",
+     "Q-Q2": "The claim describes how broadly LLMs can assess manuscript reporting in biomedical literature.",
+     "E-F8": "The BenchReport classification results test performance across reporting guidelines and article types.",
+     "E-F9": "The BenchReport results add evidence about reporting assessment across biomedical research settings."
+    }
+   },
+   "C-C4": {
+    "id": "C-C4",
+    "type": "CLM",
+    "source_id": "C4",
+    "statement": "LLMs can automate checks of reporting completeness without fine-tuning or retrieval.",
+    "quote": "AutoReporter’s strong performance across multiple guidelines and article types, without finetuning or retrieval, offers an automated, generalizable solution for authors, reviewers, and journal editors to assess the completeness of scientific research reporting.",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2"
+    ],
+    "supports": [
+     "E-F4",
+     "E-F6",
+     "E-F8"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim identifies a setup that can assess guideline adherence without fine-tuning or retrieval.",
+     "Q-Q2": "The claim describes how LLMs can screen manuscripts for missing reporting items.",
+     "E-F4": "The CONSORT benchmark tests reporting completeness checks on trial reports.",
+     "E-F6": "The SPIRIT benchmark tests reporting completeness checks on trial protocols.",
+     "E-F8": "The BenchReport benchmark tests automated reporting assessment across multiple guidelines."
+    }
+   },
+   "V-V1": {
+    "id": "V-V1",
+    "type": "CVT",
+    "source_id": "V1",
+    "limitation": "The evaluations used only English text, so they do not establish performance in other languages.",
+    "quote": "Our evaluations used Englishonly text motivating future evaluation of multilingual competency.",
+    "applies_to": [
+     "E-F4",
+     "E-F6",
+     "E-F8",
+     "E-F9",
+     "E-F11"
+    ],
+    "link_reasons": {
+     "E-F4": "The CONSORT results do not establish performance on trial reports in other languages.",
+     "E-F6": "The SPIRIT results do not establish performance on trial protocols in other languages.",
+     "E-F8": "Coverage across reporting guidelines does not establish coverage across languages.",
+     "E-F9": "The BenchReport evaluation cannot show whether the results transfer to non-English articles.",
+     "E-F11": "The evaluations do not establish that the tool works on non-English manuscripts."
+    }
+   },
+   "V-V2": {
+    "id": "V-V2",
+    "type": "CVT",
+    "source_id": "V2",
+    "limitation": "Zero-shot checks rely on the model's biomedical language knowledge, so retrieval or fine-tuning may still help in specialized fields.",
+    "quote": "The zeroshot approach relies on the LLM’s implicit understanding of biomedical language, but finetuning or RAG may still improve performance in technical fields.",
+    "applies_to": [
+     "E-F1",
+     "E-F4",
+     "E-F6",
+     "E-F8"
+    ],
+    "link_reasons": {
+     "E-F1": "The CONSORT retrieval comparison does not rule out gains from retrieval in specialized fields.",
+     "E-F4": "The trial report benchmark does not show whether specialized fields benefit from extra training or retrieval.",
+     "E-F6": "The trial protocol benchmark does not show whether specialized fields benefit from extra training or retrieval.",
+     "E-F8": "Performance across BenchReport guidelines does not rule out gains from specialized training or retrieval."
+    }
+   },
+   "V-V3": {
+    "id": "V-V3",
+    "type": "CVT",
+    "source_id": "V3",
+    "limitation": "Quoting supporting text does not verify the reasoning behind each reporting judgment.",
+    "quote": "Although AutoReporter quotes supporting text, verifying the logical rationale behind each decision or adding self-verification through agentic workflows could increase interpretability.",
+    "applies_to": [
+     "E-F4",
+     "E-F6",
+     "E-F8",
+     "E-F11"
+    ],
+    "link_reasons": {
+     "E-F4": "The CONSORT scores do not show whether the reasoning behind individual judgments was sound.",
+     "E-F6": "The SPIRIT scores do not show whether the reasoning behind individual judgments was sound.",
+     "E-F8": "The BenchReport scores do not show whether quoted passages justify each judgment.",
+     "E-F11": "Readers cannot assume that quoted passages verify the reasoning behind the tool's decisions."
+    }
+   },
+   "V-V4": {
+    "id": "V-V4",
+    "type": "CVT",
+    "source_id": "V4",
+    "limitation": "Without prospective editorial trials, it remains unclear whether users will adopt the tool or whether it improves manuscript quality.",
+    "quote": "Finally, prospective trials embedded in editorial workflows are needed to quantify user acceptance and the realworld impact on manuscript quality.",
+    "applies_to": [
+     "E-F11"
+    ],
+    "link_reasons": {
+     "E-F11": "The study does not establish whether editorial teams will adopt the tool or whether manuscripts will improve."
+    }
+   }
+  },
+  "dropped_links": [
+   {
+    "node": "C-C1c",
+    "link": "Q-Q1",
+    "reason": "Runtime does not answer a question about accuracy."
+   },
+   {
+    "node": "C-C1c",
+    "link": "Q-Q2",
+    "reason": "Runtime does not establish how accurately LLMs check reporting."
+   },
+   {
+    "node": "C-C1d",
+    "link": "Q-Q1",
+    "reason": "API cost does not answer a question about accuracy."
+   },
+   {
+    "node": "C-C1d",
+    "link": "Q-Q2",
+    "reason": "API cost does not establish how accurately LLMs check reporting."
+   },
+   {
+    "node": "C-C1",
+    "link": "E-F2",
+    "reason": "The retrieval comparison measures a separate trade-off: for the reasoning model, no retrieval was faster but cost more."
+   },
+   {
+    "node": "C-C1",
+    "link": "E-F4",
+    "reason": "The supplied extraction does not show how this result supports the prompting, retrieval, speed, or cost comparisons."
+   },
+   {
+    "node": "C-C1",
+    "link": "E-F6",
+    "reason": "The supplied extraction does not show how this result supports the prompting, retrieval, speed, or cost comparisons."
+   },
+   {
+    "node": "C-C3",
+    "link": "E-F10",
+    "reason": "Variation in time and cost does not establish accurate classification across guidelines."
+   },
+   {
+    "node": "C-C4",
+    "link": "E-F5",
+    "reason": "The CONSORT time and cost figures do not establish how well automated checks assess completeness."
+   },
+   {
+    "node": "C-C4",
+    "link": "E-F7",
+    "reason": "The SPIRIT time and cost figures do not establish how well automated checks assess completeness."
+   },
+   {
+    "node": "C-C4",
+    "link": "E-F10",
+    "reason": "The BenchReport resource figures do not establish how well automated checks assess completeness."
+   },
+   {
+    "node": "C-C4",
+    "link": "E-F11",
+    "reason": "The finding is not included in the extraction, so its support for this claim cannot be checked."
+   }
+  ],
+  "writing_rules": {
+   "E-F1": {
+    "chars": 236,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F2": {
+    "chars": 235,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F3": {
+    "chars": 202,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F5": {
+    "chars": 233,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F7": {
+    "chars": 234,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F10": {
+    "chars": 201,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-0.505",
+     "-596.373"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "Q-Q1": {
+    "chars": 87,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q2": {
+    "chars": 87,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C1a": {
+    "chars": 87,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C1b": {
+    "chars": 88,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C1c": {
+    "chars": 89,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C1d": {
+    "chars": 96,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C2": {
+    "chars": 85,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": false,
+    "pass": false
+   },
+   "C-C3": {
+    "chars": 103,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "C-C4": {
+    "chars": 84,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V1": {
+    "chars": 96,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V2": {
+    "chars": 133,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V3": {
+    "chars": 85,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V4": {
+    "chars": 133,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   }
+  },
+  "failed": false
+ },
+ "votes": {},
+ "finals": {
+  "E-F4": {
+   "node": {
+    "id": "E-F4",
+    "type": "EVD",
+    "source_id": "F4",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "o3-mini zero-shot checked 20 SPIRIT-CONSORT-TM trial reports for CONSORT, trailing o1 but beating GPT-4o, GPT-4o-mini and PubMedBERT overall (F1 score: 87.3% vs. 89.3%, 79.2%, 74.4%, 85.8%; pooled items vs. PubMedBERT: 90.1% vs. 92.1%).",
+    "quote": "Macro F1 79.237 (75.533 - 82.940) 74.430 (71.627 - 77.233) 89.305 (85.331 - 93.280) 87.342 (84.434 - 90.251) 85.8",
+    "page": 12,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 236,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "74.4",
+     "79.2",
+     "87.3",
+     "89.3",
+     "90.1"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.754,
+     "numbers_in_source": 0.787
+    },
+    "score": 0.754,
+    "spread": 0.464
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F4",
+    "details": [
+     {
+      "detail": "o3-mini zero-shot checked 20 SPIRIT-CONSORT-TM trial reports for CONSORT",
+      "verdict": "supported",
+      "words": "20 English RCT reports from SPIRIT-CONSORT-TM CONSORT Test split; Zero-shot, no-retrieval prompt with o3-mini"
+     },
+     {
+      "detail": "trailing o1 but beating GPT-4o, GPT-4o-mini and PubMedBERT overall (F1 score: 87.3% vs. 89.3%, 79.2%, 74.4%, 85.8%)",
+      "verdict": "partly",
+      "words": "Macro F1 79.237 (75.533 - 82.940) 74.430 (71.627 - 77.233) 89.305 (85.331 - 93.280) 87.342 (84.434 - 90.251) 85.8"
+     },
+     {
+      "detail": "pooled items vs. PubMedBERT: 90.1% vs. 92.1%",
+      "verdict": "supported",
+      "words": "lower on micro F1 (90.090% vs 92.1%)"
+     }
+    ],
+    "overall": "minor",
+    "fix": "Specify 'macro F1' instead of 'F1 score' to distinguish it cleanly from micro F1 (pooled items)."
+   },
+   "status": "approved by JP"
+  },
+  "E-F6": {
+   "node": {
+    "id": "E-F6",
+    "type": "EVD",
+    "source_id": "F6",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "o3-mini zero-shot checked 20 SPIRIT-CONSORT-TM trial protocols for SPIRIT adherence, beating o1, GPT-4o, GPT-4o-mini and PubMedBERT (F1 score: 91.1% vs. 89.2%, 85.1%, 81.1% and 81.0%, respectively).",
+    "quote": "Macro F1 85.124 (83.263 - 86.985) 81.117 (78.690 - 83.544) 89.155 (86.648 - 91.662) 91.077 (89.033 - 93.121) 81.0",
+    "page": 13,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 198,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "81.1",
+     "85.1",
+     "89.2",
+     "91.1"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.9,
+     "numbers_in_source": 0.941
+    },
+    "score": 0.9,
+    "spread": 0.069
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F6",
+    "details": [
+     {
+      "detail": "o3-mini zero-shot checked 20 SPIRIT-CONSORT-TM trial protocols for SPIRIT adherence",
+      "verdict": "supported",
+      "words": "20 English RCT protocols from SPIRIT-CONSORT-TM SPIRIT Test split; Zero-shot, no-retrieval prompt with o3-mini"
+     },
+     {
+      "detail": "beating o1, GPT-4o, GPT-4o-mini and PubMedBERT (F1 score: 91.1% vs. 89.2%, 85.1%, 81.1% and 81.0%, respectively)",
+      "verdict": "partly",
+      "words": "Macro F1 85.124 (83.263 - 86.985) 81.117 (78.690 - 83.544) 89.155 (86.648 - 91.662) 91.077 (89.033 - 93.121) 81.0"
+     }
+    ],
+    "overall": "minor",
+    "fix": "Specify 'macro F1' instead of 'F1 score'."
+   },
+   "status": "approved by JP"
+  },
+  "E-F8": {
+   "node": {
+    "id": "E-F8",
+    "type": "EVD",
+    "source_id": "F8",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "AutoReporter used o3-mini zero-shot to check reporting in 506 clinical research reports from BenchReport and largely agreed with human raters (weighted accuracy: 91.8%; Cohen's kappa above 0.6 in 9 of 10 reviews).",
+    "quote": "AutoReporter achieved over 90% accuracy in 8 of 10 reviews and substantial agreement with human raters (Cohen’s κ>0.6) in 9 of 10 reviews (Table 2), with an overall weighted mean accuracy of 91.8%, macro precision of 90.0%, and macro recall of 91.9% (Figure 3).",
+    "page": 5,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 213,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.924,
+     "numbers_in_source": 0.958
+    },
+    "score": 0.924,
+    "spread": 0.079
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F8",
+    "details": [
+     {
+      "detail": "AutoReporter used o3-mini zero-shot to check reporting in 506 clinical research reports from BenchReport",
+      "verdict": "supported",
+      "words": "506 English articles in 10 systematic reviews (10,710 human ratings) across 10 guidelines, 7 clinical domains, and 6 article types; AutoReporter (o3-mini with zero-shot, no-retrieval prompt)"
+     },
+     {
+      "detail": "largely agreed with human raters (weighted accuracy: 91.8%; Cohen's kappa above 0.6 in 9 of 10 reviews)",
+      "verdict": "supported",
+      "words": "substantial agreement with human raters (Cohen’s κ>0.6) in 9 of 10 reviews (Table 2), with an overall weighted mean accuracy of 91.8%"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F9": {
+   "node": {
+    "id": "E-F9",
+    "type": "EVD",
+    "source_id": "F9",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "AutoReporter used o3-mini zero-shot to check reporting in 506 clinical research reports from BenchReport, with agreement against human ratings varying by review (Cohen's kappa: 0.590-0.957; F1 score: 0.791-0.978).",
+    "quote": "Cohen's Kappa 0.878 (0.819 - 0.936) 0.626 (0.401 - 0.852) 0.741 (0.706 - 0.775) 0.812 (0.756 - 0.868) 0.731 (0.684 - 0.779) 0.861 (0.842 - 0.880) 0.883 (0.813 - 0.953) 0.590 (0.546 - 0.633) 0.957 (0.930 - 0.984) 0.773 (0.702 - 0.843)",
+    "page": 14,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 213,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-0.957",
+     "-0.978"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.786,
+     "numbers_in_source": 0.796
+    },
+    "score": 0.786,
+    "spread": 0.456
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F9",
+    "details": [
+     {
+      "detail": "AutoReporter used o3-mini zero-shot to check reporting in 506 clinical research reports from BenchReport",
+      "verdict": "supported",
+      "words": "506 English articles across 10 systematic reviews in BenchReport; AutoReporter (o3-mini with zero-shot, no-retrieval prompt)"
+     },
+     {
+      "detail": "agreement against human ratings varying by review (Cohen's kappa: 0.590-0.957)",
+      "verdict": "supported",
+      "words": "Cohen's Kappa ... 0.590 (0.546 - 0.633) 0.957 (0.930 - 0.984)"
+     },
+     {
+      "detail": "F1 score: 0.791-0.978",
+      "verdict": "partly",
+      "words": "macro F1 ranged from 0.791 (McCord 2021) to 0.978 (Sucha 2020)"
+     }
+    ],
+    "overall": "minor",
+    "fix": "Specify 'macro F1' instead of 'F1 score'."
+   },
+   "status": "approved by JP"
+  },
+  "E-F11": {
+   "node": {
+    "id": "E-F11",
+    "type": "EVD",
+    "source_id": "F11",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "AutoReporter used o3-mini zero-shot to check 10 systematic reviews for PRISMA adherence and rated all revised reports higher than its own initial mean (100% after revision vs. 73.10% before).",
+    "quote": "AutoReporter assessed all revised manuscripts to have 100% PRISMA adherence, confirming that the tool can effectively detect the edits made to address item-specific reporting deficiencies.",
+    "page": 5,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "proposed_clm": {
+     "clm": "C-C4",
+     "stance": "supports",
+     "why": "Zero-shot tool detected revisions that fixed PRISMA reporting gaps, showing automated checks work."
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 191,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.689,
+     "numbers_in_source": 0.918
+    },
+    "score": 0.689,
+    "spread": 0.417
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F11",
+    "details": [
+     {
+      "detail": "AutoReporter used o3-mini zero-shot to check 10 systematic reviews for PRISMA adherence",
+      "verdict": "supported",
+      "words": "we sampled 10 systematic reviews with a mean PRISMA adherence of 73.10% (95% CI 62.72–83.47%) assessed by AutoReporter."
+     },
+     {
+      "detail": "rated all revised reports higher than its own initial mean (100% after revision vs. 73.10% before)",
+      "verdict": "supported",
+      "words": "AutoReporter assessed all revised manuscripts to have 100% PRISMA adherence"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F1": {
+   "node": {
+    "id": "E-F1",
+    "type": "EVD",
+    "source_id": "F1",
+    "tier": "secondary",
+    "statement": "gpt-o3-mini and gpt-4o-mini checked 20 SPIRIT-CONSORT-TM trial reports for CONSORT: zero-shot was non-inferior to few-shot; no retrieval beat BM25S and hybrid and matched contextual for gpt-o3-mini, with no accuracy gap for gpt-4o-mini.",
+    "quote": "For the reasoning LLM, no retrieval outperformed BM25S and hybrid retrieval but was comparable to contextual retrieval (Figure 1B), whereas the generalist LLM showed no differences in accuracy (Figure 1C).",
+    "page": 4,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F4",
+     "E-F6"
+    ],
+    "link_reasons": {
+     "E-F4": "The CONSORT validation results show how prompting and retrieval affected accuracy before the test comparison.",
+     "E-F6": "The CONSORT validation results explain why the SPIRIT test used zero-shot prompting without retrieval."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 236,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.652,
+     "numbers_in_source": 0.846
+    },
+    "score": 0.652,
+    "spread": 0.581
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F1",
+    "details": [
+     {
+      "detail": "gpt-o3-mini and gpt-4o-mini checked 20 SPIRIT-CONSORT-TM trial reports for CONSORT",
+      "verdict": "supported",
+      "words": "On the CONSORT Validate set (n=20), we evaluated eight combinations of prompt design (zero-shot, few-shot) and RAG retrieval methods (no retrieval, contextual retrieval, BM25S retrieval, hybrid retrieval) with generalist (gpt-4o-mini) and reasoning (gpt-o3-mini) LLMs"
+     },
+     {
+      "detail": "zero-shot was non-inferior to few-shot",
+      "verdict": "supported",
+      "words": "Notably, zero-shot prompting was non-inferior to few-shot for both generalist (Figure 1D) or reasoning (Figure 1E) LLMs."
+     },
+     {
+      "detail": "no retrieval beat BM25S and hybrid and matched contextual for gpt-o3-mini, with no accuracy gap for gpt-4o-mini",
+      "verdict": "supported",
+      "words": "For the reasoning LLM, no retrieval outperformed BM25S and hybrid retrieval but was comparable to contextual retrieval (Figure 1B), whereas the generalist LLM showed no differences in accuracy (Figure 1C)."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F2": {
+   "node": {
+    "id": "E-F2",
+    "type": "EVD",
+    "source_id": "F2",
+    "tier": "secondary",
+    "statement": "gpt-o3-mini and gpt-4o-mini zero-shot checked 20 SPIRIT-CONSORT-TM trial reports for CONSORT: no retrieval cost most but ran fastest for gpt-o3-mini; contextual and hybrid used more resources than no retrieval or BM25S for gpt-4o-mini.",
+    "quote": "The reasoning LLM with no retrieval had the highest cost but the lowest run time, while for the generalist LLM, contextual and hybrid retrieval were more resource-intensive than no retrieval or BM25S (Figure 1F).",
+    "page": 4,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F4",
+     "E-F6"
+    ],
+    "link_reasons": {
+     "E-F4": "The validation comparison describes the cost and speed trade-off of the setup used for CONSORT testing.",
+     "E-F6": "The validation comparison describes the cost and speed trade-off of the setup later used for SPIRIT testing."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "proposed_clm": {
+     "clm": null,
+     "stance": "",
+     "why": "It is about retrieval cost and runtime tradeoffs, which no claim covers."
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 235,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.873,
+     "numbers_in_source": 0.881
+    },
+    "score": 0.873,
+    "spread": 0.187
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F2",
+    "details": [
+     {
+      "detail": "gpt-o3-mini and gpt-4o-mini zero-shot checked 20 SPIRIT-CONSORT-TM trial reports for CONSORT",
+      "verdict": "supported",
+      "words": "20 English RCT reports from SPIRIT-CONSORT-TM CONSORT Validate split; gpt-o3-mini and gpt-4o-mini with zero-shot prompting"
+     },
+     {
+      "detail": "no retrieval cost most but ran fastest for gpt-o3-mini",
+      "verdict": "supported",
+      "words": "The reasoning LLM with no retrieval had the highest cost but the lowest run time"
+     },
+     {
+      "detail": "contextual and hybrid used more resources than no retrieval or BM25S for gpt-4o-mini",
+      "verdict": "supported",
+      "words": "while for the generalist LLM, contextual and hybrid retrieval were more resource-intensive than no retrieval or BM25S (Figure 1F)."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F3": {
+   "node": {
+    "id": "E-F3",
+    "type": "EVD",
+    "source_id": "F3",
+    "tier": "secondary",
+    "statement": "gpt-4o-mini and gpt-o3-mini scored similarly when checking CONSORT on two sets of 20 SPIRIT-CONSORT-TM trial reports, and zero-shot was non-inferior to few-shot for CONSORT reports and SPIRIT protocols.",
+    "quote": "Evaluation of AutoReporter on the CONSORT Validate (n=20) and Test (n=20) datasets showed no differences in accuracy, precision, or recall between the generalist and reasoning LLMs, confirming generalizability on hold-out data (Supplementary Figure 3).",
+    "page": 4,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F4",
+     "E-F6"
+    ],
+    "link_reasons": {
+     "E-F4": "The held-out CONSORT test checks whether the validation result for zero-shot prompting persists.",
+     "E-F6": "The SPIRIT test checks whether zero-shot prompting remains non-inferior to few-shot on trial protocols."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 202,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.687,
+     "numbers_in_source": 0.836
+    },
+    "score": 0.687,
+    "spread": 0.498
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F3",
+    "details": [
+     {
+      "detail": "gpt-4o-mini and gpt-o3-mini scored similarly when checking CONSORT on two sets of 20 SPIRIT-CONSORT-TM trial reports",
+      "verdict": "supported",
+      "words": "Evaluation of AutoReporter on the CONSORT Validate (n=20) and Test (n=20) datasets showed no differences in accuracy, precision, or recall between the generalist and reasoning LLMs"
+     },
+     {
+      "detail": "zero-shot was non-inferior to few-shot for CONSORT reports and SPIRIT protocols",
+      "verdict": "supported",
+      "words": "Zero-shot remained non-inferior to few-shot across both the CONSORT (Supplementary Figure 4A, Supplementary Table 2) and SPIRIT (Supplementary Figure 4B, Supplementary Table 3) Test datasets"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F5": {
+   "node": {
+    "id": "E-F5",
+    "type": "EVD",
+    "source_id": "F5",
+    "tier": "secondary",
+    "statement": "GPT-4o-mini, GPT-4o, o3-mini and o1 zero-shot checked 20 SPIRIT-CONSORT-TM trial reports for CONSORT; GPT-4o-mini was fastest and cheapest (seconds and USD: 349.822 and 0.308; 405.529 and 1.217; 617.259 and 0.676; 868.741 and 5.721).",
+    "quote": "Time (seconds) 405.529 (318.383 - 492.675) 349.822 (267.194 - 432.450) 868.741 (725.497 - 1011.985) 617.259 (499.517 - 735.000) N.R.",
+    "page": 12,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F4"
+    ],
+    "link_reasons": {
+     "E-F4": "The time and cost comparison puts the CONSORT classification results in context."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 233,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.876,
+     "numbers_in_source": 0.921
+    },
+    "score": 0.876,
+    "spread": 0.051
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F5",
+    "details": [
+     {
+      "detail": "GPT-4o-mini, GPT-4o, o3-mini and o1 zero-shot checked 20 SPIRIT-CONSORT-TM trial reports for CONSORT",
+      "verdict": "supported",
+      "words": "20 English RCT reports from SPIRIT-CONSORT-TM CONSORT Test split; Zero-shot, no-retrieval prompt with o3-mini, o1, GPT-4o, and GPT-4o-mini"
+     },
+     {
+      "detail": "GPT-4o-mini was fastest and cheapest (seconds and USD: 349.822 and 0.308; 405.529 and 1.217; 617.259 and 0.676; 868.741 and 5.721)",
+      "verdict": "supported",
+      "words": "Time (seconds) 405.529 (318.383 - 492.675) 349.822 (267.194 - 432.450) 868.741 (725.497 - 1011.985) 617.259 (499.517 - 735.000) N.R.; Cost (USD) 1.217 (1.057 - 1.376) 0.308 (0.249 - 0.368) 5.721 (4.766 - 6.676) 0.676 (0.576 - 0.775) N.R."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F7": {
+   "node": {
+    "id": "E-F7",
+    "type": "EVD",
+    "source_id": "F7",
+    "tier": "secondary",
+    "statement": "GPT-4o-mini, GPT-4o, o3-mini and o1 zero-shot checked 20 SPIRIT-CONSORT-TM trial protocols for SPIRIT; GPT-4o-mini was fastest and cheapest (seconds and USD: 335.157 and 0.306; 391.346 and 1.164; 544.512 and 0.653; 884.151 and 5.710).",
+    "quote": "Time (seconds) 391.346 (333.110 - 449.582) 335.157 (285.157 - 385.157) 884.151 (793.774 - 974.528) 544.512 (484.523 - 604.500) N.R.",
+    "page": 13,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F6"
+    ],
+    "link_reasons": {
+     "E-F6": "The time and cost comparison puts the SPIRIT classification results in context."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 234,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.886,
+     "numbers_in_source": 0.939
+    },
+    "score": 0.886,
+    "spread": 0.04
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F7",
+    "details": [
+     {
+      "detail": "GPT-4o-mini, GPT-4o, o3-mini and o1 zero-shot checked 20 SPIRIT-CONSORT-TM trial protocols for SPIRIT",
+      "verdict": "supported",
+      "words": "20 English RCT protocols from SPIRIT-CONSORT-TM SPIRIT Test split; Zero-shot, no-retrieval prompt with o3-mini, o1, GPT-4o, and GPT-4o-mini"
+     },
+     {
+      "detail": "GPT-4o-mini was fastest and cheapest (seconds and USD: 335.157 and 0.306; 391.346 and 1.164; 544.512 and 0.653; 884.151 and 5.710)",
+      "verdict": "supported",
+      "words": "Time (seconds) 391.346 (333.110 - 449.582) 335.157 (285.157 - 385.157) 884.151 (793.774 - 974.528) 544.512 (484.523 - 604.500) N.R.; Cost (USD) 1.164 (0.906 - 1.422) 0.306 (0.195 - 0.417) 5.710 (4.184 - 7.235) 0.653 (0.483 - 0.823) N.R."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F10": {
+   "node": {
+    "id": "E-F10",
+    "type": "EVD",
+    "source_id": "F10",
+    "tier": "secondary",
+    "statement": "o3-mini zero-shot checked biomedical research reports from 10 BenchReport reviews for guideline adherence; mean time and cost per report varied across reviews (62.785-596.373 seconds; 0.020-0.505 USD).",
+    "quote": "Time (seconds) 235.723 (208.403 - 263.044) 596.373 (549.995 - 642.750) 332.939 (314.704 - 351.174) 161.617 (138.127 - 185.107) 82.747 (78.929 - 86.565) 62.785 (60.853 - 64.716) 171.716 (147.568 - 195.865) 125.084 (119.118 - 131.051) 186.723 (166.927 - 206.519) 234.863 (208.154 - 261.572)",
+    "page": 14,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F8",
+     "E-F9"
+    ],
+    "link_reasons": {
+     "E-F8": "The range shows how much time and cost varied across the reviews used to test reporting assessment.",
+     "E-F9": "The range puts the BenchReport results in context by showing variation in resource use across reviews."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "proposed_clm": {
+     "clm": null,
+     "stance": "",
+     "why": "It reports time and cost variation across reviews, which no claim covers."
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 201,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-0.505",
+     "-596.373"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.804,
+     "numbers_in_source": 0.936
+    },
+    "score": 0.804,
+    "spread": 0.168
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F10",
+    "details": [
+     {
+      "detail": "o3-mini zero-shot checked biomedical research reports from 10 BenchReport reviews for guideline adherence",
+      "verdict": "supported",
+      "words": "506 English articles across 10 systematic reviews in BenchReport; AutoReporter (o3-mini with zero-shot, no-retrieval prompt)"
+     },
+     {
+      "detail": "mean time and cost per report varied across reviews (62.785-596.373 seconds; 0.020-0.505 USD)",
+      "verdict": "supported",
+      "words": "Time (seconds) ... 596.373 (549.995 - 642.750) ... 62.785 (60.853 - 64.716); Cost (USD) ... 0.505 (0.505 - 0.506) ... 0.020 (0.020 - 0.020)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "Q-Q1": {
+   "node": {
+    "id": "Q-Q1",
+    "type": "QUE",
+    "source_id": "Q1",
+    "title": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines?",
+    "original_wording": "To address this task, we created AutoReporter, a large language model–based system that automates item-wise assessment of reporting guideline adherence.",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 87,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "approved by JP"
+  },
+  "Q-Q2": {
+   "node": {
+    "id": "Q-Q2",
+    "type": "QUE",
+    "source_id": "Q2",
+    "title": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines?",
+    "original_wording": "We developed AutoReporter, a generalizable LLM system that automates reporting guideline adherence of manuscripts, delivering real-time feedback for authors and scalable bulk screening of reporting completeness for journal editorial teams.",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 87,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "approved by JP"
+  },
+  "C-C1a": {
+   "node": {
+    "id": "C-C1a",
+    "type": "CLM",
+    "source_id": "C1",
+    "statement": "Zero-shot LLMs can match few-shot LLMs when checking adherence to reporting guidelines.",
+    "quote": "a zero-shot, no RAG retrieval strategy paired with the reasoning gpt-o3-mini LLM delivers the optimal balance of classification performance, cost, and runtime.",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2"
+    ],
+    "supports": [
+     "E-F1",
+     "E-F3"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim says that examples in the prompt need not improve the accuracy of reporting checks.",
+     "Q-Q2": "The claim says that LLMs can assess manuscript reporting just as well without examples in the prompt.",
+     "E-F1": "Zero-shot prompting was non-inferior to few-shot prompting on the CONSORT validation set.",
+     "E-F3": "The zero-shot comparison also held on the CONSORT and SPIRIT test sets."
+    },
+    "link_checked": true,
+    "link_doubts": {},
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "link_stance": {
+     "Q-Q1": {
+      "stance": "supports",
+      "why": "Compares zero-shot and few-shot accuracy but does not say how accurate LLMs are overall.",
+      "by": "Opus 5.5"
+     },
+     "Q-Q2": {
+      "stance": "supports",
+      "why": "Same question text as Q1; the claim compares prompting setups rather than stating absolute accuracy.",
+      "by": "Opus 5.5"
+     },
+     "E-F1": {
+      "stance": "supports",
+      "why": "Zero-shot was non-inferior to few-shot."
+     },
+     "E-F3": {
+      "stance": "supports",
+      "why": "Zero-shot was non-inferior to few-shot on CONSORT and SPIRIT."
+     }
+    },
+    "jp_link_review": {
+     "Q-Q1": {
+      "decision": "keep",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 weak: Compares zero-shot and few-shot accuracy but does not say how accurate LLMs are overall."
+     },
+     "Q-Q2": {
+      "decision": "keep",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 weak: Same question text as Q1; the claim compares prompting setups rather than stating absolute accuracy."
+     }
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 87,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C1a",
+    "details": [
+     {
+      "detail": "Zero-shot LLMs can match few-shot LLMs when checking adherence to reporting guidelines",
+      "verdict": "supported",
+      "words": "Zero-shot prompting with no RAG retrieval paired with gpt-o3-mini delivers the optimal balance of classification performance, cost, and runtime, outperforming few-shot and RAG pipelines."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "C-C1b": {
+   "node": {
+    "id": "C-C1b",
+    "type": "CLM",
+    "source_id": "C1",
+    "statement": "Reasoning LLMs can check reporting adherence as accurately without retrieval as with it.",
+    "quote": "a zero-shot, no RAG retrieval strategy paired with the reasoning gpt-o3-mini LLM delivers the optimal balance of classification performance, cost, and runtime.",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2"
+    ],
+    "supports": [
+     "E-F1"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim identifies a setup that can preserve the accuracy of reporting checks without retrieval.",
+     "Q-Q2": "The claim says that retrieval need not improve the accuracy of manuscript reporting checks.",
+     "E-F1": "No retrieval beat BM25S and hybrid retrieval and was comparable to contextual retrieval for the reasoning model."
+    },
+    "link_checked": true,
+    "link_doubts": {},
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "link_stance": {
+     "Q-Q1": {
+      "stance": "supports",
+      "why": "Compares accuracy with and without retrieval; only indirectly answers how accurate LLMs are.",
+      "by": "Opus 5.5"
+     },
+     "Q-Q2": {
+      "stance": "supports",
+      "why": "Same question text as Q1; a retrieval comparison bears only loosely on overall accuracy.",
+      "by": "Opus 5.5"
+     },
+     "E-F1": {
+      "stance": "supports",
+      "why": "No retrieval beat BM25S and hybrid and matched contextual."
+     }
+    },
+    "jp_link_review": {
+     "Q-Q1": {
+      "decision": "keep",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 weak: Compares accuracy with and without retrieval; only indirectly answers how accurate LLMs are."
+     },
+     "Q-Q2": {
+      "decision": "keep",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 weak: Same question text as Q1; a retrieval comparison bears only loosely on overall accuracy."
+     }
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 88,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C1b",
+    "details": [
+     {
+      "detail": "Reasoning LLMs can check reporting adherence as accurately without retrieval as with it",
+      "verdict": "supported",
+      "words": "a zero-shot, no RAG retrieval strategy paired with the reasoning gpt-o3-mini LLM delivers the optimal balance of classification performance, cost, and runtime."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "C-C1c": {
+   "node": {
+    "id": "C-C1c",
+    "type": "CLM",
+    "source_id": "C1",
+    "statement": "Compact reasoning LLMs can check reporting guidelines faster than other reasoning models.",
+    "quote": "a zero-shot, no RAG retrieval strategy paired with the reasoning gpt-o3-mini LLM delivers the optimal balance of classification performance, cost, and runtime.",
+    "answers_QUE": [],
+    "supports": [
+     "E-F5",
+     "E-F7"
+    ],
+    "link_reasons": {
+     "E-F5": "The mini reasoning model processed CONSORT reports faster than o1.",
+     "E-F7": "The mini reasoning model processed SPIRIT protocols faster than o1."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "link_stance": {
+     "E-F5": {
+      "stance": "supports",
+      "why": "o3-mini ran faster than o1 on CONSORT checks."
+     },
+     "E-F7": {
+      "stance": "supports",
+      "why": "o3-mini ran faster than o1 on SPIRIT checks."
+     }
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 89,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C1c",
+    "details": [
+     {
+      "detail": "Compact reasoning LLMs can check reporting guidelines faster than other reasoning models",
+      "verdict": "supported",
+      "words": "a zero-shot, no RAG retrieval strategy paired with the reasoning gpt-o3-mini LLM delivers the optimal balance of classification performance, cost, and runtime."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "C-C1d": {
+   "node": {
+    "id": "C-C1d",
+    "type": "CLM",
+    "source_id": "C1",
+    "statement": "Compact reasoning LLMs can check reporting guidelines at lower cost than other reasoning models.",
+    "quote": "a zero-shot, no RAG retrieval strategy paired with the reasoning gpt-o3-mini LLM delivers the optimal balance of classification performance, cost, and runtime.",
+    "answers_QUE": [],
+    "supports": [
+     "E-F5",
+     "E-F7"
+    ],
+    "link_reasons": {
+     "E-F5": "The mini reasoning model cost less per CONSORT report than o1.",
+     "E-F7": "The mini reasoning model cost less per SPIRIT protocol than o1."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "link_stance": {
+     "E-F5": {
+      "stance": "supports",
+      "why": "o3-mini cost far less than o1 on CONSORT checks."
+     },
+     "E-F7": {
+      "stance": "supports",
+      "why": "o3-mini cost far less than o1 on SPIRIT checks."
+     }
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 96,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C1d",
+    "details": [
+     {
+      "detail": "Compact reasoning LLMs can check reporting guidelines at lower cost than other reasoning models",
+      "verdict": "supported",
+      "words": "a zero-shot, no RAG retrieval strategy paired with the reasoning gpt-o3-mini LLM delivers the optimal balance of classification performance, cost, and runtime."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "C-C2": {
+   "node": {
+    "id": "C-C2",
+    "type": "CLM",
+    "source_id": "C2",
+    "statement": "LLMs without fine-tuning can match fine-tuned models at checking reporting adherence.",
+    "quote": "In both the CONSORT and SPIRIT test sets, our prompt strategy outperformed more complex fewshot and RAG techniques and matched—or exceeded—the stateoftheart PubMedBERT finetuned approach 21, while foregoing the need for large annotated data or resourceintensive training.",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2"
+    ],
+    "supports": [
+     "E-F4",
+     "E-F6"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim compares reporting assessment performance with that of a fine-tuned model.",
+     "Q-Q2": "The claim says LLMs can match a fine-tuned model at assessing manuscript reporting.",
+     "E-F4": "The CONSORT comparison tests the LLM against fine-tuned PubMedBERT on trial reports.",
+     "E-F6": "The SPIRIT comparison tests the LLM against fine-tuned PubMedBERT on trial protocols."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "link_stance": {
+     "Q-Q1": {
+      "stance": "supports",
+      "why": "Positive answer: unfine-tuned LLMs match fine-tuned models in accuracy."
+     },
+     "Q-Q2": {
+      "stance": "supports",
+      "why": "Positive answer: unfine-tuned LLMs match fine-tuned models in accuracy."
+     },
+     "E-F4": {
+      "stance": "supports",
+      "why": "o3-mini beat fine-tuned PubMedBERT overall on CONSORT, so no fine-tuning was needed."
+     },
+     "E-F6": {
+      "stance": "supports",
+      "why": "Zero-shot o3-mini beat PubMedBERT on SPIRIT."
+     }
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 85,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": false,
+    "pass": false
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C2",
+    "details": [
+     {
+      "detail": "LLMs without fine-tuning can match fine-tuned models at checking reporting adherence",
+      "verdict": "supported",
+      "words": "matched—or exceeded—the stateoftheart PubMedBERT finetuned approach 21, while foregoing the need for large annotated data or resourceintensive training."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "C-C3": {
+   "node": {
+    "id": "C-C3",
+    "type": "CLM",
+    "source_id": "C3",
+    "statement": "LLMs can assess reporting adherence accurately across biomedical guidelines, fields, and article types.",
+    "quote": "Applied to the BenchReport corpus, AutoReporter reliably achieved high classification performance across diverse reporting guidelines, clinical domains, and article types, underscoring the system’s generalizability in real-world biomedical literature.",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2"
+    ],
+    "supports": [
+     "E-F8",
+     "E-F9"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim says that accurate reporting checks can extend beyond a single guideline or article type.",
+     "Q-Q2": "The claim describes how broadly LLMs can assess manuscript reporting in biomedical literature.",
+     "E-F8": "The BenchReport classification results test performance across reporting guidelines and article types.",
+     "E-F9": "The BenchReport results add evidence about reporting assessment across biomedical research settings."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "link_stance": {
+     "Q-Q1": {
+      "stance": "supports",
+      "why": "Positive answer: LLMs assess adherence accurately across guidelines and fields."
+     },
+     "Q-Q2": {
+      "stance": "supports",
+      "why": "Positive answer: LLMs assess adherence accurately across guidelines and fields."
+     },
+     "E-F8": {
+      "stance": "supports",
+      "why": "High accuracy and good agreement with humans across 10 reviews."
+     },
+     "E-F9": {
+      "stance": "refutes",
+      "why": "Agreement varied by review, and some were only moderate, qualifying the claim."
+     }
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 103,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C3",
+    "details": [
+     {
+      "detail": "LLMs can assess reporting adherence accurately across biomedical guidelines, fields, and article types",
+      "verdict": "supported",
+      "words": "Applied to the BenchReport corpus, AutoReporter reliably achieved high classification performance across diverse reporting guidelines, clinical domains, and article types, underscoring the system’s generalizability in real-world biomedical literature."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "C-C4": {
+   "node": {
+    "id": "C-C4",
+    "type": "CLM",
+    "source_id": "C4",
+    "statement": "LLMs can automate checks of reporting completeness without fine-tuning or retrieval.",
+    "quote": "AutoReporter’s strong performance across multiple guidelines and article types, without finetuning or retrieval, offers an automated, generalizable solution for authors, reviewers, and journal editors to assess the completeness of scientific research reporting.",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2"
+    ],
+    "supports": [
+     "E-F4",
+     "E-F6",
+     "E-F8"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim identifies a setup that can assess guideline adherence without fine-tuning or retrieval.",
+     "Q-Q2": "The claim describes how LLMs can screen manuscripts for missing reporting items.",
+     "E-F4": "The CONSORT benchmark tests reporting completeness checks on trial reports.",
+     "E-F6": "The SPIRIT benchmark tests reporting completeness checks on trial protocols.",
+     "E-F8": "The BenchReport benchmark tests automated reporting assessment across multiple guidelines."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "link_stance": {
+     "Q-Q1": {
+      "stance": "supports",
+      "why": "Positive answer: LLMs can automate completeness checks without tuning."
+     },
+     "Q-Q2": {
+      "stance": "supports",
+      "why": "Positive answer: LLMs can automate completeness checks without tuning."
+     },
+     "E-F4": {
+      "stance": "supports",
+      "why": "Strong zero-shot CONSORT results without fine-tuning or retrieval."
+     },
+     "E-F6": {
+      "stance": "supports",
+      "why": "High zero-shot SPIRIT scores without fine-tuning or retrieval."
+     },
+     "E-F8": {
+      "stance": "supports",
+      "why": "Zero-shot tool reached high accuracy on many reports."
+     }
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 84,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C4",
+    "details": [
+     {
+      "detail": "LLMs can automate checks of reporting completeness without fine-tuning or retrieval",
+      "verdict": "supported",
+      "words": "AutoReporter’s strong performance across multiple guidelines and article types, without finetuning or retrieval, offers an automated, generalizable solution for authors, reviewers, and journal editors to assess the completeness of scientific research reporting."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "V-V1": {
+   "node": {
+    "id": "V-V1",
+    "type": "CVT",
+    "source_id": "V1",
+    "limitation": "The evaluations used only English text, so they do not establish performance in other languages.",
+    "quote": "Our evaluations used Englishonly text motivating future evaluation of multilingual competency.",
+    "applies_to": [
+     "E-F4",
+     "E-F6",
+     "E-F8",
+     "E-F9",
+     "E-F11"
+    ],
+    "link_reasons": {
+     "E-F4": "The CONSORT results do not establish performance on trial reports in other languages.",
+     "E-F6": "The SPIRIT results do not establish performance on trial protocols in other languages.",
+     "E-F8": "Coverage across reporting guidelines does not establish coverage across languages.",
+     "E-F9": "The BenchReport evaluation cannot show whether the results transfer to non-English articles.",
+     "E-F11": "The evaluations do not establish that the tool works on non-English manuscripts."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 96,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V1",
+    "details": [
+     {
+      "detail": "The evaluations used only English text, so they do not establish performance in other languages",
+      "verdict": "supported",
+      "words": "Our evaluations used Englishonly text motivating future evaluation of multilingual competency."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "V-V2": {
+   "node": {
+    "id": "V-V2",
+    "type": "CVT",
+    "source_id": "V2",
+    "limitation": "Zero-shot checks rely on the model's biomedical language knowledge, so retrieval or fine-tuning may still help in specialized fields.",
+    "quote": "The zeroshot approach relies on the LLM’s implicit understanding of biomedical language, but finetuning or RAG may still improve performance in technical fields.",
+    "applies_to": [
+     "E-F1",
+     "E-F4",
+     "E-F6",
+     "E-F8"
+    ],
+    "link_reasons": {
+     "E-F1": "The CONSORT retrieval comparison does not rule out gains from retrieval in specialized fields.",
+     "E-F4": "The trial report benchmark does not show whether specialized fields benefit from extra training or retrieval.",
+     "E-F6": "The trial protocol benchmark does not show whether specialized fields benefit from extra training or retrieval.",
+     "E-F8": "Performance across BenchReport guidelines does not rule out gains from specialized training or retrieval."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 133,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V2",
+    "details": [
+     {
+      "detail": "Zero-shot checks rely on the model's biomedical language knowledge, so retrieval or fine-tuning may still help in specialized fields",
+      "verdict": "supported",
+      "words": "The zeroshot approach relies on the LLM’s implicit understanding of biomedical language, but finetuning or RAG may still improve performance in technical fields."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "V-V3": {
+   "node": {
+    "id": "V-V3",
+    "type": "CVT",
+    "source_id": "V3",
+    "limitation": "Quoting supporting text does not verify the reasoning behind each reporting judgment.",
+    "quote": "Although AutoReporter quotes supporting text, verifying the logical rationale behind each decision or adding self-verification through agentic workflows could increase interpretability.",
+    "applies_to": [
+     "E-F4",
+     "E-F6",
+     "E-F8",
+     "E-F11"
+    ],
+    "link_reasons": {
+     "E-F4": "The CONSORT scores do not show whether the reasoning behind individual judgments was sound.",
+     "E-F6": "The SPIRIT scores do not show whether the reasoning behind individual judgments was sound.",
+     "E-F8": "The BenchReport scores do not show whether quoted passages justify each judgment.",
+     "E-F11": "Readers cannot assume that quoted passages verify the reasoning behind the tool's decisions."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 85,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V3",
+    "details": [
+     {
+      "detail": "Quoting supporting text does not verify the reasoning behind each reporting judgment",
+      "verdict": "supported",
+      "words": "Although AutoReporter quotes supporting text, verifying the logical rationale behind each decision or adding self-verification through agentic workflows could increase interpretability."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "V-V4": {
+   "node": {
+    "id": "V-V4",
+    "type": "CVT",
+    "source_id": "V4",
+    "limitation": "Without prospective editorial trials, it remains unclear whether users will adopt the tool or whether it improves manuscript quality.",
+    "quote": "Finally, prospective trials embedded in editorial workflows are needed to quantify user acceptance and the realworld impact on manuscript quality.",
+    "applies_to": [
+     "E-F11"
+    ],
+    "link_reasons": {
+     "E-F11": "The study does not establish whether editorial teams will adopt the tool or whether manuscripts will improve."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 133,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V4",
+    "details": [
+     {
+      "detail": "Without prospective editorial trials, it remains unclear whether users will adopt the tool or whether it improves manuscript quality",
+      "verdict": "supported",
+      "words": "Finally, prospective trials embedded in editorial workflows are needed to quantify user acceptance and the realworld impact on manuscript quality."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  }
+ }
+}

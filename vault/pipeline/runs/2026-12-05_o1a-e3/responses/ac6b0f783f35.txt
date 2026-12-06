@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F12",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The 100-paper total and the Table 20 counts underlying the retention rates (241/742 for Gemini 2.5 Pro and 113/1735 for GPT 5).",
+      "reason": "Both highlighted spans match, and the crop confirms higher retention for Gemini 2.5 Pro than for GPT 5 (32% vs. 7%) and 96% agreement between two expert annotators, with one disagreement across 24 errors from 12 papers."
+    }
+  ]
+}
