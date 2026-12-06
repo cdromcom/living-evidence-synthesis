@@ -259,7 +259,8 @@ def site_tags(paper):
     if hf: out.append(f"top/code-quality-fair/{hf['top/code-quality-fair']}")
     it = next((x for x in paper.get('provenance', []) if x['id'] == 'ai-writing'), None); d = (it or {}).get('data') or {}
     if it and it.get('status') != 'unavailable' and d.get('label') and 'not removed' not in (it.get('detail') or '').lower():   # Tu 2026 was sent with its reference list: no tag until it is rerun (TODO 0-J)
-        out.append('integrity/ai-writing-check/' + {'mostly human': 'low-risk', 'some AI-like text': 'some-concerns'}.get(d['label'], 'high-risk'))
+        out.append('integrity/ai-writing-check/' + {'mostly human': 'addressed', 'some AI-like text': 'partial'}.get(d['label'], 'unresolved'))   # the site reads addressed (Human-written), partial (AI-assisted), unresolved (AI-generated)
+    if (paper.get('tripod') or {}).get('level') in ('low', 'moderate', 'high'): out.append('tripod-llm/compliance/' + paper['tripod']['level'])   # Transparency group on the site
     return out
 
 
@@ -268,7 +269,7 @@ def _tags(paper):
     out = ['dg/source']
     for sid, tag in {**SR.SIGNAL_TAGS}.items():
         s = paper['signals'].get(sid)
-        if s and s.get('ratings'): out.append(f"{tag}/{s['final']}")
+        if s and s.get('ratings'): out.append(f"{tag}/{ {'justified': 'adequate', 'not-justified': 'inadequate'}.get(s['final'], s['final']) if sid == 'statistical-power' else s['final'] }")   # the site reads adequate or inadequate for sample size
     have = {t.rsplit('/', 1)[0] for t in out}
     return out + [t for t in site_tags(paper) if t.rsplit('/', 1)[0] not in have]
 

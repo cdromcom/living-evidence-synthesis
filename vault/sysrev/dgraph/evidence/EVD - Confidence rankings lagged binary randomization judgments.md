@@ -34,7 +34,7 @@ tags:
   - "rigor/chance-corrected-metrics/not-addressed"
   - "rigor/multiple-comparisons/not-addressed"
   - "rigor/data-leakage/not-addressed"
-  - "rigor/statistical-power/justified"
+  - "rigor/statistical-power/adequate"
   - "rigor/study-type/exploratory"
   - "transparency/effect-size/partial"
   - "transparency/exact-p-values/partial"
@@ -49,6 +49,7 @@ tags:
   - "top/repository-check/not-addressed"
   - "rigor/prompt-engineering/addressed"
   - "top/code-quality-fair/1"
+  - "tripod-llm/compliance/moderate"
 page: "17"
 check_detail_check: "pass (supported, supported; by another model)"
 check_decision_model_score: 0.78
