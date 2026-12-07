@@ -209,7 +209,7 @@ export default async function NodeDetailPage({
           the evidence was read out of, which is the same question a reader has
           when weighing that finding. */}
       {node.type === "SRC" && !hasAtAGlance && (
-        <PromptDetail srcId={node.id} className="mt-3 max-w-[86%]" />
+        <PromptDetail srcId={node.id} className="mt-3 max-w-full" />
       )}
 
       {extraEntries.length > 0 && (
@@ -270,7 +270,7 @@ export default async function NodeDetailPage({
                   attribution/provenance lines, not article copy, and reading the
                   full-width article measure here just looks like an unstyled
                   afterthought. */}
-              <ol className="max-w-[40vw] list-decimal space-y-3 pl-4">
+              <ol className="max-w-full list-decimal space-y-3 pl-4">
                 {hasCritiqueStatus && (
                   <li className="text-xs leading-relaxed text-ink/70">
                     Retraction/correction status checked against Crossref (which now includes the

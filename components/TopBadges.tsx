@@ -111,7 +111,7 @@ function ReportingComplianceBadge({ compliance, linkBase = "" }: { compliance: R
     >
       <a
         href={`${linkBase}#tripod-llm-reporting`}
-        className="inline-flex items-center gap-1.5 rounded-full border border-border bg-card px-2 py-1 text-[0.6875rem] text-ink/80 transition-colors hover:border-forest/50"
+        className="inline-flex items-center gap-1.5 rounded-full border border-border bg-card px-2 py-1 text-xs text-ink/80 transition-colors hover:border-forest/50"
       >
         <span className={`flex h-4 w-4 shrink-0 items-center justify-center rounded-full text-white ${TONE_BG[COMPLIANCE_TONE[compliance.level]]}`}>
           <ReportingComplianceGlyph />
@@ -308,7 +308,7 @@ function IntegrityBadge({ kind, level, linkBase = "" }: { kind: IntegritySignalK
     >
       <Tag
         href={href}
-        className={`inline-flex items-center gap-1.5 rounded-full border border-border bg-card px-2 py-1 text-[0.6875rem] text-ink/80 lowercase${
+        className={`inline-flex items-center gap-1.5 rounded-full border border-border bg-card px-2 py-1 text-xs text-ink/80 lowercase${
           href ? " transition-colors hover:border-forest/50" : ""
         }`}
       >
@@ -345,7 +345,7 @@ function StandardBadge({ standard, level, linkBase = "" }: { standard: TopStanda
     >
       <Tag
         href={href}
-        className={`inline-flex items-center gap-1.5 rounded-full border bg-card px-2 py-1 text-[0.6875rem] text-ink/80 lowercase ${TONE_RING[tone]}${
+        className={`inline-flex items-center gap-1.5 rounded-full border bg-card px-2 py-1 text-xs text-ink/80 lowercase ${TONE_RING[tone]}${
           href ? " transition-colors hover:border-forest/50" : ""
         }`}
       >
@@ -368,7 +368,7 @@ function ReminderGlyph() {
 
 function ReminderBadge({ label, title }: { label: string; title: string }) {
   return (
-    <span title={title} className="inline-flex items-center gap-1.5 rounded-full border border-border bg-card px-2 py-1 text-[0.6875rem] text-ink/80 lowercase">
+    <span title={title} className="inline-flex items-center gap-1.5 rounded-full border border-border bg-card px-2 py-1 text-xs text-ink/80 lowercase">
       <span className={`flex h-4 w-4 shrink-0 items-center justify-center rounded-full text-white ${TONE_BG.gray}`}>
         <ReminderGlyph />
       </span>
@@ -397,7 +397,7 @@ function RiskBadge({
     <ScaleTooltip scale={scale} current={risk} description={href ? `${title}. Click to view the row.` : title}>
       <Tag
         href={href}
-        className={`inline-flex items-center gap-1.5 rounded-full border border-border bg-card px-2 py-1 text-[0.6875rem] text-ink/80 lowercase${
+        className={`inline-flex items-center gap-1.5 rounded-full border border-border bg-card px-2 py-1 text-xs text-ink/80 lowercase${
           href ? " transition-colors hover:border-forest/50" : ""
         }`}
       >
@@ -417,7 +417,7 @@ function DataLeakageBadge({ risk, linkBase = "" }: { risk: ReproducibilityRisk |
     >
       <a
         href={`${linkBase}#qa-data-leakage`}
-        className="inline-flex items-center gap-1.5 rounded-full border border-border bg-card px-2 py-1 text-[0.6875rem] text-ink/80 lowercase transition-colors hover:border-forest/50"
+        className="inline-flex items-center gap-1.5 rounded-full border border-border bg-card px-2 py-1 text-xs text-ink/80 lowercase transition-colors hover:border-forest/50"
       >
         <span className={`flex h-4 w-4 shrink-0 items-center justify-center rounded-full text-white ${TONE_BG[DATA_LEAKAGE_TONE[risk]]}`}>
           <DataLeakageGlyph />
@@ -635,7 +635,7 @@ function RigorCheckBadge({
     >
       <Tag
         href={href}
-        className={`inline-flex items-center gap-1.5 rounded-full border border-border bg-card px-2 py-1 text-[0.6875rem] text-ink/80 lowercase${
+        className={`inline-flex items-center gap-1.5 rounded-full border border-border bg-card px-2 py-1 text-xs text-ink/80 lowercase${
           href ? " transition-colors hover:border-forest/50" : ""
         }`}
       >
@@ -658,7 +658,7 @@ function StatisticalConsistencyBadge({ status, linkBase = "" }: { status: Statis
     >
       <a
         href={`${linkBase}#qa-statistic-accuracy`}
-        className="inline-flex items-center gap-1.5 rounded-full border border-border bg-card px-2 py-1 text-[0.6875rem] text-ink/80 lowercase transition-colors hover:border-forest/50"
+        className="inline-flex items-center gap-1.5 rounded-full border border-border bg-card px-2 py-1 text-xs text-ink/80 lowercase transition-colors hover:border-forest/50"
       >
         <span className={`flex h-4 w-4 shrink-0 items-center justify-center rounded-full text-white ${TONE_BG[tone]}`}>
           <RigorCheckGlyph kind="statcheck" />
@@ -692,7 +692,7 @@ function StatisticalPowerBadge({ status, linkBase = "" }: { status: StatisticalP
     >
       <a
         href={`${linkBase}#qa-statistical-power`}
-        className="inline-flex items-center gap-1.5 rounded-full border border-border bg-card px-2 py-1 text-[0.6875rem] text-ink/80 lowercase transition-colors hover:border-forest/50"
+        className="inline-flex items-center gap-1.5 rounded-full border border-border bg-card px-2 py-1 text-xs text-ink/80 lowercase transition-colors hover:border-forest/50"
       >
         <span className={`flex h-4 w-4 shrink-0 items-center justify-center rounded-full text-white ${tone}`}>
           <StatisticalPowerGlyph />
@@ -726,7 +726,7 @@ function CodeQualityBadge({ score, linkBase = "" }: { score: CodeQualityScore; l
     >
       <a
         href={`${linkBase}#qa-code-quality-fair`}
-        className="inline-flex items-center gap-1.5 rounded-full border border-border bg-card px-2 py-1 text-[0.6875rem] text-ink/80 lowercase transition-colors hover:border-forest/50"
+        className="inline-flex items-center gap-1.5 rounded-full border border-border bg-card px-2 py-1 text-xs text-ink/80 lowercase transition-colors hover:border-forest/50"
       >
         <span className={`flex h-4 w-4 shrink-0 items-center justify-center rounded-full text-white ${TONE_BG[band as Tone]}`}>
           <CodeQualityGlyph />
@@ -760,7 +760,7 @@ function DataQualityBadge({ score, linkBase = "" }: { score: DataQualityScore; l
     >
       <a
         href={`${linkBase}#qa-data-quality-fair`}
-        className="inline-flex items-center gap-1.5 rounded-full border border-border bg-card px-2 py-1 text-[0.6875rem] text-ink/80 lowercase transition-colors hover:border-forest/50"
+        className="inline-flex items-center gap-1.5 rounded-full border border-border bg-card px-2 py-1 text-xs text-ink/80 lowercase transition-colors hover:border-forest/50"
       >
         <span className={`flex h-4 w-4 shrink-0 items-center justify-center rounded-full text-white ${TONE_BG[band as Tone]}`}>
           <DataQualityGlyph />
@@ -1317,7 +1317,7 @@ export default function TopBadges({ node }: { node: GraphNode }) {
         <>
       {hasTransparency && (
         <div>
-          <p className="text-[0.6875rem] font-semibold uppercase tracking-wide text-muted-ink">
+          <p className="text-xs font-semibold uppercase tracking-wide text-muted-ink">
             Transparency
           </p>
           <ChipRows chips={[compliance && <ReportingComplianceBadge key="tripod-llm" compliance={compliance} linkBase={linkBase} />].filter(Boolean)} />
@@ -1326,7 +1326,7 @@ export default function TopBadges({ node }: { node: GraphNode }) {
 
       {hasOpenness && (
         <div>
-          <p className="text-[0.6875rem] font-semibold uppercase tracking-wide text-muted-ink">
+          <p className="text-xs font-semibold uppercase tracking-wide text-muted-ink">
             Openness
           </p>
           <ChipRows chips={opennessChips} />
@@ -1335,7 +1335,7 @@ export default function TopBadges({ node }: { node: GraphNode }) {
 
       {hasRigor && (
         <div>
-          <p className="text-[0.6875rem] font-semibold uppercase tracking-wide text-muted-ink">
+          <p className="text-xs font-semibold uppercase tracking-wide text-muted-ink">
             Rigor
           </p>
           <div className="mt-1.5 space-y-2">
@@ -1360,7 +1360,7 @@ export default function TopBadges({ node }: { node: GraphNode }) {
 
       {repro && (
         <div>
-          <p className="text-[0.6875rem] font-semibold uppercase tracking-wide text-muted-ink">
+          <p className="text-xs font-semibold uppercase tracking-wide text-muted-ink">
             Extensibility
           </p>
           <ChipRows chips={extensibilityChips} />
@@ -1369,7 +1369,7 @@ export default function TopBadges({ node }: { node: GraphNode }) {
 
       {hasIntegrity && (
         <div>
-          <p className="text-[0.6875rem] font-semibold uppercase tracking-wide text-muted-ink">
+          <p className="text-xs font-semibold uppercase tracking-wide text-muted-ink">
             Integrity
           </p>
           <ChipRows chips={integrityChips} />

@@ -210,7 +210,7 @@ export default function PromptTacticsExplorer({ rows }: { rows: PromptTactics[] 
                             ))}
                           </ul>
                           <p className="text-xs text-muted-ink">{r.reading}</p>
-                          <p className="font-mono text-[0.6875rem] text-muted-ink">
+                          <p className="font-mono text-xs text-muted-ink">
                             Temperature{" "}
                             <span className="text-ink">{r.temperature ?? "not reported"}</span>
                           </p>

@@ -341,7 +341,7 @@ export default function ReviewWidget({ nodeId, nodeTitle }: { nodeId: string; no
                   <li key={r.id} className="flex items-start gap-2 text-xs">
                     <span
                       aria-hidden
-                      className="mono flex h-5 w-5 shrink-0 items-center justify-center rounded-full text-[0.65rem] font-semibold"
+                      className="mono flex h-5 w-5 shrink-0 items-center justify-center rounded-full text-xs font-semibold"
                       style={{ backgroundColor: v?.color, color: v?.textColor }}
                     >
                       {v?.symbol}

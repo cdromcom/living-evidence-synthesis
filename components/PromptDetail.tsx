@@ -30,7 +30,7 @@ export default function PromptDetail({
 
   return (
     <details className={`rounded-md border border-border bg-card ${className}`}>
-      <summary className="flex cursor-pointer list-none items-center gap-2 px-3 py-2 text-[0.6875rem] text-muted-ink transition-colors hover:text-ink">
+      <summary className="flex cursor-pointer list-none items-center gap-2 px-3 py-2 text-xs text-muted-ink transition-colors hover:text-ink">
         <svg
           width="13"
           height="13"
@@ -56,7 +56,7 @@ export default function PromptDetail({
 
       <div className="border-t border-border px-3 pb-3 pt-2">
         {inherited && (
-          <p className="mb-2 text-[0.6875rem] text-muted-ink">
+          <p className="mb-2 text-xs text-muted-ink">
             Read from{" "}
             <Link href={`/nodes/${srcId}`} className="text-forest hover:underline">
               {srcId}
@@ -81,7 +81,7 @@ export default function PromptDetail({
               <p className="font-mono text-[0.625rem] text-muted-ink">{row.fullPromptSource}</p>
             )}
             {prompts.length > 0 && (
-              <p className="mt-3 border-t border-border pt-2 text-[0.6875rem] text-muted-ink">
+              <p className="mt-3 border-t border-border pt-2 text-xs text-muted-ink">
                 As recorded against the TRIPOD-LLM checklist:
               </p>
             )}

@@ -9,7 +9,7 @@ import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: "Living Evidence Synthesis — LLMs for Scientific Peer Review",
+  title: "LIVES — Living Evidence Synthesis of AI in scholarly evaluation",
   description:
     "A discourse-graph explorer synthesizing evidence on whether LLMs can be used for peer review and evidence appraisal of scientific literature.",
 };

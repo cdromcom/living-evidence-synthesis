@@ -23,7 +23,7 @@ export default function AuthStatus() {
 
   return (
     <div className="flex shrink-0 items-center gap-2 text-sm">
-      <span className="hidden max-w-[10rem] truncate text-muted-ink sm:inline">
+      <span className="hidden max-w-[10rem] truncate text-muted-ink lg:inline">
         {email}
       </span>
       <button

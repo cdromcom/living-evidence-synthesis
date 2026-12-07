@@ -206,7 +206,7 @@ export default function EvidenceQualityTable({ rows }: { rows: QualityRow[] }) {
       {pickerOpen && (
         <div className="mt-3 space-y-3 rounded-md border border-border bg-card p-4">
           <div>
-            <p className="text-[0.6875rem] font-semibold uppercase tracking-wide text-muted-ink">Identity</p>
+            <p className="text-xs font-semibold uppercase tracking-wide text-muted-ink">Identity</p>
             <div className="mt-1.5 flex flex-wrap gap-x-4 gap-y-1.5">
               <label className="flex items-center gap-1.5 text-xs text-ink/80">
                 <input
@@ -221,7 +221,7 @@ export default function EvidenceQualityTable({ rows }: { rows: QualityRow[] }) {
           </div>
           {QUALITY_COLUMN_GROUPS.map((group) => (
             <div key={group}>
-              <p className="text-[0.6875rem] font-semibold uppercase tracking-wide text-muted-ink">{group}</p>
+              <p className="text-xs font-semibold uppercase tracking-wide text-muted-ink">{group}</p>
               <div className="mt-1.5 flex flex-wrap gap-x-4 gap-y-1.5">
                 {QUALITY_COLUMNS.filter((c) => c.group === group).map((c) => (
                   <label key={c.id} className="flex items-center gap-1.5 text-xs text-ink/80">
@@ -244,23 +244,23 @@ export default function EvidenceQualityTable({ rows }: { rows: QualityRow[] }) {
         <table className="w-full min-w-[720px] border-collapse text-sm">
           <caption className="sr-only">Evidence quality signals by evidence node</caption>
           <thead>
-            <tr className="border-b border-border text-left text-[0.6875rem] uppercase tracking-wide text-muted-ink">
-              <th scope="col" className="py-2 pr-4">
+            <tr className="border-b border-border text-left text-xs uppercase tracking-wide text-muted-ink">
+              <th scope="col" className="py-2 pr-4 align-bottom">
                 <button
                   type="button"
                   onClick={() => toggleSort("evidence")}
-                  className="inline-flex items-center hover:text-ink"
+                  className="inline-flex items-center text-left hover:text-ink"
                 >
                   Evidence
                   <SortIndicator active={sort?.key === "evidence"} direction={sort?.direction} />
                 </button>
               </th>
               {showSource && (
-                <th scope="col" className="py-2 pr-4">
+                <th scope="col" className="py-2 pr-4 align-bottom">
                   <button
                     type="button"
                     onClick={() => toggleSort("source")}
-                    className="inline-flex items-center hover:text-ink"
+                    className="inline-flex items-center text-left hover:text-ink"
                   >
                     Source
                     <SortIndicator active={sort?.key === "source"} direction={sort?.direction} />
@@ -268,11 +268,11 @@ export default function EvidenceQualityTable({ rows }: { rows: QualityRow[] }) {
                 </th>
               )}
               {columns.map((c) => (
-                <th scope="col" key={c.id} className="py-2 pr-4 text-left">
+                <th scope="col" key={c.id} className="py-2 pr-4 align-bottom text-left">
                   <button
                     type="button"
                     onClick={() => toggleSort(c.id)}
-                    className="inline-flex items-center hover:text-ink"
+                    className="inline-flex items-center text-left hover:text-ink"
                   >
                     {c.label}
                     <SortIndicator active={sort?.key === c.id} direction={sort?.direction} />

@@ -348,7 +348,7 @@ function CheckboxDropdown({
             <button
               type="button"
               onClick={onClear}
-              className="mb-1.5 text-[0.6875rem] font-semibold text-forest hover:underline"
+              className="mb-1.5 text-xs font-semibold text-forest hover:underline"
             >
               Clear ({selected.size})
             </button>
@@ -1050,7 +1050,7 @@ export default function GraphExplorer({
                         n.id === selectedId ? "bg-muted-surface font-semibold text-ink" : "text-ink/80"
                       }`}
                     >
-                      <span className={`shrink-0 text-[0.6875rem] font-semibold ${NODE_TYPE_TEXT_CLASS[n.type]}`}>
+                      <span className={`shrink-0 text-xs font-semibold ${NODE_TYPE_TEXT_CLASS[n.type]}`}>
                         {n.type}
                       </span>
                       <span className="truncate">{n.title}</span>
@@ -1207,7 +1207,7 @@ export default function GraphExplorer({
             <div className="flex min-h-0 flex-1 flex-col">
               <div className="flex items-start justify-between gap-2">
                 <span
-                  className={`inline-flex items-center rounded-full px-2 py-0.5 text-[0.6875rem] font-semibold uppercase tracking-wide text-white ${NODE_TYPE_BG_CLASS[selectedNode.type]}`}
+                  className={`inline-flex items-center rounded-full px-2 py-0.5 text-xs font-semibold uppercase tracking-wide text-white ${NODE_TYPE_BG_CLASS[selectedNode.type]}`}
                 >
                   {selectedNode.type}
                 </span>
@@ -1273,7 +1273,7 @@ export default function GraphExplorer({
                 if (neighborNodes.length === 0) return null;
                 return (
                   <div className="mt-4 flex min-h-0 flex-1 flex-col border-t border-border pt-3">
-                    <p className="text-[0.6875rem] font-semibold uppercase tracking-wide text-muted-ink">
+                    <p className="text-xs font-semibold uppercase tracking-wide text-muted-ink">
                       Connected nodes ({neighborNodes.length})
                     </p>
                     {/* Fills whatever height the panel has left rather than a
@@ -1307,7 +1307,7 @@ export default function GraphExplorer({
                                 <button
                                   type="button"
                                   onClick={() => selectNode(n.id)}
-                                  className="mt-2 text-[0.6875rem] font-semibold text-forest hover:underline"
+                                  className="mt-2 text-xs font-semibold text-forest hover:underline"
                                 >
                                   Open this node →
                                 </button>
@@ -1340,7 +1340,7 @@ export default function GraphExplorer({
                 <li>&quot;Focus this neighborhood&quot; isolates a node and its connections to cut clutter.</li>
                 <li>Drag nodes to rearrange; scroll/pinch to zoom; the fit-to-view icon over the canvas re-centers.</li>
                 <li>
-                  Press <kbd className="mono rounded border border-border bg-muted-surface px-1 py-0.5 text-[0.65rem]">⌘K</kbd>{" "}
+                  Press <kbd className="mono rounded border border-border bg-muted-surface px-1 py-0.5 text-xs">⌘K</kbd>{" "}
                   (or Ctrl+K) any time to search all nodes by title, tag, or id.
                 </li>
               </ul>

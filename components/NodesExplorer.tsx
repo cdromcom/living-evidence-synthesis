@@ -137,12 +137,12 @@ export default function NodesExplorer({ nodes }: { nodes: GraphNode[] }) {
             >
               <div className="mb-1.5 flex items-center justify-between gap-2">
                 <NodeTypeBadge type={n.type} />
-                <span className="mono text-[0.65rem] text-muted-ink">{n.id}</span>
+                <span className="mono text-xs text-muted-ink">{n.id}</span>
               </div>
               <p className="text-sm leading-snug">{n.shortLabel}</p>
               <div className="mt-2 flex items-center justify-between">
                 <StatusBadge status={n.curationStatus} />
-                <span className="text-[0.65rem] text-muted-ink">
+                <span className="text-xs text-muted-ink">
                   {getDegree(n.id)} connections
                 </span>
               </div>

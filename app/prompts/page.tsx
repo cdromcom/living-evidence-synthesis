@@ -10,7 +10,7 @@ export const metadata = {
 export default function PromptTacticsPage() {
   return (
     <main id="main-content" tabIndex={-1} className="mx-auto max-w-6xl px-4 py-10 sm:px-6">
-      <p className="mb-3 font-mono text-[0.6875rem] uppercase tracking-wide text-muted-ink">
+      <p className="mb-3 font-mono text-xs uppercase tracking-wide text-muted-ink">
         Methods audit
       </p>
       <h1 className="max-w-[22ch] text-2xl font-semibold leading-tight">
@@ -23,7 +23,7 @@ export default function PromptTacticsPage() {
         dimensions, so the design space the literature has actually explored, and the parts it has
         left untouched, are visible at once.
       </p>
-      <p className="mt-4 max-w-[70ch] border-t border-border pt-3 font-mono text-[0.6875rem] leading-relaxed text-muted-ink">
+      <p className="mt-4 max-w-[70ch] border-t border-border pt-3 font-mono text-xs leading-relaxed text-muted-ink">
         Coded by hand from each source&apos;s TRIPOD-LLM item 9a (prompt design), 6c (inference
         settings) and 6d (output), cross-checked against its Methods section. Quotes are verbatim.
         Coding is conservative: a tactic is marked only where the source states it, so &ldquo;not

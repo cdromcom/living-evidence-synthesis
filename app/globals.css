@@ -91,6 +91,12 @@
   --font-body: Inter, ui-sans-serif, system-ui, -apple-system, sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
 
+  /* Larger small text (JP, 2026-12-07): xs 13px (was 12px), sm 15px (was 14px). */
+  --text-xs: 0.8125rem;
+  --text-xs--line-height: 1.5;
+  --text-sm: 0.9375rem;
+  --text-sm--line-height: 1.55;
+
   --radius-sm: 0.3rem;
   --radius-md: 0.4rem;
   --radius-lg: 0.5rem;
@@ -123,7 +129,9 @@ h6 {
    (e.g. Methods Context's What?/How?/Who?) — indent them one level so the
    nesting reads visually, not just via font size. */
 .prose-node h3 {
-  margin-left: 1.5em;
+  margin-left: 0;
+  padding-left: 0.75em;
+  border-left: 2px solid var(--color-border);
 }
 
 .prose-node p {
