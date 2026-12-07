@@ -117,13 +117,14 @@ export default function HomePage() {
         </ol>
       </section>
 
-      <section className="mt-14 grid gap-3 sm:grid-cols-3">
+      <section className="mt-14 grid gap-3 sm:grid-cols-2">
         {[
-          {
-            href: "/narratives",
-            title: "Narratives",
-            body: "Hand-composed essays reading through the strongest findings, citing directly into the graph.",
-          },
+          // Hidden (JP, 2026-12-07): the Narratives card, replaced by the Synthesis canvas in the top menu.
+          // {
+          // href: "/narratives",
+          // title: "Narratives",
+          // body: "Hand-composed essays reading through the strongest findings, citing directly into the graph.",
+          // },
           {
             href: "/review",
             title: "Review status",
