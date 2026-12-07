@@ -202,7 +202,7 @@ HIGHLIGHT = {'QUE': (1.0, 0.86, 0.68),   # light orange
              'CVT': (0.86, 0.86, 0.87)}  # soft gray
 
 
-def crop_quote(doc, quote: str, out: str, dpi: int = 250, pad: float = 14, kind: str = 'EVD', box_outline: bool = False, tight_x: bool = False, pad_x: float = 24) -> dict:   # box_outline draws a thin blue rectangle around the whole quote (JP, 2026-11-26)
+def crop_quote(doc, quote: str, out: str, dpi: int = 250, pad: float = 14, kind: str = 'EVD', box_outline: bool = False, tight_x: bool = False, pad_x: float = 24, max_aspect: float = 0, max_context: int = 3) -> dict:   # box_outline draws a thin blue rectangle around the whole quote (JP, 2026-11-26)
     hit = find_quote(doc, quote)
     if not hit['pages']: return {'ok': False, 'reason': 'quote not found'}
     page = doc[hit['pages'][0] - 1]
@@ -219,8 +219,30 @@ def crop_quote(doc, quote: str, out: str, dpi: int = 250, pad: float = 14, kind:
         x0 = max(page.rect.x0, box.x0 - pad_x); x1 = min(page.rect.x1, box.x1 + pad_x)
         if x1 - x0 < 260: mid = (x0 + x1) / 2; x0 = max(page.rect.x0, mid - 130); x1 = min(page.rect.x1, mid + 130)
     clip = fitz.Rect(x0, max(page.rect.y0, box.y0 - pad), x1, min(page.rect.y1, box.y1 + pad))
+    ctx = 0
+    if max_aspect and clip.width / max(clip.height, 1) > max_aspect: clip, ctx = _add_context_lines(page, clip, box, max_aspect, max_context)
     page.get_pixmap(dpi=dpi, clip=clip).save(out)
-    return {'ok': True, 'pdf_page': hit['pages'][0], 'out': out, 'size_px': Path(out).stat().st_size}
+    return {'ok': True, 'pdf_page': hit['pages'][0], 'out': out, 'size_px': Path(out).stat().st_size, 'context_lines': ctx}
+
+
+def _add_context_lines(page, clip, box, max_aspect, max_context):
+    """A quote that fills one wide line makes a strip too thin to read (JP and Joel, 2026-12-07: 1771 x 77 px). Add whole text lines above and below the quote, nearest first, until the crop is no wider than `max_aspect` times its height or `max_context` lines have been added on each side. The quote stays highlighted, so the added lines read as the page around it; a line is never cut: the crop is widened to the full extent of every line added, and a line that sits in another column is not used."""
+    bands = {}
+    for w in page.get_text('words'):
+        r = fitz.Rect(w[:4])
+        if r.x1 < clip.x0 or r.x0 > clip.x1: continue   # another column
+        bands.setdefault(round(r.y0 / 3), fitz.Rect(r)).include_rect(r)
+    lines = sorted(bands.values(), key=lambda r: r.y0)
+    above = [r for r in lines if r.y1 <= box.y0 + 1][::-1]; below = [r for r in lines if r.y0 >= box.y1 - 1]
+    out = fitz.Rect(clip); n_a = n_b = 0
+    while out.width / max(out.height, 1) > max_aspect and (n_a < max_context or n_b < max_context):
+        can_a = n_a < max_context and n_a < len(above) and out.y0 - above[n_a].y1 <= 14   # a gap of more than 14 points is a figure, a table or a new section: stop there
+        can_b = n_b < max_context and n_b < len(below) and below[n_b].y0 - out.y1 <= 14
+        if can_a and (n_a <= n_b or not can_b): r = above[n_a]; n_a += 1; out.y0 = min(out.y0, r.y0 - 0.5)
+        elif can_b: r = below[n_b]; n_b += 1; out.y1 = max(out.y1, r.y1 + 0.5)
+        else: break
+        out.x0 = min(out.x0, r.x0 - 2); out.x1 = max(out.x1, r.x1 + 2)
+    return out & page.rect, n_a + n_b
 
 
 def merge_regions(pdf, regions, out, dpi: int = 200, pad: float = 6, gap_px: int = 10, kind: str = 'EVD', max_height_px: int = 0) -> dict:

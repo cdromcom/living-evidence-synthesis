@@ -91,7 +91,7 @@ def crop(pdf, quote, kind, name, dry):
     tmp = ATT / name
     if dry: return name
     ATT.mkdir(parents=True, exist_ok=True); doc = fitz.open(pdf)
-    try: r = pp.crop_quote(doc, quote.strip().strip('"'), str(tmp), kind=kind, pad=0.5, tight_x=True, pad_x=3)   # only the quote's own lines and column (JP, 2026-11-28): no neighbouring column, no cut-off lines above or below
+    try: r = pp.crop_quote(doc, quote.strip().strip('"'), str(tmp), kind=kind, pad=0.5, tight_x=True, pad_x=3, max_aspect=8)   # (2026-12-07: a one-line quote gets whole lines of context above and below until the crop is at most 8 times wider than tall.) only the quote's own lines and column (JP, 2026-11-28): no neighbouring column, no cut-off lines above or below
     finally: doc.close()
     return name if r.get('ok') else None
 
