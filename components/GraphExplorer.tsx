@@ -1337,7 +1337,7 @@ export default function GraphExplorer({
                 </li>
                 <li>Hover a node to highlight it and its direct connections.</li>
                 <li>Click a node to preview it here without leaving the graph.</li>
-                <li>&quot;Focus this neighborhood&quot; isolates a node and its connections to cut clutter.</li>
+                <li>“Focus this neighborhood” isolates a node and its connections to cut clutter.</li>
                 <li>Drag nodes to rearrange; scroll/pinch to zoom; the fit-to-view icon over the canvas re-centers.</li>
                 <li>
                   Press <kbd className="mono rounded border border-border bg-muted-surface px-1 py-0.5 text-xs">⌘K</kbd>{" "}

@@ -102,10 +102,10 @@ export default function ReviewPage() {
           Review verdict vocabulary
         </h2>
         <p className="mt-1 max-w-[65ch] text-sm text-muted-ink">
-          The spec&apos;s five-state vocabulary for human review of
+          The spec’s five-state vocabulary for human review of
           AI-proposed discourse-node content — extended with two
           severity-graded Edit states — the same options offered on each
-          node&apos;s review form above. The form also offers the accuracy
+          node’s review form above. The form also offers the accuracy
           review categories: selection relevancy, fidelity, quote grounding,
           table or figure grounding, and seven error types.
         </p>

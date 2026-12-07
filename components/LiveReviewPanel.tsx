@@ -60,7 +60,7 @@ export default function LiveReviewPanel() {
   return (
     <div className="mt-4 space-y-6">
       {viewMissing && (
-        <p className="text-sm text-muted-ink">Showing only your own reviews. Everyone&apos;s reviews will appear here once the site&apos;s review list is switched on.</p>
+        <p className="text-sm text-muted-ink">Showing only your own reviews. Everyone’s reviews will appear here once the site’s review list is switched on.</p>
       )}
       <div className="flex flex-wrap gap-3">
         {VERDICT_VOCAB.map((v) => (

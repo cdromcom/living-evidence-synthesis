@@ -67,7 +67,7 @@ const CREDITS: { signal: string; text: ReactNode }[] = [
         <a href="https://github.com/fair-software/howfairis" target="_blank" rel="noopener noreferrer">
           howfairis
         </a>{" "}
-        (fair-software.eu criteria), run on a paper&apos;s released code repository where one exists.
+        (fair-software.eu criteria), run on a paper’s released code repository where one exists.
       </>
     ),
   },
@@ -78,7 +78,7 @@ const CREDITS: { signal: string; text: ReactNode }[] = [
         <a href="https://fair-checker.france-bioinformatique.fr" target="_blank" rel="noopener noreferrer">
           FAIR-Checker
         </a>{" "}
-        (12 semantic-web FAIR metrics), run on a paper&apos;s released dataset where one exists. Datasets on GitHub or
+        (12 semantic-web FAIR metrics), run on a paper’s released dataset where one exists. Datasets on GitHub or
         GitLab get 2 extra points for a license file, because FAIR-Checker cannot see repository files there.
       </>
     ),
@@ -165,7 +165,7 @@ export default function AboutPage() {
               number in the paper.
             </li>
             <li>
-              <strong>Quality signals.</strong> Source and evidence pages show checks on the paper&apos;s reporting,
+              <strong>Quality signals.</strong> Source and evidence pages show checks on the paper’s reporting,
               openness and validity. A signal describes the paper, not the finding, so every finding from one paper
               shares it.
             </li>
@@ -195,33 +195,45 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section className="mt-14" aria-labelledby="credits-heading">
-        <h2 id="credits-heading" className="text-2xl font-semibold">
-          Method and tools
+      <footer className="mt-16 border-t border-border pt-5" aria-labelledby="notes-heading">
+        <h2 id="notes-heading" className="text-base font-semibold">
+          Notes
         </h2>
-        <p className="mt-1 max-w-[68ch] text-muted-ink">
-          Node types and extraction rules follow the{" "}
-          <a
-            href="https://github.com/oasisresearchlab/language-and-health-open-synthesis/blob/review-app-prototype/discourse-extraction/node-spec.md"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-forest underline underline-offset-2"
-          >
-            discourse-extraction node spec
-          </a>{" "}
-          from the OASIS Research Lab. Pages are written with Claude Code, and the live review layer uses Supabase.
-        </p>
-        <dl className="mt-5 divide-y divide-border border-y border-border">
-          {CREDITS.map((c) => (
-            <div key={c.signal} className="grid gap-1 py-3 sm:grid-cols-[11rem_1fr] sm:gap-6">
-              <dt className="font-medium">{c.signal}</dt>
-              <dd className="max-w-[68ch] text-sm text-ink/90 [&_a]:text-forest [&_a]:underline [&_a]:underline-offset-2">
-                {c.text}
-              </dd>
-            </div>
-          ))}
-        </dl>
-      </section>
+        <div className="mt-3 max-w-[68ch] space-y-3 text-sm leading-[1.45] text-ink/90 [&_a]:text-forest [&_a]:underline [&_a]:underline-offset-2">
+          <p>
+            Pages are extracted and synthesized with Claude Code. The method is adapted from the{" "}
+            <a href="https://github.com/oasisresearchlab/language-and-health-open-synthesis/blob/review-app-prototype/discourse-extraction/node-spec.md" target="_blank" rel="noopener noreferrer">
+              discourse-extraction spec
+            </a>{" "}
+            of the OASIS Research Lab. The live review layer for accuracy checks uses Supabase, and you must sign in to
+            use it.
+          </p>
+          <p>
+            <i>AI writing check</i> (since August 2026). Run with{" "}
+            <a href="https://www.pangram.com" target="_blank" rel="noopener noreferrer">
+              Pangram
+            </a>{" "}
+            (model v3.3.2) on the full PDF text of selected sources, with the reference list removed. The Quality
+            appraisal table on each checked source page gives its result and a link to the dashboard.
+          </p>
+          <p>
+            <i>Code quality</i> (since August 2026). Run with{" "}
+            <a href="https://github.com/fair-software/howfairis" target="_blank" rel="noopener noreferrer">
+              howfairis
+            </a>{" "}
+            (fair-software.eu criteria) on each source’s released GitHub or GitLab repository, where one exists.
+          </p>
+          <p>
+            <i>Data quality</i> (since August 2026). Run with{" "}
+            <a href="https://fair-checker.france-bioinformatique.fr" target="_blank" rel="noopener noreferrer">
+              FAIR-Checker
+            </a>{" "}
+            (12 semantic-web FAIR metrics) on each source’s released dataset, where one exists. FAIR-Checker cannot see
+            repository files on GitHub or GitLab, so datasets hosted there get 2 extra points for a license file. The
+            Quality appraisal table on each source page gives the exact score and method.
+          </p>
+        </div>
+      </footer>
     </main>
   );
 }

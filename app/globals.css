@@ -107,7 +107,10 @@ body {
   background: var(--color-paper);
   color: var(--color-ink);
   font-family: var(--font-body);
-  line-height: 1.65;
+  font-size: 1.0625rem; /* 17px, within Butterick's 15 to 25 px for the web */
+  line-height: 1.5;
+  font-kerning: normal;
+  hyphens: manual;
 }
 
 h1,

@@ -39,7 +39,7 @@ export default function NarrativesPage() {
           closer on some dimensions than others. On raw prediction, LLM
           systems can hit near-human accuracy: LLM peer-review systems can predict paper acceptance and preference at near-human accuracy{" "}
           is instantiated by a Generative Adversarial Reviewer that reached an{" "}
-          <N id="EVD-022">F1 of 0.66 on ICLR&apos;23 acceptance prediction against a 0.49 human baseline</N>,
+          <N id="EVD-022">F1 of 0.66 on ICLR’23 acceptance prediction against a 0.49 human baseline</N>,
           and by a fine-tuned OpenReviewer model that{" "}
           <N id="EVD-069">won 60% of head-to-head preference evaluations against GPT-4o and 76% against Llama-3.1-70B</N>. Users
           also report the feedback itself is genuinely useful, not boilerplate:{" "}
@@ -81,7 +81,7 @@ export default function NarrativesPage() {
         <p>
           Aggregate agreement statistics can also be misleading in a second way: they can
           look fine while hiding zero real signal. Aggregate-level LLM-human agreement masks near-zero per-paper correlation.
-          GPT-4&apos;s feedback overlap with human reviewers was 30.85% until the
+          GPT-4’s feedback overlap with human reviewers was 30.85% until the
           papers were shuffled, at which point{" "}
           <N id="EVD-072">the overlap dropped to 0.43%, confirming the original agreement was paper-specific and not coincidental</N>{" "}
           (reassuring in that direction, but a reminder that overlap statistics need
@@ -98,7 +98,7 @@ export default function NarrativesPage() {
         </h2>
         <p>
           Across the corpus, the strongest and most consistent result is not
-          &quot;LLM alone&quot; or &quot;human alone&quot; but the combination: human-AI collaboration outperforms either alone on structured appraisal tasks. On
+          “LLM alone” or “human alone” but the combination: human-AI collaboration outperforms either alone on structured appraisal tasks. On
           checklist-style evidence appraisal,{" "}
           <N id="EVD-045">human-AI collaboration reached up to 96% accuracy on PRISMA and 95% on AMSTAR, surpassing individual human raters</N>{" "}
           working alone. On novelty prediction, folding human reviewer knowledge into
@@ -111,12 +111,12 @@ export default function NarrativesPage() {
         <p>
           This is the same underlying mechanism as the fine-tuning result above,
           generalized: task-specific fine-tuning substantially closes the LLM-human gap on structured evaluation tasks.
-          Whether the &quot;task-specific&quot; signal comes from fine-tuning on domain
+          Whether the “task-specific” signal comes from fine-tuning on domain
           data or from a human collaborator in the loop, injecting structure the
-          base model doesn&apos;t have on its own is what moves accuracy. The
-          corpus&apos;s clearest actionable conclusion is less &quot;can LLMs replace
-          reviewers&quot; and more &quot;LLMs are a force-multiplier for reviewers who stay
-          in the loop, and a systematically over-generous one when they don&apos;t.&quot;
+          base model doesn’t have on its own is what moves accuracy. The
+          corpus’s clearest actionable conclusion is less “can LLMs replace
+          reviewers“ and more ”LLMs are a force-multiplier for reviewers who stay
+          in the loop, and a systematically over-generous one when they don’t.”
         </p>
       </article>
     </main>
