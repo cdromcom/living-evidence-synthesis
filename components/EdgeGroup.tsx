@@ -23,7 +23,7 @@ export default function EdgeGroups({
     <div className="space-y-4">
       {Array.from(byType.entries()).map(([type, es]) => (
         <div key={type}>
-          <h4 className="text-[0.7rem] font-semibold uppercase tracking-wide text-ink/60">
+          <h4 className="text-xs font-semibold uppercase tracking-wide text-ink/60">
             {EDGE_TYPE_LABELS[type]} <span className="text-muted-ink">({es.length})</span>
           </h4>
           <ul className="mt-1.5 space-y-1.5">

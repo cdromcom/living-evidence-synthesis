@@ -6,7 +6,7 @@ import { NODE_TYPE_BG_CLASS } from "@/lib/ui";
 export default function NodeTypeBadge({ type, id }: { type: NodeType; id?: string }) {
   return (
     <span
-      className={`inline-flex shrink-0 items-stretch overflow-hidden rounded-full text-[0.6875rem] font-semibold text-white ${NODE_TYPE_BG_CLASS[type]}`}
+      className={`inline-flex shrink-0 items-stretch overflow-hidden rounded-full text-xs font-semibold text-white ${NODE_TYPE_BG_CLASS[type]}`}
     >
       <span className="px-2 py-0.5 uppercase tracking-wide">{NODE_TYPE_LABELS[type]}</span>
       {id && (

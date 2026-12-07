@@ -82,7 +82,7 @@ export default function SearchPalette() {
       >
         <Search className="h-3.5 w-3.5" aria-hidden />
         <span className="hidden sm:inline">Search</span>
-        <kbd className="mono rounded border border-border bg-muted-surface px-1.5 py-0.5 text-[0.65rem] text-muted-ink">
+        <kbd className="mono rounded border border-border bg-muted-surface px-1.5 py-0.5 text-xs text-muted-ink">
           ⌘K
         </kbd>
       </button>

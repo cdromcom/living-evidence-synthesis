@@ -90,10 +90,10 @@ export default function ScaleTooltip({
             alignRight ? "right-0" : "left-0"
           }`}
         >
-          <span className="block text-[0.6875rem] leading-snug text-ink/80">{description}</span>
+          <span className="block text-xs leading-snug text-ink/80">{description}</span>
 
           <span className="mt-2.5 block border-t border-border pt-2.5">
-            <span className="mb-1.5 block text-[0.6875rem] leading-snug text-muted-ink">
+            <span className="mb-1.5 block text-xs leading-snug text-muted-ink">
               {scale.what}
             </span>
             <span className="block space-y-1">
@@ -102,7 +102,7 @@ export default function ScaleTooltip({
                 return (
                   <span
                     key={step.key}
-                    className={`flex items-baseline gap-2 rounded px-1 py-0.5 text-[0.6875rem] leading-snug ${
+                    className={`flex items-baseline gap-2 rounded px-1 py-0.5 text-xs leading-snug ${
                       isCurrent ? "bg-accent-wash text-ink" : "text-muted-ink"
                     }`}
                   >

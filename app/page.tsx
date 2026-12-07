@@ -44,7 +44,7 @@ export default function HomePage() {
         <h2 className="text-sm font-semibold uppercase tracking-wide text-muted-ink">
           Corpus at a glance
         </h2>
-        <div className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
+        <div className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
           {statTiles.map(({ type, description }) => (
             <Link
               key={type}

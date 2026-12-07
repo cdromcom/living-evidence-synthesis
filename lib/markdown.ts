@@ -608,7 +608,9 @@ function injectHeadingIds(html: string): { html: string; toc: TocItem[] } {
   const toc: TocItem[] = [];
   const usedSlugs = new Map<string, number>();
   const tagged = html.replace(/<h([23])>([\s\S]*?)<\/h\1>/g, (_match, lvl, inner) => {
-    const text = stripTags(inner).trim();
+    // No emoji in headings or in the table of contents (JP, 2026-12-07).
+    inner = inner.replace(/\p{Extended_Pictographic}\uFE0F?\s*/gu, "").trim();
+    const text = stripTags(inner).trim().replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&#39;/g, "'");
     let slug = slugify(text) || "section";
     const seen = usedSlugs.get(slug) ?? 0;
     usedSlugs.set(slug, seen + 1);
