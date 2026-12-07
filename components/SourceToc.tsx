@@ -15,7 +15,7 @@ export default function SourceToc({ items }: { items: TocItem[] }) {
 
   return (
     <nav aria-label="Table of contents" className="sticky top-20 hidden lg:block">
-      <p className="mb-1.5 whitespace-nowrap text-xs font-semibold uppercase tracking-wide text-muted-ink">
+      <p className="mb-1.5 whitespace-nowrap text-xs font-semibold text-muted-ink">
         On this page
       </p>
       <ol className="space-y-1.5 border-l border-border py-0.5 pl-3">

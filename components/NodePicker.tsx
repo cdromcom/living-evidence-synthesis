@@ -42,7 +42,7 @@ export default function NodePicker({
 
   return (
     <div>
-      <label className="block text-xs font-semibold uppercase tracking-wide text-muted-ink">
+      <label className="block text-xs font-semibold text-muted-ink">
         {label}
       </label>
       <p className="mt-0.5 text-xs text-muted-ink">{hint}</p>

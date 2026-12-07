@@ -68,7 +68,7 @@ export default function PromptDetail({
           <div className="mb-3">
             {full.map((f) => (
               <div key={f.role} className="mb-3 last:mb-0">
-                <p className="font-mono text-[0.625rem] uppercase tracking-wide text-muted-ink">
+                <p className="font-mono text-[0.625rem] text-muted-ink">
                   {f.role}
                 </p>
                 {/* Kept as-sent: line breaks and numbering are part of the prompt. */}
@@ -90,7 +90,7 @@ export default function PromptDetail({
         <ul className="space-y-3">
           {prompts.map((p, i) => (
             <li key={`${p.item}-${i}`}>
-              <p className="font-mono text-[0.625rem] uppercase tracking-wide text-muted-ink">
+              <p className="font-mono text-[0.625rem] text-muted-ink">
                 {p.label}
                 <span className="ml-1.5 text-border">TRIPOD {p.item}</span>
               </p>

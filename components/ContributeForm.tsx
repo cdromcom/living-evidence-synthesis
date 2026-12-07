@@ -171,7 +171,7 @@ export default function ContributeForm() {
       </div>
 
       <fieldset className="mt-4">
-        <legend className="block text-xs font-semibold uppercase tracking-wide text-muted-ink">
+        <legend className="block text-xs font-semibold text-muted-ink">
           Type
         </legend>
         <div className="mt-1.5 flex flex-wrap gap-1.5">
@@ -200,7 +200,7 @@ export default function ContributeForm() {
       </fieldset>
 
       <div className="mt-4">
-        <label className="block text-xs font-semibold uppercase tracking-wide text-muted-ink" htmlFor="title">
+        <label className="block text-xs font-semibold text-muted-ink" htmlFor="title">
           Title
         </label>
         <input
@@ -231,7 +231,7 @@ export default function ContributeForm() {
 
       {type === "SRC" && (
         <div className="mt-4">
-          <label className="block text-xs font-semibold uppercase tracking-wide text-muted-ink" htmlFor="citekey">
+          <label className="block text-xs font-semibold text-muted-ink" htmlFor="citekey">
             Citekey
           </label>
           <input
@@ -246,7 +246,7 @@ export default function ContributeForm() {
       )}
 
       <div className="mt-4">
-        <label className="flex items-center justify-between text-xs font-semibold uppercase tracking-wide text-muted-ink" htmlFor="body">
+        <label className="flex items-center justify-between text-xs font-semibold text-muted-ink" htmlFor="body">
           <span>Body (50-250 words)</span>
           <span id="body-count" className={wordsOk ? "text-forest" : "text-muted-ink"}>{words} words</span>
         </label>
@@ -265,7 +265,7 @@ export default function ContributeForm() {
       {(type === "EVD" || type === "CVT") && (
         <div className="mt-4 space-y-4">
           <div>
-            <label className="block text-xs font-semibold uppercase tracking-wide text-muted-ink" htmlFor="quote">
+            <label className="block text-xs font-semibold text-muted-ink" htmlFor="quote">
               Verbatim quote (required)
             </label>
             <textarea
@@ -280,7 +280,7 @@ export default function ContributeForm() {
           </div>
           <div className="grid gap-4 sm:grid-cols-2">
             <div>
-              <label className="block text-xs font-semibold uppercase tracking-wide text-muted-ink" htmlFor="citation">
+              <label className="block text-xs font-semibold text-muted-ink" htmlFor="citation">
                 Citation
               </label>
               <input
@@ -292,7 +292,7 @@ export default function ContributeForm() {
               />
             </div>
             <div>
-              <label className="block text-xs font-semibold uppercase tracking-wide text-muted-ink" htmlFor="page">
+              <label className="block text-xs font-semibold text-muted-ink" htmlFor="page">
                 Printed journal page (required)
               </label>
               <input
@@ -308,7 +308,7 @@ export default function ContributeForm() {
               </p>
             </div>
             <div>
-              <label className="block text-xs font-semibold uppercase tracking-wide text-muted-ink" htmlFor="figureRef">
+              <label className="block text-xs font-semibold text-muted-ink" htmlFor="figureRef">
                 Table or figure reference
               </label>
               <input
@@ -320,7 +320,7 @@ export default function ContributeForm() {
               />
             </div>
             <div>
-              <label className="block text-xs font-semibold uppercase tracking-wide text-muted-ink" htmlFor="screenshot">
+              <label className="block text-xs font-semibold text-muted-ink" htmlFor="screenshot">
                 Screenshot filename
               </label>
               <input

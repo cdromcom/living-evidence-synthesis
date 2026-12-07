@@ -1317,7 +1317,7 @@ export default function TopBadges({ node }: { node: GraphNode }) {
         <>
       {hasTransparency && (
         <div>
-          <p className="text-xs font-semibold uppercase tracking-wide text-muted-ink">
+          <p className="text-xs font-semibold text-muted-ink">
             Transparency
           </p>
           <ChipRows chips={[compliance && <ReportingComplianceBadge key="tripod-llm" compliance={compliance} linkBase={linkBase} />].filter(Boolean)} />
@@ -1326,7 +1326,7 @@ export default function TopBadges({ node }: { node: GraphNode }) {
 
       {hasOpenness && (
         <div>
-          <p className="text-xs font-semibold uppercase tracking-wide text-muted-ink">
+          <p className="text-xs font-semibold text-muted-ink">
             Openness
           </p>
           <ChipRows chips={opennessChips} />
@@ -1335,7 +1335,7 @@ export default function TopBadges({ node }: { node: GraphNode }) {
 
       {hasRigor && (
         <div>
-          <p className="text-xs font-semibold uppercase tracking-wide text-muted-ink">
+          <p className="text-xs font-semibold text-muted-ink">
             Rigor
           </p>
           <div className="mt-1.5 space-y-2">
@@ -1343,7 +1343,7 @@ export default function TopBadges({ node }: { node: GraphNode }) {
               ([label, chips]) =>
                 chips.length > 0 && (
                   <div key={label}>
-                    <p className="text-[0.625rem] font-medium uppercase tracking-wide text-muted-ink/70">
+                    <p className="text-[0.625rem] font-medium text-muted-ink/70">
                       {label}
                     </p>
                     {label === "Design" ? (
@@ -1360,7 +1360,7 @@ export default function TopBadges({ node }: { node: GraphNode }) {
 
       {repro && (
         <div>
-          <p className="text-xs font-semibold uppercase tracking-wide text-muted-ink">
+          <p className="text-xs font-semibold text-muted-ink">
             Extensibility
           </p>
           <ChipRows chips={extensibilityChips} />
@@ -1369,7 +1369,7 @@ export default function TopBadges({ node }: { node: GraphNode }) {
 
       {hasIntegrity && (
         <div>
-          <p className="text-xs font-semibold uppercase tracking-wide text-muted-ink">
+          <p className="text-xs font-semibold text-muted-ink">
             Integrity
           </p>
           <ChipRows chips={integrityChips} />

@@ -10,7 +10,7 @@ export const metadata = {
 export default function PromptTacticsPage() {
   return (
     <main id="main-content" tabIndex={-1} className="mx-auto max-w-6xl px-4 py-10 sm:px-6">
-      <p className="mb-3 font-mono text-xs uppercase tracking-wide text-muted-ink">
+      <p className="mb-3 font-mono text-xs text-muted-ink">
         Methods audit
       </p>
       <h1 className="max-w-[22ch] text-2xl font-semibold leading-tight">

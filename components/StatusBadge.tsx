@@ -10,7 +10,7 @@ export default function StatusBadge({ status }: { status: string }) {
   const tone = curationStatusTone(status);
   return (
     <span
-      className={`inline-block rounded-full border px-2 py-0.5 text-xs font-semibold uppercase tracking-wide ${TONE_CLASS[tone]}`}
+      className={`inline-block rounded-full border px-2 py-0.5 text-xs font-semibold ${TONE_CLASS[tone]}`}
     >
       {status}
     </span>

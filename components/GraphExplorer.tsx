@@ -356,7 +356,7 @@ function CheckboxDropdown({
           {groups.map(([group, opts]) => (
             <div key={group || "_"} className="mb-2 last:mb-0">
               {group && (
-                <p className="mb-1 text-[0.625rem] font-semibold uppercase tracking-wide text-muted-ink">
+                <p className="mb-1 text-[0.625rem] font-semibold text-muted-ink">
                   {group}
                 </p>
               )}
@@ -1207,7 +1207,7 @@ export default function GraphExplorer({
             <div className="flex min-h-0 flex-1 flex-col">
               <div className="flex items-start justify-between gap-2">
                 <span
-                  className={`inline-flex items-center rounded-full px-2 py-0.5 text-xs font-semibold uppercase tracking-wide text-white ${NODE_TYPE_BG_CLASS[selectedNode.type]}`}
+                  className={`inline-flex items-center rounded-full px-2 py-0.5 text-xs font-semibold text-white ${NODE_TYPE_BG_CLASS[selectedNode.type]}`}
                 >
                   {selectedNode.type}
                 </span>
@@ -1273,7 +1273,7 @@ export default function GraphExplorer({
                 if (neighborNodes.length === 0) return null;
                 return (
                   <div className="mt-4 flex min-h-0 flex-1 flex-col border-t border-border pt-3">
-                    <p className="text-xs font-semibold uppercase tracking-wide text-muted-ink">
+                    <p className="text-xs font-semibold text-muted-ink">
                       Connected nodes ({neighborNodes.length})
                     </p>
                     {/* Fills whatever height the panel has left rather than a

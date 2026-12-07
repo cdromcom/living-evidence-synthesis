@@ -116,7 +116,7 @@ export default function QualitySignalsTable({ groups }: { groups: SignalGroup[] 
       aria-label="Quality signals"
       className="mt-2 pb-2 pr-1 pt-1.5 text-xs leading-snug"
     >
-      <p className="border-b-[3px] border-ink/45 pb-1 font-semibold uppercase tracking-[0.08em] text-ink/80">
+      <p className="border-b-[3px] border-ink/45 pb-1 font-semibold tracking-[0.08em] text-ink/80">
         Quality signals
       </p>
 
@@ -128,13 +128,13 @@ export default function QualitySignalsTable({ groups }: { groups: SignalGroup[] 
           <div key={ci}>
             {column.map((group) => (
               <div key={group.name}>
-                <p className="mt-2 border-b border-ink/30 pb-[2px] font-semibold uppercase tracking-[0.06em] text-ink/75">
+                <p className="mt-2 border-b border-ink/30 pb-[2px] font-semibold tracking-[0.06em] text-ink/75">
                   {group.name}
                 </p>
                 {group.sections.map((section, i) => (
                   <div key={section.subgroup ?? i} className={section.subgroup ? (i > 0 ? "mt-3" : "mt-1.5") : undefined}>
                     {section.subgroup && (
-                      <p className="mb-0.5 text-xs font-medium uppercase tracking-wide text-muted-ink/80">
+                      <p className="mb-0.5 text-xs font-medium text-muted-ink/80">
                         {section.subgroup}
                       </p>
                     )}

@@ -2,14 +2,14 @@
 
 :root {
   --color-forest: #14532d;
-  --color-paper: #faf7f0;
-  --color-ink: #1a1410;
+  --color-paper: #f5f6f2;
+  --color-ink: #17201a;
   --color-card: #ffffff;
-  --color-secondary-surface: #f0ebde;
-  --color-muted-surface: #f3eee2;
+  --color-secondary-surface: #ebede6;
+  --color-muted-surface: #eef0e9;
   --color-accent-wash: #e6efe0;
-  --color-muted-ink: #6b6660;
-  --color-border: #e7e2d6;
+  --color-muted-ink: #5a625b;
+  --color-border: #d9dcd3;
   --color-destructive: #b91c1c;
 
   /* A nested-card fill for cards that sit inside an already-tinted box
@@ -218,9 +218,7 @@ h6 {
   background: var(--color-muted-surface);
   font-family: var(--font-body);
   font-weight: 600;
-  font-size: 0.7rem;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
+  font-size: 0.8125rem;
 }
 
 /* Quote cells (TRIPOD-LLM's "Quote" column and similar) are authored with
@@ -721,9 +719,7 @@ h6 {
 .prose-node .prompt-role {
   margin: 0 0 0.25em;
   font-family: var(--font-mono, ui-monospace, monospace);
-  font-size: 0.625rem;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
+  font-size: 0.75rem;
   color: var(--color-muted-ink);
 }
 .prose-node .prompt-item { margin-left: 0.4rem; color: var(--color-border); }
