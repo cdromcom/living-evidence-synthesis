@@ -470,7 +470,10 @@ export default function GraphExplorer({
       // rather than half-applying a fullscreen layout.
     }
   }
-  const graphHeight = isFullscreen && measuredHeight > 0 ? measuredHeight : 620;
+  // In the page the canvas fills the window below the controls (JP, 2026-12-07), never shorter than 620.
+  const [viewportH, setViewportH] = useState(0);
+  useEffect(() => { const f = () => setViewportH(window.innerHeight); f(); window.addEventListener('resize', f); return () => window.removeEventListener('resize', f); }, []);
+  const graphHeight = isFullscreen && measuredHeight > 0 ? measuredHeight : Math.max(620, viewportH - 200);
 
   // Panel width is draggable. Kept in localStorage so the choice survives
   // navigating between the graph and a node page and back, which is the whole
