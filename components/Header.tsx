@@ -10,10 +10,10 @@ const METHOD_SOURCE_URL =
 
 const NAV = [
   { href: "/graph", label: "Graph" },
-  { href: "/narratives", label: "Narratives" },
+  // Hidden for now (JP, 2026-12-07): Narratives will be replaced by an embedded canvas, https://dg-tldraw-web-view.vercel.app/c/sips2027
+  // { href: "/narratives", label: "Narratives" },
   { href: "/nodes", label: "Nodes" },
   { href: "/quality", label: "Quality" },
-  { href: "/prompts", label: "Prompts" },
   { href: "/review", label: "Review" },
   { href: "/contribute", label: "Contribute" },
   { href: "/about", label: "About" },
