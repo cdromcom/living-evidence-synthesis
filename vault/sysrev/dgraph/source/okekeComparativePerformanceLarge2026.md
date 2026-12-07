@@ -365,9 +365,6 @@ cvtNodes:
 
 ## Quality appraisal
 
-<details class="table-hidden">
-<summary>Show the Quality appraisal table</summary>
-
 > [!info] Risk-of-bias and validity appraisal. Ratings come from the quality-signals export (model ratings with a quote and its page, scripted checks for code, data and statistics). Each evidence cell ends with a key, such as [S-01], that opens its row under Evidence provenance.
 > 🟢 low risk or addressed · 🟡 some concerns or partial · 🔴 high risk or not addressed · ➖ not applicable
 
@@ -391,13 +388,8 @@ cvtNodes:
 | **Code Quality**: does the released code follow FAIR-software practices? | 🟡 | There is no code repository to assess. [S-17] |
 | **Data Quality**: is the released dataset FAIR? | 🟡 | There is no dataset link to assess. [S-18] |
 
-</details>
-
 
 ## TRIPOD-LLM reporting
-
-<details class="table-hidden">
-<summary>Show the TRIPOD-LLM table</summary>
 
 > [!info] Reporting compliance mapped to the TRIPOD-LLM checklist (items 1 to 18). Item 17 (Performance) is reported per EVD. Each evidence cell ends with a key that opens its row under Evidence provenance.
 > ✅ fully reported · ⚠️ partial or unclear · ❌ not reported · ➖ not applicable
@@ -446,8 +438,6 @@ cvtNodes:
 | **16d** | N per analysis | ⚠️ | Partly reported. *"Across the 10 included studies, 280 APPRAISE item-level assessments were evaluated per model."* `p. 1066` [S-57] |
 | **17** | Performance | per-EVD | Reported per EVD; see each EVD node of this paper. |
 | **18** | LLM updating | ⚠️ | Partly reported. *"Fourth, the LLMs evaluated represent specific model versions available at the time of the study. Developers update models continuously, and performance characteristics may differ in ..."* `p. 1072` [S-58] |
-
-</details>
 
 
 ---

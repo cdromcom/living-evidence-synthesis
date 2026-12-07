@@ -387,9 +387,6 @@ cvtNodes:
 
 ## Quality appraisal
 
-<details class="table-hidden">
-<summary>Show the Quality appraisal table</summary>
-
 > [!info] Risk-of-bias and validity appraisal. Ratings come from the quality-signals export (model ratings with a quote and its page, scripted checks for code, data and statistics). Each evidence cell ends with a key, such as [S-01], that opens its row under Evidence provenance.
 > 🟢 low risk or addressed · 🟡 some concerns or partial · 🔴 high risk or not addressed · ➖ not applicable
 
@@ -413,13 +410,8 @@ cvtNodes:
 | **Code Quality**: does the released code follow FAIR-software practices? | 🟡 | There is no code repository to assess. [S-17] |
 | **Data Quality**: is the released dataset FAIR? | 🟡 | There is no dataset link to assess. [S-18] |
 
-</details>
-
 
 ## TRIPOD-LLM reporting
-
-<details class="table-hidden">
-<summary>Show the TRIPOD-LLM table</summary>
 
 > [!info] Reporting compliance mapped to the TRIPOD-LLM checklist (items 1 to 18). Item 17 (Performance) is reported per EVD. Each evidence cell ends with a key that opens its row under Evidence provenance.
 > ✅ fully reported · ⚠️ partial or unclear · ❌ not reported · ➖ not applicable
@@ -468,8 +460,6 @@ cvtNodes:
 | **16d** | N per analysis | ✅ | Fully reported. *"Table 2. Comparing the Responses Using the CASP Checklist Between Human and ChatGPT (GPT-5) Assessments of 21 Qualitative Studies."* `p. 0` [S-57] |
 | **17** | Performance | per-EVD | Reported per EVD; see each EVD node of this paper. |
 | **18** | LLM updating | ⚠️ | Partly reported. *"This pretesting guided the iterative development of prompts provided to ChatGPT 4o in June 2025"* `p. 3` [S-58] |
-
-</details>
 
 
 ---

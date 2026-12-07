@@ -383,9 +383,6 @@ cvtNodes:
 
 ## Quality appraisal
 
-<details class="table-hidden">
-<summary>Show the Quality appraisal table</summary>
-
 > [!info] Risk-of-bias and validity appraisal. Ratings come from the quality-signals export (model ratings with a quote and its page, scripted checks for code, data and statistics). Each evidence cell ends with a key, such as [S-01], that opens its row under Evidence provenance.
 > 🟢 low risk or addressed · 🟡 some concerns or partial · 🔴 high risk or not addressed · ➖ not applicable
 
@@ -409,13 +406,8 @@ cvtNodes:
 | **Code Quality**: does the released code follow FAIR-software practices? | 🟡 | There is no code repository to assess. [S-17] |
 | **Data Quality**: is the released dataset FAIR? | 🟡 | https://huggingface.co/datasets/StonyBrookNLP/MuSciClaims/: Findable 5 of 8, Accessible 2 of 4, Interoperable 2 of 6, Reusable 3 of 6 (FAIR-Checker total 12 of 24) ... [S-18] |
 
-</details>
-
 
 ## TRIPOD-LLM reporting
-
-<details class="table-hidden">
-<summary>Show the TRIPOD-LLM table</summary>
 
 > [!info] Reporting compliance mapped to the TRIPOD-LLM checklist (items 1 to 18). Item 17 (Performance) is reported per EVD. Each evidence cell ends with a key that opens its row under Evidence provenance.
 > ✅ fully reported · ⚠️ partial or unclear · ❌ not reported · ➖ not applicable
@@ -464,8 +456,6 @@ cvtNodes:
 | **16d** | N per analysis | ⚠️ | Partly reported. *"These experiments are performed over a randomly sampled subset (n=101) of class-balanced data points."* `p. 7` [S-57] |
 | **17** | Performance | per-EVD | Reported per EVD; see each EVD node of this paper. |
 | **18** | LLM updating | ❌ | Not reported. Neon and Opus both rate this not-reported. [S-58] |
-
-</details>
 
 
 ---

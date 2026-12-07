@@ -358,9 +358,6 @@ cvtNodes:
 
 ## Quality appraisal
 
-<details class="table-hidden">
-<summary>Show the Quality appraisal table</summary>
-
 > [!info] Risk-of-bias and validity appraisal. Ratings come from the quality-signals export (model ratings with a quote and its page, scripted checks for code, data and statistics). Each evidence cell ends with a key, such as [S-01], that opens its row under Evidence provenance.
 > 🟢 low risk or addressed · 🟡 some concerns or partial · 🔴 high risk or not addressed · ➖ not applicable
 
@@ -384,13 +381,8 @@ cvtNodes:
 | **Code Quality**: does the released code follow FAIR-software practices? | 🟢 | https://github.com/youkiti/PRISMA-AI-Share meets 6 of 6 indicators (public, licence, archived, CITATION.cff, README instructions, release or tag): public, licence, archived_with_identifier ... [S-17] |
 | **Data Quality**: is the released dataset FAIR? | 🟡 | https://doi.org/10.5281/zenodo.17547700: Findable 7 of 8, Accessible 4 of 4, Interoperable 5 of 6, Reusable 6 of 6 (FAIR-Checker total 22 of 24). F-UJI was skipped: The public f-uji.net site is a web ... [S-18] |
 
-</details>
-
 
 ## TRIPOD-LLM reporting
-
-<details class="table-hidden">
-<summary>Show the TRIPOD-LLM table</summary>
 
 > [!info] Reporting compliance mapped to the TRIPOD-LLM checklist (items 1 to 18). Item 17 (Performance) is reported per EVD. Each evidence cell ends with a key that opens its row under Evidence provenance.
 > ✅ fully reported · ⚠️ partial or unclear · ❌ not reported · ➖ not applicable
@@ -439,8 +431,6 @@ cvtNodes:
 | **16d** | N per analysis | ✅ | Fully reported. *"From the Suda et al. dataset, we randomly sampled 5 SRs for parameter optimization and 10 different SRs for format and model comparison. From the Tsuge et al. dataset, we randomly sampled ..."* `p. 4` [S-57] |
 | **17** | Performance | per-EVD | Reported per EVD; see each EVD node of this paper. |
 | **18** | LLM updating | ➖ | No majority. *"We additionally evaluated two models released after the initial experiment phase:"* `p. 23` [S-58] |
-
-</details>
 
 
 ---
