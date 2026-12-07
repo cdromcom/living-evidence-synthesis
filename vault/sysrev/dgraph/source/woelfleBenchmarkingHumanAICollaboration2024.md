@@ -432,9 +432,6 @@ Undo
 
 ## Quality appraisal
 
-<details class="table-hidden">
-<summary>Show the Quality appraisal table</summary>
-
 > [!info] Risk-of-bias and validity appraisal. Ratings come from the quality-signals export (model ratings with a quote and its page, scripted checks for code, data and statistics). Each evidence cell ends with a key, such as [S-01], that opens its row under Evidence provenance.
 > 🟢 low risk or addressed · 🟡 some concerns or partial · 🔴 high risk or not addressed · ➖ not applicable
 
@@ -458,13 +455,8 @@ Undo
 | **Code Quality**: does the released code follow FAIR-software practices? | 🟡 | https://github.com/timwoelfle/Evidence-Appraisal-AI meets 3 of 6 indicators (public, licence, archived, CITATION.cff, README instructions, release or tag): public, archived_with_identifier ... [S-17] |
 | **Data Quality**: is the released dataset FAIR? | 🟡 | Only GitHub-hosted data was found; FAIR-Checker was not run on a code repository. [S-18] |
 
-</details>
-
 
 ## TRIPOD-LLM reporting
-
-<details class="table-hidden">
-<summary>Show the TRIPOD-LLM table</summary>
 
 > [!info] Reporting compliance mapped to the TRIPOD-LLM checklist (items 1 to 18). Item 17 (Performance) is reported per EVD. Each evidence cell ends with a key that opens its row under Evidence provenance.
 > ✅ fully reported · ⚠️ partial or unclear · ❌ not reported · ➖ not applicable
@@ -513,8 +505,6 @@ Undo
 | **16d** | N per analysis | ✅ | Fully reported. *"(2) Claude-2 0.51 (0.47e0.55) 2116/3024 (70%, 68%e72%) 0.83 (0.80e0.85) 2695/3024 (89%, 87%e91%)"* `p. 5` [S-57] |
 | **17** | Performance | per-EVD | Reported per EVD; see each EVD node of this paper. |
 | **18** | LLM updating | ⚠️ | Partly reported. *"While later versions of GPT-4 were also multimodal, the version we used (gpt-4-32k-0613) had no vision capabilities yet."* `p. 3` [S-58] |
-
-</details>
 
 
 ---

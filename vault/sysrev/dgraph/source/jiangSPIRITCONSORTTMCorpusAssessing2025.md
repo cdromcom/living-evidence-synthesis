@@ -358,9 +358,6 @@ cvtNodes:
 
 ## Quality appraisal
 
-<details class="table-hidden">
-<summary>Show the Quality appraisal table</summary>
-
 > [!info] Risk-of-bias and validity appraisal. Ratings come from the quality-signals export (model ratings with a quote and its page, scripted checks for code, data and statistics). Each evidence cell ends with a key, such as [S-01], that opens its row under Evidence provenance.
 > 🟢 low risk or addressed · 🟡 some concerns or partial · 🔴 high risk or not addressed · ➖ not applicable
 
@@ -384,13 +381,8 @@ cvtNodes:
 | **Code Quality**: does the released code follow FAIR-software practices? | 🟡 | https://github.com/ScienceNLP-Lab/RCT-Transparency meets 2 of 6 indicators (public, licence, archived, CITATION.cff, README instructions, release or tag): public, licence. howfairis second opinion: 2 ... [S-17] |
 | **Data Quality**: is the released dataset FAIR? | 🟡 | Only GitHub-hosted data was found; FAIR-Checker was not run on a code repository. [S-18] |
 
-</details>
-
 
 ## TRIPOD-LLM reporting
-
-<details class="table-hidden">
-<summary>Show the TRIPOD-LLM table</summary>
 
 > [!info] Reporting compliance mapped to the TRIPOD-LLM checklist (items 1 to 18). Item 17 (Performance) is reported per EVD. Each evidence cell ends with a key that opens its row under Evidence provenance.
 > ✅ fully reported · ⚠️ partial or unclear · ❌ not reported · ➖ not applicable
@@ -439,8 +431,6 @@ cvtNodes:
 | **16d** | N per analysis | ⚠️ | Partly reported. *"Training, validation, and test sets were selected randomly (70 pairs for training, 10 pairs for validation, and 20 for test)."* `p. 7` [S-57] |
 | **17** | Performance | per-EVD | Reported per EVD; see each EVD node of this paper. |
 | **18** | LLM updating | ➖ | Not applicable. *"The model encodes the input text using the PubMedBERT pre-trained encoder and feeds the resulting [CLS] token representation into a sigmoid-activated classification head for final ..."* `p. 9` [S-58] |
-
-</details>
 
 
 ---

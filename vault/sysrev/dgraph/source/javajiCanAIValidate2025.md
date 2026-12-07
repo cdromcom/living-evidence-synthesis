@@ -375,9 +375,6 @@ cvtNodes:
 
 ## Quality appraisal
 
-<details class="table-hidden">
-<summary>Show the Quality appraisal table</summary>
-
 > [!info] Risk-of-bias and validity appraisal. Ratings come from the quality-signals export (model ratings with a quote and its page, scripted checks for code, data and statistics). Each evidence cell ends with a key, such as [S-01], that opens its row under Evidence provenance.
 > 🟢 low risk or addressed · 🟡 some concerns or partial · 🔴 high risk or not addressed · ➖ not applicable
 
@@ -401,13 +398,8 @@ cvtNodes:
 | **Code Quality**: does the released code follow FAIR-software practices? | 🟡 | https://github.com/shashidharjavaji/CLAIM_BENCH meets 2 of 6 indicators (public, licence, archived, CITATION.cff, README instructions, release or tag): public, readme_instructions ... [S-17] |
 | **Data Quality**: is the released dataset FAIR? | 🟡 | There is no dataset link to assess. [S-18] |
 
-</details>
-
 
 ## TRIPOD-LLM reporting
-
-<details class="table-hidden">
-<summary>Show the TRIPOD-LLM table</summary>
 
 > [!info] Reporting compliance mapped to the TRIPOD-LLM checklist (items 1 to 18). Item 17 (Performance) is reported per EVD. Each evidence cell ends with a key that opens its row under Evidence provenance.
 > ✅ fully reported · ⚠️ partial or unclear · ❌ not reported · ➖ not applicable
@@ -456,8 +448,6 @@ cvtNodes:
 | **16d** | N per analysis | ⚠️ | Partly reported. *"Aggregated statistics of the sentence_gap metric Count, Max, Mean, and Variance (Var)—for each model under the three prompting strategies (Three-Pass, One-pass, and One-by-One). Larger ..."* `p. 2379` [S-57] |
 | **17** | Performance | per-EVD | Reported per EVD; see each EVD node of this paper. |
 | **18** | LLM updating | ❌ | Not reported. Neon and Opus both rate this not-reported. [S-58] |
-
-</details>
 
 
 ---

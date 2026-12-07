@@ -651,8 +651,7 @@ def printed_map(doc):
 
 def hide_table(section, label):
     """Keeps the section heading and puts everything under it inside a closed details element (a click opens it)."""
-    head, _, rest = section.partition('\n')
-    return f'{head}\n\n<details class="table-hidden">\n<summary>Show the {label}</summary>\n\n{rest.strip()}\n\n</details>\n'
+    return section   # JP, 2026-12-07: one click. The site already folds each section under its heading, so a second 'Show the ...' closed element inside it is not added any more.
 
 
 def assemble_page(citekey, inp, body_resolved, run_id, usd, doc, att_dir, out_dir, flags, human, prompt_id=PROMPT_ID):
