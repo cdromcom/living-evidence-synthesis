@@ -198,7 +198,8 @@ export default async function NodeDetailPage({
       )}
       <CaveatMeta severity={caveatSeverity} caveatType={caveatType} />
 
-      <TopBadges node={node} />
+      {/* Quality signals only for sources and evidence (JP, 2026-12-07): a claim, caveat or question can span several papers, so one paper's signals do not describe it. */}
+      {(node.type === "SRC" || node.type === "EVD") && <TopBadges node={node} />}
       {/* Hidden for now (JP, 2026-12-07): the Altmetric, Current status, Open peer review and PubPeer cards are not complete. Restore by uncommenting this block and the import at the top.
       <SourceCredibility node={node} />
       */}
