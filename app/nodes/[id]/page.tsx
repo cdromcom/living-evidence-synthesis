@@ -172,7 +172,15 @@ export default async function NodeDetailPage({
           *article* column — not the grid container itself — lines up with
           that same left edge once the viewport is wide enough for both
           containers to sit at their full max-width. */}
-      <div className="mx-auto max-w-6xl px-4 sm:px-6">
+      <div className="mx-auto max-w-[1560px] px-4 sm:px-6">
+      <div className="grid grid-cols-[minmax(0,1fr)] gap-6 lg:grid-cols-[180px_1fr_240px] lg:items-start">
+        {tocItems.length > 0 ? (
+          <SourceToc items={tocItems} />
+        ) : (
+          <div className="hidden lg:block" aria-hidden />
+        )}
+
+        <div className="min-w-0">
       <div className="mb-2 flex flex-wrap items-center gap-2">
         <NodeTypeBadge type={node.type} id={node.id} />
         <StatusBadge status={node.curationStatus} />
@@ -222,17 +230,10 @@ export default async function NodeDetailPage({
           ))}
         </dl>
       )}
-      </div>
-
-      <div className="mx-auto mt-8 max-w-[1560px] px-4 sm:px-6">
-      <div className="grid grid-cols-[minmax(0,1fr)] gap-6 lg:grid-cols-[180px_1fr_240px] lg:items-start">
-        {tocItems.length > 0 ? (
-          <SourceToc items={tocItems} />
-        ) : (
-          <div className="hidden lg:block" aria-hidden />
-        )}
-
+        <div className="mt-8">
         <NodeArticle html={html} />
+        </div>
+        </div>
 
         <aside aria-label="Review and connections" className="space-y-8">
           <ReviewWidget nodeId={node.id} nodeTitle={displayTitle} />

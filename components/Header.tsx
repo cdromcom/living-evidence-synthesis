@@ -14,7 +14,8 @@ const NAV = [
   // { href: "/narratives", label: "Narratives" },
   { href: "/synthesis", label: "Synthesis" },
   { href: "/nodes", label: "Nodes" },
-  { href: "/quality", label: "Quality" },
+  // Hidden for now (JP, 2026-12-07). Restore by uncommenting. The /quality page still exists.
+  // { href: "/quality", label: "Quality" },
   { href: "/review", label: "Review" },
   { href: "/contribute", label: "Contribute" },
   { href: "/about", label: "About" },
