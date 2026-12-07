@@ -344,7 +344,6 @@ cvtNodes:
 | Rigor | **Prompt Engineering** | Level 2: some | rule on TRIPOD 9a and 6c | 9a: Partly reported [S-41]; 6c: Fully reported [S-30] |
 | Transparency | **Effect size** | 🔴 Not addressed | two raters | Not addressed. *"Our simplest models, LR and RF, already achieve accuracy scores greater than 90% on the TEST dataset, suggesting that the classification task of distinguishing real and fake scientific ..."* `PDF p. 12` [S-63] |
 | Transparency | **Exact p-values** | 🔴 Not addressed | two raters | Not addressed. Neon and Opus both rate this not-addressed. [S-64] |
-| Integrity | **Hype/spin** | 🟡 Partial | two raters | Partial. *"The results demonstrated varying degrees of success, with some models showing remarkable performance on specific subsets while sometimes struggling with out-of-domain data."* `PDF p. 17` [S-65] |
 | Integrity | **Ethical Approval** | ✅ Fully reported | TRIPOD-LLM table, item 13 | Same value as TRIPOD-LLM item 13 [S-46] |
 | Integrity | **Funding Disclosure** | ✅ Fully reported | TRIPOD-LLM table, item 14a | Same value as TRIPOD-LLM item 14a [S-47] |
 | Integrity | **Conflicts of Interest** | ✅ Fully reported | TRIPOD-LLM table, item 14b | Same value as TRIPOD-LLM item 14b [S-48] |
@@ -386,7 +385,6 @@ cvtNodes:
 | **Sample Size Justification**: does the paper give any justification for the sample size it used? | 🟢 | Justified. *"Due to API limitations, we classify only 100 randomly sampled papers from each test set using each of the four prompting styles."* `PDF p. 10` [S-11] |
 | **Uncertainty Intervals**: are point estimates accompanied by an interval (confidence, prediction, credibility)? | 🔴 | Not addressed. Neon and Opus both rate this not-addressed. [S-12] |
 | **Chance-Corrected Metrics**: does agreement or accuracy correct for chance? | 🔴 | Not addressed. *"Table 3 presents a summary of the accuracy scores achieved by our models on various splits."* `PDF p. 12` [S-13] |
-| **Hype/spin**: are null or negative findings framed plainly? | 🟡 | Partial. *"The results demonstrated varying degrees of success, with some models showing remarkable performance on specific subsets while sometimes struggling with out-of-domain data."* `PDF p. 17` [S-14] |
 | **Statistical Accuracy**: do the paper's own reported numbers check out? | 🟢 | Examined 36 passages with 18 scripted checks; nothing to flag. This is not proof the numbers are right. [S-15] |
 | **Ablation Experiment(s)**: does the paper isolate a component's contribution? | 🟢 | Addressed. *"A comparison of accuracies when using 1-grams, 2-grams, or a combination of both can be found in Table A2 in the appendix."* `PDF p. 9` [S-16] |
 | **Code Quality**: does the released code follow FAIR-software practices? | 🟡 | https://huggingface.co/lysandre/arxiv-nlp could not be assessed. https://github.com/soerface/scigen-docker meets 4 of 6 indicators (public, licence, archived, CITATION.cff, README instructions ... [S-17] |

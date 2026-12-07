@@ -418,7 +418,6 @@ cvtNodes:
 | Rigor | **Prompt Engineering** | Level 1: none | rule on TRIPOD 9a and 6c | 9a: Not reported [S-41]; 6c: Not reported [S-30] |
 | Transparency | **Effect size** | 🟡 Partial | two raters | Partial. *"Novelty Reviewer (full framework) 0.62 0.3777 0.3187 0.3231 0.7603 7.824 0.78 0.84"* `p. 11` [S-63] |
 | Transparency | **Exact p-values** | 🔴 Not addressed | two raters | Not addressed. Neon and Opus both rate this not-addressed. [S-64] |
-| Integrity | **Hype/spin** | 🟡 Partial | two raters | Partial. *"Our experiments show that the resulting model produces calibrated, interpretable assessments, outperforms strong baselines, detects conceptual plagiarism, and generalizes to an unseen venue."* `p. 12` [S-65] |
 | Integrity | **Ethical Approval** | ❌ Not reported | TRIPOD-LLM table, item 13 | Same value as TRIPOD-LLM item 13 [S-46] |
 | Integrity | **Funding Disclosure** | ✅ Fully reported | TRIPOD-LLM table, item 14a | Same value as TRIPOD-LLM item 14a [S-47] |
 | Integrity | **Conflicts of Interest** | ✅ Fully reported | TRIPOD-LLM table, item 14b | Same value as TRIPOD-LLM item 14b [S-48] |
@@ -460,7 +459,6 @@ cvtNodes:
 | **Sample Size Justification**: does the paper give any justification for the sample size it used? | 🔴 | Not justified. Neon and Opus both rate this not-justified. [S-11] |
 | **Uncertainty Intervals**: are point estimates accompanied by an interval (confidence, prediction, credibility)? | 🔴 | Not addressed. Neon and Opus both rate this not-addressed. [S-12] |
 | **Chance-Corrected Metrics**: does agreement or accuracy correct for chance? | 🔴 | Not addressed. *"Given the naturally skewed label distribution, where most peer-reviewed papers fall into moderate novelty levels, Precision and F1 are particularly informative metrics."* `p. 9` [S-13] |
-| **Hype/spin**: are null or negative findings framed plainly? | 🟡 | Partial. *"Our experiments show that the resulting model produces calibrated, interpretable assessments, outperforms strong baselines, detects conceptual plagiarism, and generalizes to an unseen venue."* `p. 12` [S-14] |
 | **Statistical Accuracy**: do the paper's own reported numbers check out? | 🟢 | Examined 39 passages with 18 scripted checks; nothing to flag. This is not proof the numbers are right. [S-15] |
 | **Ablation Experiment(s)**: does the paper isolate a component's contribution? | 🟢 | Addressed. *"We test Novelty Reviewer in two configurations: w/o retrieval, which isolates the effect of fine-tuning, and full framework, which adds retrieval augmentation."* `p. 9` [S-16] |
 | **Code Quality**: does the released code follow FAIR-software practices? | 🟡 | https://huggingface.co/M2L-Lab/Llama-Novelty-Reviewer could not be assessed. https://github.com/m2l-lab/Novelty-Reviewer meets 4 of 6 indicators (public, licence, archived, CITATION.cff, README ... [S-17] |

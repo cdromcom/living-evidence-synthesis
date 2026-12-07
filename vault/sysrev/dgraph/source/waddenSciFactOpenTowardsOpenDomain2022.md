@@ -270,7 +270,6 @@ cvtNodes:
 | Rigor | **Prompt Engineering** | Level 2: some | rule on TRIPOD 9a and 6c | 9a: Not applicable [S-41]; 6c: Partly reported [S-30] |
 | Transparency | **Effect size** | 🟢 Addressed | two raters | Addressed. *"Model performance drops by 15 to 30 F1 on SCIFACT-OPEN relative to SCIFACT-ORIG, indicating that all models have trouble generalizing to large corpora unseen during training."* `PDF p. 6` [S-63] |
 | Transparency | **Exact p-values** | 🔴 Not addressed | two raters | Not addressed. *"All differences are significant at the 0.05 level."* `p. 2` [S-64] |
-| Integrity | **Hype/spin** | 🟢 Addressed | two raters | Addressed. *"In particular, the performance of existing models declines substantially when evaluated on SCIFACT-OPEN, suggesting that current claim verification systems are not yet ready for deployment ..."* `PDF p. 9` [S-65] |
 | Integrity | **Ethical Approval** | ❌ Not reported | TRIPOD-LLM table, item 13 | Same value as TRIPOD-LLM item 13 [S-46] |
 | Integrity | **Funding Disclosure** | ✅ Fully reported | TRIPOD-LLM table, item 14a | Same value as TRIPOD-LLM item 14a [S-47] |
 | Integrity | **Conflicts of Interest** | ❌ Not reported | TRIPOD-LLM table, item 14b | Same value as TRIPOD-LLM item 14b [S-48] |
@@ -312,7 +311,6 @@ cvtNodes:
 | **Sample Size Justification**: does the paper give any justification for the sample size it used? | 🟢 | Justified. *"We choose to limit the corpus to 500K abstracts to ensure that we can achieve sufficient annotation coverage of the available evidence."* `PDF p. 3` [S-11] |
 | **Uncertainty Intervals**: are point estimates accompanied by an interval (confidence, prediction, credibility)? | 🟢 | Addressed. *"Subscripts indicate standard deviations over 1,000 bootstrap-resampled versions of the claims in SCIFACT-OPEN (see Appendix C)."* `PDF p. 6` [S-12] |
 | **Chance-Corrected Metrics**: does agreement or accuracy correct for chance? | 🔴 | Not addressed. Neon and Opus both rate this not-addressed. [S-13] |
-| **Hype/spin**: are null or negative findings framed plainly? | 🟢 | Addressed. *"In particular, the performance of existing models declines substantially when evaluated on SCIFACT-OPEN, suggesting that current claim verification systems are not yet ready for deployment ..."* `PDF p. 9` [S-14] |
 | **Statistical Accuracy**: do the paper's own reported numbers check out? | 🟢 | Examined 21 passages with 18 scripted checks; nothing to flag. This is not proof the numbers are right. [S-15] |
 | **Ablation Experiment(s)**: does the paper isolate a component's contribution? | 🟢 | Addressed. *"We perform substantial analysis (§5) to better understand the sensitivity of our test collection to annotation depth and system count, and our results suggest that though further ..."* `PDF p. 9` [S-16] |
 | **Code Quality**: does the released code follow FAIR-software practices? | 🟡 | https://github.com/dwadden/scifact-open meets 3 of 6 indicators (public, licence, archived, CITATION.cff, README instructions, release or tag): public, archived_with_identifier, readme_instructions ... [S-17] |

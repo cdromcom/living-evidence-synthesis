@@ -412,7 +412,6 @@ Undo
 | Rigor | **Prompt Engineering** | Level 3: extensive | rule on TRIPOD 9a and 6c | 9a: Fully reported [S-41]; 6c: Fully reported [S-30] |
 | Transparency | **Effect size** | 🟢 Addressed | two raters | Addressed. *"Our main outcome was agreement with human consensus measured by accuracy (agreement fraction, i.e., the proportion of identical ratings between rater and human consensus) and Cohen’s kappa."* `p. 3` [S-63] |
 | Transparency | **Exact p-values** | 🔴 Not addressed | two raters | Not addressed. Neon rates this not-addressed with high confidence (one rater). [S-64] |
-| Integrity | **Hype/spin** | 🟢 Addressed | two raters | Addressed. *"Current LLMs alone appraised evidence substantially worse than humans. Pairing a first human rater with an LLM as humaneAI collaboration may reduce workload for the second human rater for ..."* `p. 10` [S-65] |
 | Integrity | **Ethical Approval** | ❌ Not reported | TRIPOD-LLM table, item 13 | Same value as TRIPOD-LLM item 13 [S-46] |
 | Integrity | **Funding Disclosure** | ✅ Fully reported | TRIPOD-LLM table, item 14a | Same value as TRIPOD-LLM item 14a [S-47] |
 | Integrity | **Conflicts of Interest** | ✅ Fully reported | TRIPOD-LLM table, item 14b | Same value as TRIPOD-LLM item 14b [S-48] |
@@ -454,7 +453,6 @@ Undo
 | **Sample Size Justification**: does the paper give any justification for the sample size it used? | 🔴 | Not justified. No sentence in the paper justifies the sample size used (keyword scan and reading of the methods pages by one reader, Claude, 2026-11-28; the 27 Nov Neon ... [S-11] |
 | **Uncertainty Intervals**: are point estimates accompanied by an interval (confidence, prediction, credibility)? | 🟢 | Addressed. *"Bootstrapping with 1000 resamples on the publicationlevel was performed to derive 95% CIs."* `p. 3` [S-12] |
 | **Chance-Corrected Metrics**: does agreement or accuracy correct for chance? | 🟢 | Addressed. *"Our main outcome was agreement with human consensus measured by accuracy (agreement fraction, i.e., the proportion of identical ratings between rater and human consensus) and Cohen’s kappa."* `p. 3` [S-13] |
-| **Hype/spin**: are null or negative findings framed plainly? | 🟢 | Addressed. *"Current LLMs alone appraised evidence substantially worse than humans. Pairing a first human rater with an LLM as humaneAI collaboration may reduce workload for the second human rater for ..."* `p. 10` [S-14] |
 | **Statistical Accuracy**: do the paper's own reported numbers check out? | 🟢 | Examined 148 passages with 18 scripted checks; nothing to flag. This is not proof the numbers are right. [S-15] |
 | **Ablation Experiment(s)**: does the paper isolate a component's contribution? | 🟡 | Partial. *"By consecutively increasing the consistency threshold from 5/9 to finally 9/9, accuracies and deferring fractions increased gradually (Fig 3)."* `p. 7` [S-16] |
 | **Code Quality**: does the released code follow FAIR-software practices? | 🟡 | https://github.com/timwoelfle/Evidence-Appraisal-AI meets 3 of 6 indicators (public, licence, archived, CITATION.cff, README instructions, release or tag): public, archived_with_identifier ... [S-17] |

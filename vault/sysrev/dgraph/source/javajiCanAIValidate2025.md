@@ -355,7 +355,6 @@ cvtNodes:
 | Rigor | **Prompt Engineering** | Level 2: some | rule on TRIPOD 9a and 6c | 9a: Fully reported [S-41]; 6c: Partly reported [S-30] |
 | Transparency | **Effect size** | 🟡 Partial | two raters | Partial. *"Claude and LLaMA produce the highest counts (639 and 659 pairs, respectively),"* `p. 2361` [S-63] |
 | Transparency | **Exact p-values** | 🔴 Not addressed | two raters | Not addressed. Neon and Opus both rate this not-addressed. [S-64] |
-| Integrity | **Hype/spin** | 🟡 Partial | two raters | Partial. *"We find that closed-source models like GPT-4 and Claude consistently outperform open-source counterparts, though even the best models reach a peak F1-score of only 0.59 on claim ..."* `p. 2355` [S-65] |
 | Integrity | **Ethical Approval** | ❌ Not reported | TRIPOD-LLM table, item 13 | Same value as TRIPOD-LLM item 13 [S-46] |
 | Integrity | **Funding Disclosure** | ❌ Not reported | TRIPOD-LLM table, item 14a | Same value as TRIPOD-LLM item 14a [S-47] |
 | Integrity | **Conflicts of Interest** | ❌ Not reported | TRIPOD-LLM table, item 14b | Same value as TRIPOD-LLM item 14b [S-48] |
@@ -397,7 +396,6 @@ cvtNodes:
 | **Sample Size Justification**: does the paper give any justification for the sample size it used? | 🔴 | Not justified. Neon and Opus both rate this not-justified. [S-11] |
 | **Uncertainty Intervals**: are point estimates accompanied by an interval (confidence, prediction, credibility)? | 🔴 | Not addressed. *"For instance, Claude and LLaMA demonstrate high recall in evidence extraction but with substantial variability in linking distances (Claude: mean 119.4 sentences, SD = 183.5; LLaMA: mean ..."* `p. 2361` [S-12] |
 | **Chance-Corrected Metrics**: does agreement or accuracy correct for chance? | 🟡 | Partial. *"Additionally, we automated Cohen’s κ computation using an LLM assistant (Gemini 2.5) on the 30-paper subset."* `p. 2372` [S-13] |
-| **Hype/spin**: are null or negative findings framed plainly? | 🟡 | Partial. *"We find that closed-source models like GPT-4 and Claude consistently outperform open-source counterparts, though even the best models reach a peak F1-score of only 0.59 on claim ..."* `p. 2355` [S-14] |
 | **Statistical Accuracy**: do the paper's own reported numbers check out? | 🟡 | Examined 79 passages with 18 scripted checks; 2 clues for a person. [S-15] |
 | **Ablation Experiment(s)**: does the paper isolate a component's contribution? | 🟡 | Partial. *"Figure 6 plots mean recall for three prompting strategies—Three-Pass, One-by-One, and Single-Pass— across three document-length buckets (< 15 k, 15–20 k, ≥20 k tokens)."* `p. 2375` [S-16] |
 | **Code Quality**: does the released code follow FAIR-software practices? | 🟡 | https://github.com/shashidharjavaji/CLAIM_BENCH meets 2 of 6 indicators (public, licence, archived, CITATION.cff, README instructions, release or tag): public, readme_instructions ... [S-17] |

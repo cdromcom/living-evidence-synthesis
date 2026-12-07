@@ -299,7 +299,6 @@ cvtNodes:
 | Rigor | **Prompt Engineering** | Level 2: some | rule on TRIPOD 9a and 6c | 9a: Fully reported [S-41]; 6c: Partly reported [S-30] |
 | Transparency | **Effect size** | 🟡 Partial | two raters | Partial. *"o1 exhibited the best performance in each round with F1 scores of 0.932 (conclusion only), 0.96 (methods and conclusion), 0.98 (methods, results, and conclusion), and 0.97 (title and ..."* `p. 9` [S-63] |
 | Transparency | **Exact p-values** | 🔴 Not addressed | two raters | Not addressed. Neon and Opus both rate this not-addressed. [S-64] |
-| Integrity | **Hype/spin** | 🟡 Partial | two raters | Partial. *"In conclusion, LLMs can effectively detect potential spin in oncology RCT reporting by identifying discrepancies between conclusions and full abstracts with high accuracy."* `p. 15` [S-65] |
 | Integrity | **Ethical Approval** | ✅ Fully reported | TRIPOD-LLM table, item 13 | Same value as TRIPOD-LLM item 13 [S-46] |
 | Integrity | **Funding Disclosure** | ✅ Fully reported | TRIPOD-LLM table, item 14a | Same value as TRIPOD-LLM item 14a [S-47] |
 | Integrity | **Conflicts of Interest** | ✅ Fully reported | TRIPOD-LLM table, item 14b | Same value as TRIPOD-LLM item 14b [S-48] |
@@ -341,7 +340,6 @@ cvtNodes:
 | **Sample Size Justification**: does the paper give any justification for the sample size it used? | 🔴 | Not justified. Neon and Opus both rate this not-justified. [S-11] |
 | **Uncertainty Intervals**: are point estimates accompanied by an interval (confidence, prediction, credibility)? | 🟢 | Addressed. *"Table 1. Classification performance. Accuracy, precision, recall and F1 score for GPT-3.5 Turbo, GPT-4o and o1 when predicting if a trial was positive based on different sections of the ..."* `p. 11` [S-12] |
 | **Chance-Corrected Metrics**: does agreement or accuracy correct for chance? | 🔴 | Not addressed. *"The results were evaluated against the ground truth by creating confusion matrices and computing several performance metrics (i.e. accuracy, precision, recall, and F1 score)."* `p. 8` [S-13] |
-| **Hype/spin**: are null or negative findings framed plainly? | 🟡 | Partial. *"In conclusion, LLMs can effectively detect potential spin in oncology RCT reporting by identifying discrepancies between conclusions and full abstracts with high accuracy."* `p. 15` [S-14] |
 | **Statistical Accuracy**: do the paper's own reported numbers check out? | 🟢 | Examined 19 passages with 18 scripted checks; nothing to flag. This is not proof the numbers are right. [S-15] |
 | **Ablation Experiment(s)**: does the paper isolate a component's contribution? | 🟢 | Addressed. *"Three commercial LLMs (GPT-3.5 Turbo, GPT-4o, and o1) classified trials based on four different text inputs: 1) conclusion only, 2) methods and conclusion, 3) methods, results, and ..."* `p. 4` [S-16] |
 | **Code Quality**: does the released code follow FAIR-software practices? | 🟡 | https://github.com/windisch-paul/positive_negative meets 1 of 6 indicators (public, licence, archived, CITATION.cff, README instructions, release or tag): public. howfairis second opinion: 1 of 5. [S-17] |

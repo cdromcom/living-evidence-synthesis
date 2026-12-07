@@ -345,7 +345,6 @@ cvtNodes:
 | Rigor | **Prompt Engineering** | Level 2: some | rule on TRIPOD 9a and 6c | 9a: Fully reported [S-41]; 6c: Partly reported [S-30] |
 | Transparency | **Effect size** | 🟢 Addressed | two raters | Addressed. *"F1 scores ranged from 30.9% to 66.9%, reflecting considerable variability in balanced classification performance across models. The highest F1 score was achieved by o3 (66.9%), followed by ..."* `p. 1066` [S-63] |
 | Transparency | **Exact p-values** | 🔴 Not addressed | two raters | Not addressed. Neon and Opus both rate this not-addressed. [S-64] |
-| Integrity | **Hype/spin** | 🟡 Partial | two raters | Partial. *"LLMs hold considerable promise for automating methodological appraisal of RWE studies; however, their performance is variable and model dependent. Their greatest value may lie in enhancing ..."* `p. 1063` [S-65] |
 | Integrity | **Ethical Approval** | ✅ Fully reported | TRIPOD-LLM table, item 13 | Same value as TRIPOD-LLM item 13 [S-46] |
 | Integrity | **Funding Disclosure** | ❌ Not reported | TRIPOD-LLM table, item 14a | Same value as TRIPOD-LLM item 14a [S-47] |
 | Integrity | **Conflicts of Interest** | ✅ Fully reported | TRIPOD-LLM table, item 14b | Same value as TRIPOD-LLM item 14b [S-48] |
@@ -387,7 +386,6 @@ cvtNodes:
 | **Sample Size Justification**: does the paper give any justification for the sample size it used? | 🔴 | Not justified. Neon and Opus both rate this not-justified. [S-11] |
 | **Uncertainty Intervals**: are point estimates accompanied by an interval (confidence, prediction, credibility)? | 🟢 | Addressed. *"We applied bootstrapping approach to estimate 95% CIs for accuracy, precision, recall and F1 measures.All"* `p. 1066` [S-12] |
 | **Chance-Corrected Metrics**: does agreement or accuracy correct for chance? | 🟡 | Partial. *"Furthermore, we evaluated interrater reliability between the 2 primary human reviewers prior to adjudication using preadjudication reviewer-level data. Agreement was quantified using ..."* `p. 1066` [S-13] |
-| **Hype/spin**: are null or negative findings framed plainly? | 🟡 | Partial. *"LLMs hold considerable promise for automating methodological appraisal of RWE studies; however, their performance is variable and model dependent. Their greatest value may lie in enhancing ..."* `p. 1063` [S-14] |
 | **Statistical Accuracy**: do the paper's own reported numbers check out? | 🟡 | Examined 50 passages with 18 scripted checks; 4 clues for a person. [S-15] |
 | **Ablation Experiment(s)**: does the paper isolate a component's contribution? | 🟡 | Partial. *"Lastly, because the study’s primary aim was to compare LLM performance against a human reference standard using a standardized prompting approach, prompt ablation or sensitivity analyses ..."* `p. 1072` [S-16] |
 | **Code Quality**: does the released code follow FAIR-software practices? | 🟡 | There is no code repository to assess. [S-17] |

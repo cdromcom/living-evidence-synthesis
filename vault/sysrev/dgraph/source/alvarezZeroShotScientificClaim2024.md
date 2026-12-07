@@ -297,7 +297,6 @@ cvtNodes:
 | Rigor | **Prompt Engineering** | Level 2: some | rule on TRIPOD 9a and 6c | 9a: Fully reported [S-41]; 6c: Partly reported [S-30] |
 | Transparency | **Effect size** | 🟡 Partial | two raters | Partial. *"zero-shot prompting with GPT-4 performed less well—by a difference of 3 points."* `p. 272` [S-63] |
 | Transparency | **Exact p-values** | 🟡 Partial | two raters | Partial. *"We conduct an independent two-tailed T-test and find that any difference between the two perplexity distributions (Figure 1) is not statistically significant (t = 0.727; p = 0.468)."* `p. 274` [S-64] |
-| Integrity | **Hype/spin** | 🟡 Partial | two raters | Partial. *"This study explores zero-shot scientific claim verification using LLMs and citation texts directly, demonstrating effective transfer to verifying scientific claims. GPT-4, when prompted ..."* `p. 272` [S-65] |
 | Integrity | **Ethical Approval** | ❌ Not reported | TRIPOD-LLM table, item 13 | Same value as TRIPOD-LLM item 13 [S-46] |
 | Integrity | **Funding Disclosure** | ❌ Not reported | TRIPOD-LLM table, item 14a | Same value as TRIPOD-LLM item 14a [S-47] |
 | Integrity | **Conflicts of Interest** | ❌ Not reported | TRIPOD-LLM table, item 14b | Same value as TRIPOD-LLM item 14b [S-48] |
@@ -339,7 +338,6 @@ cvtNodes:
 | **Sample Size Justification**: does the paper give any justification for the sample size it used? | 🟢 | Justified. *"We keep all citance-evidence pairs from the train and dev set with SUPPORT and NEI labels, yielding 251 supporting and 180 NEI entries."* `p. 270` [S-11] |
 | **Uncertainty Intervals**: are point estimates accompanied by an interval (confidence, prediction, credibility)? | 🔴 | Not addressed. Neon and Opus both rate this not-addressed. [S-12] |
 | **Chance-Corrected Metrics**: does agreement or accuracy correct for chance? | 🔴 | Not addressed. *"Includes NEI Input Model setting Micro-F1 Macro-F1"* `p. 271` [S-13] |
-| **Hype/spin**: are null or negative findings framed plainly? | 🟡 | Partial. *"This study explores zero-shot scientific claim verification using LLMs and citation texts directly, demonstrating effective transfer to verifying scientific claims. GPT-4, when prompted ..."* `p. 272` [S-14] |
 | **Statistical Accuracy**: do the paper's own reported numbers check out? | 🟢 | Examined 10 passages with 18 scripted checks; nothing to flag. This is not proof the numbers are right. [S-15] |
 | **Ablation Experiment(s)**: does the paper isolate a component's contribution? | 🟢 | Addressed. *"We conduct citance-only experiments to assess biases introduced by our negation generation procedure. We retain only citances with support or refute labels and prompt GPT-4 for the veracity ..."* `p. 272` [S-16] |
 | **Code Quality**: does the released code follow FAIR-software practices? | 🟡 | https://github.com/larchlab/scitance meets 3 of 6 indicators (public, licence, archived, CITATION.cff, README instructions, release or tag): public, archived_with_identifier, readme_instructions ... [S-17] |

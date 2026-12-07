@@ -226,6 +226,7 @@ const QUALITY_COLUMNS_RAW: QualityColumn[] = [
       return { text: STATISTICAL_CONSISTENCY_LABELS[status], tone };
     },
   },
+  /* Hidden for now (JP, 2026-12-07): the Hype/spin quality check is removed from the quality tables; the tags stay in the data.
   {
     id: "spin",
     label: "spin",
@@ -233,6 +234,7 @@ const QUALITY_COLUMNS_RAW: QualityColumn[] = [
     defaultVisible: false,
     value: (_evd, src) => riskCell(getSpinSignal(src)),
   },
+  */
   {
     id: "ethical-approval",
     label: "Ethical Approval",

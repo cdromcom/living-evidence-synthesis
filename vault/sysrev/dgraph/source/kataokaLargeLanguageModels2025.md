@@ -338,7 +338,6 @@ cvtNodes:
 | Rigor | **Prompt Engineering** | Level 3: extensive | rule on TRIPOD 9a and 6c | 9a: Fully reported [S-41]; 6c: Fully reported [S-30] |
 | Transparency | **Effect size** | 🟡 Partial | two raters | Partial. *"Mean accuracy ranged from 78.7% to 79.7% for structured formats versus 45.2% for the control (Markdown: 79.2%, 95% CI 77.0–81.3)."* `p. 5` [S-63] |
 | Transparency | **Exact p-values** | 🟡 Partial | two raters | Partial. *"Statistical analysis revealed between-model differences in all metrics (ANOVA: accuracy p=0.0147, sensitivity and specificity both p<0.0001). Post-hoc testing identified GPT-4o as having ..."* `p. 5` [S-64] |
-| Integrity | **Hype/spin** | 🟡 Partial | two raters | Partial. *"In conclusion, our findings demonstrate that researchers, peer reviewers, and editors can use LLMs with structured checklist to help identifying unreported PRISMA checklist items. However ..."* `p. 20` [S-65] |
 | Integrity | **Ethical Approval** | ✅ Fully reported | TRIPOD-LLM table, item 13 | Same value as TRIPOD-LLM item 13 [S-46] |
 | Integrity | **Funding Disclosure** | ✅ Fully reported | TRIPOD-LLM table, item 14a | Same value as TRIPOD-LLM item 14a [S-47] |
 | Integrity | **Conflicts of Interest** | ✅ Fully reported | TRIPOD-LLM table, item 14b | Same value as TRIPOD-LLM item 14b [S-48] |
@@ -380,7 +379,6 @@ cvtNodes:
 | **Sample Size Justification**: does the paper give any justification for the sample size it used? | 🟢 | Justified. *"We set the sample size at ten following precedent from prior studies (24,25)."* `p. 23` [S-11] |
 | **Uncertainty Intervals**: are point estimates accompanied by an interval (confidence, prediction, credibility)? | 🟢 | Addressed. *"For proportions (accuracy, sensitivity, specificity), 95% confidence intervals were calculated using the Wilson score interval."* `p. 24` [S-12] |
 | **Chance-Corrected Metrics**: does agreement or accuracy correct for chance? | 🔴 | Not addressed. Neon and Opus both rate this not-addressed. [S-13] |
-| **Hype/spin**: are null or negative findings framed plainly? | 🟡 | Partial. *"In conclusion, our findings demonstrate that researchers, peer reviewers, and editors can use LLMs with structured checklist to help identifying unreported PRISMA checklist items. However ..."* `p. 20` [S-14] |
 | **Statistical Accuracy**: do the paper's own reported numbers check out? | 🟡 | Examined 41 passages with 18 scripted checks; 5 clues for a person. [S-15] |
 | **Ablation Experiment(s)**: does the paper isolate a component's contribution? | 🟢 | Addressed. *"Using Claude Opus 4.1 with simple Markdown checklist format, we tested whether prompt ordering (manuscript-first vs. checklist-first) affected performance. We also swept Claude’s ..."* `p. 22` [S-16] |
 | **Code Quality**: does the released code follow FAIR-software practices? | 🟢 | https://github.com/youkiti/PRISMA-AI-Share meets 6 of 6 indicators (public, licence, archived, CITATION.cff, README instructions, release or tag): public, licence, archived_with_identifier ... [S-17] |

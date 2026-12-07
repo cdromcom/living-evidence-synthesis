@@ -332,7 +332,6 @@ cvtNodes:
 | Rigor | **Prompt Engineering** | Level 2: some | rule on TRIPOD 9a and 6c | 9a: Fully reported [S-41]; 6c: Partly reported [S-30] |
 | Transparency | **Effect size** | 🟢 Addressed | two raters | Addressed. *"Table 3. Statistical analysis of the interrater reliability for the overall risk of bias, comparing the outputs of the LLM chatbots for ROBIS to the human experts (Krippendorff’s alpha and ..."* `p. 1473` [S-63] |
 | Transparency | **Exact p-values** | 🔴 Not addressed | two raters | Not addressed. Neon and Opus both rate this not-addressed. [S-64] |
-| Integrity | **Hype/spin** | 🟡 Partial | two raters | Partial. *"Some LLM chatbots underestimated the risk of bias or overestimated the confidence of the results in published SRs, which is com patible with recent articles for other tools."* `p. 1471` [S-65] |
 | Integrity | **Ethical Approval** | ✅ Fully reported | TRIPOD-LLM table, item 13 | Same value as TRIPOD-LLM item 13 [S-46] |
 | Integrity | **Funding Disclosure** | ⚠️ Partly reported | TRIPOD-LLM table, item 14a | Same value as TRIPOD-LLM item 14a [S-47] |
 | Integrity | **Conflicts of Interest** | ✅ Fully reported | TRIPOD-LLM table, item 14b | Same value as TRIPOD-LLM item 14b [S-48] |
@@ -374,7 +373,6 @@ cvtNodes:
 | **Sample Size Justification**: does the paper give any justification for the sample size it used? | 🟢 | Justified. *"The sample sizes of 20 articles have been previously used in other similar articles."* `p. 1472` [S-11] |
 | **Uncertainty Intervals**: are point estimates accompanied by an interval (confidence, prediction, credibility)? | 🔴 | Not addressed. Neon and Opus both rate this not-addressed. [S-12] |
 | **Chance-Corrected Metrics**: does agreement or accuracy correct for chance? | 🟢 | Addressed. *"scores.In addition, for the statistical analysis of interrater reliability, the Cohen’s kappa,which has been commonly used in studies of LLM chatbots, and the Krippendorff’s alpha, which is ..."* `p. 1472` [S-13] |
-| **Hype/spin**: are null or negative findings framed plainly? | 🟡 | Partial. *"Some LLM chatbots underestimated the risk of bias or overestimated the confidence of the results in published SRs, which is com patible with recent articles for other tools."* `p. 1471` [S-14] |
 | **Statistical Accuracy**: do the paper's own reported numbers check out? | 🟢 | Examined 36 passages with 18 scripted checks; nothing to flag. This is not proof the numbers are right. [S-15] |
 | **Ablation Experiment(s)**: does the paper isolate a component's contribution? | 🔴 | Not addressed. Neon and Opus both rate this not-addressed. [S-16] |
 | **Code Quality**: does the released code follow FAIR-software practices? | 🟡 | There is no code repository to assess. [S-17] |

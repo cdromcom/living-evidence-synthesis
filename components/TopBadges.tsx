@@ -813,7 +813,8 @@ export default function TopBadges({ node }: { node: GraphNode }) {
   // paper's own overall reporting practice, not one extracted finding —
   // same "paper-level, read via signalSource" reasoning as Openness/
   // Integrity/Rigor sub-checks above.
-  const spin = getSpinSignal(signalSource);
+  // Hidden for now (JP, 2026-12-07): the Hype/spin quality check is removed from the quality tables; the tags stay in the data. Restore with: const spin = getSpinSignal(signalSource);
+  const spin = null as ReturnType<typeof getSpinSignal>;
   const ablationExperiments = getAblationExperiments(signalSource);
   const statisticalConsistency = getStatisticalConsistency(signalSource);
   const repositoryCheck = getRepositoryCheck(signalSource);
@@ -1087,7 +1088,8 @@ export default function TopBadges({ node }: { node: GraphNode }) {
               : []),
           ],
         },
-        { subgroup: "Interpretation", rows: rigorRow("spin", spin) },
+        // Hidden for now (JP, 2026-12-07): the Hype/spin quality check is removed from the quality tables; the tags stay in the data.
+        // { subgroup: "Interpretation", rows: rigorRow("spin", spin) },
       ],
     },
     {

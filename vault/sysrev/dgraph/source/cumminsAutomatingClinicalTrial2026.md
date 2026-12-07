@@ -286,7 +286,6 @@ cvtNodes:
 | Rigor | **Prompt Engineering** | Level 2: some | rule on TRIPOD 9a and 6c | 9a: Fully reported [S-41]; 6c: Partly reported [S-30] |
 | Transparency | **Effect size** | 🟢 Addressed | two raters | Addressed. *"For the detection of outcome misreporting, RegCheck achieved 85.6% overall accuracy 275 relative to the COMPare reference standard, 95% CI [81.6, 89.2]."* `p. 273` [S-63] |
 | Transparency | **Exact p-values** | 🔴 Not addressed | two raters | Not addressed. Neon and Opus both rate this not-addressed. [S-64] |
-| Integrity | **Hype/spin** | 🟡 Partial | two raters | Partial. *"For detection of outcome misreporting, RegCheck’s overall accuracy ... revised accuracy for outcome misreporting detection was 94.8%."* [S-65] |
 | Integrity | **Ethical Approval** | ✅ Fully reported | TRIPOD-LLM table, item 13 | Same value as TRIPOD-LLM item 13 [S-46] |
 | Integrity | **Funding Disclosure** | ✅ Fully reported | TRIPOD-LLM table, item 14a | Same value as TRIPOD-LLM item 14a [S-47] |
 | Integrity | **Conflicts of Interest** | ✅ Fully reported | TRIPOD-LLM table, item 14b | Same value as TRIPOD-LLM item 14b [S-48] |
@@ -328,7 +327,6 @@ cvtNodes:
 | **Sample Size Justification**: does the paper give any justification for the sample size it used? | 🟢 | Justified. *"The original COMPare Trials project examined 67 clinical trials. As registered, we used five 135 trials as material for the workflow development of the RegCheck pipeline (Reports 5, 6, 35 ..."* `p. 120` [S-11] |
 | **Uncertainty Intervals**: are point estimates accompanied by an interval (confidence, prediction, credibility)? | 🟢 | Addressed. *"Unless otherwise specified, all estimates are reported with 95% confidence intervals 207 obtained from cluster bootstrapping at the paper-level."* `p. 204` [S-12] |
 | **Chance-Corrected Metrics**: does agreement or accuracy correct for chance? | 🔴 | Not addressed. Neon and Opus both rate this not-addressed. [S-13] |
-| **Hype/spin**: are null or negative findings framed plainly? | 🟡 | Partial. *"For detection of outcome misreporting, RegCheck’s overall accuracy ... revised accuracy for outcome misreporting detection was 94.8%."* [S-14] |
 | **Statistical Accuracy**: do the paper's own reported numbers check out? | 🟡 | Examined 59 passages with 18 scripted checks; 1 clue for a person. [S-15] |
 | **Ablation Experiment(s)**: does the paper isolate a component's contribution? | 🟡 | Partial. *"We noted that most of the observed disagreements ... and 63) with a substantial number of outcomes."* [S-16] |
 | **Code Quality**: does the released code follow FAIR-software practices? | 🟡 | There is no code repository to assess. [S-17] |
