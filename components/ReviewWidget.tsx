@@ -315,7 +315,7 @@ export default function ReviewWidget({ nodeId, nodeTitle }: { nodeId: string; no
             {!loadingReviews && !loadError ? ` (${reviews.length})` : ""}
           </h3>
           {viewMissing && (
-            <p className="mt-1 text-xs text-muted-ink">Other reviewers&apos; verdicts will appear here once the site&apos;s review list is switched on.</p>
+            <p className="mt-1 text-xs text-muted-ink">Other reviewers’ verdicts will appear here once the site’s review list is switched on.</p>
           )}
           {loadingReviews ? (
             <p role="status" className="mt-2 text-xs text-muted-ink">

@@ -45,9 +45,9 @@ const STEPS = [
     body: (
       <>
         Wire the node into the graph with Obsidian <code>[[wikilinks]]</code>{" "}
-        in the appropriate section (e.g. a Claim&apos;s &quot;Supporting
-        Evidence&quot; heading, an Evidence node&apos;s &quot;Caveats&quot;
-        heading). This is what this site&apos;s build step parses into typed
+        in the appropriate section (e.g. a Claim’s “Supporting
+        Evidence” heading, an Evidence node’s “Caveats”
+        heading). This is what this site’s build step parses into typed
         edges.
       </>
     ),
@@ -64,7 +64,7 @@ const STEPS = [
         <a href="/review" className="text-forest">
           review
         </a>{" "}
-        layer instead. Sign in and leave a verdict on any node&apos;s page.)
+        layer instead. Sign in and leave a verdict on any node’s page.)
       </>
     ),
   },
@@ -72,7 +72,7 @@ const STEPS = [
     title: "Rebuild",
     body: (
       <>
-        Re-run this site&apos;s parser (
+        Re-run this site’s parser (
         <code>node scripts/build-graph.mjs</code>) against the updated vault
         to regenerate the graph data and pick up the new node and its edges.
       </>
@@ -88,7 +88,7 @@ export default function ContributePage() {
           Add a node to the graph
         </h1>
         <p className="max-w-[65ch] text-muted-ink">
-          Sign in with GitHub, draft a node below, and we&apos;ll fork this
+          Sign in with GitHub, draft a node below, and we’ll fork this
           repo into your account and commit your draft on a branch for you.
           You review and open the pull request yourself on GitHub; nothing
           is published without that final click.

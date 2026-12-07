@@ -24,7 +24,7 @@ export default function PromptTacticsPage() {
         left untouched, are visible at once.
       </p>
       <p className="mt-4 max-w-[70ch] border-t border-border pt-3 font-mono text-xs leading-relaxed text-muted-ink">
-        Coded by hand from each source&apos;s TRIPOD-LLM item 9a (prompt design), 6c (inference
+        Coded by hand from each source’s TRIPOD-LLM item 9a (prompt design), 6c (inference
         settings) and 6d (output), cross-checked against its Methods section. Quotes are verbatim.
         Coding is conservative: a tactic is marked only where the source states it, so &ldquo;not
         used&rdquo; and &ldquo;not reported&rdquo; collapse into the same mark. Click any source for

@@ -17,10 +17,8 @@ export default function HomePage() {
   return (
     <main id="main-content" tabIndex={-1} className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
       <section className="max-w-3xl">
-        <p className="mb-3 text-sm font-medium text-forest">Overarching research question</p>
         <h1 className="text-4xl font-semibold leading-[1.1] tracking-[-0.025em] sm:text-5xl">
-          How accurately, quickly and cost-effectively can AI models evaluate
-          scholarly work in benchmarks?
+          How well can AI models evaluate scholarly research?
         </h1>
         <div className="mt-6 flex flex-wrap gap-3">
           <Link

@@ -130,7 +130,7 @@ export default function ContributeForm() {
         <p className="mt-1.5 max-w-[60ch] text-sm text-muted-ink">
           Your draft is on a branch in your fork. Open the pull request to
           finish: review the diff, add a description if you like, and click
-          &quot;Create pull request&quot; on GitHub.
+          “Create pull request” on GitHub.
         </p>
         <a
           href={result.compareUrl}
