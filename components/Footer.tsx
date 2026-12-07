@@ -20,14 +20,10 @@ export default function Footer() {
     <footer className="mt-20 border-t border-border bg-paper">
       <div className="mx-auto flex max-w-6xl flex-col gap-4 px-4 py-10 text-sm text-muted-ink sm:flex-row sm:items-start sm:justify-between sm:px-6">
         <div className="max-w-md space-y-2">
-          <p className="font-heading text-base font-semibold text-ink">
-            Living Evidence Synthesis
-          </p>
           <p>
             A living, human-AI synthesis of the evidence on whether LLMs can
             be used for scientific peer review and evidence appraisal,
-            published as a discourse graph. Every question, claim, evidence
-            item, caveat, and source is its own addressable, citable node.
+            published as a discourse graph.
           </p>
         </div>
 
@@ -35,14 +31,15 @@ export default function Footer() {
           <Link href="/about" className="py-0.5 transition-colors hover:text-ink">
             What is a discourse graph?
           </Link>
+          {/* Hidden for now (JP, 2026-12-07). Restore by uncommenting.
           <Link href="/pipeline" className="transition-colors hover:text-ink">
             Data pipeline
-          </Link>
+          </Link> */}
           <Link href="/nodes" className="transition-colors hover:text-ink">
             Browse all nodes
           </Link>
           <Link href="/graph" className="transition-colors hover:text-ink">
-            Graph topology
+            Discourse graph
           </Link>
           <a
             href={METHOD_SOURCE_URL}
@@ -60,7 +57,7 @@ export default function Footer() {
             className="inline-flex items-center gap-1.5 transition-colors hover:text-ink"
           >
             <GithubIcon className="h-3.5 w-3.5" />
-            Report a problem or request removal<span className="sr-only"> (GitHub issues, opens in a new tab)</span>
+            Suggest Edit<span className="sr-only"> (GitHub issues, opens in a new tab)</span>
           </a>
         </nav>
       </div>
