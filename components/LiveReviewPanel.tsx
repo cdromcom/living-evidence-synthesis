@@ -91,16 +91,16 @@ export default function LiveReviewPanel() {
             <caption className="sr-only">Live review submissions, newest first</caption>
             <thead>
               <tr className="bg-muted-surface">
-                <th scope="col" className="p-3 text-left text-xs font-semibold uppercase tracking-wide text-muted-ink">
+                <th scope="col" className="p-3 text-left text-xs font-semibold text-muted-ink">
                   Node
                 </th>
-                <th scope="col" className="p-3 text-left text-xs font-semibold uppercase tracking-wide text-muted-ink">
+                <th scope="col" className="p-3 text-left text-xs font-semibold text-muted-ink">
                   Category and verdict
                 </th>
-                <th scope="col" className="p-3 text-left text-xs font-semibold uppercase tracking-wide text-muted-ink">
+                <th scope="col" className="p-3 text-left text-xs font-semibold text-muted-ink">
                   Reviewer
                 </th>
-                <th scope="col" className="p-3 text-left text-xs font-semibold uppercase tracking-wide text-muted-ink">
+                <th scope="col" className="p-3 text-left text-xs font-semibold text-muted-ink">
                   Note
                 </th>
               </tr>

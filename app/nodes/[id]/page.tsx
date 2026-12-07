@@ -237,13 +237,13 @@ export default async function NodeDetailPage({
         <aside aria-label="Review and connections" className="space-y-8">
           <ReviewWidget nodeId={node.id} nodeTitle={displayTitle} />
           <div>
-            <h2 className="mb-2 border-b border-border pb-1.5 text-xs font-semibold uppercase tracking-wide text-ink/70">
+            <h2 className="mb-2 border-b border-border pb-1.5 text-xs font-semibold text-ink/70">
               Inbound <span className="text-muted-ink">({inbound.length})</span>
             </h2>
             <EdgeGroups edges={inbound} otherEnd="from" />
           </div>
           <div>
-            <h2 className="mb-2 border-b border-border pb-1.5 text-xs font-semibold uppercase tracking-wide text-ink/70">
+            <h2 className="mb-2 border-b border-border pb-1.5 text-xs font-semibold text-ink/70">
               Outbound <span className="text-muted-ink">({outbound.length})</span>
             </h2>
             <EdgeGroups edges={outbound} otherEnd="to" />
@@ -263,7 +263,7 @@ export default async function NodeDetailPage({
 
           {hasReferences && (
             <div className="space-y-1">
-              <h2 className="text-xs font-semibold uppercase tracking-wide text-ink/70">
+              <h2 className="text-xs font-semibold text-ink/70">
                 References
               </h2>
               {/* Footer text is capped at 40% of the page width — these are short

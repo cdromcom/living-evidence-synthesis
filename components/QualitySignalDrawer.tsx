@@ -98,7 +98,7 @@ function VerifierChecks({ checks }: { checks: SignalSection["checks"] }) {
   if (checks.length === 0) return null;
   return (
     <div className="mt-3">
-      <h4 className="text-xs font-semibold uppercase tracking-wide text-muted-ink">Verifier checks</h4>
+      <h4 className="text-xs font-semibold text-muted-ink">Verifier checks</h4>
       <ul className="mt-1">
         {checks.map((c, i) => (
           <li key={`${c.verifier}-${i}`} className="py-0.5">
@@ -132,7 +132,7 @@ function Section({ section, showHeading }: { section: SignalSection; showHeading
 
       {section.toolChecks.length > 0 && (
         <div className="mt-3">
-          <h4 className="text-xs font-semibold uppercase tracking-wide text-muted-ink">Tool checks</h4>
+          <h4 className="text-xs font-semibold text-muted-ink">Tool checks</h4>
           <ul>
             {section.toolChecks.map((t) => (
               <ToolCheckItem key={t.id} check={t} />
@@ -204,19 +204,19 @@ function TripodBody({ tripod }: { tripod: NonNullable<RowDetail["tripod"]> }) {
       </p>
       {todo.length > 0 && (
         <>
-          <h3 className="mt-4 text-xs font-semibold uppercase tracking-wide text-muted-ink">Partial or not reported</h3>
+          <h3 className="mt-4 text-xs font-semibold text-muted-ink">Partial or not reported</h3>
           <ul>{todo.map((i) => <TripodItem key={i.id} item={i} />)}</ul>
         </>
       )}
       {fully.length > 0 && (
         <>
-          <h3 className="mt-4 text-xs font-semibold uppercase tracking-wide text-muted-ink">Fully reported</h3>
+          <h3 className="mt-4 text-xs font-semibold text-muted-ink">Fully reported</h3>
           <ul>{fully.map((i) => <TripodItem key={i.id} item={i} />)}</ul>
         </>
       )}
       {na.length > 0 && (
         <details className="mt-4">
-          <summary className="cursor-pointer text-xs font-semibold uppercase tracking-wide text-muted-ink">
+          <summary className="cursor-pointer text-xs font-semibold text-muted-ink">
             Not applicable ({na.length})
           </summary>
           <ul>{na.map((i) => <TripodItem key={i.id} item={i} />)}</ul>

@@ -125,7 +125,7 @@ function MiniCard({
 }) {
   const body = (
     <>
-      <div className="flex items-center gap-1.5 text-[0.625rem] font-semibold uppercase tracking-wide text-muted-ink">
+      <div className="flex items-center gap-1.5 text-[0.625rem] font-semibold text-muted-ink">
         {icon}
         {title}
       </div>

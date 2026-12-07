@@ -17,10 +17,8 @@ export default function HomePage() {
   return (
     <main id="main-content" tabIndex={-1} className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
       <section className="max-w-3xl">
-        <p className="mono mb-3 text-xs uppercase tracking-wide text-muted-ink">
-          LIVES · Overarching research question
-        </p>
-        <h1 className="text-3xl font-semibold leading-tight sm:text-4xl">
+        <p className="mb-3 text-sm font-medium text-forest">Overarching research question</p>
+        <h1 className="text-4xl font-semibold leading-[1.1] tracking-[-0.025em] sm:text-5xl">
           How accurately, quickly and cost-effectively can AI models evaluate
           scholarly work in benchmarks?
         </h1>
@@ -40,29 +38,31 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="mt-14">
-        <h2 className="text-sm font-semibold uppercase tracking-wide text-muted-ink">
-          Corpus at a glance
+      <section className="mt-14" aria-labelledby="corpus-heading">
+        <h2 id="corpus-heading" className="text-base font-semibold">
+          What the graph holds
         </h2>
-        <div className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
+        <p className="mt-1 text-sm text-muted-ink">
+          Each level supports the one before it: evidence backs claims, claims answer questions, and caveats qualify evidence.
+        </p>
+        <ul className="mt-4 grid grid-cols-2 border-y border-border sm:grid-cols-5">
           {statTiles.map(({ type, description }) => (
-            <Link
-              key={type}
-              href={`/nodes?type=${type}`}
-              className="rounded-lg border border-border bg-card p-4 transition-colors hover:border-forest/40"
-            >
-              <div className="mb-2">
+            <li key={type} className="border-b border-border odd:border-r sm:border-b-0 sm:border-r sm:last:border-r-0">
+              <Link
+                href={`/nodes?type=${type}`}
+                className="block h-full px-4 py-4 transition-colors hover:bg-secondary-surface"
+              >
                 <NodeTypeBadge type={type} />
-              </div>
-              <div className="mono text-2xl font-semibold">{counts[type]}</div>
-              <div className="mt-1 text-xs text-muted-ink">{description}</div>
-            </Link>
+                <div className="mt-3 font-heading text-4xl font-semibold leading-none">{counts[type]}</div>
+                <div className="mt-2 text-sm text-muted-ink">{description}</div>
+              </Link>
+            </li>
           ))}
-        </div>
+        </ul>
       </section>
 
       <section className="mt-14">
-        <h2 className="text-sm font-semibold uppercase tracking-wide text-muted-ink">
+        <h2 className="text-sm font-semibold text-muted-ink">
           Best-supported claims
         </h2>
         <p className="mt-1 text-sm text-muted-ink">

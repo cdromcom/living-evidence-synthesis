@@ -206,7 +206,7 @@ export default function EvidenceQualityTable({ rows }: { rows: QualityRow[] }) {
       {pickerOpen && (
         <div className="mt-3 space-y-3 rounded-md border border-border bg-card p-4">
           <div>
-            <p className="text-xs font-semibold uppercase tracking-wide text-muted-ink">Identity</p>
+            <p className="text-xs font-semibold text-muted-ink">Identity</p>
             <div className="mt-1.5 flex flex-wrap gap-x-4 gap-y-1.5">
               <label className="flex items-center gap-1.5 text-xs text-ink/80">
                 <input
@@ -221,7 +221,7 @@ export default function EvidenceQualityTable({ rows }: { rows: QualityRow[] }) {
           </div>
           {QUALITY_COLUMN_GROUPS.map((group) => (
             <div key={group}>
-              <p className="text-xs font-semibold uppercase tracking-wide text-muted-ink">{group}</p>
+              <p className="text-xs font-semibold text-muted-ink">{group}</p>
               <div className="mt-1.5 flex flex-wrap gap-x-4 gap-y-1.5">
                 {QUALITY_COLUMNS.filter((c) => c.group === group).map((c) => (
                   <label key={c.id} className="flex items-center gap-1.5 text-xs text-ink/80">
@@ -244,7 +244,7 @@ export default function EvidenceQualityTable({ rows }: { rows: QualityRow[] }) {
         <table className="w-full min-w-[720px] border-collapse text-sm">
           <caption className="sr-only">Evidence quality signals by evidence node</caption>
           <thead>
-            <tr className="border-b border-border text-left text-xs uppercase tracking-wide text-muted-ink">
+            <tr className="border-b border-border text-left text-xs text-muted-ink">
               <th scope="col" className="py-2 pr-4 align-bottom">
                 <button
                   type="button"

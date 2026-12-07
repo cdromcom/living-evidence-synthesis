@@ -24,14 +24,14 @@ export default function ReviewPage() {
       </p>
 
       <section className="mt-8">
-        <h2 className="text-sm font-semibold uppercase tracking-wide text-muted-ink">
+        <h2 className="text-sm font-semibold text-muted-ink">
           Live review submissions
         </h2>
         <LiveReviewPanel />
       </section>
 
       <section className="mt-10">
-        <h2 className="text-sm font-semibold uppercase tracking-wide text-muted-ink">
+        <h2 className="text-sm font-semibold text-muted-ink">
           Curation status by node type
         </h2>
         <div className="mt-3 overflow-x-auto rounded-lg border border-border" tabIndex={0} role="region" aria-label="Curation status table">
@@ -39,19 +39,19 @@ export default function ReviewPage() {
             <caption className="sr-only">Number of nodes by type and curation status</caption>
             <thead>
               <tr className="bg-muted-surface">
-                <th scope="col" className="p-3 text-left text-xs font-semibold uppercase tracking-wide text-muted-ink">
+                <th scope="col" className="p-3 text-left text-xs font-semibold text-muted-ink">
                   Type
                 </th>
                 {allStatuses.map((s) => (
                   <th
                     scope="col"
                     key={s}
-                    className="p-3 text-left text-xs font-semibold uppercase tracking-wide text-muted-ink"
+                    className="p-3 text-left text-xs font-semibold text-muted-ink"
                   >
                     {s}
                   </th>
                 ))}
-                <th scope="col" className="p-3 text-left text-xs font-semibold uppercase tracking-wide text-muted-ink">
+                <th scope="col" className="p-3 text-left text-xs font-semibold text-muted-ink">
                   Total
                 </th>
               </tr>
@@ -98,7 +98,7 @@ export default function ReviewPage() {
       </section>
 
       <section className="mt-10">
-        <h2 className="text-sm font-semibold uppercase tracking-wide text-muted-ink">
+        <h2 className="text-sm font-semibold text-muted-ink">
           Review verdict vocabulary
         </h2>
         <p className="mt-1 max-w-[65ch] text-sm text-muted-ink">

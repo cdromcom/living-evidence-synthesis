@@ -97,7 +97,7 @@ export default function PromptTacticsExplorer({ rows }: { rows: PromptTactics[] 
         </p>
 
         <div className="mt-4 flex flex-wrap items-center gap-1.5">
-          <span className="mr-1 font-mono text-[0.625rem] uppercase tracking-wide text-muted-ink">
+          <span className="mr-1 font-mono text-[0.625rem] text-muted-ink">
             Filter
           </span>
           {PROMPT_DIMENSIONS.map((d) => {
@@ -146,14 +146,14 @@ export default function PromptTacticsExplorer({ rows }: { rows: PromptTactics[] 
             <caption className="sr-only">Prompt tactics used by each source paper</caption>
             <thead>
               <tr className="bg-muted-surface">
-                <th scope="col" className="sticky left-0 z-10 bg-muted-surface px-4 py-2 text-left font-mono text-[0.625rem] uppercase tracking-wide text-muted-ink">
+                <th scope="col" className="sticky left-0 z-10 bg-muted-surface px-4 py-2 text-left font-mono text-[0.625rem] text-muted-ink">
                   Source
                 </th>
                 {PROMPT_DIMENSIONS.map((d) => (
                   <th
                     scope="col"
                     key={d.key}
-                    className={`px-1.5 py-2 text-center align-bottom font-mono text-[0.625rem] font-medium uppercase leading-tight tracking-wide text-muted-ink ${
+                    className={`px-1.5 py-2 text-center align-bottom font-mono text-[0.625rem] font-medium leading-tight tracking-wide text-muted-ink ${
                       d.group !== "shot" && PROMPT_DIMENSIONS.find((x) => x.group === d.group)?.key === d.key
                         ? "border-l border-border"
                         : ""
@@ -186,7 +186,7 @@ export default function PromptTacticsExplorer({ rows }: { rows: PromptTactics[] 
                       </button>
                       {isOpen && (
                         <div className="mt-2 max-w-[52ch] space-y-2 border-l-2 border-forest pl-3">
-                          <p className="font-mono text-[0.625rem] uppercase tracking-wide text-muted-ink">
+                          <p className="font-mono text-[0.625rem] text-muted-ink">
                             {r.prompts.length === 1
                               ? "1 prompt reported"
                               : `${r.prompts.length} prompts reported`}
@@ -194,7 +194,7 @@ export default function PromptTacticsExplorer({ rows }: { rows: PromptTactics[] 
                           <ul className="space-y-2.5">
                             {r.prompts.map((f, i) => (
                               <li key={`${f.item}-${i}`}>
-                                <p className="font-mono text-[0.5625rem] uppercase tracking-wide text-muted-ink">
+                                <p className="font-mono text-[0.5625rem] text-muted-ink">
                                   {f.label}
                                   <span className="ml-1.5 text-border">TRIPOD {f.item}</span>
                                 </p>
