@@ -99,10 +99,6 @@ export default function AboutPage() {
           scholarly work in benchmarks. The answer is published as a discourse graph: every question, claim, piece of
           evidence, caveat and source paper has its own page that you can cite and link to.
         </p>
-        <p className="mt-4 max-w-[62ch] rounded-md border-l-4 border-forest bg-secondary-surface px-4 py-3 text-sm">
-          <strong>Status: test, not validated.</strong> AI models wrote these pages and a person has not yet read all
-          of them. Check a finding against its quote and page number before you rely on it.
-        </p>
       </header>
 
       <section className="mt-14" aria-labelledby="how-heading">
