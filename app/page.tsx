@@ -18,33 +18,12 @@ export default function HomePage() {
     <main id="main-content" tabIndex={-1} className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
       <section className="max-w-3xl">
         <p className="mono mb-3 text-xs uppercase tracking-wide text-muted-ink">
-          Living evidence synthesis
+          LIVES · Overarching research question
         </p>
         <h1 className="text-3xl font-semibold leading-tight sm:text-4xl">
-          Can LLMs be used for peer review and evidence appraisal of
-          scientific literature?
+          How accurately, quickly and cost-effectively can AI models evaluate
+          scholarly work in benchmarks?
         </h1>
-        <p className="mt-5 max-w-[65ch] text-[1.05rem] leading-relaxed text-ink/90">
-          This site renders a discourse graph: Questions, Claims, Evidence,
-          Caveats, Sources, and cross-paper Evidence Patterns, extracted from
-          a curated Obsidian vault surveying the literature on LLM-assisted
-          peer review, risk-of-bias assessment, novelty evaluation, and
-          related evidence-appraisal tasks. The extraction methodology
-          (node types, verbatim-grounding rules, review verdict vocabulary,
-          and the propose-then-commit human-AI workflow) follows the{" "}
-          <a
-            className="text-forest"
-            href="https://github.com/oasisresearchlab/language-and-health-open-synthesis/blob/review-app-prototype/discourse-extraction/node-spec.md"
-            target="_blank"
-            rel="noreferrer"
-          >
-            discourse-extraction node spec
-          </a>{" "}
-          from the oasisresearchlab language-and-health-open-synthesis
-          project; this corpus applies it to a new topic (LLMs for scientific
-          peer review) and adds a sixth node type, Evidence Patterns, for
-          findings that recur across independent papers.
-        </p>
         <div className="mt-6 flex flex-wrap gap-3">
           <Link
             href="/graph"

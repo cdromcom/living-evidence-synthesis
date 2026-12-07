@@ -41,7 +41,7 @@ export default function Header() {
           className="flex min-w-0 items-center gap-2 font-heading text-base font-semibold tracking-tight"
         >
           <Turtle className="h-5 w-5 shrink-0 text-forest" aria-hidden />
-          <span className="truncate">Living Evidence Synthesis</span>
+          <span>LIVES</span>
         </Link>
 
         <nav aria-label="Main" className="hidden items-center gap-5 whitespace-nowrap text-sm text-muted-ink min-[1180px]:flex">
