@@ -3,7 +3,7 @@ import { ALL_NODES } from "@/lib/data";
 
 import { SITE_URL } from "@/lib/site";
 
-const PAGES = ["", "/graph", "/narratives", "/nodes", "/quality", "/prompts", "/review", "/contribute", "/pipeline", "/about"];
+const PAGES = ["", "/graph", "/synthesis", "/narratives", "/nodes", "/quality", "/prompts", "/review", "/contribute", "/pipeline", "/about"];
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
