@@ -16,7 +16,8 @@ import ReviewWidget from "@/components/ReviewWidget";
 import NodeArticle from "@/components/NodeArticle";
 import SourceToc from "@/components/SourceToc";
 import TopBadges from "@/components/TopBadges";
-import SourceCredibility from "@/components/SourceCredibility";
+// Hidden for now (JP, 2026-12-07); restore together with the <SourceCredibility> block below.
+// import SourceCredibility from "@/components/SourceCredibility";
 import SourceCitation from "@/components/SourceCitation";
 import PromptDetail from "@/components/PromptDetail";
 import { promptBlockHtml } from "@/lib/promptBlock";
@@ -198,7 +199,9 @@ export default async function NodeDetailPage({
       <CaveatMeta severity={caveatSeverity} caveatType={caveatType} />
 
       <TopBadges node={node} />
+      {/* Hidden for now (JP, 2026-12-07): the Altmetric, Current status, Open peer review and PubPeer cards are not complete. Restore by uncommenting this block and the import at the top.
       <SourceCredibility node={node} />
+      */}
 
       {/* What the paper actually typed at the model, on demand. On a Source
           page these are its own; on an Evidence page they come from the paper
