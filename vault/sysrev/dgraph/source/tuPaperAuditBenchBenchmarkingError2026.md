@@ -381,7 +381,6 @@ cvtNodes:
 | Rigor | **Prompt Engineering** | Level 2: some | rule on TRIPOD 9a and 6c | 9a: Fully reported [S-41]; 6c: Partly reported [S-30] |
 | Transparency | **Effect size** | 🟡 Partial | two raters | Partial. *"For each error category, we report the number ... and its probability in non-decreasing reviews."* [S-63] |
 | Transparency | **Exact p-values** | 🔴 Not addressed | two raters | Not addressed. Neon and Opus both rate this not-addressed. [S-64] |
-| Integrity | **Hype/spin** | 🟡 Partial | two raters | Partial. *"Conditioning review generation on explicit, manuscript-grounded error evidence produces more conservative and discriminative assessments that align more closely with human judgments than ..."* `p. 1` [S-65] |
 | Integrity | **Ethical Approval** | ✅ Fully reported | TRIPOD-LLM table, item 13 | Same value as TRIPOD-LLM item 13 [S-46] |
 | Integrity | **Funding Disclosure** | ✅ Fully reported | TRIPOD-LLM table, item 14a | Same value as TRIPOD-LLM item 14a [S-47] |
 | Integrity | **Conflicts of Interest** | ❌ Not reported | TRIPOD-LLM table, item 14b | Same value as TRIPOD-LLM item 14b [S-48] |
@@ -423,7 +422,6 @@ cvtNodes:
 | **Sample Size Justification**: does the paper give any justification for the sample size it used? | 🟢 | Justified. *"This subset provides enough variation across papers and synthesis models while keeping longcontext evaluation tractable."* `p. 6` [S-11] |
 | **Uncertainty Intervals**: are point estimates accompanied by an interval (confidence, prediction, credibility)? | 🟡 | Partial. *"Bars show mean and standard deviation across data synthesized by eight models; * denotes text-only inputs without visual content."* `p. 6` [S-12] |
 | **Chance-Corrected Metrics**: does agreement or accuracy correct for chance? | 🔴 | Not addressed. Neon and Opus both rate this not-addressed. [S-13] |
-| **Hype/spin**: are null or negative findings framed plainly? | 🟡 | Partial. *"Conditioning review generation on explicit, manuscript-grounded error evidence produces more conservative and discriminative assessments that align more closely with human judgments than ..."* `p. 1` [S-14] |
 | **Statistical Accuracy**: do the paper's own reported numbers check out? | 🟢 | Examined 55 passages with 18 scripted checks; nothing to flag. This is not proof the numbers are right. [S-15] |
 | **Ablation Experiment(s)**: does the paper isolate a component's contribution? | 🟢 | Addressed. *"Table 13 varies the precision and conciseness weights while holding all other settings fixed. Performance remains broadly comparable across settings, indicating that the detector is not ..."* `p. 21` [S-16] |
 | **Code Quality**: does the released code follow FAIR-software practices? | 🟡 | https://github.com/TU2021/PaperAudit meets 2 of 6 indicators (public, licence, archived, CITATION.cff, README instructions, release or tag): public, readme_instructions ... [S-17] |

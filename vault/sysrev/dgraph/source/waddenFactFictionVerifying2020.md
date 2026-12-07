@@ -325,7 +325,6 @@ cvtNodes:
 | Rigor | **Prompt Engineering** | Level 2: some | rule on TRIPOD 9a and 6c | 9a: Not applicable [S-41]; 6c: Fully reported [S-30] |
 | Transparency | **Effect size** | 🟢 Addressed | two raters | Addressed. *"leads to relative improvements of 47% on open SentenceSelection+Label, and 28% on open AbstractLabel+Rationale over FEVER alone (Row 6 vs. Row 5)."* `p. 8` [S-63] |
 | Transparency | **Exact p-values** | 🔴 Not addressed | two raters | Not addressed. Neon and Opus both rate this not-addressed. [S-64] |
-| Integrity | **Hype/spin** | 🟡 Partial | two raters | Partial. *"Our results indicate that it is possible to train models for scientific fact-checking and deploy them with reasonable efficacy on real-world claims related to COVID-19."* `p. 9` [S-65] |
 | Integrity | **Ethical Approval** | ❌ Not reported | TRIPOD-LLM table, item 13 | Same value as TRIPOD-LLM item 13 [S-46] |
 | Integrity | **Funding Disclosure** | ✅ Fully reported | TRIPOD-LLM table, item 14a | Same value as TRIPOD-LLM item 14a [S-47] |
 | Integrity | **Conflicts of Interest** | ❌ Not reported | TRIPOD-LLM table, item 14b | Same value as TRIPOD-LLM item 14b [S-48] |
@@ -367,7 +366,6 @@ cvtNodes:
 | **Sample Size Justification**: does the paper give any justification for the sample size it used? | 🟢 | Justified. *"SCIFACT is comparable in size to recent scientific datasets ... SciERC (Luan et al., 2018) has 500 annotated abstracts)."* [S-11] |
 | **Uncertainty Intervals**: are point estimates accompanied by an interval (confidence, prediction, credibility)? | 🟢 | Addressed. *"We evaluate the statistical robustness of our results by generating 10,000 bootstrap-resampled versions of the test set (Dror et al., 2018) and computing the standard deviation of all ..."* `p. 8` [S-12] |
 | **Chance-Corrected Metrics**: does agreement or accuracy correct for chance? | 🟡 | Partial. *"The label agreement is 0.75 Cohen’s κ, comparable with the 0.68 Fleiss’ κ reported in Thorne et al. (2018), and 0.70 Cohen’s κ reported in Hanselowski et al. (2019). To measure rationale ..."* `p. 4` [S-13] |
-| **Hype/spin**: are null or negative findings framed plainly? | 🟡 | Partial. *"Our results indicate that it is possible to train models for scientific fact-checking and deploy them with reasonable efficacy on real-world claims related to COVID-19."* `p. 9` [S-14] |
 | **Statistical Accuracy**: do the paper's own reported numbers check out? | 🟢 | Examined 43 passages with 18 scripted checks; nothing to flag. This is not proof the numbers are right. [S-15] |
 | **Ablation Experiment(s)**: does the paper isolate a component's contribution? | 🟢 | Addressed. *"Table 3: Comparison of different training datasets, encoders, and model inputs for RATIONALESELECTION and LABELPREDICTION, evaluated on the SCIFACT dev set. The claim-only model cannot ..."* `p. 6` [S-16] |
 | **Code Quality**: does the released code follow FAIR-software practices? | 🟡 | https://github.com/allenai/scifact meets 3 of 6 indicators (public, licence, archived, CITATION.cff, README instructions, release or tag): public, archived_with_identifier, readme_instructions ... [S-17] |

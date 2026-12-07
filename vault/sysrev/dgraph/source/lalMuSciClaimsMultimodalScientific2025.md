@@ -363,7 +363,6 @@ cvtNodes:
 | Rigor | **Prompt Engineering** | Level 2: some | rule on TRIPOD 9a and 6c | 9a: Partly reported [S-41]; 6c: Partly reported [S-30] |
 | Transparency | **Effect size** | 🟡 Partial | two raters | Partial. *"There is a notable drop in performance for opensource models (∼0.04-0.16) indicating a weakness in CoT abilities of open-source models for claim verification."* `p. 7` [S-63] |
 | Transparency | **Exact p-values** | 🔴 Not addressed | two raters | Not addressed. Neon and Opus both rate this not-addressed. [S-64] |
-| Integrity | **Hype/spin** | 🟡 Partial | two raters | Partial. *"Our diagnostics show models are bad at localizing correct evidence within figures, struggle with aggregating information across modalities, and often fail to understand basic components of ..."* `p. 1` [S-65] |
 | Integrity | **Ethical Approval** | ❌ Not reported | TRIPOD-LLM table, item 13 | Same value as TRIPOD-LLM item 13 [S-46] |
 | Integrity | **Funding Disclosure** | ✅ Fully reported | TRIPOD-LLM table, item 14a | Same value as TRIPOD-LLM item 14a [S-47] |
 | Integrity | **Conflicts of Interest** | ❌ Not reported | TRIPOD-LLM table, item 14b | Same value as TRIPOD-LLM item 14b [S-48] |
@@ -405,7 +404,6 @@ cvtNodes:
 | **Sample Size Justification**: does the paper give any justification for the sample size it used? | 🔴 | Not justified. *"These experiments are performed over a randomly sampled subset (n=101) of class-balanced data points."* `p. 7` [S-11] |
 | **Uncertainty Intervals**: are point estimates accompanied by an interval (confidence, prediction, credibility)? | 🔴 | Not addressed. Neon and Opus both rate this not-addressed. [S-12] |
 | **Chance-Corrected Metrics**: does agreement or accuracy correct for chance? | 🔴 | Not addressed. *"Therefore, MUSCICLAIMS contains 1515 data points balanced equally across 3 class labels."* `p. 5` [S-13] |
-| **Hype/spin**: are null or negative findings framed plainly? | 🟡 | Partial. *"Our diagnostics show models are bad at localizing correct evidence within figures, struggle with aggregating information across modalities, and often fail to understand basic components of ..."* `p. 1` [S-14] |
 | **Statistical Accuracy**: do the paper's own reported numbers check out? | 🟢 | Examined 14 passages with 18 scripted checks; nothing to flag. This is not proof the numbers are right. [S-15] |
 | **Ablation Experiment(s)**: does the paper isolate a component's contribution? | 🟢 | Addressed. *"Table 4 compares model performance when provided both the figure and its caption, just the caption and just the figure."* `p. 8` [S-16] |
 | **Code Quality**: does the released code follow FAIR-software practices? | 🟡 | There is no code repository to assess. [S-17] |

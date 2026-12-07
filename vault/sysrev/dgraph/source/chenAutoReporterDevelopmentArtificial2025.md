@@ -285,7 +285,6 @@ cvtNodes:
 | Rigor | **Prompt Engineering** | Level 2: some | rule on TRIPOD 9a and 6c | 9a: Partly reported [S-41]; 6c: Partly reported [S-30] |
 | Transparency | **Effect size** | 🟡 Partial | two raters | Partial. *"The o3-mini LLM also performed comparably to the o1 LLM (90.09% vs. 91.65% accuracy) at substantially lower cost (US$0.68 vs. US$5.72)."* `p. 5` [S-63] |
 | Transparency | **Exact p-values** | 🔴 Not addressed | two raters | Not addressed. Neon and Opus both rate this not-addressed. [S-64] |
-| Integrity | **Hype/spin** | 🟡 Partial | two raters | Partial. *"In this study aimed to design AutoReporter, an LLM-based tool for automated research reporting guideline assessment, we observed that 1) zero-shot with no RAG retrieval achieves superior ..."* `p. 5` [S-65] |
 | Integrity | **Ethical Approval** | ✅ Fully reported | TRIPOD-LLM table, item 13 | Same value as TRIPOD-LLM item 13 [S-46] |
 | Integrity | **Funding Disclosure** | ✅ Fully reported | TRIPOD-LLM table, item 14a | Same value as TRIPOD-LLM item 14a [S-47] |
 | Integrity | **Conflicts of Interest** | ✅ Fully reported | TRIPOD-LLM table, item 14b | Same value as TRIPOD-LLM item 14b [S-48] |
@@ -327,7 +326,6 @@ cvtNodes:
 | **Sample Size Justification**: does the paper give any justification for the sample size it used? | 🔴 | Not justified. Neon and Opus both rate this not-justified. [S-11] |
 | **Uncertainty Intervals**: are point estimates accompanied by an interval (confidence, prediction, credibility)? | 🟢 | Addressed. *"CONSORT Accuracy 84.630 (81.392 - 87.868) 80.535 (77.678 - 83.392) 91.650 (88.369 - 94.931) 90.090 (87.204 - 92.976) N.R."* `p. 12` [S-12] |
 | **Chance-Corrected Metrics**: does agreement or accuracy correct for chance? | 🟡 | Partial. *"AutoReporter achieved over 90% accuracy in 8 of 10 reviews and substantial agreement with human raters (Cohen’s κ>0.6) in 9 of 10 reviews (Table 2), with an overall weighted mean accuracy ..."* `p. 5` [S-13] |
-| **Hype/spin**: are null or negative findings framed plainly? | 🟡 | Partial. *"In this study aimed to design AutoReporter, an LLM-based tool for automated research reporting guideline assessment, we observed that 1) zero-shot with no RAG retrieval achieves superior ..."* `p. 5` [S-14] |
 | **Statistical Accuracy**: do the paper's own reported numbers check out? | 🟡 | Examined 43 passages with 18 scripted checks; 2 clues for a person. [S-15] |
 | **Ablation Experiment(s)**: does the paper isolate a component's contribution? | 🟢 | Addressed. *"On the CONSORT Validate set (n=20), we evaluated eight combinations of prompt design (zero-shot, few-shot) and RAG retrieval methods (no retrieval, contextual retrieval, BM25S retrieval ..."* `p. 4` [S-16] |
 | **Code Quality**: does the released code follow FAIR-software practices? | 🟡 | https://github.com/davidchen0420/AutoReporter-Data meets 2 of 6 indicators (public, licence, archived, CITATION.cff, README instructions, release or tag): public, licence ... [S-17] |

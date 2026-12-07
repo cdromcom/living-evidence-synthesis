@@ -186,7 +186,8 @@ const RIGOR_CHECK_DEFS_RAW: { id: string; label: string; group: string; getter: 
   { id: "confidence-intervals", label: "Confidence Intervals", group: "Rigor — Analyses", getter: getConfidenceIntervals },
   { id: "multiple-comparisons", label: "Multiple-Comparisons Correction", group: "Rigor — Analyses", getter: getMultipleComparisonsCorrection },
   { id: "chance-corrected-metrics", label: "Chance-Corrected Metrics", group: "Rigor — Analyses", getter: getChanceCorrectedMetrics },
-  { id: "spin", label: "spin", group: "Rigor — Interpretation", getter: getSpinSignal },
+  // Hidden for now (JP, 2026-12-07): the Hype/spin quality check is removed from the quality tables; the tags stay in the data.
+  // { id: "spin", label: "spin", group: "Rigor — Interpretation", getter: getSpinSignal },
 ];
 
 // Row names come from the vault registry (see lib/qualityLabels.ts).

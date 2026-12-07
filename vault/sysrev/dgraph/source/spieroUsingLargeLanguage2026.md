@@ -342,7 +342,6 @@ cvtNodes:
 | Rigor | **Prompt Engineering** | Level 2: some | rule on TRIPOD 9a and 6c | 9a: Fully reported [S-41]; 6c: Partly reported [S-30] |
 | Transparency | **Effect size** | 🟢 Addressed | two raters | Addressed. *"Gemini-2.5-pro performed best with an average F -score of 0.74 (IQR: 0.66—0.91), followed by GPT-5 with an average F -score of 0.73 (IQR: 0.64—0.91) and Gemma3 with an average F -score of ..."* `p. 4` [S-63] |
 | Transparency | **Exact p-values** | 🔴 Not addressed | two raters | Not addressed. Neon and Opus both rate this not-addressed. [S-64] |
-| Integrity | **Hype/spin** | 🟡 Partial | two raters | Partial. *"By assisting in the reporting quality and adherence scoring, the time spent on adherence assessments can be drastically decreased, and thereby reporting in the literature can be improved."* `p. 1` [S-65] |
 | Integrity | **Ethical Approval** | ❌ Not reported | TRIPOD-LLM table, item 13 | Same value as TRIPOD-LLM item 13 [S-46] |
 | Integrity | **Funding Disclosure** | ✅ Fully reported | TRIPOD-LLM table, item 14a | Same value as TRIPOD-LLM item 14a [S-47] |
 | Integrity | **Conflicts of Interest** | ✅ Fully reported | TRIPOD-LLM table, item 14b | Same value as TRIPOD-LLM item 14b [S-48] |
@@ -384,7 +383,6 @@ cvtNodes:
 | **Sample Size Justification**: does the paper give any justification for the sample size it used? | 🟢 | Justified. *"We retrieved a convenience sample of 154 available papers in which the TRIPOD checklist had been manually, double-reviewer scored in a previously published systematic review [22]. However ..."* `p. 3` [S-11] |
 | **Uncertainty Intervals**: are point estimates accompanied by an interval (confidence, prediction, credibility)? | 🔴 | Not addressed. *"Gemini-2.5-pro performed best with an average F -score of 0.74 (IQR: 0.66—0.91), followed by GPT-5 with an average F -score of 0.73 (IQR: 0.64—0.91) and Gemma3 with an average F -score of ..."* `p. 4` [S-12] |
 | **Chance-Corrected Metrics**: does agreement or accuracy correct for chance? | 🟡 | Partial. *"This baseline uses the event rate of each subitem (ie, the proportion of times across papers that the subitem was ‘‘reported’’) and randomly assigns that proportion of papers a score of 1."* `p. 3` [S-13] |
-| **Hype/spin**: are null or negative findings framed plainly? | 🟡 | Partial. *"By assisting in the reporting quality and adherence scoring, the time spent on adherence assessments can be drastically decreased, and thereby reporting in the literature can be improved."* `p. 1` [S-14] |
 | **Statistical Accuracy**: do the paper's own reported numbers check out? | 🟡 | Examined 25 passages with 18 scripted checks; 1 clue for a person. [S-15] |
 | **Ablation Experiment(s)**: does the paper isolate a component's contribution? | 🔴 | Not addressed. Neon and Opus both rate this not-addressed. [S-16] |
 | **Code Quality**: does the released code follow FAIR-software practices? | 🟡 | https://github.com/isa%2Dsp/TRIPOD%2Dautomation%2DLLM meets 2 of 6 indicators (public, licence, archived, CITATION.cff, README instructions, release or tag): public, licence ... [S-17] |

@@ -394,7 +394,6 @@ cvtNodes:
 | Rigor | **Prompt Engineering** | Level 2: some | rule on TRIPOD 9a and 6c | 9a: Fully reported [S-41]; 6c: Partly reported [S-30] |
 | Transparency | **Effect size** | 🟢 Addressed | two raters | Addressed. *"For RoB 1, κ ranged from 0.27 (95% CI, 0.07–0.46) for Gemini Flash 2.0 to 0.39 (95% CI, 0.20–0.59) for DeepSeek v3."* `p. 4` [S-63] |
 | Transparency | **Exact p-values** | 🔴 Not addressed | two raters | Not addressed. *"Stuart–Maxwell rejected equality of category proportions for all models (raw and BH-adjusted p < 0.001), indicating a systematic shift toward ‘Some concerns/High’ relative to the gold ..."* `p. 4` [S-64] |
-| Integrity | **Hype/spin** | 🟡 Partial | two raters | Partial. *"None of the evaluated LLMs were sufficiently reliable for fully autonomous RoB assessment. Deep- Seek v3 and ChatGPT o3 approximated human performance best on RoB 1, but RoB 2 rule-in and ..."* `p. 1` [S-65] |
 | Integrity | **Ethical Approval** | ✅ Fully reported | TRIPOD-LLM table, item 13 | Same value as TRIPOD-LLM item 13 [S-46] |
 | Integrity | **Funding Disclosure** | ✅ Fully reported | TRIPOD-LLM table, item 14a | Same value as TRIPOD-LLM item 14a [S-47] |
 | Integrity | **Conflicts of Interest** | ✅ Fully reported | TRIPOD-LLM table, item 14b | Same value as TRIPOD-LLM item 14b [S-48] |
@@ -436,7 +435,6 @@ cvtNodes:
 | **Sample Size Justification**: does the paper give any justification for the sample size it used? | 🟢 | Justified. *"The sample-size calculation (n = 100 trials per RoB version) indicated 80% power to detect a κ difference of 0.15 (α = 0.05)."* `p. 3` [S-11] |
 | **Uncertainty Intervals**: are point estimates accompanied by an interval (confidence, prediction, credibility)? | 🟢 | Addressed. *"All agreement estimates are reported with 95% CIs. To account for clustering within source reviews or meta-analyses, we performed a cluster bootstrap sensitivity analysis and calculated ..."* `p. 3` [S-12] |
 | **Chance-Corrected Metrics**: does agreement or accuracy correct for chance? | 🟢 | Addressed. *"The primary outcome was interobserver reliability, measured with unweighted Cohen κ. As a secondary agreement measure for the primary outcome, we also calculated the Gwet secondorder ..."* `p. 3` [S-13] |
-| **Hype/spin**: are null or negative findings framed plainly? | 🟡 | Partial. *"None of the evaluated LLMs were sufficiently reliable for fully autonomous RoB assessment. Deep- Seek v3 and ChatGPT o3 approximated human performance best on RoB 1, but RoB 2 rule-in and ..."* `p. 1` [S-14] |
 | **Statistical Accuracy**: do the paper's own reported numbers check out? | 🟡 | Examined 119 passages with 18 scripted checks; 1 clue for a person. [S-15] |
 | **Ablation Experiment(s)**: does the paper isolate a component's contribution? | 🟢 | Addressed. *"A sensitivity analysis addressed model limitations in extracting trial protocols by imputing gold-standard Domain 5 (Selective outcome reporting) values when protocols were unavailable, and ..."* `p. 4` [S-16] |
 | **Code Quality**: does the released code follow FAIR-software practices? | 🟡 | There is no code repository to assess. [S-17] |

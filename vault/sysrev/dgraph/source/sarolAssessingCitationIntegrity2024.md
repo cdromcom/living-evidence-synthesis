@@ -305,7 +305,6 @@ cvtNodes:
 | Rigor | **Prompt Engineering** | Level 2: some | rule on TRIPOD 9a and 6c | 9a: Fully reported [S-41]; 6c: Partly reported [S-30] |
 | Transparency | **Effect size** | 🟡 Partial | two raters | Partial. *"Using gold evidence sentences (oracle in Table 4) yields 14% and 23% points higher microand macro-F, respectively."* `p. 7` [S-63] |
 | Transparency | **Exact p-values** | 🟡 Partial | two raters | Partial. *"The performance differences between GPT-4 and the baseline MultiVerS and the best MultiVers model (top-20) were statistically significant (McNemar’s test: P≤:001 and P≤:05, respectively) ..."* `p. 6` [S-64] |
-| Integrity | **Hype/spin** | 🟢 Addressed | two raters | Addressed. *"While the performance of the models are not yet high for practical use, with further improvements, such models could help authors in improving their citation practices and journals in ..."* `p. 7` [S-65] |
 | Integrity | **Ethical Approval** | ❌ Not reported | TRIPOD-LLM table, item 13 | Same value as TRIPOD-LLM item 13 [S-46] |
 | Integrity | **Funding Disclosure** | ✅ Fully reported | TRIPOD-LLM table, item 14a | Same value as TRIPOD-LLM item 14a [S-47] |
 | Integrity | **Conflicts of Interest** | ✅ Fully reported | TRIPOD-LLM table, item 14b | Same value as TRIPOD-LLM item 14b [S-48] |
@@ -347,7 +346,6 @@ cvtNodes:
 | **Sample Size Justification**: does the paper give any justification for the sample size it used? | 🔴 | Not justified. No sentence in the paper justifies the sample size used (keyword scan and reading of the methods pages by one reader, Claude, 2026-11-28; the 27 Nov Neon ... [S-11] |
 | **Uncertainty Intervals**: are point estimates accompanied by an interval (confidence, prediction, credibility)? | 🔴 | Not addressed. Neon rates this not-addressed with high confidence (one rater). [S-12] |
 | **Chance-Corrected Metrics**: does agreement or accuracy correct for chance? | 🟡 | Partial. *"Cohen’s kappa (κ) was used for all tasks, and the average pairwise agreement between annotators was calcu lated."* `p. 4` [S-13] |
-| **Hype/spin**: are null or negative findings framed plainly? | 🟢 | Addressed. *"While the performance of the models are not yet high for practical use, with further improvements, such models could help authors in improving their citation practices and journals in ..."* `p. 7` [S-14] |
 | **Statistical Accuracy**: do the paper's own reported numbers check out? | 🟢 | Examined 26 passages with 18 scripted checks; nothing to flag. This is not proof the numbers are right. [S-15] |
 | **Ablation Experiment(s)**: does the paper isolate a component's contribution? | 🟢 | Addressed. *"The results for MultiVerS-based end-to-end models using various evidence sentence retrieval strategies as well as the results with GPT-based approach are presented in Table 4."* `p. 5` [S-16] |
 | **Code Quality**: does the released code follow FAIR-software practices? | 🟡 | https://github.com/ScienceNLP-Lab/Citation-Integrity meets 3 of 6 indicators (public, licence, archived, CITATION.cff, README instructions, release or tag): public, licence, readme_instructions ... [S-17] |

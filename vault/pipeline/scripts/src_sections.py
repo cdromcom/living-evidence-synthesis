@@ -123,7 +123,7 @@ SIG_ROWS = [
     ('Rigor', 'A', 'baseline-adequacy', None), ('Rigor', 'A', 'human-baseline', None), ('Rigor', 'A', 'train-dev-test', None), ('Rigor', 'A', 'data-leakage', None), ('Rigor', 'A', 'multiple-comparisons', None), ('Rigor', 'A', 'statistical-power', None),
     ('Rigor', 'C', 'ablation-experiments', None), ('Rigor', 'C', 'confidence-intervals', None), ('Rigor', 'C', 'chance-corrected-metrics', None), ('Rigor', 'C', 'study-type', None), ('Rigor', 'P', 'prompt-engineering', None),
     ('Transparency', 'C', 'effect-size', None), ('Transparency', 'C', 'exact-p-values', None),
-    ('Integrity', 'C', 'spin', None), ('Integrity', 'B', 'ethical-approval', '13'), ('Integrity', 'B', 'funding-disclosure', '14a'), ('Integrity', 'B', 'coi-disclosure', '14b'), ('Integrity', 'S', 'ai-writing-check', None),
+    ('Integrity', 'B', 'ethical-approval', '13'), ('Integrity', 'B', 'funding-disclosure', '14a'), ('Integrity', 'B', 'coi-disclosure', '14b'), ('Integrity', 'S', 'ai-writing-check', None),
     ('Openness', 'B', 'registration', '14d'), ('Openness', 'B', 'protocol', '14c'), ('Openness', 'B', 'code-check', '14f'), ('Openness', 'B', 'data-repo-check', '14e'),
     ('Openness', 'L', 'live-code', 'code'), ('Openness', 'L', 'live-data', 'data'), ('Openness', 'L', 'live-registration', 'registration'),
     ('Openness', 'F', 'code-quality-fair', None), ('Openness', 'F', 'data-quality-fair', None), ('Statistics', 'S', 'statistic-accuracy', None),

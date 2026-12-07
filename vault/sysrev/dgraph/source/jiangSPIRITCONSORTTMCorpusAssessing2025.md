@@ -338,7 +338,6 @@ cvtNodes:
 | Rigor | **Prompt Engineering** | Level 2: some | rule on TRIPOD 9a and 6c | 9a: Not applicable [S-41]; 6c: Partly reported [S-30] |
 | Transparency | **Effect size** | 🟡 Partial | two raters | Partial. *"Prepending section headers to inputs and adding relative position information improves the results over the baseline PURE model by 8.3-11 absolute percentage points, with a significant ..."* `p. 12` [S-63] |
 | Transparency | **Exact p-values** | 🔴 Not addressed | two raters | Not addressed. Neon and Opus both rate this not-addressed. [S-64] |
-| Integrity | **Hype/spin** | 🟢 Addressed | two raters | Addressed. *"Our baseline models show reasonable performance, although there is room for improvement."* `p. 13` [S-65] |
 | Integrity | **Ethical Approval** | ❌ Not reported | TRIPOD-LLM table, item 13 | Same value as TRIPOD-LLM item 13 [S-46] |
 | Integrity | **Funding Disclosure** | ✅ Fully reported | TRIPOD-LLM table, item 14a | Same value as TRIPOD-LLM item 14a [S-47] |
 | Integrity | **Conflicts of Interest** | ✅ Fully reported | TRIPOD-LLM table, item 14b | Same value as TRIPOD-LLM item 14b [S-48] |
@@ -380,7 +379,6 @@ cvtNodes:
 | **Sample Size Justification**: does the paper give any justification for the sample size it used? | 🔴 | Not justified. *"We continued screening records until we reached 100 included protocol/results pairs (100 protocols and 100 main results publications)."* `p. 3` [S-11] |
 | **Uncertainty Intervals**: are point estimates accompanied by an interval (confidence, prediction, credibility)? | 🟢 | Addressed. *"We report the evaluation metrics as mean average of 5 runs and provide 95% confidence intervals based on bootstrap sampling."* `p. 10` [S-12] |
 | **Chance-Corrected Metrics**: does agreement or accuracy correct for chance? | 🟡 | Partial. *"At the article and sentence levels, IAA was calculated using Krippendorff’s α, which accommodates binary (article) and multi-label (sentence) cases."* `p. 9` [S-13] |
-| **Hype/spin**: are null or negative findings framed plainly? | 🟢 | Addressed. *"Our baseline models show reasonable performance, although there is room for improvement."* `p. 13` [S-14] |
 | **Statistical Accuracy**: do the paper's own reported numbers check out? | 🟡 | Examined 44 passages with 18 scripted checks; 4 clues for a person. [S-15] |
 | **Ablation Experiment(s)**: does the paper isolate a component's contribution? | 🟡 | Partial. *"Prepending section headers to inputs and adding relative position information improves the results over the baseline PURE model by 8.3-11 absolute percentage points, with a significant ..."* `p. 12` [S-16] |
 | **Code Quality**: does the released code follow FAIR-software practices? | 🟡 | https://github.com/ScienceNLP-Lab/RCT-Transparency meets 2 of 6 indicators (public, licence, archived, CITATION.cff, README instructions, release or tag): public, licence. howfairis second opinion: 2 ... [S-17] |

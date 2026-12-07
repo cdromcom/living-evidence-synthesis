@@ -279,7 +279,6 @@ cvtNodes:
 | Rigor | **Prompt Engineering** | Level 3: extensive | rule on TRIPOD 9a and 6c | 9a: Fully reported [S-41]; 6c: Fully reported [S-30] |
 | Transparency | **Effect size** | 🟢 Addressed | two raters | Addressed. *"Notably, LLM-2 achieved moderately strong consistency: Kappa=0.624 and ICC=0.689 (95%CI: 0.622–0.746) in post-hoc analysis, reflecting acceptable alignment with manual evaluations."* `p. 8` [S-63] |
 | Transparency | **Exact p-values** | 🟡 Partial | two raters | Partial. *"Domain 1 0.517 0.000 Moderate 42 2 6 6 Domain 2 0.267 0.035 Fair 16 15 6 19"* `p. 5` [S-64] |
-| Integrity | **Hype/spin** | 🟡 Partial | two raters | Partial. *"This study demonstrates that LLMs can achieve high diagnostic accuracy, strong inter-model consistency, and substantial time savings in RoB-2 assessment, performing comparably to trained ..."* `p. 12` [S-65] |
 | Integrity | **Ethical Approval** | ✅ Fully reported | TRIPOD-LLM table, item 13 | Same value as TRIPOD-LLM item 13 [S-46] |
 | Integrity | **Funding Disclosure** | ✅ Fully reported | TRIPOD-LLM table, item 14a | Same value as TRIPOD-LLM item 14a [S-47] |
 | Integrity | **Conflicts of Interest** | ✅ Fully reported | TRIPOD-LLM table, item 14b | Same value as TRIPOD-LLM item 14b [S-48] |
@@ -321,7 +320,6 @@ cvtNodes:
 | **Sample Size Justification**: does the paper give any justification for the sample size it used? | 🟢 | Justified. *"The sample of 56 RCTs provides sufficient statistical power for diagnostic accuracy estimation, comparable to similar validation studies in this domain."* `p. 3` [S-11] |
 | **Uncertainty Intervals**: are point estimates accompanied by an interval (confidence, prediction, credibility)? | 🟡 | Partial. *"After post-hoc analysis, accuracy increased to 86.8% (95% CI: 82.3%–90.3%) for LLM-1 and 89.3% (95% CI: 85.1%–92.4%) for LLM-2 (Figure 3(C) and (D))."* `p. 5` [S-12] |
 | **Chance-Corrected Metrics**: does agreement or accuracy correct for chance? | 🟢 | Addressed. *"MCC is particularly suitable for imbalanced datasets due to its robustness, offering a more objective measure of overall model performance."* `p. 4` [S-13] |
-| **Hype/spin**: are null or negative findings framed plainly? | 🟡 | Partial. *"This study demonstrates that LLMs can achieve high diagnostic accuracy, strong inter-model consistency, and substantial time savings in RoB-2 assessment, performing comparably to trained ..."* `p. 12` [S-14] |
 | **Statistical Accuracy**: do the paper's own reported numbers check out? | 🟡 | Examined 95 passages with 18 scripted checks; 3 clues for a person. [S-15] |
 | **Ablation Experiment(s)**: does the paper isolate a component's contribution? | 🟡 | Partial. *"Following the Cochrane Handbook guidance on sensitivity analyses, we excluded these high-risk RCTs and recalculated the pooled effect estimates for the five original meta-analyses, thereby ..."* `p. 4` [S-16] |
 | **Code Quality**: does the released code follow FAIR-software practices? | 🟡 | There is no code repository to assess. [S-17] |

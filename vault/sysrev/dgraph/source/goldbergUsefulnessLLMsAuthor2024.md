@@ -245,7 +245,6 @@ cvtNodes:
 | Rigor | **Prompt Engineering** | Level 3: extensive | rule on TRIPOD 9a and 6c | 9a: Fully reported [S-41]; 6c: Fully reported [S-30] |
 | Transparency | **Effect size** | 🟢 Addressed | two raters | Addressed. *"Comparing preand postusage responses, there was a statistically significant drop in positive feedback on the “Useful” and “Excited to Use” questions—we run a permutation test with 50,0000 ..."* `p. 9` [S-63] |
 | Transparency | **Exact p-values** | 🟡 Partial | two raters | Partial. *"Thus, a statistically significant majority of authors responded positively to “Will Modify”, “Useful” and “Excited to Use” after using the assistant based on a one-sided Binomial Test with ..."* `p. 9` [S-64] |
-| Integrity | **Hype/spin** | 🟡 Partial | two raters | Partial. *"Our analysis also revealed that authors who used the assistant were more likely to make substantive revisions to their submissions."* `p. 17` [S-65] |
 | Integrity | **Ethical Approval** | ✅ Fully reported | TRIPOD-LLM table, item 13 | Same value as TRIPOD-LLM item 13 [S-46] |
 | Integrity | **Funding Disclosure** | ✅ Fully reported | TRIPOD-LLM table, item 14a | Same value as TRIPOD-LLM item 14a [S-47] |
 | Integrity | **Conflicts of Interest** | ❌ Not reported | TRIPOD-LLM table, item 14b | Same value as TRIPOD-LLM item 14b [S-48] |
@@ -287,7 +286,6 @@ cvtNodes:
 | **Sample Size Justification**: does the paper give any justification for the sample size it used? | 🔴 | Not justified. Neon and Opus both rate this not-justified. [S-11] |
 | **Uncertainty Intervals**: are point estimates accompanied by an interval (confidence, prediction, credibility)? | 🟢 | Addressed. *"Responses to survey questions preand post-usage of the Checklist Assistant, from all authors who responded to both surveys (n=63). Error bars show 95% confidence intervals for the sample ..."* `p. 10` [S-12] |
 | **Chance-Corrected Metrics**: does agreement or accuracy correct for chance? | 🔴 | Not addressed. Neon and Opus both rate this not-addressed. [S-13] |
-| **Hype/spin**: are null or negative findings framed plainly? | 🟡 | Partial. *"Our analysis also revealed that authors who used the assistant were more likely to make substantive revisions to their submissions."* `p. 17` [S-14] |
 | **Statistical Accuracy**: do the paper's own reported numbers check out? | 🟡 | Examined 53 passages with 18 scripted checks; 1 clue for a person. [S-15] |
 | **Ablation Experiment(s)**: does the paper isolate a component's contribution? | 🟡 | Partial. *"To analyze performance across varying attack budgets, we additionally re-evaluated the highest-scored justifications from the first round and the first two rounds."* `p. 39` [S-16] |
 | **Code Quality**: does the released code follow FAIR-software practices? | 🟡 | https://github.com/ihsaan-ullah/neurips-checklist-assistant meets 2 of 6 indicators (public, licence, archived, CITATION.cff, README instructions, release or tag): public, licence. howfairis second ... [S-17] |

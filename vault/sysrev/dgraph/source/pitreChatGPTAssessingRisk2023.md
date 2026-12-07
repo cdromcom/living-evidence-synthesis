@@ -375,7 +375,6 @@ cvtNodes:
 | Rigor | **Prompt Engineering** | Level 2: some | rule on TRIPOD 9a and 6c | 9a: Fully reported [S-41]; 6c: Partly reported [S-30] |
 | Transparency | **Effect size** | 🟢 Addressed | two raters | Addressed. *"Overall risk of bias rating 0.17 (0.02, 0.32) 0.11 (-0.04, 0.27) 0.16 (0.01, 0.3)"* `p. 16` [S-63] |
 | Transparency | **Exact p-values** | 🔴 Not addressed | two raters | Not addressed. Neon and Opus both rate this not-addressed. [S-64] |
-| Integrity | **Hype/spin** | 🟡 Partial | two raters | Partial. *"We found only slight to fair agreement between ChatGPT risk of bias judgments and those presented in 358 systematic reviews. Our results suggest that ChatGPT, at least as it stands today ..."* `p. 10` [S-65] |
 | Integrity | **Ethical Approval** | ✅ Fully reported | TRIPOD-LLM table, item 13 | Same value as TRIPOD-LLM item 13 [S-46] |
 | Integrity | **Funding Disclosure** | ✅ Fully reported | TRIPOD-LLM table, item 14a | Same value as TRIPOD-LLM item 14a [S-47] |
 | Integrity | **Conflicts of Interest** | ❌ Not reported | TRIPOD-LLM table, item 14b | Same value as TRIPOD-LLM item 14b [S-48] |
@@ -417,7 +416,6 @@ cvtNodes:
 | **Sample Size Justification**: does the paper give any justification for the sample size it used? | 🟢 | Justified. *"We used the kappaSize package in R (Vienna, Austria, Version 4.1.3) to estimate sample size (26). We 214 aimed to calculate the number of required trials to obtain a sufficiently precise ..."* `p. 6` [S-11] |
 | **Uncertainty Intervals**: are point estimates accompanied by an interval (confidence, prediction, credibility)? | 🟢 | Addressed. *"Agreement for overall risk of bias ranged between 295 0.11 (95% CI: -0.04 to 0.27) and 0.17 (95% CI: 0.02 to 0.32) for the minimal and optimized prompts, 296 respectively."* `p. 8` [S-12] |
 | **Chance-Corrected Metrics**: does agreement or accuracy correct for chance? | 🟢 | Addressed. *"Unlike percentage agreement, the weighted kappa accounts for ... some concerns, high risk of bias) (27)."* [S-13] |
-| **Hype/spin**: are null or negative findings framed plainly? | 🟡 | Partial. *"We found only slight to fair agreement between ChatGPT risk of bias judgments and those presented in 358 systematic reviews. Our results suggest that ChatGPT, at least as it stands today ..."* `p. 10` [S-14] |
 | **Statistical Accuracy**: do the paper's own reported numbers check out? | 🟡 | Examined 123 passages with 18 scripted checks; 8 clues for a person. [S-15] |
 | **Ablation Experiment(s)**: does the paper isolate a component's contribution? | 🟢 | Addressed. *"To study how different prompts may influence risk of bias 163 judgments, we iteratively designed three different prompts: a minimal prompt including limited 164 instructions for assessing ..."* `p. 5` [S-16] |
 | **Code Quality**: does the released code follow FAIR-software practices? | 🟡 | There is no code repository to assess. [S-17] |
