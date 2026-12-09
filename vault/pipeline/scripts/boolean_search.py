@@ -198,8 +198,13 @@ def run(sources, full=False, maxn=10 ** 9):
         DEAD[s] = time.time() + BUDGET
     def job(s):
         t0 = time.time()
-        try: total, recs = FETCH[s](start, end, plan[s], maxn); err = ''
-        except Exception as e: total, recs, err = '', [], f'failed: {str(e)[:120]}'
+        for attempt in (1, 2, 3):   # JP 2026-12-08: a source that fails with any error is tried again, at most 3 attempts in all (waits 60 s, then 120 s)
+            DEAD[s] = time.time() + BUDGET
+            try: total, recs = FETCH[s](start, end, plan[s], maxn); err = ''; break
+            except Exception as e:
+                total, recs, err = '', [], f'failed after {attempt} attempt{"s" if attempt > 1 else ""}: {str(e)[:120]}'
+                print(f'{LABEL[s]} attempt {attempt} failed: {str(e)[:120]}', flush=True)
+                if attempt < 3: time.sleep(60 * attempt)
         return s, total, recs, err, time.time() - t0
     with ThreadPoolExecutor(max_workers=len(sources)) as ex: results = list(ex.map(job, sources))
     for s, total, recs, err, secs in results:

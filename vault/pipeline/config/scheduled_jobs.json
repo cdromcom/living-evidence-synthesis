@@ -1,6 +1,16 @@
 {
-  "_about": "2026-12-05 (JP): jobs that launchd runs on a calendar and that are lost when the Mac is off at the time. scripts/missed_jobs.py (launchd job edu.lives.missed-jobs-check: at login and every hour) reminds JP every hour until the job has completed or JP skips it. done_file holds the completion time (YYYY-MM-DD HH:MM:SS) written by the job's script. weekday 1 = Monday ... 7 = Sunday.",
-  "jobs": [
-    {"id": "candidate-update", "label": "Weekly candidate update (Elicit, Undermind, Boolean searches, preprint servers, MetaROR, NBER)", "weekday": 2, "hour": 14, "minute": 0, "start": "2026-12-08", "done_file": "~/.cache/lives-bench/screening/daily/last_completed.txt", "running_pattern": "daily_candidates_run.sh", "how_to_run": "bash /Users/ppatel/living-synthesis/pipeline/scripts/daily_candidates_run.sh"}
-  ]
+ "_about": "2026-12-05 (JP): jobs that launchd runs on a calendar and that are lost when the Mac is off at the time. scripts/missed_jobs.py (launchd job edu.lives.missed-jobs-check: at login and every hour) reminds JP every hour until the job has completed or JP skips it. done_file holds the completion time (YYYY-MM-DD HH:MM:SS) written by the job's script. weekday 1 = Monday ... 7 = Sunday.",
+ "jobs": [
+  {
+   "id": "candidate-update",
+   "label": "Weekly candidate update (Elicit, Undermind, Boolean searches, preprint servers, OpenReview, MetaROR)",
+   "weekday": 2,
+   "hour": 14,
+   "minute": 0,
+   "start": "2026-12-08",
+   "done_file": "~/.cache/lives-bench/screening/daily/last_completed.txt",
+   "running_pattern": "daily_candidates_run.sh",
+   "how_to_run": "bash /Users/ppatel/living-synthesis/pipeline/scripts/daily_candidates_run.sh"
+  }
+ ]
 }

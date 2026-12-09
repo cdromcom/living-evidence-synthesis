@@ -610,7 +610,9 @@ def main():
         if 'qs' not in a.skip: S.stage_qs(M, mode)
         if 'verify' not in a.skip: import lives_verify as V; V.stage_verify(M, mode); V.add_image_scores(M); import numbers_on_pages as NP; NP.run_numbers_check(M)   # roles.verify_judge and the three decision models (Perplexity, Liquid, bison-1; roles.decision_models) verify every extracted item; bison-1 votes in the first pass since 2026-11-27 evening, so the old shadow pass (V.add_bison_shadow) is not run
         if 'qs' not in a.skip and 'qs_export' not in a.skip:   # JP, 2026-11-26: quality signals after every batch: provenance, links and statistics (code only), then export for the sheet and the web app
-            import qs_export as QX; QX.run(M)
+            import qs_export as QX; qs_keys = QX.run(M)
+            bad_ = QX.missing_script_checks(qs_keys.values())   # JP, 2026-12-07: stop before the sheet is built if a paper lacks the script-based quality signals (batch 03 had to be repaired by hand afterwards)
+            if bad_: raise Halt('script-based quality signals are missing: ' + '; '.join(f'{k[:30]} lacks {", ".join(v)}' for k, v in list(bad_.items())[:4]) + (f' (and {len(bad_) - 4} more papers)' if len(bad_) > 4 else '') + f'. Fix the cause, then run: python3 qs_export.py {M.m["run_id"]} --checks-only')
             # JP, 2026-12-05: the Google Sheet of quality signals, with the four checker scores and screenshot links, is built after every export, and the screenshot upload is planned
             try:
                 import subprocess as sp_, re as re_

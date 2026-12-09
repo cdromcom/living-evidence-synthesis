@@ -78,6 +78,20 @@ def run_code_checks(M, log=print):
     st = M.m['stage_log'].setdefault('qs_code_checks', {}); st.update(status='done', papers=report, elapsed_s=sum(r['elapsed_s'] for r in report.values())); M.save(); return report
 
 
+REQUIRED_SCRIPT_ITEMS = ('stat-checks', 'live-links', 'citations', 'retraction', 'pubpeer', 'script-quotes')   # JP, 2026-12-07: the script-based rows every paper must carry after a run
+
+
+def missing_script_checks(keys):
+    """JP, 2026-12-07: batch 03 reached its review sheets without the script-based rows. Returns {store citekey: [missing item ids]}. An item is missing when it is absent, when stat-checks or script-quotes says it could not run, or when the provenance step stored an error; an item that ran and found nothing to check (for example no links) is not missing."""
+    papers = load_store().get('papers', {}); out = {}
+    for k in keys:
+        have = {i['id']: i for i in papers.get(k, {}).get('provenance', [])}
+        miss = [i for i in REQUIRED_SCRIPT_ITEMS if i not in have or (i in ('stat-checks', 'script-quotes') and have[i].get('status') == 'unavailable')]
+        if 'provenance-error' in have: miss.append('provenance-error')
+        if miss: out[k] = miss
+    return out
+
+
 def jpeg(src, dst, side=900):
     dst.parent.mkdir(parents=True, exist_ok=True); im = Image.open(src).convert('RGB'); im.thumbnail((side, side)); im.save(dst, 'JPEG', quality=70, optimize=True); return dst
 

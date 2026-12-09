@@ -38,15 +38,27 @@ Put these in `~/.config/lives-ai-raters/.env`. Only the first block is needed fo
 | `ANTHROPIC_API_KEY` | Extraction with Claude and the Sonnet 5.5 second opinion in screening. The pipeline uses the batch interface only. |
 | `OPENAI_API_KEY`, `GEMINI_API_KEY`, `PERPLEXITY_API_KEY`, `LIQUID_API_KEY`, `BASETEN_API_KEY`, `SUBQ_API_KEY`, `TYPESAFE_API_KEY`, `TINKER_API_KEY` | Second and third raters and the decision models. |
 | `PANGRAM_API_KEY` | AI-generated text check. |
-| `SERP_API_Key`, `SCHOLARDATA_API_URL` | Optional search helpers. |
+| `SERP_API_Key`, `SCHOLARDATA_API_URL`, `NCBI_API_KEY`, `IEEE_XPLORE_API_KEY` | Optional search helpers (`NCBI_API_KEY` raises the PubMed rate limit; IEEE Xplore is switched off in the weekly run). |
+| `GOOGLE_SERVICE_ACCOUNT_FILE` | Full path of the Google service account JSON key that lets `sheets_push.py` write the screening sheet (section 4). Keep the key file next to `.env`, mode 600, never committed. |
 
-`PERPLEXITY_API_KEY` is also needed for screening: Perplexity Decider 1.3 decides every candidate (JP, 2026-12-04). The NBER weekly step needs no key (public listing, one request per second; JP approved it on 2026-12-04).
+In the weekly update Sonnet 5.5 decides every candidate (the run log says "Sonnet 5.5 decides this run"; JP's rule of 2026-12-03/04). `PERPLEXITY_API_KEY` is still read by the screening code (Perplexity Decider 1.3 as a second opinion); keep it in `.env`. NBER was dropped from the weekly run on 2026-12-08.
 
-Other accounts: Elicit and Undermind (weekly candidate searches), Google (Drive and Sheets for the review sheets), GitHub (this repository), Zotero (optional, `~/Zotero`).
+Other accounts: Elicit and Undermind (weekly candidate searches; add both as user-level MCP servers with `claude mcp add --scope user --transport http elicit https://elicit.com/api/mcp` and `... undermind https://mcp.undermind.ai/mcp`, then sign in once with `/mcp`), Google (Drive and Sheets for the review sheets), the HEY command line (`hey`, for the weekly email), GitHub (this repository), Zotero (optional, `~/Zotero`).
+
+The weekly report email goes to the address in `~/.config/lives-ai-raters/email_to.txt` (one line with your address; create it, never commit it).
+
+The full list of sources, API dependencies and files of the weekly update is in `pipeline/docs/weekly-update-guide.md`.
 
 ## 4. Google files
 
 Several scripts contain the Google Sheet and Drive folder ids used by JP's project (the hackathon sheet, the screening sheet, the Drive backup folders). Copy the sheets to your own Drive and replace those ids before running any `*_to_gsheet.py` script, or the scripts write to JP's files and fail on yours. This part is still being cleaned up.
+
+**Weekly write access (added 2026-12-08).** The weekly job writes to the screening sheet through the Google Sheets API:
+1. In Google Cloud (any account), create a project and enable the Google Sheets API.
+2. Create a service account in that project and download a JSON key into `~/.config/lives-ai-raters/` (mode 600).
+3. Add `GOOGLE_SERVICE_ACCOUNT_FILE=<full path of the key file>` to `.env`.
+4. Share the spreadsheet with the service account's email address (`...@<project>.iam.gserviceaccount.com`) as Editor.
+Test with `python3 pipeline/scripts/sheets_push.py --dry`. Without the key the weekly run falls back to a Claude session that does the sheet step with the Google Sheets connector.
 
 ## 5. Mac and browser settings (for `find_supp_mat.py`)
 
@@ -65,7 +77,15 @@ Before a long run (several papers or a batch set), read `pipeline/docs/run-memor
 
 ## 6. Weekly update (macOS launch agents)
 
-`pipeline/config/edu.lives.candidate-update.plist` runs the weekly candidate update. Copy it to `~/Library/LaunchAgents/` and edit the paths. Skip it if you run the update by hand.
+Three launch agents run the weekly update; copies of the plists are in `pipeline/config/`. Copy them to `~/Library/LaunchAgents/`, edit the paths, then run `launchctl bootstrap gui/$(id -u) <plist>`.
+
+| Plist | When | Purpose |
+| --- | --- | --- |
+| `edu.lives.candidate-update.plist` | Tuesday 14:00 | The weekly candidate update (`daily_candidates_run.sh`). |
+| `edu.lives.missed-jobs-check.plist` | Login and hourly | Reminds you when a scheduled job did not run (the Mac was off). |
+| `edu.lives.weekly-email.plist` | Every 15 minutes | Sends the Tuesday report email after the run ends. |
+
+Skip them if you run the update by hand. Details, steps and troubleshooting: `pipeline/docs/weekly-update-guide.md`.
 
 ## 7. What is not in this repository
 

@@ -10,7 +10,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import arxiv_local_search as AL, openalex_seed_test as OA
 ROOT = Path.home() / '.cache/lives-bench/screening'; OUT = ROOT / 'routes'; OUT.mkdir(exist_ok=True)
 DOI_PREFIX = {'psyarxiv': '10.31234', 'socarxiv': '10.31235', 'osf': '10.31219', 'edarxiv': '10.35542', 'metaarxiv': '10.31222'}
-NAMES = {'psyarxiv': 'PsyArXiv', 'socarxiv': 'SocArXiv', 'osf': 'OSF Preprints', 'edarxiv': 'EdArXiv', 'metaarxiv': 'MetaArXiv', 'lissa': 'LISSA', 'mediarxiv': 'MediArXiv', 'lawarchive': 'LawArchive', 'thesiscommons': 'Thesis Commons', 'biorxiv': 'bioRxiv', 'medrxiv': 'medRxiv'}
+NAMES = {'psyarxiv': 'PsyArXiv', 'socarxiv': 'SocArXiv', 'osf': 'OSF Preprints', 'edarxiv': 'EdArXiv', 'metaarxiv': 'MetaArXiv', 'lissa': 'LISSA', 'mediarxiv': 'MediArXiv', 'lawarchive': 'LawArchive', 'thesiscommons': 'Thesis Commons', 'biorxiv': 'bioRxiv', 'medrxiv': 'medRxiv', 'openreview': 'OpenReview'}
 
 
 def queries():

@@ -30,7 +30,7 @@ import metaror_weekly as MW
 import screen_core as SCR
 CR = DC.CR
 PROMPT_FILE = SCR.PROMPT_FILE   # the ONE prompt file (screen_core)
-TAB = 'Candidates by source: NBER'
+TAB = 'Candidates by source: NBER (all 2023+)'
 SRC = 'NBER: working paper listing, {}'
 UA = 'LIVES-research-bot (academic literature screening)'
 API = 'https://www.nber.org/api/v1/working_page_listing/contentType/working_paper/_/_/search'
@@ -220,7 +220,9 @@ def run(dry=False, backfill=False, yes=False, rest=False):
         pend['approved_fetch'] = True
         if any(not r.get('fetched') for r in pend['recs']): pend, pf = finish_fetch(pend, pf)
     else:
-        r = fetch_stage(st, now, dry, backfill, yes, rest)
+        try: r = fetch_stage(st, now, dry, backfill, yes, rest)
+        except RuntimeError as e:   # nber.org down for longer than the waits in http_get: say so and exit 0, the Tuesday email job tries once more
+            print(f'NBER fetch failed: {e}', flush=True); return
         if r is None: return
         pend, pf = r
         if pf is None:   # weekly check found nothing new: the Search log shows it
