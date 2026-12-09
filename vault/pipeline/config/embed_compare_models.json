@@ -1,0 +1,26 @@
+{
+ "gemini2": {
+  "max_seed_thr_99": 0.6570262312889099,
+  "max_seed_thr_98": 0.6678848266601562,
+  "lr_thr_99": -1.561704158782959,
+  "lr_thr_98": -1.2387890815734863,
+  "trained_on": "4934 stored Sonnet 5.5 decisions (2026-12-04 and 2026-12-08), 639 include+maybe",
+  "seed_corpus": "config/seed_corpus_2026-12-08.json (121 papers)"
+ },
+ "gemma": {
+  "max_seed_thr_99": 0.6902906894683838,
+  "max_seed_thr_98": 0.7024326324462891,
+  "lr_thr_99": -1.4731799364089966,
+  "lr_thr_98": -1.2429255247116089,
+  "trained_on": "4934 stored Sonnet 5.5 decisions (2026-12-04 and 2026-12-08), 639 include+maybe",
+  "seed_corpus": "config/seed_corpus_2026-12-08.json (121 papers)"
+ },
+ "openai3l": {
+  "max_seed_thr_99": 0.26143088936805725,
+  "max_seed_thr_98": 0.2748897969722748,
+  "lr_thr_99": -2.1034018993377686,
+  "lr_thr_98": -1.7731444835662842,
+  "trained_on": "4934 stored Sonnet 5.5 decisions (2026-12-04 and 2026-12-08), 639 include+maybe",
+  "seed_corpus": "config/seed_corpus_2026-12-08.json (121 papers)"
+ }
+}

@@ -60,6 +60,8 @@ def run_setup(a):
     """JP, 2026-12-05: build the workbook for a whole run automatically. Papers = the citekeys of the run in config/que_tiers.json; the file name follows the Drive naming rule."""
     global PAPERS
     T = json.load(open(PROV_STORE.parent.parent / 'config' / 'que_tiers.json')); cks = [k for k, v in T.items() if v.get('run') == a.run]
+    import qs_export as QXG; bad = QXG.missing_script_checks(cks)   # JP, 2026-12-07: no sheet without the script-based rows
+    if bad: sys.exit('Not building the workbook: script-based quality signals are missing. ' + '; '.join(f'{k} lacks {", ".join(v)}' for k, v in bad.items()) + f'. Run: python3 qs_export.py {a.run} --checks-only')
     PAPERS = [(k, re.match(r'[a-z]+', k).group(0).capitalize()) for k in cks]
     date = a.run[:10]; d = PROV_STORE.parent.parent / 'runs' / a.run / 'qs_gsheet'; d.mkdir(parents=True, exist_ok=True)
     name = f"LIVES - Appraisals - {date} - {'Pilot' if a.pilot else 'Main'} Batch {a.batch:02d}" + (f" - {a.label}" if a.label else '') + " - Quality appraisal, TRIPOD-LLM, Quality signals and Pangram"   # JP, 2026-12-06: one pattern for Drive names: <Pilot|Main> Batch NN, the date, keywords (run, task, first authors); the batch number is the batch set's, shared by all its runs

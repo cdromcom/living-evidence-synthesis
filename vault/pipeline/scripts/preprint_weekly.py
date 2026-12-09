@@ -27,8 +27,8 @@ sys.path.insert(0, str(HERE))
 import daily_candidates as DC, osf_preprints_fetch as OF, preprint_fetchers as PF, route_match as RM, openalex_seed_test as OA
 ROOT = PF.ROOT; STATE = Path(os.environ.get('LIVES_PREPRINT_STATE') or ROOT / 'preprint_weekly_state.json'); BACKFILL_END = '2026-12-02'; BUDGET = 1500; FULL_BUDGET = 4 * 3600; OVERLAP = 28   # seconds per route (weekly run, full re-run); days of overlap
 ZENODO_KEEP = {'article', 'preprint', 'dissertation', 'thesis', 'conferencepaper', 'workingpaper', ''}   # Zenodo resource subtypes the review can use (JP 2026-12-05; working papers and records with no subtype added 2026-12-05); the API calls a thesis 'dissertation'
-ROUTES = ['psyarxiv', 'osf', 'crossref', 'biorxiv', 'medrxiv', 'hal', 'zenodo']
-LABEL = {'psyarxiv': 'PsyArXiv', 'osf': 'OSF Preprints and other OSF servers', 'crossref': 'Crossref preprint prefixes', 'biorxiv': 'bioRxiv', 'medrxiv': 'medRxiv', 'hal': 'HAL', 'zenodo': 'Zenodo', 'semanticscholar': 'Semantic Scholar', 'dblp': 'DBLP', 'ieee': 'IEEE Xplore', 'ssrn': 'SSRN'}
+ROUTES = ['psyarxiv', 'osf', 'crossref', 'biorxiv', 'medrxiv', 'hal', 'zenodo', 'openreview']
+LABEL = {'psyarxiv': 'PsyArXiv', 'osf': 'OSF Preprints and other OSF servers', 'crossref': 'Crossref preprint prefixes', 'biorxiv': 'bioRxiv', 'medrxiv': 'medRxiv', 'hal': 'HAL', 'zenodo': 'Zenodo', 'openreview': 'OpenReview', 'semanticscholar': 'Semantic Scholar', 'dblp': 'DBLP', 'ieee': 'IEEE Xplore', 'ssrn': 'SSRN'}
 NEW = ['semanticscholar', 'dblp', 'ieee', 'ssrn']   # added 2026-12-05, each behind a flag in config/boolean_searches.json key weekly_new_sources (all false until JP approves the first run); never part of --full unless named
 QID = {'dblp': 'boolean v4 (title only)'}   # DBLP returns no abstracts: the Source and search text says so
 REQ = {}; DEAD = {}
@@ -196,7 +196,41 @@ def f_dblp(route, since, end):
     return list(out.values())
 
 
-FETCH = {'psyarxiv': f_osf, 'osf': f_osf, 'crossref': f_crossref, 'biorxiv': f_biorxiv, 'medrxiv': f_biorxiv, 'hal': f_hal, 'zenodo': f_zenodo, 'semanticscholar': f_semanticscholar, 'dblp': f_dblp, 'ieee': f_ieee, 'ssrn': f_ssrn}
+OR_SKIP = {'accuracy', 'agreement', 'benchmark', 'flaws', 'hypothesis', 'kappa', 'F1 score', 'ground truth', 'human evaluation', 'human expert', 'human-AI', 'quality score', 'confounder', 'IRB', 'OpenReview', 'referee'}   # terms too common for a result list that stops at 5,000 records
+
+
+def or_phrases():
+    """Topic phrases of the 11 v4 queries (every group after the AI group), without the generic ones in OR_SKIP. OpenReview search honors ONE quoted phrase per request (checked 2026-12-08: a quoted phrase returns notes that contain it, two phrases or AND return nothing) and the local matcher then applies the full queries."""
+    Q = json.loads((HERE / 'v4_queries.json').read_text(encoding='utf-8')); out = []
+    for k, (s, _c) in Q.items():
+        for g in OA.blocks(s)[1:]:
+            for t in g:
+                if t not in OR_SKIP and t not in out: out.append(t)
+    return out
+
+
+def f_openreview(route, since, end):
+    """OpenReview public notes (original submissions and papers: ICLR, NeurIPS incl. Datasets and Benchmarks, ICML, COLM, TMLR, ACL ARR, workshops), API v2 search (no login; the list endpoints answer 403 without one). Per topic phrase up to 5 pages of 1,000 notes (the search stops giving results after about 5,000 and sometimes answers an empty page, so an empty page is asked again up to 3 times). The search cannot be limited or sorted by date (sort is accepted but ignored), so the window is applied here: date = latest of publication, open and creation date. 1 request per 1.2 s."""
+    out = {}
+    for ph in or_phrases():
+        for page in range(5):
+            notes = []
+            for att in range(4):
+                d = PF.get('https://api2.openreview.net/notes/search?' + urllib.parse.urlencode({'term': f'"{ph}"', 'type': 'terms', 'content': 'all', 'source': 'forum', 'limit': 1000, 'offset': page * 1000}), tries=4); _tick(route, 1.2); notes = d.get('notes') or []
+                if notes: break
+                time.sleep(3)
+            for n in notes:
+                f_ = lambda ms: datetime.fromtimestamp(ms / 1000).strftime('%Y-%m-%d') if ms else ''
+                dt = max(f_(n.get('pdate')), f_(n.get('odate')), f_(n.get('cdate')))
+                if dt < since or n['forum'] in out: continue
+                c = n.get('content') or {}; v = lambda k: (c.get(k) or {}).get('value') or ''; au = v('authors') if isinstance(v('authors'), list) else []
+                out[n['forum']] = {'id': 'openreview:' + n['forum'], 'provider': 'OpenReview', 'subtype': v('venue'), 'title': PF.strip(v('title')), 'abstract': PF.strip(v('abstract')), 'doi': '', 'date': dt, 'authors': ', '.join((a.get('name') or a.get('fullname') or '') if isinstance(a, dict) else str(a) for a in au[:30]), 'url': 'https://openreview.net/forum?id=' + n['forum']}
+            if len(notes) < 1000: break
+    return list(out.values())
+
+
+
+FETCH = {'psyarxiv': f_osf, 'osf': f_osf, 'crossref': f_crossref, 'biorxiv': f_biorxiv, 'medrxiv': f_biorxiv, 'hal': f_hal, 'zenodo': f_zenodo, 'semanticscholar': f_semanticscholar, 'dblp': f_dblp, 'ieee': f_ieee, 'ssrn': f_ssrn, 'openreview': f_openreview}
 
 
 # ------------------------------------------------------------------ backfill ids, matching, ingest

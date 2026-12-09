@@ -73,12 +73,14 @@ def seeds():
 
 def plan():
     q = json.loads((C.CFG / 'screening_queries.json').read_text(encoding='utf-8')); st = load_state(); since = st.get('last_update') or (datetime.now() - timedelta(days=7)).strftime('%Y-%m-%d')
-    el = [{'id': s['id'], 'label': s['label'], 'query': s['query'], 'filters': s.get('filters') or {}, 'maxResults': q.get('max_results', 100)} for s in q['slots']]
+    par = datetime.now().isocalendar()[1] % 2   # JP, 2026-12-08: Elicit and Undermind searches alternate weeks (every other slot each week) because 98 percent of their results were already seen; LIVES_PLAN_ALL=1 runs all
+    every = bool(os.environ.get('LIVES_PLAN_ALL')); mine = lambda i: every or i % 2 == par
+    el = [{'id': s['id'], 'label': s['label'], 'query': s['query'], 'filters': s.get('filters') or {}, 'maxResults': q.get('max_results', 100)} for i, s in enumerate(q['slots']) if mine(i)]
     ext = False   # 2020-22 extension dropped 2026-12-01 (JP: only 2023-onward models are in scope)
     if ext:
         el += [{**e, 'id': e['id'] + '-2020-22', 'filters': {**e['filters'], 'minYear': 2020, 'maxYear': 2022}} for e in el]; st['ext_pending'] = True; save_state(st)
     return {'extension_2020_22': ext, 'elicit': el,
-            'undermind': {'workspace_id': q['undermind']['workspace_id'], 'searches': [{'id': s['id'], 'label': s['label'], 'sample_abstract': s['sample_abstract'], 'published_from': s.get('published_from', '2023')} for s in q['undermind']['slots']] + ([{'id': s['id'] + '-2020-22', 'label': s['label'] + ' (2020 to 2022 only)', 'sample_abstract': s['sample_abstract'], 'published_from': '2020', 'published_until': '2022'} for s in q['undermind']['slots']] if ext else []),
+            'undermind': {'workspace_id': q['undermind']['workspace_id'], 'searches': [{'id': s['id'], 'label': s['label'], 'sample_abstract': s['sample_abstract'], 'published_from': s.get('published_from', '2023')} for i, s in enumerate(q['undermind']['slots']) if mine(i)] + ([{'id': s['id'] + '-2020-22', 'label': s['label'] + ' (2020 to 2022 only)', 'sample_abstract': s['sample_abstract'], 'published_from': '2020', 'published_until': '2022'} for s in q['undermind']['slots']] if ext else []),
                           'pages': q['undermind'].get('pages', [0, 50]), 'follow_deep_searches': q['undermind'].get('follow_deep_searches', []), 'since': since}}
 
 
@@ -132,18 +134,46 @@ def write_rows(out, stamp, head, rows, summary, need_doi=None, dups=None):
     Path(out).write_text('{"stamp": ' + j(stamp) + ', "summary": ' + j(summary) + ', "head": ' + j(head) + ', "need_doi": ' + j(need_doi or []) + ', "dups": ' + j(dups or []) + ',\n"rows": [\n' + ',\n'.join(j(r) for r in rows) + '\n]}\n', encoding='utf-8')
 
 
+def embed_thresholds():
+    """(model key, max-seed threshold, logistic-regression threshold) for the 99% recall point measured 2026-12-08 (config/embed_compare_models.json). LIVES_EMBED_MODEL picks the model (default gemini2); LIVES_EMBED_THRESHOLD overrides the max-seed threshold."""
+    key = os.environ.get('LIVES_EMBED_MODEL') or 'gemini2'; t = json.loads((C.CFG / 'embed_compare_models.json').read_text(encoding='utf-8'))[key]
+    return key, float(os.environ.get('LIVES_EMBED_THRESHOLD') or t['max_seed_thr_99']), float(t['lr_thr_99'])
+
+
+LAST_EMBED = {}   # confusion counts of the latest score_rows call when LIVES_EMBED_COMPARE=1: keys like 'max_seed_would_skip_exclude'
+
+
+def embed_scores(new, wd):
+    """LIVES_EMBED_COMPARE=1 only: the embedding score of every record, in order (comparison with Sonnet, never a skip). Runs embed_compare_score.py in the embedding environment; saved to <wd>/embed_scores.json."""
+    import subprocess; wd = Path(wd); wd.mkdir(parents=True, exist_ok=True); fin = wd / 'embed_in.json'; fout = wd / 'embed_scores.json'
+    fin.write_text(json.dumps([{'title': p['title'], 'abstract': p.get('abstract') or ''} for p in new], ensure_ascii=False), encoding='utf-8')
+    subprocess.run([str(Path.home() / '.cache/lives-bench/venv-embed/bin/python'), str(Path(__file__).resolve().parent / 'embed_compare_score.py'), str(fin), str(fout)], check=True)
+    return json.loads(fout.read_text())
+
+
 def score_rows(new, src, query_id, now):
     """Screens papers with screen_core.screen (JP, 2026-12-04, evening): Sonnet 5.5 decides (Perplexity only when the Sonnet estimate is above USD 10); the PIRD-OT slots fill six extra columns. Returns (rows in the shape of HEAD, counts, cite keys that need a DOI). The Sonnet batch job is saved in <state folder>/screen_work/<hash of the source ids>/jobs.json at submit time, so a stopped run waits for the same job."""
     rows = []; cnt = {'include': 0, 'maybe': 0, 'exclude': 0, 'ERROR': 0}; need = []
     if new:
         wd = DIR / 'screen_work' / hashlib.sha1('|'.join(f"{p.get('source_id') or ''}:{p['title']}" for p in new).encode('utf-8')).hexdigest()[:12]
-        res = SCR.screen(new, wd)
-        for p, r in zip(new, res):
+        res = SCR.screen(new, wd)   # every record still goes to Sonnet
+        emb = None; LAST_EMBED.clear()
+        if os.environ.get('LIVES_EMBED_COMPARE') == '1':
+            try:
+                mk, thr, lthr = embed_thresholds(); emb = embed_scores(new, wd); LAST_EMBED.update({'model': mk, 'threshold': thr, 'lr_threshold': lthr, **{f'{k}_would_{a}_{b}': 0 for k in ('max_seed', 'lr') for a in ('skip', 'keep') for b in ('exclude', 'include_maybe')}})
+            except Exception as e: print('embedding comparison failed (Sonnet results unaffected):', e, flush=True)
+        for n, (p, r) in enumerate(zip(new, res)):
             cnt[r['decision']] += 1; au = p.get('authors') or ''
             if isinstance(au, list): au = ', '.join(au)
             au = re.sub(r"^\[|\]$|'", '', str(au)); doi = CR.norm_doi(p.get('doi') or '')
             url = (f'https://doi.org/{doi}' if doi else '') or next(iter(re.findall(r'https?://[^\s\',\]]+', str(p.get('urls') or ''))), '') or str(p.get('fullTextUrl') or '').replace('None', '')
             row = [now.strftime('%Y-%m-%d'), now.strftime('%H:%M'), f'{src.capitalize()}: {query_id}', r['decision'], '', p['title'].strip(), str(p.get('year') or ''), ''] + [''] * len(MODELS) + ['', doi, str(p.get('venue') or '').replace('None', ''), url, au, ('' if (p.get('abstract') or '') == 'None' else (p.get('abstract') or '')), p.get('source_id') or '', '', '', SCR.ppx_cell(r)] + SCR.sonnet_columns(r['sonnet']) + SCR.pird_columns(r)
+            if emb is not None:   # note column (blank otherwise): both scores and flags; the Decision stays Sonnet's
+                ms, ls = emb['max_seed'][n], emb['lr'][n]; sk1, sk2 = ms < thr, ls < lthr
+                row[19] = f"embedding compare ({mk}): max-seed {ms:.3f} {'would skip' if sk1 else 'would keep'} (threshold {thr:.3f}); regression {ls:.2f} {'would skip' if sk2 else 'would keep'} (threshold {lthr:.2f})"
+                if r['decision'] in ('include', 'maybe', 'exclude'):
+                    cl = 'exclude' if r['decision'] == 'exclude' else 'include_maybe'
+                    for k, sk in (('max_seed', sk1), ('lr', sk2)): LAST_EMBED[f"{k}_would_{'skip' if sk else 'keep'}_{cl}"] += 1
             assert len(row) == len(HEAD); rows.append(row)
             if src == 'undermind' and not doi and p.get('source_id'): need.append(p['source_id'])
     return rows, cnt, need
@@ -192,15 +222,16 @@ def _ingest(result, query_id='', source=None, defer=False):
         new.append(p)
         for k in ks: st['seen'][k] = day
         if ks and ks[-1].startswith('title:'): titles.append(ks[-1][6:])
+    em = {}
     if defer:
         rows, cnt, need = [], {'include': 0, 'maybe': 0, 'exclude': 0, 'ERROR': 0}, []
         with open(DIR / 'pending.jsonl', 'a', encoding='utf-8') as pf:
             for p in new: pf.write(json.dumps({'src': src, 'query': query_id, 'paper': p}, ensure_ascii=False) + '\n')
-    else: rows, cnt, need = score_rows(new, src, query_id, now)
+    else: rows, cnt, need = score_rows(new, src, query_id, now); em = dict(LAST_EMBED)
     DIR.mkdir(parents=True, exist_ok=True); out = DIR / f'rows_{stamp}.json'
     write_rows(out, stamp, HEAD, rows, {'source': src, 'query': query_id, 'papers_in_result': len(ps), 'already_seen': dup, 'new': len(new), **cnt, **({'deferred': len(new)} if defer else {})}, need, dups)
     st['waiting_for_tab'].append(stamp); st['runs'].append({'stamp': stamp, 'source': src, 'query': query_id, 'in_result': len(ps), 'new': len(new), **cnt}); save_state(st)
-    with open(DIR / 'log.txt', 'a', encoding='utf-8') as f: f.write(f"{now.isoformat(timespec='seconds')} {src} {query_id}: {len(ps)} in result, {dup} seen, {len(new)} new (include {cnt['include']}, maybe {cnt['maybe']}, exclude {cnt['exclude']}, ERROR {cnt['ERROR']}); {out.name}\n")
+    with open(DIR / 'log.txt', 'a', encoding='utf-8') as f: f.write(f"{now.isoformat(timespec='seconds')} {src} {query_id}: {len(ps)} in result, {dup} seen, {len(new)} new (include {cnt['include']}, maybe {cnt['maybe']}, exclude {cnt['exclude']}, ERROR {cnt['ERROR']}); {out.name}" + (f"; embedding compare ({em['model']}), Sonnet include/maybe vs Sonnet exclude: max-seed (threshold {em['threshold']:.3f}) would-skip {em['max_seed_would_skip_include_maybe']} vs {em['max_seed_would_skip_exclude']}, would-keep {em['max_seed_would_keep_include_maybe']} vs {em['max_seed_would_keep_exclude']}; regression (threshold {em['lr_threshold']:.2f}) would-skip {em['lr_would_skip_include_maybe']} vs {em['lr_would_skip_exclude']}, would-keep {em['lr_would_keep_include_maybe']} vs {em['lr_would_keep_exclude']}" if em else '') + "\n")
     res = {'rows_file': str(out), 'stamp': stamp, 'source': src, 'in_result': len(ps), 'already_seen': dup, 'new': len(new), 'need_doi_keys': need, **cnt}; print(json.dumps(res)); return res   # the dict is returned too (preprint_weekly.py runs routes side by side and cannot capture stdout)
 
 
@@ -216,11 +247,11 @@ def screen_pending(n=1000):
     now = datetime.now(); groups = {}; done = 0; stamps = []
     for x in take: groups.setdefault((x['src'], x['query']), []).append(x['paper'])
     for (src, query_id), ps in groups.items():
-        rows, cnt, need = score_rows(ps, src, query_id, now); stamp = now.strftime('%Y%m%d_%H%M%S')
+        rows, cnt, need = score_rows(ps, src, query_id, now); em = dict(LAST_EMBED); stamp = now.strftime('%Y%m%d_%H%M%S')
         while (DIR / f'rows_{stamp}.json').exists() or stamp in stamps: stamp = (datetime.strptime(stamp, '%Y%m%d_%H%M%S') + timedelta(seconds=1)).strftime('%Y%m%d_%H%M%S')
         out = DIR / f'rows_{stamp}.json'; write_rows(out, stamp, HEAD, rows, {'source': src, 'query': query_id, 'papers_in_result': 0, 'already_seen': 0, 'new': 0, 'screened': len(ps), **cnt}, need, [])
         stamps.append(stamp); done += len(ps)
-        with open(DIR / 'log.txt', 'a', encoding='utf-8') as f: f.write(f"{now.isoformat(timespec='seconds')} {src} {query_id}: screened {len(ps)} deferred (include {cnt['include']}, maybe {cnt['maybe']}, exclude {cnt['exclude']}, ERROR {cnt['ERROR']}); {out.name}\n")
+        with open(DIR / 'log.txt', 'a', encoding='utf-8') as f: f.write(f"{now.isoformat(timespec='seconds')} {src} {query_id}: screened {len(ps)} deferred (include {cnt['include']}, maybe {cnt['maybe']}, exclude {cnt['exclude']}, ERROR {cnt['ERROR']}); {out.name}" + (f"; embedding compare ({em['model']}), Sonnet include/maybe vs Sonnet exclude: max-seed (threshold {em['threshold']:.3f}) would-skip {em['max_seed_would_skip_include_maybe']} vs {em['max_seed_would_skip_exclude']}, would-keep {em['max_seed_would_keep_include_maybe']} vs {em['max_seed_would_keep_exclude']}; regression (threshold {em['lr_threshold']:.2f}) would-skip {em['lr_would_skip_include_maybe']} vs {em['lr_would_skip_exclude']}, would-keep {em['lr_would_keep_include_maybe']} vs {em['lr_would_keep_exclude']}" if em else '') + "\n")
     with locked():
         st = load_state(); st['waiting_for_tab'] += stamps; save_state(st); inf.unlink(missing_ok=True)
         left = sum(1 for l in pf.read_text(encoding='utf-8').splitlines() if l.strip()) if pf.exists() else 0
@@ -277,7 +308,7 @@ def dedupe_rows(rows):
 
 
 SOURCE_TAB = {'elicit': 'Elicit and Undermind', 'undermind': 'Elicit and Undermind', 'pubmed': 'PubMed', 'epmc': 'Europe PMC', 'arxiv': 'arXiv', 'acl': 'databases 2023+', 'openalex': 'databases 2023+',
-              **{r: 'preprint servers' for r in ('psyarxiv', 'osf', 'crossref', 'biorxiv', 'medrxiv', 'hal')}, 'zenodo': 'Zenodo', 'semanticscholar': 'Semantic Scholar', 'dblp': 'DBLP', 'ieee': 'IEEE Xplore', 'ssrn': 'SSRN'}   # preprint_weekly.py routes (2026-12-04); Zenodo has its own tab (JP, 2026-12-05)
+              **{r: 'preprint servers' for r in ('psyarxiv', 'osf', 'crossref', 'biorxiv', 'medrxiv', 'hal')}, 'zenodo': 'Zenodo', 'semanticscholar': 'Semantic Scholar', 'dblp': 'DBLP', 'ieee': 'IEEE Xplore', 'ssrn': 'SSRN', 'openreview': 'OpenReview'}   # preprint_weekly.py routes (2026-12-04); Zenodo has its own tab (JP, 2026-12-05)
 TAB_PREFIX = 'Candidates by source: '   # since 2026-12-04 one tab per source holds every update; the weekly rows are added at the bottom (JP)
 HEADS = json.loads((Path(__file__).resolve().parent.parent / 'config/candidates-by-source-heads.json').read_text(encoding='utf-8'))
 DUP_HEAD = ['Date added', 'Source and search', 'Title', 'DOI', 'Why it is a duplicate', 'First seen', 'Matched record (title start or DOI)']
@@ -305,6 +336,7 @@ def tab_rows(tab, cand, dups, merged_from, seed_hit):
 def package(title=None, since=None):
     """Builds one workbook with one sheet (t1, t2, ...) per source tab that has new rows (header = that tab's header, candidates first, then duplicates with Decision 'duplicate'). With 0 new rows no workbook is made."""
     from openpyxl import Workbook
+    from openpyxl.cell.cell import ILLEGAL_CHARACTERS_RE
     st = load_state(); stamps = list(st['waiting_for_tab']); summ = []; groups = {}
     if since: stamps = sorted(f.stem[5:] for f in DIR.glob('rows_*.json') if f.stem[5:] >= since)   # rebuild from earlier rows files (no state change)
     for s in stamps:
@@ -313,11 +345,11 @@ def package(title=None, since=None):
     wb = Workbook(); wb.remove(wb.active)
     for k, (tab_, g) in enumerate(sorted(groups.items()), 1):
         tab = TAB_PREFIX + tab_; rows, more = dedupe_rows(g['rows']); dups = g['dups'] + more
-        if not rows and not dups: continue
+        if not rows: continue   # duplicates are counted, not written to the sheet (JP, 2026-12-08)
         rows.sort(key=sort_key); hit = set(SR.seed_matches([r[5] for r in rows], seed_t)); seed_rows += [(tab, r[5]) for i, r in enumerate(rows) if i in hit]
-        before_2023 += sum(1 for r in rows if not SR.year_ok(r[6])); out = tab_rows(tab, rows, dups, title, hit); H = HEADS[tab]
+        before_2023 += sum(1 for r in rows if not SR.year_ok(r[6])); out = tab_rows(tab, rows, [], title, hit); H = HEADS[tab]
         ws = wb.create_sheet(f't{k}'); ws.append(H)
-        for o in out: ws.append(o)
+        for o in out: ws.append([ILLEGAL_CHARACTERS_RE.sub('', v) if isinstance(v, str) else v for v in o])   # control characters in a title made openpyxl stop (2026-12-08, OpenReview)
         rows_n += len(rows); dup_n += len(dups)
         appends.append({'tab': tab, 'temp_sheet': f't{k}', 'candidate_rows': len(rows), 'duplicate_rows': len(dups), 'rows': len(out), 'columns': len(H), 'title_col': col_letter(H.index('Title')), 'source_id_col': col_letter(H.index('Source id')),
                         'decision_col': col_letter(H.index('Decision')), 'jp_col': col_letter(next(i for i, h in enumerate(H) if h.startswith('JP: relevant'))), 'source_ids': [r[17] for r in rows]})
