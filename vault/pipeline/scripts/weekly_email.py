@@ -162,8 +162,9 @@ def day_data(date):
         src = j.get('summary', {}).get('source', '')
         for r in j.get('rows', []): d['rows'].append({'src': src, **{k: (r[ix[k]] if k in ix and ix[k] < len(r) else '') for k in ('Title', 'Year', 'DOI', 'Abstract', 'Decision', 'URL', 'Source id')}})
     for r in st['runs']:   # Elicit and Undermind are screened without deferral
-        if r['stamp'].startswith(stamp) and r['source'] in ('elicit', 'undermind') and r['source'] not in d['screen']:
-            d['screen'][r['source']] = dict(screened=r.get('in_result', 0), include=r.get('include', 0), maybe=r.get('maybe', 0), exclude=r.get('exclude', 0), ERROR=r.get('ERROR', 0), new=r.get('new', 0))
+        if r['stamp'].startswith(stamp) and r['source'] in ('elicit', 'undermind'):   # several searches a day: add them up (a first version kept only the first search)
+            z = d['screen'].setdefault(r['source'], dict(screened=0, include=0, maybe=0, exclude=0, ERROR=0, new=0))
+            for k, k2 in (('screened', 'in_result'), ('include', 'include'), ('maybe', 'maybe'), ('exclude', 'exclude'), ('ERROR', 'ERROR'), ('new', 'new')): z[k] += r.get(k2, 0)
     return d
 
 
@@ -318,54 +319,31 @@ def window(r, date):
 
 
 def build(kind, date, start, lines, D, post, checks):
-    logo = base64.b64encode((ASSETS / 'lives-turtle.png').read_bytes()).decode(); fails = failures_and_fixes(date, lines, D, post) if D else []
-    nfail = sum(1 for c in (checks or []) if c['status'] == 'fail'); ncheck = sum(1 for c in (checks or []) if c['status'] == 'check'); nskip = sum(1 for c in (checks or []) if c['status'] == 'skipped'); npass = sum(1 for c in (checks or []) if c['status'] == 'pass')
-    if kind == 'notrun': status = 'did not run'
-    elif kind == 'stopped': status = 'stopped early'
-    else: status = 'finished' + (' with no failed checks' if not nfail else f' with {nfail} failed check{"s" if nfail != 1 else ""}')
-    subject = f'OASISlab weekly literature update, Tuesday {date}: {status}'
-    S = D['screen'] if D else {}; tot = sum(v['screened'] for v in S.values()); inc = sum(v['include'] for v in S.values()); may = sum(v['maybe'] for v in S.values())
-    newall = sum(r[8] for r in D['boolean'].values() if isinstance(r[8], int)) if D else 0
-    if kind == 'notrun': lead = f'The weekly update did not start at 14:00 on {date}. launchd does not run a calendar job later when the Mac was off or asleep at that time.'
-    else: lead = f'The weekly update {status}. It queued {newall:,} new records from the database searches and preprint servers, and the model screened {tot:,} records in all: {inc} marked include and {may} marked maybe. Of {len(checks or [])} data-quality checks, {npass} passed, {ncheck} {'needs' if ncheck == 1 else 'need'} a look, {nfail} failed and {nskip} could not be run.'
-    t1 = []; zc = lambda sc: f'{sc.get("include", 0)} / {sc.get("maybe", 0)} / {sc.get("exclude", 0)} / {sc.get("ERROR", 0)}'
+    """Short, results-only e-mail set in the manner of Butterick's Practical Typography (JP, 2026-12-08): one serif face at 17 px, line height 1.4, a measure of about 65 characters,
+    numbers right-aligned in a table with rules only above and below, no colored boxes, no logo, no bold except the headings."""
+    fails = failures_and_fixes(date, lines, D, post) if D else []; nfail = [c for c in (checks or []) if c['status'] == 'fail']
+    S = D['screen'] if D else {}; rows = []; tot_new = tot_inc = tot_may = 0
     for typ, name, code in CATALOG:
-        r = D['boolean'].get(name) if D else None; sc = S.get(code, {}); tab = TAB[code]; link = f'<a href="{tab_url(tab)}" style="color:{FORE}">{e(tab)}</a>'
-        if r:
-            failed = str(r[12]).startswith('failed')
-            t1.append([e(typ), e(name), e(window(r, date)), f'{r[5]:,}' + (f' <span style="color:{MUTED}">of {r[4]:,}</span>' if isinstance(r[4], int) and r[4] != r[5] else ''), f'{r[8]:,}', zc(sc), pill('fail' if failed else 'pass'), link])
-        elif code in ('elicit', 'undermind', 'metaror'):
-            t1.append([e(typ), e(name), 'searched by the Claude session', f'{sc.get("screened", "n/a")}', f'{sc.get("new", "n/a")}', zc(sc) if sc else 'see the tab', pill('pass' if sc else 'skipped'), link])
-        else: t1.append([e(typ), e(name), 'not run', '0', '0', '0 / 0 / 0 / 0', pill('skipped'), link])
-    sec1 = h('1. Sources by type: window searched, records found, screening hits') + f'<p style="margin:2px 0 6px;color:{MUTED};font-size:13px">Records found = records matching the Boolean search (of the server total or scanned records, where the source reports it). New = not seen before. Screening hits = include / maybe / exclude / ERROR from the Sonnet 5.5 screen.</p>' + \
-           table(['Type', 'Source', 'Window searched', 'Records found', 'New', 'Include / maybe / exclude / ERROR', 'Status', 'Sheet tab'], t1)
-    sec2 = h('2. Failed rows and sources: why, and how they were fixed') + (table(['Source', 'What failed', 'Why', 'Technique used to fix it', 'Result'], [[e(x) for x in f] for f in fails]) if fails else '<p>No failed sources or rows were found in the log.</p>')
-    order = ['Coverage', 'Accuracy', 'Plausibility', 'Screening', 'Delivery']
-    sec3 = (h('3. Data-quality checks run before this email') + table(['Area', 'Check', 'Method', 'Result', 'Detail'], [[e(c['area']), e(c['check']), e(c['method']), pill(c['status']), e(c['detail'])] for a in order for c in checks if c['area'] == a])) if checks else ''
-    sec4 = (h('4. Steps after the weekly run ended') + table(['Step', 'Start', 'End', 'Result'], [[e(s['name']), s['start'], s['end'], pill('pass' if s.get('ok') else 'fail') + ' ' + e(s.get('detail', ''))] for s in post['steps']])) if post else ''
-    tabs = {}
-    for typ, name, code in CATALOG:
-        r = D['boolean'].get(name) if D else None; sc = S.get(code, {}); tabs.setdefault(TAB[code], []).append((name, r[8] if r else 0, sc.get('include', 0), sc.get('maybe', 0)))
-    links = [f'<a href="{tab_url(t)}" style="color:{FORE};font-weight:600">{e(t)}</a>: {sum(x[1] for x in v):,} new rows from {e(", ".join(x[0] for x in v))}; {sum(x[2] for x in v)} include and {sum(x[3] for x in v)} maybe to read first' for t, v in tabs.items()]
-    links += [f'<a href="{tab_url("Update log")}" style="color:{FORE};font-weight:600">Update log</a>: one line per weekly update', f'<a href="{tab_url("Search log")}" style="color:{FORE};font-weight:600">Search log</a>: searches and their counts']
-    sec5 = h('5. Where to read the content in Google Sheets') + '<p style="margin:2px 0">Sheet: lives-search-screening-2026-11-30-candidates-vs-seed-papers. Open a tab, then filter the Decision column to include or maybe. A tab that does not exist yet opens the sheet itself.</p>' + ul(links)
-    adv = []
-    if kind == 'notrun': adv += ['Run it now with: bash /Users/ppatel/living-synthesis/pipeline/scripts/daily_candidates_run.sh', 'Keep the Mac awake and plugged in on Tuesdays at 14:00 (Amphetamine, charger, lid open).']
+        r = D['boolean'].get(name) if D else None; sc = S.get(code, {}); tab = TAB[code]
+        if r: new = r[8] if isinstance(r[8], int) else 0; note = 'failed' if str(r[12]).startswith('failed') else ''
+        elif code in ('elicit', 'undermind', 'metaror'): new = sc.get('new', 0); note = '' if sc else 'not run'
+        else: new = 0; note = 'not run'
+        inc, may = sc.get('include', 0), sc.get('maybe', 0); tot_new += new; tot_inc += inc; tot_may += may; rows.append((name, tab, new, inc, may, note))
+    if kind == 'notrun': subject = f'LIVES-DP weekly update, {date}: did not run'; lead = 'The weekly update did not start at 14:00. The Mac was probably off or asleep.'
     else:
-        if any(f[4].startswith('Not') for f in fails): adv.append('A source that did not recover is searched again next Tuesday from its last completed date. To run it sooner: python3 boolean_search.py run --sources NAME (for example epmc).')
-        if any(c['status'] in ('check', 'fail') for c in checks or []): adv.append('Read the rows marked Check or Failed in table 3 first; each states what was compared and what differed.')
-        adv += ['Human Expert tasks: read the include and maybe rows in the tabs above; check ProQuest Dissertations and Theses by hand through TDM Studio (no automated route exists).']
-    goals = ul(['Keep the LIVES-DP candidate list current with new papers and preprints on AI-assisted research evaluation.', 'Screen every new record with the agreed rule so that a Human Expert reads only plausible candidates.', 'Report every failure with its cause and the fix used, and verify the data before reporting.'])
-    meth = ul(['Boolean searches of PubMed, Europe PMC, ACL Anthology and OpenAlex; local matching of new records from preprint servers, Crossref preprint prefixes, HAL, SSRN, Zenodo and OpenReview; the MetaROR list.', 'Screening by Sonnet 5.5 in batch mode (include = relevance 2 or 3, maybe = 1, exclude = 0).', 'A headless Claude session searches Elicit and Undermind and appends the rows to the Google Sheet tabs.', 'After the run: re-run of failed sources, screening of leftovers, a second sheet session if rows were waiting, then the checks in table 3.'])
-    body = f'''<div style="background:{PAPER};padding:18px 0"><div style="font-family:{BF};font-size:14px;line-height:1.65;color:{INK};max-width:900px;margin:0 auto;background:{PAPER};padding:0 18px">
-<table cellspacing="0" cellpadding="0" style="border-collapse:collapse;margin-bottom:6px"><tr><td style="padding-right:12px"><img src="data:image/png;base64,{logo}" width="44" height="44" alt="LIVES turtle logo" style="display:block;border-radius:9px"></td>
-<td><div style="font-family:{HF};font-size:20px;font-weight:600;letter-spacing:-0.015em;color:{FORE}">Living Evidence Synthesis</div><div style="color:{MUTED};font-size:13px">OASISlab &middot; LIVES-DP weekly literature update &middot; Tuesday {date}</div></td></tr></table>
-<hr style="border:0;border-top:2px solid {FORE};margin:8px 0 14px">
-<p>Dear JP,</p><p style="background:{WASH};border-left:4px solid {FORE};padding:10px 14px">{e(lead)}</p>
-<p style="color:{MUTED};font-size:13px">Run started {start}.{" Post-run steps ended " + post["ended"][11:16] + "." if post and post.get("ended") else ""}</p>
-{h("Goals")}{goals}{h("Methods")}{meth}{sec1}{sec2}{sec3}{sec4}{sec5}{h("Advice")}{ul([e(a) for a in adv])}
-<p style="margin-top:22px">Respectfully,<br><b>LIVES-DP Agent</b><br><span style="color:{MUTED}">OASISlab, University of Maryland</span></p>
-<p style="color:{MUTED};font-size:12px;margin-top:14px">Generated by weekly_email.py from the run log, the saved search state and the screening log. Counts come from those files, not from invoices.</p></div></div>'''
+        subject = f'LIVES-DP weekly update, {date}: {tot_new:,} new, {tot_inc} include, {tot_may} maybe' + (' (stopped early)' if kind == 'stopped' else '')
+        lead = f'{tot_new:,} new records. Sonnet 5.5 marked {tot_inc} include and {tot_may} maybe.' + (' The run stopped early.' if kind == 'stopped' else '')
+    F = "Charter,'Bitstream Charter','Sitka Text',Cambria,Georgia,serif"; cell = 'padding:3px 14px 3px 0;border:0;'
+    th = ''.join(f'<td style="{cell}text-align:{a};font-style:italic;border-bottom:1px solid #000;padding-bottom:4px">{t}</td>' for t, a in (('Source', 'left'), ('New', 'right'), ('Include', 'right'), ('Maybe', 'right'), ('', 'left')))
+    tr = ''.join(f'<tr><td style="{cell}"><a href="{tab_url(tab)}" style="color:#000">{e(name)}</a></td><td style="{cell}text-align:right">{new:,}</td><td style="{cell}text-align:right">{inc}</td><td style="{cell}text-align:right">{may}</td><td style="{cell}">{note}</td></tr>' for name, tab, new, inc, may, note in rows)
+    tbl = f'<table cellspacing="0" cellpadding="0" style="border-collapse:collapse;font-size:16px;font-variant-numeric:tabular-nums;border-bottom:1px solid #000;margin:10px 0 18px"><tr>{th}</tr>{tr}</table>'
+    fl = ''.join(f'<p style="margin:0 0 6px">{e(f[0])}: {e(f[1])}. {e(f[4])}</p>' for f in fails)
+    ck = f'<p style="margin:0 0 6px">Data check failed: {e("; ".join(c["check"] for c in nfail))}.</p>' if nfail else ''
+    more = f'<p style="margin:14px 0 0"><a href="{tab_url("Update log")}" style="color:#000">Update log</a> and <a href="{tab_url("Search log")}" style="color:#000">Search log</a></p>'
+    body = f"""<div style="font-family:{F};font-size:17px;line-height:1.4;color:#000;max-width:34em;margin:0 auto;padding:20px 16px">
+<p style="margin:0 0 14px;font-size:19px;font-weight:bold">LIVES-DP weekly update, {date}</p>
+<p style="margin:0">{lead}</p>{tbl}{fl}{ck}{more}
+<p style="margin:22px 0 0">LIVES-DP Agent</p></div>"""
     return subject, body
 
 
