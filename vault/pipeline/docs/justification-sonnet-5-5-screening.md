@@ -1,3 +1,22 @@
+# AI disclosure
+
+| Item | Detail |
+| --- | --- |
+| Model name | Claude Sonnet 5.5 (Anthropic) |
+| Model ID | `claude-sonnet-5-5` |
+| Version | Sonnet 5.5, as served by the Anthropic API on the date of access; no finer version string is exposed |
+| Interface | Claude Code (command-line tool), session `018V3GVoeJtxS7ohnR3WQZHq` |
+| Date of access | 2026-12-08 |
+| What the AI did | Wrote this file from the embedding benchmark results. |
+| Use of the output | JP (the first author) read and accepted the file. Facts and numbers come from the pipeline's own logs and files in this repository. |
+| Limits | Cost figures are estimates from token counts, not invoices. Text written later by the AI in this file was not checked line by line by a second reader. |
+
+User prompt:
+
+> use the results (write it up briefly) of this embedding benchmarking experiment to justify in writing the use of Sonnet 5.5 to screen papers. We'll take a special .md in a gh repo folder for future use. But using EmbeddingGemma2 instead of Gemini Embedding 2. I don't think the API version is that much better. For the weekly comparison, turn it on. I fixed the .env. Delete the newly downloaded embedding models (not EmbeddingGemma 2, though) if they are not better. Were the smaller SPECTER models closer to Sonnet 5.5?
+
+---
+
 # Why Sonnet 5.5 screens every candidate paper (and embeddings do not)
 
 Written 2026-12-08 for future reference (JP, OASISlab). Decision: every candidate record in the weekly update is read by Sonnet 5.5 (batch interface). A local embedding score (EmbeddingGemma 2) is stored beside Sonnet's answer for comparison only. It never skips or changes a decision.
