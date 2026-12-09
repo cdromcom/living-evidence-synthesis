@@ -206,6 +206,7 @@ def or_phrases():
         for g in OA.blocks(s)[1:]:
             for t in g:
                 if t not in OR_SKIP and t not in out: out.append(t)
+    out.append('Agents4Science')   # JP, 2026-12-09: the Agents4Science 2025 venue (AI as author and reviewer of science papers); the local matcher still applies the 11 queries
     return out
 
 
