@@ -1,3 +1,22 @@
+# AI disclosure
+
+| Item | Detail |
+| --- | --- |
+| Model name | Claude Sonnet 5.5 (Anthropic) |
+| Model ID | `claude-sonnet-5-5` |
+| Version | Sonnet 5.5, as served by the Anthropic API on the date of access; no finer version string is exposed |
+| Interface | Claude Code (command-line tool), session `018V3GVoeJtxS7ohnR3WQZHq` |
+| Date of access | 2026-12-08 |
+| What the AI did | Wrote this file from the pipeline's scripts, launchd settings, configuration files and run logs, and revised it during the session as the sources and automations changed. |
+| Use of the output | JP (the first author) read and accepted the file. Facts and numbers come from the pipeline's own logs and files in this repository. |
+| Limits | Cost figures are estimates from token counts, not invoices. Text written later by the AI in this file was not checked line by line by a second reader. |
+
+User prompt:
+
+> all of this needs to be somewhere in the READMe and SETUP instructions, IIRC. Is LIVES-DP updated to reflect the current sources, automations, file dependencies, API dependencies, etc? / for this LIVES-DP gsheets, both work and personal accounts have editor access, but I'll try to use m personal account going forward.
+
+---
+
 # Weekly candidate update: sources, automations, files and API dependencies
 
 Last updated 2026-12-08 (JP and Claude). Read `../SETUP.md` first for folders, keys and software. This page describes what runs every Tuesday, where each source's rows go, what each step needs, and what to check when something fails.
