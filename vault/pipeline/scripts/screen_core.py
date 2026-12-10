@@ -7,7 +7,7 @@
   (command line flag --also-perplexity of the scripts that call screen, or the environment variable LIVES_ALSO_PERPLEXITY=1); its relevance then goes to its own column and never changes the Decision.
   The retired steps are the three-embedding-model vote, Haiku and the earlier Perplexity-decides rule.
 
-PROMPT_FILE is the single prompt file (config/screen_prompt_pirdot_2026-12-04.txt, a byte copy of config/screen_prompt_pirdot_v3_candidate_2026-12-10.txt, sha8 24326e90, listed in the approved file; JP approved it 2026-12-10). It is used only if its sha8 (first 8 hex characters of its sha256) is listed in config/screen_prompt_approved.json; otherwise
+PROMPT_FILE is the single prompt file (config/screen_prompt_pirdot_2026-12-04.txt, a byte copy of config/screen_prompt_pirdot_v4_candidate_2026-12-09.txt, sha8 5c92a023, listed in the approved file; JP approved it 2026-12-09). It is used only if its sha8 (first 8 hex characters of its sha256) is listed in config/screen_prompt_approved.json; otherwise
 every screening call stops with REFUSED before any API call is made. OLD_PROMPT_FILE (config/screen_prompt_2026-12-04.txt, sha8 843ec70a) stays for older runs: perplexity_only uses it.
   python3 screen_core.py sha8      prints the sha8 of PROMPT_FILE and whether it is approved
 
