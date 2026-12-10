@@ -18,14 +18,14 @@ import contextlib, csv, fcntl, hashlib, json, os, re, sys
 from datetime import datetime, timedelta
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import screen_papers as SP, citekey_resolver as CR, config as C, screen_rules as SR, screen_core as SCR
+import screen_papers as SP, citekey_resolver as CR, config as C, screen_rules as SR, screen_core as SCR, pird_decision as PD
 from rapidfuzz import process as _rfp, fuzz as _rff
 class RF: process = _rfp; fuzz = _rff
 
 DIR = Path(os.environ.get('LIVES_CANDIDATE_DIR') or Path.home() / '.cache/lives-bench/screening/daily'); STATE = DIR / 'state.json'   # LIVES_CANDIDATE_DIR: a separate state folder, for a test cycle
 MODELS = [m[0] for m in SP.MODELS]
 HEAD_OLD = ['Date added', 'Run', 'Source and search', 'Decision', 'Votes (of 3)', 'Title', 'Year', 'Margin over thresholds'] + [f'{m} votes similar' for m in MODELS] + ['Nearest seed (majority model)', 'DOI', 'Venue', 'URL', 'Authors', 'Abstract', 'Source id', 'JP: relevant? (yes/no)', 'JP: note']   # the 20 columns of the embedding era; their positions never change
-HEAD = HEAD_OLD + [SCR.PPX] + SCR.SK + SCR.PIRD_HEAD   # the six PIRD-OT columns are filled on new tabs only (a tab without them ignores them); rows files since 2026-12-04: the Perplexity column and the nine Sonnet columns are appended at the end (rows are matched to a tab's columns by name)
+HEAD = HEAD_OLD + [SCR.PPX] + SCR.SK + SCR.PIRD_HEAD + ['Decision (PIRD-based)', 'PIRD decision basis']   # the six PIRD-OT columns are filled on new tabs only (a tab without them ignores them); rows files since 2026-12-04: the Perplexity column and the nine Sonnet columns are appended at the end (rows are matched to a tab's columns by name)
 NOTES = {'Date added': 'The day this paper first appeared in a search of the candidate update.', 'Run': 'The time of the update run that found it.', 'Source and search': 'Where it came from (Elicit or Undermind) and which search of config/screening_queries.json found it.',
          'Decision': 'Rows added from the evening of 2026-12-04 on: set from the Sonnet 5.5 relevance (0-3, PIRD-OT prompt): include (light green) = 2 or 3; maybe (light gray) = 1; exclude (light red) = 0; ERROR (orange) = Sonnet gave no answer after one retry batch. When a run was too costly for Sonnet (estimate above USD 10), it was set from the Perplexity relevance instead. Older rows keep the Decision set from the Perplexity relevance with the earlier prompt. Filter or sort this column to read them in groups.', 'Votes (of 3)': 'Retired embedding vote (blank for rows since 2026-12-04).', 'Title': 'Title from the source.', 'Year': 'Publication year from the source.',
          'Margin over thresholds': 'Retired embedding margin (blank for rows since 2026-12-04).', 'Nearest seed (majority model)': 'The seed paper (a paper of the vault) that most models found nearest to this paper.',
@@ -167,7 +167,7 @@ def score_rows(new, src, query_id, now):
             if isinstance(au, list): au = ', '.join(au)
             au = re.sub(r"^\[|\]$|'", '', str(au)); doi = CR.norm_doi(p.get('doi') or '')
             url = (f'https://doi.org/{doi}' if doi else '') or next(iter(re.findall(r'https?://[^\s\',\]]+', str(p.get('urls') or ''))), '') or str(p.get('fullTextUrl') or '').replace('None', '')
-            row = [now.strftime('%Y-%m-%d'), now.strftime('%H:%M'), f'{src.capitalize()}: {query_id}', r['decision'], '', p['title'].strip(), str(p.get('year') or ''), ''] + [''] * len(MODELS) + ['', doi, str(p.get('venue') or '').replace('None', ''), url, au, ('' if (p.get('abstract') or '') == 'None' else (p.get('abstract') or '')), p.get('source_id') or '', '', '', SCR.ppx_cell(r)] + SCR.sonnet_columns(r['sonnet']) + SCR.pird_columns(r)
+            row = [now.strftime('%Y-%m-%d'), now.strftime('%H:%M'), f'{src.capitalize()}: {query_id}', r['decision'], '', p['title'].strip(), str(p.get('year') or ''), ''] + [''] * len(MODELS) + ['', doi, str(p.get('venue') or '').replace('None', ''), url, au, ('' if (p.get('abstract') or '') == 'None' else (p.get('abstract') or '')), p.get('source_id') or '', '', '', SCR.ppx_cell(r)] + SCR.sonnet_columns(r['sonnet']) + SCR.pird_columns(r) + PD.decide_row(r)
             if emb is not None:   # note column (blank otherwise): both scores and flags; the Decision stays Sonnet's
                 ms, ls = emb['max_seed'][n], emb['lr'][n]; sk1, sk2 = ms < thr, ls < lthr
                 row[19] = f"embedding compare ({mk}): max-seed {ms:.3f} {'would skip' if sk1 else 'would keep'} (threshold {thr:.3f}); regression {ls:.2f} {'would skip' if sk2 else 'would keep'} (threshold {lthr:.2f})"
@@ -308,7 +308,7 @@ def dedupe_rows(rows):
 
 
 SOURCE_TAB = {'elicit': 'Elicit and Undermind', 'undermind': 'Elicit and Undermind', 'pubmed': 'PubMed', 'epmc': 'Europe PMC', 'arxiv': 'arXiv', 'acl': 'databases 2023+', 'openalex': 'databases 2023+',
-              **{r: 'preprint servers' for r in ('psyarxiv', 'osf', 'crossref', 'biorxiv', 'medrxiv', 'hal')}, 'zenodo': 'Zenodo', 'semanticscholar': 'Semantic Scholar', 'dblp': 'DBLP', 'ieee': 'IEEE Xplore', 'ssrn': 'SSRN', 'openreview': 'OpenReview'}   # preprint_weekly.py routes (2026-12-04); Zenodo has its own tab (JP, 2026-12-05)
+              **{r: 'preprint servers' for r in ('psyarxiv', 'osf', 'crossref', 'biorxiv', 'medrxiv', 'hal')}, 'zenodo': 'Zenodo', 'semanticscholar': 'Semantic Scholar', 'dblp': 'DBLP', 'ieee': 'IEEE Xplore', 'ssrn': 'SSRN', 'openreview': 'OpenReview', 'citations': 'Citation chasing'}   # preprint_weekly.py routes (2026-12-04); Zenodo has its own tab (JP, 2026-12-05)
 TAB_PREFIX = 'Candidates by source: '   # since 2026-12-04 one tab per source holds every update; the weekly rows are added at the bottom (JP)
 HEADS = json.loads((Path(__file__).resolve().parent.parent / 'config/candidates-by-source-heads.json').read_text(encoding='utf-8'))
 DUP_HEAD = ['Date added', 'Source and search', 'Title', 'DOI', 'Why it is a duplicate', 'First seen', 'Matched record (title start or DOI)']
@@ -364,7 +364,7 @@ def package(title=None, since=None):
         if s_.get('screened'):
             z = scr.setdefault(s_['source'], [0, 0, 0]); z[0] += s_.get('include', 0); z[1] += s_.get('maybe', 0); z[2] += s_.get('exclude', 0)
     for r in brows:
-        z = scr.get({'PubMed': 'pubmed', 'Europe PMC': 'epmc', 'ACL Anthology': 'acl', 'arXiv': 'arxiv', 'OpenAlex': 'openalex', 'PsyArXiv': 'psyarxiv', 'OSF Preprints and other OSF servers': 'osf', 'Crossref preprint prefixes': 'crossref', 'bioRxiv': 'biorxiv', 'medRxiv': 'medrxiv', 'HAL': 'hal', 'Zenodo': 'zenodo', 'Semantic Scholar': 'semanticscholar', 'DBLP': 'dblp', 'IEEE Xplore': 'ieee', 'SSRN': 'ssrn'}.get(r[1], ''), [0, 0, 0]); r[9], r[10], r[11] = r[9] + z[0], r[10] + z[1], r[11] + z[2]
+        z = scr.get({'PubMed': 'pubmed', 'Europe PMC': 'epmc', 'ACL Anthology': 'acl', 'arXiv': 'arxiv', 'OpenAlex': 'openalex', 'PsyArXiv': 'psyarxiv', 'OSF Preprints and other OSF servers': 'osf', 'Crossref preprint prefixes': 'crossref', 'bioRxiv': 'biorxiv', 'medRxiv': 'medrxiv', 'HAL': 'hal', 'Zenodo': 'zenodo', 'Semantic Scholar': 'semanticscholar', 'DBLP': 'dblp', 'IEEE Xplore': 'ieee', 'SSRN': 'ssrn', 'Citation chasing (OpenAlex)': 'citations'}.get(r[1], ''), [0, 0, 0]); r[9], r[10], r[11] = r[9] + z[0], r[10] + z[1], r[11] + z[2]
     M = st.get('metaror') or {}; mrows = [list(r) for r in M.get('log', [])[M.get('log_sent', 0):]]   # the weekly MetaROR step (metaror_weekly.py): its rows go to the MetaROR tab, only its Search log rows and the Update log note are written here
     N_ = st.get('nber') or {}; nrows = [list(r) for r in N_.get('log', [])[N_.get('log_sent', 0):]]   # the weekly NBER step (nber_weekly.py), same way
     ai = {}

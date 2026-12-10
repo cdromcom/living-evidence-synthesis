@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>edu.lives.citation-chase</string>
+  <key>ProgramArguments</key><array><string>/bin/bash</string><string>/Users/ppatel/living-synthesis/pipeline/scripts/citation_chase_run.sh</string></array>
+  <key>StartCalendarInterval</key><dict><key>Weekday</key><integer>5</integer><key>Hour</key><integer>14</integer><key>Minute</key><integer>0</integer></dict>
+  <key>StandardOutPath</key><string>/Users/ppatel/.cache/lives-bench/screening/daily/citation_launchd.out</string>
+  <key>StandardErrorPath</key><string>/Users/ppatel/.cache/lives-bench/screening/daily/citation_launchd.err</string>
+</dict>
+</plist>

@@ -11,6 +11,17 @@
    "done_file": "~/.cache/lives-bench/screening/daily/last_completed.txt",
    "running_pattern": "daily_candidates_run.sh",
    "how_to_run": "bash /Users/ppatel/living-synthesis/pipeline/scripts/daily_candidates_run.sh"
+  },
+  {
+   "id": "citation-chase",
+   "label": "Weekly citation chasing (backward and forward from JP includes; OpenAlex and Semantic Scholar)",
+   "weekday": 5,
+   "hour": 14,
+   "minute": 0,
+   "start": "2026-12-11",
+   "done_file": "~/.cache/lives-bench/screening/daily/citation_last_completed.txt",
+   "running_pattern": "citation_chase_run.sh",
+   "how_to_run": "bash /Users/ppatel/living-synthesis/pipeline/scripts/citation_chase_run.sh"
   }
  ]
 }

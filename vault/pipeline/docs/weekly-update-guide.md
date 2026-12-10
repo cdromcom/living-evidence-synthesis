@@ -44,10 +44,16 @@ Copies of the plists are in `config/`. Copy them to `~/Library/LaunchAgents/`, c
 3. `preprint_weekly.py run`: PsyArXiv, OSF, Crossref preprint prefixes, bioRxiv, medRxiv, HAL, Zenodo, SSRN (Crossref DOI prefix 10.2139) and OpenReview. New records since the last run minus 28 days are matched locally against the same 11 Boolean version 4 queries.
 4. `screen-pending` again.
 5. `metaror_weekly.py run` (MetaROR evaluated works listing).
+5a. Citation chasing is NOT part of the Tuesday run: it runs every Friday at 14:00 from 2026-12-11 (launch agent `edu.lives.citation-chase`, script `scripts/citation_chase_run.sh`, log `citation_run.log`; JP, 2026-12-10). `citation_chase.py run`: backward and forward citation chasing in OpenAlex from every JP include record (works published 2023 or later), then `screen-pending` in batches of 2,000 so each Sonnet run stays under the USD 10 guard. Rows go to "Candidates by source: Citation chasing"; one Search log row per round ("Citation chasing (OpenAlex)"); provenance in `citation_chase_provenance.jsonl`. Backward chasing runs once per seed; forward chasing re-checks every seed each week, at most 2,000 citing works per seed.
 6. A headless Claude session (`claude -p`, Sonnet 5.5, up to 3 attempts, no retry when a tool is missing) searches Elicit and Undermind through their MCP servers and ingests the results (steps 1 to 6 of `prompts/daily-candidates-v1.md`). Elicit and Undermind slots alternate by ISO week (even indices on even weeks); `LIVES_PLAN_ALL=1` runs all.
 7. `scripts/sheets_push.py` puts the rows into the sheet through the Google Sheets API (see section 6), appends the Search log and Update log rows, and opens the first changed tab (one tab only) in Brave. If there is no Google key the Claude session does this step instead (old path, step 7 onward of the prompt).
 8. The run writes `last_completed.txt`.
-9. `weekly_email.py` re-runs Europe PMC if it failed, screens what it found, pushes any waiting rows, runs the 13 checks, and sends the email.
+9. `weekly_email.py` re-runs Europe PMC if it failed, screens what it found, pushes any waiting rows, then (since 2026-12-10):
+   - `prisma_flow.py` updates the living PRISMA 2020 flow diagram: the "PRISMA 2020 flow" tab of the sheet and the PNG, SVG and HTML diagrams (cumulative and latest update) in `pipeline/runs/prisma/<date>/`, drawn with the PRISMA2020 R package (`prisma_flow.R`). Boxes after title and abstract screening say "pending" until full-text screening starts.
+   - `zotero_push.py --apply` adds every record JP marked include to the OASIS Lab Zotero group library, collection SysRev-LLMApp, and skips records already there.
+   - `zotero_push.py pdfs --apply` attaches a PDF to each JP include item that has none. It tries the free routes of `find_pdfs.py` once per paper (no SerpAPI) and uploads to the group's Zotero file storage. Papers without an open copy are listed in `~/.cache/lives-bench/zotero-pdfs/manual.csv`; run `python3 scripts/find_pdfs.py manual ~/.cache/lives-bench/zotero-pdfs`, save the PDFs to `~/Downloads`, then `python3 scripts/find_pdfs.py collect ~/.cache/lives-bench/zotero-pdfs`; the next weekly run uploads them.
+
+   It then runs the 13 checks and sends the email; both steps are listed with the other post-run steps.
 
 Duplicates (records already seen from any source) are counted in the logs but are no longer written into the sheet (JP, 2026-12-08).
 
@@ -113,7 +119,8 @@ Elicit and Undermind are added at user level (`claude mcp add --scope user --tra
 | Path | Purpose |
 | --- | --- |
 | `pipeline/scripts/daily_candidates_run.sh` | The weekly run. |
-| `pipeline/scripts/boolean_search.py`, `preprint_weekly.py`, `metaror_weekly.py`, `daily_candidates.py`, `screen_core.py`, `route_match.py`, `sheets_push.py`, `weekly_email.py`, `missed_jobs.py` | Steps listed above. |
+| `pipeline/scripts/boolean_search.py`, `preprint_weekly.py`, `metaror_weekly.py`, `daily_candidates.py`, `screen_core.py`, `route_match.py`, `sheets_push.py`, `weekly_email.py`, `missed_jobs.py`, `prisma_flow.py`, `prisma_flow.R`, `zotero_push.py`, `citation_chase.py` | Steps listed above. |
+| `pipeline/runs/prisma/<date>/` | PRISMA 2020 flow diagrams of each weekly update (CSV inputs, PNG, SVG, HTML). |
 | `pipeline/prompts/daily-candidates-v1.md` | Instructions for the Claude session. |
 | `pipeline/config/boolean_searches.json`, `screening_queries.json`, `candidate_sheet_tabs.json`, `candidates-by-source-heads.json`, `scheduled_jobs.json`, `screen_prompt_approved.json` | Queries, tab ids, column heads, schedule, prompt. |
 | `pipeline/assets/lives-turtle.svg`, `.png` | Logo in the email. |
@@ -134,6 +141,9 @@ Elicit and Undermind are added at user level (`claude mcp add --scope user --tra
 | `sheets_push.py` says 403 or 404 on the sheet | Sheet not shared with the service account | Share it as Editor. |
 | The Claude session says Elicit or Undermind tools are not available | MCP server not signed in or not added at user level | `claude mcp list`, then `/mcp` to sign in. |
 | Workbook export stops with IllegalCharacterError | A control character in a title | Fixed 2026-12-08 in `daily_candidates.py`; the script now strips them. |
+| The PRISMA step fails with "requires pandoc" | pandoc not on the launch agent's PATH | `prisma_flow.py` adds `/opt/homebrew/bin` for the R step; install pandoc with Homebrew if it is missing. |
+| The Zotero PDF step reports upload failures | The group's Zotero file storage is full (it uses the group owner's quota) | Check storage at zotero.org/settings/storage; the PDFs stay in `~/.cache/lives-bench/zotero-pdfs/pdfs/` and upload on the next run. |
+| The Zotero step fails with 403 | The Zotero key has no write access to the OASIS Lab group | Make a new key at zotero.org/settings/keys with write access to the group and put it in `.env` as `ZOTERO_API_KEY`. |
 | No email arrives | The email job did not see "end" in `run.log`, or HEY is signed out | Read `email.out` and `email.err`; run `python3 scripts/weekly_email.py --dry-run`. |
 
 ## 11. Known gaps (2026-12-08)

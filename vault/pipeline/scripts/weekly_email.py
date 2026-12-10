@@ -22,8 +22,8 @@ SHEET = json.loads((SCRIPTS.parent / 'config/candidate_sheet_tabs.json').read_te
 CATALOG = [('Bibliographic databases', 'PubMed', 'pubmed'), ('Bibliographic databases', 'Europe PMC', 'epmc'), ('Bibliographic databases', 'ACL Anthology', 'acl'), ('Bibliographic databases', 'OpenAlex', 'openalex'),
            ('Preprint servers', 'PsyArXiv', 'psyarxiv'), ('Preprint servers', 'OSF Preprints and other OSF servers', 'osf'), ('Preprint servers', 'Crossref preprint prefixes', 'crossref'), ('Preprint servers', 'bioRxiv', 'biorxiv'),
            ('Preprint servers', 'medRxiv', 'medrxiv'), ('Preprint servers', 'HAL', 'hal'), ('Preprint servers', 'SSRN', 'ssrn'), ('Data and software repository', 'Zenodo', 'zenodo'), ('Peer-review platform', 'OpenReview', 'openreview'),
-           ('Evaluated works', 'MetaROR', 'metaror'), ('AI search tools', 'Elicit', 'elicit'), ('AI search tools', 'Undermind', 'undermind')]
-TAB = {'elicit': 'Elicit and Undermind', 'undermind': 'Elicit and Undermind', 'pubmed': 'PubMed', 'epmc': 'Europe PMC', 'acl': 'databases 2023+', 'openalex': 'databases 2023+', 'zenodo': 'Zenodo', 'openreview': 'OpenReview', 'ssrn': 'SSRN', 'nber': 'NBER', 'metaror': 'MetaROR',
+           ('Evaluated works', 'MetaROR', 'metaror'), ('AI search tools', 'Elicit', 'elicit'), ('AI search tools', 'Undermind', 'undermind'), ('Citation chasing', 'Citation chasing (OpenAlex)', 'citations')]
+TAB = {'elicit': 'Elicit and Undermind', 'undermind': 'Elicit and Undermind', 'pubmed': 'PubMed', 'epmc': 'Europe PMC', 'acl': 'databases 2023+', 'openalex': 'databases 2023+', 'zenodo': 'Zenodo', 'openreview': 'OpenReview', 'ssrn': 'SSRN', 'nber': 'NBER', 'metaror': 'MetaROR', 'citations': 'Citation chasing',
        **{r: 'preprint servers' for r in ('psyarxiv', 'osf', 'crossref', 'biorxiv', 'medrxiv', 'hal')}}
 e = lambda s: html.escape(str(s))
 
@@ -133,6 +133,20 @@ def post_steps(date):
                 rc, s = _session(date, model); return {'ok': rc == 0, 'detail': f'exit {rc}'}
             step(f'Sheet session, attempt {n} ({model})', sess); w = waiting()
             if not any(v for v in w.values() if v): break
+    def prisma():   # living PRISMA 2020 flow diagram: sheet tab "PRISMA 2020 flow" and runs/prisma/<date>/ (JP, 2026-12-10)
+        rc, o, s = run_cmd([PY, str(SCRIPTS / 'prisma_flow.py')], 900)
+        return {'ok': rc == 0, 'detail': (o.strip().splitlines() or [''])[-1][:200]}
+    step('PRISMA 2020 flow diagram update', prisma)
+    def zotero():   # JP "include" records to the OASIS Lab Zotero folder SysRev-LLMApp (JP, 2026-12-10)
+        rc, o, s = run_cmd([PY, str(SCRIPTS / 'zotero_push.py'), '--apply'], 900)
+        line = next((l for l in o.splitlines() if l.startswith('JP include records')), '') or (o.strip().splitlines() or [''])[-1]
+        return {'ok': rc == 0, 'detail': line[:200]}
+    step('Zotero push of JP include records', zotero)
+    def zpdfs():   # PDFs for JP include items without one: free routes of find_pdfs.py, uploaded as Zotero attachments (JP, 2026-12-10)
+        rc, o, s = run_cmd([PY, str(SCRIPTS / 'zotero_push.py'), 'pdfs', '--apply'], 3600)
+        line = next((l for l in o.splitlines() if l.startswith('PDFs:')), '') or (o.strip().splitlines() or [''])[-1]
+        return {'ok': rc == 0, 'detail': line[:200]}
+    step('Zotero PDFs for JP include records', zpdfs)
     P['waiting_after'] = w
     D0 = day_data(date)
     try: P['sheet'] = sheet_check(date, D0['rows'])
@@ -182,9 +196,9 @@ def verify(date, D, post):
     for r in st['boolean']['log']:
         if r[0] < date and not str(r[12]).startswith('failed') and r[5] != '': hist.setdefault(r[1], []).append((r[0], r[3], r[5], r[8]))
     # --- coverage
-    expect = [n for t, n, c in CATALOG if c not in ('nber', 'metaror', 'elicit', 'undermind')]
+    expect = [n for t, n, c in CATALOG if c not in ('nber', 'metaror', 'elicit', 'undermind', 'citations')]   # citation chasing runs on Fridays (citation_chase_run.sh), not in the Tuesday run
     miss = [n for n in expect if n not in B]; bad = [n for n in expect if n in B and str(B[n][12]).startswith('failed')]
-    add('Coverage', 'Every database, preprint server and repository returned a result today', "Compared the 12 expected sources with today's rows in the Boolean search log", 'pass' if not miss and not bad else 'fail',
+    add('Coverage', 'Every database, preprint server and repository returned a result today', f"Compared the {len(expect)} expected sources with today's rows in the Boolean search log", 'pass' if not miss and not bad else 'fail',
         f'{len(expect) - len(miss) - len(bad)} of {len(expect)} sources returned a result.' + (f' Missing: {", ".join(miss)}.' if miss else '') + (f' Failed: {", ".join(bad)}.' if bad else ''))
     gaps = []
     for s, last in st['boolean']['last_run'].items():
