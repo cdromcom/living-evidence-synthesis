@@ -43,7 +43,9 @@ Put these in `~/.config/lives-ai-raters/.env`. Only the first block is needed fo
 
 In the weekly update Sonnet 5.5 decides every candidate (the run log says "Sonnet 5.5 decides this run"; JP's rule of 2026-12-03/04). `PERPLEXITY_API_KEY` is still read by the screening code (Perplexity Decider 1.3 as a second opinion); keep it in `.env`. NBER was dropped from the weekly run on 2026-12-08.
 
-Other accounts: Elicit and Undermind (weekly candidate searches; add both as user-level MCP servers with `claude mcp add --scope user --transport http elicit https://elicit.com/api/mcp` and `... undermind https://mcp.undermind.ai/mcp`, then sign in once with `/mcp`), Google (Drive and Sheets for the review sheets), the HEY command line (`hey`, for the weekly email), GitHub (this repository), Zotero (optional, `~/Zotero`).
+Other accounts: Elicit and Undermind (weekly candidate searches; add both as user-level MCP servers with `claude mcp add --scope user --transport http elicit https://elicit.com/api/mcp` and `... undermind https://mcp.undermind.ai/mcp`, then sign in once with `/mcp`), Google (Drive and Sheets for the review sheets), the HEY command line (`hey`, for the weekly email), GitHub (this repository), Zotero (the weekly update adds JP include records to the OASIS Lab group collection SysRev-LLMApp; put `ZOTERO_API_KEY`, `ZOTERO_LIBRARY_ID=2451508`, `ZOTERO_LIBRARY_TYPE=group` and `ZOTERO_COLLECTION_KEY=ZTFUBDZ7` in `.env`; the key needs write access to the group; `pip install pyzotero`).
+
+The living PRISMA 2020 flow diagram needs R with the packages PRISMA2020 and rsvg, and pandoc (Homebrew, `/opt/homebrew/bin/pandoc`).
 
 The weekly report email goes to the address in `~/.config/lives-ai-raters/email_to.txt` (one line with your address; create it, never commit it).
 
