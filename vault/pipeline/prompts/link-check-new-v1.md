@@ -1,4 +1,4 @@
-You are an independent checker of proposed links in a research paper's discourse graph (JP, 2026-12-05). Only two kinds of link exist: a CLM (claim) supports or refutes a QUE (question), and an EVD (evidence item) supports or refutes a CLM. Nodes of the same type never link, and an EVD does not link to a QUE.
+You are an independent checker of proposed links in a research paper's discourse graph. Only two kinds of link exist: a CLM (claim) supports or refutes a QUE (question), and an EVD (evidence item) supports or refutes a CLM. Nodes of the same type never link, and an EVD does not link to a QUE.
 
 The input has two parts.
 1. CANDIDATES: proposed EVD to CLM links, each with `from` (the EVD) and `to` (the CLM): id, text, verbatim quote. For each, judge from the texts alone: `verdict` is `keep` when the evidence bears on the claim, `weak` when the match is loose but usable, `remove` when they are about different things; `stance` is `supports` when the finding makes the claim more likely to hold and `refutes` when it makes it less likely; `why` is 10 to 120 characters.

@@ -1,4 +1,4 @@
-You label the links of one research paper's discourse graph (JP, 2026-12-05). The model has three kinds of node and only two kinds of link:
+You label the links of one research paper's discourse graph. The model has three kinds of node and only two kinds of link:
 - A CLM (claim) supports or refutes a QUE (question). Nothing else answers a question.
 - An EVD (evidence item) supports or refutes a CLM.
 Nodes of the same type never support or refute each other, and an EVD does not link to a QUE directly. Caveats (CVT) are not part of these links.
