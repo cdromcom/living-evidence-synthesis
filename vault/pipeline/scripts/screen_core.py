@@ -32,11 +32,6 @@ MODEL = 'claude-sonnet-5-5'; EFFORT = 'between_tools'
 SLOTS = ['P', 'I', 'R', 'D', 'O', 'T']   # the six PIRD-OT slots the prompt returns
 PIRD_HEAD = ['PIRD-OT: Population', 'PIRD-OT: Index test', 'PIRD-OT: Reference test', 'PIRD-OT: Diagnosis of interest', 'PIRD-OT: Outcome', 'PIRD-OT: Timeframe']   # the six tab columns, filled on new tabs only
 KEYS = ['relevance', 'ai', 'research_objects', 'benchmark', 'study_type', 'output_evaluated', 'quantitative_agreement', 'reason']
-YNU = {'type': 'string', 'enum': ['yes', 'no', 'unclear']}
-SCHEMA = {'type': 'object', 'additionalProperties': False, 'required': SLOTS + KEYS,   # the reply format the prompt asks for, enforced by the API (harness audit, JP, 2026-12-09); the prompt text and its sha8 are unchanged
-          'properties': {**{s: {'type': 'string'} for s in SLOTS}, 'relevance': {'type': 'integer', 'enum': [0, 1, 2, 3]}, 'ai': YNU, 'research_objects': YNU, 'benchmark': YNU,
-                         'study_type': {'type': 'string', 'enum': ['evaluation experiment', 'tool or method', 'benchmark dataset', 'survey or review', 'opinion or position', 'other']},
-                         'output_evaluated': {'type': 'string'}, 'quantitative_agreement': YNU, 'reason': {'type': 'string'}}}
 OPTIONS = {'0': 'clearly not eligible', '1': 'unlikely', '2': 'possible', '3': 'likely eligible'}
 SUFFIX = '\n\nAnswer only the relevance question: choose 0, 1, 2 or 3.'
 PPX = 'Perplexity Decider 1.3 relevance (0-3)'   # the tab column; it is the LAST column of every candidate tab (after Merged from tab), so no existing column letter changes
@@ -129,7 +124,7 @@ def sonnet_answers(papers, ids, workdir, L=None, prompt=None):
         import llm_batch as L
     wd = Path(workdir); wd.mkdir(parents=True, exist_ok=True); jf = wd / 'jobs.json'; jobs = json.loads(jf.read_text()) if jf.exists() else {}
     Q = {i: (p['title'].strip(), (p.get('abstract') or '').strip()) for i, p in zip(ids, papers)}
-    mk = lambda xs: [L.Req(i, MODEL, f'Title: {Q[i][0]}\nAbstract: {Q[i][1]}', system=prompt, effort=EFFORT, max_tokens=1000, schema=SCHEMA) for i in xs]
+    mk = lambda xs: [L.Req(i, MODEL, f'Title: {Q[i][0]}\nAbstract: {Q[i][1]}', system=prompt, effort=EFFORT, max_tokens=1000) for i in xs]
     def wait(job, tag):
         while L.poll_batch(job) == 'running': time.sleep(30)
         res = L.fetch_batch(job); record_usage(wd, tag, res, L)
