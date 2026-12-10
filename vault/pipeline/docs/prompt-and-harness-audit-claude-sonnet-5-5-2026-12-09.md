@@ -8,7 +8,7 @@
 | Interface | Claude Code (command-line tool), session `018V3GVnxgub2tQPwiLjUvJi`, using the `claude-api` skill subcommands `prompt-audit` and `harness-audit` |
 | Date of access | 2026-12-08 to 2026-12-09 |
 | What the AI did | Audited the pipeline's harness code and prompt text, applied the edits listed below to JP's local vault, and ran two batch tests against the Anthropic API. It wrote this file. |
-| Use of the output | JP asked for the edits and for this file. The edits are in the local vault `~/living-synthesis`; this file is the only change in the pull request that adds it. |
+| Use of the output | JP asked for the edits and for this file. The edits were made in the local vault `~/living-synthesis`; a later pull request copies them into this repository. |
 | Limits | The audits read code, configuration and logs; they did not measure prompt quality. The first test used 20 synthetic abstracts written by the AI. Test 2 used real records but compared the two arms with one run each, so run-to-run variation is not separated from the effect of the schema. Cost figures are estimates from token counts, not invoices. No second reader checked this file line by line. |
 
 User prompts (word for word):
@@ -91,9 +91,18 @@ The labels were made against earlier screening rules, so these figures show how 
 
 **Decision for JP:** the schema avoids a rare unreadable reply that the retry batch already handles, and it adds about 28% to the input cost of screening. To remove it, delete `schema=SCHEMA` from the request in `screen_core.py`. The effort, refusal and stop-reason fixes do not depend on it.
 
+## Later changes, 2026-12-09 (evening, local time)
+
+- **Screening prompt, Population list (JP):** "peer review reports, citations or references" removed from the research outputs list in `config/screen_prompt_pirdot_2026-12-04.txt`. The D example "review quality" was also removed. "verifying citations or claims" was removed and then restored, because JP accepts those tasks when the research outputs are reports.
+- **Prompt hashes:** `f81dab15` (before) became `24326e90` (approved by JP, then superseded the same day) and then `5c92a023`, the current text. JP approved `5c92a023` on 2026-12-09, and it is listed in `config/screen_prompt_approved.json`.
+- **Candidate copies:** `screen_prompt_pirdot_v3_candidate_2026-12-09.txt` is the text with hash `24326e90`; `screen_prompt_pirdot_v4_candidate_2026-12-09.txt` is the current text with hash `5c92a023`.
+- **Selftest:** `scripts/selftest.py:476` and the `screen_core.py` docstring name `5c92a023` and the v4 candidate. Run with the stage's offline setting, 239 checks passed and 1 failed. The screening guard check passes. The failing check is the candidate-update row check that expects 36 columns; it was not established whether it failed before these edits.
+- **Test 2 conclusion kept:** the JSON schema adds about 28% input tokens for 1 unreadable reply in 111 records; it is still switched on in `screen_core.py` and is a decision for JP.
+- **What is in this repository:** the 16 edited files under `vault/pipeline/` (scripts, config, prompts, skills) and the two candidate prompt files. The skills still describe `f81dab15` as the live prompt.
+
 ## Not checked
 
 - Skill files were searched for specific lines, not read in full; the skill files with spaces in their names were not scanned.
 - Prompt files other than the screening prompt and the weekly prompt were scanned with signal searches only.
 - No prompt's output quality was measured.
-- The code and prompt edits above have not been copied into this repository.
+- Before the pull request that adds this update, the code and prompt edits above were only in JP's local vault.

@@ -75,7 +75,7 @@ def logged_anthropic(run_id, step, model, prompt_file, user_text, effort='high',
                                               messages=[{'role': 'user', 'content': user_text}])
     text = ''.join(b.text for b in r.content if b.type == 'text')
     rec = record(run_id, step, model, prompt_file, 'anthropic', effort=effort, tokens_in=r.usage.input_tokens, tokens_out=r.usage.output_tokens,
-                 latency_s=round(time.time() - t0, 1), output_text=text, notes=meta.pop('notes', None), **meta)
+                 latency_s=round(time.time() - t0, 1), output_text=text, notes=' | '.join(x for x in (meta.pop('notes', None), f'stop_reason={r.stop_reason}') if x), **meta)   # stop_reason kept (harness audit, JP, 2026-12-09)
     return text, rec
 
 

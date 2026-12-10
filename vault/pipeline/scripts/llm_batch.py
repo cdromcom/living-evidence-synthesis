@@ -34,6 +34,7 @@ class Req:
     pdf_uri: str | None = None                  # set by upload_pdfs() when the PDF is sent through the Gemini File API
     cache_sys: str | None = None                # Anthropic only: TTL ('5m' or '1h') of a cache breakpoint on the system prompt; set by plan_caching()
     cache_pdf: str | None = None                # Anthropic only: TTL of a cache breakpoint on the PDF block; set by plan_caching()
+    schema: dict | None = None                  # Anthropic only: a JSON schema; the API then returns text that matches it (output_config.format; harness audit, JP, 2026-12-09)
 
 
 @dataclass
@@ -98,16 +99,19 @@ def _anthropic_params(r):
     content = ([doc] if doc else []) + [{'type': 'image', 'source': {'type': 'base64', 'media_type': 'image/png', 'data': _pdf_b64(i)}} for i in r.images] + [{'type': 'text', 'text': r.text}]
     p = {'model': r.model, 'max_tokens': r.max_tokens, 'messages': [{'role': 'user', 'content': content}]}
     if r.system: p['system'] = [{'type': 'text', 'text': r.system, 'cache_control': _cc(r.cache_sys)}] if (r.cache_sys and caching_on()) else r.system
+    if r.effort in ('low', 'medium', 'high'): p['output_config'] = {'effort': r.effort}   # sent explicitly (harness audit, JP, 2026-12-09): before, 'low' sent nothing and Sonnet ran at its default 'high', Opus at its default 'medium'
     if r.effort in ('high', 'medium'): p['thinking'] = {'type': 'adaptive'}
     elif r.effort == 'between_tools': p['thinking'] = {'type': 'between_tools'}   # Sonnet 5.5 rejects 'disabled' (HTTP 400, 2026-12-02)
     elif r.effort == 'none': p['thinking'] = {'type': 'disabled'}   # short classification answers (title screen, 2026-12-01)
+    if r.schema: p.setdefault('output_config', {})['format'] = {'type': 'json_schema', 'schema': r.schema}
     return p
 
 
 def _anthropic_res(rid, message):
     text = ''.join(b.text for b in message.content if getattr(b, 'type', '') == 'text')
     u = message.usage; cr = getattr(u, 'cache_read_input_tokens', 0) or 0; cw = getattr(u, 'cache_creation_input_tokens', 0) or 0
-    return Res(rid, True, text, u.input_tokens + cr + cw, u.output_tokens, str(message.stop_reason), cache_read=cr, cache_write=cw)   # tin counts cached tokens at the full price: the cost and the cap stay conservative (cache reads are cheaper, see the manifest's cache_read_tokens)
+    why = 'refusal (stop_reason refusal)' if str(message.stop_reason) == 'refusal' else ('empty reply' if not text.strip() else '')   # a refusal is HTTP 200; it is not an answer (harness audit, JP, 2026-12-09)
+    return Res(rid, not why, text, u.input_tokens + cr + cw, u.output_tokens, str(message.stop_reason), err=why, cache_read=cr, cache_write=cw)   # tin counts cached tokens at the full price: the cost and the cap stay conservative (cache reads are cheaper, see the manifest's cache_read_tokens)
 
 
 # ------------------------------------------------------------------ OpenAI (Responses API)

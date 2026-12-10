@@ -7,7 +7,7 @@
   (command line flag --also-perplexity of the scripts that call screen, or the environment variable LIVES_ALSO_PERPLEXITY=1); its relevance then goes to its own column and never changes the Decision.
   The retired steps are the three-embedding-model vote, Haiku and the earlier Perplexity-decides rule.
 
-PROMPT_FILE is the single prompt file (config/screen_prompt_pirdot_2026-12-04.txt, a byte copy of config/screen_prompt_pirdot_v2_candidate_2026-12-05.txt, sha8 f81dab15; NOT yet listed in the approved file, so live screening is refused until JP approves it). It is used only if its sha8 (first 8 hex characters of its sha256) is listed in config/screen_prompt_approved.json; otherwise
+PROMPT_FILE is the single prompt file (config/screen_prompt_pirdot_2026-12-04.txt, a byte copy of config/screen_prompt_pirdot_v4_candidate_2026-12-09.txt, sha8 5c92a023, listed in the approved file; JP approved it 2026-12-09). It is used only if its sha8 (first 8 hex characters of its sha256) is listed in config/screen_prompt_approved.json; otherwise
 every screening call stops with REFUSED before any API call is made. OLD_PROMPT_FILE (config/screen_prompt_2026-12-04.txt, sha8 843ec70a) stays for older runs: perplexity_only uses it.
   python3 screen_core.py sha8      prints the sha8 of PROMPT_FILE and whether it is approved
 
@@ -32,6 +32,11 @@ MODEL = 'claude-sonnet-5-5'; EFFORT = 'between_tools'
 SLOTS = ['P', 'I', 'R', 'D', 'O', 'T']   # the six PIRD-OT slots the prompt returns
 PIRD_HEAD = ['PIRD-OT: Population', 'PIRD-OT: Index test', 'PIRD-OT: Reference test', 'PIRD-OT: Diagnosis of interest', 'PIRD-OT: Outcome', 'PIRD-OT: Timeframe']   # the six tab columns, filled on new tabs only
 KEYS = ['relevance', 'ai', 'research_objects', 'benchmark', 'study_type', 'output_evaluated', 'quantitative_agreement', 'reason']
+YNU = {'type': 'string', 'enum': ['yes', 'no', 'unclear']}
+SCHEMA = {'type': 'object', 'additionalProperties': False, 'required': SLOTS + KEYS,   # the reply format the prompt asks for, enforced by the API (harness audit, JP, 2026-12-09); the prompt text and its sha8 are unchanged
+          'properties': {**{s: {'type': 'string'} for s in SLOTS}, 'relevance': {'type': 'integer', 'enum': [0, 1, 2, 3]}, 'ai': YNU, 'research_objects': YNU, 'benchmark': YNU,
+                         'study_type': {'type': 'string', 'enum': ['evaluation experiment', 'tool or method', 'benchmark dataset', 'survey or review', 'opinion or position', 'other']},
+                         'output_evaluated': {'type': 'string'}, 'quantitative_agreement': YNU, 'reason': {'type': 'string'}}}
 OPTIONS = {'0': 'clearly not eligible', '1': 'unlikely', '2': 'possible', '3': 'likely eligible'}
 SUFFIX = '\n\nAnswer only the relevance question: choose 0, 1, 2 or 3.'
 PPX = 'Perplexity Decider 1.3 relevance (0-3)'   # the tab column; it is the LAST column of every candidate tab (after Merged from tab), so no existing column letter changes
@@ -124,7 +129,7 @@ def sonnet_answers(papers, ids, workdir, L=None, prompt=None):
         import llm_batch as L
     wd = Path(workdir); wd.mkdir(parents=True, exist_ok=True); jf = wd / 'jobs.json'; jobs = json.loads(jf.read_text()) if jf.exists() else {}
     Q = {i: (p['title'].strip(), (p.get('abstract') or '').strip()) for i, p in zip(ids, papers)}
-    mk = lambda xs: [L.Req(i, MODEL, f'Title: {Q[i][0]}\nAbstract: {Q[i][1]}', system=prompt, effort=EFFORT, max_tokens=1000) for i in xs]
+    mk = lambda xs: [L.Req(i, MODEL, f'Title: {Q[i][0]}\nAbstract: {Q[i][1]}', system=prompt, effort=EFFORT, max_tokens=1000, schema=SCHEMA) for i in xs]
     def wait(job, tag):
         while L.poll_batch(job) == 'running': time.sleep(30)
         res = L.fetch_batch(job); record_usage(wd, tag, res, L)

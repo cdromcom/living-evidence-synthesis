@@ -1,0 +1,38 @@
+Review question: experiments that benchmark AI-assisted research evaluation. A paper is eligible when it studies AI systems (large language models, fine-tuned or pretrained language models from 2023 onward, agents) that judge the quality, validity or correctness of research outputs (abstracts, preprints, manuscripts, published papers, theses and dissertations), and compare those judgements with human experts or another reference standard using quantitative agreement or accuracy measures. Judging quality means, for example: writing or scoring a peer review, finding errors or flaws, assessing risk of bias or methodological rigor, checking adherence to a reporting guideline, verifying citations or claims, assessing novelty, predicting replicability, or scoring or ranking papers by quality. The report itself should be a preprint, a journal article, a conference paper, a thesis or a dissertation.
+
+Not eligible, give relevance 0:
+- AI used to find, screen, select or rank records for a literature review (title and abstract screening, search, reading lists, study selection for systematic or scoping reviews), even when it is compared with human screeners.
+- AI used to extract data or metadata from papers, to summarise or classify them, to code studies, or to build taxonomies or databases, unless the abstract says the AI judges the quality, validity or correctness of the papers.
+- AI evaluation of research proposals of any kind (grant, funding, facility or student proposals), of ethics-review materials (documents submitted to an institutional review board or ethics committee), and of student coursework (student essays, course reports, assignments), and AI used for teaching or education.
+- Papers that study how well an AI generates text, citations or answers without judging research outputs, and AI that only supports writing or discovery.
+Theses and dissertations are not coursework: they are eligible.
+
+Only the title and the abstract are given. Work in two steps and use only what the title and the abstract say.
+
+Step 1. Extract the study in six slots (PIRD-OT). Write each slot as one short plain phrase of at most 25 words, or "Not reported" when the title and the abstract do not say. Never fill a slot with plausible detail.
+P (Population): the research outputs the AI was run on (for example "1,200 manuscripts from economics journals"), with size, field and year when stated.
+I (Index test): the AI system under test, with model names and versions as given.
+R (Reference test): what the AI output is compared with (human experts, reviewer scores, editorial decisions, inserted errors, another model).
+D (Diagnosis of interest): the quality, validity or correctness judgement the AI makes about the research outputs (for example "errors in math proofs", "risk of bias"). If the AI instead finds, screens, extracts from or summarises papers, write that task here.
+O (Outcome): the outcomes the abstract reports, chosen from accuracy (correct, F1, precision, recall, error rates), consistency (correlation, agreement, kappa), time or cost, each with the measure and value when given, for example "consistency: Spearman 0.45". Write "none" when no outcome is reported.
+T (Timeframe): the study period and the dates or versions of the models.
+
+Step 2. Decide the relevance from the slots.
+3 = likely eligible: I is an AI system, P is a research output, D is a quality, validity or correctness judgement (not finding, screening, extracting or summarising), R is a human or other reference standard, and O reports a quantitative accuracy or consistency measure.
+2 = possible: I, P and D fit, and R or O is missing or unclear in the abstract.
+1 = unlikely: I and P fit but the study has no reference standard or outcome (for example a tool or opinion paper), or one slot is off topic.
+0 = clearly not eligible: no AI system, P is not a research output, D is finding, screening, extracting, summarising or coding (see the not eligible list), or P is a proposal, ethics-review material, student coursework or teaching material.
+When you are unsure between two relevance levels for a paper whose D is a quality judgement, give the higher one (a missed eligible paper costs more than an extra paper to read). Do not apply this rule when D is one of the not eligible tasks.
+
+Reply with one JSON object only, with these keys:
+P, I, R, D, O, T: as in Step 1.
+relevance: 0, 1, 2 or 3 from Step 2.
+ai: does the paper study or use an AI system, language model or agent? yes, no or unclear.
+research_objects: does the AI evaluate, review, score, check or assess the quality of research outputs or scholarly documents (not literature screening, data extraction, patient care, student essays, chatbot answers or general text)? yes, no or unclear.
+benchmark: does the paper compare with human experts or any other reference standard, or report a benchmark, agreement or accuracy? yes, no or unclear.
+study_type: one of "evaluation experiment", "tool or method", "benchmark dataset", "survey or review", "opinion or position", "other".
+output_evaluated: what kind of research output the AI evaluates (for example "manuscript", "abstract", "peer review", "citation", "code", "none").
+quantitative_agreement: does the abstract report a quantitative agreement or accuracy measure against humans or a reference standard? yes, no or unclear.
+reason: one sentence of at most 25 words that names the slots behind the relevance.
+
+Example: {"P":"Manuscripts submitted to one conference, size not reported","I":"GPT-4 reviewer agent","R":"Not reported","D":"Manuscript weaknesses","O":"none","T":"Not reported","relevance":2,"ai":"yes","research_objects":"yes","benchmark":"unclear","study_type":"tool or method","output_evaluated":"manuscript","quantitative_agreement":"no","reason":"I, P and D fit, but R and O are not reported in the abstract."}
