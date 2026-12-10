@@ -24,7 +24,7 @@ User prompts (word for word):
 
 ## Outcome
 
-The harness audit found three high-priority problems in `scripts/llm_batch.py` and nearby files; all three are fixed in the local vault and tested on the Anthropic batch API. The JSON schema added to screening is not clearly worth its extra input cost (Test 2) and is a decision for JP. The prompt audit found stale paths and stale screening statements in the weekly session prompt and the skill files; those are rewritten in the local vault. None of these edits is in the repository yet. This pull request adds only this log.
+The harness audit found three high-priority problems in `scripts/llm_batch.py` and nearby files; all three are fixed in the local vault and tested on the Anthropic batch API. The JSON schema added to screening was not clearly worth its extra input cost (Test 2) and was removed on JP's decision. The prompt audit found stale paths and stale screening statements in the weekly session prompt and the skill files; those are rewritten in the local vault. None of these edits is in the repository yet. This pull request adds only this log.
 
 ## Checks requested first
 
@@ -89,7 +89,7 @@ Records come from `candidates-elicit-2026-11-24-ranked.csv` (JP's yes or no in "
 
 The labels were made against earlier screening rules, so these figures show how the two arms compare with each other, not how accurate the current prompt is.
 
-**Decision for JP:** the schema avoids a rare unreadable reply that the retry batch already handles, and it adds about 28% to the input cost of screening. To remove it, delete `schema=SCHEMA` from the request in `screen_core.py`. The effort, refusal and stop-reason fixes do not depend on it.
+**Decision (JP, 2026-12-09):** the schema avoids a rare unreadable reply that the retry batch already handles, and it adds about 28% to the input cost of screening, so it was removed from the screening request in `screen_core.py`. The effort, refusal and stop-reason fixes do not depend on it.
 
 ## Later changes, 2026-12-09 (evening, local time)
 
@@ -97,8 +97,8 @@ The labels were made against earlier screening rules, so these figures show how 
 - **Prompt hashes:** `f81dab15` (before) became `24326e90` (approved by JP, then superseded the same day) and then `5c92a023`, the current text. JP approved `5c92a023` on 2026-12-09, and it is listed in `config/screen_prompt_approved.json`.
 - **Candidate copies:** `screen_prompt_pirdot_v3_candidate_2026-12-09.txt` is the text with hash `24326e90`; `screen_prompt_pirdot_v4_candidate_2026-12-09.txt` is the current text with hash `5c92a023`.
 - **Selftest:** `scripts/selftest.py:476` and the `screen_core.py` docstring name `5c92a023` and the v4 candidate. Run with the stage's offline setting, 239 checks passed and 1 failed. The screening guard check passes. The failing check is the candidate-update row check that expects 36 columns; it was not established whether it failed before these edits.
-- **Test 2 conclusion kept:** the JSON schema adds about 28% input tokens for 1 unreadable reply in 111 records; it is still switched on in `screen_core.py` and is a decision for JP.
-- **What is in this repository:** the 16 edited files under `vault/pipeline/` (scripts, config, prompts, skills) and the two candidate prompt files. The skills still describe `f81dab15` as the live prompt.
+- **JSON schema removed (JP, 2026-12-09):** after Test 2 (about 28% more input tokens for 1 unreadable reply in 111 records), the schema was removed from the Sonnet screening requests in `screen_core.py`. The optional `schema` field in `llm_batch.py` stays. No live screening batch has been run since the removal.
+- **What is in this repository:** the edited files under `vault/pipeline/` (scripts, config, prompts, skills), the two candidate prompt files, and the Explorer page and screening snapshot, which now name `5c92a023` as the current prompt. The three skill files do too.
 
 ## Not checked
 

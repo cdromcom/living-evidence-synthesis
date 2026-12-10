@@ -5,7 +5,7 @@ Written for JP so the prompts and decisions of the day are in one local file. Pr
 ## 1. JP decisions of the day (summary of JP's messages, not verbatim)
 
 - Extraction frame is PIRD-OT (Population, Index test, Reference test, Diagnosis of interest, Outcome, Timeframe), per finding; extract model Gemini 4 Neon; the overarching RQ may be PIRD-OT but JP reviews the wording first (`overarching-rq.json` untouched).
-- Screening, new runs only: a PIRD-OT screening prompt is used: v1 (hash c55c520d) was approved, then JP found it too permissive, so v2 (hash f81dab15) is drafted and in the code but NOT yet registered (the guard refuses live screening until JP approves it); Sonnet 5.5 (batch API) decides; if a run's estimated Sonnet cost is over $10, Perplexity decides that run. Older records and in-progress runs are not re-screened (TODO for 2027: try PIRD-OT on older records). The six PIRD-OT slots get columns only on new tabs.
+- Screening, new runs only: a PIRD-OT screening prompt is used: v1 (hash c55c520d) was approved, then JP found it too permissive, so v2 (hash f81dab15) was approved by JP on 2026-12-05, and the current text is v4 (hash 5c92a023, approved by JP on 2026-12-09; its Population list no longer names peer review reports, citations or references); Sonnet 5.5 (batch API) decides; if a run's estimated Sonnet cost is over $10, Perplexity decides that run. Older records and in-progress runs are not re-screened (TODO for 2027: try PIRD-OT on older records). The six PIRD-OT slots get columns only on new tabs.
 - v2 of the prompt (section 4) waits for JP's approval; the first version is section 3.
 - Eligibility: all research proposals (grant and student), ethics-review materials and student coursework are excluded; theses and dissertations are included.
 - Sources: NBER weekly each Tuesday (1 request per second), all 2023+ papers backfilled; PsyArXiv, OSF, Crossref, bioRxiv, medRxiv, HAL and Zenodo (own tab) weekly; arXiv no longer weekly (one-time snapshot done, OpenAlex covers it); SSRN via Crossref prefix 10.2139; DBLP title-only; IEEE key to be added to `.env`; ACM skipped; Semantic Scholar tested.
@@ -77,7 +77,7 @@ reason: one sentence of at most 25 words that names the slots behind the relevan
 Example: {"P":"Manuscripts submitted to one conference, size not reported","I":"GPT-4 reviewer agent","R":"Not reported","D":"Manuscript weaknesses","O":"none","T":"Not reported","relevance":2,"ai":"yes","research_objects":"yes","benchmark":"unclear","study_type":"tool or method","output_evaluated":"manuscript","quantitative_agreement":"no","reason":"I and P fit, but R and O are not reported in the abstract."}
 ```
 
-## 4. PIRD-OT prompt v2: in the code as PROMPT_FILE, NOT approved yet (hash f81dab15, files config/screen_prompt_pirdot_2026-12-04.txt and config/screen_prompt_pirdot_v2_candidate_2026-12-05.txt)
+## 4. PIRD-OT prompt v2 (hash f81dab15, approved 2026-12-05; replaced on 2026-12-09 by v4, hash 5c92a023, in config/screen_prompt_pirdot_2026-12-04.txt and config/screen_prompt_pirdot_v4_candidate_2026-12-09.txt; the text quoted below is v2, and v4 differs in the Population list and in two Diagnosis examples)
 
 ```text
 
