@@ -16,7 +16,7 @@
 
 Folders (the SysRev LLMApp Drive tree, '01 - Search and Screening / Candidate PDFs'): elicit, arxiv, preprint, db, import (To import into the vault pdfs folder), candidate-pdfs. Any other value is taken as a Drive folder id.
 Why upload is a separate Claude step: this computer has no Drive credentials; only the Drive connector inside a Claude session can write to Drive. For each entry of upload_plan.json call create_file with title=name, parentId=parent, mimeType application/pdf, base64Content=ref (the "sha256:<hex>:<absolute path>" file reference form), then check the folder listing for each name.
---vault also copies the PDFs to ~/Documents/living-synthesis/sysrev/dgraph/source/pdfs/off-shoot-papers (not tracked by git). No pirate sources are used."""
+--vault also copies the PDFs of papers JP labelled yes (any "JP: relevant?" column; unlabelled and "no" papers stay out, JP 2026-12-11) to ~/Documents/living-synthesis/sysrev/dgraph/source/pdfs/off-shoot-papers (not tracked by git). No pirate sources are used."""
 import argparse, csv, hashlib, json, os, re, shutil, subprocess, sys, time, urllib.parse
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -220,14 +220,25 @@ def collect(a):
     for s in skipped[:5]: print('  unmatched:', s[:90])
 
 
+def jp_yes():
+    """DOIs and titles JP marked yes in any "JP: relevant?" column of the screening sheet (live read)."""
+    import zotero_push as Z, sheets_push as SP
+    SP.load_env(); recs = Z.jp_includes(SP.Sheet(SP.session()))
+    return {r['doi'] for r in recs if r['doi']}, {Z.norm(r['title']) for r in recs if r['title']}, Z.norm
+
+
 def vault_copy(out):
-    VAULT.mkdir(parents=True, exist_ok=True); n = 0
+    # Only papers JP labelled yes go into the Obsidian vault; unlabelled and "no" papers stay out (JP 2026-12-11)
+    VAULT.mkdir(parents=True, exist_ok=True); n = 0; skipped = []
+    yd, yt, norm = jp_yes()
     for r in load_state(out):
+        if r['file'] and not (F.norm_doi(r['DOI']) in yd or norm(r['Title']) in yt):
+            skipped.append(r['file']); continue
         if r['file'] and not (VAULT / r['file']).exists(): shutil.copy2(out / 'pdfs' / r['file'], VAULT / r['file']); n += 1
         for ext in ('.xml', '.html'):   # the full text fetchpdf found beside the PDF made from it (JP 2026-12-10)
             ft = out / 'fulltext' / (r['file'][:-4] + ext)
             if r['file'] and ft.exists() and not (VAULT / ft.name).exists(): shutil.copy2(ft, VAULT / ft.name)
-    print(n, 'PDFs copied to the vault pdfs folder')
+    print(n, 'PDFs copied to the vault pdfs folder;', len(skipped), 'left out because JP has not labelled them yes, e.g.', skipped[:3])
     print('NEXT (new files): python3 pipeline/scripts/tidy_new_papers.py turns Word files into PDFs and gives every PDF the standard name (find_supp_mat.py scan runs it too). NEXT (supplementary materials): ask JP the questions that `python3 pipeline/scripts/find_supp_mat.py start` prints (which reports, automatic download, Brave sites, large repositories); then run that command with --go.')
 
 
