@@ -9,6 +9,9 @@
         HTML is kept in DIR/fulltext under the same name. Skip with --no-fetchpdf. fetchpdf reads its keys from ~/.env.local, a link to ~/.config/lives-ai-raters/.env.
         Step 2: Google Scholar through SerpAPI (one search per paper that step 1 missed, up to --serp-cap; key SERP_API_Key in ~/.config/lives-ai-raters/.env); the [PDF] links beside the results are downloaded and checked.
         Step 3: papers still missing go to DIR/manual.csv with their web page link and the Scholar result links that did not download, for a Claude Chrome step (click the PDF link on the page) or for JP.
+  python3 find_pdfs.py weekly --since YYYYMMDD_HHMMSS [--out DIR] [--decisions include[,maybe]] [--serp-cap 20]
+        The PDF step of the Tuesday job (daily_candidates_run.sh): the papers screened in that run with Decision include, through every step of run.
+        DIR defaults to ~/.cache/lives-bench/screening/pdfs/weekly; one state.csv for all weeks, so a paper found once is never fetched again.
   python3 find_pdfs.py manual DIR [--dry-run]      open the web pages of the missing papers in one new Brave window (JP downloads each PDF to ~/Downloads)
   python3 find_pdfs.py collect DIR [--downloads ~/Downloads]   take the new PDFs from Downloads, match each to a missing paper (the paper's DOI or title is on page 1 or 2), rename it "Author - Year - Title.pdf", move it into DIR/pdfs
   python3 find_pdfs.py drive-plan DIR --folder NAME_OR_ID      write DIR/upload_plan.json (file reference, name, parent folder id; files over 6.5 MB get a smaller copy); a Claude session uploads it, see below
@@ -178,6 +181,26 @@ def run(a):
     print(f'done in {time.time() - t0:.0f} s; SerpAPI searches used {used}; status {c}; missing list: {out / "manual.csv"}')
 
 
+def weekly(a):
+    """The PDF step of the Tuesday job (JP 2026-12-11): the papers screened in this run (rows_*.json written at or after --since) whose
+    Decision is in --decisions, through every step of run (free sources, fetchpdf, Google Scholar). Missing papers wait in DIR/manual.csv."""
+    cand = Path(os.environ.get('LIVES_CANDIDATE_DIR') or Path.home() / '.cache/lives-bench/screening/daily'); want = set(a.decisions.split(','))
+    rows, seen = [], set()
+    for f in sorted(cand.glob('rows_*.json')):
+        if f.stem[5:] < a.since: continue
+        d = json.loads(f.read_text(encoding='utf-8')); h = d['head']; iD, iO, iT, iY = (h.index(k) for k in ('Decision', 'DOI', 'Title', 'Year'))
+        for r in d['rows']:
+            doi = F.norm_doi(r[iO])
+            if r[iD] in want and doi and doi not in seen: seen.add(doi); rows.append({'DOI': doi, 'Title': r[iT], 'Year': r[iY]})
+    out = Path(a.out).expanduser(); out.mkdir(parents=True, exist_ok=True)
+    print(f'weekly PDFs: {len(rows)} papers ({a.decisions}) screened since {a.since}', flush=True)
+    if not rows: return
+    inp = out / f'weekly_input_{a.since}.csv'
+    with open(inp, 'w', newline='', encoding='utf-8') as f:
+        w = csv.DictWriter(f, fieldnames=['DOI', 'Title', 'Year']); w.writeheader(); w.writerows(rows)
+    run(argparse.Namespace(input=str(inp), doi=None, out=str(out), folder=None, serp_cap=a.serp_cap, max_fail=2, no_serp=False, no_fetchpdf=False, vault=False))
+
+
 def brave_open(urls, dry):
     if dry: print('would open in a new Brave window:', *urls, sep='\n  '); return
     subprocess.run(['open', '-na', 'Brave Browser', '--args', '--new-window', *urls], check=False)
@@ -254,6 +277,7 @@ def status(a):
 if __name__ == '__main__':
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter); sub = ap.add_subparsers(dest='cmd', required=True)
     s = sub.add_parser('run'); s.add_argument('input', nargs='?'); s.add_argument('--doi', action='append'); s.add_argument('--out', required=True); s.add_argument('--folder'); s.add_argument('--serp-cap', type=int, default=40); s.add_argument('--max-fail', type=int, default=2); s.add_argument('--no-serp', action='store_true'); s.add_argument('--no-fetchpdf', action='store_true'); s.add_argument('--vault', action='store_true'); s.set_defaults(f=run)
+    s = sub.add_parser('weekly'); s.add_argument('--since', required=True); s.add_argument('--out', default='~/.cache/lives-bench/screening/pdfs/weekly'); s.add_argument('--decisions', default='include'); s.add_argument('--serp-cap', type=int, default=20); s.set_defaults(f=weekly)
     s = sub.add_parser('manual'); s.add_argument('dir'); s.add_argument('--dry-run', action='store_true'); s.set_defaults(f=manual)
     s = sub.add_parser('collect'); s.add_argument('dir'); s.add_argument('--downloads', default='~/Downloads'); s.set_defaults(f=collect)
     s = sub.add_parser('drive-plan'); s.add_argument('dir'); s.add_argument('--folder', required=True); s.set_defaults(f=drive_plan)
