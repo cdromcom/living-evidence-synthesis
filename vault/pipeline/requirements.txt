@@ -12,3 +12,5 @@ Pillow==12.3.0
 numpy==2.4.3
 scikit-learn==1.9.0
 tiktoken==0.12.0
+# PDF and supplement finding (find_pdfs.py step 1b, find_supp_mat.py fetch step 0), added 2026-12-10. After installing: python3 -m playwright install chromium-headless-shell
+fetchpdf==0.1.10
