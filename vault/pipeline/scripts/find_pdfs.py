@@ -1,9 +1,12 @@
 #!/usr/bin/env python3
 """Find the PDFs of papers given DOIs (or DOI and title), step by step from the free routes to the manual one, and prepare their upload to a Google Drive folder (JP, 2026-12-04).
 
-  python3 find_pdfs.py run INPUT --out DIR [--folder NAME_OR_ID] [--serp-cap 40] [--max-fail 2] [--no-serp] [--vault]
+  python3 find_pdfs.py run INPUT --out DIR [--folder NAME_OR_ID] [--serp-cap 40] [--max-fail 2] [--no-fetchpdf] [--no-serp] [--vault]
         INPUT is a CSV with a DOI column (Title and Year columns are optional), a text file with one DOI per line, or several --doi values.
         Step 1: free sources, in order: preprint-server URL patterns, Unpaywall, OpenAlex locations, Semantic Scholar, Europe PMC, the DOI landing page, arXiv title search.
+        Step 1b: fetchpdf (pip package, JP 2026-12-10) on the papers step 1 missed: more sources (PubMed Central XML, Crossref, Internet Archive Scholar, Zenodo), UMD library access where
+        `fetchpdf fetchcookies` was set up, and a check that the file is the right paper. Full-text XML or HTML is turned into a PDF (marked inside as not the publisher's PDF), and the XML or
+        HTML is kept in DIR/fulltext under the same name. Skip with --no-fetchpdf. fetchpdf reads its keys from ~/.env.local, a link to ~/.config/lives-ai-raters/.env.
         Step 2: Google Scholar through SerpAPI (one search per paper that step 1 missed, up to --serp-cap; key SERP_API_Key in ~/.config/lives-ai-raters/.env); the [PDF] links beside the results are downloaded and checked.
         Step 3: papers still missing go to DIR/manual.csv with their web page link and the Scholar result links that did not download, for a Claude Chrome step (click the PDF link on the page) or for JP.
   python3 find_pdfs.py manual DIR [--dry-run]      open the web pages of the missing papers in one new Brave window (JP downloads each PDF to ~/Downloads)
@@ -69,6 +72,58 @@ def serp_key():
     return m.group(1).strip('"').strip("'") if m else ''
 
 
+def html_to_pdf(src, dst, note):
+    """Print a downloaded HTML full text to PDF, JavaScript off, with a note on top."""
+    from playwright.sync_api import sync_playwright
+    h = Path(src).read_text(encoding='utf-8', errors='ignore')
+    h = re.sub(r'(<body[^>]*>)', r'\1' + f'<div style="font:11px sans-serif;color:#555;margin:8px 0 12px">{note}</div>', h, count=1, flags=re.I)
+    tmp = Path(dst).with_suffix('.tmp.html'); tmp.write_text(h, encoding='utf-8')
+    with sync_playwright() as p:
+        b = p.chromium.launch(); pg = b.new_context(java_script_enabled=False).new_page()
+        pg.goto(tmp.resolve().as_uri(), wait_until='load', timeout=60000); pg.pdf(path=str(dst), format='Letter', print_background=True); b.close()
+    tmp.unlink()
+
+
+def fetchpdf_step(out, rows, meta):
+    """Run fetchpdf on the papers still missing; keep what it finds under the standard name, and keep any XML or HTML full text in DIR/fulltext."""
+    todo = [r for r in rows if r['status'] == 'todo-serp']
+    if not todo: return
+    if not shutil.which('fetchpdf'): print('fetchpdf is not installed (pip install fetchpdf); step 1b skipped', flush=True); return
+    fd = out / 'fetchpdf'; fd.mkdir(exist_ok=True); (out / 'fulltext').mkdir(exist_ok=True)
+    with open(fd / 'input.csv', 'w', newline='', encoding='utf-8') as f:
+        w = csv.writer(f); w.writerow(['DOI']); w.writerows([[r['DOI']] for r in todo])
+    t0 = time.strftime('%H:%M:%S'); print(f'step 1b: fetchpdf on {len(todo)} papers, start {t0}', flush=True)
+    with open(fd / 'results.jsonl', 'w') as so, open(fd / 'log.txt', 'w') as se:
+        subprocess.run(['fetchpdf', '--csv', str(fd / 'input.csv'), '--doi-column', 'DOI', '--output-dir', str(fd / 'files'), '--workers', '4', '--json'], stdout=so, stderr=se)
+    res = {}
+    for l in open(fd / 'results.jsonl'):
+        try: x = json.loads(l)
+        except ValueError: continue
+        if x.get('success') and x.get('path'): res[F.norm_doi(x['doi'])] = x
+    got = 0
+    for r in todo:
+        x = res.get(r['DOI'])
+        if not x: continue
+        p = paper(r); nm = F.make_name(p, meta.get(r['DOI'])); why = F.name_problem(nm)
+        if why: r.update(status='dropped-name', note=why + '; dropped'); continue
+        src, fmt = Path(x['path']), x.get('format'); how = f'fetchpdf: {x.get("source")}'
+        try:
+            if fmt == 'pdf': shutil.copy2(src, out / 'pdfs' / nm)
+            elif fmt == 'xml':
+                rendered = src.with_name(src.stem + '_from_xml.pdf')   # fetchpdf renders the XML itself, with a note on page 1
+                if not rendered.exists(): r['note'] = (r['note'] + ' | fetchpdf found XML only, not rendered')[:300]; continue
+                shutil.copy2(src, out / 'fulltext' / (nm[:-4] + '.xml')); shutil.copy2(rendered, out / 'pdfs' / nm); how += ', PDF rendered from XML, not the publisher PDF'
+            elif fmt == 'html':
+                shutil.copy2(src, out / 'fulltext' / (nm[:-4] + '.html'))
+                html_to_pdf(src, out / 'pdfs' / nm, f'Printed from the publisher&#39;s HTML full text (fetchpdf, {x.get("source")}) on {time.strftime("%Y-%m-%d")}. This is not the publisher&#39;s PDF.')
+                how += ', PDF printed from HTML, not the publisher PDF'
+            else: continue
+        except Exception as e:
+            r['note'] = (r['note'] + f' | fetchpdf result not kept ({type(e).__name__})')[:300]; continue
+        r.update(status='found', source=how, file=nm, note=''); got += 1; print(f'FOUND via {how}: {nm[:70]}', flush=True)
+    save_state(out, rows); print(f'step 1b: fetchpdf found {got} of {len(todo)}, {t0} to {time.strftime("%H:%M:%S")}; its log: {fd / "log.txt"}', flush=True)
+
+
 def run(a):
     F.load_env(); out = Path(a.out).expanduser(); (out / 'pdfs').mkdir(parents=True, exist_ok=True); F.PDFS = out
     rows = {r['DOI']: r for r in load_state(out)}; t0 = time.time()
@@ -93,6 +148,8 @@ def run(a):
             nm = F.make_name(p, meta.get(r['DOI'])); (out / 'pdfs' / nm).write_bytes(b); r.update(status='found', source=name, file=nm, note=''); print(f'{i}/{len(rows)} FOUND via {name}: {nm[:70]}', flush=True)
         else: r['status'] = 'todo-serp'; r['note'] = ' | '.join(fails)[:300]; print(f'{i}/{len(rows)} not found by free sources: {r["Title"][:60]}', flush=True)
         save_state(out, rows)
+    # step 1b: fetchpdf
+    if not a.no_fetchpdf: fetchpdf_step(out, rows, meta)
     # step 2: Google Scholar through SerpAPI
     key = '' if a.no_serp else serp_key(); used = 0
     for r in rows:
@@ -167,6 +224,9 @@ def vault_copy(out):
     VAULT.mkdir(parents=True, exist_ok=True); n = 0
     for r in load_state(out):
         if r['file'] and not (VAULT / r['file']).exists(): shutil.copy2(out / 'pdfs' / r['file'], VAULT / r['file']); n += 1
+        for ext in ('.xml', '.html'):   # the full text fetchpdf found beside the PDF made from it (JP 2026-12-10)
+            ft = out / 'fulltext' / (r['file'][:-4] + ext)
+            if r['file'] and ft.exists() and not (VAULT / ft.name).exists(): shutil.copy2(ft, VAULT / ft.name)
     print(n, 'PDFs copied to the vault pdfs folder')
     print('NEXT (new files): python3 pipeline/scripts/tidy_new_papers.py turns Word files into PDFs and gives every PDF the standard name (find_supp_mat.py scan runs it too). NEXT (supplementary materials): ask JP the questions that `python3 pipeline/scripts/find_supp_mat.py start` prints (which reports, automatic download, Brave sites, large repositories); then run that command with --go.')
 
@@ -193,7 +253,7 @@ def status(a):
 
 if __name__ == '__main__':
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter); sub = ap.add_subparsers(dest='cmd', required=True)
-    s = sub.add_parser('run'); s.add_argument('input', nargs='?'); s.add_argument('--doi', action='append'); s.add_argument('--out', required=True); s.add_argument('--folder'); s.add_argument('--serp-cap', type=int, default=40); s.add_argument('--max-fail', type=int, default=2); s.add_argument('--no-serp', action='store_true'); s.add_argument('--vault', action='store_true'); s.set_defaults(f=run)
+    s = sub.add_parser('run'); s.add_argument('input', nargs='?'); s.add_argument('--doi', action='append'); s.add_argument('--out', required=True); s.add_argument('--folder'); s.add_argument('--serp-cap', type=int, default=40); s.add_argument('--max-fail', type=int, default=2); s.add_argument('--no-serp', action='store_true'); s.add_argument('--no-fetchpdf', action='store_true'); s.add_argument('--vault', action='store_true'); s.set_defaults(f=run)
     s = sub.add_parser('manual'); s.add_argument('dir'); s.add_argument('--dry-run', action='store_true'); s.set_defaults(f=manual)
     s = sub.add_parser('collect'); s.add_argument('dir'); s.add_argument('--downloads', default='~/Downloads'); s.set_defaults(f=collect)
     s = sub.add_parser('drive-plan'); s.add_argument('dir'); s.add_argument('--folder', required=True); s.set_defaults(f=drive_plan)

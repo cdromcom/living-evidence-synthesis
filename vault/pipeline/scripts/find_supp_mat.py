@@ -7,8 +7,9 @@
         Level A = the paper points to a separate supplement (supplementary material or information, Table S1, ESM, Online Resource, Extended Data, additional file, mmc1, media-1).
         Level B = appendix words only (Appendix A ...), usually inside the PDF itself, reported and not fetched.
         Level C = a data or code statement or a repository link (OSF, Zenodo, figshare, GitHub, GitLab, Dryad, Dataverse, Mendeley Data, Hugging Face, Kaggle).
-  python3 find_supp_mat.py fetch [--limit N]
-        For each paper with a DOI: (1) the publisher page behind the DOI is read for supplement links (suppl, mmc, MOESM, media-, ESM, attachment); (2) links to Zenodo, figshare, OSF and GitHub found in the PDF are downloaded through their public APIs (GitHub: zip of the repository up to 30 MB). Files up to 60 MB are kept.
+  python3 find_supp_mat.py fetch [--limit N] [--no-fetchpdf]
+        Step 0 (JP 2026-12-10): fetchpdf --pull-supplementary runs once over the papers with a DOI (PubMed Central, Europe PMC, publisher ESM pages, PLOS, APA, Zenodo, figshare, OSF, DataCite,
+        Crossref); its files are copied in under the standard names, and any later download that is byte-identical to a saved file is not kept. Then, for each paper with a DOI:(1) the publisher page behind the DOI is read for supplement links (suppl, mmc, MOESM, media-, ESM, attachment); (2) links to Zenodo, figshare, OSF and GitHub found in the PDF are downloaded through their public APIs (GitHub: zip of the repository up to 30 MB). Files up to 60 MB are kept.
         Anything that fails, and every Dryad, Dataverse, Mendeley, Hugging Face or Kaggle link, goes to status 'manual'.
   python3 find_supp_mat.py manual [--dry-run]      open the pages of the 'manual' papers in one new Brave window (JP saves the files to ~/Downloads)
   python3 find_supp_mat.py assign FILE N           move a downloaded file into the supplement folder of paper N (the number in state.csv)
@@ -170,15 +171,64 @@ def save_file(r, url, log, n_so_far):
     if 'html' in ctype.lower() and not FILE_EXT.search(final): raise RuntimeError('web page, not a file')
     ext = ext_of(url, final, ctype, cd)
     if not ext: raise RuntimeError('unknown file type')
+    if same_file_saved(r, b): raise RuntimeError('same file as one already saved')
     head, yr, _ = parse_name(r['pdf']); d = supp_dir(r['pdf']); d.mkdir(exist_ok=True)
     nm = f'{head} - {yr} - Supplementary - {n_so_far + 1}{ext}'; (d / nm).write_bytes(b)
     with open(DIR / 'supp_files.csv', 'a', newline='', encoding='utf-8') as f: csv.writer(f).writerow([r['n'], str(d / nm), url, final, round(len(b) / 1e6, 2)])
     return nm
 
 
+def same_file_saved(r, b):
+    """True when these bytes are already in the paper's supplement folder (fetchpdf and the landing page often offer the same file)."""
+    import hashlib
+    d = supp_dir(r['pdf']); h = hashlib.sha256(b).hexdigest()
+    return d.is_dir() and any(f.is_file() and f.stat().st_size == len(b) and hashlib.sha256(f.read_bytes()).hexdigest() == h for f in d.iterdir())
+
+
+def fetchpdf_supp(rows):
+    """Step 0 of fetch (JP 2026-12-10): fetchpdf --pull-supplementary for these papers, run once as a batch. The papers' own PDFs are linked in
+    under fetchpdf's names, so it skips the paper and only looks for supplements (PubMed Central, Europe PMC, publisher ESM pages, PLOS, APA,
+    Zenodo, figshare, OSF, DataCite, Crossref). Returns {DOI: [(file, source url, provider)]}; the files stay in DIR/fetchpdf-supp until copied."""
+    rows = [r for r in rows if r['DOI']]
+    if not rows: return {}
+    if not shutil.which('fetchpdf'): print('fetchpdf is not installed (pip install fetchpdf); its supplement step is skipped', flush=True); return {}
+    fd = DIR / 'fetchpdf-supp'; files = fd / 'files'; files.mkdir(parents=True, exist_ok=True)
+    stem = lambda doi: doi.lower().replace('/', '--')
+    for r in rows:
+        ln = files / (stem(r['DOI']) + '.pdf')
+        if not ln.exists() and Path(r['pdf']).exists(): ln.symlink_to(Path(r['pdf']).resolve())
+    with open(fd / 'input.csv', 'w', newline='', encoding='utf-8') as f:
+        w = csv.writer(f); w.writerow(['DOI']); w.writerows([[r['DOI']] for r in rows])
+    t0 = time.strftime('%H:%M:%S'); print(f'fetchpdf supplements: {len(rows)} papers, start {t0}', flush=True)
+    with open(fd / 'results.jsonl', 'w') as so, open(fd / 'log.txt', 'w') as se:
+        subprocess.run(['fetchpdf', '--csv', str(fd / 'input.csv'), '--doi-column', 'DOI', '--output-dir', str(files), '--workers', '4', '--json',
+                        '--pull-supplementary', '--on-existing', 'supplement', '--max-supplementary-mb', str(MAX_MB)], stdout=so, stderr=se)
+    out = {}
+    for r in rows:
+        m = files / (stem(r['DOI']) + '_supplementary_info.json')
+        if not m.exists(): continue
+        try: man = json.loads(m.read_text())
+        except ValueError: continue
+        got = [(files / x['filename'], x.get('url', ''), x.get('provider', '')) for x in man.get('files', []) if (files / x['filename']).exists()]
+        if got: out[r['DOI']] = got
+    print(f'fetchpdf supplements: files for {len(out)} of {len(rows)} papers, {t0} to {time.strftime("%H:%M:%S")}; log {fd / "log.txt"}', flush=True)
+    return out
+
+
+def save_local(r, path, url, provider, n_so_far):
+    """Copy a supplement fetchpdf downloaded into the paper's supplement folder under the standard name."""
+    b = Path(path).read_bytes()
+    if same_file_saved(r, b): raise RuntimeError('same file as one already saved')
+    head, yr, _ = parse_name(r['pdf']); d = supp_dir(r['pdf']); d.mkdir(exist_ok=True)
+    nm = f'{head} - {yr} - Supplementary - {n_so_far + 1}{Path(path).suffix.lower()}'; (d / nm).write_bytes(b)
+    with open(DIR / 'supp_files.csv', 'a', newline='', encoding='utf-8') as f: csv.writer(f).writerow([r['n'], str(d / nm), url, f'fetchpdf: {provider}', round(len(b) / 1e6, 2)])
+    return nm
+
+
 def save_gh_zip(r, repo, n_so_far):
     b = subprocess.run(['gh', 'api', f'repos/{repo}/zipball'], capture_output=True, timeout=120).stdout
     if not b.startswith(b'PK'): raise RuntimeError('GitHub zip not returned')
+    if same_file_saved(r, b): raise RuntimeError('same file as one already saved')
     head, yr, _ = parse_name(r['pdf']); d = supp_dir(r['pdf']); d.mkdir(exist_ok=True)
     nm = f'{head} - {yr} - Supplementary - {n_so_far + 1}.zip'; (d / nm).write_bytes(b)
     with open(DIR / 'supp_files.csv', 'a', newline='', encoding='utf-8') as f: csv.writer(f).writerow([r['n'], str(d / nm), f'https://github.com/{repo}', '', round(len(b) / 1e6, 2)])
@@ -229,7 +279,10 @@ class Budget(BaseException):
     pass
 
 
-def fetch_one(r, saved, fails):
+def fetch_one(r, saved, fails, fp=()):
+    for path, url, provider in fp:   # step 0: what fetchpdf already downloaded
+        try: saved.append(save_local(r, path, url, provider, len(saved)))
+        except Exception as e: fails.append(f'fetchpdf {Path(path).name[-40:]}: {str(e)[:40]}')
     urls = r['urls'].split()
     scan_urls = json.loads((DIR / 'scan.json').read_text()).get(r['pdf'], {}).get('urls', urls)
     for u in scan_urls:
@@ -258,6 +311,10 @@ def fetch(a):
         if r['status'] == 'todo' and not r['DOI']:
             r['DOI'] = doi_by_title(r['Title'], lists)
     save_state(rows); print('papers with a DOI after the title lookup:', sum(1 for r in rows if r['DOI']), 'of', len(rows), flush=True)
+    for r in rows: r['DOI'] = re.sub(r'[\x00-\x20]', '', r['DOI'])
+    todo = [r for r in rows if r['status'] in ('todo', 'manual') and (not a.only or r['n'] == str(a.only))]
+    if a.limit: todo = todo[:a.limit]
+    fp = {} if a.no_fetchpdf else fetchpdf_supp(todo)
     for r in rows:
         if r['status'] not in ('todo', 'manual'): continue
         if a.only and r['n'] != str(a.only): continue
@@ -266,7 +323,7 @@ def fetch(a):
         done += 1; saved = []; fails = []; manual = False
         socket.setdefaulttimeout(25); signal.signal(signal.SIGALRM, lambda *x: (_ for _ in ()).throw(Budget('over 150 s for this paper'))); signal.alarm(150)   # one slow server must not stop the run
         try:
-            fetch_one(r, saved, fails)
+            fetch_one(r, saved, fails, fp.get(r['DOI'], ()))
         except Budget as e: fails.append(str(e))
         finally: signal.alarm(0)
         manual = any('manual-link' in f for f in fails); fails = [f for f in fails if 'manual-link' not in f]
@@ -617,7 +674,7 @@ def approve(a):
 if __name__ == '__main__':
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter); sub = ap.add_subparsers(dest='cmd', required=True)
     s = sub.add_parser('scan'); s.add_argument('--extra-dirs', nargs='*'); s.add_argument('--hackathon'); s.add_argument('--seeds', action='store_true'); s.add_argument('--rescan', action='store_true'); s.set_defaults(f=scan)
-    s = sub.add_parser('fetch'); s.add_argument('--limit', type=int, default=0); s.add_argument('--only', type=int, default=0); s.set_defaults(f=fetch)
+    s = sub.add_parser('fetch'); s.add_argument('--limit', type=int, default=0); s.add_argument('--only', type=int, default=0); s.add_argument('--no-fetchpdf', action='store_true'); s.set_defaults(f=fetch)
     s = sub.add_parser('manual'); s.add_argument('--dry-run', action='store_true'); s.add_argument('--batch', type=int, default=20); s.add_argument('--part', type=int, default=1); s.set_defaults(f=manual)
     s = sub.add_parser('take'); s.add_argument('n', type=int); s.add_argument('--downloads', default='~/Downloads'); s.add_argument('--vault', default='~/Documents/living-synthesis/sysrev/dgraph/source/pdfs/off-shoot-papers'); s.set_defaults(f=take)
     s = sub.add_parser('start'); s.add_argument('--go', action='store_true'); s.add_argument('--seeds', action='store_true'); s.set_defaults(f=start)
