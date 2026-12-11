@@ -6,7 +6,9 @@
   python3 zotero_push.py pdfs [--apply] [--max N] [--serp]   attaches PDFs to the JP include items that have none (JP, 2026-12-10); without --apply it only counts them
         --serp: also search Google Scholar through SerpAPI (one paid search per paper, key SERP_API_Key) for papers on the manual list not yet tried that way; not used in the weekly run
 
-PDFs: the free routes of find_pdfs.py (preprint-server links, Unpaywall, OpenAlex, Semantic Scholar, Europe PMC, the DOI landing page, arXiv title search; no SerpAPI, no pirate sources).
+PDFs: the free routes of find_pdfs.py (preprint-server links, Unpaywall, OpenAlex, Semantic Scholar, Europe PMC, the DOI landing page, arXiv title search; no SerpAPI, no pirate sources),
+then fetchpdf on the papers they missed (find_pdfs.py step 1b, JP 2026-12-11: PubMed Central XML, Crossref, Internet Archive Scholar, Zenodo, UMD library access; XML or HTML full text
+becomes a PDF marked as not the publisher's, and the XML or HTML is kept in ~/.cache/lives-bench/zotero-pdfs/fulltext).
 Each paper is tried once. Found PDFs are saved in ~/.cache/lives-bench/zotero-pdfs/pdfs/ and uploaded to Zotero as a child attachment of the item (group file storage).
 Papers no free route has go to ~/.cache/lives-bench/zotero-pdfs/manual.csv: run "find_pdfs.py manual ~/.cache/lives-bench/zotero-pdfs", save the PDFs to ~/Downloads,
 then "find_pdfs.py collect ~/.cache/lives-bench/zotero-pdfs"; the next "zotero_push.py pdfs --apply" (or the weekly run) uploads them.
@@ -125,6 +127,17 @@ def pdfs(apply, max_n, serp=False):
         else:
             r.update(status='manual', landing_url=i['data'].get('url') or (f'https://doi.org/{r["DOI"]}' if r['DOI'] else ''), note=(why or ' | '.join(fails))[:300])
         print(f'{tried}. {r["status"]:7} {r["Title"][:70]}', flush=True); FP.save_state(PDF_DIR, rows)
+    # fetchpdf on the papers the free routes missed, once per paper (JP 2026-12-11): find_pdfs.py step 1b, XML or HTML full text kept in PDF_DIR/fulltext
+    fp = [byk[key(idoi(i), i['data'].get('title'))] for i in need]
+    fp = [r for r in fp if r['status'] == 'manual' and r['DOI'] and 'fetchpdf-tried' not in r['note']]
+    if fp:
+        meta = {r['DOI']: F.lookup(FP.paper(r)) for r in fp}
+        for r in fp: r['status'] = 'todo-serp'   # the status fetchpdf_step works on
+        FP.fetchpdf_step(PDF_DIR, rows, meta)
+        for r in fp:
+            if r['status'] == 'todo-serp': r['status'] = 'manual'
+            if r['status'] == 'manual': r['note'] = ('fetchpdf-tried; ' + r['note'])[:300]
+        FP.save_state(PDF_DIR, rows)
     if serp:   # Google Scholar through SerpAPI for the manual list, once per paper (JP, 2026-12-10)
         skey = FP.serp_key(); used = 0
         for i in need:

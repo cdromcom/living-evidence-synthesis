@@ -12,7 +12,6 @@ TITLE="${LIVES_TAB_TITLE:-Weekly update $(date +%Y-%m-%d)}"; [[ "$1" == "--once"
 # The weekly job runs on Tuesdays at 14:00, starting 2026-12-08 (JP, 2026-11-30): the Tuesday of 2026-12-01 is skipped.
 if [[ "$(date +%F)" < "2026-12-08" && "$1" != "--once" ]]; then echo "$(date '+%F %T') skipped: the weekly updates start on 2026-12-08" >> "$LOG"; exit 0; fi
 echo "$(date '+%F %T') start ($TITLE)" >> "$LOG"
-RUNSTAMP=$(date +%Y%m%d_%H%M%S)   # rows files written from now on belong to this run (find_pdfs.py weekly, JP 2026-12-11)
 # Boolean database searches (PubMed, Europe PMC, ACL Anthology, OpenAlex; arXiv left out since 2026-12-04): no Claude session needed. New records are deduplicated and queued, then screened by screen_core in resumable chunks (what is not screened yet waits for the next week).
 # Quarterly full re-run (JP 2026-12-05): on the first Tuesday of January, April, July and October the Boolean sources and the preprint-server routes run over 2023-01-01 to today (--full), so records that were indexed late are found; the dedupe queues and screens only unseen records, and each route prints its unseen count before queuing. Other weeks: only what is new since the last run minus 28 days.
 FULL=""; [[ "$(date +%u)" == 2 && $((10#$(date +%d))) -le 7 && " 01 04 07 10 " == *" $(date +%m) "* ]] && FULL="--full"
@@ -53,11 +52,6 @@ if [[ $PUSH == 1 ]]; then
   cd "$SCRIPTS" && python3 sheets_push.py >> "$LOG" 2>&1 || echo "$(date '+%F %T') sheets_push.py failed (exit $?); the rows stay waiting in the state and go into the sheet next time" >> "$LOG"
   URL1=$(grep -E "^OPEN: https://docs.google.com/spreadsheets/" "$LOG" | tail -1 | cut -d" " -f2); [[ -n "$URL1" ]] && open -na "Brave Browser" --args --new-window "$URL1" 2>/dev/null   # one tab only (JP, 2026-12-08)
 fi
-# PDFs and supplementary materials (JP 2026-12-11): the papers this run marked include go through find_pdfs.py (free sources, fetchpdf, Google Scholar);
-# the ones still missing wait in ~/.cache/lives-bench/screening/pdfs/weekly/manual.csv for `find_pdfs.py manual`. Nothing is written to the Google Sheet,
-# to Drive or to the vault. The supplement step (find_supp_mat.py) stays manual: it needs JP's four answers from `find_supp_mat.py start`.
-echo "$(date '+%F %T') PDFs for this run's includes: start" >> "$LOG"
-cd "$SCRIPTS" && timeout 10800 python3 find_pdfs.py weekly --since "$RUNSTAMP" >> "$LOG" 2>&1 || echo "$(date '+%F %T') find_pdfs.py weekly stopped (exit $?)" >> "$LOG"
 echo "$(date '+%F %T') end (exit $?)" >> "$LOG"
 date '+%F %T' > "$DIR/last_completed.txt"   # completion marker read by missed_jobs.py (JP, 2026-12-05: remind every hour until a missed job has run)
 # Weekly reminder (JP, 2026-12-05), after every Tuesday routine has finished: ProQuest Dissertations & Theses has no free API, so a Human Expert checks it by hand through TDM Studio (if UMD has it) for new dissertations on AI-assisted research evaluation.

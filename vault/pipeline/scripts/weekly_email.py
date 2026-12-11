@@ -142,8 +142,8 @@ def post_steps(date):
         line = next((l for l in o.splitlines() if l.startswith('JP include records')), '') or (o.strip().splitlines() or [''])[-1]
         return {'ok': rc == 0, 'detail': line[:200]}
     step('Zotero push of JP include records', zotero)
-    def zpdfs():   # PDFs for JP include items without one: free routes of find_pdfs.py, uploaded as Zotero attachments (JP, 2026-12-10)
-        rc, o, s = run_cmd([PY, str(SCRIPTS / 'zotero_push.py'), 'pdfs', '--apply'], 3600)
+    def zpdfs():   # PDFs for JP include items without one: free routes of find_pdfs.py, then fetchpdf, uploaded as Zotero attachments (JP, 2026-12-10)
+        rc, o, s = run_cmd([PY, str(SCRIPTS / 'zotero_push.py'), 'pdfs', '--apply'], 7200)   # 7200 since fetchpdf was added (JP 2026-12-11)
         line = next((l for l in o.splitlines() if l.startswith('PDFs:')), '') or (o.strip().splitlines() or [''])[-1]
         return {'ok': rc == 0, 'detail': line[:200]}
     step('Zotero PDFs for JP include records', zpdfs)
