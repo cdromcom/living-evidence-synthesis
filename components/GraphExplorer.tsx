@@ -3,6 +3,7 @@
 import dynamic from "next/dynamic";
 import { labelFor } from "@/lib/qualityLabels";
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { useMemo, useRef, useState, useCallback, useEffect } from "react";
 import type { ForceGraphMethods, ForceGraphProps } from "react-force-graph-2d";
 import type { GraphNode, GraphEdge, NodeType, ReproducibilityRisk, EvaluativeTask } from "@/lib/data";
@@ -403,6 +404,7 @@ export default function GraphExplorer({
   edges: GraphEdge[];
 }) {
   const fgRef = useRef<ForceGraphMethods<FGNode, FGLink> | undefined>(undefined);
+  const router = useRouter();
   const containerRef = useRef<HTMLDivElement>(null);
   const [typeFilter, setTypeFilter] = useState<Set<NodeType>>(
     new Set(NODE_TYPE_ORDER)
@@ -1088,16 +1090,26 @@ export default function GraphExplorer({
             nodeId="id"
             nodeLabel={(n: FGNode) => `${NODE_TYPE_LABELS[n.type]}: ${n.title}`}
             nodeCanvasObject={nodeCanvasObject}
-            nodePointerAreaPaint={(rawNode: FGNode, color: string, ctx: CanvasRenderingContext2D) => {
+            nodePointerAreaPaint={(rawNode: FGNode, color: string, ctx: CanvasRenderingContext2D, globalScale: number) => {
               const node = rawNode as PositionedFGNode;
-              const r = nodeRadius(node);
+              // At least 6 screen pixels of hit area: with the whole graph in view a
+              // dot is 2 to 4 pixels wide and clicks missed it (JP, 2026-12-12).
+              const r = Math.max(nodeRadius(node), 6 / (globalScale || 1) - 2);
               ctx.fillStyle = color;
               ctx.beginPath();
               ctx.arc(node.x, node.y, r + 2, 0, 2 * Math.PI, false);
               ctx.fill();
             }}
             onNodeHover={(n: FGNode | null) => setHoverId(n ? n.id : null)}
-            onNodeClick={(n: FGNode) => selectNode(n.id === selectedId ? null : n.id)}
+            // Click opens the node page, as the page text says; Cmd/Ctrl-click opens it
+            // in a new tab; Shift-click previews it in the side panel without leaving
+            // the graph (needed for "Focus this neighborhood") (JP, 2026-12-12).
+            onNodeClick={(n: FGNode, ev: MouseEvent) => {
+              if (ev.shiftKey) { selectNode(n.id === selectedId ? null : n.id); return; }
+              const url = `/nodes/${n.id}`;
+              if (ev.metaKey || ev.ctrlKey) window.open(url, "_blank", "noopener");
+              else router.push(url);
+            }}
             onBackgroundClick={() => selectNode(null)}
             onEngineStop={handleEngineStop}
             // Low floor so zoomToFit ("Fit to view") can actually zoom out
@@ -1339,7 +1351,7 @@ export default function GraphExplorer({
                   assessment) &mdash; not by how trustworthy that finding is.
                 </li>
                 <li>Hover a node to highlight it and its direct connections.</li>
-                <li>Click a node to preview it here without leaving the graph.</li>
+                <li>Click a node to open its page (Cmd/Ctrl-click: new tab). Shift-click a node to preview it here without leaving the graph.</li>
                 <li>“Focus this neighborhood” isolates a node and its connections to cut clutter.</li>
                 <li>Drag nodes to rearrange; scroll/pinch to zoom; the fit-to-view icon over the canvas re-centers.</li>
                 <li>
