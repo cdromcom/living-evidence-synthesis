@@ -346,7 +346,8 @@ export default function NodeLayout({
                 </div>
               )}
               {tables.length > 0 && (
-                <div className="mt-6">
+                // Right padding keeps the last column clear of an overlay scrollbar (macOS).
+                <div className="mt-6 lg:pr-4">
                   <h3 className="type-label">Full tables</h3>
                   {tables.map((t) => (
                     <details key={t.id} id={t.id} className="rail-table border-t border-border">
