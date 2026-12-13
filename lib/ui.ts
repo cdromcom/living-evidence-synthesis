@@ -43,6 +43,17 @@ export const NODE_TYPE_ON_CLASS: Record<NodeType, string> = {
   SRC: "text-node-source-on",
 };
 
+// Node-type chip (JP, 2026-12-13): the words carry the colour, not the chip.
+// Neutral card fill with a thin border; the -fg text tokens reach at least
+// 4.66:1 on --color-card and --color-secondary-surface in both themes.
+export const NODE_TYPE_CHIP_CLASS: Record<NodeType, string> = {
+  QUE: "border border-border bg-card text-node-question-fg",
+  CLM: "border border-border bg-card text-node-claim-fg",
+  EVD: "border border-border bg-card text-node-evidence-fg",
+  CVT: "border border-border bg-card text-node-caveat-fg",
+  SRC: "border border-border bg-card text-node-source-fg",
+};
+
 // Graph-dot colour: the badge fill itself (the -fg text colours are darker in
 // light mode, which makes the types harder to tell apart).
 export const NODE_TYPE_DOT_VAR: Record<NodeType, string> = {

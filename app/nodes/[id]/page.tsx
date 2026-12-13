@@ -13,6 +13,7 @@ import NodeTypeBadge from "@/components/NodeTypeBadge";
 import StatusBadge from "@/components/StatusBadge";
 import LinkedNodes from "@/components/LinkedNodes";
 import AboutNode from "@/components/AboutNode";
+import SourceToc from "@/components/SourceToc";
 import ReviewWidget from "@/components/ReviewWidget";
 import NodeArticle from "@/components/NodeArticle";
 import TopBadges from "@/components/TopBadges";
@@ -86,7 +87,7 @@ export default async function NodeDetailPage({
   // prompt block at the top of the page (rendered by <PromptDetail> below).
   const hasAtAGlance = node.type === "SRC" && /\*\*At a glance\.?\*\*/i.test(node.bodyMarkdown);
   const atAGlanceBlock = hasAtAGlance ? promptBlockHtml(node.id) : "";
-  const { html, aiUse, properties } = renderMarkdown(
+  const { html, toc, aiUse, properties } = renderMarkdown(
     node.bodyMarkdown,
     node.type,
     procedureBlock,
@@ -161,6 +162,7 @@ export default async function NodeDetailPage({
 
   return (
     <main id="main-content" tabIndex={-1} className="py-10">
+      <SourceToc items={[...toc, { id: "about-node", level: 2, text: "About this node" }]} />
       {/* Two columns on wide screens (JP, 2026-12-13): a reading column of
           about 44rem and a slim right rail, inside Header.tsx's own container
           (mx-auto max-w-6xl px-4 sm:px-6) so the title lines up with the logo. */}

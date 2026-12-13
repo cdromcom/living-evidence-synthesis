@@ -1,20 +1,25 @@
 import Link from "next/link";
 import type { GraphEdge } from "@/lib/data";
-import { NODE_TYPE_ORDER, getNodeById } from "@/lib/data";
-import { NODE_TYPE_BG_CLASS, NODE_TYPE_LABELS, NODE_TYPE_ON_CLASS } from "@/lib/ui";
+import { EDGE_TYPE_LABELS, NODE_TYPE_ORDER, getNodeById } from "@/lib/data";
+import { NODE_TYPE_CHIP_CLASS, NODE_TYPE_LABELS } from "@/lib/ui";
 
 /**
  * One compact box in the right rail: a row per linked node type with its count;
  * each row opens (native <details>, so Tab and Enter work) to list its nodes.
- * Inbound and outbound links are merged; the article body says how each one
- * relates to this node.
+ * Inbound and outbound links are merged; each link keeps its relation in muted
+ * text under it.
  */
 export default function LinkedNodes({ nodeId, inbound, outbound }: { nodeId: string; inbound: GraphEdge[]; outbound: GraphEdge[] }) {
-  const ids = new Set<string>();
-  for (const e of inbound) ids.add(e.from);
-  for (const e of outbound) ids.add(e.to);
-  ids.delete(nodeId);
-  const nodes = [...ids].map((id) => getNodeById(id)).filter((n) => n !== undefined);
+  // Each linked node with the relation(s) it has to this one, e.g. "Supports".
+  const relations = new Map<string, Set<string>>();
+  const add = (id: string, label: string) => {
+    if (id === nodeId) return;
+    if (!relations.has(id)) relations.set(id, new Set());
+    relations.get(id)!.add(label);
+  };
+  for (const e of inbound) add(e.from, EDGE_TYPE_LABELS[e.type]);
+  for (const e of outbound) add(e.to, EDGE_TYPE_LABELS[e.type]);
+  const nodes = [...relations.keys()].map((id) => getNodeById(id)).filter((n) => n !== undefined);
 
   return (
     <section aria-labelledby="linked-nodes-heading">
@@ -35,7 +40,7 @@ export default function LinkedNodes({ nodeId, inbound, outbound }: { nodeId: str
                     <svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" className="shrink-0 text-muted-ink transition-transform group-open:rotate-90">
                       <path d="M9 6l6 6-6 6" />
                     </svg>
-                    <span className={`inline-flex rounded-full px-2 py-0.5 text-xs font-semibold ${NODE_TYPE_BG_CLASS[type]} ${NODE_TYPE_ON_CLASS[type]}`}>
+                    <span className={`inline-flex rounded-full px-2 py-0.5 text-xs font-semibold ${NODE_TYPE_CHIP_CLASS[type]}`}>
                       {NODE_TYPE_LABELS[type]}
                     </span>
                     <span className="text-muted-ink">{ofType.length}</span>
@@ -46,6 +51,7 @@ export default function LinkedNodes({ nodeId, inbound, outbound }: { nodeId: str
                         <Link href={`/nodes/${n.id}`} title={n.title} className="block text-sm leading-snug text-ink/85 hover:text-forest hover:underline">
                           <span className="mono text-muted-ink">{n.id}</span> {n.title}
                         </Link>
+                        <span className="text-sm text-muted-ink">{[...relations.get(n.id)!].join(", ")}</span>
                       </li>
                     ))}
                   </ul>

@@ -669,13 +669,13 @@ function lengthHint(body: string): string {
   const visible = body.replace(/<details class="provenance-quiet">[\s\S]*?<\/details>/g, "");
   let label: string;
   const rows = (visible.match(/<tbody>[\s\S]*?<\/tbody>/g) || []).reduce((n, tb) => n + (tb.match(/<tr[\s>]/g) || []).length, 0);
-  const lists = visible.match(/<ul>[\s\S]*?<\/ul>/g) || [];
-  const flatList = lists.length === 1 && !/<ul>[\s\S]*<ul>/.test(visible) && !/<(table|dl|blockquote)\b/.test(visible);
+  const lists = visible.match(/<[uo]l[\s>]/g) || [];
+  const flatList = lists.length === 1 && !/<(table|dl|blockquote)\b/.test(visible);
   // A table inside a list-led section (Methods) is a part of it; count words there.
   if (rows > 0 && lists.length === 0) {
     label = rows === 1 ? "1 row" : `${rows} rows`;
   } else if (flatList) {
-    const items = (lists[0].match(/<li[\s>]/g) || []).length;
+    const items = (visible.match(/<li[\s>]/g) || []).length;
     label = items === 1 ? "1 item" : `${items} items`;
   } else {
     const words = decodeEntities(stripTags(visible)).split(/\s+/).filter(Boolean).length;
@@ -712,6 +712,15 @@ function flattenSectionToc(toc: TocItem[]): TocItem[] {
     }
     return parent === null || /^(claim|question)$/i.test(parent) ? { ...item, level: 2 } : item;
   });
+}
+
+/** The H2/H3 outline of finished HTML, for the "On this page" list. */
+function tocFromHtml(html: string): TocItem[] {
+  return [...html.matchAll(/<h([23]) id="([^"]+)">([\s\S]*?)<\/h\1>/g)].map((m) => ({
+    id: m[2],
+    level: Number(m[1]) as 2 | 3,
+    text: decodeEntities(stripTags(m[3])).trim(),
+  }));
 }
 
 /** Tags every H2/H3 with a stable id and returns a flat outline for a TOC. */
@@ -937,12 +946,14 @@ export function renderMarkdownUnsanitized(
   );
   const tagged = tagTripodRows(tagAppraisalRows(withQuotes));
   const sectioned = policy === "open" || policy === "EVD" ? tagged : promoteSectionH3s(tagged);
+  const wrapped = wrapAccordionSections(sectioned, openPredicate(policy), {
+    dropSectionMatching: policy === "CLM" && title ? { heading: "claim", text: title } : undefined,
+    lengthHints: policy === "SRC",
+  });
   return {
-    html: wrapAccordionSections(sectioned, openPredicate(policy), {
-      dropSectionMatching: policy === "CLM" && title ? { heading: "claim", text: title } : undefined,
-      lengthHints: policy === "SRC",
-    }),
-    toc: flattenSectionToc(toc),
+    html: wrapped,
+    // Node pages read the outline off the final page, after H3 promotion and the dropped Claim section.
+    toc: policy === "open" ? flattenSectionToc(toc) : tocFromHtml(wrapped),
     aiUse: about.aiUse,
     properties: about.properties,
   };

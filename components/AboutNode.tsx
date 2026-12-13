@@ -44,7 +44,7 @@ export default function AboutNode({
     <button
       type="button"
       aria-expanded={open === part}
-      aria-controls="about-node-panel"
+      aria-controls={part === "ai" ? "ai-use" : part}
       onClick={() => setOpen(open === part ? null : part)}
       className="underline decoration-dotted underline-offset-2 hover:text-forest"
     >
@@ -80,7 +80,7 @@ export default function AboutNode({
       </p>
       <div id="about-node-panel" className="mt-3 empty:hidden">
         {open === "ai" && aiUse && (
-          <div className="prose-node about-node-body" dangerouslySetInnerHTML={{ __html: aiUse.html }} />
+          <div id="ai-use" className="prose-node about-node-body" dangerouslySetInnerHTML={{ __html: aiUse.html }} />
         )}
         {open === "properties" && properties && (
           <div id="properties" className="prose-node about-node-body" dangerouslySetInnerHTML={{ __html: properties.html }} />
