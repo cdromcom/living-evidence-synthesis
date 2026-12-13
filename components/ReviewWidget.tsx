@@ -193,22 +193,30 @@ export default function ReviewWidget({ nodeId, nodeTitle }: { nodeId: string; no
   );
 
   return (
-    <section aria-labelledby={`${uid}-h`} className="rounded-lg border border-border bg-card p-4">
-      <h2 id={`${uid}-h`} className="type-panel font-semibold text-ink">
-        Review this node
-      </h2>
+    <section aria-labelledby={`${uid}-h`} className="rounded-lg border border-border bg-card">
+      {/* Collapsed until clicked, to keep the sidebar quiet (JP, 2026-12-13). */}
+      <details className="group">
+      <summary className="flex cursor-pointer list-none items-center justify-between gap-2 rounded-lg p-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-forest [&::-webkit-details-marker]:hidden">
+        <h2 id={`${uid}-h`} className="type-panel font-semibold text-ink">
+          Review this node
+        </h2>
+        <svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" className="shrink-0 text-muted-ink transition-transform group-open:rotate-180">
+          <path d="M6 9l6 6 6-6" />
+        </svg>
+      </summary>
+      <div className="px-4 pb-4">
       {session && (
-        <p className="mt-1 text-xs text-muted-ink">
+        <p className="text-xs text-muted-ink">
           Tick what applies. Submit saves your verdicts here; or open the same details as a GitHub issue.
         </p>
       )}
 
       {authLoading ? (
-        <p role="status" className="mt-2 text-sm text-muted-ink">
+        <p role="status" className="text-sm text-muted-ink">
           Checking sign-in…
         </p>
       ) : !session ? (
-        <p className="mt-2 text-sm text-muted-ink">
+        <p className="text-sm text-muted-ink">
           <Link href={`/login?next=${encodeURIComponent(pathname)}`} className="text-forest underline">
             Sign in
           </Link>{" "}
@@ -460,6 +468,8 @@ export default function ReviewWidget({ nodeId, nodeTitle }: { nodeId: string; no
           )}
         </div>
       )}
+      </div>
+      </details>
     </section>
   );
 }
