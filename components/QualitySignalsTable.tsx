@@ -137,7 +137,7 @@ export default function QualitySignalsTable({ groups }: { groups: SignalGroup[] 
                 {group.sections.map((section, i) => (
                   <div key={section.subgroup ?? i} className={section.subgroup ? (i > 0 ? "mt-3" : "mt-1.5") : undefined}>
                     {section.subgroup && (
-                      <p className="mb-0.5 text-xs font-medium text-muted-ink/80">
+                      <p className="mb-0.5 text-xs font-medium text-muted-ink">
                         {section.subgroup}
                       </p>
                     )}

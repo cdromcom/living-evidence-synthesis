@@ -65,7 +65,8 @@ export default function Header() {
           ))}
         </nav>
 
-        <div className="ml-auto flex items-center gap-4">
+        {/* gap-2: the icon buttons now carry their own 44 px click area (Dannaway p. 273). */}
+        <div className="ml-auto flex items-center gap-2">
           <SearchPalette />
 
           <a
@@ -73,7 +74,7 @@ export default function Header() {
             target="_blank"
             rel="noopener noreferrer"
             aria-label="View the discourse-extraction methodology source (GitHub, opens in a new tab)"
-            className="hidden h-8 w-8 sm:inline-flex pointer-coarse:h-11 pointer-coarse:w-11 items-center justify-center rounded-md text-muted-ink transition-colors hover:bg-secondary-surface hover:text-ink"
+            className="hidden h-11 w-11 sm:inline-flex items-center justify-center rounded-md text-muted-ink transition-colors hover:bg-secondary-surface hover:text-ink"
           >
             <GithubIcon className="h-4 w-4" />
           </a>

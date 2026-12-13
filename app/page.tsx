@@ -1,14 +1,15 @@
 import Link from "next/link";
 import { getBestSupportedClaims, getCounts, getCurationStatusMatrix, NODE_TYPE_ORDER } from "@/lib/data";
 import NodeTypeBadge from "@/components/NodeTypeBadge";
+import { NODE_TYPE_LABELS } from "@/lib/ui";
 
 export default function HomePage() {
   const counts = getCounts();
   const bestSupported = getBestSupportedClaims(6);
   // The review notice is worded from the curation-status data (the /review matrix):
-  // e.g. "initial AI draft for 877 QUE, CLM, EVD, and CVT nodes; test, not validated for 36 SRC nodes".
+  // e.g. "initial AI draft for 877 question, claim, evidence, and caveat nodes; test, not validated for 36 source nodes".
   const matrix = getCurationStatusMatrix();
-  const byStatus = new Map<string, { n: number; types: string[] }>();
+  const byStatus = new Map<string, { n: number; types: (keyof typeof NODE_TYPE_LABELS)[] }>();
   for (const t of NODE_TYPE_ORDER) {
     for (const [status, n] of Object.entries(matrix[t])) {
       const entry = byStatus.get(status) ?? { n: 0, types: [] };
@@ -17,8 +18,11 @@ export default function HomePage() {
       byStatus.set(status, entry);
     }
   }
-  const listTypes = (types: string[]) =>
-    types.length <= 2 ? types.join(" and ") : `${types.slice(0, -1).join(", ")}, and ${types[types.length - 1]}`;
+  // Full type names, not the QUE/CLM/EVD/CVT/SRC abbreviations (Dannaway p. 200).
+  const listTypes = (codes: (keyof typeof NODE_TYPE_LABELS)[]) => {
+    const types = codes.map((t) => NODE_TYPE_LABELS[t].toLowerCase());
+    return types.length <= 2 ? types.join(" and ") : `${types.slice(0, -1).join(", ")}, and ${types[types.length - 1]}`;
+  };
   // Statuses that mean no human has validated the node yet (e.g. "Initial AI draft", "Test, not validated").
   const unreviewed = Array.from(byStatus.entries())
     .filter(([status]) => /draft|not validated/i.test(status))
@@ -95,8 +99,8 @@ export default function HomePage() {
           Claims with the most supporting evidence
         </h2>
         <p className="mt-1 text-sm text-muted-ink">
-          Ranked by the number of distinct supporting EVD nodes, not by study quality. Several EVD nodes can come from the
-          same paper.
+          Ranked by the number of distinct supporting evidence nodes, not by study quality. Several evidence nodes can come
+          from the same paper.
         </p>
         <ol className="mt-4 space-y-3">
           {bestSupported.map(({ node, supportCount }, idx) => (
@@ -111,14 +115,14 @@ export default function HomePage() {
                 <div className="min-w-0 flex-1">
                   <div className="mb-1 flex items-center gap-2">
                     <NodeTypeBadge type={node.type} />
-                    <span className="mono text-xs text-muted-ink">
+                    <span className="mono text-xs text-muted-ink" title={`${NODE_TYPE_LABELS[node.type]} node ${node.id}`}>
                       {node.id}
                     </span>
                   </div>
                   <p className="text-sm leading-snug">{node.title}</p>
                 </div>
                 <div className="mono shrink-0 rounded-full bg-accent-wash px-2.5 py-1 text-xs font-semibold text-forest">
-                  {supportCount} EVD
+                  {supportCount} evidence
                 </div>
               </Link>
             </li>

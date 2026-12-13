@@ -63,8 +63,10 @@ export default function ThemeToggle() {
             ? "Switch to light mode"
             : "Switch to dark mode"
       }
-      className="flex h-8 w-8 pointer-coarse:h-11 pointer-coarse:w-11 shrink-0 items-center justify-center rounded-full border border-border bg-card text-ink transition-colors hover:border-forest hover:text-forest "
+      // A 44 px click area (Dannaway p. 273) around the same 32 px circle and icon.
+      className="group flex h-11 w-11 shrink-0 items-center justify-center rounded-full text-ink"
     >
+      <span className="flex h-8 w-8 items-center justify-center rounded-full border border-border bg-card transition-colors group-hover:border-forest group-hover:text-forest">
       {theme === "dark" ? (
         // sun icon (click to go light)
         <svg
@@ -97,6 +99,7 @@ export default function ThemeToggle() {
           <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z" />
         </svg>
       )}
+      </span>
     </button>
   );
 }

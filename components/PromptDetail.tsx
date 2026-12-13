@@ -68,7 +68,7 @@ export default function PromptDetail({
           <div className="mb-3">
             {full.map((f) => (
               <div key={f.role} className="mb-3 last:mb-0">
-                <p className="font-mono text-[0.625rem] text-muted-ink">
+                <p className="font-mono text-[0.6875rem] text-muted-ink">
                   {f.role}
                 </p>
                 {/* Kept as-sent: line breaks and numbering are part of the prompt. */}
@@ -78,7 +78,7 @@ export default function PromptDetail({
               </div>
             ))}
             {row?.fullPromptSource && (
-              <p className="font-mono text-[0.625rem] text-muted-ink">{row.fullPromptSource}</p>
+              <p className="font-mono text-[0.6875rem] text-muted-ink">{row.fullPromptSource}</p>
             )}
             {prompts.length > 0 && (
               <p className="mt-3 border-t border-border pt-2 text-xs text-muted-ink">
@@ -90,7 +90,7 @@ export default function PromptDetail({
         <ul className="space-y-3">
           {prompts.map((p, i) => (
             <li key={`${p.item}-${i}`}>
-              <p className="font-mono text-[0.625rem] text-muted-ink">
+              <p className="font-mono text-[0.6875rem] text-muted-ink">
                 {p.label}
                 <span className="ml-1.5 text-border">TRIPOD {p.item}</span>
               </p>
@@ -98,12 +98,12 @@ export default function PromptDetail({
                 {p.text}
               </blockquote>
               {p.locator && (
-                <p className="mt-1 font-mono text-[0.625rem] text-muted-ink">{p.locator}</p>
+                <p className="mt-1 font-mono text-[0.6875rem] text-muted-ink">{p.locator}</p>
               )}
             </li>
           ))}
         </ul>
-        <p className="mt-3 border-t border-border pt-2 text-[0.625rem] text-muted-ink">
+        <p className="mt-3 border-t border-border pt-2 text-[0.6875rem] text-muted-ink">
           Quoted verbatim from the paper.{" "}
           <Link href="/prompts" className="text-forest hover:underline">
             Compare prompting across all 27 sources →

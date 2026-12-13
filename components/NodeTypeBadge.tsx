@@ -9,7 +9,7 @@ export default function NodeTypeBadge({ type, id }: { type: NodeType; id?: strin
     >
       <span className="px-2 py-0.5">{NODE_TYPE_LABELS[type]}</span>
       {id && (
-        <span className="mono border-l border-white/25 bg-black/10 px-2 py-0.5 font-medium normal-case tracking-normal text-white/90">
+        <span title={`${NODE_TYPE_LABELS[type]} node ${id}`} className="mono border-l border-white/25 bg-black/10 px-2 py-0.5 font-medium normal-case tracking-normal text-white/90">
           {id}
         </span>
       )}

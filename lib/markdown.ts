@@ -191,6 +191,22 @@ function transformCallouts(md: string): string {
     // it instead of escaping, so it renders as `<strong>TL;DR</strong>`
     // rather than literal asterisks.
     const titleHtml = title ? (marked.parseInline(title.replace(/^🪏\s*/, ""), { async: false }) as string) : ""; // older pages had an emoji in the title; the page draws its own icon
+    // An unfoldable info or note callout whose title is a sentence (four or more
+    // words, e.g. "Claims this evidence supports (drafted from the paper; verify
+    // before citing)") and whose body, if any, is plain text explains the section
+    // it sits under. Five look-alike grey boxes on one page made the real notices
+    // hard to spot (Dannaway pp. 46, 50), so these render as a muted line under
+    // the heading. Boxes stay for warnings, foldable callouts and labels such as
+    // "Papers" or "Quotes" that wrap content.
+    if (
+      (type === "info" || type === "note") &&
+      !marker &&
+      title.split(/\s+/).length >= 4 &&
+      !/<(table|ul|ol|img|blockquote|pre|h\d)\b/.test(innerHtml)
+    ) {
+      out.push(`<div class="section-note">${expandTypeAbbreviations(`<p>${titleHtml}</p>${innerHtml}`)}</div>`);
+      continue;
+    }
     const titleInner = `${calloutIconSvg(type)}<span>${type === "grounding" ? "" : escapeHtml(label) + (title ? ": " : "")}${titleHtml || (type === "grounding" ? escapeHtml(label) : "")}</span>`;
     // Obsidian's fold marker: `[!type]-` starts collapsed, `[!type]+` starts open, no marker is a plain box.
     // A foldable callout is a native <details>, so it opens and closes without script.
@@ -211,6 +227,29 @@ function transformCallouts(md: string): string {
     }
   }
   return out.join("\n");
+}
+
+// Spell out bare node-type abbreviations in explanatory prose ("EVDs from the
+// cited paper", "reported per EVD") (Dannaway p. 200). Text between tags only;
+// ids such as EVD-222 (a hyphen and a digit follow) are left alone.
+const TYPE_WORDS: Record<string, [string, string]> = {
+  QUE: ["question", "question nodes"],
+  CLM: ["claim", "claim nodes"],
+  EVD: ["evidence", "evidence nodes"],
+  CVT: ["caveat", "caveat nodes"],
+  SRC: ["source", "source nodes"],
+};
+function expandTypeAbbreviations(html: string): string {
+  return html.replace(/>([^<]*)</g, (_m, text: string) =>
+    ">" +
+    text.replace(/(^|[^\w-])(QUE|CLM|EVD|CVT|SRC)(s?)\b(?!-\d)/g, (_x: string, pre: string, code: string, plural: string, offset: number, whole: string) => {
+      let word = TYPE_WORDS[code][plural ? 1 : 0];
+      const before = whole.slice(0, offset + pre.length).trimEnd();
+      if (before === "" || /[.:;!?]$/.test(before)) word = word.charAt(0).toUpperCase() + word.slice(1);
+      return pre + word;
+    }) +
+    "<"
+  );
 }
 
 function escapeHtml(s: string): string {
