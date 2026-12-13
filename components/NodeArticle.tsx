@@ -87,8 +87,10 @@ function wrapWithToolbar(block: HTMLDivElement) {
 }
 
 /**
- * Turns each `.evd-switch` (see lib/markdown.ts's evidenceSwitch) into a
- * tablist: Revised Quote | Original Quote | Original Screenshot, one panel at a time, Revised Quote first.
+ * Turns each `.evd-switch` (see lib/markdown.ts's evidenceSwitch and
+ * questionSwitches) into a tablist, one panel at a time, first panel first:
+ * Revised Quote | Original Quote | Original Screenshot on Evidence pages,
+ * Question | Original Quote | Original Screenshot on Question pages.
  * Left/Right (and Home/End) move between tabs, as in the WAI-ARIA tabs pattern.
  */
 function setupEvidenceSwitches(root: HTMLElement) {
@@ -101,7 +103,9 @@ function setupEvidenceSwitches(root: HTMLElement) {
     const list = document.createElement("div");
     list.className = "evd-tabs";
     list.setAttribute("role", "tablist");
-    list.setAttribute("aria-label", "Show the revised quote, the original quote or the original screenshot");
+    // e.g. "Show the revised quote, the original quote or the original screenshot"
+    const names = panels.map((p, i) => (p.dataset.evdTab || `Panel ${i + 1}`).toLowerCase());
+    list.setAttribute("aria-label", `Show the ${names.slice(0, -1).join(", the ")} or the ${names[names.length - 1]}`);
     const tabs = panels.map((panel, i) => {
       const name = panel.dataset.evdTab || `Panel ${i + 1}`;
       const tab = document.createElement("button");

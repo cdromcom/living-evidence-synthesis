@@ -681,7 +681,22 @@ function evidenceSwitch(html: string): string {
     quotes.push(m);
     return "";
   });
-  statement = statement.replace(
+  statement = takeGroundingShots(statement, shots);
+  if (quotes.length === 0 && shots.length === 0) return html;
+  const panels =
+    switchPanel("Revised Quote", statement.trim()) +
+    (quotes.length ? switchPanel("Original Quote", quotes.join("")) : "") +
+    (shots.length ? switchPanel("Original Screenshot", shots.join("")) : "");
+  return html.replace(full, () => `${heading}<div class="evd-switch">${panels}</div>`);
+}
+
+function switchPanel(name: string, inner: string): string {
+  return `<div class="evd-panel" data-evd-tab="${name}">${inner}</div>`;
+}
+
+/** Cuts each foldable grounding-screenshot callout out of `html` and adds it to `shots` as a labelled figure. */
+function takeGroundingShots(html: string, shots: string[]): string {
+  return html.replace(
     /<details class="callout callout-grounding callout-foldable"><summary class="callout-title">([\s\S]*?)<\/summary><div class="callout-body">([\s\S]*?)<\/div><\/details>/g,
     (_m, summary: string, inner: string) => {
       const label = decodeEntities(stripTags(summary)).replace(/^Grounding screenshot:?\s*/i, "").trim();
@@ -696,13 +711,84 @@ function evidenceSwitch(html: string): string {
       return "";
     }
   );
-  if (quotes.length === 0 && shots.length === 0) return html;
-  const panel = (name: string, inner: string) => `<div class="evd-panel" data-evd-tab="${name}">${inner}</div>`;
-  const panels =
-    panel("Revised Quote", statement.trim()) +
-    (quotes.length ? panel("Original Quote", quotes.join("")) : "") +
-    (shots.length ? panel("Original Screenshot", shots.join("")) : "");
-  return html.replace(full, () => `${heading}<div class="evd-switch">${panels}</div>`);
+}
+
+/** Cuts each "Quotes" info callout out of `html` and adds its quotes to `quotes` as a plain blockquote. */
+function takeQuoteCallouts(html: string, quotes: string[]): string {
+  return html.replace(
+    /<div class="callout callout-info"><div class="callout-title">(?:(?!<\/div>)[\s\S])*?<span>Info: Quotes<\/span><\/div><div class="callout-body">([\s\S]*?)<\/div><\/div>/g,
+    (_m, inner: string) => {
+      quotes.push(`<blockquote>${inner.trim()}</blockquote>`);
+      return "";
+    }
+  );
+}
+
+/**
+ * Question pages (JP, 2026-12-13): fewer subsections. Drops the "Overarching
+ * Question" subsection and the "Claims that support this question..." notes,
+ * moves the "Snippet: Quote(s) & Screenshots" quotes and screenshots up into
+ * the Question section (questionSwitches then puts them in tabs), and keeps
+ * only the node link in each Supported By / Refuted By entry: the reason
+ * written after it is dropped, except the word "(refutes)" on an evidence item
+ * that refutes its claim. The vault files are not changed.
+ */
+function simplifyQuestionMarkdown(md: string): string {
+  const lines = md.split("\n");
+  // An H3 block runs to the next H2 or H3; its H4s ("Also stated as: ...") go with it.
+  const cut = (re: RegExp): string[] => {
+    const start = lines.findIndex((l) => re.test(l));
+    if (start < 0) return [];
+    let end = start + 1;
+    while (end < lines.length && !/^#{2,3}\s/.test(lines[end])) end++;
+    return lines.splice(start, end - start).slice(1);
+  };
+  cut(/^###\s+Overarching Question\s*$/);
+  const snippet = cut(/^###\s+Snippet:/);
+  const q = lines.findIndex((l) => /^##\s+Question\s*$/.test(l));
+  if (q >= 0 && snippet.length) {
+    let at = q + 1;
+    while (at < lines.length && !/^#{2,3}\s/.test(lines[at])) at++;
+    lines.splice(at, 0, ...snippet, "");
+  }
+  return lines
+    .join("\n")
+    .replace(/^> ?\[!info\] Claims that (?:support|refute|answer) this question\b[^\n]*\n(?:>[^\n]*(?:\n|$))*/gm, "")
+    .replace(
+      /^(\s*- \[[^\]\n]*\]\(\/nodes\/(?:CLM|EVD)-\d+(?: "[^"\n]*")?\))(.*)$/gm,
+      (_m, link: string, rest: string) => link + (/^ \(refutes\)/.test(rest) ? " (refutes)" : "")
+    );
+}
+
+/**
+ * Question pages: the Question section becomes a switch like the Evidence
+ * one, Question | Original Quote | Original Screenshot, and each "Also asked
+ * in ..." section's quotes and screenshots become Original Quote | Original
+ * Screenshot. The "Also stated as: ..." wordings stay with the question text.
+ */
+function questionSwitches(html: string): string {
+  return html.replace(/(<h2 id="([^"]+)">[\s\S]*?<\/h2>)([\s\S]*?)(?=<h2 |$)/g, (full, heading: string, id: string, body: string) => {
+    const quotes: string[] = [];
+    const shots: string[] = [];
+    if (id === "question") {
+      const question = takeGroundingShots(takeQuoteCallouts(body, quotes), shots).replace(/<h4>([\s\S]*?)<\/h4>/g, "<p>$1</p>");
+      if (quotes.length === 0 && shots.length === 0) return full;
+      const panels =
+        switchPanel("Question", question.trim()) +
+        (quotes.length ? switchPanel("Original Quote", quotes.join("")) : "") +
+        (shots.length ? switchPanel("Original Screenshot", shots.join("")) : "");
+      return `${heading}<div class="evd-switch">${panels}</div>`;
+    }
+    if (!id.startsWith("also-asked-in-")) return full;
+    const split = body.search(/<h4\b/);
+    const lead = split < 0 ? body : body.slice(0, split);
+    const rest = takeGroundingShots(takeQuoteCallouts(lead, quotes), shots);
+    if (quotes.length === 0 && shots.length === 0) return full;
+    const panels =
+      (quotes.length ? switchPanel("Original Quote", quotes.join("")) : "") +
+      (shots.length ? switchPanel("Original Screenshot", shots.join("")) : "");
+    return `${heading}<div class="evd-switch">${panels}</div>${rest.trim()}${split < 0 ? "" : body.slice(split)}`;
+  });
 }
 
 /**
@@ -950,6 +1036,7 @@ export function renderMarkdownUnsanitized(
   atAGlanceBlock = "",
   title = ""
 ): RenderedNode {
+  if (policy === "QUE") md = simplifyQuestionMarkdown(md);
   const withCallouts = transformCallouts(renderMath(isolateImageLines(md)));
   const parsed = marked.parse(withCallouts, { async: false }) as string;
   // Node pages show AI use and Properties in their footer line; the pipeline page keeps them inline.
@@ -966,7 +1053,14 @@ export function renderMarkdownUnsanitized(
     atAGlanceBlock
   );
   const tagged = tagTripodRows(tagAppraisalRows(withQuotes));
-  const sectioned = policy === "open" ? tagged : policy === "EVD" ? evidenceSwitch(tagged) : promoteSectionH3s(tagged);
+  const sectioned =
+    policy === "open"
+      ? tagged
+      : policy === "EVD"
+        ? evidenceSwitch(tagged)
+        : policy === "QUE"
+          ? questionSwitches(promoteSectionH3s(tagged))
+          : promoteSectionH3s(tagged);
   const wrapped = wrapAccordionSections(sectioned, openPredicate(policy), {
     dropSectionMatching: policy === "CLM" && title ? { heading: "claim", text: title } : undefined,
   });
