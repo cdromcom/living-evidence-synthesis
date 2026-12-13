@@ -162,7 +162,6 @@ export default async function NodeDetailPage({
 
   return (
     <main id="main-content" tabIndex={-1} className="py-10">
-      <SourceToc items={[...toc, { id: "about-node", level: 2, text: "About this node" }]} />
       {/* Two columns on wide screens (JP, 2026-12-13): a reading column of
           about 44rem and a slim right rail, inside Header.tsx's own container
           (mx-auto max-w-6xl px-4 sm:px-6) so the title lines up with the logo. */}
@@ -268,6 +267,8 @@ export default async function NodeDetailPage({
         </aside>
       </div>
       </div>
+      {/* After the article in the Tab order; fixed to the left edge on screen. */}
+      <SourceToc items={[...toc, { id: "about-node", level: 2, text: "About this node" }]} />
     </main>
   );
 }

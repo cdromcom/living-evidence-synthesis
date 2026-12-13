@@ -76,11 +76,6 @@
   --color-node-evidence-fg: #ab4c01;
   --color-node-caveat-fg: #915676;
   --color-node-source-fg: #006dab;
-  --color-node-question-on: #17201a;
-  --color-node-claim-on: #17201a;
-  --color-node-evidence-on: #17201a;
-  --color-node-caveat-on: #17201a;
-  --color-node-source-on: #ffffff;
 
   --color-graph-link: rgba(107, 102, 96, 0.18);
   --color-graph-link-strong: rgba(107, 102, 96, 0.85);
@@ -191,11 +186,6 @@
   --color-node-source: var(--color-node-source);
   --color-node-ep: var(--color-node-ep);
   --color-node-artifact: var(--color-node-artifact);
-  --color-node-question-on: var(--color-node-question-on);
-  --color-node-claim-on: var(--color-node-claim-on);
-  --color-node-evidence-on: var(--color-node-evidence-on);
-  --color-node-caveat-on: var(--color-node-caveat-on);
-  --color-node-source-on: var(--color-node-source-on);
   --color-node-question-fg: var(--color-node-question-fg);
   --color-node-claim-fg: var(--color-node-claim-fg);
   --color-node-evidence-fg: var(--color-node-evidence-fg);
@@ -706,6 +696,10 @@ h6 {
   border-top: 1px solid var(--color-border);
 }
 .prose-node > .accordion-section:first-child { margin-top: 0; }
+/* Phones: the 16 px page padding is narrower than the chevron gutter. */
+@media (max-width: 639px) {
+  .prose-node > .accordion-section { padding-left: 1.1rem; }
+}
 .prose-node > :not(.accordion-section) + .accordion-section { margin-top: 1.2em; }
 .prose-node .accordion-section > summary {
   position: relative;
