@@ -16,6 +16,13 @@ const TYPE_OPTIONS: { value: NodeType; label: string; hint: string }[] = [
   { value: "SRC", label: "Source", hint: "a paper this corpus cites" },
 ];
 
+/** The type picker's columns: questions and the claims that answer them, evidence and its caveats, then sources. */
+const TYPE_GROUPS: { title: string; types: NodeType[] }[] = [
+  { title: "Questions and claims", types: ["QUE", "CLM"] },
+  { title: "Evidence and caveats", types: ["EVD", "CVT"] },
+  { title: "Sources", types: ["SRC"] },
+];
+
 const MIN_WORDS = 50;
 const MAX_WORDS = 250;
 
@@ -194,25 +201,35 @@ export default function ContributeForm() {
         <legend className="block text-xs font-semibold text-muted-ink">
           Type
         </legend>
-        <div className="mt-1.5 flex flex-wrap gap-1.5">
-          {TYPE_OPTIONS.map((opt) => (
-            <button
-              key={opt.value}
-              type="button"
-              title={opt.hint}
-              aria-pressed={type === opt.value}
-              aria-label={`${opt.label}: ${opt.hint}`}
-              onClick={() => {
-                setType(opt.value);
-                resetEdges();
-              }}
-              // The chosen type is ringed in the accent colour; the others stay at full strength (no faded text).
-              className={`min-h-8 rounded-full border-2 px-1 pointer-coarse:min-h-11 pointer-coarse:px-2 ${
-                type === opt.value ? "border-forest" : "border-transparent hover:border-border"
-              }`}
-            >
-              <NodeTypeBadge type={opt.value} />
-            </button>
+        {/* Three columns on desktop, one on phones, each stacking related types (JP, 2026-12-13). */}
+        <div className="mt-1.5 grid grid-cols-1 gap-4 lg:grid-cols-3">
+          {TYPE_GROUPS.map((group) => (
+            <div key={group.title}>
+              <p className="text-xs text-muted-ink">{group.title}</p>
+              <div className="mt-1 space-y-1.5">
+                {group.types.map((value) => {
+                  const opt = TYPE_OPTIONS.find((o) => o.value === value)!;
+                  return (
+                    <button
+                      key={opt.value}
+                      type="button"
+                      aria-pressed={type === opt.value}
+                      onClick={() => {
+                        setType(opt.value);
+                        resetEdges();
+                      }}
+                      // The chosen type is ringed in the accent colour; the others stay at full strength (no faded text).
+                      className={`flex w-full min-h-11 flex-col items-start gap-1 rounded-md border-2 bg-paper px-2 py-1.5 text-left ${
+                        type === opt.value ? "border-forest" : "border-border hover:border-forest/40"
+                      }`}
+                    >
+                      <NodeTypeBadge type={opt.value} />
+                      <span className="text-xs text-muted-ink">{opt.hint}</span>
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
           ))}
         </div>
       </fieldset>

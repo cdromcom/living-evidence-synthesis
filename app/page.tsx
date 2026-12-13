@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { getBestSupportedClaims, getCounts } from "@/lib/data";
+import NodeTypeBadge from "@/components/NodeTypeBadge";
 import { NODE_TYPE_LABELS, NODE_TYPE_PLURAL } from "@/lib/ui";
 
 // The project's overarching research question. Source: the `overarchingRQ`
@@ -74,26 +75,27 @@ export default function HomePage() {
         <h2 className="type-h2 font-semibold text-ink">
           Claims with the most supporting evidence
         </h2>
-        <p className="mt-1 text-sm text-muted-ink">
-          Ranked by the number of distinct supporting evidence nodes, not by study quality. Several evidence nodes can come
-          from the same paper.
-        </p>
-        <ol className="mt-4 border-t border-border">
-          {bestSupported.map(({ node, supportCount }, idx) => (
-            <li key={node.id} className="flex gap-2 border-b border-border py-2.5 text-[17px] leading-normal">
-              <span className="mono w-6 shrink-0 pt-0.5 text-[15px] text-muted-ink">{idx + 1}.</span>
-              <span className="min-w-0">
-                <Link href={`/nodes/${node.id}`} className="hover:text-forest hover:underline">
-                  {node.title}
-                </Link>{" "}
-                {/* On phones the ID and count drop to their own line under the title. */}
-                <span className="block text-[15px] text-muted-ink sm:ml-1 sm:inline sm:whitespace-nowrap">
-                  <span className="mono" title={`${NODE_TYPE_LABELS[node.type]} node ${node.id}`}>
-                    {node.id}
-                  </span>{" "}
-                  · {supportCount} evidence
+        {/* Cards, as before the Option A redesign (JP, 2026-12-13); the evidence count is hidden. */}
+        <ol className="mt-4 space-y-3">
+          {bestSupported.map(({ node }, idx) => (
+            <li key={node.id}>
+              <Link
+                href={`/nodes/${node.id}`}
+                className="flex items-start gap-4 rounded-lg border border-border bg-card p-4 transition-colors hover:border-forest/40"
+              >
+                <span className="mono w-6 shrink-0 pt-0.5 text-right text-muted-ink">
+                  {idx + 1}
                 </span>
-              </span>
+                <div className="min-w-0 flex-1">
+                  <div className="mb-1 flex items-center gap-2">
+                    <NodeTypeBadge type={node.type} />
+                    <span className="mono text-xs text-muted-ink" title={`${NODE_TYPE_LABELS[node.type]} node ${node.id}`}>
+                      {node.id}
+                    </span>
+                  </div>
+                  <p className="font-medium leading-normal">{node.title}</p>
+                </div>
+              </Link>
             </li>
           ))}
         </ol>

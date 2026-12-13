@@ -1,5 +1,6 @@
 "use client";
 
+import { useId, useState } from "react";
 import type { RowDetail, SignalSection, ToolCheck } from "@/lib/qualitySignalDetail";
 
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
@@ -56,6 +57,40 @@ function ToolCheckItem({ check }: { check: ToolCheck }) {
   );
 }
 
+/** A rater's screenshot, collapsed to one line until it is opened (JP, 2026-12-13). */
+function ScreenshotToggle({ file, page, rater }: { file: string; page: string | null; rater: string }) {
+  const [open, setOpen] = useState(false);
+  const id = useId();
+  return (
+    <div className="mt-2">
+      <button
+        type="button"
+        aria-expanded={open}
+        aria-controls={id}
+        onClick={() => setOpen((o) => !o)}
+        className="flex items-center gap-1.5 rounded text-xs text-muted-ink hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-forest"
+      >
+        <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2.4} strokeLinecap="round" strokeLinejoin="round" aria-hidden className={`shrink-0 transition-transform ${open ? "rotate-180" : ""}`}>
+          <path d="M5 9l7 7 7-7" />
+        </svg>
+        {page ? `Screenshot, ${page}` : "Screenshot"}
+      </button>
+      <div id={id} hidden={!open}>
+        {open && (
+          <a href={`/quality-signals/${file}`} target="_blank" rel="noreferrer" className="mt-1.5 block">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src={`/quality-signals/${file}`}
+              alt={`Screenshot of the page with the quote from ${rater}`}
+              className="max-h-64 w-full rounded border border-border object-contain object-left"
+            />
+          </a>
+        )}
+      </div>
+    </div>
+  );
+}
+
 function RatingBlocks({ ratings }: { ratings: SignalSection["ratings"] }) {
   return (
     <>
@@ -75,15 +110,11 @@ function RatingBlocks({ ratings }: { ratings: SignalSection["ratings"] }) {
             )}
             {where && <p className="mt-1 text-xs text-muted-ink">{where}</p>}
             {r.screenshot && (
-              <a href={`/quality-signals/${r.screenshot}`} target="_blank" rel="noreferrer" className="mt-2 block">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
-                  src={`/quality-signals/${r.screenshot}`}
-                  alt={`Screenshot of the page with the quote from ${r.rater}`}
-                  loading="lazy"
-                  className="max-h-64 w-full rounded border border-border object-contain object-left"
-                />
-              </a>
+              <ScreenshotToggle
+                file={r.screenshot}
+                page={r.pdf_page != null ? `PDF page ${r.pdf_page}` : r.printed_page ? `printed page ${r.printed_page}` : null}
+                rater={r.rater}
+              />
             )}
           </div>
         );
