@@ -65,7 +65,7 @@ const ForceGraph2D = dynamic<
 >(() => import("react-force-graph-2d"), {
   ssr: false,
   loading: () => (
-    <div className="flex h-[620px] items-center justify-center text-sm text-muted-ink">
+    <div className="flex h-full items-center justify-center text-sm text-muted-ink">
       Loading graph…
     </div>
   ),
@@ -98,6 +98,58 @@ function linkEndpointId(end: string | FGNode): string {
 
 function nodeRadius(node: { degree: number }): number {
   return 4 + Math.min(10, Math.sqrt(node.degree || 1) * 1.6);
+}
+
+// How canvas dots tell node types apart (JP, 2026-12-13: remove colour-coding).
+// "color": dots keep their type colour and the panel shows a colour key (option A, the default).
+// "shape": every dot is one neutral colour and each type has its own shape, shown again in
+// the panel's type chips (option B, ready to switch on if JP prefers it).
+const DOT_STYLE: "color" | "shape" = "color";
+type DotShape = "circle" | "square" | "triangle" | "diamond" | "ring";
+const NODE_TYPE_SHAPE: Record<NodeType, DotShape> = {
+  QUE: "diamond",
+  CLM: "square",
+  EVD: "circle",
+  CVT: "triangle",
+  SRC: "ring",
+};
+
+/** Traces one dot shape centred on (x, y) with "radius" r; the caller fills or strokes it. */
+function traceShape(ctx: CanvasRenderingContext2D, shape: DotShape, x: number, y: number, r: number) {
+  ctx.beginPath();
+  if (shape === "square") {
+    const h = r * 0.9;
+    ctx.rect(x - h, y - h, 2 * h, 2 * h);
+  } else if (shape === "diamond") {
+    const h = r * 1.2;
+    ctx.moveTo(x, y - h);
+    ctx.lineTo(x + h, y);
+    ctx.lineTo(x, y + h);
+    ctx.lineTo(x - h, y);
+    ctx.closePath();
+  } else if (shape === "triangle") {
+    const h = r * 1.25;
+    ctx.moveTo(x, y - h);
+    ctx.lineTo(x + h * 0.95, y + h * 0.7);
+    ctx.lineTo(x - h * 0.95, y + h * 0.7);
+    ctx.closePath();
+  } else {
+    ctx.arc(x, y, r, 0, 2 * Math.PI, false);
+  }
+}
+
+/** The same shapes as small inline SVGs, for the panel's type chips in option B. */
+function ShapeGlyph({ shape }: { shape: DotShape }) {
+  const common = { fill: "currentColor", stroke: "none" };
+  return (
+    <svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" className="shrink-0">
+      {shape === "circle" && <circle cx="6" cy="6" r="5" {...common} />}
+      {shape === "ring" && <circle cx="6" cy="6" r="4" fill="none" stroke="currentColor" strokeWidth="2" />}
+      {shape === "square" && <rect x="1.5" y="1.5" width="9" height="9" {...common} />}
+      {shape === "diamond" && <path d="M6 0.5 11.5 6 6 11.5 0.5 6Z" {...common} />}
+      {shape === "triangle" && <path d="M6 0.8 11.5 10.5H0.5Z" {...common} />}
+    </svg>
+  );
 }
 
 function resolveColor(varExpr: string): string {
@@ -270,7 +322,11 @@ const TRUST_SIGNAL_OPTIONS_RAW: TrustSignalOption[] = [
 // Row names come from the vault registry (see lib/qualityLabels.ts); a key that is not a registry row keeps its own label.
 const TRUST_SIGNAL_OPTIONS: TrustSignalOption[] = TRUST_SIGNAL_OPTIONS_RAW.map((o) => ({ ...o, label: labelFor(o.key, o.label) }));
 
-/** A dropdown filter — a labeled toggle button that opens a grouped list of square checkboxes. */
+/**
+ * A filter that opens in place in the side panel: a labeled toggle button and,
+ * below it, a grouped list of square checkboxes. It expands inline rather than
+ * as a popover, because the panel scrolls and would clip a floating list.
+ */
 function CheckboxDropdown({
   label,
   options,
@@ -285,16 +341,6 @@ function CheckboxDropdown({
   onClear: () => void;
 }) {
   const [open, setOpen] = useState(false);
-  const containerRef = useRef<HTMLDivElement>(null);
-
-  useEffect(() => {
-    if (!open) return;
-    function onDocMouseDown(e: MouseEvent) {
-      if (containerRef.current && !containerRef.current.contains(e.target as Node)) setOpen(false);
-    }
-    document.addEventListener("mousedown", onDocMouseDown);
-    return () => document.removeEventListener("mousedown", onDocMouseDown);
-  }, [open]);
 
   const groups = useMemo(() => {
     const map = new Map<string, { key: string; label: string; group?: string }[]>();
@@ -307,23 +353,23 @@ function CheckboxDropdown({
   }, [options]);
 
   return (
-    <div className="relative" ref={containerRef}>
+    <div>
       <button
         type="button"
         onClick={() => setOpen((o) => !o)}
         aria-expanded={open}
-        className={`flex items-center gap-1.5 rounded-full border px-3 py-1 text-xs font-semibold transition-colors ${
+        className={`flex items-center gap-1.5 rounded-full border px-3 py-1 text-xs font-semibold transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest ${
           selected.size > 0
-            ? "border-ink bg-ink text-paper"
-            : "border-border bg-card text-ink/70 hover:bg-muted-surface"
+            ? "border-forest bg-forest text-paper"
+            : "border-border bg-card text-ink hover:bg-muted-surface"
         }`}
       >
-        {label}
-        {selected.size > 0 && <span className="mono">{selected.size}</span>}
-        <span aria-hidden className="text-xs">▾</span>
+        {open ? `Hide ${label.toLowerCase()}` : `Choose ${label.toLowerCase()}`}
+        {selected.size > 0 && <span className="mono">({selected.size} on)</span>}
+        <span aria-hidden className="text-xs">{open ? "▴" : "▾"}</span>
       </button>
       {open && (
-        <div className="absolute z-20 mt-1 max-h-80 w-64 overflow-y-auto rounded-md border border-border bg-card p-2 shadow-md">
+        <div className="mt-2 max-h-80 overflow-y-auto rounded-md border border-border bg-card p-2">
           {selected.size > 0 && (
             <button
               type="button"
@@ -344,7 +390,7 @@ function CheckboxDropdown({
                 {opts.map((o) => (
                   <li key={o.key}>
                     <label
-                      className={`flex cursor-pointer items-center gap-2 rounded px-1 py-0.5 text-xs text-ink/80 hover:bg-muted-surface${
+                      className={`flex cursor-pointer items-center gap-2 rounded px-1 py-0.5 text-xs text-ink hover:bg-muted-surface${
                         group ? " lowercase" : ""
                       }`}
                     >
@@ -416,8 +462,8 @@ export default function GraphExplorer({
   // container and passing width explicitly fixes both that and the initial
   // auto-fit.
   const [graphWidth, setGraphWidth] = useState(0);
-  // Height is fixed at 620 in the page flow, but in fullscreen the container is
-  // sized by flex rather than by its content, so it can be measured.
+  // The canvas box is sized by the page (the viewport below the header), never
+  // by its content, so its height can be measured the same way as its width.
   const [measuredHeight, setMeasuredHeight] = useState(0);
   useEffect(() => {
     const el = containerRef.current;
@@ -453,17 +499,16 @@ export default function GraphExplorer({
       // rather than half-applying a fullscreen layout.
     }
   }
-  // In the page the canvas fills the window below the controls (JP, 2026-12-07), never shorter than 620.
-  const [viewportH, setViewportH] = useState(0);
-  useEffect(() => { const f = () => setViewportH(window.innerHeight); f(); window.addEventListener('resize', f); return () => window.removeEventListener('resize', f); }, []);
-  const graphHeight = isFullscreen && measuredHeight > 0 ? measuredHeight : Math.max(620, viewportH - 200);
+  const graphHeight = measuredHeight || undefined;
+  // Below the lg breakpoint the panel is an overlay over the canvas, opened by
+  // the "Filters and help" button; at lg and wider it is always shown.
+  const [panelOpen, setPanelOpen] = useState(false);
 
   // Panel width is draggable. Kept in localStorage so the choice survives
   // navigating between the graph and a node page and back, which is the whole
   // point of widening it — reading a long summary without leaving the graph.
   const PANEL_MIN = 220;
   const PANEL_MAX = 560;
-  const gridRef = useRef<HTMLDivElement>(null);
   const [panelWidth, setPanelWidth] = useState(280);
   useEffect(() => {
     // Applied a frame after mount rather than synchronously: the server has no
@@ -490,7 +535,7 @@ export default function GraphExplorer({
 
   const dragStateRef = useRef<{ startX: number; startW: number } | null>(null);
   const clampWidth = useCallback((w: number) => {
-    const grid = gridRef.current?.getBoundingClientRect().width ?? 0;
+    const grid = shellRef.current?.getBoundingClientRect().width ?? 0;
     // Never let the panel squeeze the canvas below a usable width.
     const max = Math.min(PANEL_MAX, Math.max(PANEL_MIN, grid - 360));
     return Math.round(Math.min(max, Math.max(PANEL_MIN, w)));
@@ -738,7 +783,9 @@ export default function GraphExplorer({
 
   useEffect(() => {
     function onKey(e: KeyboardEvent) {
-      if (e.key === "Escape") selectNode(null);
+      if (e.key !== "Escape") return;
+      selectNode(null);
+      setPanelOpen(false);
     }
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
@@ -758,6 +805,7 @@ export default function GraphExplorer({
       setStatusFilter((prev) => (prev === "all" || prev === node.curationStatus ? prev : "all"));
       setFocusMode(false);
       setSelectedId(id);
+      setPanelOpen(true);
     }
     window.addEventListener(GRAPH_SELECT_NODE_EVENT, onExternalSelect);
     return () => window.removeEventListener(GRAPH_SELECT_NODE_EVENT, onExternalSelect);
@@ -922,13 +970,28 @@ export default function GraphExplorer({
     (rawNode: FGNode, ctx: CanvasRenderingContext2D, globalScale: number) => {
       const node = rawNode as PositionedFGNode;
       const r = nodeRadius(node);
-      const color = resolveColor(NODE_TYPE_DOT_VAR[node.type as NodeType]);
       const isHighlighted = !highlightId || node.id === highlightId || highlightNeighbors?.has(node.id);
-      ctx.beginPath();
-      ctx.arc(node.x, node.y, r, 0, 2 * Math.PI, false);
-      ctx.fillStyle = color;
       ctx.globalAlpha = isHighlighted ? 1 : 0.3;
-      ctx.fill();
+      if (DOT_STYLE === "shape") {
+        const shape = NODE_TYPE_SHAPE[node.type];
+        const neutral = resolveColor("var(--color-muted-ink)");
+        traceShape(ctx, shape, node.x, node.y, shape === "ring" ? r * 0.8 : r);
+        if (shape === "ring") {
+          ctx.lineWidth = r * 0.45;
+          ctx.strokeStyle = neutral;
+          ctx.stroke();
+        } else {
+          ctx.fillStyle = neutral;
+          ctx.fill();
+        }
+        // The selection outline below follows the same shape.
+        traceShape(ctx, shape, node.x, node.y, r);
+      } else {
+        ctx.beginPath();
+        ctx.arc(node.x, node.y, r, 0, 2 * Math.PI, false);
+        ctx.fillStyle = resolveColor(NODE_TYPE_DOT_VAR[node.type as NodeType]);
+        ctx.fill();
+      }
       const isPriority = node.id === selectedId || node.id === hoverId;
       if (isPriority) {
         ctx.lineWidth = (node.id === selectedId ? 2.5 : 1.5) / globalScale;
@@ -963,51 +1026,106 @@ export default function GraphExplorer({
 
   const selectedNode = selectedId ? getNodeById(selectedId) : undefined;
 
-  return (
-    <div
-      ref={shellRef}
-      className={isFullscreen ? "flex h-full flex-col overflow-auto bg-paper p-4" : undefined}
-    >
-      <div className={`mb-3 flex flex-wrap items-center gap-2 ${isFullscreen ? "" : "mx-auto max-w-6xl px-6"}`}>
-        {NODE_TYPE_ORDER.map((t) => (
-          <button
-            key={t}
-            type="button"
-            onClick={() => toggleType(t)}
-            aria-pressed={typeFilter.has(t)}
-            title={NODE_TYPE_LABELS[t]}
-            className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-1 text-xs font-semibold transition-colors ${
-              typeFilter.has(t)
-                ? "bg-card text-ink border-ink/60 ring-1 ring-ink/60"
-                : "bg-card text-ink border-border"
-            }`}
-          >
-            {/* The graph's dots stay colour-coded, so each filter chip keeps a dot as the legend. */}
-            <span aria-hidden="true" className="h-2.5 w-2.5 shrink-0 rounded-full" style={{ background: NODE_TYPE_DOT_VAR[t] }} />
-            <NodeTypeIcon type={t} />
-            {NODE_TYPE_PLURAL[t]}
-          </button>
-        ))}
-        <CheckboxDropdown
-          label="Trust signals"
-          options={TRUST_SIGNAL_OPTIONS.map((o) => ({ key: o.key, label: o.label, group: o.group }))}
-          selected={trustSignalFilter}
-          onToggle={toggleTrustSignal}
-          onClear={clearTrustSignalFilter}
-        />
-        <CheckboxDropdown
-          label="Evaluative task"
-          options={TASK_ORDER.map((t) => ({ key: t, label: TASK_LABELS[t], group: TASK_GROUPS[t] }))}
-          selected={taskFilter}
-          onToggle={(key) => toggleTask(key as EvaluativeTask)}
-          onClear={clearTaskFilter}
-        />
-        <span className="mx-1 h-4 w-px bg-border" />
+  // When a preview opens, move keyboard focus to its title so screen-reader and
+  // keyboard users land in the content that just replaced the filters.
+  const typesHeadingRef = useRef<HTMLHeadingElement>(null);
+  const previewHeadingRef = useRef<HTMLHeadingElement>(null);
+  useEffect(() => {
+    if (selectedId) previewHeadingRef.current?.focus({ preventScroll: true });
+  }, [selectedId]);
+
+  const chipClass = (on: boolean) =>
+    `inline-flex items-center gap-1.5 rounded-full border px-3 py-1 text-xs font-semibold transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest ${
+      on ? "border-forest bg-forest text-paper" : "border-border bg-card text-ink hover:bg-muted-surface"
+    }`;
+  const plainButtonClass =
+    "rounded-full border border-border bg-card px-3 py-1 text-xs font-semibold text-ink hover:bg-muted-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest";
+  const overlayButtonClass =
+    "flex h-8 w-8 items-center justify-center rounded-md border border-muted-ink/70 bg-card text-ink shadow-sm transition-colors hover:border-forest/50 hover:text-forest focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest";
+  const sectionHeading = "text-xs font-semibold text-ink";
+  const helpText = "mt-2 text-xs leading-relaxed text-muted-ink";
+
+  const filtersAndHelp = (
+    <div className="space-y-6">
+      <section aria-labelledby="graph-types-heading">
+        <h2 id="graph-types-heading" ref={typesHeadingRef} tabIndex={-1} className={`${sectionHeading} outline-none`}>
+          Node types
+        </h2>
+        <div className="mt-2 flex flex-wrap gap-2">
+          {NODE_TYPE_ORDER.map((t) => (
+            <button
+              key={t}
+              type="button"
+              onClick={() => toggleType(t)}
+              aria-pressed={typeFilter.has(t)}
+              title={NODE_TYPE_LABELS[t]}
+              className={chipClass(typeFilter.has(t))}
+            >
+              {DOT_STYLE === "shape" && <ShapeGlyph shape={NODE_TYPE_SHAPE[t]} />}
+              <NodeTypeIcon type={t} />
+              {NODE_TYPE_PLURAL[t]}
+            </button>
+          ))}
+        </div>
+        {DOT_STYLE === "color" && (
+          // The dots on the canvas stay coloured by type (option A), so this one
+          // line is the only place the colours are explained.
+          <p className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-muted-ink">
+            <span>Dot colors:</span>
+            {NODE_TYPE_ORDER.map((t) => (
+              <span key={t} className="inline-flex items-center gap-1">
+                <span aria-hidden="true" className="h-2.5 w-2.5 shrink-0 rounded-full" style={{ background: NODE_TYPE_DOT_VAR[t] }} />
+                {NODE_TYPE_LABELS[t]}
+              </span>
+            ))}
+          </p>
+        )}
+        <p className={helpText}>
+          {DOT_STYLE === "shape" ? "Dot shape = node type; dot size" : "Dot size"} = number of connections. Click a chip to show or hide that type.
+        </p>
+      </section>
+
+      <section aria-labelledby="graph-trust-heading">
+        <h2 id="graph-trust-heading" className={sectionHeading}>Trust signals</h2>
+        <div className="mt-2">
+          <CheckboxDropdown
+            label="Trust signals"
+            options={TRUST_SIGNAL_OPTIONS.map((o) => ({ key: o.key, label: o.label, group: o.group }))}
+            selected={trustSignalFilter}
+            onToggle={toggleTrustSignal}
+            onClear={clearTrustSignalFilter}
+          />
+        </div>
+        <p className={helpText}>
+          Filters by the same Openness, Rigor and Integrity signals shown on each source page. Check any box to
+          show nodes matching at least one.
+        </p>
+      </section>
+
+      <section aria-labelledby="graph-task-heading">
+        <h2 id="graph-task-heading" className={sectionHeading}>Evaluative task</h2>
+        <div className="mt-2">
+          <CheckboxDropdown
+            label="Evaluative tasks"
+            options={TASK_ORDER.map((t) => ({ key: t, label: TASK_LABELS[t], group: TASK_GROUPS[t] }))}
+            selected={taskFilter}
+            onToggle={(key) => toggleTask(key as EvaluativeTask)}
+            onClear={clearTaskFilter}
+          />
+        </div>
+        <p className={helpText}>
+          Filters nodes by what capability the finding is <em>about</em> (for example
+          risk-of-bias assessment or novelty assessment), not by how trustworthy that finding is.
+        </p>
+      </section>
+
+      <section aria-labelledby="graph-status-heading">
+        <h2 id="graph-status-heading" className={sectionHeading}>Curation status</h2>
         <select
           value={statusFilter}
           onChange={(e) => changeStatusFilter(e.target.value)}
-          aria-label="Filter by curation status"
-          className="rounded-full border border-border bg-card px-3 py-1 text-xs"
+          aria-labelledby="graph-status-heading"
+          className="mt-2 rounded-full border border-border bg-card px-3 py-1 text-xs text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest"
         >
           <option value="all">All statuses</option>
           {statuses.map((s) => (
@@ -1016,144 +1134,278 @@ export default function GraphExplorer({
             </option>
           ))}
         </select>
-        <button
-          onClick={resetAllFilters}
-          className="rounded-full border border-border bg-card px-3 py-1 text-xs font-semibold text-ink/80 hover:bg-muted-surface"
-        >
-          Reset filters
-        </button>
-        <button
-          onClick={() => setShowNodeList((v) => !v)}
-          aria-expanded={showNodeList}
-          aria-controls="graph-node-list"
-          title="Browse and select nodes as a list, keyboard accessible"
-          className="rounded-full border border-border bg-card px-3 py-1 text-xs font-semibold text-ink/80 hover:bg-muted-surface"
-        >
-          {showNodeList ? "Hide node list" : "Node list"}
-        </button>
-        <span className="mono ml-2 text-xs text-muted-ink">
+        <p className={helpText}>Shows only nodes at one stage of review by the curators.</p>
+      </section>
+
+      <div>
+        <div className="flex flex-wrap gap-2">
+          <button type="button" onClick={resetAllFilters} className={plainButtonClass}>
+            Reset filters
+          </button>
+          <button
+            type="button"
+            onClick={() => setShowNodeList((v) => !v)}
+            aria-expanded={showNodeList}
+            aria-controls="graph-node-list"
+            title="Browse and select nodes as a list, keyboard accessible"
+            className={plainButtonClass}
+          >
+            {showNodeList ? "Hide node list" : "Node list"}
+          </button>
+        </div>
+        {showNodeList && (
+          <div id="graph-node-list" className="mt-2 max-h-72 overflow-y-auto rounded-md border border-border bg-card p-1">
+            {graphData.nodes.length === 0 ? (
+              <p className="px-2 py-1 text-xs text-muted-ink">No nodes match the current filters.</p>
+            ) : (
+              <ul className="space-y-0.5">
+                {graphData.nodes
+                  .slice()
+                  .sort((a, b) => a.title.localeCompare(b.title))
+                  .map((n) => (
+                    <li key={n.id}>
+                      <button
+                        type="button"
+                        onClick={() => selectNode(n.id === selectedId ? null : n.id)}
+                        aria-pressed={n.id === selectedId}
+                        className="flex w-full items-center gap-1.5 truncate rounded px-2 py-1 text-left text-xs text-ink hover:bg-muted-surface"
+                      >
+                        <span className="inline-flex shrink-0 items-center gap-1 text-muted-ink">
+                          <NodeTypeIcon type={n.type} />
+                          {NODE_TYPE_LABELS[n.type]}
+                        </span>
+                        <span className="truncate">{n.title}</span>
+                      </button>
+                    </li>
+                  ))}
+              </ul>
+            )}
+          </div>
+        )}
+        <p className="mono mt-3 text-xs text-muted-ink" aria-live="polite">
           {graphData.nodes.length} nodes · {graphData.links.length} edges
           {focusMode ? " (focused)" : ""}
-        </span>
+        </p>
       </div>
 
-      {showNodeList && (
-        <div
-          id="graph-node-list"
-          className="mb-3 max-h-56 overflow-y-auto rounded-lg border border-border bg-card p-2"
+      <section aria-labelledby="graph-tips-heading">
+        <h2 id="graph-tips-heading" className={sectionHeading}>Using the graph</h2>
+        <ul className="mt-2 list-disc space-y-1.5 pl-4 text-xs leading-relaxed text-muted-ink">
+          <li>Click a node to open its page (Cmd/Ctrl-click: new tab).</li>
+          <li>Shift-click a node to preview it here without leaving the graph.</li>
+          <li>Hover a node to highlight it and its direct connections.</li>
+          <li>In a preview, “Focus this neighborhood” isolates a node and its connections to cut clutter.</li>
+          <li>Drag nodes to rearrange; scroll or pinch to zoom; the fit-to-view icon over the canvas re-centers.</li>
+          <li>
+            Press <kbd className="mono rounded border border-border bg-muted-surface px-1 py-0.5 text-xs">⌘K</kbd>{" "}
+            (or Ctrl+K) any time to search all nodes by title, tag, or id.
+          </li>
+        </ul>
+        <p className="mt-3 text-xs text-muted-ink">
+          Prefer a plain list?{" "}
+          <Link href="/nodes" className="text-forest">
+            Browse all nodes
+          </Link>
+          .
+        </p>
+      </section>
+    </div>
+  );
+
+  const preview = selectedNode ? (
+    <div>
+      <button
+        type="button"
+        onClick={() => {
+          selectNode(null);
+          // The preview unmounts; put keyboard focus back at the top of the filters.
+          requestAnimationFrame(() => typesHeadingRef.current?.focus({ preventScroll: false }));
+        }}
+        className="mb-4 flex items-center gap-1 text-xs font-semibold text-forest hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest"
+      >
+        <span aria-hidden>←</span> Back to filters
+      </button>
+      <NodeTypeBadge type={selectedNode.type} />
+      <h2
+        ref={previewHeadingRef}
+        tabIndex={-1}
+        className="mt-2 break-words text-sm font-semibold leading-snug text-ink outline-none"
+      >
+        {selectedNode.title}
+      </h2>
+      <p className="mt-1 break-words text-xs text-muted-ink">
+        {NODE_TYPE_LABELS[selectedNode.type]} · {selectedNode.curationStatus} ·{" "}
+        {neighborsOf.get(selectedNode.id)?.size ?? 0} connection
+        {(neighborsOf.get(selectedNode.id)?.size ?? 0) === 1 ? "" : "s"}
+      </p>
+      {getFiveCs(selectedNode).length > 0 && (
+        <div className="mt-2 flex flex-wrap gap-1">
+          {getFiveCs(selectedNode).map((c) => (
+            <span
+              key={c}
+              className="inline-flex items-center rounded-full border border-border bg-muted-surface px-2 py-0.5 text-xs font-semibold text-ink"
+            >
+              {FIVE_C_LABELS[c]}
+            </span>
+          ))}
+        </div>
+      )}
+      {(() => {
+        const summary = nodeSummary(selectedNode);
+        return summary ? <p className="mt-3 break-words text-sm leading-relaxed text-ink">{summary}</p> : null;
+      })()}
+      <div className="mt-4 flex flex-col gap-2">
+        <button
+          type="button"
+          onClick={toggleFocusMode}
+          className={`rounded-md border px-3 py-1.5 text-xs font-semibold transition-colors ${
+            focusMode ? "border-forest bg-forest text-paper" : "border-border bg-card text-ink hover:bg-muted-surface"
+          }`}
         >
-          {graphData.nodes.length === 0 ? (
-            <p className="px-2 py-1 text-xs text-muted-ink">No nodes match the current filters.</p>
-          ) : (
-            <ul className="grid gap-1 sm:grid-cols-2 lg:grid-cols-3">
-              {graphData.nodes
-                .slice()
-                .sort((a, b) => a.title.localeCompare(b.title))
-                .map((n) => (
-                  <li key={n.id}>
+          {focusMode ? "Show full graph" : "Focus this neighborhood"}
+        </button>
+        <Link
+          href={`/nodes/${selectedNode.id}`}
+          className="rounded-md border border-border bg-card px-3 py-1.5 text-center text-xs font-semibold text-ink hover:bg-muted-surface"
+        >
+          Open {selectedNode.id} page
+        </Link>
+      </div>
+
+      {(() => {
+        const neighborIds = Array.from(neighborsOf.get(selectedNode.id) ?? []);
+        const neighborNodes = neighborIds
+          .map((id) => getNodeById(id))
+          .filter((n): n is GraphNode => !!n)
+          .sort((a, b) => a.title.localeCompare(b.title));
+        if (neighborNodes.length === 0) return null;
+        return (
+          <div className="mt-4 border-t border-border pt-3">
+            <p className="text-xs font-semibold text-muted-ink">Connected nodes ({neighborNodes.length})</p>
+            <ul className="mt-2 space-y-1">
+              {neighborNodes.map((n) => {
+                const isExpanded = expandedNeighbors.has(n.id);
+                const summary = isExpanded ? nodeSummary(n) : null;
+                return (
+                  <li key={n.id} className="rounded-md border border-border">
                     <button
                       type="button"
-                      onClick={() => selectNode(n.id === selectedId ? null : n.id)}
-                      aria-pressed={n.id === selectedId}
-                      className={`flex w-full items-center gap-1.5 truncate rounded-md px-2 py-1 text-left text-xs hover:bg-muted-surface ${
-                        n.id === selectedId ? "bg-muted-surface font-semibold text-ink" : "text-ink/80"
-                      }`}
+                      onClick={() => toggleNeighborExpanded(n.id)}
+                      aria-expanded={isExpanded}
+                      className="flex w-full items-center gap-1.5 px-2 py-1.5 text-left text-xs hover:bg-muted-surface"
                     >
+                      <span aria-hidden className="w-3 shrink-0 text-muted-ink">
+                        {isExpanded ? "▾" : "▸"}
+                      </span>
                       <span className="inline-flex shrink-0 items-center gap-1 text-muted-ink">
                         <NodeTypeIcon type={n.type} />
                         {NODE_TYPE_LABELS[n.type]}
                       </span>
-                      <span className="truncate">{n.title}</span>
+                      <span className="min-w-0 truncate">{n.title}</span>
                     </button>
+                    {isExpanded && (
+                      <div className="border-t border-border px-2 py-2">
+                        <p className="break-words text-sm leading-relaxed text-ink">{summary ?? "No summary available."}</p>
+                        <button
+                          type="button"
+                          onClick={() => selectNode(n.id)}
+                          className="mt-2 text-xs font-semibold text-forest hover:underline"
+                        >
+                          Show {n.id} in the graph
+                        </button>
+                      </div>
+                    )}
                   </li>
-                ))}
+                );
+              })}
             </ul>
-          )}
-        </div>
-      )}
+          </div>
+        );
+      })()}
+    </div>
+  ) : null;
 
-      <div
-        ref={gridRef}
-        style={{ ["--panel-w" as string]: `${panelWidth}px` }}
-        className={`grid gap-3 lg:grid-cols-[minmax(0,1fr)_0.5rem_var(--panel-w)] ${
-          isFullscreen ? "min-h-0 flex-1" : ""
-        }`}
-      >
-        <div
-          ref={containerRef}
-          // In page flow the canvas is a fixed 620 tall, so the box must not
-          // stretch to a taller panel or it grows an empty band beneath the
-          // drawing. In fullscreen the row height is the viewport and the canvas
-          // is measured to fill it, so stretching is exactly what is wanted.
-          className={`relative overflow-hidden rounded-lg border border-border bg-card ${
-            isFullscreen ? "" : "self-start"
-          }`}
+  return (
+    // No card borders (JP, 2026-12-13): the canvas fills the page left of the
+    // panel, and the two are set apart only by the hairline splitter.
+    <div
+      ref={shellRef}
+      style={{ ["--panel-w" as string]: `${panelWidth}px` }}
+      className="relative flex h-full flex-col bg-paper lg:grid lg:grid-cols-[minmax(0,1fr)_9px_var(--panel-w)] lg:grid-rows-[minmax(0,1fr)]"
+    >
+      <div ref={containerRef} className="relative min-h-0 min-w-0 flex-1 overflow-hidden">
+        <ForceGraph2D
+          ref={fgRef}
+          graphData={graphData}
+          nodeId="id"
+          nodeLabel={(n: FGNode) => `${NODE_TYPE_LABELS[n.type]}: ${n.title}`}
+          nodeCanvasObject={nodeCanvasObject}
+          nodePointerAreaPaint={(rawNode: FGNode, color: string, ctx: CanvasRenderingContext2D, globalScale: number) => {
+            const node = rawNode as PositionedFGNode;
+            // At least 6 screen pixels of hit area: with the whole graph in view a
+            // dot is 2 to 4 pixels wide and clicks missed it (JP, 2026-12-12).
+            const r = Math.max(nodeRadius(node), 6 / (globalScale || 1) - 2);
+            ctx.fillStyle = color;
+            ctx.beginPath();
+            ctx.arc(node.x, node.y, r + 2, 0, 2 * Math.PI, false);
+            ctx.fill();
+          }}
+          onNodeHover={(n: FGNode | null) => setHoverId(n ? n.id : null)}
+          // Click opens the node page, as the panel text says; Cmd/Ctrl-click opens it
+          // in a new tab; Shift-click previews it in the side panel without leaving
+          // the graph (needed for "Focus this neighborhood") (JP, 2026-12-12).
+          onNodeClick={(n: FGNode, ev: MouseEvent) => {
+            if (ev.shiftKey) {
+              selectNode(n.id === selectedId ? null : n.id);
+              return;
+            }
+            const url = `/nodes/${n.id}`;
+            if (ev.metaKey || ev.ctrlKey) window.open(url, "_blank", "noopener");
+            else router.push(url);
+          }}
+          onBackgroundClick={() => selectNode(null)}
+          onEngineStop={handleEngineStop}
+          // Low floor so zoomToFit ("Fit to view") can actually zoom out
+          // far enough to fit the full graph — a higher floor (e.g. 0.55)
+          // silently clamps zoomToFit before it reaches the bbox-fitting scale.
+          minZoom={0.05}
+          onRenderFramePre={onRenderFramePre}
+          linkColor={(l: FGLink) => {
+            const s = linkEndpointId(l.source);
+            const t = linkEndpointId(l.target);
+            const touchesHighlight = highlightId && (s === highlightId || t === highlightId);
+            return touchesHighlight ? linkColorsRef.current.strong : linkColorsRef.current.faint;
+          }}
+          linkWidth={(l: FGLink) => {
+            const s = linkEndpointId(l.source);
+            const t = linkEndpointId(l.target);
+            const touchesHighlight = highlightId && (s === highlightId || t === highlightId);
+            return touchesHighlight ? 1.4 : 0.5;
+          }}
+          linkDirectionalArrowLength={3}
+          linkDirectionalArrowRelPos={1}
+          width={graphWidth || undefined}
+          height={graphHeight}
+          cooldownTicks={100}
+          backgroundColor="rgba(0,0,0,0)"
+        />
+
+        {/* Below lg the panel is hidden behind this button so the canvas keeps
+            the whole viewport width. */}
+        <button
+          type="button"
+          onClick={() => setPanelOpen((o) => !o)}
+          aria-expanded={panelOpen}
+          aria-controls="graph-panel"
+          className="absolute left-3 top-3 z-30 rounded-full border border-muted-ink/70 bg-card px-3 py-1 text-xs font-semibold text-ink shadow-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest lg:hidden"
         >
-          <ForceGraph2D
-            ref={fgRef}
-            graphData={graphData}
-            nodeId="id"
-            nodeLabel={(n: FGNode) => `${NODE_TYPE_LABELS[n.type]}: ${n.title}`}
-            nodeCanvasObject={nodeCanvasObject}
-            nodePointerAreaPaint={(rawNode: FGNode, color: string, ctx: CanvasRenderingContext2D, globalScale: number) => {
-              const node = rawNode as PositionedFGNode;
-              // At least 6 screen pixels of hit area: with the whole graph in view a
-              // dot is 2 to 4 pixels wide and clicks missed it (JP, 2026-12-12).
-              const r = Math.max(nodeRadius(node), 6 / (globalScale || 1) - 2);
-              ctx.fillStyle = color;
-              ctx.beginPath();
-              ctx.arc(node.x, node.y, r + 2, 0, 2 * Math.PI, false);
-              ctx.fill();
-            }}
-            onNodeHover={(n: FGNode | null) => setHoverId(n ? n.id : null)}
-            // Click opens the node page, as the page text says; Cmd/Ctrl-click opens it
-            // in a new tab; Shift-click previews it in the side panel without leaving
-            // the graph (needed for "Focus this neighborhood") (JP, 2026-12-12).
-            onNodeClick={(n: FGNode, ev: MouseEvent) => {
-              if (ev.shiftKey) { selectNode(n.id === selectedId ? null : n.id); return; }
-              const url = `/nodes/${n.id}`;
-              if (ev.metaKey || ev.ctrlKey) window.open(url, "_blank", "noopener");
-              else router.push(url);
-            }}
-            onBackgroundClick={() => selectNode(null)}
-            onEngineStop={handleEngineStop}
-            // Low floor so zoomToFit ("Fit to view") can actually zoom out
-            // far enough to fit the full ~250-node graph — a higher floor
-            // (e.g. 0.55) silently clamps zoomToFit before it reaches the
-            // bbox-fitting scale, making the button appear to do nothing.
-            minZoom={0.05}
-            onRenderFramePre={onRenderFramePre}
-            linkColor={(l: FGLink) => {
-              const s = linkEndpointId(l.source);
-              const t = linkEndpointId(l.target);
-              const touchesHighlight = highlightId && (s === highlightId || t === highlightId);
-              return touchesHighlight ? linkColorsRef.current.strong : linkColorsRef.current.faint;
-            }}
-            linkWidth={(l: FGLink) => {
-              const s = linkEndpointId(l.source);
-              const t = linkEndpointId(l.target);
-              const touchesHighlight = highlightId && (s === highlightId || t === highlightId);
-              return touchesHighlight ? 1.4 : 0.5;
-            }}
-            linkDirectionalArrowLength={3}
-            linkDirectionalArrowRelPos={1}
-            width={graphWidth || undefined}
-            height={graphHeight}
-            cooldownTicks={100}
-            backgroundColor="rgba(0,0,0,0)"
-          />
+          {panelOpen ? "Close filters and help" : "Filters and help"}
+        </button>
 
-          {/* Sits over the canvas rather than in the toolbar: it belongs to the
-              graph, and in fullscreen the toolbar is still on screen, so the
-              control stays where the reader last saw it. Bottom-right keeps it
-              clear of the node tooltip, which follows the cursor. */}
-          <div className="absolute bottom-3 right-3 z-10 flex items-center gap-1.5">
-          <button
-            type="button"
-            onClick={zoomToFit}
-            title="Fit to view"
-            className="flex h-8 w-8 items-center justify-center rounded-md border border-muted-ink/70 bg-card text-ink shadow-sm transition-colors hover:border-forest/50 hover:text-forest focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest"
-          >
+        {/* Over the canvas rather than in the panel: they belong to the graph.
+            Bottom-right keeps them clear of the node tooltip, which follows the cursor. */}
+        <div className={`absolute bottom-3 right-3 z-10 items-center gap-1.5 ${panelOpen ? "hidden lg:flex" : "flex"}`}>
+          <button type="button" onClick={zoomToFit} title="Fit to view" className={overlayButtonClass}>
             <span className="sr-only">Fit the whole graph in view</span>
             <svg
               width="15"
@@ -1176,11 +1428,9 @@ export default function GraphExplorer({
             onClick={toggleFullscreen}
             aria-pressed={isFullscreen}
             title={isFullscreen ? "Exit full screen" : "Full screen"}
-            className="flex h-8 w-8 items-center justify-center rounded-md border border-muted-ink/70 bg-card text-ink shadow-sm transition-colors hover:border-forest/50 hover:text-forest focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest"
+            className={overlayButtonClass}
           >
-            <span className="sr-only">
-              {isFullscreen ? "Exit full screen" : "View the graph full screen"}
-            </span>
+            <span className="sr-only">{isFullscreen ? "Exit full screen" : "View the graph full screen"}</span>
             <svg
               width="15"
               height="15"
@@ -1199,184 +1449,38 @@ export default function GraphExplorer({
               )}
             </svg>
           </button>
-          </div>
-        </div>
-
-        {/* Splitter. Below lg the two panes stack, so it is hidden there —
-            there is no horizontal space to trade. */}
-        <div
-          role="separator"
-          aria-orientation="vertical"
-          aria-label="Resize the detail panel"
-          aria-valuenow={panelWidth}
-          aria-valuemin={PANEL_MIN}
-          aria-valuemax={PANEL_MAX}
-          tabIndex={0}
-          onPointerDown={onHandlePointerDown}
-          onPointerMove={onHandlePointerMove}
-          onPointerUp={endHandleDrag}
-          onPointerCancel={endHandleDrag}
-          onKeyDown={onHandleKeyDown}
-          className="group hidden cursor-col-resize touch-none select-none items-center justify-center rounded focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest lg:flex"
-        >
-          <span className="h-10 w-[3px] rounded-full bg-border transition-colors group-hover:bg-forest/60" />
-        </div>
-
-        <div className="flex min-h-0 min-w-0 flex-col rounded-lg border border-border bg-card p-4">
-          {selectedNode ? (
-            <div className="flex min-h-0 flex-1 flex-col">
-              <div className="flex items-start justify-between gap-2">
-                <NodeTypeBadge type={selectedNode.type} />
-                <button
-                  onClick={() => selectNode(null)}
-                  aria-label="Close preview"
-                  className="text-muted-ink hover:text-ink"
-                >
-                  ✕
-                </button>
-              </div>
-              <h3 className="mt-2 break-words text-sm font-semibold leading-snug text-ink">
-                {selectedNode.title}
-              </h3>
-              <p className="mt-1 break-words text-xs text-muted-ink">
-                {NODE_TYPE_LABELS[selectedNode.type]} · {selectedNode.curationStatus} ·{" "}
-                {neighborsOf.get(selectedNode.id)?.size ?? 0} connection
-                {(neighborsOf.get(selectedNode.id)?.size ?? 0) === 1 ? "" : "s"}
-              </p>
-              {getFiveCs(selectedNode).length > 0 && (
-                <div className="mt-2 flex flex-wrap gap-1">
-                  {getFiveCs(selectedNode).map((c) => (
-                    <span
-                      key={c}
-                      className="inline-flex items-center rounded-full border border-border bg-muted-surface px-2 py-0.5 text-xs font-semibold text-ink/70"
-                    >
-                      {FIVE_C_LABELS[c]}
-                    </span>
-                  ))}
-                </div>
-              )}
-              {(() => {
-                const summary = nodeSummary(selectedNode);
-                return summary ? (
-                  <p className="mt-3 break-words text-sm leading-relaxed text-ink/80">{summary}</p>
-                ) : null;
-              })()}
-              <div className="mt-4 flex flex-col gap-2">
-                <button
-                  onClick={toggleFocusMode}
-                  className={`rounded-md border px-3 py-1.5 text-xs font-semibold transition-colors ${
-                    focusMode
-                      ? "border-forest bg-forest text-paper"
-                      : "border-border bg-card text-ink/80 hover:bg-muted-surface"
-                  }`}
-                >
-                  {focusMode ? "Show full graph" : "Focus this neighborhood"}
-                </button>
-                <Link
-                  href={`/nodes/${selectedNode.id}`}
-                  className="rounded-md border border-border bg-card px-3 py-1.5 text-center text-xs font-semibold text-ink/80 hover:bg-muted-surface"
-                >
-                  Open {selectedNode.id} page
-                </Link>
-              </div>
-
-              {(() => {
-                const neighborIds = Array.from(neighborsOf.get(selectedNode.id) ?? []);
-                const neighborNodes = neighborIds
-                  .map((id) => getNodeById(id))
-                  .filter((n): n is GraphNode => !!n)
-                  .sort((a, b) => a.title.localeCompare(b.title));
-                if (neighborNodes.length === 0) return null;
-                return (
-                  <div className="mt-4 flex min-h-0 flex-1 flex-col border-t border-border pt-3">
-                    <p className="text-xs font-semibold text-muted-ink">
-                      Connected nodes ({neighborNodes.length})
-                    </p>
-                    {/* Fills whatever height the panel has left rather than a
-                        fixed 18rem, so the list only scrolls once it genuinely
-                        outgrows the panel. */}
-                    <ul className="mt-2 min-h-0 flex-1 space-y-1 overflow-y-auto">
-                      {neighborNodes.map((n) => {
-                        const isExpanded = expandedNeighbors.has(n.id);
-                        const summary = isExpanded ? nodeSummary(n) : null;
-                        return (
-                          <li key={n.id} className="rounded-md border border-border">
-                            <button
-                              type="button"
-                              onClick={() => toggleNeighborExpanded(n.id)}
-                              aria-expanded={isExpanded}
-                              className="flex w-full items-center gap-1.5 px-2 py-1.5 text-left text-xs hover:bg-muted-surface"
-                            >
-                              <span aria-hidden className="w-3 shrink-0 text-muted-ink">
-                                {isExpanded ? "▾" : "▸"}
-                              </span>
-                              <span className="inline-flex shrink-0 items-center gap-1 text-muted-ink">
-                                <NodeTypeIcon type={n.type} />
-                                {NODE_TYPE_LABELS[n.type]}
-                              </span>
-                              <span className="min-w-0 truncate">{n.title}</span>
-                            </button>
-                            {isExpanded && (
-                              <div className="border-t border-border px-2 py-2">
-                                <p className="break-words text-sm leading-relaxed text-ink/80">
-                                  {summary ?? "No summary available."}
-                                </p>
-                                <button
-                                  type="button"
-                                  onClick={() => selectNode(n.id)}
-                                  className="mt-2 text-xs font-semibold text-forest hover:underline"
-                                >
-                                  Show {n.id} in the graph
-                                </button>
-                              </div>
-                            )}
-                          </li>
-                        );
-                      })}
-                    </ul>
-                  </div>
-                );
-              })()}
-            </div>
-          ) : (
-            <div className="text-sm text-muted-ink">
-              <p className="font-semibold text-ink/80">How to read this graph</p>
-              <ul className="mt-2 list-disc space-y-1.5 pl-4">
-                <li>Chip color above = node type; dot size = number of connections.</li>
-                <li>Click a node to open its page (Cmd/Ctrl-click: new tab). Shift-click a node to preview it here without leaving the graph.</li>
-                <li>
-                  Press <kbd className="mono rounded border border-border bg-muted-surface px-1 py-0.5 text-xs">⌘K</kbd>{" "}
-                  (or Ctrl+K) any time to search all nodes by title, tag, or id.
-                </li>
-              </ul>
-              <details className="mt-3">
-                <summary className="cursor-pointer font-semibold text-ink/80">More tips</summary>
-                <ul className="mt-2 list-disc space-y-1.5 pl-4">
-                  <li>
-                    The Trust signals dropdown filters by the same Openness/Rigor/Integrity signals
-                    shown on each source page. Check any box to show nodes matching at least one.
-                  </li>
-                  <li>
-                    The Evaluative task dropdown is different: it filters Evidence/Claim/Pattern nodes by
-                    what capability the finding is <em>about</em> (e.g. risk-of-bias assessment, novelty
-                    assessment) &mdash; not by how trustworthy that finding is.
-                  </li>
-                  <li>Hover a node to highlight it and its direct connections.</li>
-                  <li>“Focus this neighborhood” isolates a node and its connections to cut clutter.</li>
-                  <li>Drag nodes to rearrange; scroll/pinch to zoom; the fit-to-view icon over the canvas re-centers.</li>
-                </ul>
-              </details>
-              <p className="mt-3">
-                Prefer a plain list?{" "}
-                <Link href="/nodes" className="text-forest">
-                  Browse all nodes
-                </Link>
-                .
-              </p>
-            </div>
-          )}
         </div>
       </div>
+
+      {/* Splitter: a hairline with a wider grab area. Hidden below lg, where the
+          panel is an overlay and there is no width to trade. */}
+      <div
+        role="separator"
+        aria-orientation="vertical"
+        aria-label="Resize the side panel"
+        aria-valuenow={panelWidth}
+        aria-valuemin={PANEL_MIN}
+        aria-valuemax={PANEL_MAX}
+        tabIndex={0}
+        onPointerDown={onHandlePointerDown}
+        onPointerMove={onHandlePointerMove}
+        onPointerUp={endHandleDrag}
+        onPointerCancel={endHandleDrag}
+        onKeyDown={onHandleKeyDown}
+        className="group hidden cursor-col-resize touch-none select-none justify-center focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-forest lg:flex"
+      >
+        <span className="h-full w-px bg-border transition-colors group-hover:w-[3px] group-hover:bg-forest/60" />
+      </div>
+
+      <aside
+        id="graph-panel"
+        aria-label="Graph filters and help"
+        className={`${
+          panelOpen ? "absolute inset-0 z-20 block pt-14" : "hidden"
+        } min-h-0 min-w-0 overflow-y-auto bg-paper px-4 pb-6 lg:static lg:z-auto lg:block lg:px-5 lg:pt-5`}
+      >
+        {preview ?? filtersAndHelp}
+      </aside>
     </div>
   );
 }

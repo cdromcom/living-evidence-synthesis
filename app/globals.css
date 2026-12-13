@@ -1342,6 +1342,11 @@ a[data-tip]:hover::after, a[data-tip]:focus-visible::after {
   margin-top: 0.4em;
 }
 
+/* Graph page (JP, 2026-12-13): the graph fills the viewport below the header,
+   so the footer is hidden there and the page does not scroll. On phones a swipe
+   on the canvas pans the graph, so a footer below it could not be reached anyway. */
+body:has(main.graph-page) > footer { display: none; }
+
 /* Right-sidebar tables and rows (components/NodeLayout.tsx, JP 2026-12-13). */
 .prose-rail { font-size: 0.875rem; }
 .prose-rail table { min-width: 100%; }

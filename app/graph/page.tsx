@@ -9,7 +9,10 @@ export const metadata = {
 
 export default function GraphPage() {
   return (
-    <main id="main-content" tabIndex={-1} className="mx-auto max-w-[1800px] px-4 py-5 sm:px-6">
+    // Fills the viewport below the 57 px header (56 px bar plus its 1 px border);
+    // the footer is hidden on this page (globals.css), so the
+    // page itself never scrolls.
+    <main id="main-content" tabIndex={-1} className="graph-page h-[calc(100dvh-57px)] overflow-hidden">
       {/* No visible title (JP, 2026-12-13); the heading stays for screen readers. */}
       <h1 className="sr-only">Discourse graph</h1>
       <GraphExplorer nodes={ALL_NODES} edges={ALL_EDGES} />
