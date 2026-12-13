@@ -85,9 +85,9 @@ export default function HomePage() {
               <span className="min-w-0">
                 <Link href={`/nodes/${node.id}`} className="hover:text-forest hover:underline">
                   {node.title}
-                </Link>
+                </Link>{" "}
                 {/* On phones the ID and count drop to their own line under the title. */}
-                <span className="block text-[15px] text-muted-ink sm:ml-2 sm:inline sm:whitespace-nowrap">
+                <span className="block text-[15px] text-muted-ink sm:ml-1 sm:inline sm:whitespace-nowrap">
                   <span className="mono" title={`${NODE_TYPE_LABELS[node.type]} node ${node.id}`}>
                     {node.id}
                   </span>{" "}
