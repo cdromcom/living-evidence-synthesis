@@ -36,6 +36,7 @@
   --color-verdict-edit-minor: #fbbf24;
   --color-verdict-wrong: #f43f5e;
   --color-verdict-missing: #7c3aed;
+  --color-verdict-na: var(--color-muted-ink);
 
   --color-node-question: #856404; /* dark gold */
   --color-node-claim: #166534; /* dark green */
@@ -71,6 +72,7 @@
   --color-muted-ink: #9198a1; /* fgColor-muted */
   --color-border: #3d444d; /* borderColor-default */
   --color-destructive: #f47067; /* red-3 */
+  --color-verdict-na: #656c76; /* neutral-8: white label 5.3:1 */
 
   /* Node types: badges (white text) use the -emphasis step; text and graph
      dots use the brighter -fg step so they read on the dark page. */
@@ -104,6 +106,7 @@
     --color-muted-ink: #9198a1; /* fgColor-muted */
     --color-border: #3d444d; /* borderColor-default */
     --color-destructive: #f47067; /* red-3 */
+    --color-verdict-na: #656c76; /* neutral-8: white label 5.3:1 */
 
     /* Node types: badges (white text) use the -emphasis step; text and graph
        dots use the brighter -fg step so they read on the dark page. */
@@ -142,6 +145,7 @@
   --color-verdict-edit-minor: var(--color-verdict-edit-minor);
   --color-verdict-wrong: var(--color-verdict-wrong);
   --color-verdict-missing: var(--color-verdict-missing);
+  --color-verdict-na: var(--color-verdict-na);
 
   --color-node-question: var(--color-node-question);
   --color-node-claim: var(--color-node-claim);
@@ -1037,6 +1041,9 @@ a[data-tip]:hover::after, a[data-tip]:focus-visible::after {
 :root[data-theme="dark"] details.provenance-quiet {
   color: var(--color-muted-ink);
 }
+:root[data-theme="dark"] details.provenance-quiet > summary {
+  opacity: 1;
+}
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) .callout {
     background: var(--color-card);
@@ -1071,5 +1078,8 @@ a[data-tip]:hover::after, a[data-tip]:focus-visible::after {
   }
   :root:not([data-theme="light"]) details.provenance-quiet {
     color: var(--color-muted-ink);
+  }
+  :root:not([data-theme="light"]) details.provenance-quiet > summary {
+    opacity: 1;
   }
 }

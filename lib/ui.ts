@@ -115,7 +115,7 @@ export const VERDICT_VOCAB = [
     key: "na",
     textColor: "#ffffff",
     label: "N/A",
-    color: "var(--color-muted-ink)",
+    color: "var(--color-verdict-na)",
     description: "Not applicable / not yet reviewed.",
   },
 ] as const;
