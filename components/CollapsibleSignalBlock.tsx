@@ -43,8 +43,11 @@ export default function CollapsibleSignalBlock({
   const [expanded, setExpanded] = useState(false);
   const panelId = useId();
 
+  // A fragment: the button sits in the page's toggle row (beside "Show
+  // Citation" on Source pages) and the panel takes its own full-width line
+  // below that row, as wide as the reading column (JP, 2026-12-13).
   return (
-    <div className="mt-3 max-w-[86%]">
+    <>
       <button
         type="button"
         onClick={() => setExpanded((e) => !e)}
@@ -56,9 +59,9 @@ export default function CollapsibleSignalBlock({
         <ChevronGlyph expanded={expanded} />
         {expanded ? "Hide Quality Signals" : "Show Quality Signals"}
       </button>
-      <div id={panelId} hidden={!expanded} className="mt-2 space-y-3">
+      <div id={panelId} hidden={!expanded} className="order-last w-full space-y-3">
         {expanded && children}
       </div>
-    </div>
+    </>
   );
 }

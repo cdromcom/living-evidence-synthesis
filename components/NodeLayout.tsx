@@ -1,0 +1,301 @@
+"use client";
+
+import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from "react";
+import { SignalDetailBody } from "@/components/QualitySignalDetail";
+import type { RowDetail } from "@/lib/qualitySignalDetail";
+import type { RailTable } from "@/lib/markdown";
+
+/** One Quality signals row, as the sidebar shows it. */
+export type RailRow = {
+  key: string;
+  label: string;
+  status: string;
+  /** Tailwind class of the row's tone dot, when it has one. */
+  dot?: string;
+  description?: string;
+  /** Link to the row's table entry, e.g. "/nodes/SRC-028#qa-data-leakage". */
+  href?: string;
+  signalIds?: string[];
+  detail?: RowDetail;
+};
+
+type Panel = { kind: "row"; row: RailRow; trigger: HTMLElement | null } | { kind: "tables"; target: string };
+
+type RailApi = { selectedKey: string | null; openRow: (row: RailRow, trigger: HTMLElement | null) => void };
+
+const RailContext = createContext<RailApi | null>(null);
+
+/** The sidebar API for Quality signals rows; null outside a node page. */
+export function useRail(): RailApi | null {
+  return useContext(RailContext);
+}
+
+const MIN = 256; // 16rem
+const READING_MIN = 448; // 28rem left for the reading column
+const STEP = 32;
+const STORE = "lives-rail-width";
+
+/** Rows of the three tables, found by id, with the table's column names. */
+function indexTables(tables: RailTable[]) {
+  const rows = new Map<string, { table: string; tableId: string; cells: { name: string; html: string }[] }>();
+  const ids = new Map<string, string>();
+  if (typeof DOMParser === "undefined") return { rows, ids };
+  for (const t of tables) {
+    const doc = new DOMParser().parseFromString(`<div>${t.html}</div>`, "text/html");
+    doc.querySelectorAll("[id]").forEach((el) => ids.set(el.id, t.id));
+    doc.querySelectorAll("tr[id]").forEach((tr) => {
+      const head = [...(tr.closest("table")?.querySelectorAll("thead th") ?? [])].map((th) => th.textContent?.trim() ?? "");
+      const cells = [...tr.querySelectorAll("td")].map((td, i) => ({ name: head[i] ?? "", html: td.innerHTML }));
+      rows.set(tr.id, { table: t.title, tableId: t.id, cells });
+    });
+  }
+  return { rows, ids };
+}
+
+/**
+ * The node page's two columns: the reading column and the right sidebar.
+ * The sidebar normally shows the Review box and Linked nodes. A click on a
+ * Quality signals row, or a link to one of the appraisal tables, turns it into
+ * a panel with that row's detail and the full tables (JP, 2026-12-13). Its
+ * width can be dragged from its left edge, and below the lg breakpoint the
+ * panel opens as a bottom sheet.
+ */
+export default function NodeLayout({
+  children,
+  rail,
+  tables,
+}: {
+  children: React.ReactNode;
+  rail: React.ReactNode;
+  tables: RailTable[];
+}) {
+  const [panel, setPanel] = useState<Panel | null>(null);
+  const [width, setWidth] = useState(MIN);
+  const [maxWidth, setMaxWidth] = useState(MIN);
+  const gridRef = useRef<HTMLDivElement>(null);
+  const closeRef = useRef<HTMLButtonElement>(null);
+  const bodyRef = useRef<HTMLDivElement>(null);
+  // Parsed in the browser only; nothing renders from it before the panel opens.
+  const index = useMemo(() => (typeof window === "undefined" ? null : indexTables(tables)), [tables]);
+
+  // Width: the largest that still leaves the reading column 28rem.
+  useEffect(() => {
+    const grid = gridRef.current;
+    if (!grid) return;
+    let first = true;
+    // ResizeObserver calls this once on observe, then on every resize.
+    const ro = new ResizeObserver(() => {
+      setMaxWidth(Math.max(MIN, grid.clientWidth - READING_MIN - 48));
+      if (first) {
+        first = false;
+        const saved = Number(localStorage.getItem(STORE));
+        if (saved >= MIN) setWidth(saved);
+      }
+    });
+    ro.observe(grid);
+    return () => ro.disconnect();
+  }, []);
+  const shown = Math.min(Math.max(width, MIN), maxWidth);
+  const setAndStore = useCallback((w: number) => {
+    setWidth(w);
+    localStorage.setItem(STORE, String(Math.round(w)));
+  }, []);
+
+  const openRow = useCallback((row: RailRow, trigger: HTMLElement | null) => setPanel({ kind: "row", row, trigger }), []);
+  const close = useCallback(() => {
+    setPanel((p) => {
+      if (p?.kind === "row") p.trigger?.focus({ preventScroll: true });
+      return null;
+    });
+  }, []);
+
+  // Links to a table or a table row (#tripod-llm-reporting, #qa-data-leakage)
+  // open the sidebar on that table, on page load and on click.
+  useEffect(() => {
+    if (!index) return;
+    const owns = (id: string) => tables.some((t) => t.id === id) || index.ids.has(id);
+    const fromHash = () => {
+      const id = decodeURIComponent(location.hash.slice(1));
+      if (id && owns(id)) setPanel({ kind: "tables", target: id });
+    };
+    fromHash();
+    const onClick = (e: MouseEvent) => {
+      const a = (e.target as Element | null)?.closest?.("a[href]");
+      if (!a || e.defaultPrevented || e.metaKey || e.ctrlKey) return;
+      const url = new URL((a as HTMLAnchorElement).href);
+      const id = decodeURIComponent(url.hash.slice(1));
+      if (url.pathname !== location.pathname || !id || !owns(id)) return;
+      e.preventDefault();
+      history.replaceState(null, "", `#${id}`);
+      setPanel({ kind: "tables", target: id });
+    };
+    window.addEventListener("hashchange", fromHash);
+    document.addEventListener("click", onClick);
+    return () => {
+      window.removeEventListener("hashchange", fromHash);
+      document.removeEventListener("click", onClick);
+    };
+  }, [index, tables]);
+
+  // On open: focus the close button, open and show the targeted table row.
+  useEffect(() => {
+    if (!panel) return;
+    closeRef.current?.focus({ preventScroll: true });
+    const el = panel.kind === "tables" ? document.getElementById(panel.target) : null;
+    if (el) {
+      const det = el.closest("details");
+      if (det) det.open = true;
+      el.classList.add("rail-target");
+      el.scrollIntoView({ block: "center" });
+    } else {
+      bodyRef.current?.scrollTo({ top: 0 });
+    }
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") close();
+    };
+    document.addEventListener("keydown", onKey);
+    return () => {
+      document.removeEventListener("keydown", onKey);
+      el?.classList.remove("rail-target");
+    };
+  }, [panel, close]);
+
+  // Drag the left edge to resize; double-click resets.
+  const onPointerDown = (e: React.PointerEvent<HTMLDivElement>) => {
+    e.preventDefault();
+    const aside = e.currentTarget.parentElement as HTMLElement;
+    const right = aside.getBoundingClientRect().right;
+    e.currentTarget.setPointerCapture(e.pointerId);
+    const startX = e.clientX;
+    let moved = false;
+    const at = (x: number) => Math.min(Math.max(right - x, MIN), maxWidth);
+    const move = (ev: PointerEvent) => {
+      moved ||= Math.abs(ev.clientX - startX) > 2;
+      if (moved) setWidth(at(ev.clientX));
+    };
+    const up = (ev: PointerEvent) => {
+      const t = e.target as HTMLElement;
+      t.removeEventListener("pointermove", move);
+      t.removeEventListener("pointerup", up);
+      // A click without a drag (e.g. half of a double-click) changes nothing.
+      if (moved) setAndStore(at(ev.clientX));
+    };
+    e.currentTarget.addEventListener("pointermove", move);
+    e.currentTarget.addEventListener("pointerup", up);
+  };
+  const onKeyDown = (e: React.KeyboardEvent) => {
+    const d = { ArrowLeft: STEP, ArrowRight: -STEP, Home: maxWidth, End: -maxWidth }[e.key];
+    if (d === undefined) return;
+    e.preventDefault();
+    setAndStore(Math.min(Math.max(shown + d, MIN), maxWidth));
+  };
+
+  const api = useMemo<RailApi>(
+    () => ({ selectedKey: panel?.kind === "row" ? panel.row.key : null, openRow }),
+    [panel, openRow]
+  );
+
+  const row = panel?.kind === "row" ? panel.row : null;
+  const matches = useMemo(() => {
+    if (!row || !index) return [];
+    const ids = new Set<string>();
+    const hash = row.href?.split("#")[1];
+    if (hash) ids.add(hash);
+    for (const s of row.signalIds ?? []) ids.add(`qa-${s}`);
+    return [...ids].flatMap((id) => {
+      const r = index.rows.get(id);
+      return r ? [{ id, ...r }] : [];
+    });
+  }, [row, index]);
+
+  return (
+    <RailContext.Provider value={api}>
+      <div
+        ref={gridRef}
+        style={{ "--rail-w": `${shown}px` } as React.CSSProperties}
+        className="grid grid-cols-[minmax(0,1fr)] gap-x-12 gap-y-10 lg:grid-cols-[minmax(0,44rem)_var(--rail-w)] lg:items-start lg:justify-between"
+      >
+        <div className="min-w-0">{children}</div>
+        <aside aria-label="Review and linked nodes" className={`relative min-w-0 ${panel ? "lg:sticky lg:top-4" : ""}`}>
+          <div
+            role="separator"
+            aria-orientation="vertical"
+            aria-label="Resize the sidebar"
+            aria-valuemin={MIN}
+            aria-valuemax={maxWidth}
+            aria-valuenow={Math.round(shown)}
+            tabIndex={0}
+            title="Drag to resize; double-click to reset"
+            onPointerDown={onPointerDown}
+            onDoubleClick={() => setAndStore(MIN)}
+            onKeyDown={onKeyDown}
+            className="group/edge absolute -left-4 top-0 hidden h-full w-3 cursor-col-resize touch-none justify-center outline-none lg:flex"
+          >
+            <span className="h-full w-0.5 rounded-full bg-transparent transition-colors group-hover/edge:bg-ink/30 group-focus-visible/edge:bg-forest group-active/edge:bg-forest" />
+          </div>
+          <div className={panel ? "space-y-8 lg:hidden" : "space-y-8"}>{rail}</div>
+          {panel && (
+            <div
+              role="region"
+              aria-label={row ? `Quality signal: ${row.label}` : "Quality tables"}
+              className="text-sm leading-snug max-lg:fixed max-lg:inset-x-0 max-lg:bottom-0 max-lg:z-50 max-lg:max-h-[85dvh] max-lg:overflow-y-auto max-lg:rounded-t-xl max-lg:border-t max-lg:border-border max-lg:bg-paper max-lg:px-4 max-lg:pb-6 max-lg:shadow-2xl lg:max-h-[calc(100vh-2rem)] lg:overflow-y-auto"
+              ref={bodyRef}
+            >
+              <div className="sticky top-0 z-10 flex items-start justify-between gap-3 border-b border-border bg-paper py-3">
+                <h2 className="type-panel font-semibold">{row ? row.label : "Quality tables"}</h2>
+                <button
+                  ref={closeRef}
+                  type="button"
+                  onClick={close}
+                  className="shrink-0 rounded-md border border-border bg-card px-2 py-0.5 text-xs hover:border-forest/40 focus-visible:outline focus-visible:outline-2 focus-visible:outline-forest"
+                >
+                  Close
+                </button>
+              </div>
+              {row && (
+                <div className="pt-3">
+                  <p className="flex items-baseline gap-2">
+                    {row.dot && <span aria-hidden className={`h-[7px] w-[7px] shrink-0 rounded-full ${row.dot}`} />}
+                    <span>
+                      Rating: <strong className="font-semibold">{row.status}</strong>
+                    </span>
+                  </p>
+                  {row.description && <p className="mt-1 text-muted-ink">{row.description}</p>}
+                  {row.detail && (
+                    <div className="mt-4">
+                      <SignalDetailBody detail={row.detail} />
+                    </div>
+                  )}
+                  {matches.map((m) => (
+                    <section key={m.id} className="mt-5 rounded-md border border-border bg-card p-3" aria-label={`${m.table} row`}>
+                      <h3 className="type-label">{m.table}</h3>
+                      <dl className="mt-1 space-y-1.5">
+                        {m.cells.map((c, i) => (
+                          <div key={i}>
+                            {c.name && <dt className="text-xs text-muted-ink">{c.name}</dt>}
+                            <dd className="prose-node prose-rail" dangerouslySetInnerHTML={{ __html: c.html }} />
+                          </div>
+                        ))}
+                      </dl>
+                    </section>
+                  ))}
+                </div>
+              )}
+              {tables.length > 0 && (
+                <div className="mt-6">
+                  <h3 className="type-label">Full tables</h3>
+                  {tables.map((t) => (
+                    <details key={t.id} id={t.id} className="rail-table border-t border-border">
+                      <summary className="cursor-pointer py-2 font-semibold">{t.title}</summary>
+                      <div className="prose-node prose-rail overflow-x-auto pb-3" dangerouslySetInnerHTML={{ __html: t.html }} />
+                    </details>
+                  ))}
+                </div>
+              )}
+            </div>
+          )}
+        </aside>
+      </div>
+    </RailContext.Provider>
+  );
+}

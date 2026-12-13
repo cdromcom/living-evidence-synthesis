@@ -978,3 +978,41 @@ export function renderMarkdownUnsanitized(
     properties: about.properties,
   };
 }
+
+/** The three appraisal tables that live in the right sidebar instead of the article (JP, 2026-12-13). */
+export const RAIL_TABLE_IDS = ["quality-signals", "quality-appraisal", "tripod-llm-reporting"];
+
+export type RailTable = { id: string; title: string; html: string };
+
+/**
+ * Cuts the "Quality signals", "Quality appraisal" and "TRIPOD-LLM reporting"
+ * sections out of a rendered Source page and returns them separately, so the
+ * page can show them in the right sidebar. Works on wrapAccordionSections'
+ * output and counts nested <details> to find each section's end.
+ */
+export function splitRailTables(html: string): { html: string; tables: RailTable[] } {
+  const tables: RailTable[] = [];
+  let out = html;
+  for (const id of RAIL_TABLE_IDS) {
+    const head = new RegExp(`<details class="accordion-section"(?: open)?><summary><h2 id="${id}">([\\s\\S]*?)</h2></summary><div class="accordion-body">`);
+    const m = head.exec(out);
+    if (!m) continue;
+    const start = m.index;
+    const tag = /<details\b|<\/details>/g;
+    tag.lastIndex = start + 1;
+    let depth = 1;
+    let end = -1;
+    for (let t = tag.exec(out); t; t = tag.exec(out)) {
+      depth += t[0] === "</details>" ? -1 : 1;
+      if (depth === 0) {
+        end = t.index + "</details>".length;
+        break;
+      }
+    }
+    if (end < 0) continue;
+    const body = out.slice(start + m[0].length, end - "</div></details>".length);
+    tables.push({ id, title: stripTags(m[1]).trim(), html: body });
+    out = out.slice(0, start) + out.slice(end);
+  }
+  return { html: out, tables };
+}
