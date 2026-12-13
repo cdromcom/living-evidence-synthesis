@@ -49,7 +49,6 @@ export type TripodSummary = {
   "not-applicable": number;
   applicable: number;
   pct: number;
-  level: string;
 };
 
 export type RowDetail = {
@@ -115,7 +114,6 @@ export function getRowDetail(citekey: string | null, signalIds: string[] | undef
       "not-applicable": count("not-applicable"),
       applicable,
       pct,
-      level: pct >= 75 ? "high" : pct >= 50 ? "moderate" : "low",
     };
     return { sections: [], paperChecks: [], tripod: { summary, items } };
   }

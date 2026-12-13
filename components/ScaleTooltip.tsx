@@ -41,6 +41,17 @@ export default function ScaleTooltip({
   const [alignRight, setAlignRight] = useState(false);
   const wrapRef = useRef<HTMLSpanElement>(null);
   const popRef = useRef<HTMLSpanElement>(null);
+  const triggerRef = useRef<HTMLSpanElement>(null);
+  // A chip without its own link or button (a plain label) gets a tab stop, so
+  // the scale can be opened by keyboard focus or by a tap on a touch screen.
+  const [needsTabStop, setNeedsTabStop] = useState(false);
+  useEffect(() => {
+    const focusable = triggerRef.current?.querySelector(
+      'a[href], button, input, select, textarea, [tabindex]:not([tabindex="-1"])'
+    );
+    // Reading the DOM after mount is the only way to know; it cannot be derived during render.
+    setNeedsTabStop(!focusable);
+  }, [children]);
 
   // Flip the popover to the chip's right edge when opening it on the left
   // would push it past the viewport — chips sit in wrapped rows, so the last
@@ -71,7 +82,12 @@ export default function ScaleTooltip({
         if (!wrapRef.current?.contains(e.relatedTarget as Node)) setOpen(false);
       }}
     >
-      <span aria-describedby={id} className="inline-flex">
+      <span
+        ref={triggerRef}
+        aria-describedby={id}
+        tabIndex={needsTabStop ? 0 : undefined}
+        className="inline-flex rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-forest"
+      >
         {children}
       </span>
 

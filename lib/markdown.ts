@@ -137,7 +137,9 @@ function muteStatusIcons(html: string): string {
     text.replace(/<td([^>]*)>\s*(🟢|🟡|🔴|✅|⚠️|❌|➖|●|◐|○)\s*<\/td>/g, (_m, attrs, glyph) => {
       const info = map[glyph];
       if (!info) return _m;
-      return `<td${attrs} class="status-icon-cell"><span title="${STATUS_LEVEL_LABELS[info.level]}">${statusIconSvg(info.shape, info.level)}</span></td>`;
+      // The visually hidden text carries the status for screen readers and for the Markdown export (textContent).
+      const label = STATUS_LEVEL_LABELS[info.level];
+      return `<td${attrs} class="status-icon-cell"><span title="${label}">${statusIconSvg(info.shape, info.level)}<span class="sr-only">${label}</span></span></td>`;
     });
   const section = html.match(/<h2[^>]*>\s*Quality appraisal\s*<\/h2>[\s\S]*?(?=<h2[\s>]|$)/i);
   if (!section) return replaceIcons(html, STATUS_ICON_MAP);

@@ -204,20 +204,51 @@ function toolbar(s: Subject, host: HTMLElement, opts: { overlay?: boolean; onGro
 }
 
 let activeOverlay: HTMLElement | null = null;
+// The element that had focus before the overlay opened; focus returns there on close.
+let overlayReturnFocus: HTMLElement | null = null;
+let overlayTrap: ((e: KeyboardEvent) => void) | null = null;
 
 export function closeOverlay() {
   if (!activeOverlay) return;
   activeOverlay.remove();
   activeOverlay = null;
   document.body.classList.remove("media-overlay-open");
+  if (overlayTrap) document.removeEventListener("keydown", overlayTrap);
+  overlayTrap = null;
+  const back = overlayReturnFocus;
+  overlayReturnFocus = null;
+  if (back && document.contains(back)) back.focus();
+}
+
+/** Keeps Tab and Shift+Tab inside the overlay. */
+function trapTab(ov: HTMLElement, e: KeyboardEvent) {
+  if (e.key !== "Tab") return;
+  const items = Array.from(ov.querySelectorAll<HTMLElement>("button, summary, a[href]")).filter((el) => el.offsetParent !== null);
+  if (items.length === 0) return;
+  const first = items[0];
+  const last = items[items.length - 1];
+  const inside = ov.contains(document.activeElement);
+  if (e.shiftKey && (document.activeElement === first || !inside)) {
+    e.preventDefault();
+    last.focus();
+  } else if (!e.shiftKey && (document.activeElement === last || !inside)) {
+    e.preventDefault();
+    first.focus();
+  }
 }
 
 function openOverlay(s: Subject) {
+  const opener = document.activeElement instanceof HTMLElement ? document.activeElement : null;
   closeOverlay();
+  overlayReturnFocus = opener;
   const ov = document.createElement("div");
   ov.className = "media-overlay";
   ov.setAttribute("role", "dialog");
   ov.setAttribute("aria-modal", "true");
+  ov.setAttribute("aria-label", `${s.kind === "table" ? "Table" : "Figure"} in full screen: ${s.name.replace(/-/g, " ")}`);
+  // On document, not the overlay, so Tab is caught even when focus has left the overlay.
+  overlayTrap = (e) => trapTab(ov, e);
+  document.addEventListener("keydown", overlayTrap);
   const stage = document.createElement("div");
   stage.className = "media-overlay-stage";
   const showTable = () => {
@@ -244,6 +275,8 @@ function openOverlay(s: Subject) {
   document.body.classList.add("media-overlay-open");
   activeOverlay = ov;
   showTable();
+  // Start on Close, so Escape, Enter or Space all leave the overlay from the keyboard.
+  bar.querySelector<HTMLButtonElement>('button[aria-label="Close (Escape)"]')?.focus();
 }
 
 function wrapSubject(el: HTMLElement, kind: "table" | "image", name: string) {

@@ -369,6 +369,25 @@ h6 {
   margin-top: 0.05em;
 }
 
+/* Dark mode: the fixed accent colours below are too dark to read on a dark
+   card (about 2:1). Mix the title and icon halfway toward the ink colour,
+   which gives at least 5.9:1 on every callout background. */
+:root[data-theme="dark"] .callout-title {
+  color: color-mix(in srgb, var(--callout-accent) 50%, var(--color-ink));
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .callout-title {
+    color: color-mix(in srgb, var(--callout-accent) 50%, var(--color-ink));
+  }
+  :root:not([data-theme="light"]) .status-icon {
+    color: var(--color-muted-ink);
+  }
+}
+/* Same problem for the table status icons (fixed stone-600 on a dark card). */
+:root[data-theme="dark"] .status-icon {
+  color: var(--color-muted-ink);
+}
+
 /* A callout's legend/definition-list content (used for the compliance-icon
    key at the top of TRIPOD-LLM and Critical Appraisal tables) — a plain
    paragraph crams "scope sentence + 4-item legend + aside" into one

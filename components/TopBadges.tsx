@@ -14,7 +14,6 @@ import {
   DATA_LEAKAGE_SCALE,
   DATA_QUALITY_SCALE,
   DISCLOSURE_SCALE,
-  REPORTING_COMPLIANCE_SCALE,
   REPO_CHECK_SCALE,
   DATASET_CHECK_SCALE,
   CODE_CHECK_SCALE,
@@ -56,7 +55,6 @@ import {
   VALIDITY_RISK_LABELS,
   INTEGRITY_SIGNAL_LABELS,
   DISCLOSURE_LEVEL_LABELS,
-  REPORTING_COMPLIANCE_LABELS,
   DATA_LEAKAGE_LABELS,
   RIGOR_CHECK_LABELS,
   REPO_CHECK_LABELS,
@@ -86,11 +84,6 @@ import {
 // detail to assess and reproduce. Openness covers all four COS TOP
 // Guidelines standards (data, code, protocol, registration) — did the
 // authors make the underlying artifacts and commitments openly available.
-const COMPLIANCE_TONE: Record<ReportingCompliance["level"], Tone> = {
-  high: "green",
-  moderate: "gold",
-  low: "red",
-};
 
 function ReportingComplianceGlyph() {
   return (
@@ -104,21 +97,16 @@ function ReportingComplianceGlyph() {
 
 function ReportingComplianceBadge({ compliance, linkBase = "" }: { compliance: ReportingCompliance; linkBase?: string }) {
   return (
-    <ScaleTooltip
-      scale={REPORTING_COMPLIANCE_SCALE}
-      current={compliance.level}
-      description={`TRIPOD-LLM reporting-guideline adherence: ${compliance.pct}% of checklist items (Methods 5a-15, Results 16a-18) fully or partially reported — ${REPORTING_COMPLIANCE_LABELS[compliance.level].toLowerCase()} compliance. Click to view the table.`}
+    <a
+      href={`${linkBase}#tripod-llm-reporting`}
+      title={`TRIPOD-LLM reporting-guideline adherence: ${compliance.pct}% of checklist items (Methods 5a-15, Results 16a-18) fully or partially reported. Click to view the table.`}
+      className="inline-flex items-center gap-1.5 rounded-full border border-border bg-card px-2 py-1 text-xs text-ink/80 transition-colors hover:border-forest/50"
     >
-      <a
-        href={`${linkBase}#tripod-llm-reporting`}
-        className="inline-flex items-center gap-1.5 rounded-full border border-border bg-card px-2 py-1 text-xs text-ink/80 transition-colors hover:border-forest/50"
-      >
-        <span className={`flex h-4 w-4 shrink-0 items-center justify-center rounded-full text-white ${TONE_BG[COMPLIANCE_TONE[compliance.level]]}`}>
-          <ReportingComplianceGlyph />
-        </span>
-        TRIPOD-LLM · {compliance.pct}% reported
-      </a>
-    </ScaleTooltip>
+      <span className={`flex h-4 w-4 shrink-0 items-center justify-center rounded-full bg-ink/70 text-card`}>
+        <ReportingComplianceGlyph />
+      </span>
+      TRIPOD-LLM · {compliance.pct}% reported
+    </a>
   );
 }
 
@@ -988,11 +976,8 @@ export default function TopBadges({ node }: { node: GraphNode }) {
         rows: compliance
           ? [{
               label: "TRIPOD-LLM reporting",
-              status: `${compliance.pct}%, ${REPORTING_COMPLIANCE_LABELS[compliance.level].toLowerCase()}`,
-              tone: COMPLIANCE_TONE[compliance.level],
+              status: `${compliance.pct}%`,
               href: `${linkBase}#tripod-llm-reporting`,
-              scale: REPORTING_COMPLIANCE_SCALE,
-              current: compliance.level,
               signalIds: ["tripod"],
             }]
           : [],

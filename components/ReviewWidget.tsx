@@ -21,6 +21,10 @@ function optionsFor(cat: Category): { key: Verdict; label: string; help?: string
   return VERDICT_VOCAB.map((v) => ({ key: v.key as Verdict, label: v.label, help: v.description }));
 }
 
+// A proposed correction belongs only to an Edit verdict; it is cleared on any
+// other verdict and never saved or put in the GitHub issue draft otherwise.
+const needsProposed = (v: Verdict | "") => v === "edit" || v === "edit-major" || v === "edit-minor";
+
 const REPO = process.env.NEXT_PUBLIC_GITHUB_REPO || "cdromcom/living-evidence-synthesis";
 const SITE = (process.env.NEXT_PUBLIC_SITE_URL || "").replace(/\/+$/, "");
 
@@ -39,6 +43,10 @@ export default function ReviewWidget({ nodeId, nodeTitle }: { nodeId: string; no
   const [saving, setSaving] = useState(false);
   const [savedAt, setSavedAt] = useState<number | null>(null);
   const [error, setError] = useState<string | null>(null);
+  // Delete: the review id waiting for confirmation, the one being deleted, and the outcome message.
+  const [confirmDelete, setConfirmDelete] = useState<string | null>(null);
+  const [deleting, setDeleting] = useState<string | null>(null);
+  const [deleteMsg, setDeleteMsg] = useState<{ ok: boolean; text: string } | null>(null);
 
   const mineFor = (key: string) => (session ? reviews.find((r) => r.is_mine && r.dimension === key) : undefined);
   const hasAnyMine = session ? reviews.some((r) => r.is_mine) : false;
@@ -94,7 +102,7 @@ export default function ReviewWidget({ nodeId, nodeTitle }: { nodeId: string; no
         node_id: nodeId,
         dimension: key,
         verdict: en.verdict,
-        proposed: en.proposed || null,
+        proposed: needsProposed(en.verdict) ? en.proposed || null : null,
         note: en.note || null,
       };
     });
@@ -108,6 +116,33 @@ export default function ReviewWidget({ nodeId, nodeTitle }: { nodeId: string; no
     refresh();
   }
 
+  async function deleteReview(r: NodeReview) {
+    if (!supabase || !session) return;
+    setDeleting(r.id);
+    setDeleteMsg(null);
+    // RLS (auth_delete_own in supabase/schema.sql) allows deleting only your own rows.
+    const { error, count } = await supabase
+      .from("node_reviews")
+      .delete({ count: "exact" })
+      .eq("reviewer_id", session.user.id)
+      .eq("node_id", nodeId)
+      .eq("dimension", r.dimension);
+    setDeleting(null);
+    setConfirmDelete(null);
+    if (error || !count) {
+      setDeleteMsg({ ok: false, text: `Could not delete your verdict: ${error ? error.message : "no saved verdict was found to delete."}` });
+      return;
+    }
+    setEntries((prev) => {
+      const next = { ...prev };
+      delete next[r.dimension];
+      return next;
+    });
+    setSavedAt(null);
+    setDeleteMsg({ ok: true, text: "Your verdict was deleted. A GitHub issue you opened from it is not deleted." });
+    refresh();
+  }
+
   if (!supabaseConfigured) return null;
 
   const myAlias = reviews.find((r) => r.is_mine)?.reviewer_name;
@@ -117,11 +152,10 @@ export default function ReviewWidget({ nodeId, nodeTitle }: { nodeId: string; no
     nodeUrl: `${SITE || (typeof window === "undefined" ? "" : window.location.origin)}/nodes/${nodeId}`,
     entries: picked.map((key) => {
       const en = entryFor(key);
-      return { categoryKey: key, verdictLabel: verdictLabelFor(key, en.verdict as Verdict) ?? VERDICT_VOCAB.find((v) => v.key === en.verdict)?.label ?? "", proposed: en.proposed, note: en.note };
+      return { categoryKey: key, verdictLabel: verdictLabelFor(key, en.verdict as Verdict) ?? VERDICT_VOCAB.find((v) => v.key === en.verdict)?.label ?? "", proposed: needsProposed(en.verdict) ? en.proposed : "", note: en.note };
     }),
   });
   const issueHref = `https://github.com/${REPO}/issues/new?` + new URLSearchParams({ title: issueDraft.title, body: issueDraft.body }).toString();
-  const needsProposed = (v: Verdict | "") => v === "edit" || v === "edit-major" || v === "edit-minor";
   const mainCats = CATEGORIES.filter((c) => c.kind !== "error");
   const errorCats = CATEGORIES.filter((c) => c.kind === "error");
   const anyErrorPicked = errorCats.some((c) => picked.includes(c.key));
@@ -199,7 +233,7 @@ export default function ReviewWidget({ nodeId, nodeTitle }: { nodeId: string; no
                       <button
                         type="button"
                         aria-pressed={on}
-                        onClick={() => patch(key, { verdict: o.key })}
+                        onClick={() => patch(key, needsProposed(o.key) ? { verdict: o.key } : { verdict: o.key, proposed: "" })}
                         className="flex min-h-11 items-center gap-1.5 rounded-full border px-3 py-1 text-xs font-medium transition-colors sm:min-h-8"
                         style={on ? { backgroundColor: v.color, borderColor: v.color, color: v.textColor } : { borderColor: "var(--color-border)" }}
                       >
@@ -314,6 +348,11 @@ export default function ReviewWidget({ nodeId, nodeTitle }: { nodeId: string; no
             {viewMissing ? "Your verdicts" : "All verdicts"}
             {!loadingReviews && !loadError ? ` (${reviews.length})` : ""}
           </h3>
+          {deleteMsg && (
+            <p role={deleteMsg.ok ? "status" : "alert"} className={`mt-1 text-xs ${deleteMsg.ok ? "text-muted-ink" : "text-destructive"}`}>
+              {deleteMsg.text}
+            </p>
+          )}
           {viewMissing && (
             <p className="mt-1 text-xs text-muted-ink">Other reviewers’ verdicts will appear here once the site’s review list is switched on.</p>
           )}
@@ -354,6 +393,34 @@ export default function ReviewWidget({ nodeId, nodeTitle }: { nodeId: string; no
                         {vLabel}
                       </span>
                       {r.note && <span className="text-muted-ink">: {r.note}</span>}
+                      {r.is_mine &&
+                        (confirmDelete === r.id ? (
+                          <span className="ml-2 inline-flex flex-wrap items-center gap-2">
+                            <span>Delete this verdict?</span>
+                            <button
+                              type="button"
+                              onClick={() => deleteReview(r)}
+                              disabled={deleting === r.id}
+                              className="min-h-6 font-medium text-destructive underline disabled:opacity-50"
+                            >
+                              {deleting === r.id ? "Deleting…" : "Yes, delete"}
+                            </button>
+                            <button type="button" onClick={() => setConfirmDelete(null)} className="min-h-6 underline">
+                              Cancel
+                            </button>
+                          </span>
+                        ) : (
+                          <button
+                            type="button"
+                            onClick={() => {
+                              setDeleteMsg(null);
+                              setConfirmDelete(r.id);
+                            }}
+                            className="ml-2 min-h-6 text-muted-ink underline hover:text-ink"
+                          >
+                            Delete<span className="sr-only"> your {catLabel ?? "overall"} verdict</span>
+                          </button>
+                        ))}
                     </div>
                   </li>
                 );

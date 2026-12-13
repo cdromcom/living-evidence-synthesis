@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useId, useMemo, useState } from "react";
 import Fuse from "fuse.js";
 import { ALL_NODES, type NodeType } from "@/lib/data";
 import NodeTypeBadge from "./NodeTypeBadge";
@@ -19,6 +19,7 @@ export default function NodePicker({
   onChange: (ids: string[]) => void;
 }) {
   const [query, setQuery] = useState("");
+  const inputId = useId();
   const candidates = useMemo(
     () => ALL_NODES.filter((n) => n.type === targetType),
     [targetType]
@@ -42,7 +43,7 @@ export default function NodePicker({
 
   return (
     <div>
-      <label className="block text-xs font-semibold text-muted-ink">
+      <label htmlFor={inputId} className="block text-xs font-semibold text-muted-ink">
         {label}
       </label>
       <p className="mt-0.5 text-xs text-muted-ink">{hint}</p>
@@ -74,6 +75,7 @@ export default function NodePicker({
 
       <div className="relative mt-2">
         <input
+          id={inputId}
           type="text"
           value={query}
           onChange={(e) => setQuery(e.target.value)}

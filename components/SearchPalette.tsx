@@ -2,11 +2,31 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useRouter, usePathname } from "next/navigation";
-import Fuse from "fuse.js";
-import { Search } from "lucide-react";
-import { ALL_NODES } from "@/lib/data";
+import type Fuse from "fuse.js";
+import { Search, X } from "lucide-react";
+import type { NodeType } from "@/lib/data";
 import { GRAPH_SELECT_NODE_EVENT } from "@/lib/ui";
 import NodeTypeBadge from "./NodeTypeBadge";
+
+type Entry = { id: string; type: NodeType; title: string; tags: string[] };
+
+// The index (app/search-index.json/route.ts) and Fuse are loaded the first
+// time search opens, not with every page: importing the full graph here put
+// it in the JavaScript of every route.
+let fusePromise: Promise<Fuse<Entry>> | null = null;
+function loadFuse(): Promise<Fuse<Entry>> {
+  fusePromise ??= Promise.all([
+    import("fuse.js"),
+    fetch("/search-index.json").then((r) => {
+      if (!r.ok) throw new Error(`HTTP ${r.status}`);
+      return r.json() as Promise<Entry[]>;
+    }),
+  ]).then(([{ default: FuseCtor }, entries]) => new FuseCtor(entries, { keys: ["title", "tags", "id"], threshold: 0.35 }));
+  fusePromise.catch(() => {
+    fusePromise = null; // let the next open try again
+  });
+  return fusePromise;
+}
 
 export default function SearchPalette() {
   const router = useRouter();
@@ -14,18 +34,14 @@ export default function SearchPalette() {
   const [open, setOpen] = useState(false);
   const [query, setQuery] = useState("");
   const inputRef = useRef<HTMLInputElement>(null);
-
-  const fuse = useMemo(
-    () =>
-      new Fuse(ALL_NODES, {
-        keys: ["title", "tags", "id"],
-        threshold: 0.35,
-      }),
-    []
-  );
+  const panelRef = useRef<HTMLDivElement>(null);
+  // The element that had focus before the dialog opened; focus returns there on close.
+  const returnFocusRef = useRef<HTMLElement | null>(null);
+  const [fuse, setFuse] = useState<Fuse<Entry> | null>(null);
+  const [loadError, setLoadError] = useState(false);
 
   const results = useMemo(() => {
-    if (!query.trim()) return [];
+    if (!fuse || !query.trim()) return [];
     return fuse.search(query).slice(0, 8);
   }, [fuse, query]);
 
@@ -40,7 +56,11 @@ export default function SearchPalette() {
         // clear it.
         setOpen((v) => {
           const next = !v;
-          if (next) setQuery("");
+          if (next) {
+            setQuery("");
+            setLoadError(false); // a retry shows "Loading search…" again, not the old error
+            returnFocusRef.current = document.activeElement as HTMLElement | null;
+          }
           return next;
         });
       }
@@ -53,8 +73,44 @@ export default function SearchPalette() {
   // Focus has to wait for the dialog to actually be in the DOM, which only
   // an effect after the `open`-gated render can guarantee.
   useEffect(() => {
-    if (open) requestAnimationFrame(() => inputRef.current?.focus());
+    if (open) {
+      requestAnimationFrame(() => inputRef.current?.focus());
+      return;
+    }
+    // Closed: give focus back to whatever opened the dialog.
+    const back = returnFocusRef.current;
+    returnFocusRef.current = null;
+    if (back && document.contains(back)) back.focus();
   }, [open]);
+
+  useEffect(() => {
+    if (!open || fuse) return;
+    loadFuse().then(
+      (f) => {
+        setFuse(f);
+        setLoadError(false);
+      },
+      () => setLoadError(true)
+    );
+  }, [open, fuse]);
+
+  // Keep Tab and Shift+Tab inside the dialog while it is open.
+  function trapFocus(e: React.KeyboardEvent) {
+    if (e.key !== "Tab" || !panelRef.current) return;
+    const items = Array.from(
+      panelRef.current.querySelectorAll<HTMLElement>("button:not([disabled]), input:not([disabled]), a[href]")
+    );
+    if (items.length === 0) return;
+    const first = items[0];
+    const last = items[items.length - 1];
+    if (e.shiftKey && document.activeElement === first) {
+      e.preventDefault();
+      last.focus();
+    } else if (!e.shiftKey && document.activeElement === last) {
+      e.preventDefault();
+      first.focus();
+    }
+  }
 
   function goTo(id: string) {
     setOpen(false);
@@ -64,6 +120,8 @@ export default function SearchPalette() {
       window.dispatchEvent(new CustomEvent(GRAPH_SELECT_NODE_EVENT, { detail: id }));
       return;
     }
+    // Navigating moves focus to the new page, so do not pull it back to the header button.
+    returnFocusRef.current = null;
     router.push(`/nodes/${id}`);
   }
 
@@ -71,8 +129,10 @@ export default function SearchPalette() {
     <>
       <button
         type="button"
-        onClick={() => {
+        onClick={(e) => {
           setQuery("");
+          setLoadError(false);
+          returnFocusRef.current = e.currentTarget;
           setOpen(true);
         }}
         aria-label="Search nodes"
@@ -96,9 +156,12 @@ export default function SearchPalette() {
           onClick={() => setOpen(false)}
         >
           <div
+            ref={panelRef}
             className="w-full max-w-lg overflow-hidden rounded-lg border border-border bg-card shadow-lg"
             onClick={(e) => e.stopPropagation()}
+            onKeyDown={trapFocus}
           >
+            <div className="flex items-center border-b border-border">
             <input
               ref={inputRef}
               type="search"
@@ -111,10 +174,27 @@ export default function SearchPalette() {
                 }
               }}
               placeholder="Search nodes by title, tag, or id…"
-              className="w-full border-b border-border bg-transparent px-4 py-3 text-sm text-ink placeholder:text-muted-ink focus:outline-none"
+              className="w-full bg-transparent px-4 py-3 text-sm text-ink placeholder:text-muted-ink focus:outline-none"
             />
+            <button
+              type="button"
+              onClick={() => setOpen(false)}
+              aria-label="Close search"
+              className="mr-2 flex h-8 w-8 shrink-0 items-center justify-center rounded-md text-muted-ink hover:bg-muted-surface hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-forest"
+            >
+              <X className="h-4 w-4" aria-hidden />
+            </button>
+            </div>
             <ul className="max-h-96 overflow-y-auto">
-              {results.length === 0 && query.trim() && (
+              {loadError && (
+                <li role="alert" className="px-4 py-3 text-sm text-destructive">
+                  Search could not load. Close and open it again to retry.
+                </li>
+              )}
+              {!fuse && !loadError && query.trim() && (
+                <li role="status" className="px-4 py-3 text-sm text-muted-ink">Loading search…</li>
+              )}
+              {fuse && results.length === 0 && query.trim() && (
                 <li role="status" className="px-4 py-3 text-sm text-muted-ink">No matches.</li>
               )}
               {results.map((r) => (
