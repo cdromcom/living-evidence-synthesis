@@ -7,7 +7,7 @@ import NodeTypeBadge from "./NodeTypeBadge";
  * One compact box in the right rail: a row per linked node type with its count;
  * each row opens (native <details>, so Tab and Enter work) to list its nodes.
  * Inbound and outbound links are merged; each link keeps its relation in muted
- * text under it.
+ * text under it, except "Mentions", which says nothing a reader can use (JP, 2026-12-13).
  */
 export default function LinkedNodes({ nodeId, inbound, outbound }: { nodeId: string; inbound: GraphEdge[]; outbound: GraphEdge[] }) {
   // Each linked node with the relation(s) it has to this one, e.g. "Supports".
@@ -15,7 +15,7 @@ export default function LinkedNodes({ nodeId, inbound, outbound }: { nodeId: str
   const add = (id: string, label: string) => {
     if (id === nodeId) return;
     if (!relations.has(id)) relations.set(id, new Set());
-    relations.get(id)!.add(label);
+    if (label !== EDGE_TYPE_LABELS.mentions) relations.get(id)!.add(label);
   };
   for (const e of inbound) add(e.from, EDGE_TYPE_LABELS[e.type]);
   for (const e of outbound) add(e.to, EDGE_TYPE_LABELS[e.type]);
@@ -48,7 +48,7 @@ export default function LinkedNodes({ nodeId, inbound, outbound }: { nodeId: str
                         <Link href={`/nodes/${n.id}`} title={n.title} className="block text-sm leading-snug text-ink/85 hover:text-forest hover:underline">
                           <span className="mono text-muted-ink">{n.id}</span> {n.title}
                         </Link>
-                        <span className="text-sm text-muted-ink">{[...relations.get(n.id)!].join(", ")}</span>
+                        {relations.get(n.id)!.size > 0 && <span className="text-sm text-muted-ink">{[...relations.get(n.id)!].join(", ")}</span>}
                       </li>
                     ))}
                   </ul>
