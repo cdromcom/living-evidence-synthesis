@@ -1287,8 +1287,14 @@ a[data-tip]:hover::after, a[data-tip]:focus-visible::after {
 }
 
 /* Evidence | Quote | Screenshot switch on Evidence pages (JP, 2026-12-13).
-   Before components/NodeArticle.tsx adds the tabs, only the first panel shows. */
-.prose-node .evd-switch:not(.is-ready) > .evd-panel:not(:first-child) { display: none; }
+   Before components/NodeArticle.tsx adds the tabs, only the first panel shows.
+   data-theme is set by the layout's first script, so without JavaScript all
+   three panels stay visible, stacked. Print shows all three too. */
+:root[data-theme] .prose-node .evd-switch:not(.is-ready) > .evd-panel:not(:first-child) { display: none; }
+@media print {
+  .prose-node .evd-tabs { display: none; }
+  .prose-node .evd-panel[hidden] { display: block; }
+}
 .prose-node .evd-tabs {
   display: inline-flex;
   gap: 2px;

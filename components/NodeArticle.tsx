@@ -169,6 +169,12 @@ export default function NodeArticle({ html }: { html: string }) {
       const target = id ? document.getElementById(id) : null;
       if (!target || !el.contains(target)) return;
       let changed = false;
+      // A target inside a hidden Quote or Screenshot panel switches to that tab.
+      const panel = target.closest<HTMLElement>(".evd-panel[hidden]");
+      if (panel) {
+        document.querySelector<HTMLButtonElement>(`[role="tab"][aria-controls="${panel.id}"]`)?.click();
+        changed = true;
+      }
       const summary = target.closest("summary");
       const own = summary?.parentElement;
       if (own instanceof HTMLDetailsElement && !own.open) {

@@ -988,7 +988,6 @@ export default function GraphExplorer({
             {NODE_TYPE_PLURAL[t]}
           </button>
         ))}
-        <span className="mx-1 h-4 w-px bg-border" />
         <CheckboxDropdown
           label="Trust signals"
           options={TRUST_SIGNAL_OPTIONS.map((o) => ({ key: o.key, label: o.label, group: o.group }))}
@@ -1060,9 +1059,9 @@ export default function GraphExplorer({
                         n.id === selectedId ? "bg-muted-surface font-semibold text-ink" : "text-ink/80"
                       }`}
                     >
-                      <span title={NODE_TYPE_LABELS[n.type]} className="inline-flex shrink-0 text-muted-ink">
+                      <span className="inline-flex shrink-0 items-center gap-1 text-muted-ink">
                         <NodeTypeIcon type={n.type} />
-                        <span className="sr-only">{NODE_TYPE_LABELS[n.type]}</span>
+                        {NODE_TYPE_LABELS[n.type]}
                       </span>
                       <span className="truncate">{n.title}</span>
                     </button>
@@ -1311,10 +1310,10 @@ export default function GraphExplorer({
                               <span aria-hidden className="w-3 shrink-0 text-muted-ink">
                                 {isExpanded ? "▾" : "▸"}
                               </span>
-                              <span title={NODE_TYPE_LABELS[n.type]} className="inline-flex shrink-0 text-muted-ink">
-                        <NodeTypeIcon type={n.type} />
-                        <span className="sr-only">{NODE_TYPE_LABELS[n.type]}</span>
-                      </span>
+                              <span className="inline-flex shrink-0 items-center gap-1 text-muted-ink">
+                                <NodeTypeIcon type={n.type} />
+                                {NODE_TYPE_LABELS[n.type]}
+                              </span>
                               <span className="min-w-0 truncate">{n.title}</span>
                             </button>
                             {isExpanded && (

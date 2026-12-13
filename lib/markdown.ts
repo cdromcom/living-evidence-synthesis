@@ -702,7 +702,7 @@ function evidenceSwitch(html: string): string {
     panel("Evidence", statement.trim()) +
     (quotes.length ? panel("Quote", quotes.join("")) : "") +
     (shots.length ? panel("Screenshot", shots.join("")) : "");
-  return html.replace(full, `${heading}<div class="evd-switch">${panels}</div>`);
+  return html.replace(full, () => `${heading}<div class="evd-switch">${panels}</div>`);
 }
 
 /**
