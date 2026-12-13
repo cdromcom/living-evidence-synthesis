@@ -1,24 +1,35 @@
 import Link from "next/link";
 import { getBestSupportedClaims, getCounts } from "@/lib/data";
-import NodeTypeBadge from "@/components/NodeTypeBadge";
-import { NODE_TYPE_LABELS } from "@/lib/ui";
+import { NODE_TYPE_LABELS, NODE_TYPE_PLURAL } from "@/lib/ui";
+
+// The project's overarching research question. Source: the `overarchingRQ`
+// frontmatter field that all 50 QUE files in the vault carry
+// (~/living-synthesis/sysrev/dgraph/questions/*.md), which links to
+// sysrev/indexes/QUE - How accurately, quickly and cost-effectively can AI
+// models evaluate scholarly work in benchmarks. The graph build does not carry
+// this field as data, so it is copied here; update it if the vault changes.
+const OVERARCHING_RQ =
+  "How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks?";
 
 export default function HomePage() {
   const counts = getCounts();
   const bestSupported = getBestSupportedClaims(6);
-  const statTiles: { type: keyof typeof counts; description: string }[] = [
-    { type: "QUE", description: "Open questions the corpus addresses" },
-    { type: "CLM", description: "Generalizations across evidence" },
-    { type: "EVD", description: "Single-source observations" },
-    { type: "CVT", description: "Caveats qualifying evidence" },
-    { type: "SRC", description: "Source papers included" },
-  ];
+  const statTypes: (keyof typeof counts)[] = ["QUE", "CLM", "EVD", "CVT", "SRC"];
 
   return (
     <main id="main-content" tabIndex={-1} className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
-      <section className="max-w-3xl">
-        <h1 className="text-4xl font-semibold leading-[1.1] tracking-[-0.025em] sm:text-5xl">
-          How well can AI models evaluate scholarly research?
+      <section className="max-w-5xl">
+        {/* The question is long: 32 px on phones keeps it to four lines, and
+            "cost-effectively" never splits at its hyphen. */}
+        <h1 className="text-[32px] font-semibold leading-[1.1] tracking-[-0.025em] text-balance sm:text-5xl">
+          {OVERARCHING_RQ.split("cost-effectively").map((part, i) =>
+            i === 0 ? part : (
+              <span key={i}>
+                <span className="whitespace-nowrap">cost-effectively</span>
+                {part}
+              </span>
+            ),
+          )}
         </h1>
         <div className="mt-8 flex flex-wrap gap-3">
           {/* No prefetch: /graph loads the whole graph (about 4 MB). */}
@@ -45,16 +56,14 @@ export default function HomePage() {
         <p className="mt-1 text-sm text-muted-ink">
           Each level supports the one before it: evidence backs claims, claims answer questions, and caveats qualify evidence.
         </p>
-        <ul className="mt-4 grid grid-cols-2 border-y border-border sm:grid-cols-5">
-          {statTiles.map(({ type, description }) => (
-            <li key={type} className="border-b border-border odd:border-r sm:border-b-0 sm:border-r sm:last:border-r-0">
-              <Link
-                href={`/nodes?type=${type}`}
-                className="block h-full px-4 py-4 transition-colors hover:bg-secondary-surface"
-              >
-                <NodeTypeBadge type={type} plural />
-                <div className="mt-3 font-heading text-4xl font-semibold leading-none">{counts[type]}</div>
-                <div className="mt-2 text-sm text-muted-ink">{description}</div>
+        <ul className="mt-5 flex flex-wrap gap-x-6 gap-y-2 sm:gap-x-10">
+          {statTypes.map((type) => (
+            <li key={type}>
+              <Link href={`/nodes?type=${type}`} className="group flex items-baseline gap-2">
+                <span className="font-heading text-[32px] font-semibold leading-none">{counts[type]}</span>
+                <span className="text-[15px] text-muted-ink group-hover:text-ink group-hover:underline">
+                  {NODE_TYPE_PLURAL[type].toLowerCase()}
+                </span>
               </Link>
             </li>
           ))}
@@ -69,30 +78,22 @@ export default function HomePage() {
           Ranked by the number of distinct supporting evidence nodes, not by study quality. Several evidence nodes can come
           from the same paper.
         </p>
-        <ol className="mt-4 space-y-3">
+        <ol className="mt-4 border-t border-border">
           {bestSupported.map(({ node, supportCount }, idx) => (
-            <li key={node.id}>
-              <Link
-                href={`/nodes/${node.id}`}
-                className="flex items-start gap-4 rounded-lg border border-border bg-card p-4 transition-colors hover:border-forest/40"
-              >
-                <span className="mono w-6 shrink-0 pt-0.5 text-right text-muted-ink">
-                  {idx + 1}
+            <li key={node.id} className="flex gap-2 border-b border-border py-2.5 text-[17px] leading-normal">
+              <span className="mono w-6 shrink-0 pt-0.5 text-[15px] text-muted-ink">{idx + 1}.</span>
+              <span className="min-w-0">
+                <Link href={`/nodes/${node.id}`} className="hover:text-forest hover:underline">
+                  {node.title}
+                </Link>{" "}
+                {/* On phones the ID and count drop to their own line under the title. */}
+                <span className="block text-[15px] text-muted-ink sm:ml-1 sm:inline sm:whitespace-nowrap">
+                  <span className="mono" title={`${NODE_TYPE_LABELS[node.type]} node ${node.id}`}>
+                    {node.id}
+                  </span>{" "}
+                  · {supportCount} evidence
                 </span>
-                <div className="min-w-0 flex-1">
-                  <div className="mb-1 flex items-center gap-2">
-                    <NodeTypeBadge type={node.type} />
-                    <span className="mono text-xs text-muted-ink" title={`${NODE_TYPE_LABELS[node.type]} node ${node.id}`}>
-                      {node.id}
-                    </span>
-                    {/* In the badge row, so the title keeps the card's full width on phones. */}
-                    <span className="mono ml-auto shrink-0 rounded-full bg-accent-wash px-2.5 py-1 text-xs font-semibold text-forest">
-                      {supportCount} evidence
-                    </span>
-                  </div>
-                  <p className="font-medium leading-normal">{node.title}</p>
-                </div>
-              </Link>
+              </span>
             </li>
           ))}
         </ol>
