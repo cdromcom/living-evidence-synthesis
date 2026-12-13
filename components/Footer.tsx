@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { ShortcutsHint } from "./KeyboardShortcuts";
 
 const METHOD_SOURCE_URL =
   "https://github.com/oasisresearchlab/language-and-health-open-synthesis/tree/review-app-prototype/discourse-extraction";
@@ -60,6 +61,7 @@ export default function Footer() {
             <GithubIcon className="h-3.5 w-3.5" />
             Suggest Edit<span className="sr-only"> (GitHub issues, opens in a new tab)</span>
           </a>
+          <ShortcutsHint className="py-0.5" />
         </nav>
       </div>
     </footer>

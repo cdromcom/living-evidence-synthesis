@@ -9,6 +9,9 @@ import type { ForceGraphMethods, ForceGraphProps } from "react-force-graph-2d";
 import type { GraphNode, GraphEdge, NodeType, ReproducibilityRisk, EvaluativeTask } from "@/lib/data";
 import NodeTypeBadge from "./NodeTypeBadge";
 import NodeTypeIcon from "./NodeTypeIcon";
+import Kbd, { shouldIgnoreShortcut } from "./Kbd";
+import { ShortcutsHint } from "./KeyboardShortcuts";
+import { forceCollide } from "d3-force";
 import {
   NODE_TYPE_ORDER,
   NODE_TYPE_LABELS,
@@ -96,6 +99,12 @@ function linkEndpointId(end: string | FGNode): string {
   return typeof end === "string" ? end : end.id;
 }
 
+// Force-layout spacing; see the effect that applies these in GraphExplorer.
+const GRAPH_CHARGE = -70;
+const GRAPH_CHARGE_RANGE = 400;
+const GRAPH_LINK_DISTANCE = 42;
+const GRAPH_COLLIDE_GAP = 4;
+
 function nodeRadius(node: { degree: number }): number {
   return 4 + Math.min(10, Math.sqrt(node.degree || 1) * 1.6);
 }
@@ -112,6 +121,16 @@ const NODE_TYPE_SHAPE: Record<NodeType, DotShape> = {
   EVD: "circle",
   CVT: "triangle",
   SRC: "ring",
+};
+
+// Chip icon colour: the darker -fg shade of each dot colour, at least 4.8:1 on the
+// chip in light and dark themes (the plain dot colours fall to 2.3:1 on white).
+const NODE_TYPE_ICON_VAR: Record<NodeType, string> = {
+  QUE: "var(--color-node-question-fg)",
+  CLM: "var(--color-node-claim-fg)",
+  EVD: "var(--color-node-evidence-fg)",
+  CVT: "var(--color-node-caveat-fg)",
+  SRC: "var(--color-node-source-fg)",
 };
 
 /** Traces one dot shape centred on (x, y) with "radius" r; the caller fills or strokes it. */
@@ -364,7 +383,7 @@ function CheckboxDropdown({
             : "border-border bg-card text-ink hover:bg-muted-surface"
         }`}
       >
-        {open ? `Hide ${label.toLowerCase()}` : `Choose ${label.toLowerCase()}`}
+        {label}
         {selected.size > 0 && <span className="mono">({selected.size} on)</span>}
         <span aria-hidden className="text-xs">{open ? "▴" : "▾"}</span>
       </button>
@@ -501,7 +520,7 @@ export default function GraphExplorer({
   }
   const graphHeight = measuredHeight || undefined;
   // Below the lg breakpoint the panel is an overlay over the canvas, opened by
-  // the "Filters and help" button; at lg and wider it is always shown.
+  // the "Filters" button; at lg and wider it is always shown.
   const [panelOpen, setPanelOpen] = useState(false);
 
   // Panel width is draggable. Kept in localStorage so the choice survives
@@ -781,16 +800,6 @@ export default function GraphExplorer({
     });
   }
 
-  useEffect(() => {
-    function onKey(e: KeyboardEvent) {
-      if (e.key !== "Escape") return;
-      selectNode(null);
-      setPanelOpen(false);
-    }
-    window.addEventListener("keydown", onKey);
-    return () => window.removeEventListener("keydown", onKey);
-  }, []);
-
   // Lets the global search palette (⌘K) preview a node in place when
   // already on /graph, instead of navigating away and losing state.
   // Widens the current filters if needed so the requested node is guaranteed
@@ -810,6 +819,29 @@ export default function GraphExplorer({
     window.addEventListener(GRAPH_SELECT_NODE_EVENT, onExternalSelect);
     return () => window.removeEventListener(GRAPH_SELECT_NODE_EVENT, onExternalSelect);
   }, [nodes]);
+
+  // Layout spacing (JP, 2026-12-13: dots too close together). Before: the
+  // library defaults, charge -30, link distance 30, no collision force.
+  // The force-graph instance appears only after the dynamic import loads, so
+  // this waits for it, then sets the forces once; they persist across filter changes.
+  useEffect(() => {
+    let raf = 0;
+    let tries = 0;
+    const apply = () => {
+      const fg = fgRef.current;
+      if (!fg) {
+        // About 10 s at 60 fps; past that the graph module failed to load.
+        if (++tries < 600) raf = requestAnimationFrame(apply);
+        return;
+      }
+      fg.d3Force("charge")?.strength(GRAPH_CHARGE).distanceMax(GRAPH_CHARGE_RANGE);
+      fg.d3Force("link")?.distance(GRAPH_LINK_DISTANCE);
+      fg.d3Force("collide", forceCollide<FGNode>((n) => nodeRadius(n) + GRAPH_COLLIDE_GAP));
+      fg.d3ReheatSimulation();
+    };
+    apply();
+    return () => cancelAnimationFrame(raf);
+  }, []);
 
   function zoomToFit() {
     fgRef.current?.zoomToFit(400, 48);
@@ -833,6 +865,31 @@ export default function GraphExplorer({
     hasAutoFittedRef.current = true;
     zoomToFit();
   }
+
+  // Graph shortcuts, also listed in the "?" panel (components/KeyboardShortcuts.tsx).
+  // Added once: every handler called here only uses state setters and refs.
+  useEffect(() => {
+    function onKey(e: KeyboardEvent) {
+      if (e.key === "Escape") {
+        // A dialog (search or shortcuts) closes first and marks the key handled;
+        // the preview stays open.
+        if (e.defaultPrevented || document.querySelector('[role="dialog"][aria-modal="true"]')) return;
+        selectNode(null);
+        setPanelOpen(false);
+        return;
+      }
+      if (shouldIgnoreShortcut(e)) return;
+      const key = e.key.toLowerCase();
+      if (key === "f" && e.shiftKey) toggleFullscreen();
+      else if (key === "f") zoomToFit();
+      else if (key === "r" && !e.shiftKey) resetAllFilters();
+      else if (/^[1-5]$/.test(e.key)) toggleType(NODE_TYPE_ORDER[Number(e.key) - 1]);
+      else return;
+      e.preventDefault();
+    }
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, []);
 
   // Short "phrase" labels, not full titles — keeps individual labels small
   // enough that the collision check below can actually fit several at once.
@@ -1028,126 +1085,99 @@ export default function GraphExplorer({
 
   // When a preview opens, move keyboard focus to its title so screen-reader and
   // keyboard users land in the content that just replaced the filters.
-  const typesHeadingRef = useRef<HTMLHeadingElement>(null);
+  const typesGroupRef = useRef<HTMLDivElement>(null);
   const previewHeadingRef = useRef<HTMLHeadingElement>(null);
   useEffect(() => {
     if (selectedId) previewHeadingRef.current?.focus({ preventScroll: true });
   }, [selectedId]);
 
-  const chipClass = (on: boolean) =>
-    `inline-flex items-center gap-1.5 rounded-full border px-3 py-1 text-xs font-semibold transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest ${
-      on ? "border-forest bg-forest text-paper" : "border-border bg-card text-ink hover:bg-muted-surface"
+  // Type chips (JP, 2026-12-13): no fill. The icon carries the type's dot colour, so
+  // the chips double as the colour key. A hidden type gets a dashed border and grey
+  // icon and text; aria-pressed carries the same state for screen readers.
+  const typeChipClass = (on: boolean) =>
+    `inline-flex items-center gap-1 rounded-full border bg-card py-1 pl-2 pr-1 text-xs font-semibold transition-colors hover:bg-muted-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest ${
+      on ? "border-muted-ink/60 text-ink" : "border-dashed border-muted-ink/70 text-muted-ink"
     }`;
   const plainButtonClass =
-    "rounded-full border border-border bg-card px-3 py-1 text-xs font-semibold text-ink hover:bg-muted-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest";
+    "inline-flex items-center gap-1.5 rounded-full border border-border bg-card px-3 py-1 text-xs font-semibold text-ink hover:bg-muted-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest";
   const overlayButtonClass =
     "flex h-8 w-8 items-center justify-center rounded-md border border-muted-ink/70 bg-card text-ink shadow-sm transition-colors hover:border-forest/50 hover:text-forest focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest";
-  const sectionHeading = "text-xs font-semibold text-ink";
-  const helpText = "mt-2 text-xs leading-relaxed text-muted-ink";
+  // Shown on hover and on keyboard focus of the overlay button it belongs to.
+  const tooltipClass =
+    "pointer-events-none absolute bottom-full right-0 mb-2 flex items-center gap-2 whitespace-nowrap rounded-md border border-border bg-card px-2.5 py-1.5 text-xs font-semibold text-ink opacity-0 shadow-md transition-opacity duration-100 group-hover:opacity-100 group-has-[:focus-visible]:opacity-100";
 
   const filtersAndHelp = (
-    <div className="space-y-6">
-      <section aria-labelledby="graph-types-heading">
-        <h2 id="graph-types-heading" ref={typesHeadingRef} tabIndex={-1} className={`${sectionHeading} outline-none`}>
-          Node types
-        </h2>
-        <div className="mt-2 flex flex-wrap gap-2">
-          {NODE_TYPE_ORDER.map((t) => (
+    <div className="space-y-4">
+      <div
+        ref={typesGroupRef}
+        role="group"
+        aria-label="Node types"
+        tabIndex={-1}
+        className="flex flex-wrap gap-1.5 outline-none"
+      >
+        {NODE_TYPE_ORDER.map((t, i) => {
+          const on = typeFilter.has(t);
+          return (
             <button
               key={t}
               type="button"
               onClick={() => toggleType(t)}
-              aria-pressed={typeFilter.has(t)}
-              title={NODE_TYPE_LABELS[t]}
-              className={chipClass(typeFilter.has(t))}
+              aria-pressed={on}
+              aria-keyshortcuts={String(i + 1)}
+              className={typeChipClass(on)}
             >
               {DOT_STYLE === "shape" && <ShapeGlyph shape={NODE_TYPE_SHAPE[t]} />}
-              <NodeTypeIcon type={t} />
-              {NODE_TYPE_PLURAL[t]}
-            </button>
-          ))}
-        </div>
-        {DOT_STYLE === "color" && (
-          // The dots on the canvas stay coloured by type (option A), so this one
-          // line is the only place the colours are explained.
-          <p className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-muted-ink">
-            <span>Dot colors:</span>
-            {NODE_TYPE_ORDER.map((t) => (
-              <span key={t} className="inline-flex items-center gap-1">
-                <span aria-hidden="true" className="h-2.5 w-2.5 shrink-0 rounded-full" style={{ background: NODE_TYPE_DOT_VAR[t] }} />
-                {NODE_TYPE_LABELS[t]}
+              <span style={{ color: on ? NODE_TYPE_ICON_VAR[t] : undefined }} className="inline-flex">
+                <NodeTypeIcon type={t} />
               </span>
-            ))}
-          </p>
-        )}
-        <p className={helpText}>
-          {DOT_STYLE === "shape" ? "Dot shape = node type; dot size" : "Dot size"} = number of connections. Click a chip to show or hide that type.
-        </p>
-      </section>
+              {NODE_TYPE_PLURAL[t]}
+              <Kbd className="ml-0.5 !px-1 !py-0">{i + 1}</Kbd>
+            </button>
+          );
+        })}
+      </div>
 
-      <section aria-labelledby="graph-trust-heading">
-        <h2 id="graph-trust-heading" className={sectionHeading}>Trust signals</h2>
-        <div className="mt-2">
-          <CheckboxDropdown
-            label="Trust signals"
-            options={TRUST_SIGNAL_OPTIONS.map((o) => ({ key: o.key, label: o.label, group: o.group }))}
-            selected={trustSignalFilter}
-            onToggle={toggleTrustSignal}
-            onClear={clearTrustSignalFilter}
-          />
-        </div>
-        <p className={helpText}>
-          Filters by the same Openness, Rigor and Integrity signals shown on each source page. Check any box to
-          show nodes matching at least one.
-        </p>
-      </section>
-
-      <section aria-labelledby="graph-task-heading">
-        <h2 id="graph-task-heading" className={sectionHeading}>Evaluative task</h2>
-        <div className="mt-2">
-          <CheckboxDropdown
-            label="Evaluative tasks"
-            options={TASK_ORDER.map((t) => ({ key: t, label: TASK_LABELS[t], group: TASK_GROUPS[t] }))}
-            selected={taskFilter}
-            onToggle={(key) => toggleTask(key as EvaluativeTask)}
-            onClear={clearTaskFilter}
-          />
-        </div>
-        <p className={helpText}>
-          Filters nodes by what capability the finding is <em>about</em> (for example
-          risk-of-bias assessment or novelty assessment), not by how trustworthy that finding is.
-        </p>
-      </section>
-
-      <section aria-labelledby="graph-status-heading">
-        <h2 id="graph-status-heading" className={sectionHeading}>Curation status</h2>
+      <div className="flex flex-wrap gap-2">
+        <CheckboxDropdown
+          label="Trust signals"
+          options={TRUST_SIGNAL_OPTIONS.map((o) => ({ key: o.key, label: o.label, group: o.group }))}
+          selected={trustSignalFilter}
+          onToggle={toggleTrustSignal}
+          onClear={clearTrustSignalFilter}
+        />
+        <CheckboxDropdown
+          label="Evaluative tasks"
+          options={TASK_ORDER.map((t) => ({ key: t, label: TASK_LABELS[t], group: TASK_GROUPS[t] }))}
+          selected={taskFilter}
+          onToggle={(key) => toggleTask(key as EvaluativeTask)}
+          onClear={clearTaskFilter}
+        />
         <select
           value={statusFilter}
           onChange={(e) => changeStatusFilter(e.target.value)}
-          aria-labelledby="graph-status-heading"
-          className="mt-2 rounded-full border border-border bg-card px-3 py-1 text-xs text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest"
+          aria-label="Curation status"
+          className="rounded-full border border-border bg-card px-3 py-1 text-xs text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest"
         >
           <option value="all">All statuses</option>
           {statuses.map((s) => (
             <option key={s} value={s}>
-              {s}
+              Status: {s}
             </option>
           ))}
         </select>
-        <p className={helpText}>Shows only nodes at one stage of review by the curators.</p>
-      </section>
+      </div>
 
       <div>
         <div className="flex flex-wrap gap-2">
-          <button type="button" onClick={resetAllFilters} className={plainButtonClass}>
+          <button type="button" onClick={resetAllFilters} aria-keyshortcuts="R" className={plainButtonClass}>
             Reset filters
+            <Kbd>R</Kbd>
           </button>
           <button
             type="button"
             onClick={() => setShowNodeList((v) => !v)}
             aria-expanded={showNodeList}
             aria-controls="graph-node-list"
-            title="Browse and select nodes as a list, keyboard accessible"
             className={plainButtonClass}
           >
             {showNodeList ? "Hide node list" : "Node list"}
@@ -1188,27 +1218,7 @@ export default function GraphExplorer({
         </p>
       </div>
 
-      <section aria-labelledby="graph-tips-heading">
-        <h2 id="graph-tips-heading" className={sectionHeading}>Using the graph</h2>
-        <ul className="mt-2 list-disc space-y-1.5 pl-4 text-xs leading-relaxed text-muted-ink">
-          <li>Click a node to open its page (Cmd/Ctrl-click: new tab).</li>
-          <li>Shift-click a node to preview it here without leaving the graph.</li>
-          <li>Hover a node to highlight it and its direct connections.</li>
-          <li>In a preview, “Focus this neighborhood” isolates a node and its connections to cut clutter.</li>
-          <li>Drag nodes to rearrange; scroll or pinch to zoom; the fit-to-view icon over the canvas re-centers.</li>
-          <li>
-            Press <kbd className="mono rounded border border-border bg-muted-surface px-1 py-0.5 text-xs">⌘K</kbd>{" "}
-            (or Ctrl+K) any time to search all nodes by title, tag, or id.
-          </li>
-        </ul>
-        <p className="mt-3 text-xs text-muted-ink">
-          Prefer a plain list?{" "}
-          <Link href="/nodes" className="text-forest">
-            Browse all nodes
-          </Link>
-          .
-        </p>
-      </section>
+      <ShortcutsHint className="text-xs" />
     </div>
   );
 
@@ -1219,11 +1229,13 @@ export default function GraphExplorer({
         onClick={() => {
           selectNode(null);
           // The preview unmounts; put keyboard focus back at the top of the filters.
-          requestAnimationFrame(() => typesHeadingRef.current?.focus({ preventScroll: false }));
+          requestAnimationFrame(() => typesGroupRef.current?.focus({ preventScroll: false }));
         }}
+        aria-keyshortcuts="Escape"
         className="mb-4 flex items-center gap-1 text-xs font-semibold text-forest hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest"
       >
         <span aria-hidden>←</span> Back to filters
+        <Kbd className="ml-1">Esc</Kbd>
       </button>
       <NodeTypeBadge type={selectedNode.type} />
       <h2
@@ -1399,13 +1411,20 @@ export default function GraphExplorer({
           aria-controls="graph-panel"
           className="absolute left-3 top-3 z-30 rounded-full border border-muted-ink/70 bg-card px-3 py-1 text-xs font-semibold text-ink shadow-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest lg:hidden"
         >
-          {panelOpen ? "Close filters and help" : "Filters and help"}
+          {panelOpen ? "Close filters" : "Filters"}
         </button>
 
         {/* Over the canvas rather than in the panel: they belong to the graph.
             Bottom-right keeps them clear of the node tooltip, which follows the cursor. */}
         <div className={`absolute bottom-3 right-3 z-10 items-center gap-1.5 ${panelOpen ? "hidden lg:flex" : "flex"}`}>
-          <button type="button" onClick={zoomToFit} title="Fit to view" className={overlayButtonClass}>
+          <span className="group relative">
+          <button
+            type="button"
+            onClick={zoomToFit}
+            aria-describedby="graph-fit-tip"
+            aria-keyshortcuts="F"
+            className={overlayButtonClass}
+          >
             <span className="sr-only">Fit the whole graph in view</span>
             <svg
               width="15"
@@ -1423,11 +1442,17 @@ export default function GraphExplorer({
               <path d="M9.5 9.5l-4-4M14.5 9.5l4-4M9.5 14.5l-4 4M14.5 14.5l4 4" />
             </svg>
           </button>
+          <span role="tooltip" id="graph-fit-tip" className={tooltipClass}>
+            Fit to view <Kbd>F</Kbd>
+          </span>
+          </span>
+          <span className="group relative">
           <button
             type="button"
             onClick={toggleFullscreen}
             aria-pressed={isFullscreen}
-            title={isFullscreen ? "Exit full screen" : "Full screen"}
+            aria-describedby="graph-fullscreen-tip"
+            aria-keyshortcuts="Shift+F"
             className={overlayButtonClass}
           >
             <span className="sr-only">{isFullscreen ? "Exit full screen" : "View the graph full screen"}</span>
@@ -1449,6 +1474,11 @@ export default function GraphExplorer({
               )}
             </svg>
           </button>
+          <span role="tooltip" id="graph-fullscreen-tip" className={tooltipClass}>
+            {isFullscreen ? "Exit full screen" : "Full screen"} <Kbd>Shift</Kbd>
+            <Kbd>F</Kbd>
+          </span>
+          </span>
         </div>
       </div>
 
@@ -1474,7 +1504,7 @@ export default function GraphExplorer({
 
       <aside
         id="graph-panel"
-        aria-label="Graph filters and help"
+        aria-label="Graph filters"
         className={`${
           panelOpen ? "absolute inset-0 z-20 block pt-14" : "hidden"
         } min-h-0 min-w-0 overflow-y-auto bg-paper px-4 pb-6 lg:static lg:z-auto lg:block lg:px-5 lg:pt-5`}

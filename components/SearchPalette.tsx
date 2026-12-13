@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState } from "react";
+import { createPortal } from "react-dom";
 import { useRouter, usePathname } from "next/navigation";
 import type Fuse from "fuse.js";
 import { Search, X } from "lucide-react";
@@ -8,6 +9,7 @@ import { GRAPH_SELECT_NODE_EVENT } from "@/lib/ui";
 import { loadSearchIndex, type SearchIndexEntry as Entry } from "@/lib/searchIndex";
 import type { NodeType } from "@/lib/data-shared";
 import NodeTypeBadge from "./NodeTypeBadge";
+import { useModKey } from "./Kbd";
 
 const MAX_RESULTS = 8;
 // Singular and plural, in the site's usual type order (question to source).
@@ -57,6 +59,7 @@ export default function SearchPalette() {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
   const [query, setQuery] = useState("");
+  const mod = useModKey();
   const inputRef = useRef<HTMLInputElement>(null);
   const panelRef = useRef<HTMLDivElement>(null);
   // The element that had focus before the dialog opened; focus returns there on close.
@@ -80,6 +83,8 @@ export default function SearchPalette() {
     function onKeyDown(e: KeyboardEvent) {
       if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") {
         e.preventDefault();
+        // One dialog at a time: not over the keyboard shortcuts panel.
+        if (document.querySelector('[aria-labelledby="shortcuts-title"]')) return;
         // Functional update (not the closed-over `open`) since this listener
         // is registered once at mount and never re-registered — resetting
         // the query lives here, inside the event handler, rather than an
@@ -96,7 +101,11 @@ export default function SearchPalette() {
           return next;
         });
       }
-      if (e.key === "Escape") setOpen(false);
+      if (e.key === "Escape") {
+        // Marks the key handled so the graph keeps its preview open.
+        if (document.querySelector('[aria-label="Search nodes"][role="dialog"]')) e.preventDefault();
+        setOpen(false);
+      }
     }
     window.addEventListener("keydown", onKeyDown);
     return () => window.removeEventListener("keydown", onKeyDown);
@@ -193,11 +202,11 @@ export default function SearchPalette() {
         <Search className="h-3.5 w-3.5" aria-hidden />
         <span className="hidden sm:inline">Search</span>
         <kbd className="mono rounded border border-border bg-muted-surface px-1.5 py-0.5 text-xs text-muted-ink">
-          ⌘K
+          {mod === "⌘" ? "⌘K" : "Ctrl K"}
         </kbd>
       </button>
 
-      {open && (
+      {open && createPortal(
         <div
           role="dialog"
           aria-modal="true"
@@ -289,6 +298,9 @@ export default function SearchPalette() {
             </ul>
           </div>
         </div>
+      ,
+        // In full screen only the fullscreen element is painted, so the dialog goes inside it.
+        (document.fullscreenElement as HTMLElement | null) ?? document.body
       )}
     </>
   );
