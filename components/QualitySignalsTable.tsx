@@ -79,11 +79,16 @@ function Rows({ rows, groupKey }: { rows: SignalRow[]; groupKey: string }) {
           <tr
             key={row.label}
             onClick={rail ? (e) => open(e.currentTarget.querySelector("button")) : undefined}
-            className={`border-t border-border/70 ${rail ? "cursor-pointer hover:bg-secondary-surface" : ""} ${
-              selected ? "bg-forest/10 shadow-[inset_3px_0_0_var(--color-forest)]" : ""
+            className={`border-t border-border/70 ${rail ? "cursor-pointer" : ""} ${
+              selected
+                ? "bg-forest/20 shadow-[inset_3px_0_0_var(--color-forest)]"
+                : rail
+                  ? "hover:bg-secondary-surface"
+                  : ""
             }`}
           >
-            <th scope="row" className="py-[3px] pl-1 pr-2 text-left align-baseline font-normal text-ink/90">              {row.scale && row.current ? (
+            <th scope="row" className="py-[3px] pl-1 pr-2 text-left align-baseline font-normal text-ink/90">
+              {row.scale && row.current ? (
                 <ScaleTooltip
                   scale={row.scale}
                   current={row.current}

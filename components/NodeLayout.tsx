@@ -1,6 +1,6 @@
 "use client";
 
-import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from "react";
+import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
 import { SignalDetailBody } from "@/components/QualitySignalDetail";
 import type { RowDetail } from "@/lib/qualitySignalDetail";
 import type { RailTable } from "@/lib/markdown";
@@ -19,7 +19,7 @@ export type RailRow = {
   detail?: RowDetail;
 };
 
-type Panel = { kind: "row"; row: RailRow; trigger: HTMLElement | null } | { kind: "tables"; target: string };
+type Panel = { kind: "row"; row: RailRow; trigger: HTMLElement | null } | { kind: "tables"; target: string; trigger: HTMLElement | null };
 
 type RailApi = { selectedKey: string | null; openRow: (row: RailRow, trigger: HTMLElement | null) => void };
 
@@ -34,6 +34,7 @@ const MIN = 256; // 16rem
 const READING_MIN = 448; // 28rem left for the reading column
 const STEP = 32;
 const STORE = "lives-rail-width";
+const NARROW = "(max-width: 63.99rem)"; // below Tailwind lg
 
 /** Rows of the three tables, found by id, with the table's column names. */
 function indexTables(tables: RailTable[]) {
@@ -102,12 +103,33 @@ export default function NodeLayout({
   }, []);
 
   const openRow = useCallback((row: RailRow, trigger: HTMLElement | null) => setPanel({ kind: "row", row, trigger }), []);
+  // Focus goes back to what opened the panel (a row or a link), or to the
+  // reading column when it was opened from the address bar.
   const close = useCallback(() => {
-    setPanel((p) => {
-      if (p?.kind === "row") p.trigger?.focus({ preventScroll: true });
-      return null;
-    });
-  }, []);
+    const back = panel?.trigger ?? document.getElementById("main-content");
+    setPanel(null);
+    back?.focus({ preventScroll: true });
+  }, [panel]);
+
+  // Below lg the panel is a modal bottom sheet.
+  const narrow = useSyncExternalStore(
+    (cb) => {
+      const mq = window.matchMedia(NARROW);
+      mq.addEventListener("change", cb);
+      return () => mq.removeEventListener("change", cb);
+    },
+    () => window.matchMedia(NARROW).matches,
+    () => false
+  );
+  const sheet = narrow && panel !== null;
+  useEffect(() => {
+    if (!sheet) return;
+    const prev = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    return () => {
+      document.body.style.overflow = prev;
+    };
+  }, [sheet]);
 
   // Links to a table or a table row (#tripod-llm-reporting, #qa-data-leakage)
   // open the sidebar on that table, on page load and on click.
@@ -116,7 +138,7 @@ export default function NodeLayout({
     const owns = (id: string) => tables.some((t) => t.id === id) || index.ids.has(id);
     const fromHash = () => {
       const id = decodeURIComponent(location.hash.slice(1));
-      if (id && owns(id)) setPanel({ kind: "tables", target: id });
+      if (id && owns(id)) setPanel({ kind: "tables", target: id, trigger: null });
     };
     fromHash();
     const onClick = (e: MouseEvent) => {
@@ -127,7 +149,7 @@ export default function NodeLayout({
       if (url.pathname !== location.pathname || !id || !owns(id)) return;
       e.preventDefault();
       history.replaceState(null, "", `#${id}`);
-      setPanel({ kind: "tables", target: id });
+      setPanel({ kind: "tables", target: id, trigger: a as HTMLElement });
     };
     window.addEventListener("hashchange", fromHash);
     document.addEventListener("click", onClick);
@@ -142,30 +164,47 @@ export default function NodeLayout({
     if (!panel) return;
     closeRef.current?.focus({ preventScroll: true });
     const el = panel.kind === "tables" ? document.getElementById(panel.target) : null;
-    if (el) {
-      const det = el.closest("details");
-      if (det) det.open = true;
+    const body = bodyRef.current;
+    if (el && body) {
+      for (let d = el.closest("details"); d; d = d.parentElement?.closest("details") ?? null) d.open = true;
       el.classList.add("rail-target");
-      el.scrollIntoView({ block: "center" });
+      // Scroll the sidebar only, not the page.
+      const offset = el.getBoundingClientRect().top - body.getBoundingClientRect().top;
+      body.scrollTop += offset - body.clientHeight / 3;
     } else {
-      bodyRef.current?.scrollTo({ top: 0 });
+      body?.scrollTo({ top: 0 });
     }
-    const onKey = (e: KeyboardEvent) => {
-      if (e.key === "Escape") close();
-    };
-    document.addEventListener("keydown", onKey);
-    return () => {
-      document.removeEventListener("keydown", onKey);
-      el?.classList.remove("rail-target");
-    };
-  }, [panel, close]);
+    return () => el?.classList.remove("rail-target");
+  }, [panel]);
+
+  // Escape (when focus is in the panel) closes it; on phones Tab stays in the sheet.
+  const onPanelKey = (e: React.KeyboardEvent<HTMLDivElement>) => {
+    if (e.key === "Escape" && !e.defaultPrevented) {
+      e.preventDefault();
+      close();
+    } else if (e.key === "Tab" && sheet) {
+      const items = [...e.currentTarget.querySelectorAll<HTMLElement>('a[href], button:not([disabled]), summary, [tabindex]:not([tabindex="-1"])')].filter(
+        (x) => x.checkVisibility()
+      );
+      if (items.length === 0) return;
+      const first = items[0];
+      const last = items[items.length - 1];
+      if (e.shiftKey && document.activeElement === first) {
+        e.preventDefault();
+        last.focus();
+      } else if (!e.shiftKey && document.activeElement === last) {
+        e.preventDefault();
+        first.focus();
+      }
+    }
+  };
 
   // Drag the left edge to resize; double-click resets.
   const onPointerDown = (e: React.PointerEvent<HTMLDivElement>) => {
     e.preventDefault();
-    const aside = e.currentTarget.parentElement as HTMLElement;
-    const right = aside.getBoundingClientRect().right;
-    e.currentTarget.setPointerCapture(e.pointerId);
+    const handle = e.currentTarget;
+    const right = (handle.parentElement as HTMLElement).getBoundingClientRect().right;
+    handle.setPointerCapture(e.pointerId);
     const startX = e.clientX;
     let moved = false;
     const at = (x: number) => Math.min(Math.max(right - x, MIN), maxWidth);
@@ -174,14 +213,15 @@ export default function NodeLayout({
       if (moved) setWidth(at(ev.clientX));
     };
     const up = (ev: PointerEvent) => {
-      const t = e.target as HTMLElement;
-      t.removeEventListener("pointermove", move);
-      t.removeEventListener("pointerup", up);
+      handle.removeEventListener("pointermove", move);
+      handle.removeEventListener("pointerup", up);
+      handle.removeEventListener("pointercancel", up);
       // A click without a drag (e.g. half of a double-click) changes nothing.
       if (moved) setAndStore(at(ev.clientX));
     };
-    e.currentTarget.addEventListener("pointermove", move);
-    e.currentTarget.addEventListener("pointerup", up);
+    handle.addEventListener("pointermove", move);
+    handle.addEventListener("pointerup", up);
+    handle.addEventListener("pointercancel", up);
   };
   const onKeyDown = (e: React.KeyboardEvent) => {
     const d = { ArrowLeft: STEP, ArrowRight: -STEP, Home: maxWidth, End: -maxWidth }[e.key];
@@ -215,7 +255,20 @@ export default function NodeLayout({
         style={{ "--rail-w": `${shown}px` } as React.CSSProperties}
         className="grid grid-cols-[minmax(0,1fr)] gap-x-12 gap-y-10 lg:grid-cols-[minmax(0,44rem)_var(--rail-w)] lg:items-start lg:justify-between"
       >
-        <div className="min-w-0">{children}</div>
+        <div className="min-w-0">
+          {children}
+          {/* Printing keeps the three tables at the end of the page (without ids, so links still find the sidebar copy). */}
+          {tables.length > 0 && (
+            <div className="prose-node hidden print:block">
+              {tables.map((t) => (
+                <section key={t.id}>
+                  <h2>{t.title}</h2>
+                  <div dangerouslySetInnerHTML={{ __html: t.html.replace(/ id="[^"]*"/g, "") }} />
+                </section>
+              ))}
+            </div>
+          )}
+        </div>
         <aside aria-label="Review and linked nodes" className={`relative min-w-0 ${panel ? "lg:sticky lg:top-4" : ""}`}>
           <div
             role="separator"
@@ -234,9 +287,20 @@ export default function NodeLayout({
             <span className="h-full w-0.5 rounded-full bg-transparent transition-colors group-hover/edge:bg-ink/30 group-focus-visible/edge:bg-forest group-active/edge:bg-forest" />
           </div>
           <div className={panel ? "space-y-8 lg:hidden" : "space-y-8"}>{rail}</div>
+          {sheet && (
+            <button
+              type="button"
+              aria-label="Close the panel"
+              tabIndex={-1}
+              onClick={close}
+              className="fixed inset-0 z-40 cursor-default bg-black/30"
+            />
+          )}
           {panel && (
             <div
-              role="region"
+              role={sheet ? "dialog" : "region"}
+              aria-modal={sheet || undefined}
+              onKeyDown={onPanelKey}
               aria-label={row ? `Quality signal: ${row.label}` : "Quality tables"}
               className="text-sm leading-snug max-lg:fixed max-lg:inset-x-0 max-lg:bottom-0 max-lg:z-50 max-lg:max-h-[85dvh] max-lg:overflow-y-auto max-lg:rounded-t-xl max-lg:border-t max-lg:border-border max-lg:bg-paper max-lg:px-4 max-lg:pb-6 max-lg:shadow-2xl lg:max-h-[calc(100vh-2rem)] lg:overflow-y-auto"
               ref={bodyRef}

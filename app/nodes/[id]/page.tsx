@@ -105,8 +105,13 @@ export default async function NodeDetailPage({
       const base = `/nodes/${source.id}`;
       html = html
         .replace(new RegExp(`href="${base}#((?:qa-|tripod-|quality-)[^"]*)"`, "g"), 'href="#$1"')
-        .replace(new RegExp(`href="${base}"(>[^<]*TRIPOD-LLM table)`, "g"), 'href="#tripod-llm-reporting"$1')
-        .replace(new RegExp(`href="${base}"(>[^<]*[Qq]uality appraisal table)`, "g"), 'href="#quality-appraisal"$1');
+        // Links to the source page whose text names one of its tables.
+        .replace(/<a\b[^>]*>[\s\S]*?<\/a>/g, (a) => {
+          if (!a.includes(`href="${base}"`)) return a;
+          const text = a.replace(/<[^>]+>/g, "");
+          const id = /TRIPOD-LLM table/i.test(text) ? "tripod-llm-reporting" : /quality appraisal table/i.test(text) ? "quality-appraisal" : null;
+          return id ? a.replace(`href="${base}"`, `href="#${id}"`) : a;
+        });
     }
   }
   const toc = rendered.toc.filter((t) => !RAIL_TABLE_IDS.includes(t.id));
