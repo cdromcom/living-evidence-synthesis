@@ -5,6 +5,7 @@ import { useRouter, usePathname } from "next/navigation";
 import type Fuse from "fuse.js";
 import { Search, X } from "lucide-react";
 import { GRAPH_SELECT_NODE_EVENT, NODE_TYPE_CHIP_CLASS } from "@/lib/ui";
+import NodeTypeIcon from "./NodeTypeIcon";
 import { loadSearchIndex, type SearchIndexEntry as Entry } from "@/lib/searchIndex";
 import type { NodeType } from "@/lib/data-shared";
 import NodeTypeBadge from "./NodeTypeBadge";
@@ -19,19 +20,20 @@ const TYPE_NOUNS: Record<NodeType, [string, string]> = {
   SRC: ["source", "sources"],
 };
 
-/** Count per node type, in the site's type order, for the colour-coded chips. */
+/** Count per node type, in the site's type order, for the type chips. */
 function countByType(types: NodeType[]): [NodeType, number][] {
   const counts = new Map<NodeType, number>();
   for (const t of types) counts.set(t, (counts.get(t) ?? 0) + 1);
   return (Object.keys(TYPE_NOUNS) as NodeType[]).filter((t) => counts.get(t)).map((t) => [t, counts.get(t)!]);
 }
 
-/** e.g. "50 questions" "184 claims", each chip in its node type's colour. */
+/** e.g. "50 questions" "184 claims", each chip with its node type's icon. */
 function TypeCountChips({ counts }: { counts: [NodeType, number][] }) {
   return (
     <span className="inline-flex flex-wrap gap-1.5 align-middle">
       {counts.map(([t, n]) => (
-        <span key={t} className={`rounded-full px-2 py-0.5 text-xs font-semibold ${NODE_TYPE_CHIP_CLASS[t]}`}>
+        <span key={t} className={`inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-xs font-semibold ${NODE_TYPE_CHIP_CLASS}`}>
+          <NodeTypeIcon type={t} />
           {n} {TYPE_NOUNS[t][n === 1 ? 0 : 1]}
         </span>
       ))}
