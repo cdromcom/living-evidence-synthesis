@@ -1,5 +1,18 @@
 @import "tailwindcss";
 
+/* `dark:` follows the site's theme switch: data-theme="dark", or the system
+   setting when no theme has been chosen (the same rule as the tokens below). */
+@custom-variant dark {
+  &:where([data-theme="dark"], [data-theme="dark"] *) {
+    @slot;
+  }
+  @media (prefers-color-scheme: dark) {
+    &:where(:root:not([data-theme]), :root:not([data-theme]) *) {
+      @slot;
+    }
+  }
+}
+
 :root {
   --color-forest: #14532d;
   --color-paper: #f5f6f2;
@@ -31,31 +44,82 @@
   --color-node-source: #1e3a8a; /* dark blue */
   --color-node-ep: #7f1d1d; /* dark red */
   --color-node-artifact: #ce5555;
+
+  /* Text and graph-dot variants of the node colours; the same as the badge
+     colours in light mode, brighter in dark mode. */
+  --color-node-question-fg: var(--color-node-question);
+  --color-node-claim-fg: var(--color-node-claim);
+  --color-node-evidence-fg: var(--color-node-evidence);
+  --color-node-caveat-fg: var(--color-node-caveat);
+  --color-node-source-fg: var(--color-node-source);
+
+  --color-graph-link: rgba(107, 102, 96, 0.18);
+  --color-graph-link-strong: rgba(107, 102, 96, 0.85);
 }
 
 :root[data-theme="dark"] {
-  --color-forest: #4ade80;
-  --color-paper: #17130f;
-  --color-ink: #f5f1e8;
-  --color-card: #201a14;
-  --color-secondary-surface: #241e17;
-  --color-muted-surface: #221c16;
-  --color-accent-wash: #17251c;
-  --color-muted-ink: #a39c8f;
-  --color-border: #362e24;
+  /* GitHub-style neutral greys, from Primer primitives v11.10.1, theme
+     "dark dimmed" (the softer grey of GitHub Desktop's dark theme). Surfaces
+     are told apart by borders more than by fills. */
+  --color-forest: #57ab5a; /* fgColor-success */
+  --color-paper: #212830; /* bgColor-default */
+  --color-ink: #d1d7e0; /* fgColor-default */
+  --color-card: #212830; /* bgColor-default: cards are set off by their border */
+  --color-secondary-surface: #262c36; /* bgColor-muted */
+  --color-muted-surface: #262c36; /* bgColor-muted */
+  --color-accent-wash: #22312d; /* green tint like bgColor-success-muted, darkened so forest text keeps 4.5:1 */
+  --color-muted-ink: #9198a1; /* fgColor-muted */
+  --color-border: #3d444d; /* borderColor-default */
+  --color-destructive: #f47067; /* red-3 */
+
+  /* Node types: badges (white text) use the -emphasis step; text and graph
+     dots use the brighter -fg step so they read on the dark page. */
+  --color-node-question: #966600; /* bgColor-attention-emphasis */
+  --color-node-claim: #347d39; /* bgColor-success-emphasis */
+  --color-node-evidence: #c93c37; /* bgColor-danger-emphasis */
+  --color-node-caveat: #ae5622; /* bgColor-severe-emphasis */
+  --color-node-source: #316dca; /* bgColor-accent-emphasis */
+  --color-node-question-fg: #c69026; /* yellow-3 */
+  --color-node-claim-fg: #57ab5a; /* green-3 */
+  --color-node-evidence-fg: #f47067; /* red-3 */
+  --color-node-caveat-fg: #e0823d; /* orange-3 */
+  --color-node-source-fg: #539bf5; /* blue-3 */
+
+  --color-graph-link: rgba(145, 152, 161, 0.2); /* fgColor-muted */
+  --color-graph-link-strong: rgba(145, 152, 161, 0.85);
 }
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --color-forest: #4ade80;
-    --color-paper: #17130f;
-    --color-ink: #f5f1e8;
-    --color-card: #201a14;
-    --color-secondary-surface: #241e17;
-    --color-muted-surface: #221c16;
-    --color-accent-wash: #17251c;
-    --color-muted-ink: #a39c8f;
-    --color-border: #362e24;
+    /* GitHub-style neutral greys, from Primer primitives v11.10.1, theme
+       "dark dimmed" (the softer grey of GitHub Desktop's dark theme). Surfaces
+       are told apart by borders more than by fills. */
+    --color-forest: #57ab5a; /* fgColor-success */
+    --color-paper: #212830; /* bgColor-default */
+    --color-ink: #d1d7e0; /* fgColor-default */
+    --color-card: #212830; /* bgColor-default: cards are set off by their border */
+    --color-secondary-surface: #262c36; /* bgColor-muted */
+    --color-muted-surface: #262c36; /* bgColor-muted */
+    --color-accent-wash: #22312d; /* green tint like bgColor-success-muted, darkened so forest text keeps 4.5:1 */
+    --color-muted-ink: #9198a1; /* fgColor-muted */
+    --color-border: #3d444d; /* borderColor-default */
+    --color-destructive: #f47067; /* red-3 */
+
+    /* Node types: badges (white text) use the -emphasis step; text and graph
+       dots use the brighter -fg step so they read on the dark page. */
+    --color-node-question: #966600; /* bgColor-attention-emphasis */
+    --color-node-claim: #347d39; /* bgColor-success-emphasis */
+    --color-node-evidence: #c93c37; /* bgColor-danger-emphasis */
+    --color-node-caveat: #ae5622; /* bgColor-severe-emphasis */
+    --color-node-source: #316dca; /* bgColor-accent-emphasis */
+    --color-node-question-fg: #c69026; /* yellow-3 */
+    --color-node-claim-fg: #57ab5a; /* green-3 */
+    --color-node-evidence-fg: #f47067; /* red-3 */
+    --color-node-caveat-fg: #e0823d; /* orange-3 */
+    --color-node-source-fg: #539bf5; /* blue-3 */
+
+    --color-graph-link: rgba(145, 152, 161, 0.2); /* fgColor-muted */
+    --color-graph-link-strong: rgba(145, 152, 161, 0.85);
   }
 }
 
@@ -86,6 +150,17 @@
   --color-node-source: var(--color-node-source);
   --color-node-ep: var(--color-node-ep);
   --color-node-artifact: var(--color-node-artifact);
+  --color-node-question-fg: var(--color-node-question-fg);
+  --color-node-claim-fg: var(--color-node-claim-fg);
+  --color-node-evidence-fg: var(--color-node-evidence-fg);
+  --color-node-caveat-fg: var(--color-node-caveat-fg);
+  --color-node-source-fg: var(--color-node-source-fg);
+
+  /* Dark-mode text colours for status words (used as dark:text-dark-*),
+     Primer dark dimmed green-3, yellow-3, red-3: at least 4.9:1 on the page. */
+  --color-dark-success: #57ab5a;
+  --color-dark-attention: #c69026;
+  --color-dark-danger: #f47067;
 
   --font-heading: "Source Serif 4", Georgia, "Times New Roman", serif;
   --font-body: Inter, ui-sans-serif, system-ui, -apple-system, sans-serif;
@@ -369,24 +444,7 @@ h6 {
   margin-top: 0.05em;
 }
 
-/* Dark mode: the fixed accent colours below are too dark to read on a dark
-   card (about 2:1). Mix the title and icon halfway toward the ink colour,
-   which gives at least 5.9:1 on every callout background. */
-:root[data-theme="dark"] .callout-title {
-  color: color-mix(in srgb, var(--callout-accent) 50%, var(--color-ink));
-}
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) .callout-title {
-    color: color-mix(in srgb, var(--callout-accent) 50%, var(--color-ink));
-  }
-  :root:not([data-theme="light"]) .status-icon {
-    color: var(--color-muted-ink);
-  }
-}
-/* Same problem for the table status icons (fixed stone-600 on a dark card). */
-:root[data-theme="dark"] .status-icon {
-  color: var(--color-muted-ink);
-}
+/* Dark-mode callout and status-icon colours are set at the end of this file. */
 
 /* A callout's legend/definition-list content (used for the compliance-icon
    key at the top of TRIPOD-LLM and Critical Appraisal tables) — a plain
@@ -939,4 +997,79 @@ a[data-tip]:hover::after, a[data-tip]:focus-visible::after {
   border: 1px solid var(--color-border);
   border-radius: var(--radius-md, 6px);
   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+}
+
+/* Dark mode, GitHub style: callouts drop the tinted fill (a left rule in the
+   callout's colour marks the type, as GitHub's Markdown alerts do), and the
+   accents switch to Primer dark dimmed colours that reach at least 4.9:1 as
+   title text on the page. The brown "grounding" accent becomes neutral grey. */
+:root[data-theme="dark"] .callout {
+  background: var(--color-card);
+}
+:root[data-theme="dark"] .callout-info,
+:root[data-theme="dark"] .callout-note,
+:root[data-theme="dark"] .callout-tip,
+:root[data-theme="dark"] .callout-quote,
+:root[data-theme="dark"] .callout-grounding {
+  --callout-accent: #9198a1; /* fgColor-muted */
+}
+:root[data-theme="dark"] .callout-success {
+  --callout-accent: #57ab5a; /* green-3 */
+}
+:root[data-theme="dark"] .callout-warning {
+  --callout-accent: #c69026; /* yellow-3 */
+}
+:root[data-theme="dark"] .callout-danger {
+  --callout-accent: #f47067; /* red-3 */
+}
+:root[data-theme="dark"] .callout-question {
+  --callout-accent: #539bf5; /* blue-3 */
+}
+:root[data-theme="dark"] .callout-abstract {
+  --callout-accent: #6bc46d; /* green-2 */
+}
+:root[data-theme="dark"] .callout-example {
+  --callout-accent: #6cb6ff; /* blue-2 */
+}
+:root[data-theme="dark"] .status-icon {
+  color: var(--color-muted-ink);
+}
+:root[data-theme="dark"] details.provenance-quiet {
+  color: var(--color-muted-ink);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .callout {
+    background: var(--color-card);
+  }
+  :root:not([data-theme="light"]) .callout-info,
+  :root:not([data-theme="light"]) .callout-note,
+  :root:not([data-theme="light"]) .callout-tip,
+  :root:not([data-theme="light"]) .callout-quote,
+  :root:not([data-theme="light"]) .callout-grounding {
+    --callout-accent: #9198a1; /* fgColor-muted */
+  }
+  :root:not([data-theme="light"]) .callout-success {
+    --callout-accent: #57ab5a; /* green-3 */
+  }
+  :root:not([data-theme="light"]) .callout-warning {
+    --callout-accent: #c69026; /* yellow-3 */
+  }
+  :root:not([data-theme="light"]) .callout-danger {
+    --callout-accent: #f47067; /* red-3 */
+  }
+  :root:not([data-theme="light"]) .callout-question {
+    --callout-accent: #539bf5; /* blue-3 */
+  }
+  :root:not([data-theme="light"]) .callout-abstract {
+    --callout-accent: #6bc46d; /* green-2 */
+  }
+  :root:not([data-theme="light"]) .callout-example {
+    --callout-accent: #6cb6ff; /* blue-2 */
+  }
+  :root:not([data-theme="light"]) .status-icon {
+    color: var(--color-muted-ink);
+  }
+  :root:not([data-theme="light"]) details.provenance-quiet {
+    color: var(--color-muted-ink);
+  }
 }

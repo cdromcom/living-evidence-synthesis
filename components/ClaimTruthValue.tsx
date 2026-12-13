@@ -2,9 +2,9 @@ import ScaleTooltip from "@/components/ScaleTooltip";
 import { TRUTH_VALUE_SCALE } from "@/lib/scales";
 
 const TONE = {
-  high: "border-emerald-600 text-emerald-700",
-  medium: "border-amber-500 text-amber-700",
-  low: "border-red-600 text-red-700",
+  high: "border-emerald-600 text-emerald-700 dark:text-dark-success",
+  medium: "border-amber-500 text-amber-700 dark:text-dark-attention",
+  low: "border-red-600 text-red-700 dark:text-dark-danger",
 } as const;
 
 const BAR_COLOR = {

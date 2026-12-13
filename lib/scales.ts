@@ -27,7 +27,7 @@ export const TONE_RING: Record<Tone, string> = {
   green: "border-emerald-600",
   gold: "border-amber-500",
   red: "border-red-600",
-  gray: "border-zinc-300",
+  gray: "border-zinc-300 dark:border-border",
 };
 
 /**

@@ -41,11 +41,11 @@ const CRITIQUE_BORDER: Record<CritiqueStatus, string> = {
 };
 
 const CRITIQUE_TEXT: Record<CritiqueStatus, string> = {
-  none: "text-emerald-700",
+  none: "text-emerald-700 dark:text-dark-success",
   "not-registered": "text-muted-ink",
-  correction: "text-amber-700",
-  "expression-of-concern": "text-amber-800",
-  retraction: "text-red-700",
+  correction: "text-amber-700 dark:text-dark-attention",
+  "expression-of-concern": "text-amber-800 dark:text-dark-attention",
+  retraction: "text-red-700 dark:text-dark-danger",
 };
 
 const PEER_REVIEW_SHORT_LABEL: Record<string, string> = {
@@ -185,7 +185,7 @@ export default function SourceCredibility({ node }: { node: GraphNode }) {
             border={peerReviewUrl ? "border-emerald-600/50" : "border-border"}
             href={peerReviewUrl}
           >
-            <span className={`font-semibold ${peerReviewUrl ? "text-emerald-700" : "text-ink/80"}`}>
+            <span className={`font-semibold ${peerReviewUrl ? "text-emerald-700 dark:text-dark-success" : "text-ink/80"}`}>
               {peerReviewUrl ? "Reports available ↗" : PEER_REVIEW_SHORT_LABEL[peerReviewStatus]}
             </span>
           </MiniCard>
@@ -198,7 +198,7 @@ export default function SourceCredibility({ node }: { node: GraphNode }) {
             border={hasPubpeerComments ? "border-amber-500/50" : "border-border"}
             href={pubpeerHref}
           >
-            <span className={`font-semibold ${hasPubpeerComments ? "text-amber-700" : "text-ink/80"}`}>
+            <span className={`font-semibold ${hasPubpeerComments ? "text-amber-700 dark:text-dark-attention" : "text-ink/80"}`}>
               {hasPubpeerComments
                 ? `${pubpeerCommentCount} comment${pubpeerCommentCount === 1 ? "" : "s"} ↗`
                 : "No comments found"}

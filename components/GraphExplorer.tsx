@@ -612,6 +612,9 @@ export default function GraphExplorer({
   // in onRenderFramePre, before any label is considered.
   type Rect = [number, number, number, number];
   const labelRectsRef = useRef<Rect[]>([]);
+  // Link colours come from CSS tokens so they follow the light/dark theme;
+  // read once per frame in onRenderFramePre, not once per link.
+  const linkColorsRef = useRef({ faint: "rgba(107,102,96,0.18)", strong: "rgba(107,102,96,0.85)" });
   const lineSegmentsRef = useRef<[number, number, number, number][]>([]);
 
   function rectsOverlap(a: Rect, b: Rect) {
@@ -871,6 +874,10 @@ export default function GraphExplorer({
   function onRenderFramePre(ctx: CanvasRenderingContext2D, globalScale: number) {
     labelRectsRef.current = [];
     lineSegmentsRef.current = [];
+    linkColorsRef.current = {
+      faint: resolveColor("var(--color-graph-link)"),
+      strong: resolveColor("var(--color-graph-link-strong)"),
+    };
 
     for (const n of graphData.nodes) {
       if (n.x == null || n.y == null) continue;
@@ -1104,7 +1111,7 @@ export default function GraphExplorer({
               const s = linkEndpointId(l.source);
               const t = linkEndpointId(l.target);
               const touchesHighlight = highlightId && (s === highlightId || t === highlightId);
-              return touchesHighlight ? "rgba(107,102,96,0.85)" : "rgba(107,102,96,0.18)";
+              return touchesHighlight ? linkColorsRef.current.strong : linkColorsRef.current.faint;
             }}
             linkWidth={(l: FGLink) => {
               const s = linkEndpointId(l.source);
