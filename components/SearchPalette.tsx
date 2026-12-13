@@ -37,6 +37,7 @@ export default function SearchPalette() {
   // Result highlighted by the arrow keys; Enter opens it.
   const [active, setActive] = useState(0);
   const listRef = useRef<HTMLUListElement>(null);
+  const pointerRef = useRef<{ x: number; y: number } | null>(null);
 
   const results = useMemo(() => {
     if (!fuse || !query.trim()) return [];
@@ -93,8 +94,23 @@ export default function SearchPalette() {
     );
   }, [open, fuse]);
 
-  // Keep Tab and Shift+Tab inside the dialog while it is open.
-  function trapFocus(e: React.KeyboardEvent) {
+  // Arrow keys move the highlight wherever focus is inside the dialog;
+  // Enter opens the highlighted result. Tab and Shift+Tab stay inside the dialog.
+  function onPanelKeyDown(e: React.KeyboardEvent) {
+    if ((e.key === "ArrowDown" || e.key === "ArrowUp") && results.length > 0) {
+      e.preventDefault();
+      const n = results.length;
+      const next = (Math.min(active, n - 1) + (e.key === "ArrowDown" ? 1 : n - 1)) % n;
+      setActive(next);
+      listRef.current?.querySelector(`#search-result-${next}`)?.scrollIntoView({ block: "nearest" });
+      inputRef.current?.focus();
+      return;
+    }
+    if (e.key === "Enter" && results.length > 0 && e.target === inputRef.current) {
+      e.preventDefault();
+      goTo(results[Math.min(active, results.length - 1)].item.id);
+      return;
+    }
     if (e.key !== "Tab" || !panelRef.current) return;
     const items = Array.from(
       panelRef.current.querySelectorAll<HTMLElement>("button:not([disabled]), input:not([disabled]), a[href]")
@@ -159,7 +175,7 @@ export default function SearchPalette() {
             ref={panelRef}
             className="w-full max-w-lg overflow-hidden rounded-lg border border-border bg-card shadow-lg"
             onClick={(e) => e.stopPropagation()}
-            onKeyDown={trapFocus}
+            onKeyDown={onPanelKeyDown}
           >
             <div className="flex items-center border-b border-border">
             <input
@@ -174,18 +190,6 @@ export default function SearchPalette() {
               onChange={(e) => {
                 setQuery(e.target.value);
                 setActive(0);
-              }}
-              onKeyDown={(e) => {
-                if (results.length === 0) return;
-                if (e.key === "ArrowDown" || e.key === "ArrowUp") {
-                  e.preventDefault();
-                  const n = results.length;
-                  const next = (active + (e.key === "ArrowDown" ? 1 : n - 1)) % n;
-                  setActive(next);
-                  listRef.current?.children[next]?.scrollIntoView({ block: "nearest" });
-                } else if (e.key === "Enter") {
-                  goTo(results[Math.min(active, results.length - 1)].item.id);
-                }
               }}
               placeholder="Search nodes by title, tag, or id…"
               className="w-full bg-transparent px-4 py-3 text-sm text-ink placeholder:text-muted-ink focus:outline-none"
@@ -216,7 +220,14 @@ export default function SearchPalette() {
                   <button
                     type="button"
                     onClick={() => goTo(r.item.id)}
-                    onMouseMove={() => setActive(i)}
+                    onPointerMove={(e) => {
+                      // A resting finger on a trackpad sends tiny moves; only a real
+                      // pointer move (or scroll) should take the highlight from the keys.
+                      const last = pointerRef.current;
+                      if (last && Math.abs(last.x - e.clientX) + Math.abs(last.y - e.clientY) < 3) return;
+                      pointerRef.current = { x: e.clientX, y: e.clientY };
+                      setActive(i);
+                    }}
                     className={`flex min-h-11 w-full items-center gap-2 border-l-2 px-4 py-2.5 text-left text-sm ${
                       i === active ? "border-forest bg-accent-wash" : "border-transparent"
                     }`}
