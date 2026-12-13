@@ -340,19 +340,29 @@ const TRUST_SIGNAL_OPTIONS_RAW: TrustSignalOption[] = [
 // Row names come from the vault registry (see lib/qualityLabels.ts); a key that is not a registry row keeps its own label.
 const TRUST_SIGNAL_OPTIONS: TrustSignalOption[] = TRUST_SIGNAL_OPTIONS_RAW.map((o) => ({ ...o, label: labelFor(o.key, o.label) }));
 
+// Key hint as a control's right end: a half-round cap flush with the control's edge.
+const CHIP_KEY_CLASS =
+  "-my-1 ml-1 flex items-center self-stretch !rounded-none !rounded-r-full !border-0 !border-l !border-border !py-0 pl-1.5 pr-2";
+
 /**
  * A filter that opens in place in the side panel: a labeled toggle button and,
  * below it, a grouped list of square checkboxes. It expands inline rather than
  * as a popover, because the panel scrolls and would clip a floating list.
+ * Its keyboard shortcut (key cap at the button's right end) opens it and
+ * focuses the first box.
  */
 function CheckboxDropdown({
+  id,
   label,
+  shortcut,
   options,
   selected,
   onToggle,
   onClear,
 }: {
+  id: string;
   label: string;
+  shortcut: string;
   options: { key: string; label: string; group?: string }[];
   selected: Set<string>;
   onToggle: (key: string) => void;
@@ -371,12 +381,14 @@ function CheckboxDropdown({
   }, [options]);
 
   return (
-    <div>
+    <div id={id}>
       <button
         type="button"
         onClick={() => setOpen((o) => !o)}
         aria-expanded={open}
-        className={`flex items-center gap-1.5 rounded-full border px-3 py-1 text-xs font-semibold transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest ${
+        aria-controls={`${id}-options`}
+        aria-keyshortcuts={shortcut}
+        className={`flex items-center gap-1.5 overflow-hidden rounded-full border py-1 pl-3 pr-0 text-xs font-semibold transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest ${
           selected.size > 0
             ? "border-forest bg-forest text-paper"
             : "border-border bg-card text-ink hover:bg-muted-surface"
@@ -385,9 +397,10 @@ function CheckboxDropdown({
         {label}
         {selected.size > 0 && <span className="mono">({selected.size} on)</span>}
         <span aria-hidden className="text-xs">{open ? "▴" : "▾"}</span>
+        <Kbd className={CHIP_KEY_CLASS}>{shortcut}</Kbd>
       </button>
       {open && (
-        <div className="mt-2 max-h-80 overflow-y-auto rounded-md border border-border bg-card p-2">
+        <div id={`${id}-options`} className="mt-2 max-h-80 overflow-y-auto rounded-md border border-border bg-card p-2">
           {selected.size > 0 && (
             <button
               type="button"
@@ -399,11 +412,7 @@ function CheckboxDropdown({
           )}
           {groups.map(([group, opts]) => (
             <div key={group || "_"} className="mb-2 last:mb-0">
-              {group && (
-                <p className="mb-1 text-xs font-semibold text-muted-ink">
-                  {group}
-                </p>
-              )}
+              {group && <p className="mb-1 text-xs font-semibold text-muted-ink">{group}</p>}
               <ul className="space-y-0.5">
                 {opts.map((o) => (
                   <li key={o.key}>
@@ -865,6 +874,26 @@ export default function GraphExplorer({
     zoomToFit();
   }
 
+  // The filters live in the side panel, which is hidden below lg until opened.
+  // Opens a checkbox filter if needed, then focuses its first box.
+  // A node preview replaces the filters, so it closes first.
+  function focusFilter(id: string) {
+    selectNode(null);
+    setPanelOpen(true);
+    requestAnimationFrame(() => {
+      const root = document.getElementById(id);
+      const toggle = root?.querySelector<HTMLButtonElement>("button[aria-expanded]");
+      if (toggle?.getAttribute("aria-expanded") === "false") toggle.click();
+      requestAnimationFrame(() => root?.querySelector<HTMLInputElement>('input[type="checkbox"]')?.focus());
+    });
+  }
+  function focusStatus() {
+    selectNode(null);
+    setPanelOpen(true);
+    requestAnimationFrame(() => statusRef.current?.focus());
+  }
+  const statusRef = useRef<HTMLSelectElement>(null);
+
   // Graph shortcuts, also listed in the "?" panel (components/KeyboardShortcuts.tsx).
   // Added once: every handler called here only uses state setters and refs.
   useEffect(() => {
@@ -882,13 +911,17 @@ export default function GraphExplorer({
       if (key === "f" && e.shiftKey) toggleFullscreen();
       else if (key === "f") zoomToFit();
       else if (key === "r" && !e.shiftKey) resetAllFilters();
+      else if (key === "t" && !e.shiftKey) focusFilter("graph-trust-signals");
+      else if (key === "e" && !e.shiftKey) focusFilter("graph-tasks");
+      else if (key === "s" && !e.shiftKey) focusStatus();
+      else if (key === "l" && !e.shiftKey) setShowNodeList((v) => !v);
       else if (/^[1-5]$/.test(e.key)) toggleType(NODE_TYPE_ORDER[Number(e.key) - 1]);
       else return;
       e.preventDefault();
     }
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, []);
+  }, []); // eslint-disable-line react-hooks/exhaustive-deps -- handlers use only setters and refs
 
   // Short "phrase" labels, not full titles — keeps individual labels small
   // enough that the collision check below can actually fit several at once.
@@ -1093,9 +1126,6 @@ export default function GraphExplorer({
   // Type chips (JP, 2026-12-13): no fill. The icon carries the type's dot colour, so
   // the chips double as the colour key. A hidden type gets a dashed border and grey
   // icon and text; aria-pressed carries the same state for screen readers.
-  // Key hint as the chip's right end: a half-round cap flush with the chip edge.
-  const CHIP_KEY_CLASS =
-    "-my-1 ml-1 flex items-center self-stretch !rounded-none !rounded-r-full !border-0 !border-l !border-border !py-0 pl-1.5 pr-2";
   const typeChipClass = (on: boolean) =>
     `inline-flex items-center gap-1 overflow-hidden rounded-full border bg-card py-1 pl-2 pr-0 text-xs font-semibold transition-colors hover:bg-muted-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest ${
       on ? "border-muted-ink/60 text-ink" : "border-dashed border-muted-ink/70 text-muted-ink"
@@ -1103,7 +1133,7 @@ export default function GraphExplorer({
   const plainButtonClass =
     "inline-flex items-center gap-1.5 overflow-hidden rounded-full border border-border bg-card px-3 py-1 text-xs font-semibold text-ink hover:bg-muted-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest";
   const overlayButtonClass =
-    "flex h-8 w-8 items-center justify-center rounded-md border border-muted-ink/70 bg-card text-ink shadow-sm transition-colors hover:border-forest/50 hover:text-forest focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest";
+    "flex h-8 items-center justify-center gap-1.5 rounded-md px-2 border border-muted-ink/70 bg-card text-ink shadow-sm transition-colors hover:border-forest/50 hover:text-forest focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest";
   // Shown on hover and on keyboard focus of the overlay button it belongs to.
   const tooltipClass =
     "pointer-events-none absolute bottom-full right-0 mb-2 flex items-center gap-2 whitespace-nowrap rounded-md border border-border bg-card px-2.5 py-1.5 text-xs font-semibold text-ink opacity-0 shadow-md transition-opacity duration-100 group-hover:opacity-100 group-has-[:focus-visible]:opacity-100";
@@ -1141,32 +1171,41 @@ export default function GraphExplorer({
 
       <div className="flex flex-wrap gap-2">
         <CheckboxDropdown
+          id="graph-trust-signals"
           label="Trust signals"
+          shortcut="T"
           options={TRUST_SIGNAL_OPTIONS.map((o) => ({ key: o.key, label: o.label, group: o.group }))}
           selected={trustSignalFilter}
           onToggle={toggleTrustSignal}
           onClear={clearTrustSignalFilter}
         />
         <CheckboxDropdown
+          id="graph-tasks"
           label="Evaluative tasks"
+          shortcut="E"
           options={TASK_ORDER.map((t) => ({ key: t, label: TASK_LABELS[t], group: TASK_GROUPS[t] }))}
           selected={taskFilter}
           onToggle={(key) => toggleTask(key as EvaluativeTask)}
           onClear={clearTaskFilter}
         />
-        <select
-          value={statusFilter}
-          onChange={(e) => changeStatusFilter(e.target.value)}
-          aria-label="Curation status"
-          className="rounded-full border border-border bg-card px-3 py-1 text-xs text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest"
-        >
-          <option value="all">All statuses</option>
-          {statuses.map((s) => (
-            <option key={s} value={s}>
-              Status: {s}
-            </option>
-          ))}
-        </select>
+        <label className="inline-flex items-center overflow-hidden rounded-full border border-border bg-card py-1 pl-3 pr-0 text-xs text-ink focus-within:outline focus-within:outline-2 focus-within:outline-offset-2 focus-within:outline-forest">
+          <select
+            ref={statusRef}
+            value={statusFilter}
+            onChange={(e) => changeStatusFilter(e.target.value)}
+            aria-label="Curation status"
+            aria-keyshortcuts="S"
+            className="bg-transparent pr-1 text-xs text-ink outline-none"
+          >
+            <option value="all">All statuses</option>
+            {statuses.map((s) => (
+              <option key={s} value={s}>
+                Status: {s}
+              </option>
+            ))}
+          </select>
+          <Kbd className={CHIP_KEY_CLASS}>S</Kbd>
+        </label>
       </div>
 
       <div>
@@ -1180,9 +1219,11 @@ export default function GraphExplorer({
             onClick={() => setShowNodeList((v) => !v)}
             aria-expanded={showNodeList}
             aria-controls="graph-node-list"
-            className={plainButtonClass}
+            aria-keyshortcuts="L"
+            className={`${plainButtonClass} !pr-0`}
           >
             {showNodeList ? "Hide node list" : "Node list"}
+            <Kbd className={CHIP_KEY_CLASS}>L</Kbd>
           </button>
         </div>
         {showNodeList && (
@@ -1214,7 +1255,7 @@ export default function GraphExplorer({
             )}
           </div>
         )}
-        <p className="mono mt-3 text-xs text-muted-ink" aria-live="polite">
+        <p className="sr-only" aria-live="polite">
           {graphData.nodes.length} nodes · {graphData.links.length} edges
           {focusMode ? " (focused)" : ""}
         </p>
@@ -1442,9 +1483,10 @@ export default function GraphExplorer({
               <path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" />
               <path d="M9.5 9.5l-4-4M14.5 9.5l4-4M9.5 14.5l-4 4M14.5 14.5l4 4" />
             </svg>
+            <Kbd className="!px-1 !py-0" aria-hidden>F</Kbd>
           </button>
           <span role="tooltip" id="graph-fit-tip" className={tooltipClass}>
-            Fit to view <Kbd>F</Kbd>
+            Fit to view
           </span>
           </span>
           <span className="group relative">
@@ -1474,10 +1516,10 @@ export default function GraphExplorer({
                 <path d="M3 9V3h6M21 9V3h-6M3 15v6h6M21 15v6h-6" />
               )}
             </svg>
+            <Kbd className="!px-1 !py-0" aria-hidden>⇧F</Kbd>
           </button>
           <span role="tooltip" id="graph-fullscreen-tip" className={tooltipClass}>
-            {isFullscreen ? "Exit full screen" : "Full screen"} <Kbd>Shift</Kbd>
-            <Kbd>F</Kbd>
+            {isFullscreen ? "Exit full screen" : "Full screen"}
           </span>
           </span>
         </div>

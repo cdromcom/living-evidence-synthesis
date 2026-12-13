@@ -2,13 +2,98 @@
 
 import { useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
-import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { CircleHelp, X } from "lucide-react";
 import Kbd, { shouldIgnoreShortcut, useModKey } from "./Kbd";
 import { OPEN_SHORTCUTS_EVENT, ShortcutList } from "./KeyboardShortcuts";
 
-type Tab = "help" | "shortcuts";
+type Tab = "help" | "shortcuts" | "contact";
+
+const CONTACT_EMAIL = "patel93@hey.com";
+const TOPICS = ["Question", "Bug", "Correction", "Other"] as const;
+
+/** A mailto: link with the form's fields; the reader's own email app sends it. */
+export function contactHref(f: { name: string; email: string; topic: string; message: string; page: string }): string {
+  const body = [
+    `Name: ${f.name.trim() || "(not given)"}`,
+    `Email: ${f.email.trim() || "(not given)"}`,
+    `Topic: ${f.topic}`,
+    `Page: ${f.page}`,
+    "",
+    f.message.trim(),
+  ].join("\n");
+  return `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(`[LIVES] ${f.topic}`)}&body=${encodeURIComponent(body)}`;
+}
+
+const FIELD_CLASS =
+  "mt-1 w-full rounded-md border border-border bg-paper px-2 py-1.5 text-sm text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-forest";
+
+/** Contact tab: no backend; "Send email" opens the reader's email app with the message filled in. */
+function ContactForm() {
+  const [name, setName] = useState("");
+  const [email, setEmail] = useState("");
+  const [topic, setTopic] = useState<string>(TOPICS[0]);
+  const [message, setMessage] = useState("");
+  const [missing, setMissing] = useState(false);
+  const messageRef = useRef<HTMLTextAreaElement>(null);
+  const href = contactHref({ name, email, topic, message, page: window.location.href });
+  return (
+    <div className="space-y-2.5">
+      <label className="block text-xs font-semibold text-muted-ink">
+        Name (optional)
+        <input data-autofocus="" type="text" autoComplete="name" value={name} onChange={(e) => setName(e.target.value)} className={FIELD_CLASS} />
+      </label>
+      <label className="block text-xs font-semibold text-muted-ink">
+        Your email (optional)
+        <input type="email" autoComplete="email" value={email} onChange={(e) => setEmail(e.target.value)} className={FIELD_CLASS} />
+      </label>
+      <label className="block text-xs font-semibold text-muted-ink">
+        Topic
+        <select value={topic} onChange={(e) => setTopic(e.target.value)} className={FIELD_CLASS}>
+          {TOPICS.map((t) => (
+            <option key={t}>{t}</option>
+          ))}
+        </select>
+      </label>
+      <label className="block text-xs font-semibold text-muted-ink">
+        Message (required)
+        <textarea
+          ref={messageRef}
+          required
+          rows={4}
+          value={message}
+          onChange={(e) => {
+            setMessage(e.target.value);
+            if (e.target.value.trim()) setMissing(false);
+          }}
+          aria-invalid={missing}
+          aria-describedby={missing ? "contact-missing" : undefined}
+          className={FIELD_CLASS}
+        />
+      </label>
+      {missing && (
+        <p id="contact-missing" className="text-xs font-semibold text-red-700 dark:text-red-400">
+          Write a message first.
+        </p>
+      )}
+      <div className="space-y-1.5 pt-1">
+        <a
+          href={href}
+          onClick={(e) => {
+            if (message.trim()) return;
+            e.preventDefault();
+            setMissing(true);
+            messageRef.current?.focus();
+          }}
+          className="inline-block whitespace-nowrap rounded-full bg-forest px-4 py-1.5 text-sm font-semibold text-paper hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest"
+        >
+          Send email
+        </a>
+        <p className="text-xs text-muted-ink">Opens your email app, addressed to {CONTACT_EMAIL}.</p>
+      </div>
+    </div>
+  );
+}
 
 /** One tip about the page the reader is on, so the panel starts with what is useful here. */
 function pageTip(path: string, mod: string): { title: string; text: string } {
@@ -54,7 +139,7 @@ const FAQ: { q: string; a: React.ReactNode }[] = [
     q: "How can I suggest a change?",
     a: (
       <>
-        Sign in on any node page to review it, or{" "}
+        Use the Contact tab, sign in on any node page to review it, or{" "}
         <a
           href="https://github.com/cdromcom/living-evidence-synthesis/issues"
           target="_blank"
@@ -88,6 +173,29 @@ export default function HelpLauncher() {
   const buttonRef = useRef<HTMLButtonElement>(null);
   const tip = pageTip(path, mod);
 
+  // On /graph at desktop widths the panel opens over the right-hand filter
+  // panel, never over the graph: it takes that panel's width (JP, 2026-12-13).
+  const [sideWidth, setSideWidth] = useState<number | null>(null);
+  useEffect(() => {
+    if (!open || !path.startsWith("/graph")) return;
+    const aside = document.getElementById("graph-panel");
+    if (!aside) return;
+    const measure = () => {
+      const r = aside.getBoundingClientRect();
+      // Below lg the panel is hidden or covers the whole canvas; keep the default.
+      setSideWidth(r.width > 0 && r.left > 0 ? Math.round(window.innerWidth - r.left - 20) : null);
+    };
+    measure();
+    const ro = new ResizeObserver(measure);
+    ro.observe(aside);
+    window.addEventListener("resize", measure);
+    return () => {
+      ro.disconnect();
+      window.removeEventListener("resize", measure);
+    };
+  }, [open, path]);
+  const onGraph = path.startsWith("/graph") && sideWidth !== null;
+
   useEffect(() => {
     function onKey(e: KeyboardEvent) {
       if (e.key === "?" && !shouldIgnoreShortcut(e)) {
@@ -120,7 +228,7 @@ export default function HelpLauncher() {
   }, [open, tab]);
 
   const tabClass = (t: Tab) =>
-    `rounded-full px-3 py-1 text-xs font-semibold transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-forest ${
+    `rounded-full px-2.5 py-1 text-xs font-semibold transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-forest ${
       tab === t ? "bg-muted-surface text-ink" : "text-muted-ink hover:text-ink"
     }`;
 
@@ -132,13 +240,14 @@ export default function HelpLauncher() {
           role="dialog"
           aria-modal="false"
           aria-labelledby="help-title"
-          className="flex max-h-[min(70vh,34rem)] w-[min(22rem,calc(100vw-2rem))] flex-col overflow-hidden rounded-2xl border border-border bg-card text-ink shadow-xl"
+          style={onGraph ? { width: sideWidth! } : undefined}
+          className="flex max-h-[calc(100dvh-9rem)] w-[min(22rem,calc(100vw-2rem))] flex-col overflow-hidden rounded-2xl border border-border bg-card text-ink shadow-xl"
         >
-          <div className="flex items-center justify-between border-b border-border px-4 py-3">
-            <h2 id="help-title" className="text-sm font-semibold">
+          <div className="flex items-center justify-between border-b border-border px-3 py-2">
+            <h2 id="help-title" className="sr-only">
               Help
             </h2>
-            <div className="flex items-center gap-1" role="tablist" aria-label="Help sections">
+            <div className="flex items-center gap-0.5" role="tablist" aria-label="Help sections">
               <button type="button" role="tab" aria-selected={tab === "help"} onClick={() => setTab("help")} className={tabClass("help")} data-autofocus={tab === "help" ? "" : undefined}>
                 FAQ
               </button>
@@ -154,12 +263,21 @@ export default function HelpLauncher() {
               </button>
               <button
                 type="button"
+                role="tab"
+                aria-selected={tab === "contact"}
+                onClick={() => setTab("contact")}
+                className={tabClass("contact")}
+              >
+                Contact
+              </button>
+              <button
+                type="button"
                 onClick={() => {
                   setOpen(false);
                   buttonRef.current?.focus();
                 }}
                 aria-label="Close help"
-                className="ml-1 flex h-8 w-8 items-center justify-center rounded-full text-muted-ink hover:bg-muted-surface hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-forest"
+                className="ml-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-full text-muted-ink hover:bg-muted-surface hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-forest"
               >
                 <X className="h-4 w-4" aria-hidden />
               </button>
@@ -185,14 +303,11 @@ export default function HelpLauncher() {
                     </details>
                   ))}
                 </div>
-                <p className="mt-3 text-sm">
-                  <Link href="/about" className="text-forest underline underline-offset-2">
-                    About LIVES
-                  </Link>
-                </p>
               </>
-            ) : (
+            ) : tab === "shortcuts" ? (
               <ShortcutList mod={mod} />
+            ) : (
+              <ContactForm />
             )}
           </div>
         </div>
