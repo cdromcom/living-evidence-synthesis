@@ -4,7 +4,7 @@
 
 ## What changed
 
-`lib/graph-data.generated.json` (about 18 MB) was bundled into a 13.6 MB JavaScript chunk (about 2.0 MB compressed) that every page with one of the client components below loaded, and that the home page and others downloaded in the background through link prefetch. A dependency trace from every `"use client"` file found these paths to the JSON (only `GraphExplorer`, used by `/graph`, still reaches it):
+`lib/graph-data.generated.json` (13,988,859 bytes, about 14.0 MB) was bundled into a 13.6 MB JavaScript chunk (about 2.0 MB compressed) that every page with one of the client components below loaded, and that the home page and others downloaded in the background through link prefetch. A dependency trace from every `"use client"` file found these paths to the JSON (only `GraphExplorer`, used by `/graph`, still reaches it):
 
 | Client component | Path to the graph JSON | Fix |
 |---|---|---|
@@ -39,7 +39,7 @@
 | `/about` | 9 | 9 | 825,366 | 825,790 | 242,575 | 242,718 | 49,043 | 49,240 |
 | `/graph` | 12 | 11 | 14,503,384 | 14,503,202 | 2,222,313 | 2,221,633 | 13,958,939 | 13,958,851 |
 
-The 13.6 MB chunk (raw) is gone from every route except `/graph`. The `/graph` route is unchanged apart from its chunk names.
+The 13.6 MB chunk (raw) is gone from every route except `/graph`. The `/graph` route still loads the graph, as intended; its total JavaScript changed by 182 bytes (some code moved between chunks; its largest chunk grew from 13,649,307 to 13,666,113 bytes).
 
 ## Cold loads in Brave (median of 5, two rounds)
 
