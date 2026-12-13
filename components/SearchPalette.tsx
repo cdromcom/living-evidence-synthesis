@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState } from "react";
+import { createPortal } from "react-dom";
 import { useRouter, usePathname } from "next/navigation";
 import type Fuse from "fuse.js";
 import { Search, X } from "lucide-react";
@@ -82,6 +83,8 @@ export default function SearchPalette() {
     function onKeyDown(e: KeyboardEvent) {
       if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") {
         e.preventDefault();
+        // One dialog at a time: not over the keyboard shortcuts panel.
+        if (document.querySelector('[aria-labelledby="shortcuts-title"]')) return;
         // Functional update (not the closed-over `open`) since this listener
         // is registered once at mount and never re-registered — resetting
         // the query lives here, inside the event handler, rather than an
@@ -98,7 +101,11 @@ export default function SearchPalette() {
           return next;
         });
       }
-      if (e.key === "Escape") setOpen(false);
+      if (e.key === "Escape") {
+        // Marks the key handled so the graph keeps its preview open.
+        if (document.querySelector('[aria-label="Search nodes"][role="dialog"]')) e.preventDefault();
+        setOpen(false);
+      }
     }
     window.addEventListener("keydown", onKeyDown);
     return () => window.removeEventListener("keydown", onKeyDown);
@@ -199,7 +206,7 @@ export default function SearchPalette() {
         </kbd>
       </button>
 
-      {open && (
+      {open && createPortal(
         <div
           role="dialog"
           aria-modal="true"
@@ -291,6 +298,9 @@ export default function SearchPalette() {
             </ul>
           </div>
         </div>
+      ,
+        // In full screen only the fullscreen element is painted, so the dialog goes inside it.
+        (document.fullscreenElement as HTMLElement | null) ?? document.body
       )}
     </>
   );

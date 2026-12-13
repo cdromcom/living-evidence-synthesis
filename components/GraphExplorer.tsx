@@ -826,10 +826,12 @@ export default function GraphExplorer({
   // this waits for it, then sets the forces once; they persist across filter changes.
   useEffect(() => {
     let raf = 0;
+    let tries = 0;
     const apply = () => {
       const fg = fgRef.current;
       if (!fg) {
-        raf = requestAnimationFrame(apply);
+        // About 10 s at 60 fps; past that the graph module failed to load.
+        if (++tries < 600) raf = requestAnimationFrame(apply);
         return;
       }
       fg.d3Force("charge")?.strength(GRAPH_CHARGE).distanceMax(GRAPH_CHARGE_RANGE);
@@ -869,8 +871,9 @@ export default function GraphExplorer({
   useEffect(() => {
     function onKey(e: KeyboardEvent) {
       if (e.key === "Escape") {
-        // A dialog (search or shortcuts) closes first; the preview stays open.
-        if (document.querySelector('[role="dialog"][aria-modal="true"]')) return;
+        // A dialog (search or shortcuts) closes first and marks the key handled;
+        // the preview stays open.
+        if (e.defaultPrevented || document.querySelector('[role="dialog"][aria-modal="true"]')) return;
         selectNode(null);
         setPanelOpen(false);
         return;
@@ -1093,7 +1096,7 @@ export default function GraphExplorer({
   // icon and text; aria-pressed carries the same state for screen readers.
   const typeChipClass = (on: boolean) =>
     `inline-flex items-center gap-1 rounded-full border bg-card py-1 pl-2 pr-1 text-xs font-semibold transition-colors hover:bg-muted-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest ${
-      on ? "border-muted-ink/60 text-ink" : "border-dashed border-border text-muted-ink"
+      on ? "border-muted-ink/60 text-ink" : "border-dashed border-muted-ink/70 text-muted-ink"
     }`;
   const plainButtonClass =
     "inline-flex items-center gap-1.5 rounded-full border border-border bg-card px-3 py-1 text-xs font-semibold text-ink hover:bg-muted-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest";

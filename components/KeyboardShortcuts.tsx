@@ -8,7 +8,7 @@ import Kbd, { shouldIgnoreShortcut, useModKey } from "./Kbd";
 /** Dispatched by the "? Shortcuts" hints to open the panel. */
 export const OPEN_SHORTCUTS_EVENT = "lives:open-shortcuts";
 
-type Row = { keys: string[]; label: string };
+type Row = { keys: string[]; label: string; click?: boolean };
 
 function sectionsFor(mod: string): { title: string; rows: Row[] }[] {
   return [
@@ -31,9 +31,9 @@ function sectionsFor(mod: string): { title: string; rows: Row[] }[] {
         { keys: ["3"], label: "Show or hide Evidence" },
         { keys: ["4"], label: "Show or hide Caveats" },
         { keys: ["5"], label: "Show or hide Sources" },
-        { keys: ["Click"], label: "Open a node's page" },
-        { keys: [`${mod}`, "Click"], label: "Open it in a new tab" },
-        { keys: ["Shift", "Click"], label: "Preview it in the panel" },
+        { keys: [], click: true, label: "Open a node's page" },
+        { keys: [mod], click: true, label: "Open it in a new tab" },
+        { keys: ["Shift"], click: true, label: "Preview it in the panel" },
       ],
     },
   ];
@@ -126,6 +126,7 @@ export default function KeyboardShortcuts() {
                     {r.keys.map((k) => (
                       <Kbd key={k}>{k}</Kbd>
                     ))}
+                    {r.click && <span className="text-muted-ink">{r.keys.length ? "+ click" : "Click"}</span>}
                   </dd>
                 </div>
               ))}
