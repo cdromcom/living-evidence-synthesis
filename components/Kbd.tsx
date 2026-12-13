@@ -5,8 +5,20 @@ import { useSyncExternalStore } from "react";
 /** Same look as the ⌘K hint on the Search button (14 px mono, bordered). */
 export const KBD_CLASS = "mono rounded border border-border bg-muted-surface px-1.5 py-0.5 text-xs font-normal text-muted-ink";
 
-export default function Kbd({ children, className }: { children: React.ReactNode; className?: string }) {
-  return <kbd className={`${KBD_CLASS} ${className ?? ""}`}>{children}</kbd>;
+export default function Kbd({
+  children,
+  className,
+  "aria-hidden": ariaHidden,
+}: {
+  children: React.ReactNode;
+  className?: string;
+  "aria-hidden"?: boolean;
+}) {
+  return (
+    <kbd className={`${KBD_CLASS} ${className ?? ""}`} aria-hidden={ariaHidden}>
+      {children}
+    </kbd>
+  );
 }
 
 function isMac() {
