@@ -2,6 +2,8 @@
 
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
 import { SignalDetailBody } from "@/components/QualitySignalDetail";
+import { X } from "lucide-react";
+import Kbd from "@/components/Kbd";
 import type { RowDetail } from "@/lib/qualitySignalDetail";
 import type { RailTable } from "@/lib/markdown";
 
@@ -110,6 +112,19 @@ export default function NodeLayout({
     setPanel(null);
     back?.focus({ preventScroll: true });
   }, [panel]);
+
+  // Esc closes the panel from anywhere on the page, not only from inside it.
+  useEffect(() => {
+    if (!panel) return;
+    function onKey(e: KeyboardEvent) {
+      if (e.key !== "Escape" || e.defaultPrevented) return;
+      if (document.querySelector('[role="dialog"][aria-modal="true"]:not([aria-label^="Quality"])')) return;
+      e.preventDefault();
+      close();
+    }
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [panel, close]);
 
   // Below lg the panel is a modal bottom sheet.
   const narrow = useSyncExternalStore(
@@ -311,9 +326,13 @@ export default function NodeLayout({
                   ref={closeRef}
                   type="button"
                   onClick={close}
-                  className="shrink-0 rounded-md border border-border bg-card px-2 py-0.5 text-xs hover:border-forest/40 focus-visible:outline focus-visible:outline-2 focus-visible:outline-forest"
+                  aria-label="Close panel"
+                  aria-keyshortcuts="Escape"
+                  title="Close (Esc)"
+                  className="flex shrink-0 items-center gap-1 rounded-md p-1 text-muted-ink hover:bg-muted-surface hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-forest"
                 >
-                  Close
+                  <X className="h-4 w-4" aria-hidden />
+                  <Kbd className="hidden lg:inline">Esc</Kbd>
                 </button>
               </div>
               {row && (
