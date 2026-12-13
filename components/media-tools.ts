@@ -206,12 +206,15 @@ function toolbar(s: Subject, host: HTMLElement, opts: { overlay?: boolean; onGro
 let activeOverlay: HTMLElement | null = null;
 // The element that had focus before the overlay opened; focus returns there on close.
 let overlayReturnFocus: HTMLElement | null = null;
+let overlayTrap: ((e: KeyboardEvent) => void) | null = null;
 
 export function closeOverlay() {
   if (!activeOverlay) return;
   activeOverlay.remove();
   activeOverlay = null;
   document.body.classList.remove("media-overlay-open");
+  if (overlayTrap) document.removeEventListener("keydown", overlayTrap);
+  overlayTrap = null;
   const back = overlayReturnFocus;
   overlayReturnFocus = null;
   if (back && document.contains(back)) back.focus();
@@ -243,7 +246,9 @@ function openOverlay(s: Subject) {
   ov.setAttribute("role", "dialog");
   ov.setAttribute("aria-modal", "true");
   ov.setAttribute("aria-label", `${s.kind === "table" ? "Table" : "Figure"} in full screen: ${s.name.replace(/-/g, " ")}`);
-  ov.addEventListener("keydown", (e) => trapTab(ov, e));
+  // On document, not the overlay, so Tab is caught even when focus has left the overlay.
+  overlayTrap = (e) => trapTab(ov, e);
+  document.addEventListener("keydown", overlayTrap);
   const stage = document.createElement("div");
   stage.className = "media-overlay-stage";
   const showTable = () => {

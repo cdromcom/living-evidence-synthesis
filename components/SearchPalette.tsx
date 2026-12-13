@@ -58,6 +58,7 @@ export default function SearchPalette() {
           const next = !v;
           if (next) {
             setQuery("");
+            setLoadError(false); // a retry shows "Loading search…" again, not the old error
             returnFocusRef.current = document.activeElement as HTMLElement | null;
           }
           return next;
@@ -112,8 +113,6 @@ export default function SearchPalette() {
   }
 
   function goTo(id: string) {
-    // Navigating moves focus to the new page, so do not pull it back to the header button.
-    returnFocusRef.current = null;
     setOpen(false);
     // On the graph page, previewing a node in place (like clicking it in the
     // graph) keeps filter/zoom/focus state instead of navigating away.
@@ -121,6 +120,8 @@ export default function SearchPalette() {
       window.dispatchEvent(new CustomEvent(GRAPH_SELECT_NODE_EVENT, { detail: id }));
       return;
     }
+    // Navigating moves focus to the new page, so do not pull it back to the header button.
+    returnFocusRef.current = null;
     router.push(`/nodes/${id}`);
   }
 
@@ -130,6 +131,7 @@ export default function SearchPalette() {
         type="button"
         onClick={(e) => {
           setQuery("");
+          setLoadError(false);
           returnFocusRef.current = e.currentTarget;
           setOpen(true);
         }}

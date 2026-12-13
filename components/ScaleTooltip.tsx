@@ -46,10 +46,12 @@ export default function ScaleTooltip({
   // the scale can be opened by keyboard focus or by a tap on a touch screen.
   const [needsTabStop, setNeedsTabStop] = useState(false);
   useEffect(() => {
-    const focusable = triggerRef.current?.querySelector("a[href], button, input, select, textarea, [tabindex]");
+    const focusable = triggerRef.current?.querySelector(
+      'a[href], button, input, select, textarea, [tabindex]:not([tabindex="-1"])'
+    );
     // Reading the DOM after mount is the only way to know; it cannot be derived during render.
     setNeedsTabStop(!focusable);
-  }, []);
+  }, [children]);
 
   // Flip the popover to the chip's right edge when opening it on the left
   // would push it past the viewport — chips sit in wrapped rows, so the last

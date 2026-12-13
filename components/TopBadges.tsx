@@ -978,7 +978,6 @@ export default function TopBadges({ node }: { node: GraphNode }) {
               label: "TRIPOD-LLM reporting",
               status: `${compliance.pct}%`,
               href: `${linkBase}#tripod-llm-reporting`,
-              description: `TRIPOD-LLM reporting: ${compliance.pct}% of checklist items fully or partially reported.`,
               signalIds: ["tripod"],
             }]
           : [],

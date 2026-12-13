@@ -19,6 +19,11 @@ export default function HomePage() {
   }
   const listTypes = (types: string[]) =>
     types.length <= 2 ? types.join(" and ") : `${types.slice(0, -1).join(", ")}, and ${types[types.length - 1]}`;
+  // Statuses that mean no human has validated the node yet (e.g. "Initial AI draft", "Test, not validated").
+  const unreviewed = Array.from(byStatus.entries())
+    .filter(([status]) => /draft|not validated/i.test(status))
+    .reduce((sum, [, { n }]) => sum + n, 0);
+  const total = Array.from(byStatus.values()).reduce((sum, { n }) => sum + n, 0);
   const statusSummary = Array.from(byStatus.entries())
     .map(([status, { n, types }]) => `${status.charAt(0).toLowerCase()}${status.slice(1)} for ${n} ${listTypes(types)} nodes`)
     .join("; ");
@@ -38,8 +43,8 @@ export default function HomePage() {
           How well can AI models evaluate scholarly research?
         </h1>
         <p className="mt-4 max-w-[65ch] text-sm text-muted-ink">
-          These nodes are AI drafts still under human review. Curation status: {statusSummary}. Check the source paper
-          before relying on a finding.{" "}
+          {unreviewed === total ? "All" : `${unreviewed} of`} {total} nodes are AI drafts or test entries still under human
+          review. Curation status: {statusSummary}. Check the source paper before relying on a finding.{" "}
           <Link href="/review" className="text-forest underline">
             See review status
           </Link>
