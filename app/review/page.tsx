@@ -1,5 +1,5 @@
 import { getCurationStatusMatrix, NODE_TYPE_ORDER } from "@/lib/data";
-import { VERDICT_VOCAB } from "@/lib/ui";
+import { NODE_TYPE_BG_CLASS, VERDICT_VOCAB } from "@/lib/ui";
 import NodeTypeBadge from "@/components/NodeTypeBadge";
 import LiveReviewPanel from "@/components/LiveReviewPanel";
 
@@ -11,6 +11,8 @@ export const metadata = {
 
 export default function ReviewPage() {
   const matrix = getCurationStatusMatrix();
+  // One shared scale for every bar, so 410 is drawn longer than 50.
+  const maxCount = Math.max(1, ...NODE_TYPE_ORDER.flatMap((t) => Object.values(matrix[t])));
   const allStatuses = Array.from(
     new Set(NODE_TYPE_ORDER.flatMap((t) => Object.keys(matrix[t])))
   ).sort();
@@ -67,7 +69,7 @@ export default function ReviewPage() {
                     </th>
                     {allStatuses.map((s) => {
                       const count = row[s] || 0;
-                      const pct = total ? (count / total) * 100 : 0;
+                      const pct = (count / maxCount) * 100;
                       return (
                         <td key={s} className="p-3">
                           {count > 0 ? (
@@ -75,9 +77,9 @@ export default function ReviewPage() {
                               <div className="mono w-6 text-right text-xs">
                                 {count}
                               </div>
-                              <div className="h-1.5 w-20 overflow-hidden rounded-full bg-muted-surface">
+                              <div className="h-2 w-40 overflow-hidden rounded-full bg-muted-surface">
                                 <div
-                                  className="h-full bg-forest"
+                                  className={`h-full ${NODE_TYPE_BG_CLASS[t]}`}
                                   style={{ width: `${pct}%` }}
                                 />
                               </div>
