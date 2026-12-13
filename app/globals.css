@@ -1341,3 +1341,9 @@ a[data-tip]:hover::after, a[data-tip]:focus-visible::after {
   color: var(--color-muted-ink);
   margin-top: 0.4em;
 }
+
+/* Right-sidebar tables and rows (components/NodeLayout.tsx, JP 2026-12-13). */
+.prose-rail { font-size: 0.875rem; }
+.prose-rail table { min-width: 100%; }
+.prose-rail > :first-child { margin-top: 0; }
+.prose-rail tr.rail-target > td { background: color-mix(in srgb, var(--color-forest) 14%, transparent); }

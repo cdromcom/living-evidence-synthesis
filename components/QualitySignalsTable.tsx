@@ -1,7 +1,6 @@
 "use client";
 
-import { useState } from "react";
-import QualitySignalDrawer from "@/components/QualitySignalDrawer";
+import { useRail } from "@/components/NodeLayout";
 import type { RowDetail } from "@/lib/qualitySignalDetail";
 import ScaleTooltip from "@/components/ScaleTooltip";
 import { TONE_BG, type Scale, type Tone } from "@/lib/scales";
@@ -26,22 +25,45 @@ export type SignalRow = {
   detail?: RowDetail;
 };
 
-type Opened = { row: SignalRow; trigger: HTMLElement };
-
 /** A band of rows under a category, e.g. Rigor › Validity. */
 export type SignalSection = { subgroup?: string; rows: SignalRow[] };
 
 export type SignalGroup = { name: string; sections: SignalSection[] };
 
-function Rows({ rows, onOpen }: { rows: SignalRow[]; onOpen: (o: Opened) => void }) {
+/**
+ * Every row opens the right sidebar with its detail (JP, 2026-12-13): the
+ * whole row takes a click, and the name is a button for Tab, Enter and Space.
+ * The open row stays highlighted.
+ */
+function Rows({ rows, groupKey }: { rows: SignalRow[]; groupKey: string }) {
+  const rail = useRail();
   return (
     <>
       {rows.map((row) => {
-        const name = row.detail ? (
+        const key = `${groupKey}/${row.label}`;
+        const selected = rail?.selectedKey === key;
+        const open = (trigger: HTMLElement | null) =>
+          rail?.openRow(
+            {
+              key,
+              label: row.label,
+              status: row.status,
+              dot: row.tone ? TONE_BG[row.tone] : undefined,
+              description: row.description,
+              href: row.href,
+              signalIds: row.signalIds,
+              detail: row.detail,
+            },
+            trigger
+          );
+        const name = rail ? (
           <button
             type="button"
-            aria-haspopup="dialog"
-            onClick={(e) => onOpen({ row, trigger: e.currentTarget })}
+            aria-pressed={selected}
+            onClick={(e) => {
+              e.stopPropagation();
+              open(e.currentTarget);
+            }}
             className="cursor-pointer rounded-sm text-left underline decoration-dotted underline-offset-2 transition-colors hover:text-forest focus-visible:outline focus-visible:outline-2 focus-visible:outline-forest"
           >
             {row.label}
@@ -54,8 +76,18 @@ function Rows({ rows, onOpen }: { rows: SignalRow[]; onOpen: (o: Opened) => void
           <span>{row.label}</span>
         );
         return (
-          <tr key={row.label} className="border-t border-border/70">
-            <th scope="row" className="py-[3px] pr-2 text-left align-baseline font-normal text-ink/90">
+          <tr
+            key={row.label}
+            onClick={rail ? (e) => open(e.currentTarget.querySelector("button")) : undefined}
+            className={`border-t border-border/70 ${rail ? "cursor-pointer" : ""} ${
+              selected
+                ? "bg-forest/20 shadow-[inset_3px_0_0_var(--color-forest)]"
+                : rail
+                  ? "hover:bg-secondary-surface"
+                  : ""
+            }`}
+          >
+            <th scope="row" className="py-[3px] pl-1 pr-2 text-left align-baseline font-normal text-ink/90">
               {row.scale && row.current ? (
                 <ScaleTooltip
                   scale={row.scale}
@@ -102,7 +134,6 @@ function Rows({ rows, onOpen }: { rows: SignalRow[]; onOpen: (o: Opened) => void
  * never the only signal — every dot is followed by its status in words.
  */
 export default function QualitySignalsTable({ groups }: { groups: SignalGroup[] }) {
-  const [opened, setOpened] = useState<Opened | null>(null);
   const live = groups
     .map((g) => ({ ...g, sections: g.sections.filter((s) => s.rows.length > 0) }))
     .filter((g) => g.sections.length > 0);
@@ -117,7 +148,7 @@ export default function QualitySignalsTable({ groups }: { groups: SignalGroup[] 
   return (
     <section
       aria-label="Quality signals"
-      className="mt-2 pb-2 pr-1 pt-1.5 text-xs leading-snug"
+      className="mt-2 pb-2 pt-1.5 text-xs leading-snug"
     >
       <p className="border-b-[3px] border-ink/45 pb-1 font-semibold tracking-[0.08em] text-ink/80">
         Quality signals
@@ -143,7 +174,7 @@ export default function QualitySignalsTable({ groups }: { groups: SignalGroup[] 
                     )}
                     <table className="w-full table-fixed border-collapse">
                       <tbody>
-                        <Rows rows={section.rows} onOpen={setOpened} />
+                        <Rows rows={section.rows} groupKey={`${group.name}/${section.subgroup ?? ""}`} />
                       </tbody>
                     </table>
                   </div>
@@ -153,15 +184,6 @@ export default function QualitySignalsTable({ groups }: { groups: SignalGroup[] 
           </div>
         ))}
       </div>
-      {opened?.row.detail && (
-        <QualitySignalDrawer
-          title={opened.row.label}
-          href={opened.row.href}
-          detail={opened.row.detail}
-          returnFocusTo={opened.trigger}
-          onClose={() => setOpened(null)}
-        />
-      )}
     </section>
   );
 }

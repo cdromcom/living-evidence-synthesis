@@ -8,7 +8,8 @@ import {
   getParentSource,
   NODE_TYPE_LABELS,
 } from "@/lib/data";
-import { renderMarkdown } from "@/lib/markdown";
+import { RAIL_TABLE_IDS, renderMarkdown, splitRailTables, type RailTable } from "@/lib/markdown";
+import NodeLayout from "@/components/NodeLayout";
 import NodeTypeBadge from "@/components/NodeTypeBadge";
 import StatusBadge from "@/components/StatusBadge";
 import LinkedNodes from "@/components/LinkedNodes";
@@ -87,13 +88,33 @@ export default async function NodeDetailPage({
   // prompt block at the top of the page (rendered by <PromptDetail> below).
   const hasAtAGlance = node.type === "SRC" && /\*\*At a glance\.?\*\*/i.test(node.bodyMarkdown);
   const atAGlanceBlock = hasAtAGlance ? promptBlockHtml(node.id) : "";
-  const { html, toc, aiUse, properties } = renderMarkdown(
-    node.bodyMarkdown,
-    node.type,
-    procedureBlock,
-    atAGlanceBlock,
-    node.title
-  );
+  const rendered = renderMarkdown(node.bodyMarkdown, node.type, procedureBlock, atAGlanceBlock, node.title);
+  const { aiUse, properties } = rendered;
+  // The Quality signals, Quality appraisal and TRIPOD-LLM tables leave the
+  // article and open in the right sidebar (JP, 2026-12-13). An Evidence page
+  // shows its source's tables there, and its links to the source's tables
+  // become in-page links that open the sidebar.
+  let html = rendered.html;
+  let railTables: RailTable[] = [];
+  if (node.type === "SRC") {
+    ({ html, tables: railTables } = splitRailTables(html));
+  } else if (node.type === "EVD") {
+    const source = getParentSource(node.id);
+    if (source) {
+      railTables = splitRailTables(renderMarkdown(source.bodyMarkdown, "SRC", "", "", source.title).html).tables;
+      const base = `/nodes/${source.id}`;
+      html = html
+        .replace(new RegExp(`href="${base}#((?:qa-|tripod-|quality-)[^"]*)"`, "g"), 'href="#$1"')
+        // Links to the source page whose text names one of its tables.
+        .replace(/<a\b[^>]*>[\s\S]*?<\/a>/g, (a) => {
+          if (!a.includes(`href="${base}"`)) return a;
+          const text = a.replace(/<[^>]+>/g, "");
+          const id = /TRIPOD-LLM table/i.test(text) ? "tripod-llm-reporting" : /quality appraisal table/i.test(text) ? "quality-appraisal" : null;
+          return id ? a.replace(`href="${base}"`, `href="#${id}"`) : a;
+        });
+    }
+  }
+  const toc = rendered.toc.filter((t) => !RAIL_TABLE_IDS.includes(t.id));
   const HANDLED_EXTRA_KEYS = new Set([
     "doi",
     "sourceUrl",
@@ -166,8 +187,15 @@ export default async function NodeDetailPage({
           about 44rem and a slim right rail, inside Header.tsx's own container
           (mx-auto max-w-6xl px-4 sm:px-6) so the title lines up with the logo. */}
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
-      <div className="grid grid-cols-[minmax(0,1fr)] gap-x-12 gap-y-10 lg:grid-cols-[minmax(0,44rem)_16rem] lg:items-start lg:justify-between">
-        <div className="min-w-0">
+      <NodeLayout
+        tables={railTables}
+        rail={
+          <>
+            <ReviewWidget nodeId={node.id} nodeTitle={displayTitle} />
+            <LinkedNodes nodeId={node.id} inbound={inbound} outbound={outbound} />
+          </>
+        }
+      >
       <div className="mb-2 flex flex-wrap items-center gap-2">
         <NodeTypeBadge type={node.type} id={node.id} />
         <StatusBadge status={node.curationStatus} />
@@ -184,8 +212,6 @@ export default async function NodeDetailPage({
         {displayTitle}
       </h1>
 
-      <SourceCitation node={node} />
-
       {typeof truthValue === "number" && (
         <div className="mt-3">
           <ClaimTruthValue value={truthValue} />
@@ -194,7 +220,13 @@ export default async function NodeDetailPage({
       <CaveatMeta severity={caveatSeverity} caveatType={caveatType} />
 
       {/* Quality signals only for sources and evidence (JP, 2026-12-07): a claim, caveat or question can span several papers, so one paper's signals do not describe it. */}
-      {(node.type === "SRC" || node.type === "EVD") && <TopBadges node={node} />}
+      {/* One row of quiet toggles (JP, 2026-12-13): "Show Citation" on Source
+          pages and "Show Quality Signals"; each opens its panel on a full-width
+          line below the row. */}
+      <div className="mt-3 flex flex-wrap items-center gap-2 empty:hidden">
+        <SourceCitation node={node} />
+        {(node.type === "SRC" || node.type === "EVD") && <TopBadges node={node} />}
+      </div>
       {/* Hidden for now (JP, 2026-12-07): the Altmetric, Current status, Open peer review and PubPeer cards are not complete. Restore by uncommenting this block and the import at the top.
       <SourceCredibility node={node} />
       */}
@@ -259,13 +291,7 @@ export default async function NodeDetailPage({
           ) : null
 }
         />
-        </div>
-
-        <aside aria-label="Review and linked nodes" className="space-y-8">
-          <ReviewWidget nodeId={node.id} nodeTitle={displayTitle} />
-          <LinkedNodes nodeId={node.id} inbound={inbound} outbound={outbound} />
-        </aside>
-      </div>
+      </NodeLayout>
       </div>
       {/* After the article in the Tab order; fixed to the left edge on screen. */}
       <SourceToc items={[...toc, { id: "about-node", level: 2, text: "About this node" }]} />
