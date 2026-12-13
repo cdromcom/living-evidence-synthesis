@@ -969,7 +969,7 @@ export default function GraphExplorer({
       ref={shellRef}
       className={isFullscreen ? "flex h-full flex-col overflow-auto bg-paper p-4" : undefined}
     >
-      <div className="mb-3 flex flex-wrap items-center gap-2">
+      <div className={`mb-3 flex flex-wrap items-center gap-2 ${isFullscreen ? "" : "mx-auto max-w-6xl px-6"}`}>
         {NODE_TYPE_ORDER.map((t) => (
           <button
             key={t}
@@ -1030,7 +1030,7 @@ export default function GraphExplorer({
         >
           {showNodeList ? "Hide node list" : "Node list"}
         </button>
-        <span className="mono ml-auto text-xs text-muted-ink">
+        <span className="mono ml-2 text-xs text-muted-ink">
           {graphData.nodes.length} nodes · {graphData.links.length} edges
           {focusMode ? " (focused)" : ""}
         </span>
@@ -1344,24 +1344,29 @@ export default function GraphExplorer({
               <p className="font-semibold text-ink/80">How to read this graph</p>
               <ul className="mt-2 list-disc space-y-1.5 pl-4">
                 <li>Chip color above = node type; dot size = number of connections.</li>
-                <li>
-                  The Trust signals dropdown filters by the same Openness/Rigor/Integrity signals
-                  shown on each source page. Check any box to show nodes matching at least one.
-                </li>
-                <li>
-                  The Evaluative task dropdown is different: it filters Evidence/Claim/Pattern nodes by
-                  what capability the finding is <em>about</em> (e.g. risk-of-bias assessment, novelty
-                  assessment) &mdash; not by how trustworthy that finding is.
-                </li>
-                <li>Hover a node to highlight it and its direct connections.</li>
                 <li>Click a node to open its page (Cmd/Ctrl-click: new tab). Shift-click a node to preview it here without leaving the graph.</li>
-                <li>“Focus this neighborhood” isolates a node and its connections to cut clutter.</li>
-                <li>Drag nodes to rearrange; scroll/pinch to zoom; the fit-to-view icon over the canvas re-centers.</li>
                 <li>
                   Press <kbd className="mono rounded border border-border bg-muted-surface px-1 py-0.5 text-xs">⌘K</kbd>{" "}
                   (or Ctrl+K) any time to search all nodes by title, tag, or id.
                 </li>
               </ul>
+              <details className="mt-3">
+                <summary className="cursor-pointer font-semibold text-ink/80">More tips</summary>
+                <ul className="mt-2 list-disc space-y-1.5 pl-4">
+                  <li>
+                    The Trust signals dropdown filters by the same Openness/Rigor/Integrity signals
+                    shown on each source page. Check any box to show nodes matching at least one.
+                  </li>
+                  <li>
+                    The Evaluative task dropdown is different: it filters Evidence/Claim/Pattern nodes by
+                    what capability the finding is <em>about</em> (e.g. risk-of-bias assessment, novelty
+                    assessment) &mdash; not by how trustworthy that finding is.
+                  </li>
+                  <li>Hover a node to highlight it and its direct connections.</li>
+                  <li>“Focus this neighborhood” isolates a node and its connections to cut clutter.</li>
+                  <li>Drag nodes to rearrange; scroll/pinch to zoom; the fit-to-view icon over the canvas re-centers.</li>
+                </ul>
+              </details>
               <p className="mt-3">
                 Prefer a plain list?{" "}
                 <Link href="/nodes" className="text-forest">
