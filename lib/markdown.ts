@@ -771,7 +771,17 @@ function questionSwitches(html: string): string {
     const quotes: string[] = [];
     const shots: string[] = [];
     if (id === "question") {
-      const question = takeGroundingShots(takeQuoteCallouts(body, quotes), shots).replace(/<h4>([\s\S]*?)<\/h4>/g, "<p>$1</p>");
+      // A quote under an "Also stated as: ..." wording keeps that wording as its label in the Original Quote tab.
+      const parts = body.split(/(?=<h4>)/);
+      const question = parts
+        .map((part) => {
+          const wording = part.match(/^<h4>([\s\S]*?)<\/h4>/);
+          const before = quotes.length;
+          const rest = takeGroundingShots(takeQuoteCallouts(part, quotes), shots);
+          if (wording && quotes.length > before) quotes[before] = `<div class="evd-shot-label">${wording[1]}</div>${quotes[before]}`;
+          return wording ? rest.replace(wording[0], `<p>${wording[1]}</p>`) : rest;
+        })
+        .join("");
       if (quotes.length === 0 && shots.length === 0) return full;
       const panels =
         switchPanel("Question", question.trim()) +
