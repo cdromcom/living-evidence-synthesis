@@ -22,11 +22,11 @@ export default function GraphPage() {
   return (
     <main id="main-content" tabIndex={-1} className="mx-auto max-w-[1800px] px-4 py-5 sm:px-6">
       <div className="mx-auto max-w-6xl px-6">
-        <h1 className="text-2xl font-semibold">
+        <h1 className="type-title font-semibold">
           {ALL_NODES.length} nodes from {papers} papers: each paper forms its own cluster, and{" "}
           {sharedQuestions} shared questions link papers together
         </h1>
-        <p className="mt-1 max-w-[65ch] text-sm text-muted-ink">
+        <p className="mt-1 max-w-[36em] text-sm text-muted-ink">
           Discourse graph of every node and link in the corpus. Filter by node type or curation
           status, then click any node to open its page.
         </p>

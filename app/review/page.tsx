@@ -19,21 +19,21 @@ export default function ReviewPage() {
 
   return (
     <main id="main-content" tabIndex={-1} className="mx-auto max-w-5xl px-4 py-10 sm:px-6">
-      <h1 className="text-2xl font-semibold">Review status</h1>
-      <p className="mt-1 max-w-[65ch] text-sm text-muted-ink">
+      <h1 className="type-title font-semibold">Review status</h1>
+      <p className="mt-1 max-w-[36em] text-sm text-muted-ink">
         Curation status across the corpus (frozen at the last vault export),
         plus live, sign-in-gated accuracy verdicts submitted by reviewers.
       </p>
 
       <section className="mt-8">
-        <h2 className="text-sm font-semibold text-muted-ink">
+        <h2 className="type-h2 font-semibold text-ink">
           Live review submissions
         </h2>
         <LiveReviewPanel />
       </section>
 
       <section className="mt-10">
-        <h2 className="text-sm font-semibold text-muted-ink">
+        <h2 className="type-h2 font-semibold text-ink">
           Curation status by node type
         </h2>
         <div className="mt-3 overflow-x-auto rounded-lg border border-border" tabIndex={0} role="region" aria-label="Curation status table">
@@ -100,10 +100,10 @@ export default function ReviewPage() {
       </section>
 
       <section className="mt-10">
-        <h2 className="text-sm font-semibold text-muted-ink">
+        <h2 className="type-h2 font-semibold text-ink">
           Review verdict vocabulary
         </h2>
-        <p className="mt-1 max-w-[65ch] text-sm text-muted-ink">
+        <p className="mt-1 max-w-[36em] text-sm text-muted-ink">
           The spec’s five-state vocabulary for human review of
           AI-proposed discourse-node content — extended with two
           severity-graded Edit states — the same options offered on each

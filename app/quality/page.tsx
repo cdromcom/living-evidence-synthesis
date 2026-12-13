@@ -23,8 +23,8 @@ export default function EvidenceQualityPage() {
 
   return (
     <main id="main-content" tabIndex={-1} className="mx-auto max-w-6xl px-4 py-10 sm:px-6">
-      <h1 className="text-2xl font-semibold">Evidence Quality</h1>
-      <p className="mt-1 max-w-[70ch] text-sm text-muted-ink">
+      <h1 className="type-title font-semibold">Evidence Quality</h1>
+      <p className="mt-1 max-w-[36em] text-sm text-muted-ink">
         One row per Evidence node ({evds.length} total). Transparency and the four
         Validity domains are judged per finding; every other column is a signal about
         the source paper as a whole, inherited from its parent Source. Sort any column

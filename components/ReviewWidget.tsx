@@ -194,7 +194,7 @@ export default function ReviewWidget({ nodeId, nodeTitle }: { nodeId: string; no
 
   return (
     <section aria-labelledby={`${uid}-h`} className="rounded-lg border border-border bg-card p-4">
-      <h2 id={`${uid}-h`} className="text-sm font-semibold text-muted-ink">
+      <h2 id={`${uid}-h`} className="type-panel font-semibold text-ink">
         Review this node
       </h2>
       {session && (
@@ -375,7 +375,7 @@ export default function ReviewWidget({ nodeId, nodeTitle }: { nodeId: string; no
 
       {session && (
         <div className="mt-4 border-t border-border pt-3" aria-live="polite">
-          <h3 className="text-xs font-semibold text-muted-ink">
+          <h3 className="type-label">
             {viewMissing ? "Your verdicts" : "All verdicts"}
             {!loadingReviews && !loadError ? ` (${reviews.length})` : ""}
           </h3>

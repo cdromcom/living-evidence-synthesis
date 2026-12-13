@@ -193,7 +193,7 @@ export default async function NodeDetailPage({
           </span>
         )}
       </div>
-      <h1 className="max-w-3xl text-2xl font-semibold leading-tight text-ink sm:text-3xl">
+      <h1 className="type-title max-w-3xl font-semibold text-ink">
         {displayTitle}
       </h1>
 
@@ -238,13 +238,13 @@ export default async function NodeDetailPage({
         <aside aria-label="Review and connections" className="space-y-8">
           <ReviewWidget nodeId={node.id} nodeTitle={displayTitle} />
           <div>
-            <h2 className="mb-2 border-b border-border pb-1.5 text-xs font-semibold text-ink/70">
+            <h2 className="type-panel mb-2 border-b border-border pb-1.5 font-semibold text-ink">
               Inbound <span className="text-muted-ink">({inbound.length})</span>
             </h2>
             <EdgeGroups edges={inbound} otherEnd="from" />
           </div>
           <div>
-            <h2 className="mb-2 border-b border-border pb-1.5 text-xs font-semibold text-ink/70">
+            <h2 className="type-panel mb-2 border-b border-border pb-1.5 font-semibold text-ink">
               Outbound <span className="text-muted-ink">({outbound.length})</span>
             </h2>
             <EdgeGroups edges={outbound} otherEnd="to" />
@@ -264,23 +264,20 @@ export default async function NodeDetailPage({
 
           {hasReferences && (
             <div className="space-y-1">
-              <h2 className="text-xs font-semibold text-ink/70">
+              <h2 className="type-panel font-semibold text-ink">
                 References
               </h2>
-              {/* Footer text is capped at 40% of the page width — these are short
-                  attribution/provenance lines, not article copy, and reading the
-                  full-width article measure here just looks like an unstyled
-                  afterthought. */}
-              <ol className="max-w-full list-decimal space-y-3 pl-4 [overflow-wrap:anywhere]">
+              {/* Capped at about 75 characters a line, like the article text. */}
+              <ol className="max-w-[36em] text-sm list-decimal space-y-3 pl-4 [overflow-wrap:anywhere]">
                 {hasCritiqueStatus && (
-                  <li className="text-xs leading-relaxed text-ink/70">
+                  <li className="text-sm leading-relaxed text-ink/80">
                     Retraction/correction status checked against Crossref (which now includes the
                     Retraction Watch database) or DataCite for arXiv preprints, at curation time, not a
                     live guarantee; verify independently before relying on it.
                   </li>
                 )}
                 {hasTripodCompliance && (
-                  <li className="text-xs leading-relaxed text-ink/70">
+                  <li className="text-sm leading-relaxed text-ink/80">
                     Gallifant, J., Afshar, M., et al.{" "}
                     <a
                       href="https://www.nature.com/articles/s41591-024-03425-5"
@@ -294,7 +291,7 @@ export default async function NodeDetailPage({
                   </li>
                 )}
                 {curatedWithModel && (
-                  <li className="text-xs leading-relaxed text-ink/70">
+                  <li className="text-sm leading-relaxed text-ink/80">
                     Trust-signal analysis on this page was curated with {curatedWithModel}
                     {curatedWithModelDate ? `, ${curatedWithModelDate}` : ""}, an AI assistant, not an
                     independent human reviewer; verify anything load-bearing.

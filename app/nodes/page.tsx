@@ -21,8 +21,8 @@ export default function NodesPage() {
   const degrees = Object.fromEntries(nodes.map((n) => [n.id, getDegree(n.id)]));
   return (
     <main id="main-content" tabIndex={-1} className="mx-auto max-w-6xl px-4 py-10 sm:px-6">
-      <h1 className="text-2xl font-semibold">All nodes</h1>
-      <p className="mt-1 max-w-[65ch] text-sm text-muted-ink">
+      <h1 className="type-title font-semibold">All nodes</h1>
+      <p className="mt-1 max-w-[36em] text-sm text-muted-ink">
         Every Question, Claim, Evidence, Caveat, Source, and Evidence Pattern
         node in the corpus. Search, filter by type or curation status, and
         sort.

@@ -21,7 +21,7 @@ function N({ id, children }: { id: string; children: ReactNode }) {
 export default function NarrativesPage() {
   return (
     <main id="main-content" tabIndex={-1} className="mx-auto max-w-3xl px-4 py-10 sm:px-6">
-      <h1 className="text-2xl font-semibold">Narratives</h1>
+      <h1 className="type-title font-semibold">Narratives</h1>
       <p className="mt-1 text-sm text-muted-ink">
         Linear readings composed from the graph. Entry into this corpus is
         normally non-linear; you can explore <Link className="text-forest" href="/graph" prefetch={false}>the graph</Link> or{" "}
@@ -31,7 +31,7 @@ export default function NarrativesPage() {
       </p>
 
       <article className="prose-node mt-10">
-        <h2 className="text-xl font-semibold">
+        <h2 className="type-h2 font-semibold">
           Can LLMs replace human peer reviewers?
         </h2>
         <p>
@@ -62,7 +62,7 @@ export default function NarrativesPage() {
       </article>
 
       <article className="prose-node mt-14 border-t border-border pt-10">
-        <h2 className="text-xl font-semibold">
+        <h2 className="type-h2 font-semibold">
           Where do LLMs fail at evidence appraisal?
         </h2>
         <p>
@@ -93,7 +93,7 @@ export default function NarrativesPage() {
       </article>
 
       <article className="prose-node mt-14 border-t border-border pt-10">
-        <h2 className="text-xl font-semibold">
+        <h2 className="type-h2 font-semibold">
           What does human-AI collaboration buy you?
         </h2>
         <p>

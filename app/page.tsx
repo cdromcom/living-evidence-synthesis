@@ -46,7 +46,7 @@ export default function HomePage() {
         <h1 className="text-4xl font-semibold leading-[1.1] tracking-[-0.025em] sm:text-5xl">
           How well can AI models evaluate scholarly research?
         </h1>
-        <p className="mt-4 max-w-[65ch] text-sm text-muted-ink">
+        <p className="mt-4 max-w-[36em] text-sm text-muted-ink">
           {unreviewed === total ? "All" : `${unreviewed} of`} {total} nodes are AI drafts or test entries still under human
           review. Curation status: {statusSummary}. Check the source paper before relying on a finding.{" "}
           <Link href="/review" className="text-forest underline">
@@ -72,7 +72,7 @@ export default function HomePage() {
       </section>
 
       <section className="mt-14" aria-labelledby="corpus-heading">
-        <h2 id="corpus-heading" className="text-base font-semibold">
+        <h2 id="corpus-heading" className="type-h2 font-semibold">
           What the graph holds
         </h2>
         <p className="mt-1 text-sm text-muted-ink">
@@ -95,7 +95,7 @@ export default function HomePage() {
       </section>
 
       <section className="mt-14">
-        <h2 className="text-sm font-semibold text-muted-ink">
+        <h2 className="type-h2 font-semibold text-ink">
           Claims with the most supporting evidence
         </h2>
         <p className="mt-1 text-sm text-muted-ink">
@@ -118,11 +118,12 @@ export default function HomePage() {
                     <span className="mono text-xs text-muted-ink" title={`${NODE_TYPE_LABELS[node.type]} node ${node.id}`}>
                       {node.id}
                     </span>
+                    {/* In the badge row, so the title keeps the card's full width on phones. */}
+                    <span className="mono ml-auto shrink-0 rounded-full bg-accent-wash px-2.5 py-1 text-xs font-semibold text-forest">
+                      {supportCount} evidence
+                    </span>
                   </div>
-                  <p className="text-sm leading-snug">{node.title}</p>
-                </div>
-                <div className="mono shrink-0 rounded-full bg-accent-wash px-2.5 py-1 text-xs font-semibold text-forest">
-                  {supportCount} evidence
+                  <p className="font-medium leading-normal">{node.title}</p>
                 </div>
               </Link>
             </li>
@@ -154,7 +155,7 @@ export default function HomePage() {
             href={c.href}
             className="rounded-lg border border-border bg-card p-5 transition-colors hover:border-forest/40"
           >
-            <h3 className="text-base font-semibold">{c.title}</h3>
+            <h3 className="type-h3 font-semibold">{c.title}</h3>
             <p className="mt-1.5 text-sm text-muted-ink">{c.body}</p>
           </Link>
         ))}
