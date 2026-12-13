@@ -30,9 +30,9 @@ const ids = process.argv.slice(2);
 const nodes = ids.length ? ALL_NODES.filter((n) => ids.includes(n.id)) : ALL_NODES;
 let differing = 0;
 for (const n of nodes) {
-  const policy = n.type === "SRC" ? "source" : "open";
-  const before = canon(renderMarkdownUnsanitized(n.bodyMarkdown, policy).html);
-  const after = canon(renderMarkdown(n.bodyMarkdown, policy).html);
+  const policy = n.type;
+  const before = canon(renderMarkdownUnsanitized(n.bodyMarkdown, policy, "", "", n.title).html);
+  const after = canon(renderMarkdown(n.bodyMarkdown, policy, "", "", n.title).html);
   if (before === after) continue;
   differing++;
   let i = 0;

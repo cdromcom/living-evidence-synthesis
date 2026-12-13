@@ -45,9 +45,7 @@ import {
 } from "@/lib/data";
 import {
   NODE_TYPE_DOT_VAR,
-  NODE_TYPE_ON_CLASS,
-  NODE_TYPE_BG_CLASS,
-  NODE_TYPE_BORDER_CLASS,
+  NODE_TYPE_CHIP_CLASS,
   NODE_TYPE_TEXT_CLASS,
   GRAPH_SELECT_NODE_EVENT,
 } from "@/lib/ui";
@@ -979,8 +977,8 @@ export default function GraphExplorer({
             title={NODE_TYPE_LABELS[t]}
             className={`rounded-full border px-3 py-1 text-xs font-semibold transition-colors ${
               typeFilter.has(t)
-                ? `${NODE_TYPE_BG_CLASS[t]} ${NODE_TYPE_BORDER_CLASS[t]} ${NODE_TYPE_ON_CLASS[t]}`
-                : `${NODE_TYPE_BORDER_CLASS[t]} ${NODE_TYPE_TEXT_CLASS[t]} bg-card`
+                ? `bg-card ${NODE_TYPE_TEXT_CLASS[t]} border-ink/60 ring-1 ring-ink/60`
+                : `bg-card ${NODE_TYPE_TEXT_CLASS[t]} border-border`
             }`}
           >
             {t}
@@ -1225,7 +1223,7 @@ export default function GraphExplorer({
             <div className="flex min-h-0 flex-1 flex-col">
               <div className="flex items-start justify-between gap-2">
                 <span
-                  className={`inline-flex items-center rounded-full px-2 py-0.5 text-xs font-semibold ${NODE_TYPE_ON_CLASS[selectedNode.type]} ${NODE_TYPE_BG_CLASS[selectedNode.type]}`}
+                  className={`inline-flex items-center rounded-full px-2 py-0.5 text-xs font-semibold ${NODE_TYPE_CHIP_CLASS[selectedNode.type]}`}
                 >
                   {selectedNode.type}
                 </span>

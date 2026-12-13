@@ -4,7 +4,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { useRouter, usePathname } from "next/navigation";
 import type Fuse from "fuse.js";
 import { Search, X } from "lucide-react";
-import { GRAPH_SELECT_NODE_EVENT, NODE_TYPE_BG_CLASS, NODE_TYPE_ON_CLASS } from "@/lib/ui";
+import { GRAPH_SELECT_NODE_EVENT, NODE_TYPE_CHIP_CLASS } from "@/lib/ui";
 import { loadSearchIndex, type SearchIndexEntry as Entry } from "@/lib/searchIndex";
 import type { NodeType } from "@/lib/data-shared";
 import NodeTypeBadge from "./NodeTypeBadge";
@@ -31,7 +31,7 @@ function TypeCountChips({ counts }: { counts: [NodeType, number][] }) {
   return (
     <span className="inline-flex flex-wrap gap-1.5 align-middle">
       {counts.map(([t, n]) => (
-        <span key={t} className={`rounded-full px-2 py-0.5 text-xs font-semibold ${NODE_TYPE_ON_CLASS[t]} ${NODE_TYPE_BG_CLASS[t]}`}>
+        <span key={t} className={`rounded-full px-2 py-0.5 text-xs font-semibold ${NODE_TYPE_CHIP_CLASS[t]}`}>
           {n} {TYPE_NOUNS[t][n === 1 ? 0 : 1]}
         </span>
       ))}
