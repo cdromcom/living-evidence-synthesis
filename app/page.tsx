@@ -2,6 +2,10 @@ import Link from "next/link";
 import { getBestSupportedClaims, getCounts } from "@/lib/data";
 import NodeTypeBadge from "@/components/NodeTypeBadge";
 import { NODE_TYPE_LABELS, NODE_TYPE_PLURAL } from "@/lib/ui";
+import { getHomeData } from "@/components/home/home-data";
+import HomeDirectionA from "@/components/home/HomeDirectionA";
+import HomeDirectionB from "@/components/home/HomeDirectionB";
+import HomeDirectionC from "@/components/home/HomeDirectionC";
 
 // The project's overarching research question. Source: the `overarchingRQ`
 // frontmatter field that all 50 QUE files in the vault carry
@@ -12,7 +16,17 @@ import { NODE_TYPE_LABELS, NODE_TYPE_PLURAL } from "@/lib/ui";
 const OVERARCHING_RQ =
   "How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks?";
 
-export default function HomePage() {
+// Design directions for comparison (2026-12-13): ?d=a editorial, ?d=b
+// data-forward, ?d=c atlas. With no parameter the current homepage renders.
+export default async function HomePage({ searchParams }: PageProps<"/">) {
+  const d = (await searchParams).d;
+  if (d === "a") return <HomeDirectionA data={getHomeData()} />;
+  if (d === "b") return <HomeDirectionB data={getHomeData()} />;
+  if (d === "c") return <HomeDirectionC data={getHomeData()} />;
+  return <CurrentHome />;
+}
+
+function CurrentHome() {
   const counts = getCounts();
   const bestSupported = getBestSupportedClaims(6);
   const statTypes: (keyof typeof counts)[] = ["QUE", "CLM", "EVD", "CVT", "SRC"];
