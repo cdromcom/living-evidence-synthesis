@@ -44,7 +44,8 @@ import {
   getStatisticalConsistency,
 } from "@/lib/data";
 import {
-  NODE_TYPE_COLOR_VAR,
+  NODE_TYPE_DOT_VAR,
+  NODE_TYPE_ON_CLASS,
   NODE_TYPE_BG_CLASS,
   NODE_TYPE_BORDER_CLASS,
   NODE_TYPE_TEXT_CLASS,
@@ -909,7 +910,7 @@ export default function GraphExplorer({
     (rawNode: FGNode, ctx: CanvasRenderingContext2D, globalScale: number) => {
       const node = rawNode as PositionedFGNode;
       const r = nodeRadius(node);
-      const color = resolveColor(NODE_TYPE_COLOR_VAR[node.type as NodeType]);
+      const color = resolveColor(NODE_TYPE_DOT_VAR[node.type as NodeType]);
       const isHighlighted = !highlightId || node.id === highlightId || highlightNeighbors?.has(node.id);
       ctx.beginPath();
       ctx.arc(node.x, node.y, r, 0, 2 * Math.PI, false);
@@ -965,7 +966,7 @@ export default function GraphExplorer({
             title={NODE_TYPE_LABELS[t]}
             className={`rounded-full border px-3 py-1 text-xs font-semibold transition-colors ${
               typeFilter.has(t)
-                ? `${NODE_TYPE_BG_CLASS[t]} ${NODE_TYPE_BORDER_CLASS[t]} text-white`
+                ? `${NODE_TYPE_BG_CLASS[t]} ${NODE_TYPE_BORDER_CLASS[t]} ${NODE_TYPE_ON_CLASS[t]}`
                 : `${NODE_TYPE_BORDER_CLASS[t]} ${NODE_TYPE_TEXT_CLASS[t]} bg-card`
             }`}
           >
@@ -1211,7 +1212,7 @@ export default function GraphExplorer({
             <div className="flex min-h-0 flex-1 flex-col">
               <div className="flex items-start justify-between gap-2">
                 <span
-                  className={`inline-flex items-center rounded-full px-2 py-0.5 text-xs font-semibold text-white ${NODE_TYPE_BG_CLASS[selectedNode.type]}`}
+                  className={`inline-flex items-center rounded-full px-2 py-0.5 text-xs font-semibold ${NODE_TYPE_ON_CLASS[selectedNode.type]} ${NODE_TYPE_BG_CLASS[selectedNode.type]}`}
                 >
                   {selectedNode.type}
                 </span>

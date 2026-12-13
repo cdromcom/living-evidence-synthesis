@@ -8,8 +8,7 @@ export const NODE_TYPE_LABELS: Record<NodeType, string> = {
   SRC: "Source",
 };
 
-// Text and graph-dot colour: the same as the badge colour in light mode,
-// a brighter step in dark mode (see --color-node-*-fg in globals.css).
+// Text colour for node types on the page background (see --color-node-*-fg in globals.css).
 export const NODE_TYPE_COLOR_VAR: Record<NodeType, string> = {
   QUE: "var(--color-node-question-fg)",
   CLM: "var(--color-node-claim-fg)",
@@ -32,6 +31,26 @@ export const NODE_TYPE_TEXT_CLASS: Record<NodeType, string> = {
   EVD: "text-node-evidence-fg",
   CVT: "text-node-caveat-fg",
   SRC: "text-node-source-fg",
+};
+
+// Badge label colour on the node-type fill: dark on the four light Okabe-Ito
+// fills, white on the blue Source fill (see --color-node-*-on in globals.css).
+export const NODE_TYPE_ON_CLASS: Record<NodeType, string> = {
+  QUE: "text-node-question-on",
+  CLM: "text-node-claim-on",
+  EVD: "text-node-evidence-on",
+  CVT: "text-node-caveat-on",
+  SRC: "text-node-source-on",
+};
+
+// Graph-dot colour: the badge fill itself (the -fg text colours are darker in
+// light mode, which makes the types harder to tell apart).
+export const NODE_TYPE_DOT_VAR: Record<NodeType, string> = {
+  QUE: "var(--color-node-question)",
+  CLM: "var(--color-node-claim)",
+  EVD: "var(--color-node-evidence)",
+  CVT: "var(--color-node-caveat)",
+  SRC: "var(--color-node-source)",
 };
 
 export const NODE_TYPE_BORDER_CLASS: Record<NodeType, string> = {

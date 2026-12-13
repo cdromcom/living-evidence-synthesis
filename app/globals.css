@@ -42,21 +42,28 @@
   --color-verdict-missing: #7c3aed;
   --color-verdict-na: var(--color-muted-ink);
 
-  --color-node-question: #856404; /* dark gold */
-  --color-node-claim: #166534; /* dark green */
-  --color-node-evidence: #c0392b; /* light red */
-  --color-node-caveat: #b45309; /* dark orange */
-  --color-node-source: #1e3a8a; /* dark blue */
+  /* Node-type colours: Okabe-Ito, tuned so every badge label is 4.5:1 or more (JP, 2026-12-13).
+     Fills are the same in both themes; -fg is the text colour on the page; -on is the badge label colour. */
+  --color-node-question: #e69f00;
+  --color-node-claim: #009e73;
+  --color-node-evidence: #da6101;
+  --color-node-caveat: #cc79a7;
+  --color-node-source: #0072b2;
   --color-node-ep: #7f1d1d; /* dark red */
   --color-node-artifact: #ce5555;
 
   /* Text and graph-dot variants of the node colours; the same as the badge
      colours in light mode, brighter in dark mode. */
-  --color-node-question-fg: var(--color-node-question);
-  --color-node-claim-fg: var(--color-node-claim);
-  --color-node-evidence-fg: var(--color-node-evidence);
-  --color-node-caveat-fg: var(--color-node-caveat);
-  --color-node-source-fg: var(--color-node-source);
+  --color-node-question-fg: #8b6000;
+  --color-node-claim-fg: #007757;
+  --color-node-evidence-fg: #ab4c01;
+  --color-node-caveat-fg: #915676;
+  --color-node-source-fg: #006dab;
+  --color-node-question-on: #17201a;
+  --color-node-claim-on: #17201a;
+  --color-node-evidence-on: #17201a;
+  --color-node-caveat-on: #17201a;
+  --color-node-source-on: #ffffff;
 
   --color-graph-link: rgba(107, 102, 96, 0.18);
   --color-graph-link-strong: rgba(107, 102, 96, 0.85);
@@ -84,16 +91,16 @@
 
   /* Node types: badges (white text) use the darker step; text and graph dots
      use the brighter -fg step so they read on the navy page. */
-  --color-node-question: #966600;
-  --color-node-claim: #347d39;
-  --color-node-evidence: #c93c37;
-  --color-node-caveat: #ae5622;
-  --color-node-source: #316dca;
-  --color-node-question-fg: #c69026;
-  --color-node-claim-fg: #57ab5a;
-  --color-node-evidence-fg: #f47067;
-  --color-node-caveat-fg: #e0823d;
-  --color-node-source-fg: #539bf5;
+  --color-node-question: #e69f00;
+  --color-node-claim: #009e73;
+  --color-node-evidence: #da6101;
+  --color-node-caveat: #cc79a7;
+  --color-node-source: #0072b2;
+  --color-node-question-fg: #e69f00;
+  --color-node-claim-fg: #0fa47b;
+  --color-node-evidence-fg: #de731e;
+  --color-node-caveat-fg: #cc79a7;
+  --color-node-source-fg: #4397c6;
 
   --color-graph-link: rgba(139, 152, 165, 0.2); /* dimColor gray700 */
   --color-graph-link-strong: rgba(139, 152, 165, 0.85);
@@ -122,16 +129,16 @@
 
     /* Node types: badges (white text) use the darker step; text and graph dots
        use the brighter -fg step so they read on the navy page. */
-    --color-node-question: #966600;
-    --color-node-claim: #347d39;
-    --color-node-evidence: #c93c37;
-    --color-node-caveat: #ae5622;
-    --color-node-source: #316dca;
-    --color-node-question-fg: #c69026;
-    --color-node-claim-fg: #57ab5a;
-    --color-node-evidence-fg: #f47067;
-    --color-node-caveat-fg: #e0823d;
-    --color-node-source-fg: #539bf5;
+    --color-node-question: #e69f00;
+    --color-node-claim: #009e73;
+    --color-node-evidence: #da6101;
+    --color-node-caveat: #cc79a7;
+    --color-node-source: #0072b2;
+    --color-node-question-fg: #e69f00;
+    --color-node-claim-fg: #0fa47b;
+    --color-node-evidence-fg: #de731e;
+    --color-node-caveat-fg: #cc79a7;
+    --color-node-source-fg: #4397c6;
 
     --color-graph-link: rgba(139, 152, 165, 0.2); /* dimColor gray700 */
     --color-graph-link-strong: rgba(139, 152, 165, 0.85);
@@ -167,6 +174,11 @@
   --color-node-source: var(--color-node-source);
   --color-node-ep: var(--color-node-ep);
   --color-node-artifact: var(--color-node-artifact);
+  --color-node-question-on: var(--color-node-question-on);
+  --color-node-claim-on: var(--color-node-claim-on);
+  --color-node-evidence-on: var(--color-node-evidence-on);
+  --color-node-caveat-on: var(--color-node-caveat-on);
+  --color-node-source-on: var(--color-node-source-on);
   --color-node-question-fg: var(--color-node-question-fg);
   --color-node-claim-fg: var(--color-node-claim-fg);
   --color-node-evidence-fg: var(--color-node-evidence-fg);
