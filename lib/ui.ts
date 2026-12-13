@@ -8,12 +8,14 @@ export const NODE_TYPE_LABELS: Record<NodeType, string> = {
   SRC: "Source",
 };
 
+// Text and graph-dot colour: the same as the badge colour in light mode,
+// a brighter step in dark mode (see --color-node-*-fg in globals.css).
 export const NODE_TYPE_COLOR_VAR: Record<NodeType, string> = {
-  QUE: "var(--color-node-question)",
-  CLM: "var(--color-node-claim)",
-  EVD: "var(--color-node-evidence)",
-  CVT: "var(--color-node-caveat)",
-  SRC: "var(--color-node-source)",
+  QUE: "var(--color-node-question-fg)",
+  CLM: "var(--color-node-claim-fg)",
+  EVD: "var(--color-node-evidence-fg)",
+  CVT: "var(--color-node-caveat-fg)",
+  SRC: "var(--color-node-source-fg)",
 };
 
 export const NODE_TYPE_BG_CLASS: Record<NodeType, string> = {
@@ -25,11 +27,11 @@ export const NODE_TYPE_BG_CLASS: Record<NodeType, string> = {
 };
 
 export const NODE_TYPE_TEXT_CLASS: Record<NodeType, string> = {
-  QUE: "text-node-question",
-  CLM: "text-node-claim",
-  EVD: "text-node-evidence",
-  CVT: "text-node-caveat",
-  SRC: "text-node-source",
+  QUE: "text-node-question-fg",
+  CLM: "text-node-claim-fg",
+  EVD: "text-node-evidence-fg",
+  CVT: "text-node-caveat-fg",
+  SRC: "text-node-source-fg",
 };
 
 export const NODE_TYPE_BORDER_CLASS: Record<NodeType, string> = {
@@ -113,7 +115,7 @@ export const VERDICT_VOCAB = [
     key: "na",
     textColor: "#ffffff",
     label: "N/A",
-    color: "var(--color-muted-ink)",
+    color: "var(--color-verdict-na)",
     description: "Not applicable / not yet reviewed.",
   },
 ] as const;

@@ -11,9 +11,9 @@ const SEVERITY_LABEL: Record<Severity, string> = {
 };
 
 const SEVERITY_TONE: Record<Severity, string> = {
-  low: "border-zinc-300 text-muted-ink",
-  moderate: "border-amber-500 text-amber-700",
-  high: "border-red-600 text-red-700",
+  low: "border-zinc-300 text-muted-ink dark:border-border",
+  moderate: "border-amber-500 text-amber-700 dark:text-dark-attention",
+  high: "border-red-600 text-red-700 dark:text-dark-danger",
 };
 
 const TYPE_LABEL: Record<CaveatType, string> = {
