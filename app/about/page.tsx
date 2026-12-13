@@ -168,7 +168,7 @@ export default function AboutPage() {
             <li>
               <strong>Links.</strong> Links come from the wikilinks in each page, for example evidence linked to the
               claim it supports. The{" "}
-              <Link href="/graph" className="text-forest underline underline-offset-2">
+              <Link href="/graph" prefetch={false} className="text-forest underline underline-offset-2">
                 graph view
               </Link>{" "}
               draws all of them.

@@ -2,7 +2,8 @@
 
 import { useEffect, useMemo, useState } from "react";
 import Fuse from "fuse.js";
-import { ALL_NODES, type NodeType } from "@/lib/data";
+import type { NodeType } from "@/lib/data-shared";
+import { useSearchIndex } from "@/lib/searchIndex";
 import NodeTypeBadge from "./NodeTypeBadge";
 import NodePicker from "./NodePicker";
 
@@ -47,7 +48,8 @@ export default function ContributeForm() {
       .catch(() => setAuth({ signedIn: false }));
   }, []);
 
-  const dupFuse = useMemo(() => new Fuse(ALL_NODES, { keys: ["title"], threshold: 0.3 }), []);
+  const nodes = useSearchIndex(auth?.signedIn === true);
+  const dupFuse = useMemo(() => new Fuse(nodes, { keys: ["title"], threshold: 0.3 }), [nodes]);
   const duplicates = useMemo(() => {
     if (title.trim().length < 6) return [];
     return dupFuse.search(title).slice(0, 3);
@@ -343,6 +345,7 @@ export default function ContributeForm() {
         {type === "CLM" && (
           <>
             <NodePicker
+              nodes={nodes}
               label="Addresses (required)"
               hint="Which existing Question(s) does this claim respond to?"
               targetType="QUE"
@@ -350,6 +353,7 @@ export default function ContributeForm() {
               onChange={setAddresses}
             />
             <NodePicker
+              nodes={nodes}
               label="Supporting evidence (optional)"
               hint="Existing Evidence nodes that already support this claim."
               targetType="EVD"
@@ -361,6 +365,7 @@ export default function ContributeForm() {
         {type === "EVD" && (
           <>
             <NodePicker
+              nodes={nodes}
               label="Derived from (required)"
               hint="Which Source is this observation drawn from?"
               targetType="SRC"
@@ -368,6 +373,7 @@ export default function ContributeForm() {
               onChange={setDerivedFrom}
             />
             <NodePicker
+              nodes={nodes}
               label="Supports claim(s) (optional)"
               hint="Existing Claims this evidence bears on."
               targetType="CLM"
@@ -378,6 +384,7 @@ export default function ContributeForm() {
         )}
         {type === "CVT" && (
           <NodePicker
+            nodes={nodes}
             label="Applies to (required)"
             hint="Which Evidence node(s) does this caveat qualify?"
             targetType="EVD"

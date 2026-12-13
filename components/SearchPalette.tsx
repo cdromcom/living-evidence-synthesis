@@ -4,11 +4,9 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { useRouter, usePathname } from "next/navigation";
 import type Fuse from "fuse.js";
 import { Search, X } from "lucide-react";
-import type { NodeType } from "@/lib/data";
 import { GRAPH_SELECT_NODE_EVENT } from "@/lib/ui";
+import { loadSearchIndex, type SearchIndexEntry as Entry } from "@/lib/searchIndex";
 import NodeTypeBadge from "./NodeTypeBadge";
-
-type Entry = { id: string; type: NodeType; title: string; tags: string[] };
 
 // The index (app/search-index.json/route.ts) and Fuse are loaded the first
 // time search opens, not with every page: importing the full graph here put
@@ -17,10 +15,7 @@ let fusePromise: Promise<Fuse<Entry>> | null = null;
 function loadFuse(): Promise<Fuse<Entry>> {
   fusePromise ??= Promise.all([
     import("fuse.js"),
-    fetch("/search-index.json").then((r) => {
-      if (!r.ok) throw new Error(`HTTP ${r.status}`);
-      return r.json() as Promise<Entry[]>;
-    }),
+    loadSearchIndex(),
   ]).then(([{ default: FuseCtor }, entries]) => new FuseCtor(entries, { keys: ["title", "tags", "id"], threshold: 0.35 }));
   fusePromise.catch(() => {
     fusePromise = null; // let the next open try again

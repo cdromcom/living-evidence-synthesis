@@ -2,16 +2,20 @@
 
 import { useId, useMemo, useState } from "react";
 import Fuse from "fuse.js";
-import { ALL_NODES, type NodeType } from "@/lib/data";
+import type { NodeType } from "@/lib/data-shared";
+import type { SearchIndexEntry } from "@/lib/searchIndex";
 import NodeTypeBadge from "./NodeTypeBadge";
 
 export default function NodePicker({
+  nodes,
   label,
   hint,
   targetType,
   value,
   onChange,
 }: {
+  /** Every node (id, type, title), from useSearchIndex() in the parent form. */
+  nodes: SearchIndexEntry[];
   label: string;
   hint: string;
   targetType: NodeType;
@@ -21,8 +25,8 @@ export default function NodePicker({
   const [query, setQuery] = useState("");
   const inputId = useId();
   const candidates = useMemo(
-    () => ALL_NODES.filter((n) => n.type === targetType),
-    [targetType]
+    () => nodes.filter((n) => n.type === targetType),
+    [nodes, targetType]
   );
   const fuse = useMemo(
     () => new Fuse(candidates, { keys: ["title", "id"], threshold: 0.35 }),
@@ -51,7 +55,7 @@ export default function NodePicker({
       {value.length > 0 && (
         <ul className="mt-2 flex flex-wrap gap-1.5">
           {value.map((id) => {
-            const node = ALL_NODES.find((n) => n.id === id);
+            const node = nodes.find((n) => n.id === id);
             return (
               <li
                 key={id}
