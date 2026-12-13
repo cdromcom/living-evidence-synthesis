@@ -794,11 +794,11 @@ export default function GraphExplorer({
     return title.length > MAX_LABEL_CHARS ? title.slice(0, MAX_LABEL_CHARS) + "…" : title;
   }
 
-  // On-screen label size: 13 px for priority labels, 12 px for the rest
-  // (were 11 and 10). Canvas fonts cannot read CSS variables, so the body
+  // On-screen label size: 14 px for hovered or selected nodes, 13 px for
+  // the rest (were 11 and 10). Canvas fonts cannot read CSS variables, so the body
   // font family is read once from the page.
   function labelPx(priority: boolean) {
-    return priority ? 13 : 12;
+    return priority ? 14 : 13;
   }
   function labelFontFamily() {
     if (!labelFontCache) labelFontCache = getComputedStyle(document.body).fontFamily || "sans-serif";

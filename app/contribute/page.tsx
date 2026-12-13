@@ -84,7 +84,7 @@ export default function ContributePage() {
   return (
     <main id="main-content" tabIndex={-1} className="mx-auto max-w-3xl px-4 py-12 sm:px-6 sm:py-16">
       <header className="space-y-4">
-        <h1 className="text-balance font-heading text-3xl font-semibold tracking-tight sm:text-4xl">
+        <h1 className="type-title text-balance font-heading font-semibold tracking-tight">
           Add a node to the graph
         </h1>
         <p className="max-w-[36em] text-muted-ink">

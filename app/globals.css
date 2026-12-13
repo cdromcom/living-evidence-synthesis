@@ -262,7 +262,9 @@ h6 {
 .prose-node .accordion-body > ol,
 .prose-node .accordion-body > blockquote,
 .prose-node .field-list,
-.prose-node .callout:not(:has(table, img, figure, pre)) {
+.prose-node .callout:not(:has(table, img, figure, pre)),
+.prose-node details.callout:not([open]),
+.prose-node details.provenance-quiet:not([open]) {
   max-width: var(--measure);
 }
 /* 15 px notes: the same character count needs a narrower box. */
@@ -270,6 +272,7 @@ h6 {
   max-width: 38em;
 }
 
+@layer components {
 /* Shared heading styles for pages outside the article body, so the same
    level looks the same on every page (Williams' repetition, CRAP handout
    p. 2). Page title > section (h2) > subsection (h3) > body, each a clear
@@ -298,8 +301,10 @@ h6 {
   font-size: var(--fs-body);
   line-height: 1.35;
 }
+}
+
 /* Group labels inside a panel (Supports (4), Verifier checks): the smallest
-   size, semibold and muted. */
+   size, semibold and muted. Unlayered so it beats the base h1-h6 font rule. */
 .type-label {
   font-family: var(--font-body);
   font-size: var(--fs-caption);
