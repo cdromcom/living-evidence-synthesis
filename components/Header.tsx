@@ -11,10 +11,11 @@ const METHOD_SOURCE_URL =
 
 const NAV = [
   { href: "/graph", label: "Graph" },
+  // The node list, beside the graph it lists (JP, 2026-12-13).
+  { href: "/nodes", label: "List" },
   // Narratives hidden (JP, 2026-12-07): replaced by Synthesis, an embedded canvas (https://dg-tldraw-web-view.vercel.app/c/sips2027).
   // { href: "/narratives", label: "Narratives" },
   { href: "/synthesis", label: "Synthesis" },
-  { href: "/nodes", label: "Nodes" },
   // Hidden for now (JP, 2026-12-07). Restore by uncommenting. The /quality page still exists.
   // { href: "/quality", label: "Quality" },
   { href: "/review", label: "Review" },
