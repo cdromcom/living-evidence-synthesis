@@ -87,6 +87,62 @@ function wrapWithToolbar(block: HTMLDivElement) {
 }
 
 /**
+ * Turns each `.evd-switch` (see lib/markdown.ts's evidenceSwitch) into a
+ * tablist: Evidence | Quote | Screenshot, one panel at a time, Evidence first.
+ * Left/Right (and Home/End) move between tabs, as in the WAI-ARIA tabs pattern.
+ */
+function setupEvidenceSwitches(root: HTMLElement) {
+  root.querySelectorAll<HTMLElement>(".evd-switch:not(.is-ready)").forEach((sw, n) => {
+    const panels = Array.from(sw.querySelectorAll<HTMLElement>(":scope > .evd-panel"));
+    if (panels.length < 2) {
+      sw.classList.add("is-ready");
+      return;
+    }
+    const list = document.createElement("div");
+    list.className = "evd-tabs";
+    list.setAttribute("role", "tablist");
+    list.setAttribute("aria-label", "Show the evidence, its quote or its screenshot");
+    const tabs = panels.map((panel, i) => {
+      const name = panel.dataset.evdTab || `Panel ${i + 1}`;
+      const tab = document.createElement("button");
+      tab.type = "button";
+      tab.className = "evd-tab";
+      tab.textContent = name;
+      tab.id = `evd-tab-${n}-${i}`;
+      panel.id = `evd-panel-${n}-${i}`;
+      tab.setAttribute("role", "tab");
+      tab.setAttribute("aria-controls", panel.id);
+      panel.setAttribute("role", "tabpanel");
+      panel.setAttribute("aria-labelledby", tab.id);
+      panel.tabIndex = 0;
+      list.append(tab);
+      return tab;
+    });
+    const select = (i: number, focus: boolean) => {
+      tabs.forEach((t, j) => {
+        t.setAttribute("aria-selected", String(i === j));
+        t.tabIndex = i === j ? 0 : -1;
+        panels[j].hidden = i !== j;
+      });
+      if (focus) tabs[i].focus();
+    };
+    tabs.forEach((t, i) => {
+      t.addEventListener("click", () => select(i, false));
+      t.addEventListener("keydown", (e) => {
+        const last = tabs.length - 1;
+        const to = e.key === "ArrowRight" ? (i === last ? 0 : i + 1) : e.key === "ArrowLeft" ? (i === 0 ? last : i - 1) : e.key === "Home" ? 0 : e.key === "End" ? last : -1;
+        if (to < 0) return;
+        e.preventDefault();
+        select(to, true);
+      });
+    });
+    sw.prepend(list);
+    select(0, false);
+    sw.classList.add("is-ready");
+  });
+}
+
+/**
  * Renders a node's pre-built HTML body and boots mermaid for any
  * `.mermaid` blocks inside it (see lib/markdown.ts's activateMermaid) —
  * mermaid only runs client-side, so this can't happen in the server
@@ -98,7 +154,9 @@ export default function NodeArticle({ html }: { html: string }) {
   // Toolbars (full screen, copy, download, grounding screenshot) on tables and figures, and tooltips on node links.
   useEffect(() => {
     const el = ref.current;
-    return el ? enhanceMedia(el) : undefined;
+    if (!el) return;
+    setupEvidenceSwitches(el);
+    return enhanceMedia(el);
   }, [html]);
 
   // Most sections start closed, so a link to a section (#methods) or to a row
@@ -111,6 +169,12 @@ export default function NodeArticle({ html }: { html: string }) {
       const target = id ? document.getElementById(id) : null;
       if (!target || !el.contains(target)) return;
       let changed = false;
+      // A target inside a hidden Quote or Screenshot panel switches to that tab.
+      const panel = target.closest<HTMLElement>(".evd-panel[hidden]");
+      if (panel) {
+        document.querySelector<HTMLButtonElement>(`[role="tab"][aria-controls="${panel.id}"]`)?.click();
+        changed = true;
+      }
       const summary = target.closest("summary");
       const own = summary?.parentElement;
       if (own instanceof HTMLDetailsElement && !own.open) {

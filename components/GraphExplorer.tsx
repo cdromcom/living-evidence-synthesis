@@ -7,6 +7,8 @@ import { useRouter } from "next/navigation";
 import { useMemo, useRef, useState, useCallback, useEffect } from "react";
 import type { ForceGraphMethods, ForceGraphProps } from "react-force-graph-2d";
 import type { GraphNode, GraphEdge, NodeType, ReproducibilityRisk, EvaluativeTask } from "@/lib/data";
+import NodeTypeBadge from "./NodeTypeBadge";
+import NodeTypeIcon from "./NodeTypeIcon";
 import {
   NODE_TYPE_ORDER,
   NODE_TYPE_LABELS,
@@ -45,8 +47,7 @@ import {
 } from "@/lib/data";
 import {
   NODE_TYPE_DOT_VAR,
-  NODE_TYPE_CHIP_CLASS,
-  NODE_TYPE_TEXT_CLASS,
+  NODE_TYPE_PLURAL,
   GRAPH_SELECT_NODE_EVENT,
 } from "@/lib/ui";
 
@@ -975,16 +976,18 @@ export default function GraphExplorer({
             onClick={() => toggleType(t)}
             aria-pressed={typeFilter.has(t)}
             title={NODE_TYPE_LABELS[t]}
-            className={`rounded-full border px-3 py-1 text-xs font-semibold transition-colors ${
+            className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-1 text-xs font-semibold transition-colors ${
               typeFilter.has(t)
-                ? `bg-card ${NODE_TYPE_TEXT_CLASS[t]} border-ink/60 ring-1 ring-ink/60`
-                : `bg-card ${NODE_TYPE_TEXT_CLASS[t]} border-border`
+                ? "bg-card text-ink border-ink/60 ring-1 ring-ink/60"
+                : "bg-card text-ink border-border"
             }`}
           >
-            {t}
+            {/* The graph's dots stay colour-coded, so each filter chip keeps a dot as the legend. */}
+            <span aria-hidden="true" className="h-2.5 w-2.5 shrink-0 rounded-full" style={{ background: NODE_TYPE_DOT_VAR[t] }} />
+            <NodeTypeIcon type={t} />
+            {NODE_TYPE_PLURAL[t]}
           </button>
         ))}
-        <span className="mx-1 h-4 w-px bg-border" />
         <CheckboxDropdown
           label="Trust signals"
           options={TRUST_SIGNAL_OPTIONS.map((o) => ({ key: o.key, label: o.label, group: o.group }))}
@@ -1056,8 +1059,9 @@ export default function GraphExplorer({
                         n.id === selectedId ? "bg-muted-surface font-semibold text-ink" : "text-ink/80"
                       }`}
                     >
-                      <span title={NODE_TYPE_LABELS[n.type]} className={`shrink-0 text-xs font-semibold ${NODE_TYPE_TEXT_CLASS[n.type]}`}>
-                        {n.type}
+                      <span className="inline-flex shrink-0 items-center gap-1 text-muted-ink">
+                        <NodeTypeIcon type={n.type} />
+                        {NODE_TYPE_LABELS[n.type]}
                       </span>
                       <span className="truncate">{n.title}</span>
                     </button>
@@ -1222,11 +1226,7 @@ export default function GraphExplorer({
           {selectedNode ? (
             <div className="flex min-h-0 flex-1 flex-col">
               <div className="flex items-start justify-between gap-2">
-                <span
-                  className={`inline-flex items-center rounded-full px-2 py-0.5 text-xs font-semibold ${NODE_TYPE_CHIP_CLASS[selectedNode.type]}`}
-                >
-                  {selectedNode.type}
-                </span>
+                <NodeTypeBadge type={selectedNode.type} />
                 <button
                   onClick={() => selectNode(null)}
                   aria-label="Close preview"
@@ -1310,8 +1310,9 @@ export default function GraphExplorer({
                               <span aria-hidden className="w-3 shrink-0 text-muted-ink">
                                 {isExpanded ? "▾" : "▸"}
                               </span>
-                              <span title={NODE_TYPE_LABELS[n.type]} className={`shrink-0 text-xs font-semibold ${NODE_TYPE_TEXT_CLASS[n.type]}`}>
-                                {n.type}
+                              <span className="inline-flex shrink-0 items-center gap-1 text-muted-ink">
+                                <NodeTypeIcon type={n.type} />
+                                {NODE_TYPE_LABELS[n.type]}
                               </span>
                               <span className="min-w-0 truncate">{n.title}</span>
                             </button>

@@ -6,7 +6,8 @@ import { useSearchParams } from "next/navigation";
 import Fuse from "fuse.js";
 import type { GraphNode, NodeType } from "@/lib/data-shared";
 import { NODE_TYPE_ORDER } from "@/lib/data-shared";
-import { NODE_TYPE_LABELS } from "@/lib/ui";
+import { NODE_TYPE_LABELS, NODE_TYPE_PLURAL } from "@/lib/ui";
+import NodeTypeIcon from "./NodeTypeIcon";
 import NodeTypeBadge from "./NodeTypeBadge";
 import StatusBadge from "./StatusBadge";
 
@@ -110,13 +111,14 @@ export default function NodesExplorer({
             onClick={() => toggleType(t)}
             aria-pressed={typeFilter.has(t)}
             title={NODE_TYPE_LABELS[t]}
-            className={`rounded-full border px-3 py-1 text-xs font-semibold transition-colors ${
+            className={`inline-flex items-center gap-1 rounded-full border px-3 py-1 text-xs font-semibold transition-colors ${
               typeFilter.has(t)
                 ? "border-forest bg-forest text-paper"
-                : "border-border bg-card text-ink/80 hover:bg-muted-surface"
+                : "border-border bg-card text-ink hover:bg-muted-surface"
             }`}
           >
-            {t}
+            <NodeTypeIcon type={t} />
+            {NODE_TYPE_PLURAL[t]}
           </button>
         ))}
         <span className="mx-1 h-4 w-px bg-border" />

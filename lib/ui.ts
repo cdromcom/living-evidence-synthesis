@@ -8,15 +8,6 @@ export const NODE_TYPE_LABELS: Record<NodeType, string> = {
   SRC: "Source",
 };
 
-// Text colour for node types on the page background (see --color-node-*-fg in globals.css).
-export const NODE_TYPE_COLOR_VAR: Record<NodeType, string> = {
-  QUE: "var(--color-node-question-fg)",
-  CLM: "var(--color-node-claim-fg)",
-  EVD: "var(--color-node-evidence-fg)",
-  CVT: "var(--color-node-caveat-fg)",
-  SRC: "var(--color-node-source-fg)",
-};
-
 export const NODE_TYPE_BG_CLASS: Record<NodeType, string> = {
   QUE: "bg-node-question",
   CLM: "bg-node-claim",
@@ -25,23 +16,16 @@ export const NODE_TYPE_BG_CLASS: Record<NodeType, string> = {
   SRC: "bg-node-source",
 };
 
-export const NODE_TYPE_TEXT_CLASS: Record<NodeType, string> = {
-  QUE: "text-node-question-fg",
-  CLM: "text-node-claim-fg",
-  EVD: "text-node-evidence-fg",
-  CVT: "text-node-caveat-fg",
-  SRC: "text-node-source-fg",
-};
+// Node-type chip: one neutral style for every type (JP, 2026-12-13, second
+// round); an icon and the label tell the types apart, not colour.
+export const NODE_TYPE_CHIP_CLASS = "border border-border bg-card text-ink";
 
-// Node-type chip (JP, 2026-12-13): the words carry the colour, not the chip.
-// Neutral card fill with a thin border; the -fg text tokens reach at least
-// 4.66:1 on --color-card and --color-secondary-surface in both themes.
-export const NODE_TYPE_CHIP_CLASS: Record<NodeType, string> = {
-  QUE: "border border-border bg-card text-node-question-fg",
-  CLM: "border border-border bg-card text-node-claim-fg",
-  EVD: "border border-border bg-card text-node-evidence-fg",
-  CVT: "border border-border bg-card text-node-caveat-fg",
-  SRC: "border border-border bg-card text-node-source-fg",
+export const NODE_TYPE_PLURAL: Record<NodeType, string> = {
+  QUE: "Questions",
+  CLM: "Claims",
+  EVD: "Evidence",
+  CVT: "Caveats",
+  SRC: "Sources",
 };
 
 // Graph-dot colour: the badge fill itself (the -fg text colours are darker in
@@ -52,14 +36,6 @@ export const NODE_TYPE_DOT_VAR: Record<NodeType, string> = {
   EVD: "var(--color-node-evidence)",
   CVT: "var(--color-node-caveat)",
   SRC: "var(--color-node-source)",
-};
-
-export const NODE_TYPE_BORDER_CLASS: Record<NodeType, string> = {
-  QUE: "border-node-question",
-  CLM: "border-node-claim",
-  EVD: "border-node-evidence",
-  CVT: "border-node-caveat",
-  SRC: "border-node-source",
 };
 
 /**

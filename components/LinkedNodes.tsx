@@ -1,7 +1,7 @@
 import Link from "next/link";
 import type { GraphEdge } from "@/lib/data";
 import { EDGE_TYPE_LABELS, NODE_TYPE_ORDER, getNodeById } from "@/lib/data";
-import { NODE_TYPE_CHIP_CLASS, NODE_TYPE_LABELS } from "@/lib/ui";
+import NodeTypeBadge from "./NodeTypeBadge";
 
 /**
  * One compact box in the right rail: a row per linked node type with its count;
@@ -40,10 +40,7 @@ export default function LinkedNodes({ nodeId, inbound, outbound }: { nodeId: str
                     <svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" className="shrink-0 text-muted-ink transition-transform group-open:rotate-90">
                       <path d="M9 6l6 6-6 6" />
                     </svg>
-                    <span className={`inline-flex rounded-full px-2 py-0.5 text-xs font-semibold ${NODE_TYPE_CHIP_CLASS[type]}`}>
-                      {NODE_TYPE_LABELS[type]}
-                    </span>
-                    <span className="text-muted-ink">{ofType.length}</span>
+                    <NodeTypeBadge type={type} plural count={ofType.length} />
                   </summary>
                   <ul className="mb-2 ml-6 mt-1 space-y-1.5">
                     {ofType.map((n) => (

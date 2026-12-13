@@ -85,7 +85,7 @@ export default function HomePage() {
                 href={`/nodes?type=${type}`}
                 className="block h-full px-4 py-4 transition-colors hover:bg-secondary-surface"
               >
-                <NodeTypeBadge type={type} />
+                <NodeTypeBadge type={type} plural />
                 <div className="mt-3 font-heading text-4xl font-semibold leading-none">{counts[type]}</div>
                 <div className="mt-2 text-sm text-muted-ink">{description}</div>
               </Link>

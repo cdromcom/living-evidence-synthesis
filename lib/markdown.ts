@@ -207,6 +207,11 @@ function transformCallouts(md: string): string {
       out.push(`<div class="section-note">${expandTypeAbbreviations(`<p>${titleHtml}</p>${innerHtml}`)}</div>`);
       continue;
     }
+    // A Source page's Summary box: a plain "Summary" label, no success icon, quiet style (JP, 2026-12-13).
+    if (type === "success" && !marker && /^summary$/i.test(stripTags(titleHtml).trim())) {
+      out.push(`<div class="callout callout-summary"><div class="callout-title"><span>Summary</span></div><div class="callout-body">${innerHtml}</div></div>`);
+      continue;
+    }
     const titleInner = `${calloutIconSvg(type)}<span>${type === "grounding" ? "" : escapeHtml(label) + (title ? ": " : "")}${titleHtml || (type === "grounding" ? escapeHtml(label) : "")}</span>`;
     // Obsidian's fold marker: `[!type]-` starts collapsed, `[!type]+` starts open, no marker is a plain box.
     // A foldable callout is a native <details>, so it opens and closes without script.
@@ -624,7 +629,7 @@ function wrapH3Subsections(html: string, isOpen: (text: string, level: 2 | 3) =>
 function wrapAccordionSections(
   html: string,
   isOpen: (text: string, level: 2 | 3) => boolean,
-  opts: { dropSectionMatching?: { heading: string; text: string }; lengthHints?: boolean } = {}
+  opts: { dropSectionMatching?: { heading: string; text: string } } = {}
 ): string {
   const h2Regex = /<h2 id="[^"]*">[\s\S]*?<\/h2>/g;
   const matches = [...html.matchAll(h2Regex)];
@@ -644,8 +649,7 @@ function wrapAccordionSections(
       result += heading + body;
     } else {
       const open = isOpen(headingText, 2) ? " open" : "";
-      const hint = opts.lengthHints ? lengthHint(rawBody) : "";
-      result += `<details class="accordion-section"${open}><summary>${heading}${hint}</summary><div class="accordion-body">${body}</div></details>`;
+      result += `<details class="accordion-section"${open}><summary>${heading}</summary><div class="accordion-body">${body}</div></details>`;
     }
   }
   return result;
@@ -661,27 +665,44 @@ function sameText(a: string, b: string): boolean {
 }
 
 /**
- * A muted size label for a closed Source section ("934 words", "16 items",
- * "12 rows"), so a reader knows what opening it costs. Tables count their body
- * rows; a flat list counts its items; anything else counts words.
+ * An Evidence section's statement, quote and grounding screenshot(s) become
+ * three panels of one switch (JP, 2026-12-13): Evidence (default) | Quote |
+ * Screenshot. The tab buttons are added in the browser by
+ * components/NodeArticle.tsx (the sanitiser allows no buttons); until then CSS
+ * shows only the first panel. A panel with nothing in it is left out.
  */
-function lengthHint(body: string): string {
-  const visible = body.replace(/<details class="provenance-quiet">[\s\S]*?<\/details>/g, "");
-  let label: string;
-  const rows = (visible.match(/<tbody>[\s\S]*?<\/tbody>/g) || []).reduce((n, tb) => n + (tb.match(/<tr[\s>]/g) || []).length, 0);
-  const lists = visible.match(/<[uo]l[\s>]/g) || [];
-  const flatList = lists.length === 1 && !/<(table|dl|blockquote)\b/.test(visible);
-  // A table inside a list-led section (Methods) is a part of it; count words there.
-  if (rows > 0 && lists.length === 0) {
-    label = rows === 1 ? "1 row" : `${rows} rows`;
-  } else if (flatList) {
-    const items = (visible.match(/<li[\s>]/g) || []).length;
-    label = items === 1 ? "1 item" : `${items} items`;
-  } else {
-    const words = decodeEntities(stripTags(visible)).split(/\s+/).filter(Boolean).length;
-    label = words === 1 ? "1 word" : `${words.toLocaleString("en-US")} words`;
-  }
-  return `<span class="section-hint">${label}</span>`;
+function evidenceSwitch(html: string): string {
+  const section = html.match(/(<h2 id="evidence">[\s\S]*?<\/h2>)([\s\S]*?)(?=<h2 |$)/);
+  if (!section) return html;
+  const [full, heading, body] = section;
+  const quotes: string[] = [];
+  const shots: string[] = [];
+  let statement = body.replace(/<blockquote>[\s\S]*?<\/blockquote>/g, (m) => {
+    quotes.push(m);
+    return "";
+  });
+  statement = statement.replace(
+    /<details class="callout callout-grounding callout-foldable"><summary class="callout-title">([\s\S]*?)<\/summary><div class="callout-body">([\s\S]*?)<\/div><\/details>/g,
+    (_m, summary: string, inner: string) => {
+      const label = decodeEntities(stripTags(summary)).replace(/^Grounding screenshot:?\s*/i, "").trim();
+      const caption = inner.replace(/<figure class="grounding-img">[\s\S]*?<\/figure>/g, "").trim();
+      const img = (inner.match(/<figure class="grounding-img">([\s\S]*?)<\/figure>/) || [])[1] || "";
+      const pretty = label ? label.charAt(0).toUpperCase() + label.slice(1) : "Screenshot";
+      shots.push(
+        `<figure class="evd-shot callout-grounding"><div class="evd-shot-label">${escapeHtml(pretty)}</div>${img}` +
+          (caption ? `<figcaption>${caption.replace(/<\/?p>/g, "")}</figcaption>` : "") +
+          `</figure>`
+      );
+      return "";
+    }
+  );
+  if (quotes.length === 0 && shots.length === 0) return html;
+  const panel = (name: string, inner: string) => `<div class="evd-panel" data-evd-tab="${name}">${inner}</div>`;
+  const panels =
+    panel("Evidence", statement.trim()) +
+    (quotes.length ? panel("Quote", quotes.join("")) : "") +
+    (shots.length ? panel("Screenshot", shots.join("")) : "");
+  return html.replace(full, () => `${heading}<div class="evd-switch">${panels}</div>`);
 }
 
 /**
@@ -945,10 +966,9 @@ export function renderMarkdownUnsanitized(
     atAGlanceBlock
   );
   const tagged = tagTripodRows(tagAppraisalRows(withQuotes));
-  const sectioned = policy === "open" || policy === "EVD" ? tagged : promoteSectionH3s(tagged);
+  const sectioned = policy === "open" ? tagged : policy === "EVD" ? evidenceSwitch(tagged) : promoteSectionH3s(tagged);
   const wrapped = wrapAccordionSections(sectioned, openPredicate(policy), {
     dropSectionMatching: policy === "CLM" && title ? { heading: "claim", text: title } : undefined,
-    lengthHints: policy === "SRC",
   });
   return {
     html: wrapped,
