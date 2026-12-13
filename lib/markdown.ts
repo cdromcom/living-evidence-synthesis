@@ -191,6 +191,22 @@ function transformCallouts(md: string): string {
     // it instead of escaping, so it renders as `<strong>TL;DR</strong>`
     // rather than literal asterisks.
     const titleHtml = title ? (marked.parseInline(title.replace(/^🪏\s*/, ""), { async: false }) as string) : ""; // older pages had an emoji in the title; the page draws its own icon
+    // An unfoldable info or note callout whose title is a sentence (four or more
+    // words, e.g. "Claims this evidence supports (drafted from the paper; verify
+    // before citing)") and whose body, if any, is plain text explains the section
+    // it sits under. Five look-alike grey boxes on one page made the real notices
+    // hard to spot (Dannaway pp. 46, 50), so these render as a muted line under
+    // the heading. Boxes stay for warnings, foldable callouts and labels such as
+    // "Papers" or "Quotes" that wrap content.
+    if (
+      (type === "info" || type === "note") &&
+      !marker &&
+      title.split(/\s+/).length >= 4 &&
+      !/<(table|ul|ol|img|blockquote|pre|h\d)\b/.test(innerHtml)
+    ) {
+      out.push(`<div class="section-note"><p>${titleHtml}</p>${innerHtml}</div>`);
+      continue;
+    }
     const titleInner = `${calloutIconSvg(type)}<span>${type === "grounding" ? "" : escapeHtml(label) + (title ? ": " : "")}${titleHtml || (type === "grounding" ? escapeHtml(label) : "")}</span>`;
     // Obsidian's fold marker: `[!type]-` starts collapsed, `[!type]+` starts open, no marker is a plain box.
     // A foldable callout is a native <details>, so it opens and closes without script.

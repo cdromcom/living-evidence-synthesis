@@ -320,7 +320,7 @@ function CheckboxDropdown({
       >
         {label}
         {selected.size > 0 && <span className="mono">{selected.size}</span>}
-        <span aria-hidden className="text-[0.6rem]">▾</span>
+        <span aria-hidden className="text-[0.6875rem]">▾</span>
       </button>
       {open && (
         <div className="absolute z-20 mt-1 max-h-80 w-64 overflow-y-auto rounded-md border border-border bg-card p-2 shadow-md">
@@ -336,7 +336,7 @@ function CheckboxDropdown({
           {groups.map(([group, opts]) => (
             <div key={group || "_"} className="mb-2 last:mb-0">
               {group && (
-                <p className="mb-1 text-[0.625rem] font-semibold text-muted-ink">
+                <p className="mb-1 text-[0.6875rem] font-semibold text-muted-ink">
                   {group}
                 </p>
               )}
@@ -966,7 +966,7 @@ export default function GraphExplorer({
             className={`rounded-full border px-3 py-1 text-xs font-semibold transition-colors ${
               typeFilter.has(t)
                 ? `${NODE_TYPE_BG_CLASS[t]} ${NODE_TYPE_BORDER_CLASS[t]} text-white`
-                : `${NODE_TYPE_BORDER_CLASS[t]} ${NODE_TYPE_TEXT_CLASS[t]} bg-card opacity-60 hover:opacity-100 dark:opacity-100`
+                : `${NODE_TYPE_BORDER_CLASS[t]} ${NODE_TYPE_TEXT_CLASS[t]} bg-card`
             }`}
           >
             {t}
@@ -1044,7 +1044,7 @@ export default function GraphExplorer({
                         n.id === selectedId ? "bg-muted-surface font-semibold text-ink" : "text-ink/80"
                       }`}
                     >
-                      <span className={`shrink-0 text-xs font-semibold ${NODE_TYPE_TEXT_CLASS[n.type]}`}>
+                      <span title={NODE_TYPE_LABELS[n.type]} className={`shrink-0 text-xs font-semibold ${NODE_TYPE_TEXT_CLASS[n.type]}`}>
                         {n.type}
                       </span>
                       <span className="truncate">{n.title}</span>
@@ -1236,7 +1236,7 @@ export default function GraphExplorer({
                   {getFiveCs(selectedNode).map((c) => (
                     <span
                       key={c}
-                      className="inline-flex items-center rounded-full border border-border bg-muted-surface px-2 py-0.5 text-[0.625rem] font-semibold text-ink/70"
+                      className="inline-flex items-center rounded-full border border-border bg-muted-surface px-2 py-0.5 text-[0.6875rem] font-semibold text-ink/70"
                     >
                       {FIVE_C_LABELS[c]}
                     </span>
@@ -1264,7 +1264,7 @@ export default function GraphExplorer({
                   href={`/nodes/${selectedNode.id}`}
                   className="rounded-md border border-border bg-card px-3 py-1.5 text-center text-xs font-semibold text-ink/80 hover:bg-muted-surface"
                 >
-                  Open full page →
+                  Open {selectedNode.id} page
                 </Link>
               </div>
 
@@ -1298,7 +1298,7 @@ export default function GraphExplorer({
                               <span aria-hidden className="w-3 shrink-0 text-muted-ink">
                                 {isExpanded ? "▾" : "▸"}
                               </span>
-                              <span className={`shrink-0 text-[0.625rem] font-semibold ${NODE_TYPE_TEXT_CLASS[n.type]}`}>
+                              <span title={NODE_TYPE_LABELS[n.type]} className={`shrink-0 text-[0.6875rem] font-semibold ${NODE_TYPE_TEXT_CLASS[n.type]}`}>
                                 {n.type}
                               </span>
                               <span className="min-w-0 truncate">{n.title}</span>
@@ -1313,7 +1313,7 @@ export default function GraphExplorer({
                                   onClick={() => selectNode(n.id)}
                                   className="mt-2 text-xs font-semibold text-forest hover:underline"
                                 >
-                                  Open this node →
+                                  Show {n.id} in the graph
                                 </button>
                               </div>
                             )}

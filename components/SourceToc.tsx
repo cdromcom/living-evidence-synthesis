@@ -18,7 +18,7 @@ export default function SourceToc({ items }: { items: TocItem[] }) {
       <p className="mb-1.5 whitespace-nowrap text-xs font-semibold text-muted-ink">
         On this page
       </p>
-      <ol className="space-y-1.5 border-l border-border py-0.5 pl-3">
+      <ol className="space-y-3 border-l border-border py-0.5 pl-3">
         {items.map((h) => (
           <li key={h.id} className={h.level === 3 ? "ml-3" : undefined}>
             <a

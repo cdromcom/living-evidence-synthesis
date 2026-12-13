@@ -4,6 +4,7 @@ import { useEffect, useMemo, useState } from "react";
 import Fuse from "fuse.js";
 import type { NodeType } from "@/lib/data-shared";
 import { useSearchIndex } from "@/lib/searchIndex";
+import { NODE_TYPE_LABELS } from "@/lib/ui";
 import NodeTypeBadge from "./NodeTypeBadge";
 import NodePicker from "./NodePicker";
 
@@ -40,6 +41,8 @@ export default function ContributeForm() {
   const [submitting, setSubmitting] = useState(false);
   const [result, setResult] = useState<{ compareUrl: string } | null>(null);
   const [error, setError] = useState<string | null>(null);
+  // Field messages appear only after a submit attempt, then update as fields are fixed.
+  const [triedSubmit, setTriedSubmit] = useState(false);
 
   useEffect(() => {
     fetch("/api/github/me")
@@ -65,19 +68,34 @@ export default function ContributeForm() {
     setQualifies([]);
   }
 
-  function quoteOk() {
-    return quote.trim().length > 0 && /^[A-Za-z]{0,3}\d{1,5}([\u2013-]\d{1,5})?$/.test(page.trim());
-  }
+  const pageOk = /^[A-Za-z]{0,3}\d{1,5}([\u2013-]\d{1,5})?$/.test(page.trim());
 
-  function requiredEdgesOk() {
-    if (type === "CLM") return addresses.length > 0;
-    if (type === "EVD") return derivedFrom.length > 0 && quoteOk();
-    if (type === "CVT") return qualifies.length > 0 && quoteOk();
-    return true;
-  }
+  // What still needs filling in, in the order the fields appear. The submit
+  // button stays enabled (Dannaway p. 262); a click with anything here shows
+  // the messages next to those fields and moves focus to the first one.
+  const needsQuote = type === "EVD" || type === "CVT";
+  const problems: Record<string, string> = {};
+  if (!title.trim()) problems.title = "Enter a title.";
+  if (type === "SRC" && !citekey.trim()) problems.citekey = "Enter the citekey.";
+  if (!wordsOk) problems.body = `Write ${MIN_WORDS} to ${MAX_WORDS} words (now ${words}).`;
+  if (needsQuote && !quote.trim()) problems.quote = "Paste the verbatim quote from the paper.";
+  if (needsQuote && !pageOk) problems.page = "Enter the printed page number, such as 5 or 12-14.";
+  if (type === "CLM" && addresses.length === 0) problems["pick-addresses"] = "Choose at least one question this claim addresses.";
+  if (type === "EVD" && derivedFrom.length === 0) problems["pick-derived-from"] = "Choose the source this evidence comes from.";
+  if (type === "CVT" && qualifies.length === 0) problems["pick-qualifies"] = "Choose at least one evidence node this caveat applies to.";
+  const FIELD_ORDER = ["title", "citekey", "body", "quote", "page", "pick-addresses", "pick-derived-from", "pick-qualifies"];
+  const firstProblem = FIELD_ORDER.find((id) => problems[id]);
+  const fieldError = (id: string) => (triedSubmit ? problems[id] : undefined);
+  const errorProps = (id: string) =>
+    fieldError(id) ? { "aria-invalid": true as const, "aria-describedby": `${id}-error` } : {};
 
   async function submit(e: React.FormEvent) {
     e.preventDefault();
+    if (firstProblem) {
+      setTriedSubmit(true);
+      document.getElementById(firstProblem)?.focus();
+      return;
+    }
     setError(null);
     setSubmitting(true);
     try {
@@ -164,7 +182,7 @@ export default function ContributeForm() {
   }
 
   return (
-    <form onSubmit={submit} className="rounded-lg border border-border bg-card p-5">
+    <form onSubmit={submit} noValidate className="rounded-lg border border-border bg-card p-5">
       <div className="flex items-center justify-between">
         <h2 className="text-base font-semibold">Draft a node</h2>
         <span className="text-xs text-muted-ink">
@@ -188,14 +206,12 @@ export default function ContributeForm() {
                 setType(opt.value);
                 resetEdges();
               }}
-              className="min-h-8 rounded-full border px-1 pointer-coarse:min-h-11 pointer-coarse:px-2"
-              style={{ borderColor: type === opt.value ? "transparent" : undefined }}
+              // The chosen type is ringed in the accent colour; the others stay at full strength (no faded text).
+              className={`min-h-8 rounded-full border-2 px-1 pointer-coarse:min-h-11 pointer-coarse:px-2 ${
+                type === opt.value ? "border-forest" : "border-transparent hover:border-border"
+              }`}
             >
-              <span
-                className={type === opt.value ? "opacity-100" : "opacity-50 hover:opacity-80"}
-              >
-                <NodeTypeBadge type={opt.value} />
-              </span>
+              <NodeTypeBadge type={opt.value} />
             </button>
           ))}
         </div>
@@ -208,6 +224,7 @@ export default function ContributeForm() {
         <input
           id="title"
           required
+          {...errorProps("title")}
           value={title}
           onChange={(e) => setTitle(e.target.value)}
           placeholder={
@@ -215,6 +232,9 @@ export default function ContributeForm() {
           }
           className="mt-1.5 w-full rounded-md border border-border bg-paper px-3 py-2 text-sm text-ink placeholder:text-muted-ink focus:border-forest focus:outline-none focus:ring-1 focus:ring-forest"
         />
+        {fieldError("title") && (
+          <p id="title-error" className="mt-1 text-xs font-medium text-destructive">{fieldError("title")}</p>
+        )}
         {duplicates.length > 0 && (
           <div role="status" className="mt-1.5 rounded-md border border-verdict-edit/40 bg-accent-wash p-2 text-xs">
             <p className="font-medium">Possibly already covered:</p>
@@ -222,7 +242,7 @@ export default function ContributeForm() {
               {duplicates.map((d) => (
                 <li key={d.item.id} className="flex items-center gap-1.5">
                   <NodeTypeBadge type={d.item.type} />
-                  <span className="mono text-muted-ink">{d.item.id}</span>
+                  <span className="mono text-muted-ink" title={`${NODE_TYPE_LABELS[d.item.type]} node ${d.item.id}`}>{d.item.id}</span>
                   <span className="truncate">{d.item.title}</span>
                 </li>
               ))}
@@ -239,11 +259,15 @@ export default function ContributeForm() {
           <input
             id="citekey"
             required
+            {...errorProps("citekey")}
             value={citekey}
             onChange={(e) => setCitekey(e.target.value)}
             placeholder="e.g. smithExampleFinding2026"
             className="mono mt-1.5 w-full rounded-md border border-border bg-paper px-3 py-2 text-sm text-ink placeholder:text-muted-ink focus:border-forest focus:outline-none focus:ring-1 focus:ring-forest"
           />
+          {fieldError("citekey") && (
+          <p id="citekey-error" className="mt-1 text-xs font-medium text-destructive">{fieldError("citekey")}</p>
+        )}
         </div>
       )}
 
@@ -255,13 +279,17 @@ export default function ContributeForm() {
         <textarea
           id="body"
           required
-          aria-describedby="body-count"
+          aria-invalid={fieldError("body") ? true : undefined}
+          aria-describedby={fieldError("body") ? "body-count body-error" : "body-count"}
           rows={6}
           value={body}
           onChange={(e) => setBody(e.target.value)}
           placeholder="Self-contained prose. For Evidence: the finding plus a verbatim quote and page locator. For Claims: the generalization, present tense."
           className="mt-1.5 w-full rounded-md border border-border bg-paper px-3 py-2 text-sm text-ink placeholder:text-muted-ink focus:border-forest focus:outline-none focus:ring-1 focus:ring-forest"
         />
+        {fieldError("body") && (
+          <p id="body-error" className="mt-1 text-xs font-medium text-destructive">{fieldError("body")}</p>
+        )}
       </div>
 
       {(type === "EVD" || type === "CVT") && (
@@ -273,12 +301,16 @@ export default function ContributeForm() {
             <textarea
               id="quote"
               rows={3}
+              {...errorProps("quote")}
               maxLength={1500}
               value={quote}
               onChange={(e) => setQuote(e.target.value)}
               placeholder="Copy the exact sentence(s) from the paper that ground this node."
               className="mt-1.5 w-full rounded-md border border-border bg-paper px-3 py-2 text-sm text-ink placeholder:text-muted-ink focus:border-forest focus:outline-none focus:ring-1 focus:ring-forest"
             />
+            {fieldError("quote") && (
+          <p id="quote-error" className="mt-1 text-xs font-medium text-destructive">{fieldError("quote")}</p>
+        )}
           </div>
           <div className="grid gap-4 sm:grid-cols-2">
             <div>
@@ -299,12 +331,16 @@ export default function ContributeForm() {
               </label>
               <input
                 id="page"
-                aria-describedby="page-help"
+                aria-invalid={fieldError("page") ? true : undefined}
+                aria-describedby={fieldError("page") ? "page-error page-help" : "page-help"}
                 value={page}
                 onChange={(e) => setPage(e.target.value)}
                 placeholder="e.g. 5"
                 className="mt-1.5 w-full rounded-md border border-border bg-paper px-3 py-2 text-sm text-ink placeholder:text-muted-ink focus:border-forest focus:outline-none focus:ring-1 focus:ring-forest"
               />
+              {fieldError("page") && (
+          <p id="page-error" className="mt-1 text-xs font-medium text-destructive">{fieldError("page")}</p>
+        )}
               <p id="page-help" className="mt-1 text-xs text-muted-ink">
                 The number printed on the page, not the PDF page position.
               </p>
@@ -351,6 +387,8 @@ export default function ContributeForm() {
               targetType="QUE"
               value={addresses}
               onChange={setAddresses}
+              inputId="pick-addresses"
+              error={fieldError("pick-addresses")}
             />
             <NodePicker
               nodes={nodes}
@@ -371,6 +409,8 @@ export default function ContributeForm() {
               targetType="SRC"
               value={derivedFrom}
               onChange={setDerivedFrom}
+              inputId="pick-derived-from"
+              error={fieldError("pick-derived-from")}
             />
             <NodePicker
               nodes={nodes}
@@ -390,6 +430,8 @@ export default function ContributeForm() {
             targetType="EVD"
             value={qualifies}
             onChange={setQualifies}
+            inputId="pick-qualifies"
+            error={fieldError("pick-qualifies")}
           />
         )}
       </div>
@@ -398,23 +440,19 @@ export default function ContributeForm() {
         <div className="flex items-center gap-3">
           <button
             type="submit"
-            disabled={submitting || !wordsOk || !title.trim() || !requiredEdgesOk()}
+            disabled={submitting}
             className="rounded-lg bg-forest px-4 py-2 text-sm font-medium text-paper disabled:opacity-50"
           >
             {submitting ? "Committing draft…" : "Submit as draft PR"}
           </button>
+          {triedSubmit && firstProblem && (
+            <p role="alert" className="text-xs font-medium text-destructive">
+              {Object.keys(problems).length === 1
+                ? "One field needs attention; see the message under it."
+                : `${Object.keys(problems).length} fields need attention; see the messages under them.`}
+            </p>
+          )}
         </div>
-        {!submitting && (!wordsOk || !title.trim() || !requiredEdgesOk()) && (
-          <ul aria-live="polite" className="mt-2 space-y-0.5 text-xs text-muted-ink">
-            {!title.trim() && <li>• Title is required.</li>}
-            {!wordsOk && (
-              <li>
-                • Body must be {MIN_WORDS}-{MAX_WORDS} words (currently {words}).
-              </li>
-            )}
-            {!requiredEdgesOk() && <li>• Fill in the required link(s) and, for Evidence and Caveats, the quote and printed page.</li>}
-          </ul>
-        )}
       </div>
       {error && <p role="alert" className="mt-2 text-xs text-destructive">{error}</p>}
     </form>

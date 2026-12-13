@@ -6,7 +6,29 @@ import type Fuse from "fuse.js";
 import { Search, X } from "lucide-react";
 import { GRAPH_SELECT_NODE_EVENT } from "@/lib/ui";
 import { loadSearchIndex, type SearchIndexEntry as Entry } from "@/lib/searchIndex";
+import type { NodeType } from "@/lib/data-shared";
 import NodeTypeBadge from "./NodeTypeBadge";
+
+const MAX_RESULTS = 8;
+// Singular and plural, in the site's usual type order (question to source).
+const TYPE_NOUNS: Record<NodeType, [string, string]> = {
+  QUE: ["question", "questions"],
+  CLM: ["claim", "claims"],
+  EVD: ["evidence", "evidence"],
+  CVT: ["caveat", "caveats"],
+  SRC: ["source", "sources"],
+};
+
+/** "913 nodes: 50 questions, 184 claims, 410 evidence, 233 caveats, 36 sources" */
+function countSummary(entries: Entry[]): string {
+  const counts = new Map<NodeType, number>();
+  for (const e of entries) counts.set(e.type, (counts.get(e.type) ?? 0) + 1);
+  const parts = (Object.keys(TYPE_NOUNS) as NodeType[]).filter((t) => counts.get(t)).map((t) => {
+    const n = counts.get(t)!;
+    return `${n} ${TYPE_NOUNS[t][n === 1 ? 0 : 1]}`;
+  });
+  return `${entries.length} nodes: ${parts.join(", ")}`;
+}
 
 // The index (app/search-index.json/route.ts) and Fuse are loaded the first
 // time search opens, not with every page: importing the full graph here put
@@ -33,16 +55,19 @@ export default function SearchPalette() {
   // The element that had focus before the dialog opened; focus returns there on close.
   const returnFocusRef = useRef<HTMLElement | null>(null);
   const [fuse, setFuse] = useState<Fuse<Entry> | null>(null);
+  // Node counts for the empty search, from the same lazily loaded index.
+  const [summary, setSummary] = useState<string | null>(null);
   const [loadError, setLoadError] = useState(false);
   // Result highlighted by the arrow keys; Enter opens it.
   const [active, setActive] = useState(0);
   const listRef = useRef<HTMLUListElement>(null);
   const pointerRef = useRef<{ x: number; y: number } | null>(null);
 
-  const results = useMemo(() => {
+  const allResults = useMemo(() => {
     if (!fuse || !query.trim()) return [];
-    return fuse.search(query).slice(0, 8);
+    return fuse.search(query);
   }, [fuse, query]);
+  const results = allResults.slice(0, MAX_RESULTS);
 
   useEffect(() => {
     function onKeyDown(e: KeyboardEvent) {
@@ -89,6 +114,8 @@ export default function SearchPalette() {
       (f) => {
         setFuse(f);
         setLoadError(false);
+        // Already fetched by loadFuse, so this resolves from the cached promise.
+        loadSearchIndex().then((entries) => setSummary(countSummary(entries)), () => {});
       },
       () => setLoadError(true)
     );
@@ -203,6 +230,17 @@ export default function SearchPalette() {
               <X className="h-4 w-4" aria-hidden />
             </button>
             </div>
+            {fuse && !query.trim() && summary && (
+              <p role="status" className="px-4 py-3 text-sm text-muted-ink">
+                {summary}
+              </p>
+            )}
+            {allResults.length > 0 && (
+              <p role="status" className="border-b border-border px-4 py-2 text-xs text-muted-ink">
+                {allResults.length === 1 ? "1 match" : `${allResults.length} matches`}
+                {allResults.length > MAX_RESULTS ? `, showing ${MAX_RESULTS} of ${allResults.length}` : ""}
+              </p>
+            )}
             <ul ref={listRef} id="search-results" role="listbox" aria-label="Search results" className="max-h-96 overflow-y-auto">
               {loadError && (
                 <li role="alert" className="px-4 py-3 text-sm text-destructive">

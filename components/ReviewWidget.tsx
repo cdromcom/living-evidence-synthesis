@@ -43,6 +43,8 @@ export default function ReviewWidget({ nodeId, nodeTitle }: { nodeId: string; no
   const [saving, setSaving] = useState(false);
   const [savedAt, setSavedAt] = useState<number | null>(null);
   const [error, setError] = useState<string | null>(null);
+  // Set by a submit click while something is missing; the messages then show next to those fields.
+  const [triedSubmit, setTriedSubmit] = useState(false);
   // Delete: the review id waiting for confirmation, the one being deleted, and the outcome message.
   const [confirmDelete, setConfirmDelete] = useState<string | null>(null);
   const [deleting, setDeleting] = useState<string | null>(null);
@@ -89,10 +91,24 @@ export default function ReviewWidget({ nodeId, nodeTitle }: { nodeId: string; no
   }
 
   const ready = picked.length > 0 && picked.every((k) => entryFor(k).verdict);
+  const missingVerdict = picked.filter((k) => !entryFor(k).verdict);
 
   async function submit(e: React.FormEvent) {
     e.preventDefault();
-    if (!supabase || !session || !ready || !consent) return;
+    // The button stays enabled (Dannaway p. 262): a click with something missing
+    // shows a message next to it and moves focus to the first problem.
+    if (!ready || !consent) {
+      setTriedSubmit(true);
+      const firstId =
+        picked.length === 0
+          ? `${uid}-cb-${CATEGORIES[0].key}`
+          : missingVerdict.length > 0
+            ? `${uid}-${missingVerdict[0]}-v0`
+            : `${uid}-consent`;
+      document.getElementById(firstId)?.focus();
+      return;
+    }
+    if (!supabase || !session) return;
     setSaving(true);
     setError(null);
     const rows = picked.map((key) => {
@@ -163,6 +179,7 @@ export default function ReviewWidget({ nodeId, nodeTitle }: { nodeId: string; no
   const checkbox = (c: Category) => (
     <label key={c.key} className="flex min-h-8 items-start gap-2 text-sm">
       <input
+        id={`${uid}-cb-${c.key}`}
         type="checkbox"
         checked={picked.includes(c.key)}
         onChange={() => toggle(c.key)}
@@ -208,7 +225,11 @@ export default function ReviewWidget({ nodeId, nodeTitle }: { nodeId: string; no
             </details>
           </fieldset>
 
-          {picked.length === 0 && <p className="text-xs text-muted-ink">Choose at least one category.</p>}
+          {picked.length === 0 && (
+            <p className={triedSubmit ? "text-xs font-medium text-destructive" : "text-xs text-muted-ink"}>
+              Choose at least one category.
+            </p>
+          )}
 
           {picked.map((key) => {
             const cat = getCategory(key);
@@ -226,11 +247,12 @@ export default function ReviewWidget({ nodeId, nodeTitle }: { nodeId: string; no
                 <legend className="px-1 text-xs font-semibold">{cat.label}</legend>
                 <p className="text-xs text-muted-ink">{intro}</p>
                 <div className="flex flex-wrap gap-1.5">
-                  {opts.map((o) => {
+                  {opts.map((o, oi) => {
                     const v = VERDICT_VOCAB.find((x) => x.key === o.key)!;
                     const on = en.verdict === o.key;
                     const btn = (
                       <button
+                        id={`${uid}-${key}-v${oi}`}
                         type="button"
                         aria-pressed={on}
                         onClick={() => patch(key, needsProposed(o.key) ? { verdict: o.key } : { verdict: o.key, proposed: "" })}
@@ -252,6 +274,9 @@ export default function ReviewWidget({ nodeId, nodeTitle }: { nodeId: string; no
                     );
                   })}
                 </div>
+                {triedSubmit && !en.verdict && (
+                  <p className="text-xs font-medium text-destructive">Choose a verdict for {cat.label}.</p>
+                )}
 
                 {needsProposed(en.verdict) && (
                   <div>
@@ -288,7 +313,14 @@ export default function ReviewWidget({ nodeId, nodeTitle }: { nodeId: string; no
 
           <div className="flex items-center gap-2 text-xs text-muted-ink">
             <label className="flex items-center gap-2">
-              <input type="checkbox" checked={consent} onChange={(e) => setConsent(e.target.checked)} className="h-4 w-4" />
+              <input
+                id={`${uid}-consent`}
+                type="checkbox"
+                checked={consent}
+                onChange={(e) => setConsent(e.target.checked)}
+                aria-describedby={triedSubmit && !consent ? `${uid}-consent-error` : undefined}
+                className="h-4 w-4"
+              />
               <span>I agree to the privacy notice</span>
             </label>
             <InfoTip label="About privacy" width="20rem">
@@ -297,12 +329,16 @@ export default function ReviewWidget({ nodeId, nodeTitle }: { nodeId: string; no
               never shown to them. You can change or delete your reviews at any time.
             </InfoTip>
           </div>
+          {triedSubmit && !consent && (
+            <p id={`${uid}-consent-error`} className="text-xs font-medium text-destructive">
+              Tick the privacy agreement to submit.
+            </p>
+          )}
 
           <div className="flex items-center gap-3">
             <button
               type="submit"
-              disabled={!ready || !consent || saving}
-              aria-describedby={!ready || !consent ? `${uid}-need` : undefined}
+              disabled={saving}
               className="min-h-11 rounded-lg bg-forest px-4 py-1.5 text-sm font-medium text-paper disabled:opacity-50 sm:min-h-9"
             >
               {saving
@@ -329,11 +365,6 @@ export default function ReviewWidget({ nodeId, nodeTitle }: { nodeId: string; no
               <span>Choose a verdict in each ticked category to open them as a GitHub issue.</span>
             )}
           </p>
-          {(!ready || !consent) && (
-            <p id={`${uid}-need`} className="text-xs text-muted-ink">
-              {!ready ? "Choose a verdict in each category you ticked" : "Tick the privacy agreement"} to submit.
-            </p>
-          )}
           {error && (
             <p role="alert" className="text-xs text-destructive">
               Could not save: {error}

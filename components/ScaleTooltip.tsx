@@ -132,7 +132,7 @@ export default function ScaleTooltip({
                     {!sameText(step.value, step.label) && (
                       <span className="text-muted-ink">{step.label}</span>
                     )}
-                    {isCurrent && <span className="ml-auto shrink-0 text-[0.625rem] text-forest">this paper</span>}
+                    {isCurrent && <span className="ml-auto shrink-0 text-[0.6875rem] text-forest">this paper</span>}
                   </span>
                 );
               })}
@@ -140,7 +140,7 @@ export default function ScaleTooltip({
           </span>
 
           {scale.note && (
-            <span className="mt-2 block border-t border-border pt-2 text-[0.625rem] leading-snug text-muted-ink">
+            <span className="mt-2 block border-t border-border pt-2 text-[0.6875rem] leading-snug text-muted-ink">
               {scale.note}
             </span>
           )}
