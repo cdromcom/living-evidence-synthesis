@@ -37,7 +37,7 @@ function GithubIcon({ className }: { className?: string }) {
 export default function Header() {
   return (
     <header className="relative border-b border-border bg-paper">
-      <div className="mx-auto flex h-14 max-w-6xl items-center gap-3 px-4 min-[1180px]:gap-6 sm:px-6">
+      <div className="flex h-14 items-center gap-3 px-4 min-[1280px]:gap-10 sm:px-6">
         <Link
           href="/"
           className="flex min-w-0 items-center gap-2 font-heading text-base font-semibold tracking-tight"
@@ -46,7 +46,7 @@ export default function Header() {
           <span>LIVES</span>
         </Link>
 
-        <nav aria-label="Main" className="hidden items-center gap-5 whitespace-nowrap text-sm text-muted-ink min-[1180px]:flex">
+        <nav aria-label="Main" className="hidden items-center gap-10 whitespace-nowrap text-sm text-muted-ink min-[1280px]:flex">
           {NAV.map((item) => (
             <Link
               key={item.href}
@@ -62,7 +62,7 @@ export default function Header() {
           ))}
         </nav>
 
-        <div className="ml-auto flex items-center gap-2">
+        <div className="ml-auto flex items-center gap-4">
           <SearchPalette />
 
           <a
