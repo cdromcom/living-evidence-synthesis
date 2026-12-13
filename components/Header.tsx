@@ -37,15 +37,18 @@ function GithubIcon({ className }: { className?: string }) {
 export default function Header() {
   return (
     <header className="relative border-b border-border bg-paper">
-      <div className="flex h-14 items-center gap-3 px-4 min-[1280px]:gap-10 sm:px-6">
+      {/* Logo pinned to the far left; on wide screens the menu and buttons sit in
+          the centred 72rem column, as on the rest of the page. */}
+      <div className="flex h-14 items-center gap-3 px-4 sm:px-6 min-[1280px]:grid min-[1280px]:grid-cols-[minmax(max-content,1fr)_minmax(0,72rem)_minmax(0,1fr)] min-[1280px]:gap-6">
         <Link
           href="/"
-          className="flex min-w-0 items-center gap-2 font-heading text-base font-semibold tracking-tight"
+          className="flex min-w-0 items-center gap-2 justify-self-start font-heading text-base font-semibold tracking-tight"
         >
           <Turtle className="h-5 w-5 shrink-0 text-forest" aria-hidden />
           <span>LIVES</span>
         </Link>
 
+        <div className="contents min-[1280px]:flex min-[1280px]:items-center min-[1280px]:gap-10 min-[1280px]:px-6">
         <nav aria-label="Main" className="hidden items-center gap-10 whitespace-nowrap text-sm text-muted-ink min-[1280px]:flex">
           {NAV.map((item) => (
             <Link
@@ -78,6 +81,7 @@ export default function Header() {
           <AuthStatus />
           <ThemeToggle />
           <MobileNav items={NAV} />
+        </div>
         </div>
       </div>
     </header>
