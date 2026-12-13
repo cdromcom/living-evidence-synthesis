@@ -4,14 +4,16 @@
  *   Full screen   enlarge the table or figure (click it again, or press Escape, to leave)
  *   Copy          as Markdown (tables), PNG or JPG (a browser that cannot copy a JPG to the clipboard gets a PNG and a note)
  *   Download      as .md (tables), .png or .jpg
- *   Grounding     opens the grounding screenshot of the table or figure with its caption and citation, in the page and in full screen
+ *   Grounding     (camera icon) opens the grounding screenshot of the table or figure with its caption and citation, in the page and in full screen
  * Node links with a summary show it as a tooltip. No dependency: the PNG and JPG are drawn from the table through an SVG foreignObject
  * (styles inlined) or straight from the image, both same-origin.
  */
 
-const SPADE =
-  '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
-  '<path d="M14.5 3.5l6 6M13 5l6 6-2.5 2.5-6-6z"/><path d="M11 8.5L4 15.5a2.1 2.1 0 0 0 0 3l1.5 1.5a2.1 2.1 0 0 0 3 0L15.5 13"/></svg>';
+const SVG_OPEN =
+  '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">';
+const CAMERA = SVG_OPEN + '<path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></svg>';
+const COPY = SVG_OPEN + '<rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>';
+const DOWNLOAD = SVG_OPEN + '<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M7 10l5 5 5-5"/><path d="M12 15V3"/></svg>';
 const EXPAND =
   '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
   '<path d="M8 3H5a2 2 0 0 0-2 2v3M16 3h3a2 2 0 0 1 2 2v3M8 21H5a2 2 0 0 1-2-2v-3M16 21h3a2 2 0 0 0 2-2v-3"/></svg>';
@@ -160,7 +162,7 @@ function menu(label: string, mode: "copy" | "download", s: Subject, host: HTMLEl
   d.className = "media-menu";
   const sum = document.createElement("summary");
   sum.className = "media-btn";
-  sum.textContent = label;
+  sum.innerHTML = `${mode === "copy" ? COPY : DOWNLOAD}<span>${label}</span>`;
   sum.addEventListener("click", (e) => e.stopPropagation());
   const list = document.createElement("div");
   list.className = "media-menu-list";
@@ -193,7 +195,7 @@ function toolbar(s: Subject, host: HTMLElement, opts: { overlay?: boolean; onGro
   bar.append(menu("Copy", "copy", s, host), menu("Download", "download", s, host));
   if (s.grounding) {
     bar.append(
-      button("Grounding screenshot (the table or figure as printed in the paper)", `${SPADE}<span>Grounding</span>`, () => {
+      button("Grounding screenshot (the table or figure as printed in the paper)", `${CAMERA}<span>Grounding</span>`, () => {
         if (opts.onGround) opts.onGround();
         else if (s.grounding instanceof HTMLDetailsElement) s.grounding.open = !s.grounding.open;
       })
@@ -317,7 +319,8 @@ export function enhanceMedia(root: HTMLElement): () => void {
     const scroller = document.createElement("div");
     scroller.className = "media-scroll";
     scroller.append(img);
-    fig.append(toolbar(s, fig, {}), scroller);
+    // Screenshot buttons sit under its bottom right corner (JP, 2026-12-13).
+    fig.append(scroller, toolbar(s, fig, {}));
     img.addEventListener("click", () => openOverlay(s));
     img.classList.add("media-clickable");
   }
