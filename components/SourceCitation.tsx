@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useId, useState } from "react";
 import { formatApaCitation } from "@/lib/apa";
 import type { GraphNode } from "@/lib/data";
 
@@ -21,10 +21,16 @@ function CheckIcon() {
   );
 }
 
-/** A full APA 7th-edition citation, shown at the top of each source page in a bounded, copyable box. */
+/**
+ * A full APA 7th-edition citation in a bounded, copyable box. Hidden behind a
+ * quiet "Show Citation" button in the page's toggle row (JP, 2026-12-13);
+ * printing always shows it.
+ */
 export default function SourceCitation({ node }: { node: GraphNode }) {
   const citation = formatApaCitation(node);
   const [copied, setCopied] = useState(false);
+  const [open, setOpen] = useState(false);
+  const panelId = useId();
 
   if (!citation.hasData) return null;
 
@@ -45,7 +51,21 @@ export default function SourceCitation({ node }: { node: GraphNode }) {
   }
 
   return (
-    <div className="group relative mb-4 mt-2 max-w-full rounded-md bg-secondary-surface py-2.5 pl-3 pr-9">
+    <>
+    <button
+      type="button"
+      onClick={() => setOpen((o) => !o)}
+      aria-expanded={open}
+      aria-controls={panelId}
+      className="inline-flex items-center gap-1.5 rounded-full border border-border bg-card px-2 py-1 text-xs text-ink/80 transition-colors hover:border-forest/50 print:hidden"
+    >
+      <svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" className={`shrink-0 transition-transform ${open ? "rotate-180" : ""}`}>
+        <path d="M6 9l6 6 6-6" />
+      </svg>
+      {open ? "Hide Citation" : "Show Citation"}
+    </button>
+    <div id={panelId} className={`order-last w-full ${open ? "block" : "hidden print:block"}`}>
+    <div className="group relative max-w-full rounded-md bg-secondary-surface py-2.5 pl-3 pr-9">
       <p className="max-w-[36em] text-sm leading-relaxed text-ink/90">
         {citation.authors} ({citation.year}). {citation.title}.{" "}
         {citation.container && (
@@ -70,5 +90,7 @@ export default function SourceCitation({ node }: { node: GraphNode }) {
         {copied ? <CheckIcon /> : <CopyIcon />}
       </button>
     </div>
+    </div>
+    </>
   );
 }

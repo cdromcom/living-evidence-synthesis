@@ -1,37 +1,11 @@
 import Link from "next/link";
-import { getBestSupportedClaims, getCounts, getCurationStatusMatrix, NODE_TYPE_ORDER } from "@/lib/data";
+import { getBestSupportedClaims, getCounts } from "@/lib/data";
 import NodeTypeBadge from "@/components/NodeTypeBadge";
 import { NODE_TYPE_LABELS } from "@/lib/ui";
 
 export default function HomePage() {
   const counts = getCounts();
   const bestSupported = getBestSupportedClaims(6);
-  // The review notice is worded from the curation-status data (the /review matrix):
-  // e.g. "initial AI draft for 877 question, claim, evidence, and caveat nodes; test, not validated for 36 source nodes".
-  const matrix = getCurationStatusMatrix();
-  const byStatus = new Map<string, { n: number; types: (keyof typeof NODE_TYPE_LABELS)[] }>();
-  for (const t of NODE_TYPE_ORDER) {
-    for (const [status, n] of Object.entries(matrix[t])) {
-      const entry = byStatus.get(status) ?? { n: 0, types: [] };
-      entry.n += n;
-      entry.types.push(t);
-      byStatus.set(status, entry);
-    }
-  }
-  // Full type names, not the QUE/CLM/EVD/CVT/SRC abbreviations (Dannaway p. 200).
-  const listTypes = (codes: (keyof typeof NODE_TYPE_LABELS)[]) => {
-    const types = codes.map((t) => NODE_TYPE_LABELS[t].toLowerCase());
-    return types.length <= 2 ? types.join(" and ") : `${types.slice(0, -1).join(", ")}, and ${types[types.length - 1]}`;
-  };
-  // Statuses that mean no human has validated the node yet (e.g. "Initial AI draft", "Test, not validated").
-  const unreviewed = Array.from(byStatus.entries())
-    .filter(([status]) => /draft|not validated/i.test(status))
-    .reduce((sum, [, { n }]) => sum + n, 0);
-  const total = Array.from(byStatus.values()).reduce((sum, { n }) => sum + n, 0);
-  const statusSummary = Array.from(byStatus.entries())
-    .map(([status, { n, types }]) => `${status.charAt(0).toLowerCase()}${status.slice(1)} for ${n} ${listTypes(types)} nodes`)
-    .join("; ");
-
   const statTiles: { type: keyof typeof counts; description: string }[] = [
     { type: "QUE", description: "Open questions the corpus addresses" },
     { type: "CLM", description: "Generalizations across evidence" },
@@ -46,14 +20,7 @@ export default function HomePage() {
         <h1 className="text-4xl font-semibold leading-[1.1] tracking-[-0.025em] sm:text-5xl">
           How well can AI models evaluate scholarly research?
         </h1>
-        <p className="mt-4 max-w-[36em] text-sm text-muted-ink">
-          {unreviewed === total ? "All" : `${unreviewed} of`} {total} nodes are AI drafts or test entries still under human
-          review. Curation status: {statusSummary}. Check the source paper before relying on a finding.{" "}
-          <Link href="/review" className="text-forest underline">
-            See review status
-          </Link>
-        </p>
-        <div className="mt-6 flex flex-wrap gap-3">
+        <div className="mt-8 flex flex-wrap gap-3">
           {/* No prefetch: /graph loads the whole graph (about 4 MB). */}
           <Link
             href="/graph"
@@ -73,7 +40,7 @@ export default function HomePage() {
 
       <section className="mt-14" aria-labelledby="corpus-heading">
         <h2 id="corpus-heading" className="type-h2 font-semibold">
-          What the graph holds
+          What we know now
         </h2>
         <p className="mt-1 text-sm text-muted-ink">
           Each level supports the one before it: evidence backs claims, claims answer questions, and caveats qualify evidence.
