@@ -7,7 +7,7 @@ import {
   STATISTICAL_POWER_LABELS,
   TOP_LEVEL_LABELS,
   VALIDITY_RISK_LABELS,
-} from "@/lib/data";
+} from "@/lib/data-shared";
 
 // One color vocabulary for every chip on the site, so a color always means
 // the same thing no matter which signal it's attached to: gray = not

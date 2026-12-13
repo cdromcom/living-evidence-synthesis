@@ -1,13 +1,13 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { supabaseConfigured, type NodeReview } from "@/lib/supabase";
 import { loadReviews } from "@/lib/reviews";
 import { useAuth } from "@/lib/useAuth";
 import { VERDICT_VOCAB } from "@/lib/ui";
 import { getCategory, verdictLabelFor } from "@/lib/review-categories";
-import { getNodeById } from "@/lib/data";
+import { useSearchIndex } from "@/lib/searchIndex";
 import NodeTypeBadge from "./NodeTypeBadge";
 
 export default function LiveReviewPanel() {
@@ -29,6 +29,10 @@ export default function LiveReviewPanel() {
       setLoading(false);
     });
   }, [session]);
+
+  // Node type for each review's badge, from the compact index rather than the full graph.
+  const nodeIndex = useSearchIndex(reviews.length > 0);
+  const nodeById = useMemo(() => new Map(nodeIndex.map((n) => [n.id, n])), [nodeIndex]);
 
   if (!supabaseConfigured) {
     return (
@@ -108,7 +112,7 @@ export default function LiveReviewPanel() {
             <tbody>
               {reviews.map((r) => {
                 const v = VERDICT_VOCAB.find((x) => x.key === r.verdict);
-                const node = getNodeById(r.node_id);
+                const node = nodeById.get(r.node_id);
                 return (
                   <tr key={r.id} className="border-t border-border">
                     <th scope="row" className="p-3 text-left font-normal">

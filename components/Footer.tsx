@@ -38,7 +38,8 @@ export default function Footer() {
           <Link href="/nodes" className="transition-colors hover:text-ink">
             Browse all nodes
           </Link>
-          <Link href="/graph" className="transition-colors hover:text-ink">
+          {/* No prefetch: /graph loads the whole graph (about 4 MB), which every page would otherwise download in the background. */}
+          <Link href="/graph" prefetch={false} className="transition-colors hover:text-ink">
             Discourse graph
           </Link>
           <a

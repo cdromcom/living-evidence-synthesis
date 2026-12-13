@@ -56,6 +56,7 @@ export default function MobileNav({ items }: { items: { href: string; label: str
               <li key={item.href}>
                 <Link
                   href={item.href}
+                  prefetch={item.href === "/graph" ? false : undefined}
                   aria-current={pathname === item.href || pathname.startsWith(item.href + "/") ? "page" : undefined}
                   className="flex min-h-11 items-center text-sm text-muted-ink transition-colors hover:text-ink aria-[current=page]:font-semibold aria-[current=page]:text-ink"
                 >
