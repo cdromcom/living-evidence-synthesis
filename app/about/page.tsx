@@ -94,7 +94,7 @@ export default function AboutPage() {
         <h1 className="mt-2 text-4xl font-semibold leading-[1.1] tracking-[-0.025em] sm:text-5xl">
           A living synthesis of how well AI models can evaluate scholarly work
         </h1>
-        <p className="mt-5 max-w-[62ch] text-lg leading-relaxed text-ink/85">
+        <p className="mt-5 max-w-[36em] text-lg leading-relaxed text-ink/85">
           LIVES (Living Evidence Synthesis) asks how accurately, quickly and cost-effectively AI models evaluate
           scholarly work in benchmarks. The answer is published as a discourse graph: every question, claim, piece of
           evidence, caveat and source paper has its own page that you can cite and link to.
@@ -102,19 +102,19 @@ export default function AboutPage() {
       </header>
 
       <section className="mt-14" aria-labelledby="how-heading">
-        <h2 id="how-heading" className="text-2xl font-semibold">
+        <h2 id="how-heading" className="type-h2 font-semibold">
           How a paper becomes pages
         </h2>
         <ol className="mt-5 grid gap-6 sm:grid-cols-3">
           {STEPS.map((s, i) => (
             <li key={s.title} className="border-t-2 border-forest pt-3">
               <p className="font-heading text-3xl font-semibold leading-none text-forest">{i + 1}</p>
-              <h3 className="mt-2 text-lg font-semibold">{s.title}</h3>
+              <h3 className="type-h3 mt-2 font-semibold">{s.title}</h3>
               <p className="mt-1 text-sm text-muted-ink">{s.text}</p>
             </li>
           ))}
         </ol>
-        <p className="mt-5 max-w-[68ch] text-sm text-muted-ink">
+        <p className="mt-5 max-w-[36em] text-sm text-muted-ink">
           The AI proposes and a person decides. Each node carries a status: <strong>Initial AI draft</strong> until a
           reviewer checks it, then <strong>Reviewed</strong>. The{" "}
           <Link href="/review" className="text-forest underline underline-offset-2">
@@ -125,10 +125,10 @@ export default function AboutPage() {
       </section>
 
       <section className="mt-14" aria-labelledby="types-heading">
-        <h2 id="types-heading" className="text-2xl font-semibold">
+        <h2 id="types-heading" className="type-h2 font-semibold">
           The five kinds of page
         </h2>
-        <p className="mt-1 max-w-[68ch] text-muted-ink">
+        <p className="mt-1 max-w-[36em] text-muted-ink">
           Evidence supports or refutes claims, claims answer questions, and caveats qualify evidence. Every page
           comes from one of the first four kinds or from a source paper.
         </p>
@@ -139,7 +139,7 @@ export default function AboutPage() {
                 <NodeTypeBadge type={t} />
                 <span className="font-medium">{TYPE_DESCRIPTIONS[t].name}</span>
               </dt>
-              <dd className="max-w-[62ch] text-sm text-ink/90">{TYPE_DESCRIPTIONS[t].text}</dd>
+              <dd className="max-w-[36em] text-sm text-ink/90">{TYPE_DESCRIPTIONS[t].text}</dd>
               <dd className="text-sm sm:text-right">
                 <Link href={`/nodes?type=${t}`} className="text-forest underline underline-offset-2">
                   {counts[t]} pages
@@ -152,7 +152,7 @@ export default function AboutPage() {
 
       <section className="mt-14 grid gap-10 lg:grid-cols-2" aria-labelledby="read-heading">
         <div>
-          <h2 id="read-heading" className="text-2xl font-semibold">
+          <h2 id="read-heading" className="type-h2 font-semibold">
             How to read a page
           </h2>
           <ul className="mt-4 space-y-3 text-sm text-ink/90">
@@ -176,7 +176,7 @@ export default function AboutPage() {
           </ul>
         </div>
         <div>
-          <h2 className="text-2xl font-semibold">What this site does not do</h2>
+          <h2 className="type-h2 font-semibold">What this site does not do</h2>
           <ul className="mt-4 space-y-3 text-sm text-ink/90">
             <li>It is a read-only copy of the research vault. Nothing is edited here.</li>
             <li>
@@ -192,10 +192,10 @@ export default function AboutPage() {
       </section>
 
       <footer className="mt-16 border-t border-border pt-5" aria-labelledby="notes-heading">
-        <h2 id="notes-heading" className="text-base font-semibold">
+        <h2 id="notes-heading" className="type-h2 font-semibold">
           Notes
         </h2>
-        <div className="mt-3 max-w-[68ch] space-y-3 text-sm leading-[1.45] text-ink/90 [&_a]:text-forest [&_a]:underline [&_a]:underline-offset-2">
+        <div className="mt-3 max-w-[36em] space-y-3 text-sm text-ink/90 [&_a]:text-forest [&_a]:underline [&_a]:underline-offset-2">
           <p>
             Pages are extracted and synthesized with Claude Code. The method is adapted from the{" "}
             <a href="https://github.com/oasisresearchlab/language-and-health-open-synthesis/blob/review-app-prototype/discourse-extraction/node-spec.md" target="_blank" rel="noopener noreferrer">

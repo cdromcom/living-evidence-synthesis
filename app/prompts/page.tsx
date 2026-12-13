@@ -13,17 +13,17 @@ export default function PromptTacticsPage() {
       <p className="mb-3 font-mono text-xs text-muted-ink">
         Methods audit
       </p>
-      <h1 className="max-w-[22ch] text-2xl font-semibold leading-tight">
+      <h1 className="type-title max-w-[22ch] font-semibold">
         Prompt tactics across {PROMPT_TACTICS.length} reviews
       </h1>
-      <p className="mt-3 max-w-[65ch] text-sm leading-relaxed text-muted-ink">
+      <p className="mt-3 max-w-[36em] text-sm leading-relaxed text-muted-ink">
         Every source in the corpus asks an LLM to appraise a paper. Almost none of them treat{" "}
         <strong className="text-ink">how they ask</strong> as a variable. This grid pulls the
         prompting method out of all {PROMPT_TACTICS.length} sources and sorts it along eleven
         dimensions, so the design space the literature has actually explored, and the parts it has
         left untouched, are visible at once.
       </p>
-      <p className="mt-4 max-w-[70ch] border-t border-border pt-3 font-mono text-xs leading-relaxed text-muted-ink">
+      <p className="mt-4 max-w-[36em] border-t border-border pt-3 font-mono text-xs leading-relaxed text-muted-ink">
         Coded by hand from each source’s TRIPOD-LLM item 9a (prompt design), 6c (inference
         settings) and 6d (output), cross-checked against its Methods section. Quotes are verbatim.
         Coding is conservative: a tactic is marked only where the source states it, so &ldquo;not

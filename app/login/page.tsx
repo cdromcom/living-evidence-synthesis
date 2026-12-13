@@ -65,7 +65,7 @@ function LoginForm() {
   if (!supabaseConfigured) {
     return (
       <main id="main-content" tabIndex={-1} className="mx-auto max-w-md px-4 py-16 sm:px-6">
-        <h1 className="text-2xl font-semibold">Sign in</h1>
+        <h1 className="type-title font-semibold">Sign in</h1>
         <p className="mt-3 text-sm text-muted-ink">
           The review backend isn’t configured on this deployment yet
           (missing <code className="mono">NEXT_PUBLIC_SUPABASE_URL</code> /{" "}
@@ -77,7 +77,7 @@ function LoginForm() {
 
   return (
     <main id="main-content" tabIndex={-1} className="mx-auto max-w-md px-4 py-16 sm:px-6">
-      <h1 className="text-2xl font-semibold">Sign in to review</h1>
+      <h1 className="type-title font-semibold">Sign in to review</h1>
       <p className="mt-2 text-sm text-muted-ink">
         Any email works; we’ll send a one-time code, no password needed.
         Signing in lets you submit accuracy verdicts on nodes and see the

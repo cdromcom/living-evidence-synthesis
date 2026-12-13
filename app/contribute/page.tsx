@@ -87,7 +87,7 @@ export default function ContributePage() {
         <h1 className="text-balance font-heading text-3xl font-semibold tracking-tight sm:text-4xl">
           Add a node to the graph
         </h1>
-        <p className="max-w-[65ch] text-muted-ink">
+        <p className="max-w-[36em] text-muted-ink">
           Sign in with GitHub, draft a node below, and we’ll fork this
           repo into your account and commit your draft on a branch for you.
           You review and open the pull request yourself on GitHub; nothing
@@ -108,8 +108,8 @@ export default function ContributePage() {
               {i + 1}
             </span>
             <div>
-              <h2 className="text-sm font-semibold text-ink">{step.title}</h2>
-              <p className="mt-1 max-w-[65ch] text-sm text-muted-ink">
+              <h2 className="type-h3 font-semibold text-ink">{step.title}</h2>
+              <p className="mt-1 max-w-[36em] text-sm text-muted-ink">
                 {step.body}
               </p>
             </div>
@@ -119,7 +119,7 @@ export default function ContributePage() {
 
       <hr className="my-10 border-border" />
 
-      <p className="max-w-[65ch] text-sm text-muted-ink">
+      <p className="max-w-[36em] text-sm text-muted-ink">
         For the full spec (verbatim-grounding rules, the methods-context
         What/How/Who facets required on every Evidence node, and the
         review-verdict vocabulary), see the{" "}

@@ -98,7 +98,7 @@ function VerifierChecks({ checks }: { checks: SignalSection["checks"] }) {
   if (checks.length === 0) return null;
   return (
     <div className="mt-3">
-      <h4 className="text-xs font-semibold text-muted-ink">Verifier checks</h4>
+      <h4 className="type-label">Verifier checks</h4>
       <ul className="mt-1">
         {checks.map((c, i) => (
           <li key={`${c.verifier}-${i}`} className="py-0.5">
@@ -132,7 +132,7 @@ function Section({ section, showHeading }: { section: SignalSection; showHeading
 
       {section.toolChecks.length > 0 && (
         <div className="mt-3">
-          <h4 className="text-xs font-semibold text-muted-ink">Tool checks</h4>
+          <h4 className="type-label">Tool checks</h4>
           <ul>
             {section.toolChecks.map((t) => (
               <ToolCheckItem key={t.id} check={t} />
@@ -204,13 +204,13 @@ function TripodBody({ tripod }: { tripod: NonNullable<RowDetail["tripod"]> }) {
       </p>
       {todo.length > 0 && (
         <>
-          <h3 className="mt-4 text-xs font-semibold text-muted-ink">Partial or not reported</h3>
+          <h3 className="type-label mt-4">Partial or not reported</h3>
           <ul>{todo.map((i) => <TripodItem key={i.id} item={i} />)}</ul>
         </>
       )}
       {fully.length > 0 && (
         <>
-          <h3 className="mt-4 text-xs font-semibold text-muted-ink">Fully reported</h3>
+          <h3 className="type-label mt-4">Fully reported</h3>
           <ul>{fully.map((i) => <TripodItem key={i.id} item={i} />)}</ul>
         </>
       )}
@@ -309,7 +309,7 @@ export default function QualitySignalDrawer({
         }`}
       >
         <div className="sticky top-0 z-10 flex items-start justify-between gap-3 border-b border-border bg-paper px-4 py-3">
-          <h2 id={titleId} className="text-base font-semibold">
+          <h2 id={titleId} className="type-panel font-semibold">
             {title}
           </h2>
           <button

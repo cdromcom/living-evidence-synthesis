@@ -68,17 +68,17 @@ export default function PromptDetail({
           <div className="mb-3">
             {full.map((f) => (
               <div key={f.role} className="mb-3 last:mb-0">
-                <p className="font-mono text-[0.6875rem] text-muted-ink">
+                <p className="font-mono text-xs text-muted-ink">
                   {f.role}
                 </p>
                 {/* Kept as-sent: line breaks and numbering are part of the prompt. */}
-                <pre className="mt-1 overflow-x-auto whitespace-pre-wrap rounded-r border-l-2 border-forest bg-muted-surface px-3 py-2 font-mono text-[0.75rem] leading-relaxed text-ink">
+                <pre className="mt-1 overflow-x-auto whitespace-pre-wrap rounded-r border-l-2 border-forest bg-muted-surface px-3 py-2 font-mono text-xs leading-relaxed text-ink">
                   {f.text}
                 </pre>
               </div>
             ))}
             {row?.fullPromptSource && (
-              <p className="font-mono text-[0.6875rem] text-muted-ink">{row.fullPromptSource}</p>
+              <p className="font-mono text-xs text-muted-ink">{row.fullPromptSource}</p>
             )}
             {prompts.length > 0 && (
               <p className="mt-3 border-t border-border pt-2 text-xs text-muted-ink">
@@ -90,20 +90,20 @@ export default function PromptDetail({
         <ul className="space-y-3">
           {prompts.map((p, i) => (
             <li key={`${p.item}-${i}`}>
-              <p className="font-mono text-[0.6875rem] text-muted-ink">
+              <p className="font-mono text-xs text-muted-ink">
                 {p.label}
                 <span className="ml-1.5 text-border">TRIPOD {p.item}</span>
               </p>
-              <blockquote className="mt-1 border-l-2 border-forest pl-2.5 text-[0.8125rem] italic leading-relaxed text-ink/90">
+              <blockquote className="mt-1 border-l-2 border-forest pl-2.5 text-xs italic leading-relaxed text-ink/90">
                 {p.text}
               </blockquote>
               {p.locator && (
-                <p className="mt-1 font-mono text-[0.6875rem] text-muted-ink">{p.locator}</p>
+                <p className="mt-1 font-mono text-xs text-muted-ink">{p.locator}</p>
               )}
             </li>
           ))}
         </ul>
-        <p className="mt-3 border-t border-border pt-2 text-[0.6875rem] text-muted-ink">
+        <p className="mt-3 border-t border-border pt-2 text-xs text-muted-ink">
           Quoted verbatim from the paper.{" "}
           <Link href="/prompts" className="text-forest hover:underline">
             Compare prompting across all 27 sources →

@@ -51,8 +51,8 @@ export default function PromptTacticsExplorer({ rows }: { rows: PromptTactics[] 
   return (
     <>
       <section className="mt-8">
-        <h2 className="text-lg font-semibold">Almost everyone prompts zero-shot, once</h2>
-        <p className="mt-1 max-w-[68ch] text-sm text-muted-ink">
+        <h2 className="type-h2 font-semibold">Almost everyone prompts zero-shot, once</h2>
+        <p className="mt-1 max-w-[36em] text-sm text-muted-ink">
           Every square is one of the {rows.length} sources that uses the tactic, ranked most to
           least. Amber marks the tactics fewer than a quarter of the corpus uses — the corners of
           the design space that remain unexplored.
@@ -63,7 +63,7 @@ export default function PromptTacticsExplorer({ rows }: { rows: PromptTactics[] 
             const rare = isRare(c.n, rows.length);
             return (
               <div key={c.key} className="grid items-center gap-3" style={{ gridTemplateColumns: "12.5rem auto 2.75rem" }}>
-                <div className="text-[0.8125rem] lowercase text-ink">{c.label}</div>
+                <div className="text-xs lowercase text-ink">{c.label}</div>
                 <div
                   className="flex gap-[2px]"
                   role="img"
@@ -87,8 +87,8 @@ export default function PromptTacticsExplorer({ rows }: { rows: PromptTactics[] 
       </section>
 
       <section className="mt-10">
-        <h2 className="text-lg font-semibold">The grid</h2>
-        <p className="mt-1 max-w-[68ch] text-sm text-muted-ink">
+        <h2 className="type-h2 font-semibold">The grid</h2>
+        <p className="mt-1 max-w-[36em] text-sm text-muted-ink">
           A source with more than one shot column filled is one that <em>varied</em> shot count as
           an experimental condition rather than fixing it — three sources do this. The last three
           columns describe the run rather than the prompt. Across all eleven, the {rows.length}{" "}
@@ -97,7 +97,7 @@ export default function PromptTacticsExplorer({ rows }: { rows: PromptTactics[] 
         </p>
 
         <div className="mt-4 flex flex-wrap items-center gap-1.5">
-          <span className="mr-1 font-mono text-[0.6875rem] text-muted-ink">
+          <span className="mr-1 font-mono text-xs text-muted-ink">
             Filter
           </span>
           {PROMPT_DIMENSIONS.map((d) => {
@@ -146,14 +146,14 @@ export default function PromptTacticsExplorer({ rows }: { rows: PromptTactics[] 
             <caption className="sr-only">Prompt tactics used by each source paper</caption>
             <thead>
               <tr className="bg-muted-surface">
-                <th scope="col" className="sticky left-0 z-10 bg-muted-surface px-4 py-2 text-left font-mono text-[0.6875rem] text-muted-ink">
+                <th scope="col" className="sticky left-0 z-10 bg-muted-surface px-4 py-2 text-left font-mono text-xs text-muted-ink">
                   Source
                 </th>
                 {PROMPT_DIMENSIONS.map((d) => (
                   <th
                     scope="col"
                     key={d.key}
-                    className={`px-1.5 py-2 text-center align-bottom font-mono text-[0.6875rem] font-medium leading-tight tracking-wide text-muted-ink ${
+                    className={`px-1.5 py-2 text-center align-bottom font-mono text-xs font-medium leading-tight tracking-wide text-muted-ink ${
                       d.group !== "shot" && PROMPT_DIMENSIONS.find((x) => x.group === d.group)?.key === d.key
                         ? "border-l border-border"
                         : ""
@@ -180,13 +180,13 @@ export default function PromptTacticsExplorer({ rows }: { rows: PromptTactics[] 
                         <span className="font-mono text-xs tabular-nums text-muted-ink">
                           {r.year ?? "n.d."}
                         </span>
-                        <span className="ml-1.5 text-[0.6875rem] text-muted-ink">
+                        <span className="ml-1.5 text-xs text-muted-ink">
                           {isOpen ? "▲" : "▼"}
                         </span>
                       </button>
                       {isOpen && (
                         <div className="mt-2 max-w-[52ch] space-y-2 border-l-2 border-forest pl-3">
-                          <p className="font-mono text-[0.6875rem] text-muted-ink">
+                          <p className="font-mono text-xs text-muted-ink">
                             {r.prompts.length === 1
                               ? "1 prompt reported"
                               : `${r.prompts.length} prompts reported`}
@@ -194,15 +194,15 @@ export default function PromptTacticsExplorer({ rows }: { rows: PromptTactics[] 
                           <ul className="space-y-2.5">
                             {r.prompts.map((f, i) => (
                               <li key={`${f.item}-${i}`}>
-                                <p className="font-mono text-[0.6875rem] text-muted-ink">
+                                <p className="font-mono text-xs text-muted-ink">
                                   {f.label}
                                   <span className="ml-1.5 text-border">TRIPOD {f.item}</span>
                                 </p>
-                                <blockquote className="mt-0.5 text-[0.8125rem] italic leading-relaxed text-ink">
+                                <blockquote className="mt-0.5 text-xs italic leading-relaxed text-ink">
                                   {f.text}
                                 </blockquote>
                                 {f.locator && (
-                                  <p className="mt-0.5 font-mono text-[0.6875rem] text-muted-ink">
+                                  <p className="mt-0.5 font-mono text-xs text-muted-ink">
                                     {f.locator}
                                   </p>
                                 )}

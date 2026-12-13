@@ -351,7 +351,7 @@ function StandardBadge({ standard, level, linkBase = "" }: { standard: TopStanda
 // study). Deliberately neutral/unscored, not a graded signal like the risk
 // badges above, so we never imply this checking has happened when it hasn't.
 function ReminderGlyph() {
-  return <span aria-hidden className="text-[11px] font-bold leading-none">?</span>;
+  return <span aria-hidden className="text-xs font-bold leading-none">?</span>;
 }
 
 function ReminderBadge({ label, title }: { label: string; title: string }) {
@@ -1328,7 +1328,7 @@ export default function TopBadges({ node }: { node: GraphNode }) {
               ([label, chips]) =>
                 chips.length > 0 && (
                   <div key={label}>
-                    <p className="text-[0.6875rem] font-medium text-muted-ink">
+                    <p className="text-xs font-medium text-muted-ink">
                       {label}
                     </p>
                     {label === "Design" ? (

@@ -320,7 +320,7 @@ function CheckboxDropdown({
       >
         {label}
         {selected.size > 0 && <span className="mono">{selected.size}</span>}
-        <span aria-hidden className="text-[0.6875rem]">▾</span>
+        <span aria-hidden className="text-xs">▾</span>
       </button>
       {open && (
         <div className="absolute z-20 mt-1 max-h-80 w-64 overflow-y-auto rounded-md border border-border bg-card p-2 shadow-md">
@@ -336,7 +336,7 @@ function CheckboxDropdown({
           {groups.map(([group, opts]) => (
             <div key={group || "_"} className="mb-2 last:mb-0">
               {group && (
-                <p className="mb-1 text-[0.6875rem] font-semibold text-muted-ink">
+                <p className="mb-1 text-xs font-semibold text-muted-ink">
                   {group}
                 </p>
               )}
@@ -374,6 +374,8 @@ function nodeSummary(node: GraphNode, maxLen = 260): string | null {
   const text = extracted || stripMarkdown(node.bodyMarkdown) || null;
   return text ? truncateReadable(text, maxLen) : null;
 }
+
+let labelFontCache = "";
 
 export default function GraphExplorer({
   nodes,
@@ -791,6 +793,17 @@ export default function GraphExplorer({
     return title.length > MAX_LABEL_CHARS ? title.slice(0, MAX_LABEL_CHARS) + "…" : title;
   }
 
+  // On-screen label size: 13 px for priority labels, 12 px for the rest
+  // (were 11 and 10). Canvas fonts cannot read CSS variables, so the body
+  // font family is read once from the page.
+  function labelPx(priority: boolean) {
+    return priority ? 13 : 12;
+  }
+  function labelFontFamily() {
+    if (!labelFontCache) labelFontCache = getComputedStyle(document.body).fontFamily || "sans-serif";
+    return labelFontCache;
+  }
+
   type LabelSide = "right" | "left" | "bottom" | "top";
   const LABEL_SIDES: LabelSide[] = ["right", "left", "bottom", "top"];
 
@@ -802,8 +815,8 @@ export default function GraphExplorer({
     side: LabelSide
   ): Rect {
     const r = nodeRadius(node);
-    const fontSize = (priority ? 11 : 10) / globalScale;
-    ctx.font = `${fontSize}px var(--font-body, sans-serif)`;
+    const fontSize = labelPx(priority) / globalScale;
+    ctx.font = `${fontSize}px ${labelFontFamily()}`;
     const width = ctx.measureText(shortLabel(node.title)).width;
     const gap = 2;
     if (side === "right") {
@@ -835,7 +848,7 @@ export default function GraphExplorer({
     side: LabelSide,
     rect: Rect
   ) {
-    ctx.font = `${(priority ? 11 : 10) / globalScale}px var(--font-body, sans-serif)`;
+    ctx.font = `${labelPx(priority) / globalScale}px ${labelFontFamily()}`;
     ctx.fillStyle = resolveColor("var(--color-ink)");
     ctx.textAlign = side === "left" ? "right" : side === "right" ? "left" : "center";
     ctx.textBaseline = "middle";
@@ -1236,7 +1249,7 @@ export default function GraphExplorer({
                   {getFiveCs(selectedNode).map((c) => (
                     <span
                       key={c}
-                      className="inline-flex items-center rounded-full border border-border bg-muted-surface px-2 py-0.5 text-[0.6875rem] font-semibold text-ink/70"
+                      className="inline-flex items-center rounded-full border border-border bg-muted-surface px-2 py-0.5 text-xs font-semibold text-ink/70"
                     >
                       {FIVE_C_LABELS[c]}
                     </span>
@@ -1246,7 +1259,7 @@ export default function GraphExplorer({
               {(() => {
                 const summary = nodeSummary(selectedNode);
                 return summary ? (
-                  <p className="mt-3 break-words text-xs leading-relaxed text-ink/80">{summary}</p>
+                  <p className="mt-3 break-words text-sm leading-relaxed text-ink/80">{summary}</p>
                 ) : null;
               })()}
               <div className="mt-4 flex flex-col gap-2">
@@ -1298,14 +1311,14 @@ export default function GraphExplorer({
                               <span aria-hidden className="w-3 shrink-0 text-muted-ink">
                                 {isExpanded ? "▾" : "▸"}
                               </span>
-                              <span title={NODE_TYPE_LABELS[n.type]} className={`shrink-0 text-[0.6875rem] font-semibold ${NODE_TYPE_TEXT_CLASS[n.type]}`}>
+                              <span title={NODE_TYPE_LABELS[n.type]} className={`shrink-0 text-xs font-semibold ${NODE_TYPE_TEXT_CLASS[n.type]}`}>
                                 {n.type}
                               </span>
                               <span className="min-w-0 truncate">{n.title}</span>
                             </button>
                             {isExpanded && (
                               <div className="border-t border-border px-2 py-2">
-                                <p className="break-words text-xs leading-relaxed text-ink/80">
+                                <p className="break-words text-sm leading-relaxed text-ink/80">
                                   {summary ?? "No summary available."}
                                 </p>
                                 <button
@@ -1326,7 +1339,7 @@ export default function GraphExplorer({
               })()}
             </div>
           ) : (
-            <div className="text-xs text-muted-ink">
+            <div className="text-sm text-muted-ink">
               <p className="font-semibold text-ink/80">How to read this graph</p>
               <ul className="mt-2 list-disc space-y-1.5 pl-4">
                 <li>Chip color above = node type; dot size = number of connections.</li>

@@ -636,13 +636,32 @@ function wrapAccordionSections(html: string, isOpen: (text: string, level: 2 | 3
       result += heading + body;
     } else {
       const open = isOpen(headingText, 2) ? " open" : "";
-      result += `<details class="accordion-section"${open}><summary>${heading}</summary><div class="accordion-body">${body}</div></details>`;
+      // The lead section of a Claim or Question page holds that page's real
+      // sections as H3s; "accordion-lead" styles them like other pages' H2s.
+      const lead = /^(claim|question)$/i.test(headingText) ? " accordion-lead" : "";
+      result += `<details class="accordion-section${lead}"${open}><summary>${heading}</summary><div class="accordion-body">${body}</div></details>`;
     }
   }
   return result;
 }
 
 export type TocItem = { id: string; level: 2 | 3; text: string };
+
+/**
+ * H3s that are whole sections (before any H2 on Source pages, or inside the
+ * lead Claim/Question section) are listed at the H2 level in the table of
+ * contents, matching how they are styled on the page.
+ */
+function flattenSectionToc(toc: TocItem[]): TocItem[] {
+  let parent: string | null = null;
+  return toc.map((item) => {
+    if (item.level === 2) {
+      parent = item.text;
+      return item;
+    }
+    return parent === null || /^(claim|question)$/i.test(parent) ? { ...item, level: 2 } : item;
+  });
+}
 
 /** Tags every H2/H3 with a stable id and returns a flat outline for a TOC. */
 function injectHeadingIds(html: string): { html: string; toc: TocItem[] } {
@@ -815,6 +834,6 @@ export function renderMarkdownUnsanitized(
   );
   return {
     html: wrapAccordionSections(tagTripodRows(tagAppraisalRows(withQuotes)), openPredicate(policy)),
-    toc,
+    toc: flattenSectionToc(toc),
   };
 }

@@ -33,7 +33,7 @@ export default function PipelinePage() {
   const section = loadPipelineSection();
   return (
     <main id="main-content" tabIndex={-1} className="mx-auto max-w-3xl px-4 py-10 sm:px-6">
-      <h1 className="text-2xl font-semibold">
+      <h1 className="type-title font-semibold">
         {section?.title ?? "The data pipeline"}
       </h1>
       {section ? (

@@ -126,8 +126,8 @@ export default function ContributeForm() {
   if (!auth.signedIn) {
     return (
       <div className="rounded-lg border border-border bg-card p-5">
-        <h2 className="text-base font-semibold">Sign in to contribute</h2>
-        <p className="mt-1.5 max-w-[60ch] text-sm text-muted-ink">
+        <h2 className="type-h3 font-semibold">Sign in to contribute</h2>
+        <p className="mt-1.5 max-w-[36em] text-sm text-muted-ink">
           Signing in with GitHub lets you submit a draft node directly. We
           fork this repo into your account, commit your draft on a branch,
           and hand you a link to open the pull request yourself. Nothing is
@@ -146,8 +146,8 @@ export default function ContributeForm() {
   if (result) {
     return (
       <div className="rounded-lg border border-border bg-card p-5">
-        <h2 className="text-base font-semibold">Draft committed</h2>
-        <p className="mt-1.5 max-w-[60ch] text-sm text-muted-ink">
+        <h2 className="type-h3 font-semibold">Draft committed</h2>
+        <p className="mt-1.5 max-w-[36em] text-sm text-muted-ink">
           Your draft is on a branch in your fork. Open the pull request to
           finish: review the diff, add a description if you like, and click
           “Create pull request” on GitHub.
@@ -184,7 +184,7 @@ export default function ContributeForm() {
   return (
     <form onSubmit={submit} noValidate className="rounded-lg border border-border bg-card p-5">
       <div className="flex items-center justify-between">
-        <h2 className="text-base font-semibold">Draft a node</h2>
+        <h2 className="type-h3 font-semibold">Draft a node</h2>
         <span className="text-xs text-muted-ink">
           Signed in as <span className="font-medium text-ink">{auth.login}</span>
         </span>
