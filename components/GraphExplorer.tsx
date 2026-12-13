@@ -783,7 +783,9 @@ export default function GraphExplorer({
 
   useEffect(() => {
     function onKey(e: KeyboardEvent) {
-      if (e.key === "Escape") selectNode(null);
+      if (e.key !== "Escape") return;
+      selectNode(null);
+      setPanelOpen(false);
     }
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
@@ -1024,6 +1026,14 @@ export default function GraphExplorer({
 
   const selectedNode = selectedId ? getNodeById(selectedId) : undefined;
 
+  // When a preview opens, move keyboard focus to its title so screen-reader and
+  // keyboard users land in the content that just replaced the filters.
+  const typesHeadingRef = useRef<HTMLHeadingElement>(null);
+  const previewHeadingRef = useRef<HTMLHeadingElement>(null);
+  useEffect(() => {
+    if (selectedId) previewHeadingRef.current?.focus({ preventScroll: true });
+  }, [selectedId]);
+
   const chipClass = (on: boolean) =>
     `inline-flex items-center gap-1.5 rounded-full border px-3 py-1 text-xs font-semibold transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest ${
       on ? "border-forest bg-forest text-paper" : "border-border bg-card text-ink hover:bg-muted-surface"
@@ -1038,7 +1048,9 @@ export default function GraphExplorer({
   const filtersAndHelp = (
     <div className="space-y-6">
       <section aria-labelledby="graph-types-heading">
-        <h2 id="graph-types-heading" className={sectionHeading}>Node types</h2>
+        <h2 id="graph-types-heading" ref={typesHeadingRef} tabIndex={-1} className={`${sectionHeading} outline-none`}>
+          Node types
+        </h2>
         <div className="mt-2 flex flex-wrap gap-2">
           {NODE_TYPE_ORDER.map((t) => (
             <button
@@ -1059,7 +1071,7 @@ export default function GraphExplorer({
           // The dots on the canvas stay coloured by type (option A), so this one
           // line is the only place the colours are explained.
           <p className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-muted-ink">
-            <span>Dot colours:</span>
+            <span>Dot colors:</span>
             {NODE_TYPE_ORDER.map((t) => (
               <span key={t} className="inline-flex items-center gap-1">
                 <span aria-hidden="true" className="h-2.5 w-2.5 shrink-0 rounded-full" style={{ background: NODE_TYPE_DOT_VAR[t] }} />
@@ -1102,7 +1114,7 @@ export default function GraphExplorer({
           />
         </div>
         <p className={helpText}>
-          Filters Evidence, Claim and Pattern nodes by what capability the finding is <em>about</em> (for example
+          Filters nodes by what capability the finding is <em>about</em> (for example
           risk-of-bias assessment or novelty assessment), not by how trustworthy that finding is.
         </p>
       </section>
@@ -1204,13 +1216,23 @@ export default function GraphExplorer({
     <div>
       <button
         type="button"
-        onClick={() => selectNode(null)}
-        className="mb-4 inline-flex items-center gap-1 text-xs font-semibold text-forest hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest"
+        onClick={() => {
+          selectNode(null);
+          // The preview unmounts; put keyboard focus back at the top of the filters.
+          requestAnimationFrame(() => typesHeadingRef.current?.focus({ preventScroll: false }));
+        }}
+        className="mb-4 flex items-center gap-1 text-xs font-semibold text-forest hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest"
       >
         <span aria-hidden>←</span> Back to filters
       </button>
       <NodeTypeBadge type={selectedNode.type} />
-      <h2 className="mt-2 break-words text-sm font-semibold leading-snug text-ink">{selectedNode.title}</h2>
+      <h2
+        ref={previewHeadingRef}
+        tabIndex={-1}
+        className="mt-2 break-words text-sm font-semibold leading-snug text-ink outline-none"
+      >
+        {selectedNode.title}
+      </h2>
       <p className="mt-1 break-words text-xs text-muted-ink">
         {NODE_TYPE_LABELS[selectedNode.type]} · {selectedNode.curationStatus} ·{" "}
         {neighborsOf.get(selectedNode.id)?.size ?? 0} connection
@@ -1382,7 +1404,7 @@ export default function GraphExplorer({
 
         {/* Over the canvas rather than in the panel: they belong to the graph.
             Bottom-right keeps them clear of the node tooltip, which follows the cursor. */}
-        <div className="absolute bottom-3 right-3 z-10 flex items-center gap-1.5">
+        <div className={`absolute bottom-3 right-3 z-10 items-center gap-1.5 ${panelOpen ? "hidden lg:flex" : "flex"}`}>
           <button type="button" onClick={zoomToFit} title="Fit to view" className={overlayButtonClass}>
             <span className="sr-only">Fit the whole graph in view</span>
             <svg
