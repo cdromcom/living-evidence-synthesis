@@ -8,6 +8,7 @@ import { GRAPH_SELECT_NODE_EVENT } from "@/lib/ui";
 import { loadSearchIndex, type SearchIndexEntry as Entry } from "@/lib/searchIndex";
 import type { NodeType } from "@/lib/data-shared";
 import NodeTypeBadge from "./NodeTypeBadge";
+import { useModKey } from "./Kbd";
 
 const MAX_RESULTS = 8;
 // Singular and plural, in the site's usual type order (question to source).
@@ -57,6 +58,7 @@ export default function SearchPalette() {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
   const [query, setQuery] = useState("");
+  const mod = useModKey();
   const inputRef = useRef<HTMLInputElement>(null);
   const panelRef = useRef<HTMLDivElement>(null);
   // The element that had focus before the dialog opened; focus returns there on close.
@@ -193,7 +195,7 @@ export default function SearchPalette() {
         <Search className="h-3.5 w-3.5" aria-hidden />
         <span className="hidden sm:inline">Search</span>
         <kbd className="mono rounded border border-border bg-muted-surface px-1.5 py-0.5 text-xs text-muted-ink">
-          ⌘K
+          {mod === "⌘" ? "⌘K" : "Ctrl K"}
         </kbd>
       </button>
 
