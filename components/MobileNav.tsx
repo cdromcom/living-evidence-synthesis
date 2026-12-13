@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Menu, X } from "lucide-react";
+import NavIcon from "./NavIcon";
 
 /**
  * Compact navigation for widths below 1100px. A disclosure button
@@ -58,8 +59,9 @@ export default function MobileNav({ items }: { items: { href: string; label: str
                   href={item.href}
                   prefetch={item.href === "/graph" ? false : undefined}
                   aria-current={pathname === item.href || pathname.startsWith(item.href + "/") ? "page" : undefined}
-                  className="flex min-h-11 items-center text-sm text-muted-ink transition-colors hover:text-ink aria-[current=page]:font-semibold aria-[current=page]:text-ink"
+                  className="flex min-h-11 items-center text-sm text-muted-ink transition-colors hover:text-ink aria-[current=page]:font-semibold aria-[current=page]:text-ink gap-2"
                 >
+                  <NavIcon href={item.href} />
                   {item.label}
                 </Link>
               </li>

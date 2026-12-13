@@ -4,6 +4,7 @@ import ThemeToggle from "./ThemeToggle";
 import AuthStatus from "./AuthStatus";
 import SearchPalette from "./SearchPalette";
 import MobileNav from "./MobileNav";
+import NavIcon from "./NavIcon";
 
 const METHOD_SOURCE_URL =
   "https://github.com/oasisresearchlab/language-and-health-open-synthesis/tree/review-app-prototype/discourse-extraction";
@@ -53,8 +54,9 @@ export default function Header() {
               // No prefetch for /graph: it loads the whole graph (about 4 MB), which
               // every page would otherwise download in the background.
               prefetch={item.href === "/graph" ? false : undefined}
-              className="inline-flex min-h-6 items-center transition-colors hover:text-ink"
+              className="inline-flex min-h-6 items-center gap-1.5 transition-colors hover:text-ink"
             >
+              <NavIcon href={item.href} />
               {item.label}
             </Link>
           ))}
