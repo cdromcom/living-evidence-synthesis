@@ -34,6 +34,9 @@ export default function SearchPalette() {
   const returnFocusRef = useRef<HTMLElement | null>(null);
   const [fuse, setFuse] = useState<Fuse<Entry> | null>(null);
   const [loadError, setLoadError] = useState(false);
+  // Result highlighted by the arrow keys; Enter opens it.
+  const [active, setActive] = useState(0);
+  const listRef = useRef<HTMLUListElement>(null);
 
   const results = useMemo(() => {
     if (!fuse || !query.trim()) return [];
@@ -53,6 +56,7 @@ export default function SearchPalette() {
           const next = !v;
           if (next) {
             setQuery("");
+            setActive(0);
             setLoadError(false); // a retry shows "Loading search…" again, not the old error
             returnFocusRef.current = document.activeElement as HTMLElement | null;
           }
@@ -126,6 +130,7 @@ export default function SearchPalette() {
         type="button"
         onClick={(e) => {
           setQuery("");
+          setActive(0);
           setLoadError(false);
           returnFocusRef.current = e.currentTarget;
           setOpen(true);
@@ -147,7 +152,7 @@ export default function SearchPalette() {
           role="dialog"
           aria-modal="true"
           aria-label="Search nodes"
-          className="fixed inset-0 z-50 flex items-start justify-center bg-ink/40 px-4 pt-24"
+          className="fixed inset-0 z-50 flex items-start justify-center bg-black/50 px-4 pt-24"
           onClick={() => setOpen(false)}
         >
           <div
@@ -162,10 +167,24 @@ export default function SearchPalette() {
               type="search"
               aria-label="Search nodes by title, tag, or id"
               value={query}
-              onChange={(e) => setQuery(e.target.value)}
+              role="combobox"
+              aria-expanded={results.length > 0}
+              aria-controls="search-results"
+              aria-activedescendant={results.length > 0 ? `search-result-${active}` : undefined}
+              onChange={(e) => {
+                setQuery(e.target.value);
+                setActive(0);
+              }}
               onKeyDown={(e) => {
-                if (e.key === "Enter" && results.length > 0) {
-                  goTo(results[0].item.id);
+                if (results.length === 0) return;
+                if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+                  e.preventDefault();
+                  const n = results.length;
+                  const next = (active + (e.key === "ArrowDown" ? 1 : n - 1)) % n;
+                  setActive(next);
+                  listRef.current?.children[next]?.scrollIntoView({ block: "nearest" });
+                } else if (e.key === "Enter") {
+                  goTo(results[Math.min(active, results.length - 1)].item.id);
                 }
               }}
               placeholder="Search nodes by title, tag, or id…"
@@ -180,7 +199,7 @@ export default function SearchPalette() {
               <X className="h-4 w-4" aria-hidden />
             </button>
             </div>
-            <ul className="max-h-96 overflow-y-auto">
+            <ul ref={listRef} id="search-results" role="listbox" aria-label="Search results" className="max-h-96 overflow-y-auto">
               {loadError && (
                 <li role="alert" className="px-4 py-3 text-sm text-destructive">
                   Search could not load. Close and open it again to retry.
@@ -192,12 +211,15 @@ export default function SearchPalette() {
               {fuse && results.length === 0 && query.trim() && (
                 <li role="status" className="px-4 py-3 text-sm text-muted-ink">No matches.</li>
               )}
-              {results.map((r) => (
-                <li key={r.item.id}>
+              {results.map((r, i) => (
+                <li key={r.item.id} id={`search-result-${i}`} role="option" aria-selected={i === active}>
                   <button
                     type="button"
                     onClick={() => goTo(r.item.id)}
-                    className="flex min-h-11 w-full items-center gap-2 px-4 py-2.5 text-left text-sm hover:bg-muted-surface"
+                    onMouseMove={() => setActive(i)}
+                    className={`flex min-h-11 w-full items-center gap-2 border-l-2 px-4 py-2.5 text-left text-sm ${
+                      i === active ? "border-forest bg-accent-wash" : "border-transparent"
+                    }`}
                   >
                     <NodeTypeBadge type={r.item.type} />
                     <span className="truncate">{r.item.title}</span>
