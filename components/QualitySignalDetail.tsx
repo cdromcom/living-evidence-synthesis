@@ -131,9 +131,29 @@ function VerifierChecks({ checks }: { checks: SignalSection["checks"] }) {
       <ul className="mt-1">
         {checks.map((c, i) => (
           <li key={`${c.verifier}-${i}`} className="py-0.5">
-            {c.verifier.replace(/^Claude /, "")}: {reading(c.score)}
-            {c.score !== null && <small className="ml-1.5 text-xs text-muted-ink">{c.score.toFixed(2)}</small>}
-            {c.note && <span className="block text-muted-ink">{c.note}</span>}
+            {c.note ? (
+              // The verifier's reasoning stays hidden until opened (JP, 2026-12-13).
+              <details className="group">
+                <summary className="flex cursor-pointer list-none items-baseline gap-1.5 rounded focus-visible:outline focus-visible:outline-2 focus-visible:outline-forest [&::-webkit-details-marker]:hidden">
+                  <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2.4} strokeLinecap="round" strokeLinejoin="round" aria-hidden className="mt-1 shrink-0 self-start text-muted-ink transition-transform group-open:rotate-180">
+                    <path d="M5 9l7 7 7-7" />
+                  </svg>
+                  <span>
+                    {c.verifier.replace(/^Claude /, "")}: {reading(c.score)}
+                    {c.score !== null && <small className="ml-1.5 text-xs text-muted-ink">{c.score.toFixed(2)}</small>}
+                  </span>
+                </summary>
+                <span className="mt-0.5 block pl-4 text-muted-ink">{c.note}</span>
+              </details>
+            ) : (
+              <span className="flex items-baseline gap-1.5">
+                <span aria-hidden className="w-[10px] shrink-0" />
+                <span>
+                  {c.verifier.replace(/^Claude /, "")}: {reading(c.score)}
+                  {c.score !== null && <small className="ml-1.5 text-xs text-muted-ink">{c.score.toFixed(2)}</small>}
+                </span>
+              </span>
+            )}
           </li>
         ))}
       </ul>

@@ -1138,14 +1138,15 @@ export default function GraphExplorer({
   const tooltipClass =
     "pointer-events-none absolute bottom-full right-0 mb-2 flex items-center gap-2 whitespace-nowrap rounded-md border border-border bg-card px-2.5 py-1.5 text-xs font-semibold text-ink opacity-0 shadow-md transition-opacity duration-100 group-hover:opacity-100 group-has-[:focus-visible]:opacity-100";
 
+  // One control per row, grouped (node types, quality and task filters, list tools) with dividers (JP, 2026-12-13).
   const filtersAndHelp = (
-    <div className="space-y-4">
+    <div className="divide-y divide-border [&>*]:py-3 [&>*:first-child]:pt-0">
       <div
         ref={typesGroupRef}
         role="group"
         aria-label="Node types"
         tabIndex={-1}
-        className="flex flex-wrap gap-1.5 outline-none"
+        className="flex flex-col items-start gap-1.5 outline-none"
       >
         {NODE_TYPE_ORDER.map((t, i) => {
           const on = typeFilter.has(t);
@@ -1169,7 +1170,7 @@ export default function GraphExplorer({
         })}
       </div>
 
-      <div className="flex flex-wrap gap-2">
+      <div role="group" aria-label="Quality and task filters" className="flex flex-col items-start gap-1.5">
         <CheckboxDropdown
           id="graph-trust-signals"
           label="Trust signals"
@@ -1209,7 +1210,7 @@ export default function GraphExplorer({
       </div>
 
       <div>
-        <div className="flex flex-wrap gap-2">
+        <div className="flex flex-col items-start gap-1.5">
           <button type="button" onClick={resetAllFilters} aria-keyshortcuts="R" className={`${plainButtonClass} !pr-0`}>
             Reset filters
             <Kbd className={CHIP_KEY_CLASS}>R</Kbd>
