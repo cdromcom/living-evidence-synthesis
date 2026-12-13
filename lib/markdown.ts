@@ -699,7 +699,7 @@ function evidenceSwitch(html: string): string {
   if (quotes.length === 0 && shots.length === 0) return html;
   const panel = (name: string, inner: string) => `<div class="evd-panel" data-evd-tab="${name}">${inner}</div>`;
   const panels =
-    panel("Evidence", statement.trim()) +
+    panel("Statement", statement.trim()) +
     (quotes.length ? panel("Quote", quotes.join("")) : "") +
     (shots.length ? panel("Screenshot", shots.join("")) : "");
   return html.replace(full, () => `${heading}<div class="evd-switch">${panels}</div>`);
