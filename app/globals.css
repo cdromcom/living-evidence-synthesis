@@ -230,17 +230,16 @@ h6 {
 }
 
 /* Heading hierarchy (Dannaway pp. 120, 128): section headings (Evidence,
-   Methods Context, Caveats...) clearly larger than body text; sub-headings
-   nested in a section (What?, How?...) smaller and muted; labels lighter than
-   either. A top-level H3 (Questions, Methods... on Source pages) is a section
-   heading and keeps the ink colour. */
+   Methods Context, Caveats...) clearly larger than body text; nested
+   sub-headings (What?, How?, and the H3 sections of Claim and Question pages)
+   between the two; field labels smaller and muted. The H3 keeps the ink
+   colour: on Claim and Question pages it heads whole sections. */
 .prose-node h2 {
   font-size: 1.375rem;
   line-height: 1.25;
 }
 .prose-node .accordion-body h3 {
-  font-size: 0.9375rem;
-  color: var(--color-muted-ink);
+  font-size: 1.125rem;
 }
 
 /* A short explanatory line under a section heading (an `[!info]` callout with
@@ -296,7 +295,7 @@ h6 {
 
 .prose-node code {
   font-family: var(--font-mono);
-  font-size: 0.8em;
+  font-size: max(0.8em, 0.6875rem); /* never under 11 px (Dannaway p. 177) */
   background: var(--color-muted-surface);
   padding: 0.1em 0.35em;
   border-radius: var(--radius-sm);
@@ -647,6 +646,7 @@ h6 {
 }
 .prose-node .field-list dt {
   font-weight: 500;
+  font-size: 0.9375rem;
   color: var(--color-muted-ink);
 }
 .prose-node .field-list dd {
@@ -801,7 +801,7 @@ h6 {
   border-left: 1px solid var(--color-border);
 }
 .prose-node .accordion-body .accordion-section > summary h3 {
-  font-size: 0.9375rem;
+  font-size: 1.125rem;
 }
 /* The H3's own body (Design/Tools/Procedure/... under Methods, etc.) reads as
    a flat continuation of the heading otherwise — 1em is the marker (0.5em)

@@ -204,7 +204,7 @@ function transformCallouts(md: string): string {
       title.split(/\s+/).length >= 4 &&
       !/<(table|ul|ol|img|blockquote|pre|h\d)\b/.test(innerHtml)
     ) {
-      out.push(`<div class="section-note"><p>${titleHtml}</p>${innerHtml}</div>`);
+      out.push(`<div class="section-note">${expandTypeAbbreviations(`<p>${titleHtml}</p>${innerHtml}`)}</div>`);
       continue;
     }
     const titleInner = `${calloutIconSvg(type)}<span>${type === "grounding" ? "" : escapeHtml(label) + (title ? ": " : "")}${titleHtml || (type === "grounding" ? escapeHtml(label) : "")}</span>`;
@@ -227,6 +227,29 @@ function transformCallouts(md: string): string {
     }
   }
   return out.join("\n");
+}
+
+// Spell out bare node-type abbreviations in explanatory prose ("EVDs from the
+// cited paper", "reported per EVD") (Dannaway p. 200). Text between tags only;
+// ids such as EVD-222 (a hyphen and a digit follow) are left alone.
+const TYPE_WORDS: Record<string, [string, string]> = {
+  QUE: ["question", "question nodes"],
+  CLM: ["claim", "claim nodes"],
+  EVD: ["evidence", "evidence nodes"],
+  CVT: ["caveat", "caveat nodes"],
+  SRC: ["source", "source nodes"],
+};
+function expandTypeAbbreviations(html: string): string {
+  return html.replace(/>([^<]*)</g, (_m, text: string) =>
+    ">" +
+    text.replace(/(^|[^\w-])(QUE|CLM|EVD|CVT|SRC)(s?)\b(?!-\d)/g, (_x: string, pre: string, code: string, plural: string, offset: number, whole: string) => {
+      let word = TYPE_WORDS[code][plural ? 1 : 0];
+      const before = whole.slice(0, offset + pre.length).trimEnd();
+      if (before === "" || /[.:;!?]$/.test(before)) word = word.charAt(0).toUpperCase() + word.slice(1);
+      return pre + word;
+    }) +
+    "<"
+  );
 }
 
 function escapeHtml(s: string): string {

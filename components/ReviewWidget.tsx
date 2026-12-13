@@ -226,7 +226,7 @@ export default function ReviewWidget({ nodeId, nodeTitle }: { nodeId: string; no
           </fieldset>
 
           {picked.length === 0 && (
-            <p className={triedSubmit ? "text-xs font-medium text-destructive" : "text-xs text-muted-ink"}>
+            <p role={triedSubmit ? "alert" : undefined} className={triedSubmit ? "text-xs font-medium text-destructive" : "text-xs text-muted-ink"}>
               Choose at least one category.
             </p>
           )}
@@ -275,7 +275,7 @@ export default function ReviewWidget({ nodeId, nodeTitle }: { nodeId: string; no
                   })}
                 </div>
                 {triedSubmit && !en.verdict && (
-                  <p className="text-xs font-medium text-destructive">Choose a verdict for {cat.label}.</p>
+                  <p role="alert" className="text-xs font-medium text-destructive">Choose a verdict for {cat.label}.</p>
                 )}
 
                 {needsProposed(en.verdict) && (
@@ -330,7 +330,7 @@ export default function ReviewWidget({ nodeId, nodeTitle }: { nodeId: string; no
             </InfoTip>
           </div>
           {triedSubmit && !consent && (
-            <p id={`${uid}-consent-error`} className="text-xs font-medium text-destructive">
+            <p id={`${uid}-consent-error`} role="alert" className="text-xs font-medium text-destructive">
               Tick the privacy agreement to submit.
             </p>
           )}
