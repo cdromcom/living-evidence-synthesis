@@ -34,7 +34,7 @@ export default function MobileNav({ items }: { items: { href: string; label: str
   }, [open]);
 
   return (
-    <div className="min-[1180px]:hidden">
+    <div className="min-[1280px]:hidden">
       <button
         ref={buttonRef}
         type="button"
