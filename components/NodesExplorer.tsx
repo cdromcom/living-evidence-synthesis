@@ -4,14 +4,29 @@ import Link from "next/link";
 import { useMemo, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import Fuse from "fuse.js";
-import type { GraphNode, NodeType } from "@/lib/data";
-import { NODE_TYPE_ORDER, getDegree } from "@/lib/data";
+import type { GraphNode, NodeType } from "@/lib/data-shared";
+import { NODE_TYPE_ORDER } from "@/lib/data-shared";
 import NodeTypeBadge from "./NodeTypeBadge";
 import StatusBadge from "./StatusBadge";
 
 type SortKey = "relevance" | "title" | "degree" | "updated";
 
-export default function NodesExplorer({ nodes }: { nodes: GraphNode[] }) {
+// Only the fields this list shows, sorts or searches; the server page strips the
+// rest (node bodies, extras) so they are not sent to the browser.
+export type NodeListItem = Pick<
+  GraphNode,
+  "id" | "type" | "title" | "shortLabel" | "tags" | "curationStatus" | "updated"
+>;
+
+// `degrees` (connections per node id) comes from the server so the edge list
+// is not shipped to the browser.
+export default function NodesExplorer({
+  nodes,
+  degrees,
+}: {
+  nodes: NodeListItem[];
+  degrees: Record<string, number>;
+}) {
   const searchParams = useSearchParams();
   const initialType = searchParams.get("type") as NodeType | null;
 
@@ -44,12 +59,12 @@ export default function NodesExplorer({ nodes }: { nodes: GraphNode[] }) {
     if (sortKey === "title") {
       sorted.sort((a, b) => a.title.localeCompare(b.title));
     } else if (sortKey === "degree") {
-      sorted.sort((a, b) => getDegree(b.id) - getDegree(a.id));
+      sorted.sort((a, b) => degrees[b.id] - degrees[a.id]);
     } else if (sortKey === "updated") {
       sorted.sort((a, b) => (b.updated || "").localeCompare(a.updated || ""));
     }
     return sorted;
-  }, [query, fuse, nodes, typeFilter, statusFilter, sortKey]);
+  }, [query, fuse, nodes, degrees, typeFilter, statusFilter, sortKey]);
 
   function toggleType(t: NodeType) {
     setTypeFilter((prev) => {
@@ -148,7 +163,7 @@ export default function NodesExplorer({ nodes }: { nodes: GraphNode[] }) {
               <div className="mt-2 flex items-center justify-between">
                 <StatusBadge status={n.curationStatus} />
                 <span className="text-xs text-muted-ink">
-                  {getDegree(n.id)} connections
+                  {degrees[n.id]} connections
                 </span>
               </div>
             </Link>

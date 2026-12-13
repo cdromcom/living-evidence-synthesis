@@ -2,7 +2,12 @@
 
 import { useMemo, useState } from "react";
 import Link from "next/link";
-import { QUALITY_COLUMNS, QUALITY_COLUMN_GROUPS, type Cell, type Tone } from "@/lib/qualityColumns";
+import type { Cell, QualityColumn, Tone } from "@/lib/qualityColumns";
+
+// Column metadata only; the cell values are computed on the server
+// (app/quality/page.tsx), so lib/qualityColumns.ts and the graph data it reads
+// stay out of this component's JavaScript.
+export type QualityColumnMeta = Pick<QualityColumn, "id" | "label" | "group" | "defaultVisible">;
 
 export type QualityRow = {
   evdId: string;
@@ -48,9 +53,15 @@ function csvEscape(value: string): string {
 type SortKey = "evidence" | "source" | string;
 type SortState = { key: SortKey; direction: "asc" | "desc" } | null;
 
-export default function EvidenceQualityTable({ rows }: { rows: QualityRow[] }) {
+export default function EvidenceQualityTable({
+  rows,
+  allColumns,
+}: {
+  rows: QualityRow[];
+  allColumns: QualityColumnMeta[];
+}) {
   const [visible, setVisible] = useState<Set<string>>(
-    () => new Set(QUALITY_COLUMNS.filter((c) => c.defaultVisible).map((c) => c.id))
+    () => new Set(allColumns.filter((c) => c.defaultVisible).map((c) => c.id))
   );
   const [showSource, setShowSource] = useState(false);
   const [pickerOpen, setPickerOpen] = useState(false);
@@ -58,7 +69,8 @@ export default function EvidenceQualityTable({ rows }: { rows: QualityRow[] }) {
   const [search, setSearch] = useState("");
   const [sort, setSort] = useState<SortState>(null);
 
-  const columns = useMemo(() => QUALITY_COLUMNS.filter((c) => visible.has(c.id)), [visible]);
+  const columns = useMemo(() => allColumns.filter((c) => visible.has(c.id)), [allColumns, visible]);
+  const columnGroups = useMemo(() => Array.from(new Set(allColumns.map((c) => c.group))), [allColumns]);
 
   function toggleColumn(id: string) {
     setVisible((prev) => {
@@ -223,11 +235,11 @@ export default function EvidenceQualityTable({ rows }: { rows: QualityRow[] }) {
               </label>
             </div>
           </div>
-          {QUALITY_COLUMN_GROUPS.map((group) => (
+          {columnGroups.map((group) => (
             <div key={group}>
               <p className="text-xs font-semibold text-muted-ink">{group}</p>
               <div className="mt-1.5 flex flex-wrap gap-x-4 gap-y-1.5">
-                {QUALITY_COLUMNS.filter((c) => c.group === group).map((c) => (
+                {allColumns.filter((c) => c.group === group).map((c) => (
                   <label key={c.id} className="flex items-center gap-1.5 text-xs text-ink/80">
                     <input
                       type="checkbox"

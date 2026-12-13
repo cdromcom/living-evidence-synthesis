@@ -24,7 +24,7 @@ export default function NarrativesPage() {
       <h1 className="text-2xl font-semibold">Narratives</h1>
       <p className="mt-1 text-sm text-muted-ink">
         Linear readings composed from the graph. Entry into this corpus is
-        normally non-linear; you can explore <Link className="text-forest" href="/graph">the graph</Link> or{" "}
+        normally non-linear; you can explore <Link className="text-forest" href="/graph" prefetch={false}>the graph</Link> or{" "}
         <Link className="text-forest" href="/nodes">browse nodes</Link> directly.
         These essays instead walk through three of its strongest cross-cutting
         findings, citing through to the underlying nodes at every step.

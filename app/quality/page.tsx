@@ -19,6 +19,7 @@ export default function EvidenceQualityPage() {
     );
     return { evdId: evd.id, evdTitle: evd.title, srcId: src?.id ?? null, values };
   });
+  const allColumns = QUALITY_COLUMNS.map(({ id, label, group, defaultVisible }) => ({ id, label, group, defaultVisible }));
 
   return (
     <main id="main-content" tabIndex={-1} className="mx-auto max-w-6xl px-4 py-10 sm:px-6">
@@ -32,7 +33,7 @@ export default function EvidenceQualityPage() {
         to open its full page.
       </p>
 
-      <EvidenceQualityTable rows={rows} />
+      <EvidenceQualityTable rows={rows} allColumns={allColumns} />
     </main>
   );
 }

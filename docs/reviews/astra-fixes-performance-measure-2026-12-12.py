@@ -1,11 +1,19 @@
-"""Cold-load performance of the home page and one node page, median of 5 runs, Brave via Playwright."""
+"""Cold-load performance of the home page, node pages and other linked pages, median of 5 runs, Brave via Playwright."""
 import json, statistics, sys
 from playwright.sync_api import sync_playwright
 
 BASE = sys.argv[1]
 LABEL = sys.argv[2]
 OUT = sys.argv[3]
-PAGES = {"home": "/", "node EVD-222": "/nodes/EVD-222"}
+PAGES = {
+    "home": "/",
+    "node EVD-222": "/nodes/EVD-222",
+    "node SRC-028": "/nodes/SRC-028",
+    "nodes list": "/nodes",
+    "quality": "/quality",
+    "contribute": "/contribute",
+    "review": "/review",
+}
 BRAVE = "/Applications/Brave Browser.app/Contents/MacOS/Brave Browser"
 RUNS = 5
 
@@ -34,7 +42,12 @@ def one(browser, url):
     cdp.on("Network.responseReceived", on_resp)
     cdp.on("Network.loadingFinished", on_fin)
     resp = page.goto(url, wait_until="load")
-    html = resp.text()
+    try:
+        html = resp.text()
+    except Exception:
+        # Very large HTML (the 13 MB /nodes page) is evicted from the browser's
+        # inspector cache; the rendered DOM still lists the same <script src> tags.
+        html = page.content()
     page.wait_for_timeout(1500)
     nav = page.evaluate("() => { const n = performance.getEntriesByType('navigation')[0]; return {dcl: n.domContentLoadedEventEnd, load: n.loadEventEnd}; }")
     lcp = page.evaluate(LCP_JS)

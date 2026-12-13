@@ -50,6 +50,9 @@ export default function Header() {
             <Link
               key={item.href}
               href={item.href}
+              // No prefetch for /graph: it loads the whole graph (about 4 MB), which
+              // every page would otherwise download in the background.
+              prefetch={item.href === "/graph" ? false : undefined}
               className="inline-flex min-h-6 items-center transition-colors hover:text-ink"
             >
               {item.label}

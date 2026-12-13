@@ -50,8 +50,10 @@ export default function HomePage() {
           </Link>
         </p>
         <div className="mt-6 flex flex-wrap gap-3">
+          {/* No prefetch: /graph loads the whole graph (about 4 MB). */}
           <Link
             href="/graph"
+            prefetch={false}
             className="rounded-md bg-forest px-4 py-2 text-sm font-medium text-paper transition-opacity hover:opacity-90"
           >
             Explore the graph
