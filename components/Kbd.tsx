@@ -2,8 +2,9 @@
 
 import { useSyncExternalStore } from "react";
 
-/** Same look as the ⌘K hint on the Search button (14 px mono, bordered). */
-export const KBD_CLASS = "mono rounded border border-border bg-muted-surface px-1.5 py-0.5 text-xs font-normal text-muted-ink";
+import { KBD_CLASS } from "@/lib/ui";
+
+export { KBD_CLASS };
 
 export default function Kbd({
   children,

@@ -48,6 +48,8 @@ import {
   getStatisticalConsistency,
 } from "@/lib/data";
 import {
+  CHIP_KEY_CLASS,
+  NODE_TYPE_ICON_VAR,
   NODE_TYPE_DOT_VAR,
   NODE_TYPE_PLURAL,
   GRAPH_SELECT_NODE_EVENT,
@@ -122,15 +124,6 @@ const NODE_TYPE_SHAPE: Record<NodeType, DotShape> = {
   SRC: "ring",
 };
 
-// Chip icon colour: the darker -fg shade of each dot colour, at least 4.8:1 on the
-// chip in light and dark themes (the plain dot colours fall to 2.3:1 on white).
-const NODE_TYPE_ICON_VAR: Record<NodeType, string> = {
-  QUE: "var(--color-node-question-fg)",
-  CLM: "var(--color-node-claim-fg)",
-  EVD: "var(--color-node-evidence-fg)",
-  CVT: "var(--color-node-caveat-fg)",
-  SRC: "var(--color-node-source-fg)",
-};
 
 /** Traces one dot shape centred on (x, y) with "radius" r; the caller fills or strokes it. */
 function traceShape(ctx: CanvasRenderingContext2D, shape: DotShape, x: number, y: number, r: number) {
@@ -341,8 +334,6 @@ const TRUST_SIGNAL_OPTIONS_RAW: TrustSignalOption[] = [
 const TRUST_SIGNAL_OPTIONS: TrustSignalOption[] = TRUST_SIGNAL_OPTIONS_RAW.map((o) => ({ ...o, label: labelFor(o.key, o.label) }));
 
 // Key hint as a control's right end: a half-round cap flush with the control's edge.
-const CHIP_KEY_CLASS =
-  "-my-1 ml-1 flex items-center self-stretch !rounded-none !rounded-r-full !border-0 !border-l !border-border !py-0 pl-1.5 pr-2";
 
 /**
  * A filter that opens in place in the side panel: a labeled toggle button and,
