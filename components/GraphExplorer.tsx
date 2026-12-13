@@ -1094,12 +1094,15 @@ export default function GraphExplorer({
   // Type chips (JP, 2026-12-13): no fill. The icon carries the type's dot colour, so
   // the chips double as the colour key. A hidden type gets a dashed border and grey
   // icon and text; aria-pressed carries the same state for screen readers.
+  // Key hint as the chip's right end: a half-round cap flush with the chip edge.
+  const CHIP_KEY_CLASS =
+    "-my-1 ml-1 flex items-center self-stretch !rounded-none !rounded-r-full !border-0 !border-l !border-border !py-0 pl-1.5 pr-2";
   const typeChipClass = (on: boolean) =>
-    `inline-flex items-center gap-1 rounded-full border bg-card py-1 pl-2 pr-1 text-xs font-semibold transition-colors hover:bg-muted-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest ${
+    `inline-flex items-center gap-1 overflow-hidden rounded-full border bg-card py-1 pl-2 pr-0 text-xs font-semibold transition-colors hover:bg-muted-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest ${
       on ? "border-muted-ink/60 text-ink" : "border-dashed border-muted-ink/70 text-muted-ink"
     }`;
   const plainButtonClass =
-    "inline-flex items-center gap-1.5 rounded-full border border-border bg-card px-3 py-1 text-xs font-semibold text-ink hover:bg-muted-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest";
+    "inline-flex items-center gap-1.5 overflow-hidden rounded-full border border-border bg-card px-3 py-1 text-xs font-semibold text-ink hover:bg-muted-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest";
   const overlayButtonClass =
     "flex h-8 w-8 items-center justify-center rounded-md border border-muted-ink/70 bg-card text-ink shadow-sm transition-colors hover:border-forest/50 hover:text-forest focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest";
   // Shown on hover and on keyboard focus of the overlay button it belongs to.
@@ -1131,7 +1134,7 @@ export default function GraphExplorer({
                 <NodeTypeIcon type={t} />
               </span>
               {NODE_TYPE_PLURAL[t]}
-              <Kbd className="ml-0.5 !px-1 !py-0">{i + 1}</Kbd>
+              <Kbd className={CHIP_KEY_CLASS}>{i + 1}</Kbd>
             </button>
           );
         })}
@@ -1169,9 +1172,9 @@ export default function GraphExplorer({
 
       <div>
         <div className="flex flex-wrap gap-2">
-          <button type="button" onClick={resetAllFilters} aria-keyshortcuts="R" className={plainButtonClass}>
+          <button type="button" onClick={resetAllFilters} aria-keyshortcuts="R" className={`${plainButtonClass} !pr-0`}>
             Reset filters
-            <Kbd>R</Kbd>
+            <Kbd className={CHIP_KEY_CLASS}>R</Kbd>
           </button>
           <button
             type="button"
