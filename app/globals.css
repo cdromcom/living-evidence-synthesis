@@ -1286,7 +1286,7 @@ a[data-tip]:hover::after, a[data-tip]:focus-visible::after {
   }
 }
 
-/* Statement | Quote | Screenshot switch on Evidence pages (JP, 2026-12-13).
+/* Revised Quote | Original Quote | Original Screenshot switch on Evidence pages (JP, 2026-12-13).
    Before components/NodeArticle.tsx adds the tabs, only the first panel shows.
    data-theme is set by the layout's first script, so without JavaScript all
    three panels stay visible, stacked. Print shows all three too. */
