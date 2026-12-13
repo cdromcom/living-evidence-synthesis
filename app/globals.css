@@ -338,29 +338,16 @@ h6 {
   line-height: 1.3;
 }
 
-/* The same kind of section looks the same on every node type. Source pages
-   open with top-level H3 sections (Questions, Methods, Evidence...) and
-   Claim and Question pages put theirs (Key Papers, Supporting Evidence,
-   Caveats...) as H3s inside the lead Claim or Question section; Evidence
-   pages use H2s for the same job. All of them get the H2 look: same size,
-   no indent, no rule. */
-.prose-node > h3,
-.prose-node .accordion-lead > .accordion-body > .accordion-section > summary h3 {
+/* The same kind of section looks the same on every node type: lib/markdown.ts
+   turns the H3s that are whole sections (Source pages' Questions, Methods...;
+   Claim and Question pages' Key Papers, Supporting Evidence...) into H2s.
+   A bare H3 left at the top level still gets the H2 look. */
+.prose-node > h3 {
   font-size: var(--fs-h2);
   line-height: 1.25;
   padding-left: 0;
   border-left: 0;
-}
-.prose-node > h3 {
   margin-top: 1.6em;
-}
-.prose-node .accordion-lead > .accordion-body > .accordion-section {
-  margin-left: 0;
-  padding-left: 0;
-  border-left: 0;
-}
-.prose-node .accordion-lead > .accordion-body > .accordion-section > .accordion-body {
-  padding-left: 0;
 }
 
 /* A short explanatory line under a section heading (an `[!info]` callout with
@@ -744,6 +731,21 @@ h6 {
 .prose-node .accordion-body > :first-child {
   margin-top: 0.6em;
 }
+/* Size of a closed Source section ("934 words", "16 rows"). */
+.prose-node .accordion-section > summary .section-hint {
+  font-size: var(--fs-caption);
+  font-weight: 400;
+  color: var(--color-muted-ink);
+  white-space: nowrap;
+}
+.prose-node .accordion-section > summary:focus-visible {
+  outline: 2px solid var(--color-forest);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+/* AI use and Properties opened from the "About this node" line. */
+.about-node-body { font-size: var(--fs-caption); }
+.about-node-body table { font-size: var(--fs-caption); }
 
 .mono {
   font-family: var(--font-mono);
@@ -923,6 +925,9 @@ h6 {
 }
 .prose-node .accordion-body .accordion-section > summary h3 {
   font-size: var(--fs-h3);
+  /* The section's own hairline is the one rule; the H3's rule would double it. */
+  padding-left: 0;
+  border-left: 0;
 }
 /* The H3's own body (Design/Tools/Procedure/... under Methods, etc.) reads as
    a flat continuation of the heading otherwise — 1em is the marker (0.5em)
@@ -930,6 +935,13 @@ h6 {
    the heading text, not just with the accordion's own left edge. */
 .prose-node .accordion-body .accordion-section > .accordion-body {
   padding-left: 1em;
+}
+/* What?/How? bodies are blockquotes in the vault; the subsection hairline
+   already marks them, so their own quote rule would draw a second line. */
+.prose-node .accordion-body .accordion-section > .accordion-body > blockquote {
+  border-left: 0;
+  padding-left: 0;
+  margin-left: 0;
 }
 
 /* ---------------------------------------------------------------------------
@@ -1113,6 +1125,13 @@ details.provenance-quiet table { font-size: var(--fs-caption); }
   list-style: none;
 }
 .media-btn:hover { border-color: var(--color-forest); color: var(--color-ink); }
+/* Table toolbars show on hover or when a control inside the table has keyboard
+   focus; Tab still reaches them. Touch screens, which cannot hover, keep them. */
+@media (hover: hover) {
+  .prose-node .media-table > .media-toolbar { opacity: 0; transition: opacity 0.12s; }
+  .prose-node .media-table:hover > .media-toolbar,
+  .prose-node .media-table:focus-within > .media-toolbar { opacity: 1; }
+}
 details.media-menu { position: relative; }
 details.media-menu > summary::-webkit-details-marker { display: none; }
 .media-menu-list {

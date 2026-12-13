@@ -101,6 +101,35 @@ export default function NodeArticle({ html }: { html: string }) {
     return el ? enhanceMedia(el) : undefined;
   }, [html]);
 
+  // Most sections start closed, so a link to a section (#methods) or to a row
+  // inside one (#qa-data-leakage) opens every closed section around it.
+  useEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+    const openTarget = () => {
+      const id = decodeURIComponent(window.location.hash.slice(1));
+      const target = id ? document.getElementById(id) : null;
+      if (!target || !el.contains(target)) return;
+      let changed = false;
+      const summary = target.closest("summary");
+      const own = summary?.parentElement;
+      if (own instanceof HTMLDetailsElement && !own.open) {
+        own.open = true;
+        changed = true;
+      }
+      for (let d = target.parentElement?.closest("details"); d; d = d.parentElement?.closest("details")) {
+        if (!d.open) {
+          d.open = true;
+          changed = true;
+        }
+      }
+      if (changed) target.scrollIntoView();
+    };
+    openTarget();
+    window.addEventListener("hashchange", openTarget);
+    return () => window.removeEventListener("hashchange", openTarget);
+  }, [html]);
+
   useEffect(() => {
     const el = ref.current;
     if (!el) return;

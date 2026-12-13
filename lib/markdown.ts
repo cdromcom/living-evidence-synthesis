@@ -621,7 +621,11 @@ function wrapH3Subsections(html: string, isOpen: (text: string, level: 2 | 3) =>
  * in-page anchor (from the TOC or a chip link) auto-expands a closed
  * section on navigation, no JS required.
  */
-function wrapAccordionSections(html: string, isOpen: (text: string, level: 2 | 3) => boolean): string {
+function wrapAccordionSections(
+  html: string,
+  isOpen: (text: string, level: 2 | 3) => boolean,
+  opts: { dropSectionMatching?: { heading: string; text: string }; lengthHints?: boolean } = {}
+): string {
   const h2Regex = /<h2 id="[^"]*">[\s\S]*?<\/h2>/g;
   const matches = [...html.matchAll(h2Regex)];
   if (matches.length === 0) return html;
@@ -630,19 +634,66 @@ function wrapAccordionSections(html: string, isOpen: (text: string, level: 2 | 3
     const heading = matches[i][0];
     const start = matches[i].index! + heading.length;
     const end = i + 1 < matches.length ? matches[i + 1].index! : html.length;
-    const body = wrapH3Subsections(html.slice(start, end), isOpen);
+    const rawBody = html.slice(start, end);
     const headingText = stripTags(heading).trim();
+    // A Claim page's "Claim" section that only repeats the page title word for word.
+    const drop = opts.dropSectionMatching;
+    if (drop && headingText.toLowerCase() === drop.heading && sameText(stripTags(rawBody), drop.text)) continue;
+    const body = wrapH3Subsections(rawBody, isOpen);
     if (headingText.toLowerCase() === "source") {
       result += heading + body;
     } else {
       const open = isOpen(headingText, 2) ? " open" : "";
-      // The lead section of a Claim or Question page holds that page's real
-      // sections as H3s; "accordion-lead" styles them like other pages' H2s.
-      const lead = /^(claim|question)$/i.test(headingText) ? " accordion-lead" : "";
-      result += `<details class="accordion-section${lead}"${open}><summary>${heading}</summary><div class="accordion-body">${body}</div></details>`;
+      const hint = opts.lengthHints ? lengthHint(rawBody) : "";
+      result += `<details class="accordion-section"${open}><summary>${heading}${hint}</summary><div class="accordion-body">${body}</div></details>`;
     }
   }
   return result;
+}
+
+function decodeEntities(s: string): string {
+  return s.replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&#39;/g, "'");
+}
+
+function sameText(a: string, b: string): boolean {
+  const norm = (s: string) => decodeEntities(s).replace(/[\u2018\u2019]/g, "'").replace(/[\u201c\u201d]/g, '"').replace(/\s+/g, " ").trim();
+  return norm(a) === norm(b);
+}
+
+/**
+ * A muted size label for a closed Source section ("934 words", "16 items",
+ * "12 rows"), so a reader knows what opening it costs. Tables count their body
+ * rows; a flat list counts its items; anything else counts words.
+ */
+function lengthHint(body: string): string {
+  const visible = body.replace(/<details class="provenance-quiet">[\s\S]*?<\/details>/g, "");
+  let label: string;
+  const rows = (visible.match(/<tbody>[\s\S]*?<\/tbody>/g) || []).reduce((n, tb) => n + (tb.match(/<tr[\s>]/g) || []).length, 0);
+  const lists = visible.match(/<ul>[\s\S]*?<\/ul>/g) || [];
+  const flatList = lists.length === 1 && !/<ul>[\s\S]*<ul>/.test(visible) && !/<(table|dl|blockquote)\b/.test(visible);
+  // A table inside a list-led section (Methods) is a part of it; count words there.
+  if (rows > 0 && lists.length === 0) {
+    label = rows === 1 ? "1 row" : `${rows} rows`;
+  } else if (flatList) {
+    const items = (lists[0].match(/<li[\s>]/g) || []).length;
+    label = items === 1 ? "1 item" : `${items} items`;
+  } else {
+    const words = decodeEntities(stripTags(visible)).split(/\s+/).filter(Boolean).length;
+    label = words === 1 ? "1 word" : `${words.toLocaleString("en-US")} words`;
+  }
+  return `<span class="section-hint">${label}</span>`;
+}
+
+/**
+ * Only Evidence pages have real subsections (Methods Context's What?/How?...).
+ * On the other node types every H3 is a whole section (a Source page's
+ * Questions, Methods...; a Claim page's Key Papers, Supporting Evidence...; a
+ * Caveat page's Caveat, Applies To; a Question page's "Also asked in..."), so
+ * they become H2s and each gets its own chevron. Before, the lead "Claim" or
+ * "Question" chevron closed several look-alike sections at once.
+ */
+function promoteSectionH3s(html: string): string {
+  return html.replace(/<h3( id="[^"]*")>([\s\S]*?)<\/h3>/g, "<h2$1>$2</h2>");
 }
 
 export type TocItem = { id: string; level: 2 | 3; text: string };
@@ -682,19 +733,18 @@ function injectHeadingIds(html: string): { html: string; toc: TocItem[] } {
 }
 
 /**
- * Which sections start expanded.
- *
- * A Source page opens on the Question alone: everything below it — Methods,
- * Findings, the appraisal tables — is reference material a reader consults, not
- * prose they read straight through, and leaving it all open pushed the question
- * the paper answers off the top of the screen. "Abstract" stays open only
- * because it is the Question's parent; a closed parent would hide it.
- *
- * Every other node type keeps its sections open: their bodies are short enough
- * to read in one pass, and collapsing them would hide the node's whole content
- * behind a click.
+ * Which sections start expanded (JP, 2026-12-13): only the node's main
+ * finding. "open" (the pipeline page) keeps every section open.
  */
-export type AccordionPolicy = "source" | "open";
+export type AccordionPolicy = "open" | "EVD" | "CLM" | "QUE" | "CVT" | "SRC";
+
+const OPEN_SECTIONS: Record<Exclude<AccordionPolicy, "open">, string[]> = {
+  EVD: ["evidence"],
+  CLM: ["claim", "snippet: quote(s) & screenshots", "supporting evidence", "refuting evidence"],
+  QUE: ["question", "supported by"],
+  CVT: ["caveat", "supporting quote", "applies to"],
+  SRC: [],
+};
 
 /**
  * Drops a block of ready-made HTML immediately after the Procedure entry in
@@ -790,10 +840,49 @@ function nestAtAGlanceDiagram(html: string): string {
 
 function openPredicate(policy: AccordionPolicy) {
   if (policy === "open") return () => true;
-  return (text: string, level: 2 | 3) => {
-    const t = text.trim().toLowerCase();
-    return (level === 2 && t === "abstract") || (level === 3 && (t === "question" || t === "questions"));
-  };
+  const open = OPEN_SECTIONS[policy];
+  // H3 subsections (Methods Context's What?/How?...) open with their section.
+  return (text: string, level: 2 | 3) => level === 3 || open.includes(decodeEntities(text).trim().toLowerCase());
+}
+
+export type Disclosure = { summary: string; html: string };
+
+/**
+ * Lifts the "AI use" and "Properties" disclosures off the end of a node body.
+ * The node page shows them in its one-line "About this node" footer instead
+ * of as a callout and a disclosure inside the last section.
+ */
+function extractAboutBlocks(html: string): { html: string; aiUse: Disclosure | null; properties: Disclosure | null } {
+  let aiUse: Disclosure | null = null;
+  let properties: Disclosure | null = null;
+  // Evidence, Claim, Question and Caveat pages: a foldable `[!info]- AI use: ...` callout.
+  html = html.replace(
+    /<details class="callout callout-info callout-foldable"><summary class="callout-title">([\s\S]*?)<\/summary><div class="callout-body">([\s\S]*?)<\/div><\/details>/g,
+    (m, summary: string, body: string) => {
+      const text = decodeEntities(stripTags(summary)).trim();
+      if (aiUse || !/^Info: AI use:/.test(text)) return m;
+      aiUse = { summary: text.replace(/^Info: AI use:\s*/, ""), html: body };
+      return "";
+    }
+  );
+  // Raw `<details class="provenance-quiet">` blocks: Properties on every type, AI use on Source pages.
+  html = html.replace(
+    /<details class="provenance-quiet">\s*<summary>([\s\S]*?)<\/summary>([\s\S]*?)<\/details>/g,
+    (m, summary: string, body: string) => {
+      const text = decodeEntities(stripTags(summary)).trim();
+      if (!aiUse && /^AI use:/.test(text)) {
+        aiUse = { summary: text.replace(/^AI use:\s*/, ""), html: body };
+        return "";
+      }
+      if (!properties && /^Properties\b/.test(text)) {
+        properties = { summary: text, html: body };
+        return "";
+      }
+      return m;
+    }
+  );
+  html = html.replace(/<!-- properties-table -->/g, "");
+  return { html, aiUse, properties };
 }
 
 /**
@@ -801,14 +890,24 @@ function openPredicate(policy: AccordionPolicy) {
  * straight into dangerouslySetInnerHTML, and vault pages (and contributed
  * nodes) may contain raw HTML.
  */
+export type RenderedNode = {
+  html: string;
+  toc: TocItem[];
+  aiUse: Disclosure | null;
+  properties: Disclosure | null;
+};
+
 export function renderMarkdown(
   md: string,
   policy: AccordionPolicy = "open",
   procedureBlock = "",
-  atAGlanceBlock = ""
-): { html: string; toc: TocItem[] } {
-  const out = renderMarkdownUnsanitized(md, policy, procedureBlock, atAGlanceBlock);
-  return { html: sanitizeRenderedHtml(out.html), toc: out.toc };
+  atAGlanceBlock = "",
+  /** The page title; a Claim section that only repeats it is dropped. */
+  title = ""
+): RenderedNode {
+  const out = renderMarkdownUnsanitized(md, policy, procedureBlock, atAGlanceBlock, title);
+  const clean = (d: Disclosure | null) => (d ? { summary: d.summary, html: sanitizeRenderedHtml(d.html) } : null);
+  return { html: sanitizeRenderedHtml(out.html), toc: out.toc, aiUse: clean(out.aiUse), properties: clean(out.properties) };
 }
 
 /** The renderer without the sanitising step; exported only for scripts/check-sanitize.ts. */
@@ -818,10 +917,14 @@ export function renderMarkdownUnsanitized(
   /** Optional HTML dropped in after the Procedure entry (see insertAfterProcedure). */
   procedureBlock = "",
   /** Optional HTML dropped in before "Methods at a glance" (see insertBeforeAtAGlance). */
-  atAGlanceBlock = ""
-): { html: string; toc: TocItem[] } {
+  atAGlanceBlock = "",
+  title = ""
+): RenderedNode {
   const withCallouts = transformCallouts(renderMath(isolateImageLines(md)));
-  const rawHtml = marked.parse(withCallouts, { async: false }) as string;
+  const parsed = marked.parse(withCallouts, { async: false }) as string;
+  // Node pages show AI use and Properties in their footer line; the pipeline page keeps them inline.
+  const about = policy === "open" ? { html: parsed, aiUse: null, properties: null } : extractAboutBlocks(parsed);
+  const rawHtml = about.html;
   const withMermaid = activateMermaid(rawHtml);
   const withMutedIcons = muteStatusIcons(withMermaid);
   const withFigures = renderFigureEmbeds(withMutedIcons);
@@ -832,8 +935,15 @@ export function renderMarkdownUnsanitized(
     insertAfterProcedure(collapseNestedEvidence(collapseLongQuotes(html)), procedureBlock),
     atAGlanceBlock
   );
+  const tagged = tagTripodRows(tagAppraisalRows(withQuotes));
+  const sectioned = policy === "open" || policy === "EVD" ? tagged : promoteSectionH3s(tagged);
   return {
-    html: wrapAccordionSections(tagTripodRows(tagAppraisalRows(withQuotes)), openPredicate(policy)),
+    html: wrapAccordionSections(sectioned, openPredicate(policy), {
+      dropSectionMatching: policy === "CLM" && title ? { heading: "claim", text: title } : undefined,
+      lengthHints: policy === "SRC",
+    }),
     toc: flattenSectionToc(toc),
+    aiUse: about.aiUse,
+    properties: about.properties,
   };
 }

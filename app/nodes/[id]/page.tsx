@@ -11,10 +11,10 @@ import {
 import { renderMarkdown } from "@/lib/markdown";
 import NodeTypeBadge from "@/components/NodeTypeBadge";
 import StatusBadge from "@/components/StatusBadge";
-import EdgeGroups from "@/components/EdgeGroup";
+import LinkedNodes from "@/components/LinkedNodes";
+import AboutNode from "@/components/AboutNode";
 import ReviewWidget from "@/components/ReviewWidget";
 import NodeArticle from "@/components/NodeArticle";
-import SourceToc from "@/components/SourceToc";
 import TopBadges from "@/components/TopBadges";
 // Hidden for now (JP, 2026-12-07); restore together with the <SourceCredibility> block below.
 // import SourceCredibility from "@/components/SourceCredibility";
@@ -86,11 +86,12 @@ export default async function NodeDetailPage({
   // prompt block at the top of the page (rendered by <PromptDetail> below).
   const hasAtAGlance = node.type === "SRC" && /\*\*At a glance\.?\*\*/i.test(node.bodyMarkdown);
   const atAGlanceBlock = hasAtAGlance ? promptBlockHtml(node.id) : "";
-  const { html, toc } = renderMarkdown(
+  const { html, aiUse, properties } = renderMarkdown(
     node.bodyMarkdown,
-    node.type === "SRC" ? "source" : "open",
+    node.type,
     procedureBlock,
-    atAGlanceBlock
+    atAGlanceBlock,
+    node.title
   );
   const HANDLED_EXTRA_KEYS = new Set([
     "doi",
@@ -157,29 +158,14 @@ export default async function NodeDetailPage({
   const curatedWithModel = node.extras.curatedWithModel as string | undefined;
   const curatedWithModelDate = node.extras.curatedWithModelDate as string | undefined;
   const hasReferences = Boolean(hasCritiqueStatus || hasTripodCompliance || curatedWithModel);
-  const hasDates = Boolean(node.created || node.updated);
-  const showFooter = hasReferences || hasDates;
-  const tocItems = hasReferences ? [...toc, { id: "references", level: 2 as const, text: "References" }] : toc;
 
   return (
     <main id="main-content" tabIndex={-1} className="py-10">
-      {/* Hero section and the footer below both use Header.tsx's own
-          container (mx-auto max-w-6xl px-4 sm:px-6) exactly, so the title
-          and the References heading line up with the turtle-icon logo
-          above. The TOC/article/aside grid is wider (max-w-[1560px]) to fit
-          the TOC and aside columns, but 1560 = 1152 (6xl) + 2 * 204
-          (TOC's 180px + the 24px gap before the article) is chosen so the
-          *article* column — not the grid container itself — lines up with
-          that same left edge once the viewport is wide enough for both
-          containers to sit at their full max-width. */}
-      <div className="mx-auto max-w-[1560px] px-4 sm:px-6">
-      <div className="grid grid-cols-[minmax(0,1fr)] gap-6 lg:grid-cols-[180px_1fr_240px] lg:items-start">
-        {tocItems.length > 0 ? (
-          <SourceToc items={tocItems} />
-        ) : (
-          <div className="hidden lg:block" aria-hidden />
-        )}
-
+      {/* Two columns on wide screens (JP, 2026-12-13): a reading column of
+          about 44rem and a slim right rail, inside Header.tsx's own container
+          (mx-auto max-w-6xl px-4 sm:px-6) so the title lines up with the logo. */}
+      <div className="mx-auto max-w-6xl px-4 sm:px-6">
+      <div className="grid grid-cols-[minmax(0,1fr)] gap-x-12 gap-y-10 lg:grid-cols-[minmax(0,44rem)_16rem] lg:items-start lg:justify-between">
         <div className="min-w-0">
       <div className="mb-2 flex flex-wrap items-center gap-2">
         <NodeTypeBadge type={node.type} id={node.id} />
@@ -233,75 +219,53 @@ export default async function NodeDetailPage({
         <div className="mt-8">
         <NodeArticle html={html} />
         </div>
+        <AboutNode
+          aiUse={aiUse}
+          properties={properties}
+          created={formatDate(node.created)}
+          updated={formatDate(node.updated)}
+          references={hasReferences ? (
+            <ol className="max-w-[36em] list-decimal space-y-3 pl-4 text-sm [overflow-wrap:anywhere]">
+              {hasCritiqueStatus && (
+                <li className="leading-relaxed text-ink/80">
+                  Retraction/correction status checked against Crossref (which now includes the
+                  Retraction Watch database) or DataCite for arXiv preprints, at curation time, not a
+                  live guarantee; verify independently before relying on it.
+                </li>
+              )}
+              {hasTripodCompliance && (
+                <li className="leading-relaxed text-ink/80">
+                  Gallifant, J., Afshar, M., et al.{" "}
+                  <a
+                    href="https://www.nature.com/articles/s41591-024-03425-5"
+                    className="underline hover:text-forest"
+                  >
+                    (2025). The TRIPOD-LLM reporting guideline for studies using large language
+                    models. <em>Nature Medicine</em>, 31, 60–69.
+                  </a>{". "}
+                  Transparency, Openness, and reporting-compliance sections above are scored against
+                  this checklist.
+                </li>
+              )}
+              {curatedWithModel && (
+                <li className="leading-relaxed text-ink/80">
+                  Trust-signal analysis on this page was curated with {curatedWithModel}
+                  {curatedWithModelDate ? `, ${curatedWithModelDate}` : ""}, an AI assistant, not an
+                  independent human reviewer; verify anything load-bearing.
+                </li>
+              )}
+            </ol>
+          ) : null
+}
+        />
         </div>
 
-        <aside aria-label="Review and connections" className="space-y-8">
+        <aside aria-label="Review and linked nodes" className="space-y-8">
           <ReviewWidget nodeId={node.id} nodeTitle={displayTitle} />
-          <div>
-            <h2 className="type-panel mb-2 border-b border-border pb-1.5 font-semibold text-ink">
-              Inbound <span className="text-muted-ink">({inbound.length})</span>
-            </h2>
-            <EdgeGroups edges={inbound} otherEnd="from" />
-          </div>
-          <div>
-            <h2 className="type-panel mb-2 border-b border-border pb-1.5 font-semibold text-ink">
-              Outbound <span className="text-muted-ink">({outbound.length})</span>
-            </h2>
-            <EdgeGroups edges={outbound} otherEnd="to" />
-          </div>
+          <LinkedNodes nodeId={node.id} inbound={inbound} outbound={outbound} />
         </aside>
       </div>
       </div>
-
-      {showFooter && (
-        <footer id="references" className="mx-auto mt-12 max-w-6xl space-y-2 border-t border-border px-4 pt-3 sm:px-6">
-          {hasDates && (
-            <div className="flex flex-wrap gap-3 text-xs text-muted-ink">
-              {node.created && <span>Created {formatDate(node.created)}</span>}
-              {node.updated && <span>Updated {formatDate(node.updated)}</span>}
-            </div>
-          )}
-
-          {hasReferences && (
-            <div className="space-y-1">
-              <h2 className="type-panel font-semibold text-ink">
-                References
-              </h2>
-              {/* Capped at about 75 characters a line, like the article text. */}
-              <ol className="max-w-[36em] text-sm list-decimal space-y-3 pl-4 [overflow-wrap:anywhere]">
-                {hasCritiqueStatus && (
-                  <li className="text-sm leading-relaxed text-ink/80">
-                    Retraction/correction status checked against Crossref (which now includes the
-                    Retraction Watch database) or DataCite for arXiv preprints, at curation time, not a
-                    live guarantee; verify independently before relying on it.
-                  </li>
-                )}
-                {hasTripodCompliance && (
-                  <li className="text-sm leading-relaxed text-ink/80">
-                    Gallifant, J., Afshar, M., et al.{" "}
-                    <a
-                      href="https://www.nature.com/articles/s41591-024-03425-5"
-                      className="underline hover:text-forest"
-                    >
-                      (2025). The TRIPOD-LLM reporting guideline for studies using large language
-                      models. <em>Nature Medicine</em>, 31, 60–69.
-                    </a>{". "}
-                    Transparency, Openness, and reporting-compliance sections above are scored against
-                    this checklist.
-                  </li>
-                )}
-                {curatedWithModel && (
-                  <li className="text-sm leading-relaxed text-ink/80">
-                    Trust-signal analysis on this page was curated with {curatedWithModel}
-                    {curatedWithModelDate ? `, ${curatedWithModelDate}` : ""}, an AI assistant, not an
-                    independent human reviewer; verify anything load-bearing.
-                  </li>
-                )}
-              </ol>
-            </div>
-          )}
-        </footer>
-      )}
     </main>
   );
 }
