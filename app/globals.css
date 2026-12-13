@@ -1341,3 +1341,10 @@ a[data-tip]:hover::after, a[data-tip]:focus-visible::after {
   color: var(--color-muted-ink);
   margin-top: 0.4em;
 }
+
+/* Graph page (JP, 2026-12-13): the graph fills the viewport below the header,
+   so at lg and wider the footer is hidden there and the page does not scroll.
+   Below lg the footer stays, under the full-height canvas. */
+@media (min-width: 64rem) {
+  body:has(main.graph-page) > footer { display: none; }
+}
