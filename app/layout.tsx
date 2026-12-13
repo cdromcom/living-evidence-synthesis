@@ -5,7 +5,7 @@ import "./globals.css";
 import "katex/dist/katex.min.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
-import KeyboardShortcuts from "@/components/KeyboardShortcuts";
+import HelpLauncher from "@/components/HelpLauncher";
 import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -48,7 +48,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <Header />
         <div className="flex-1">{children}</div>
         <Footer />
-        <KeyboardShortcuts />
+        <HelpLauncher />
       </body>
     </html>
   );

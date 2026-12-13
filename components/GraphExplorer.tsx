@@ -10,7 +10,6 @@ import type { GraphNode, GraphEdge, NodeType, ReproducibilityRisk, EvaluativeTas
 import NodeTypeBadge from "./NodeTypeBadge";
 import NodeTypeIcon from "./NodeTypeIcon";
 import Kbd, { shouldIgnoreShortcut } from "./Kbd";
-import { ShortcutsHint } from "./KeyboardShortcuts";
 import { forceCollide } from "d3-force";
 import {
   NODE_TYPE_ORDER,
@@ -1221,7 +1220,6 @@ export default function GraphExplorer({
         </p>
       </div>
 
-      <ShortcutsHint className="text-xs" />
     </div>
   );
 
