@@ -15,6 +15,7 @@
 
 :root {
   --color-forest: #14532d;
+  --color-forest-fill: var(--color-forest);
   --color-paper: #f5f6f2;
   --color-ink: #17201a;
   --color-card: #ffffff;
@@ -59,75 +60,84 @@
 }
 
 :root[data-theme="dark"] {
-  /* GitHub-style neutral greys, from Primer primitives v11.10.1, theme
-     "dark dimmed" (the softer grey of GitHub Desktop's dark theme). Surfaces
-     are told apart by borders more than by fills. */
-  --color-forest: #57ab5a; /* fgColor-success */
-  --color-paper: #212830; /* bgColor-default */
-  --color-ink: #d1d7e0; /* fgColor-default */
-  --color-card: #212830; /* bgColor-default: cards are set off by their border */
-  --color-secondary-surface: #262c36; /* bgColor-muted */
-  --color-muted-surface: #262c36; /* bgColor-muted */
-  --color-accent-wash: #22312d; /* green tint like bgColor-success-muted, darkened so forest text keeps 4.5:1 */
-  --color-muted-ink: #9198a1; /* fgColor-muted */
-  --color-border: #3d444d; /* borderColor-default */
-  --color-destructive: #f47067; /* red-3 */
-  --color-verdict-na: #656c76; /* neutral-8: white label 5.3:1 */
+  /* X (Twitter) "Dim" dark theme, values from X's live embedded-post bundle
+     (platform.twitter.com/embed/embed.9449.78398904051446294e3d.js: the "dim"
+     palette and dimColor scale) and X's purple accent from x.com's stylesheet
+     (--x-purple-500 #7856ff and its dark-scale steps). Surfaces are told apart
+     by borders more than by fills. */
+  --color-forest: #ac97ff; /* X purple-700 (dark scale): links, focus rings, active states */
+  --color-forest-fill: #7856ff; /* X purple-500: primary button fill, white label */
+  --color-paper: #15202b; /* Dim cellBackground */
+  --color-ink: #f7f9f9; /* dimColor gray1100 */
+  --color-card: #15202b; /* Dim cellBackground: cards are set off by their border */
+  --color-secondary-surface: #1e2732; /* dimColor gray0 */
+  --color-muted-surface: #1e2732; /* dimColor gray0 */
+  --color-accent-wash: #232849; /* X brand-subtle: 14% purple-500 over the page */
+  --color-muted-ink: #8b98a5; /* dimColor gray700 */
+  --color-border: #38444d; /* Dim borderColor */
+  --color-destructive: #f47067;
+  --color-verdict-na: #5c6e7e; /* dimColor gray300: white label 5.3:1 */
+  --color-verdict-missing: #ab2bae; /* X plum: kept apart from the purple accent */
 
-  /* Node types: badges (white text) use the -emphasis step; text and graph
-     dots use the brighter -fg step so they read on the dark page. */
-  --color-node-question: #966600; /* bgColor-attention-emphasis */
-  --color-node-claim: #347d39; /* bgColor-success-emphasis */
-  --color-node-evidence: #c93c37; /* bgColor-danger-emphasis */
-  --color-node-caveat: #ae5622; /* bgColor-severe-emphasis */
-  --color-node-source: #316dca; /* bgColor-accent-emphasis */
-  --color-node-question-fg: #c69026; /* yellow-3 */
-  --color-node-claim-fg: #57ab5a; /* green-3 */
-  --color-node-evidence-fg: #f47067; /* red-3 */
-  --color-node-caveat-fg: #e0823d; /* orange-3 */
-  --color-node-source-fg: #539bf5; /* blue-3 */
+  /* Node types: badges (white text) use the darker step; text and graph dots
+     use the brighter -fg step so they read on the navy page. */
+  --color-node-question: #966600;
+  --color-node-claim: #347d39;
+  --color-node-evidence: #c93c37;
+  --color-node-caveat: #ae5622;
+  --color-node-source: #316dca;
+  --color-node-question-fg: #c69026;
+  --color-node-claim-fg: #57ab5a;
+  --color-node-evidence-fg: #f47067;
+  --color-node-caveat-fg: #e0823d;
+  --color-node-source-fg: #539bf5;
 
-  --color-graph-link: rgba(145, 152, 161, 0.2); /* fgColor-muted */
-  --color-graph-link-strong: rgba(145, 152, 161, 0.85);
+  --color-graph-link: rgba(139, 152, 165, 0.2); /* dimColor gray700 */
+  --color-graph-link-strong: rgba(139, 152, 165, 0.85);
 }
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    /* GitHub-style neutral greys, from Primer primitives v11.10.1, theme
-       "dark dimmed" (the softer grey of GitHub Desktop's dark theme). Surfaces
-       are told apart by borders more than by fills. */
-    --color-forest: #57ab5a; /* fgColor-success */
-    --color-paper: #212830; /* bgColor-default */
-    --color-ink: #d1d7e0; /* fgColor-default */
-    --color-card: #212830; /* bgColor-default: cards are set off by their border */
-    --color-secondary-surface: #262c36; /* bgColor-muted */
-    --color-muted-surface: #262c36; /* bgColor-muted */
-    --color-accent-wash: #22312d; /* green tint like bgColor-success-muted, darkened so forest text keeps 4.5:1 */
-    --color-muted-ink: #9198a1; /* fgColor-muted */
-    --color-border: #3d444d; /* borderColor-default */
-    --color-destructive: #f47067; /* red-3 */
-    --color-verdict-na: #656c76; /* neutral-8: white label 5.3:1 */
+    /* X (Twitter) "Dim" dark theme, values from X's live embedded-post bundle
+       (platform.twitter.com/embed/embed.9449.78398904051446294e3d.js: the "dim"
+       palette and dimColor scale) and X's purple accent from x.com's stylesheet
+       (--x-purple-500 #7856ff and its dark-scale steps). Surfaces are told apart
+       by borders more than by fills. */
+    --color-forest: #ac97ff; /* X purple-700 (dark scale): links, focus rings, active states */
+    --color-forest-fill: #7856ff; /* X purple-500: primary button fill, white label */
+    --color-paper: #15202b; /* Dim cellBackground */
+    --color-ink: #f7f9f9; /* dimColor gray1100 */
+    --color-card: #15202b; /* Dim cellBackground: cards are set off by their border */
+    --color-secondary-surface: #1e2732; /* dimColor gray0 */
+    --color-muted-surface: #1e2732; /* dimColor gray0 */
+    --color-accent-wash: #232849; /* X brand-subtle: 14% purple-500 over the page */
+    --color-muted-ink: #8b98a5; /* dimColor gray700 */
+    --color-border: #38444d; /* Dim borderColor */
+    --color-destructive: #f47067;
+    --color-verdict-na: #5c6e7e; /* dimColor gray300: white label 5.3:1 */
+    --color-verdict-missing: #ab2bae; /* X plum: kept apart from the purple accent */
 
-    /* Node types: badges (white text) use the -emphasis step; text and graph
-       dots use the brighter -fg step so they read on the dark page. */
-    --color-node-question: #966600; /* bgColor-attention-emphasis */
-    --color-node-claim: #347d39; /* bgColor-success-emphasis */
-    --color-node-evidence: #c93c37; /* bgColor-danger-emphasis */
-    --color-node-caveat: #ae5622; /* bgColor-severe-emphasis */
-    --color-node-source: #316dca; /* bgColor-accent-emphasis */
-    --color-node-question-fg: #c69026; /* yellow-3 */
-    --color-node-claim-fg: #57ab5a; /* green-3 */
-    --color-node-evidence-fg: #f47067; /* red-3 */
-    --color-node-caveat-fg: #e0823d; /* orange-3 */
-    --color-node-source-fg: #539bf5; /* blue-3 */
+    /* Node types: badges (white text) use the darker step; text and graph dots
+       use the brighter -fg step so they read on the navy page. */
+    --color-node-question: #966600;
+    --color-node-claim: #347d39;
+    --color-node-evidence: #c93c37;
+    --color-node-caveat: #ae5622;
+    --color-node-source: #316dca;
+    --color-node-question-fg: #c69026;
+    --color-node-claim-fg: #57ab5a;
+    --color-node-evidence-fg: #f47067;
+    --color-node-caveat-fg: #e0823d;
+    --color-node-source-fg: #539bf5;
 
-    --color-graph-link: rgba(145, 152, 161, 0.2); /* fgColor-muted */
-    --color-graph-link-strong: rgba(145, 152, 161, 0.85);
+    --color-graph-link: rgba(139, 152, 165, 0.2); /* dimColor gray700 */
+    --color-graph-link-strong: rgba(139, 152, 165, 0.85);
   }
 }
 
 @theme inline {
   --color-forest: var(--color-forest);
+  --color-forest-fill: var(--color-forest-fill);
   --color-paper: var(--color-paper);
   --color-ink: var(--color-ink);
   --color-card: var(--color-card);
@@ -161,7 +171,7 @@
   --color-node-source-fg: var(--color-node-source-fg);
 
   /* Dark-mode text colours for status words (used as dark:text-dark-*),
-     Primer dark dimmed green-3, yellow-3, red-3: at least 4.9:1 on the page. */
+     Primer dark dimmed green-3, yellow-3, red-3: at least 5.7:1 on the navy page. */
   --color-dark-success: #57ab5a;
   --color-dark-attention: #c69026;
   --color-dark-danger: #f47067;
@@ -1003,10 +1013,13 @@ a[data-tip]:hover::after, a[data-tip]:focus-visible::after {
   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
 }
 
-/* Dark mode, GitHub style: callouts drop the tinted fill (a left rule in the
-   callout's colour marks the type, as GitHub's Markdown alerts do), and the
-   accents switch to Primer dark dimmed colours that reach at least 4.9:1 as
-   title text on the page. The brown "grounding" accent becomes neutral grey. */
+/* Dark mode: callouts drop the tinted fill (a left rule in the callout's
+   colour marks the type, as GitHub's Markdown alerts do), and the accents are
+   bright enough to reach at least 5.7:1 as title text on the navy page. The
+   brown "grounding" accent becomes neutral grey.
+   Primary buttons and active pills (bg-forest with text-paper) use X's
+   purple-500 fill with a white label (4.6:1) instead of the lighter link
+   purple. */
 :root[data-theme="dark"] .callout {
   background: var(--color-card);
 }
@@ -1015,7 +1028,7 @@ a[data-tip]:hover::after, a[data-tip]:focus-visible::after {
 :root[data-theme="dark"] .callout-tip,
 :root[data-theme="dark"] .callout-quote,
 :root[data-theme="dark"] .callout-grounding {
-  --callout-accent: #9198a1; /* fgColor-muted */
+  --callout-accent: #8b98a5; /* dimColor gray700 */
 }
 :root[data-theme="dark"] .callout-success {
   --callout-accent: #57ab5a; /* green-3 */
@@ -1044,6 +1057,11 @@ a[data-tip]:hover::after, a[data-tip]:focus-visible::after {
 :root[data-theme="dark"] details.provenance-quiet > summary {
   opacity: 1;
 }
+:root[data-theme="dark"] .bg-forest.text-paper {
+  background-color: var(--color-forest-fill);
+  border-color: var(--color-forest-fill);
+  color: #ffffff;
+}
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) .callout {
     background: var(--color-card);
@@ -1053,7 +1071,7 @@ a[data-tip]:hover::after, a[data-tip]:focus-visible::after {
   :root:not([data-theme="light"]) .callout-tip,
   :root:not([data-theme="light"]) .callout-quote,
   :root:not([data-theme="light"]) .callout-grounding {
-    --callout-accent: #9198a1; /* fgColor-muted */
+    --callout-accent: #8b98a5; /* dimColor gray700 */
   }
   :root:not([data-theme="light"]) .callout-success {
     --callout-accent: #57ab5a; /* green-3 */
@@ -1081,5 +1099,10 @@ a[data-tip]:hover::after, a[data-tip]:focus-visible::after {
   }
   :root:not([data-theme="light"]) details.provenance-quiet > summary {
     opacity: 1;
+  }
+  :root:not([data-theme="light"]) .bg-forest.text-paper {
+    background-color: var(--color-forest-fill);
+    border-color: var(--color-forest-fill);
+    color: #ffffff;
   }
 }
