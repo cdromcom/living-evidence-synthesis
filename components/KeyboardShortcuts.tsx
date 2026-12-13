@@ -18,6 +18,18 @@ export function sectionsFor(mod: string): { title: string; rows: Row[] }[] {
       ],
     },
     {
+      title: "Node pages",
+      rows: [
+        { keys: ["1"], label: "Open or close linked Questions" },
+        { keys: ["2"], label: "Open or close linked Claims" },
+        { keys: ["3"], label: "Open or close linked Evidence" },
+        { keys: ["4"], label: "Open or close linked Caveats" },
+        { keys: ["5"], label: "Open or close linked Sources" },
+        { keys: ["Q"], label: "Show or hide Quality Signals" },
+        { keys: ["C"], label: "Show or hide citation" },
+      ],
+    },
+    {
       title: "Graph",
       rows: [
         { keys: ["F"], label: "Fit to view" },
@@ -39,28 +51,48 @@ export function sectionsFor(mod: string): { title: string; rows: Row[] }[] {
   ];
 }
 
-/** The shortcut list shown in the help panel's Shortcuts tab. */
-export function ShortcutList({ mod }: { mod: string }) {
+/**
+ * The shortcut list shown in the help panel's Shortcuts tab: the keys that
+ * work everywhere plus the keys of the page the reader is on, so the list
+ * fits without scrolling.
+ */
+export function ShortcutList({ mod, path }: { mod: string; path: string }) {
+  const page = path.startsWith("/graph")
+    ? "Graph"
+    : path.startsWith("/nodes/")
+      ? "Node pages"
+      : null;
   return (
     <>
-      {sectionsFor(mod).map((s) => (
-        <section key={s.title} className="mt-3 first:mt-0">
-          <h3 className="text-xs font-semibold text-muted-ink">{s.title}</h3>
-          <dl className="mt-1 space-y-1">
-            {s.rows.map((r) => (
-              <div key={r.label} className="flex items-center justify-between gap-2 text-sm leading-snug">
-                <dt className="whitespace-nowrap">{r.label}</dt>
-                <dd className="flex shrink-0 items-center gap-1 whitespace-nowrap">
-                  {r.keys.map((k) => (
-                    <Kbd key={k} className="!py-0">{k}</Kbd>
-                  ))}
-                  {r.click && <span className="text-muted-ink">{r.keys.length ? "+ click" : "Click"}</span>}
-                </dd>
-              </div>
-            ))}
-          </dl>
-        </section>
-      ))}
+      {sectionsFor(mod)
+        .filter((s) => s.title === "Anywhere" || s.title === page)
+        .map((s) => (
+          <section key={s.title} className="mt-3 first:mt-0">
+            <h3 className="text-xs font-semibold text-muted-ink">{s.title}</h3>
+            <dl className="mt-1 space-y-1">
+              {s.rows.map((r) => (
+                <div
+                  key={r.label}
+                  className="flex items-center justify-between gap-2 text-sm leading-snug"
+                >
+                  <dt className="whitespace-nowrap">{r.label}</dt>
+                  <dd className="flex shrink-0 items-center gap-1 whitespace-nowrap">
+                    {r.keys.map((k) => (
+                      <Kbd key={k} className="!py-0">
+                        {k}
+                      </Kbd>
+                    ))}
+                    {r.click && (
+                      <span className="text-muted-ink">
+                        {r.keys.length ? "+ click" : "Click"}
+                      </span>
+                    )}
+                  </dd>
+                </div>
+              ))}
+            </dl>
+          </section>
+        ))}
     </>
   );
 }

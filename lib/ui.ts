@@ -115,3 +115,21 @@ export const VERDICT_VOCAB = [
     description: "Not applicable / not yet reviewed.",
   },
 ] as const;
+
+// Chip icon colour: the darker -fg shade of each dot colour, at least 4.8:1 on the
+// chip in light and dark themes. Used on every type chip (graph filters, node
+// badges, linked-node rows) so a type has one colour everywhere (JP, 2026-12-13).
+export const NODE_TYPE_ICON_VAR: Record<NodeType, string> = {
+  QUE: "var(--color-node-question-fg)",
+  CLM: "var(--color-node-claim-fg)",
+  EVD: "var(--color-node-evidence-fg)",
+  CVT: "var(--color-node-caveat-fg)",
+  SRC: "var(--color-node-source-fg)",
+};
+
+/** Key cap look, as on the ⌘K hint of the Search button. */
+export const KBD_CLASS = "mono rounded border border-border bg-muted-surface px-1.5 py-0.5 text-xs font-normal text-muted-ink";
+
+/** Key hint as the right end of a pill or chip: a half-round cap flush with the edge. */
+export const CHIP_KEY_CLASS =
+  "-my-1 ml-1 flex items-center self-stretch !rounded-none !rounded-r-full !border-0 !border-l !border-border !py-0 pl-1.5 pr-2";

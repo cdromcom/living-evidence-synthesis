@@ -35,12 +35,12 @@ export default function LinkedNodes({ nodeId, inbound, outbound }: { nodeId: str
             if (ofType.length === 0) return null;
             return (
               <li key={type}>
-                <details className="linked-row group">
-                  <summary className="flex cursor-pointer list-none items-center gap-2 rounded-md px-1.5 py-1 text-sm hover:bg-ink/5 [&::-webkit-details-marker]:hidden">
+                <details className="linked-row group" data-linked-type={type}>
+                  <summary aria-keyshortcuts={String(NODE_TYPE_ORDER.indexOf(type) + 1)} className="flex cursor-pointer list-none items-center gap-2 rounded-md px-1.5 py-1 text-sm hover:bg-ink/5 [&::-webkit-details-marker]:hidden">
                     <svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" className="shrink-0 text-muted-ink transition-transform group-open:rotate-90">
                       <path d="M9 6l6 6-6 6" />
                     </svg>
-                    <NodeTypeBadge type={type} plural count={ofType.length} />
+                    <NodeTypeBadge type={type} plural count={ofType.length} shortcut={String(NODE_TYPE_ORDER.indexOf(type) + 1)} />
                   </summary>
                   <ul className="mb-2 ml-6 mt-1 space-y-1.5">
                     {ofType.map((n) => (

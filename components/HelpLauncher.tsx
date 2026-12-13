@@ -305,7 +305,7 @@ export default function HelpLauncher() {
                 </div>
               </>
             ) : tab === "shortcuts" ? (
-              <ShortcutList mod={mod} />
+              <ShortcutList mod={mod} path={path} />
             ) : (
               <ContactForm />
             )}

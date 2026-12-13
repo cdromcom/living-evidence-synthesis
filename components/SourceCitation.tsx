@@ -1,5 +1,6 @@
 "use client";
 
+import { CHIP_KEY_CLASS, KBD_CLASS } from "@/lib/ui";
 import { useId, useState } from "react";
 import { formatApaCitation } from "@/lib/apa";
 import type { GraphNode } from "@/lib/data";
@@ -57,12 +58,17 @@ export default function SourceCitation({ node }: { node: GraphNode }) {
       onClick={() => setOpen((o) => !o)}
       aria-expanded={open}
       aria-controls={panelId}
-      className="inline-flex items-center gap-1.5 rounded-full border border-border bg-card px-2 py-1 text-xs text-ink/80 transition-colors hover:border-forest/50 print:hidden"
+      aria-keyshortcuts="C"
+      data-page-key="c"
+      className="inline-flex items-center gap-1.5 overflow-hidden rounded-full border border-border bg-card py-1 pl-2 pr-0 text-xs text-ink/80 transition-colors hover:border-forest/50 print:hidden"
     >
       <svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" className={`shrink-0 transition-transform ${open ? "rotate-180" : ""}`}>
         <path d="M6 9l6 6 6-6" />
       </svg>
       {open ? "Hide Citation" : "Show Citation"}
+      <kbd aria-hidden className={`${KBD_CLASS} ${CHIP_KEY_CLASS}`}>
+        C
+      </kbd>
     </button>
     <div id={panelId} className={`order-last w-full ${open ? "block" : "hidden print:block"}`}>
     <div className="group relative max-w-full rounded-md bg-secondary-surface py-2.5 pl-3 pr-9">

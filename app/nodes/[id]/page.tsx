@@ -13,6 +13,7 @@ import NodeLayout from "@/components/NodeLayout";
 import NodeTypeBadge from "@/components/NodeTypeBadge";
 import StatusBadge from "@/components/StatusBadge";
 import LinkedNodes from "@/components/LinkedNodes";
+import NodePageShortcuts from "@/components/NodePageShortcuts";
 import AboutNode from "@/components/AboutNode";
 import SourceToc from "@/components/SourceToc";
 import ReviewWidget from "@/components/ReviewWidget";
@@ -193,6 +194,7 @@ export default async function NodeDetailPage({
           <>
             <ReviewWidget nodeId={node.id} nodeTitle={displayTitle} />
             <LinkedNodes nodeId={node.id} inbound={inbound} outbound={outbound} />
+            <NodePageShortcuts />
           </>
         }
       >
