@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { ShortcutsHint } from "./KeyboardShortcuts";
 
 const METHOD_SOURCE_URL =
   "https://github.com/oasisresearchlab/language-and-health-open-synthesis/tree/review-app-prototype/discourse-extraction";
@@ -18,8 +17,8 @@ function GithubIcon({ className }: { className?: string }) {
 
 export default function Footer() {
   return (
-    <footer className="mt-20 border-t border-border bg-paper">
-      <div className="mx-auto flex max-w-6xl flex-col gap-4 px-4 py-10 text-sm text-muted-ink sm:flex-row sm:items-start sm:justify-between sm:px-6">
+    <footer className="mt-16 border-t border-border bg-paper">
+      <div className="mx-auto flex max-w-6xl flex-col gap-6 px-4 py-8 text-sm text-muted-ink sm:flex-row sm:items-start sm:justify-between sm:gap-12 sm:px-6 max-sm:pb-20">
         <div className="max-w-md space-y-2">
           <p>
             A living, human-AI synthesis of the evidence on whether LLMs can
@@ -28,8 +27,8 @@ export default function Footer() {
           </p>
         </div>
 
-        <nav aria-label="Footer" className="flex flex-col gap-1 sm:items-end">
-          <Link href="/about" className="py-0.5 transition-colors hover:text-ink">
+        <nav aria-label="Footer" className="grid grid-flow-col grid-rows-3 gap-x-10 gap-y-1.5">
+          <Link href="/about" className="transition-colors hover:text-ink">
             What is a discourse graph?
           </Link>
           {/* Hidden for now (JP, 2026-12-07). Restore by uncommenting.
@@ -61,7 +60,6 @@ export default function Footer() {
             <GithubIcon className="h-3.5 w-3.5" />
             Suggest Edit<span className="sr-only"> (GitHub issues, opens in a new tab)</span>
           </a>
-          <ShortcutsHint className="py-0.5" />
         </nav>
       </div>
     </footer>

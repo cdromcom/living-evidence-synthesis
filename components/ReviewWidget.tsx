@@ -321,7 +321,7 @@ export default function ReviewWidget({ nodeId, nodeTitle }: { nodeId: string; no
                 aria-describedby={triedSubmit && !consent ? `${uid}-consent-error` : undefined}
                 className="h-4 w-4"
               />
-              <span>I agree to the privacy notice</span>
+              <span>Agree to privacy notice</span>
             </label>
             <InfoTip label="About privacy" width="20rem">
               Privacy: your verdicts and notes are shown to other signed-in reviewers under a randomly assigned galaxy name
