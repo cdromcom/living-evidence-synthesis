@@ -471,7 +471,7 @@ export default function GraphExplorer({
   const [trustSignalFilter, setTrustSignalFilter] = useState<Set<string>>(new Set());
   // Same empty-set-means-inactive convention — which evaluative task
   // (risk-of-bias assessment, novelty assessment, etc.) a finding is
-  // ABOUT, as distinct from the Trust signals filter above (which rates
+  // ABOUT, as distinct from the Quality Signals filter above (which rates
   // how trustworthy the source study itself is).
   const [taskFilter, setTaskFilter] = useState<Set<EvaluativeTask>>(new Set());
   const [hoverId, setHoverId] = useState<string | null>(null);
@@ -911,7 +911,7 @@ export default function GraphExplorer({
       if (key === "f" && e.shiftKey) toggleFullscreen();
       else if (key === "f") zoomToFit();
       else if (key === "r" && !e.shiftKey) resetAllFilters();
-      else if (key === "t" && !e.shiftKey) focusFilter("graph-trust-signals");
+      else if (key === "q" && !e.shiftKey) focusFilter("graph-trust-signals");
       else if (key === "e" && !e.shiftKey) focusFilter("graph-tasks");
       else if (key === "s" && !e.shiftKey) focusStatus();
       else if (key === "l" && !e.shiftKey) setShowNodeList((v) => !v);
@@ -1173,8 +1173,8 @@ export default function GraphExplorer({
       <div role="group" aria-label="Quality and task filters" className="flex flex-col items-start gap-1.5">
         <CheckboxDropdown
           id="graph-trust-signals"
-          label="Trust signals"
-          shortcut="T"
+          label="Quality Signals"
+          shortcut="Q"
           options={TRUST_SIGNAL_OPTIONS.map((o) => ({ key: o.key, label: o.label, group: o.group }))}
           selected={trustSignalFilter}
           onToggle={toggleTrustSignal}
@@ -1182,7 +1182,7 @@ export default function GraphExplorer({
         />
         <CheckboxDropdown
           id="graph-tasks"
-          label="Evaluative tasks"
+          label="Evaluation Tasks"
           shortcut="E"
           options={TASK_ORDER.map((t) => ({ key: t, label: TASK_LABELS[t], group: TASK_GROUPS[t] }))}
           selected={taskFilter}
