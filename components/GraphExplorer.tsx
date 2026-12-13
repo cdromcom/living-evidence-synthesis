@@ -477,7 +477,6 @@ export default function GraphExplorer({
   const [hoverId, setHoverId] = useState<string | null>(null);
   const [selectedId, setSelectedId] = useState<string | null>(null);
   const [focusMode, setFocusMode] = useState(false);
-  const [showNodeList, setShowNodeList] = useState(false);
   const [expandedNeighbors, setExpandedNeighbors] = useState<Set<string>>(new Set());
 
   // force-graph defaults `width` to window.innerWidth when no width prop is
@@ -875,7 +874,8 @@ export default function GraphExplorer({
   }
 
   // The filters live in the side panel, which is hidden below lg until opened.
-  // Opens a checkbox filter if needed, then focuses its first box.
+  // First press opens a checkbox filter and focuses its first box; the next
+  // press closes it again (JP, 2026-12-13).
   // A node preview replaces the filters, so it closes first.
   function focusFilter(id: string) {
     selectNode(null);
@@ -883,8 +883,12 @@ export default function GraphExplorer({
     requestAnimationFrame(() => {
       const root = document.getElementById(id);
       const toggle = root?.querySelector<HTMLButtonElement>("button[aria-expanded]");
-      if (toggle?.getAttribute("aria-expanded") === "false") toggle.click();
-      requestAnimationFrame(() => root?.querySelector<HTMLInputElement>('input[type="checkbox"]')?.focus());
+      if (!toggle) return;
+      const wasOpen = toggle.getAttribute("aria-expanded") === "true";
+      toggle.click();
+      requestAnimationFrame(() =>
+        wasOpen ? toggle.focus() : root?.querySelector<HTMLInputElement>('input[type="checkbox"]')?.focus()
+      );
     });
   }
   function focusStatus() {
@@ -914,7 +918,6 @@ export default function GraphExplorer({
       else if (key === "q" && !e.shiftKey) focusFilter("graph-trust-signals");
       else if (key === "e" && !e.shiftKey) focusFilter("graph-tasks");
       else if (key === "s" && !e.shiftKey) focusStatus();
-      else if (key === "l" && !e.shiftKey) setShowNodeList((v) => !v);
       else if (/^[1-5]$/.test(e.key)) toggleType(NODE_TYPE_ORDER[Number(e.key) - 1]);
       else return;
       e.preventDefault();
@@ -1215,47 +1218,7 @@ export default function GraphExplorer({
             Reset filters
             <Kbd className={CHIP_KEY_CLASS}>R</Kbd>
           </button>
-          <button
-            type="button"
-            onClick={() => setShowNodeList((v) => !v)}
-            aria-expanded={showNodeList}
-            aria-controls="graph-node-list"
-            aria-keyshortcuts="L"
-            className={`${plainButtonClass} !pr-0`}
-          >
-            {showNodeList ? "Hide node list" : "Node list"}
-            <Kbd className={CHIP_KEY_CLASS}>L</Kbd>
-          </button>
         </div>
-        {showNodeList && (
-          <div id="graph-node-list" className="mt-2 max-h-72 overflow-y-auto rounded-md border border-border bg-card p-1">
-            {graphData.nodes.length === 0 ? (
-              <p className="px-2 py-1 text-xs text-muted-ink">No nodes match the current filters.</p>
-            ) : (
-              <ul className="space-y-0.5">
-                {graphData.nodes
-                  .slice()
-                  .sort((a, b) => a.title.localeCompare(b.title))
-                  .map((n) => (
-                    <li key={n.id}>
-                      <button
-                        type="button"
-                        onClick={() => selectNode(n.id === selectedId ? null : n.id)}
-                        aria-pressed={n.id === selectedId}
-                        className="flex w-full items-center gap-1.5 truncate rounded px-2 py-1 text-left text-xs text-ink hover:bg-muted-surface"
-                      >
-                        <span className="inline-flex shrink-0 items-center gap-1 text-muted-ink">
-                          <NodeTypeIcon type={n.type} />
-                          {NODE_TYPE_LABELS[n.type]}
-                        </span>
-                        <span className="truncate">{n.title}</span>
-                      </button>
-                    </li>
-                  ))}
-              </ul>
-            )}
-          </div>
-        )}
         <p className="sr-only" aria-live="polite">
           {graphData.nodes.length} nodes · {graphData.links.length} edges
           {focusMode ? " (focused)" : ""}
