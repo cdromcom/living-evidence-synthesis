@@ -1,6 +1,5 @@
 import type { NodeType } from "@/lib/data";
-import { NODE_TYPE_LABELS } from "@/lib/data";
-import { NODE_TYPE_BG_CLASS } from "@/lib/ui";
+import { NODE_TYPE_BG_CLASS, NODE_TYPE_LABELS } from "@/lib/ui";
 
 /** Type pill (e.g. "SOURCE"). Pass `id` to merge the node's ID into the same chip. */
 export default function NodeTypeBadge({ type, id }: { type: NodeType; id?: string }) {

@@ -31,7 +31,6 @@ import {
   DISCLOSURE_LEVEL_LABELS,
   STATISTICAL_POWER_LABELS,
   STATISTICAL_CONSISTENCY_LABELS,
-  REPORTING_COMPLIANCE_LABELS,
   type GraphNode,
   type ReproducibilityRisk,
   type TopLevel,
@@ -87,8 +86,8 @@ const QUALITY_COLUMNS_RAW: QualityColumn[] = [
     value: (evd) => {
       const c = getReportingCompliance(evd.id);
       if (!c) return null;
-      const tone: Tone = c.level === "high" ? "green" : c.level === "moderate" ? "gold" : "red";
-      return { text: `${c.pct}% (${REPORTING_COMPLIANCE_LABELS[c.level]})`, tone };
+      // Percentage only: no thresholds, so no good/bad colour either.
+      return { text: `${c.pct}%`, tone: "gray" };
     },
   },
   ...VALIDITY_DOMAIN_ORDER.map(

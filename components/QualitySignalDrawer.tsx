@@ -200,7 +200,7 @@ function TripodBody({ tripod }: { tripod: NonNullable<RowDetail["tripod"]> }) {
         {s.fully} fully, {s.partial} partial, {s["not-reported"]} not reported, {s["not-applicable"]} not applicable.
       </p>
       <p className="mt-1 text-muted-ink">
-        {s.pct}% of the {s.applicable} applicable items reported (partial counts as half), {s.level}.
+        {s.pct}% of the {s.applicable} applicable items reported (partial counts as half).
       </p>
       {todo.length > 0 && (
         <>

@@ -69,6 +69,9 @@ export default function EvidenceQualityTable({ rows }: { rows: QualityRow[] }) {
     });
   }
 
+  const ariaSort = (key: SortKey) =>
+    sort?.key === key ? (sort.direction === "asc" ? "ascending" : "descending") : "none";
+
   function toggleSort(key: SortKey) {
     setSort((prev) => {
       if (!prev || prev.key !== key) return { key, direction: "asc" };
@@ -102,7 +105,7 @@ export default function EvidenceQualityTable({ rows }: { rows: QualityRow[] }) {
       const bCell = b.values[sort.key];
       const rankDiff = sortRank(aCell) - sortRank(bCell);
       if (rankDiff !== 0) return rankDiff * dir;
-      return cellText(aCell).localeCompare(cellText(bCell)) * dir;
+      return cellText(aCell).localeCompare(cellText(bCell), undefined, { numeric: true }) * dir;
     });
     return list;
   }, [filtered, sort]);
@@ -153,6 +156,7 @@ export default function EvidenceQualityTable({ rows }: { rows: QualityRow[] }) {
           type="text"
           value={search}
           onChange={(e) => setSearch(e.target.value)}
+          aria-label="Filter by evidence or source"
           placeholder="Filter by evidence or source…"
           className="w-64 rounded-full border border-border bg-card px-3 py-1.5 text-xs text-ink placeholder:text-muted-ink focus:border-forest/50 focus:outline-none"
         />
@@ -245,7 +249,7 @@ export default function EvidenceQualityTable({ rows }: { rows: QualityRow[] }) {
           <caption className="sr-only">Evidence quality signals by evidence node</caption>
           <thead>
             <tr className="border-b border-border text-left text-xs text-muted-ink">
-              <th scope="col" className="py-2 pr-4 align-bottom">
+              <th scope="col" aria-sort={ariaSort("evidence")} className="py-2 pr-4 align-bottom">
                 <button
                   type="button"
                   onClick={() => toggleSort("evidence")}
@@ -256,7 +260,7 @@ export default function EvidenceQualityTable({ rows }: { rows: QualityRow[] }) {
                 </button>
               </th>
               {showSource && (
-                <th scope="col" className="py-2 pr-4 align-bottom">
+                <th scope="col" aria-sort={ariaSort("source")} className="py-2 pr-4 align-bottom">
                   <button
                     type="button"
                     onClick={() => toggleSort("source")}
@@ -268,7 +272,7 @@ export default function EvidenceQualityTable({ rows }: { rows: QualityRow[] }) {
                 </th>
               )}
               {columns.map((c) => (
-                <th scope="col" key={c.id} className="py-2 pr-4 align-bottom text-left">
+                <th scope="col" key={c.id} aria-sort={ariaSort(c.id)} className="py-2 pr-4 align-bottom text-left">
                   <button
                     type="button"
                     onClick={() => toggleSort(c.id)}

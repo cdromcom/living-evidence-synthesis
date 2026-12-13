@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useId, useState } from "react";
 
 function ChevronGlyph({ expanded }: { expanded: boolean }) {
   return (
@@ -38,6 +38,7 @@ export default function CollapsibleSignalBlock({
   children: React.ReactNode;
 }) {
   const [expanded, setExpanded] = useState(false);
+  const panelId = useId();
 
   return (
     <div className="mt-3 max-w-[86%]">
@@ -45,12 +46,16 @@ export default function CollapsibleSignalBlock({
         type="button"
         onClick={() => setExpanded((e) => !e)}
         aria-label={expanded ? "Hide quality signals" : `Show quality signals: ${summary}`}
+        aria-expanded={expanded}
+        aria-controls={panelId}
         className="inline-flex items-center gap-1.5 rounded-full border border-border bg-card px-2 py-1 text-xs text-ink/80 transition-colors hover:border-forest/50"
       >
         <ChevronGlyph expanded={expanded} />
         {expanded ? "Hide Quality Signals" : "Show Quality Signals"}
       </button>
-      {expanded && <div className="mt-2 space-y-3">{children}</div>}
+      <div id={panelId} hidden={!expanded} className="mt-2 space-y-3">
+        {expanded && children}
+      </div>
     </div>
   );
 }

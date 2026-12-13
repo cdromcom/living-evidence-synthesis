@@ -11,7 +11,8 @@ export type SignalRow = {
   label: string;
   /** Where this node landed on that signal's scale, e.g. "unresolved". */
   status: string;
-  tone: Tone;
+  /** Omitted for a plain number with no good/bad scale (TRIPOD-LLM reporting %). */
+  tone?: Tone;
   /** Anchor to the row in the Quality-appraisal or TRIPOD table, when there is one. */
   href?: string;
   /** Full scale + current key, so hovering still shows every possible level. */
@@ -72,10 +73,12 @@ function Rows({ rows, onOpen }: { rows: SignalRow[]; onOpen: (o: Opened) => void
                 wherever its wording happened to end, which is exactly the
                 scanning cue a status column exists to provide. */}
             <td className="w-[14px] py-[3px] pr-1.5 align-baseline">
-              <span
-                className={`mt-[0.32rem] block h-[7px] w-[7px] rounded-full ${TONE_BG[row.tone]}`}
-                aria-hidden
-              />
+              {row.tone && (
+                <span
+                  className={`mt-[0.32rem] block h-[7px] w-[7px] rounded-full ${TONE_BG[row.tone]}`}
+                  aria-hidden
+                />
+              )}
             </td>
             <td className="w-[116px] whitespace-nowrap py-[3px] align-baseline text-muted-ink">{row.status}</td>
           </tr>

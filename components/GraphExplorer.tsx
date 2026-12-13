@@ -22,7 +22,6 @@ import {
   VALIDITY_DOMAIN_ORDER,
   VALIDITY_DOMAIN_LABELS,
   getValiditySignals,
-  getReportingCompliance,
   INTEGRITY_SIGNAL_ORDER,
   INTEGRITY_SIGNAL_LABELS,
   getIntegritySignals,
@@ -165,8 +164,9 @@ type TrustSignalOption = { key: string; label: string; group: string; test: (n: 
 // + lib/qualityColumns.ts, the same catalog the Evidence Quality table's
 // column picker draws from) — Openness (COS TOP standards + repo/code
 // liveness checks), the five Rigor subrows (Validity, Design, Analyses,
-// Reporting, Interpretation), Transparency (TRIPOD-LLM reporting
-// compliance), and Integrity (disclosures). Extensibility is deliberately
+// Reporting, Interpretation) and Integrity (disclosures). Transparency
+// (TRIPOD-LLM reporting) has no filter: it is a percentage with no
+// thresholds (JP, 2026-12-12). Extensibility is deliberately
 // left out: those are unscored "not done yet" reminders, not real signals
 // to filter by.
 // The "did the paper address X" family of rigor checks (Step 6/6.b in the
@@ -251,27 +251,6 @@ const TRUST_SIGNAL_OPTIONS_RAW: TrustSignalOption[] = [
     label: "statistic-accuracy",
     group: "Rigor — Reporting",
     test: (n: GraphNode) => getStatisticalConsistency(n) === "consistent",
-  },
-  // Ranges match the actual tripod-llm/compliance/* classification rule
-  // used to hand-score every source (Skill-references.md): high >=80%,
-  // moderate 60-79%, low <60%.
-  {
-    key: "reporting:low",
-    label: "low reporting — <60%",
-    group: "Transparency",
-    test: (n: GraphNode) => getReportingCompliance(n.id)?.level === "low",
-  },
-  {
-    key: "reporting:moderate",
-    label: "moderate reporting — 60–79%",
-    group: "Transparency",
-    test: (n: GraphNode) => getReportingCompliance(n.id)?.level === "moderate",
-  },
-  {
-    key: "reporting:high",
-    label: "high reporting — ≥80%",
-    group: "Transparency",
-    test: (n: GraphNode) => getReportingCompliance(n.id)?.level === "high",
   },
   ...INTEGRITY_SIGNAL_ORDER.map((kind) => ({
     key: `integrity:${kind}`,
@@ -973,7 +952,9 @@ export default function GraphExplorer({
         {NODE_TYPE_ORDER.map((t) => (
           <button
             key={t}
+            type="button"
             onClick={() => toggleType(t)}
+            aria-pressed={typeFilter.has(t)}
             title={NODE_TYPE_LABELS[t]}
             className={`rounded-full border px-3 py-1 text-xs font-semibold transition-colors ${
               typeFilter.has(t)
@@ -1003,6 +984,7 @@ export default function GraphExplorer({
         <select
           value={statusFilter}
           onChange={(e) => changeStatusFilter(e.target.value)}
+          aria-label="Filter by curation status"
           className="rounded-full border border-border bg-card px-3 py-1 text-xs"
         >
           <option value="all">All statuses</option>
@@ -1147,7 +1129,7 @@ export default function GraphExplorer({
             type="button"
             onClick={zoomToFit}
             title="Fit to view"
-            className="flex h-8 w-8 items-center justify-center rounded-md border border-border bg-white text-ink/70 shadow-sm transition-colors hover:border-forest/50 hover:text-forest focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest"
+            className="flex h-8 w-8 items-center justify-center rounded-md border border-muted-ink/70 bg-card text-ink shadow-sm transition-colors hover:border-forest/50 hover:text-forest focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest"
           >
             <span className="sr-only">Fit the whole graph in view</span>
             <svg
@@ -1171,7 +1153,7 @@ export default function GraphExplorer({
             onClick={toggleFullscreen}
             aria-pressed={isFullscreen}
             title={isFullscreen ? "Exit full screen" : "Full screen"}
-            className="flex h-8 w-8 items-center justify-center rounded-md border border-border bg-white text-ink/70 shadow-sm transition-colors hover:border-forest/50 hover:text-forest focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest"
+            className="flex h-8 w-8 items-center justify-center rounded-md border border-muted-ink/70 bg-card text-ink shadow-sm transition-colors hover:border-forest/50 hover:text-forest focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest"
           >
             <span className="sr-only">
               {isFullscreen ? "Exit full screen" : "View the graph full screen"}
@@ -1342,7 +1324,7 @@ export default function GraphExplorer({
               <ul className="mt-2 list-disc space-y-1.5 pl-4">
                 <li>Chip color above = node type; dot size = number of connections.</li>
                 <li>
-                  The Trust signals dropdown filters by the same Openness/Rigor/Transparency/Integrity signals
+                  The Trust signals dropdown filters by the same Openness/Rigor/Integrity signals
                   shown on each source page. Check any box to show nodes matching at least one.
                 </li>
                 <li>

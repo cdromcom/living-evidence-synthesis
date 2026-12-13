@@ -1,17 +1,34 @@
 import Link from "next/link";
-import { getBestSupportedClaims, getCounts } from "@/lib/data";
+import { getBestSupportedClaims, getCounts, getCurationStatusMatrix, NODE_TYPE_ORDER } from "@/lib/data";
 import NodeTypeBadge from "@/components/NodeTypeBadge";
 
 export default function HomePage() {
   const counts = getCounts();
   const bestSupported = getBestSupportedClaims(6);
+  // The review notice is worded from the curation-status data (the /review matrix):
+  // e.g. "initial AI draft for 877 QUE, CLM, EVD, and CVT nodes; test, not validated for 36 SRC nodes".
+  const matrix = getCurationStatusMatrix();
+  const byStatus = new Map<string, { n: number; types: string[] }>();
+  for (const t of NODE_TYPE_ORDER) {
+    for (const [status, n] of Object.entries(matrix[t])) {
+      const entry = byStatus.get(status) ?? { n: 0, types: [] };
+      entry.n += n;
+      entry.types.push(t);
+      byStatus.set(status, entry);
+    }
+  }
+  const listTypes = (types: string[]) =>
+    types.length <= 2 ? types.join(" and ") : `${types.slice(0, -1).join(", ")}, and ${types[types.length - 1]}`;
+  const statusSummary = Array.from(byStatus.entries())
+    .map(([status, { n, types }]) => `${status.charAt(0).toLowerCase()}${status.slice(1)} for ${n} ${listTypes(types)} nodes`)
+    .join("; ");
 
   const statTiles: { type: keyof typeof counts; description: string }[] = [
     { type: "QUE", description: "Open questions the corpus addresses" },
     { type: "CLM", description: "Generalizations across evidence" },
     { type: "EVD", description: "Single-source observations" },
     { type: "CVT", description: "Caveats qualifying evidence" },
-    { type: "SRC", description: "Source papers reviewed" },
+    { type: "SRC", description: "Source papers included" },
   ];
 
   return (
@@ -20,6 +37,13 @@ export default function HomePage() {
         <h1 className="text-4xl font-semibold leading-[1.1] tracking-[-0.025em] sm:text-5xl">
           How well can AI models evaluate scholarly research?
         </h1>
+        <p className="mt-4 max-w-[65ch] text-sm text-muted-ink">
+          These nodes are AI drafts still under human review. Curation status: {statusSummary}. Check the source paper
+          before relying on a finding.{" "}
+          <Link href="/review" className="text-forest underline">
+            See review status
+          </Link>
+        </p>
         <div className="mt-6 flex flex-wrap gap-3">
           <Link
             href="/graph"
@@ -61,10 +85,11 @@ export default function HomePage() {
 
       <section className="mt-14">
         <h2 className="text-sm font-semibold text-muted-ink">
-          Best-supported claims
+          Claims with the most supporting evidence
         </h2>
         <p className="mt-1 text-sm text-muted-ink">
-          Ranked by number of distinct Evidence nodes citing support.
+          Ranked by the number of distinct supporting EVD nodes, not by study quality. Several EVD nodes can come from the
+          same paper.
         </p>
         <ol className="mt-4 space-y-3">
           {bestSupported.map(({ node, supportCount }, idx) => (

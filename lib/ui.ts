@@ -1,5 +1,13 @@
 import type { NodeType } from "./data";
 
+export const NODE_TYPE_LABELS: Record<NodeType, string> = {
+  QUE: "Question",
+  CLM: "Claim",
+  EVD: "Evidence",
+  CVT: "Caveat",
+  SRC: "Source",
+};
+
 export const NODE_TYPE_COLOR_VAR: Record<NodeType, string> = {
   QUE: "var(--color-node-question)",
   CLM: "var(--color-node-claim)",

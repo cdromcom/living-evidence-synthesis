@@ -67,12 +67,14 @@ export default function NodesExplorer({ nodes }: { nodes: GraphNode[] }) {
           type="search"
           value={query}
           onChange={(e) => setQuery(e.target.value)}
+          aria-label="Search nodes by title or tag"
           placeholder="Search by title or tag…"
           className="w-full max-w-sm rounded-md border border-border bg-card px-3 py-2 text-sm focus:border-forest focus:outline-none focus:ring-1 focus:ring-forest"
         />
         <div className="flex items-center gap-2 text-sm">
-          <label className="text-muted-ink">Sort</label>
+          <label htmlFor="nodes-sort" className="text-muted-ink">Sort</label>
           <select
+            id="nodes-sort"
             value={sortKey}
             onChange={(e) => setSortKey(e.target.value as SortKey)}
             className="rounded-md border border-border bg-card px-2 py-1.5 text-sm"
@@ -88,7 +90,9 @@ export default function NodesExplorer({ nodes }: { nodes: GraphNode[] }) {
         {NODE_TYPE_ORDER.map((t) => (
           <button
             key={t}
+            type="button"
             onClick={() => toggleType(t)}
+            aria-pressed={typeFilter.has(t)}
             className={`rounded-full border px-3 py-1 text-xs font-semibold transition-colors ${
               typeFilter.has(t)
                 ? "border-forest bg-forest text-paper"
@@ -102,6 +106,7 @@ export default function NodesExplorer({ nodes }: { nodes: GraphNode[] }) {
         <select
           value={statusFilter}
           onChange={(e) => setStatusFilter(e.target.value)}
+          aria-label="Filter by curation status"
           className="rounded-full border border-border bg-card px-3 py-1 text-xs"
         >
           <option value="all">All statuses</option>

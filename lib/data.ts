@@ -66,13 +66,8 @@ export function getDegree(id: string): number {
 
 export const NODE_TYPE_ORDER: NodeType[] = ["QUE", "CLM", "EVD", "CVT", "SRC"];
 
-export const NODE_TYPE_LABELS: Record<NodeType, string> = {
-  QUE: "Question",
-  CLM: "Claim",
-  EVD: "Evidence",
-  CVT: "Caveat",
-  SRC: "Source",
-};
+// Lives in lib/ui.ts so client components can use it without importing the graph data.
+export { NODE_TYPE_LABELS } from "./ui";
 
 /**
  * "5Cs" appraisal dimensions, authored as vault frontmatter tags
@@ -661,19 +656,17 @@ export function getCounts(): Record<NodeType, number> {
   return counts;
 }
 
-/** Claims ranked by number of supporting EVD edges (EVD --supports--> CLM). */
+/** Claims ranked by number of distinct EVD nodes that support them (EVD --supports--> CLM); other source types are ignored. */
 export function getBestSupportedClaims(limit = 6) {
-  const supportCounts = new Map<string, number>();
+  const supporters = new Map<string, Set<string>>();
   for (const e of ALL_EDGES) {
-    if (e.type === "supports") {
-      const target = getNodeById(e.to);
-      if (target?.type === "CLM") {
-        supportCounts.set(e.to, (supportCounts.get(e.to) || 0) + 1);
-      }
-    }
+    if (e.type !== "supports") continue;
+    if (getNodeById(e.to)?.type !== "CLM" || getNodeById(e.from)?.type !== "EVD") continue;
+    if (!supporters.has(e.to)) supporters.set(e.to, new Set());
+    supporters.get(e.to)!.add(e.from);
   }
-  return Array.from(supportCounts.entries())
-    .map(([id, count]) => ({ node: getNodeById(id)!, supportCount: count }))
+  return Array.from(supporters.entries())
+    .map(([id, evdIds]) => ({ node: getNodeById(id)!, supportCount: evdIds.size }))
     .filter((x) => x.node)
     .sort((a, b) => b.supportCount - a.supportCount)
     .slice(0, limit);
@@ -785,30 +778,21 @@ export function getStatisticalConsistency(
   return forensics.some((f) => !CLEAN_RESULTS.has(f.result)) ? "issues-found" : "consistent";
 }
 
-export type ReportingComplianceLevel = "low" | "moderate" | "high";
-
-export const REPORTING_COMPLIANCE_LABELS: Record<ReportingComplianceLevel, string> = {
-  low: "Low",
-  moderate: "Moderate",
-  high: "High",
-};
-
-export type ReportingCompliance = { level: ReportingComplianceLevel; pct: number };
+// Reporting compliance is shown as a percentage only, with no low/moderate/high
+// thresholds (JP, 2026-12-12): the site had three conflicting threshold sets.
+export type ReportingCompliance = { pct: number };
 
 function readReportingCompliance(node: Pick<GraphNode, "tags" | "extras">): ReportingCompliance | null {
-  const levelTag = node.tags.find((t) => t.startsWith("tripod-llm/compliance/"));
   const pctRaw = node.extras.tripodLlmPct as string | undefined;
-  if (!levelTag || !pctRaw) return null;
-  const level = levelTag.slice("tripod-llm/compliance/".length) as ReportingComplianceLevel;
+  if (!pctRaw) return null;
   const pct = parseInt(pctRaw, 10);
   if (Number.isNaN(pct)) return null;
-  return { level, pct };
+  return { pct };
 }
 
 /**
  * TRIPOD-LLM reporting-guideline adherence — our own computed measure,
- * hand-scored against the checklist per EVD (tripod-llm/compliance/* tag +
- * tripod_llm_pct field). Checks the node's own tags first (the EVD case),
+ * hand-scored against the checklist per EVD (tripod_llm_pct field). Checks the node's own tags first (the EVD case),
  * then falls back to scanning inbound derivedFrom edges (the SRC case: the
  * score is repeated identically across every EVD derivedFrom the same
  * source — verified consistent across all 27 sources — so the first one
