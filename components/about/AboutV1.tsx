@@ -5,7 +5,6 @@ import Link from "next/link";
 import { ArrowDown, ArrowRight } from "lucide-react";
 import { NODE_TYPE_LABELS, NODE_TYPE_PLURAL } from "@/lib/ui";
 import type { NodeType } from "@/lib/data-shared";
-import { QuestionText } from "@/components/home/shared";
 import type { AboutData } from "./about-data";
 import MiniGraph from "./MiniGraph";
 import { AnnotatedPage, FILL, MethodsAndTools, NextLinks, TypeDefinitions, TypeIcon, fmt } from "./shared";
@@ -72,11 +71,10 @@ export default function AboutV1({ data }: { data: AboutData }) {
     <main id="main-content" tabIndex={-1} className="mx-auto max-w-6xl px-4 pb-24 pt-12 sm:px-6 lg:pt-16">
       <header className="grid items-center gap-12 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)] lg:gap-14">
         <div>
-          <h1 className="text-[34px] font-semibold leading-[1.06] tracking-[-0.03em] text-balance sm:text-[50px] lg:text-[60px]">
-            <QuestionText text={data.question} />
-          </h1>
-          <p className="mt-8 max-w-[32rem] text-[17px] leading-relaxed">
-            LIVES (Living Evidence Synthesis) answers this question from published benchmarks. Every question, claim,
+          {/* The research question is on the home page; here the page keeps a heading for screen readers only (JP, 2026-12-14). */}
+          <h1 className="sr-only">About LIVES</h1>
+          <p className="max-w-[32rem] text-[17px] leading-relaxed">
+            LIVES (Living Evidence Synthesis) answers questions about how well AI models evaluate scholarly work, from published benchmarks. Every question, claim,
             piece of evidence, caveat, and source has its own page.
           </p>
           <NextLinks className="mt-8" />
