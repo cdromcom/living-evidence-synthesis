@@ -16,12 +16,15 @@ export default function PromptDetail({
   srcId,
   inherited = false,
   className = "",
+  bare = false,
 }: {
   /** The Source whose prompts to show. */
   srcId: string;
   /** True when shown on an EVD page, where the prompts belong to its parent. */
   inherited?: boolean;
   className?: string;
+  /** No box: used inside the Tools table on Source pages. */
+  bare?: boolean;
 }) {
   const prompts = promptsFor(srcId);
   const row = PROMPT_TACTICS.find((r) => r.srcId === srcId);
@@ -29,8 +32,8 @@ export default function PromptDetail({
   if (prompts.length === 0 && full.length === 0) return null;
 
   return (
-    <details className={`rounded-md border border-border bg-card ${className}`}>
-      <summary className="flex cursor-pointer list-none items-center gap-2 px-3 py-2 text-xs text-muted-ink transition-colors hover:text-ink">
+    <details className={`${bare ? "" : "rounded-md border border-border bg-card"} ${className}`}>
+      <summary className={`flex cursor-pointer list-none items-center gap-2 ${bare ? "text-forest hover:underline" : "px-3 py-2 text-xs text-muted-ink hover:text-ink"} transition-colors`}>
         <svg
           width="13"
           height="13"
@@ -54,7 +57,7 @@ export default function PromptDetail({
         </span>
       </summary>
 
-      <div className="border-t border-border px-3 pb-3 pt-2">
+      <div className={bare ? "pt-2" : "border-t border-border px-3 pb-3 pt-2"}>
         {inherited && (
           <p className="mb-2 text-xs text-muted-ink">
             Read from{" "}

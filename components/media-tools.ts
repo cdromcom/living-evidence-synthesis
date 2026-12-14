@@ -292,7 +292,8 @@ function wrapSubject(el: HTMLElement, kind: "table" | "image", name: string) {
   scroller.append(el);
   fig.append(toolbar(s, fig, {}), scroller);
   el.addEventListener("click", (e) => {
-    if ((e.target as HTMLElement).closest("a")) return;
+    // Links and controls inside the table (the Prompts disclosure, camera buttons) keep their own click.
+    if ((e.target as HTMLElement).closest("a, button, summary, details")) return;
     openOverlay(s);
   });
   el.classList.add("media-clickable");

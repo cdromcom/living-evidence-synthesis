@@ -148,6 +148,47 @@ function attachGroundingCameras(root: HTMLElement) {
 }
 
 /**
+ * On Source pages the "N prompts reported" disclosure goes into the Methods
+ * Tools table as a row with Type "Prompts" (JP, 2026-12-13), not under the
+ * title. With no Tools table it goes at the end of Methods, under a "Prompts"
+ * label.
+ */
+function movePromptsIntoTools(root: HTMLElement) {
+  const holder = document.getElementById("src-prompts");
+  const block = holder?.firstElementChild;
+  if (!holder || !block) return;
+  const label = Array.from(root.querySelectorAll("p, .field-label, h3, h4")).find((el) => /^Tools\.?:?$/.test((el.textContent || "").trim()));
+  let next = label?.nextElementSibling ?? null;
+  while (next && next.tagName !== "TABLE" && !next.querySelector("table") && next.tagName !== "P") next = next.nextElementSibling;
+  const table = next?.tagName === "TABLE" ? next : next?.querySelector("table");
+  const body = table?.querySelector("tbody");
+  if (body) {
+    const tr = document.createElement("tr");
+    const type = document.createElement("td");
+    type.textContent = "Prompts";
+    const cell = document.createElement("td");
+    cell.append(block);
+    tr.append(type, cell);
+    body.append(tr);
+  } else {
+    const methods = Array.from(root.querySelectorAll("details.accordion-section")).find((d) =>
+      /Methods/.test(d.querySelector(":scope > summary")?.textContent || "")
+    );
+    const target = methods?.querySelector(":scope > .accordion-body");
+    if (!target) {
+      holder.hidden = false;
+      return;
+    }
+    const p = document.createElement("p");
+    const strong = document.createElement("strong");
+    strong.textContent = "Prompts";
+    p.append(strong);
+    target.append(p, block);
+  }
+  holder.remove();
+}
+
+/**
  * On Source pages some Evidence list items are findings with no evidence page
  * of their own (plain bold text, no link). They move into one closed
  * "More findings" list at the end of the section (JP, 2026-12-13).
@@ -245,6 +286,7 @@ export default function NodeArticle({ html }: { html: string }) {
     if (!el) return;
     setupEvidenceSwitches(el);
     tuckUnlinkedFindings(el);
+    movePromptsIntoTools(el);
     attachGroundingCameras(el);
     return enhanceMedia(el);
   }, [html]);

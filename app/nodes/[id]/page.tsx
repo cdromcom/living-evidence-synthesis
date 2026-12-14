@@ -237,8 +237,12 @@ export default async function NodeDetailPage({
           page these are its own; on an Evidence page they come from the paper
           the evidence was read out of, which is the same question a reader has
           when weighing that finding. */}
+      {/* Moved into the Tools table of Methods (Type "Prompts") on load; see
+          movePromptsIntoTools in components/NodeArticle.tsx (JP, 2026-12-13). */}
       {node.type === "SRC" && !hasAtAGlance && (
-        <PromptDetail srcId={node.id} className="mt-3 max-w-full" />
+        <div id="src-prompts" hidden>
+          <PromptDetail srcId={node.id} bare />
+        </div>
       )}
 
       {extraEntries.length > 0 && (
