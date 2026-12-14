@@ -152,19 +152,19 @@ export default function NodesExplorer({
         </span>
       </div>
 
-      <ul className="mt-5 grid gap-2 sm:grid-cols-2">
+      <ul className="mt-6 grid gap-3 sm:grid-cols-2">
         {filtered.map((n) => (
           <li key={n.id}>
             <Link
               href={`/nodes/${n.id}`}
-              className="block rounded-lg border border-border bg-card p-3.5 transition-colors hover:border-forest/40"
+              className="flex h-full flex-col rounded-lg border border-border bg-card p-4 transition-colors hover:border-forest/40"
             >
-              <div className="mb-1.5 flex items-center justify-between gap-2">
+              <div className="mb-2 flex items-center justify-between gap-2">
                 <NodeTypeBadge type={n.type} />
                 <span className="mono text-xs text-muted-ink" title={`${NODE_TYPE_LABELS[n.type]} node ${n.id}`}>{n.id}</span>
               </div>
               <p className="font-medium leading-normal">{n.shortLabel}</p>
-              <div className="mt-2 flex items-center justify-between">
+              <div className="mt-auto flex items-center justify-between pt-3">
                 <StatusBadge status={n.curationStatus} />
                 <span className="text-xs text-muted-ink">
                   {degrees[n.id]} connections
