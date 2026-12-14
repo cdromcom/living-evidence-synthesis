@@ -1531,8 +1531,12 @@ body:has(main.graph-page) > footer { display: none; }
 .prose-node :is(p, .section-note):has(+ .media-table) {
   margin-bottom: var(--space-2);
 }
-.prose-node p:has(+ .media-table) > strong:first-child,
-.prose-node p:has(+ p:has(+ .media-table)) > strong:only-child {
+.prose-node p:has(+ .media-table) > strong:first-child {
+  font-weight: 600;
+}
+/* A group label one line above a table's own label ("Sample" above "Main
+   corpus"). Written apart from the rule above: :has() cannot hold :has(). */
+.prose-node p:has(+ p + .media-table) > strong:only-child {
   font-weight: 600;
 }
 .prose-node :is(p, .section-note):has(+ .media-table) + .media-table {
@@ -1551,4 +1555,209 @@ body:has(main.graph-page) > footer { display: none; }
     padding-left: var(--space-2);
     background: var(--color-paper);
   }
+}
+
+/* Methods fields (JP, 2026-12-13: "awful padding and nesting"). Each field
+   (Design, Population (P), Index test (I) ... Procedure, Test sets) is a
+   block, not a bullet: its bold label is a small heading on its own line,
+   the lead sentence sits under it, and the sub-points are one list with a
+   modest indent. Fields are 24 px apart, label to text 4 px, text to
+   sub-points 8 px, sub-points 4 px apart. Tables keep the text's left edge. */
+.prose-node .accordion-section:has(> summary > [id="methods"]) > .accordion-body > ul:has(> li > strong:first-child, > li > p:first-child > strong:first-child) {
+  list-style: none;
+  padding-left: 0;
+}
+.prose-node .accordion-section:has(> summary > [id="methods"]) > .accordion-body > ul > li:is(:has(> strong:first-child), :has(> p:first-child > strong:first-child)) {
+  margin: var(--space-5) 0 0;
+}
+.prose-node .accordion-section:has(> summary > [id="methods"]) > .accordion-body > ul > li:first-child {
+  margin-top: 0;
+}
+.prose-node .accordion-section:has(> summary > [id="methods"]) > .accordion-body > ul > li > strong:first-child,
+.prose-node .accordion-section:has(> summary > [id="methods"]) > .accordion-body > ul > li > p:first-child > strong:first-child {
+  display: block;
+  margin-bottom: var(--space-1);
+  font-size: var(--fs-secondary);
+  line-height: var(--lh-snug);
+}
+.prose-node .accordion-section:has(> summary > [id="methods"]) > .accordion-body > ul > li > :is(ul, ol) {
+  margin: var(--space-2) 0 0;
+  padding-left: 1.15em;
+}
+.prose-node .accordion-section:has(> summary > [id="methods"]) > .accordion-body > ul > li > :is(ul, ol) > li + li {
+  margin-top: var(--space-1);
+}
+.prose-node .accordion-section:has(> summary > [id="methods"]) > .accordion-body > ul > li > :is(ul, ol) > li::marker {
+  color: var(--color-muted-ink);
+}
+/* Table labels in Methods use the field-label size, so Sample and Tools read
+   as the same level as Population (P) and Index test (I). */
+.prose-node .accordion-section:has(> summary > [id="methods"]) > .accordion-body > p:has(> strong:only-child) {
+  font-size: var(--fs-secondary);
+  line-height: var(--lh-snug);
+}
+/* A table label after a field list starts a new block, 24 px down. */
+.prose-node .accordion-section:has(> summary > [id="methods"]) > .accordion-body > ul + p {
+  margin-top: var(--space-5);
+}
+
+/* ------------------------------------------------------------------------
+   Source-page layout experiments (JP, 2026-12-13), from Methods to the end
+   of the article. ?layout=a|b|c sets data-layout on the article and marks
+   Methods and the sections after it .lay-sec (NodeArticle.tsx, markLayout).
+   Below the widths set here every option falls back to the default single
+   column. Tables never grow past the reading column; they scroll inside.
+   A  Spec sheet: field labels in a left column, rows split by hairlines.
+   B  Grid: Methods fields in two columns, Evidence items in two columns,
+      Claims and Caveats side by side.
+   C  Running head: each section's heading stays in a left column, next to
+      its text, while you scroll through that section.
+   ------------------------------------------------------------------------ */
+.prose-node[data-layout] { container: lay / inline-size; }
+/* The container stops the first box's top margin from collapsing outward. */
+.prose-node[data-layout] > :first-child { margin-top: 0; }
+
+/* A: spec sheet */
+@container lay (min-width: 36rem) {
+  [data-layout="a"] .lay-sec > .accordion-body > ul {
+    max-width: none;
+    margin: var(--space-3) 0 0;
+    padding-left: 0;
+    list-style: none;
+    clear: both;
+  }
+  [data-layout="a"] .lay-sec > .accordion-body > ul > li {
+    position: relative;
+    margin: 0;
+    padding: var(--space-3) 0;
+    border-top: 1px solid var(--color-border);
+  }
+  /* Methods fields: the label hangs in an 11rem column, the text beside it. */
+  [data-layout="a"] .lay-sec[data-sec="methods"] > .accordion-body > ul > li {
+    padding-left: 11rem;
+  }
+  [data-layout="a"] .lay-sec[data-sec="methods"] > .accordion-body > ul > li > strong:first-child,
+  [data-layout="a"] .lay-sec[data-sec="methods"] > .accordion-body > ul > li > p:first-child > strong:first-child {
+    position: absolute;
+    left: 0;
+    top: var(--space-3);
+    width: 10rem;
+    font-size: var(--fs-secondary);
+    line-height: var(--lh-text);
+  }
+  /* A table's label (Sample, Tools, Table 1 ...) takes the same left column. */
+  [data-layout="a"] .lay-sec > .accordion-body > p:has(> strong:first-child):is(:has(+ .media-table), :has(+ p + .media-table)) {
+    float: left;
+    clear: both;
+    width: 10rem;
+    margin: 0;
+    padding-top: calc(var(--space-3) + 1px);
+    font-size: var(--fs-secondary);
+    line-height: var(--lh-snug);
+  }
+  [data-layout="a"] .lay-sec > .accordion-body > p:has(> strong:first-child):has(+ .media-table) + .media-table {
+    position: relative;
+    margin: 0 0 var(--space-3) 11rem;
+    padding-top: var(--space-3);
+    max-width: calc(100% - 11rem);
+  }
+  /* The row's hairline runs under the label column too, as on the field rows. */
+  [data-layout="a"] .lay-sec > .accordion-body > p:has(> strong:first-child):has(+ .media-table) + .media-table::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -11rem;
+    right: 0;
+    border-top: 1px solid var(--color-border);
+  }
+  [data-layout="a"] .lay-sec:not([data-sec="methods"]) > .accordion-body > ul { max-width: var(--measure); }
+  [data-layout="a"] .lay-sec > .accordion-body > p:has(> strong:first-child):has(+ p + .media-table) + p {
+    margin-top: var(--space-3);
+  }
+  [data-layout="a"] .lay-sec > .accordion-body > :is(.media-fig, .mermaid-figure, div, details):not(p + *) { clear: both; }
+}
+@container lay (min-width: 36rem) {
+ @media (hover: hover) {
+  /* The table toolbar shows in the label column, at the table's lower edge. */
+  [data-layout="a"] .lay-sec > .accordion-body > p:has(> strong:first-child):has(+ .media-table) + .media-table > .media-toolbar {
+    position: absolute;
+    right: auto;
+    left: -11rem;
+    top: auto;
+    bottom: 0;
+    width: 10rem;
+    padding: 0;
+    flex-direction: column;
+    align-items: flex-start;
+    background: none;
+  }
+ }
+}
+
+/* B: grid */
+@container lay (min-width: 44rem) {
+  [data-layout="b"] .lay-sec:is([data-sec="methods"], [data-sec="evidence"]) > .accordion-body {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: var(--space-6);
+    align-items: start;
+  }
+  [data-layout="b"] .lay-sec:is([data-sec="methods"], [data-sec="evidence"]) > .accordion-body > * { grid-column: 1 / -1; }
+  [data-layout="b"] .lay-sec:is([data-sec="methods"], [data-sec="evidence"]) > .accordion-body > ul { display: contents; }
+  [data-layout="b"] .lay-sec:is([data-sec="methods"], [data-sec="evidence"]) > .accordion-body > ul > li {
+    grid-column: auto;
+    margin: var(--space-3) 0 0;
+    padding-top: var(--space-3);
+    list-style: none;
+    border-top: 1px solid var(--color-border);
+  }
+  /* Methods: each field's label is the first line of its block. */
+  [data-layout="b"] .lay-sec[data-sec="methods"] > .accordion-body > ul > li {
+    margin-top: var(--space-5);
+  }
+  [data-layout="b"] .lay-sec[data-sec="methods"] > .accordion-body > ul > li:only-child {
+    grid-column: 1 / -1;
+    max-width: var(--measure);
+  }
+  [data-layout="b"] .lay-sec[data-sec="methods"] > .accordion-body > ul > li > strong:first-child,
+  [data-layout="b"] .lay-sec[data-sec="methods"] > .accordion-body > ul > li > p:first-child > strong:first-child {
+    display: block;
+    margin-bottom: var(--space-1);
+  }
+  [data-layout="b"] .lay-sec[data-sec="methods"] > .accordion-body > :is(p, .media-fig) { margin-top: var(--space-5); }
+  [data-layout="b"] .lay-sec[data-sec="methods"] > .accordion-body > p + :is(p, .media-fig) { margin-top: var(--space-2); }
+  /* Claims and Caveats side by side when they are next to each other. */
+  [data-layout="b"] > [data-sec="claims"]:has(+ [data-sec="caveats"]),
+  [data-layout="b"] > [data-sec="claims"] + [data-sec="caveats"] {
+    display: inline-block;
+    vertical-align: top;
+    width: calc(50% - var(--space-6) / 2);
+  }
+  [data-layout="b"] > [data-sec="claims"]:has(+ [data-sec="caveats"]) { margin-right: var(--space-6); }
+  [data-layout="b"] > :is([data-sec="claims"], [data-sec="caveats"]) > .accordion-body > ul { padding-left: 0; list-style: none; }
+  [data-layout="b"] > :is([data-sec="claims"], [data-sec="caveats"]) > .accordion-body > ul > li {
+    margin: 0;
+    padding: var(--space-2) 0;
+    border-top: 1px solid var(--color-border);
+  }
+}
+
+/* C: running head */
+@container lay (min-width: 36rem) {
+  [data-layout="c"] > .lay-sec {
+    display: grid;
+    grid-template-columns: 9.5rem minmax(0, 1fr);
+    column-gap: var(--space-6);
+  }
+  [data-layout="c"] > .lay-sec > summary {
+    grid-column: 1;
+    align-self: start;
+    position: sticky;
+    top: var(--space-4);
+    z-index: 1;
+  }
+  [data-layout="c"] > .lay-sec > summary h2 { font-size: var(--fs-h3); line-height: var(--lh-heading); }
+  [data-layout="c"] > .lay-sec::details-content { grid-column: 2; min-width: 0; }
+  [data-layout="c"] > .lay-sec > .accordion-body > :first-child { margin-top: 0; }
+  [data-layout="c"] > .lay-sec:not([open]) { grid-template-columns: 1fr; }
 }

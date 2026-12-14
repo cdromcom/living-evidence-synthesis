@@ -171,6 +171,25 @@ function tuckUnlinkedFindings(root: HTMLElement) {
 }
 
 /**
+ * Layout experiments for Source pages (JP, 2026-12-13): `?layout=a|b|c` sets
+ * data-layout on the article and marks Methods and every top-level section
+ * after it (.lay-sec, data-sec = its heading id), so globals.css can lay out
+ * that part of the page three ways. No parameter: the default layout.
+ */
+function markLayout(root: HTMLElement) {
+  const layout = new URLSearchParams(window.location.search).get("layout");
+  if (!layout || !["a", "b", "c"].includes(layout)) return;
+  const sections = Array.from(root.querySelectorAll<HTMLDetailsElement>(":scope > details.accordion-section"));
+  const start = sections.findIndex((d) => d.querySelector(":scope > summary > h2#methods"));
+  if (start < 0) return;
+  root.dataset.layout = layout;
+  sections.slice(start).forEach((d) => {
+    d.classList.add("lay-sec");
+    d.dataset.sec = d.querySelector(":scope > summary > h2")?.id ?? "";
+  });
+}
+
+/**
  * Turns each `.evd-switch` (see lib/markdown.ts's evidenceSwitch and
  * questionSwitches) into a tablist, one panel at a time, first panel first:
  * Revised Quote | Original Quote | Original Screenshot on Evidence pages,
@@ -246,6 +265,7 @@ export default function NodeArticle({ html }: { html: string }) {
     setupEvidenceSwitches(el);
     tuckUnlinkedFindings(el);
     attachGroundingCameras(el);
+    markLayout(el);
     return enhanceMedia(el);
   }, [html]);
 
