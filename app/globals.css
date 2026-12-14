@@ -444,6 +444,32 @@ h6 {
 .prose-node a {
   color: var(--color-forest);
 }
+/* Links to other nodes read as body text until pointed at (JP, 2026-12-14):
+   a faint underline marks them, and the purple appears on hover or focus. */
+.prose-node a[href^="/nodes/"] {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, currentColor 35%, transparent);
+  text-underline-offset: 3px;
+}
+.prose-node a[href^="/nodes/"]:hover,
+.prose-node a[href^="/nodes/"]:focus-visible {
+  color: var(--color-forest);
+  text-decoration-color: currentColor;
+}
+/* Key Papers Asking Question: the list of papers in two or three columns. */
+.prose-node ul.key-papers {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr));
+  gap: 0.35rem 1.5rem;
+}
+.prose-node ul.key-papers > li {
+  margin: 0;
+  padding: 0;
+}
 
 .prose-node strong {
   font-weight: 600;
@@ -1389,7 +1415,7 @@ a[data-tip]:hover::after, a[data-tip]:focus-visible::after {
   }
 }
 
-/* Paraphrased Quote | Original Quote | Original Screenshot switch under "Provenance: Quotes" on every node page (JP, 2026-12-14).
+/* Paraphrased Quote | Original Quote | Original Screenshot switch under "Provenance" on every node page (JP, 2026-12-14).
    Before components/NodeArticle.tsx adds the tabs, only the first panel shows.
    data-theme is set by the layout's first script, so without JavaScript all
    three panels stay visible, stacked. Print shows all three too. */

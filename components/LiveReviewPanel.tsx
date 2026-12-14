@@ -16,6 +16,7 @@ export default function LiveReviewPanel() {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
   const [viewMissing, setViewMissing] = useState(false);
+  const [filter, setFilter] = useState<string | null>(null);
 
   useEffect(() => {
     // `loading` is only ever read once the JSX below already knows `session`
@@ -34,11 +35,52 @@ export default function LiveReviewPanel() {
   const nodeIndex = useSearchIndex(reviews.length > 0);
   const nodeById = useMemo(() => new Map(nodeIndex.map((n) => [n.id, n])), [nodeIndex]);
 
+  const counts: Record<string, number> = {};
+  for (const r of reviews) counts[r.verdict] = (counts[r.verdict] ?? 0) + 1;
+  const showCounts = Boolean(session) && !loading && !error;
+
+  // The seven verdicts, each with its meaning; clicking one filters the table (JP, 2026-12-14).
+  const verdictButtons = (
+    <div className="grid gap-2 sm:grid-cols-2 lg:grid-cols-3" role="group" aria-label="Filter reviews by verdict">
+      {VERDICT_VOCAB.map((v) => {
+        const on = filter === v.key;
+        return (
+          <button
+            key={v.key}
+            type="button"
+            aria-pressed={on}
+            disabled={!showCounts}
+            onClick={() => setFilter(on ? null : v.key)}
+            className={`flex items-start gap-3 rounded-lg border px-3 py-2.5 text-left transition-colors disabled:cursor-default ${
+              on ? "border-forest bg-forest/10" : "border-border hover:border-forest/60"
+            }`}
+          >
+            <span
+              aria-hidden
+              className="mono mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full text-xs font-semibold"
+              style={{ backgroundColor: v.color, color: v.textColor }}
+            >
+              {v.symbol}
+            </span>
+            <span className="min-w-0">
+              <span className="block text-sm font-semibold">
+                {v.label}
+                {showCounts && <span className="mono ml-2 font-normal text-muted-ink">{counts[v.key] ?? 0}</span>}
+              </span>
+              <span className="block text-xs text-muted-ink">{v.description}</span>
+            </span>
+          </button>
+        );
+      })}
+    </div>
+  );
+
   if (!supabaseConfigured) {
     return (
-      <p className="mt-2 text-sm text-muted-ink">
-        Live review backend not configured on this deployment.
-      </p>
+      <div className="mt-4 space-y-4">
+        {verdictButtons}
+        <p className="text-sm text-muted-ink">Live review backend not configured on this deployment.</p>
+      </div>
     );
   }
 
@@ -46,49 +88,34 @@ export default function LiveReviewPanel() {
 
   if (!session) {
     return (
-      <p className="mt-2 text-sm text-muted-ink">
-        <Link href="/login?next=/review" className="text-forest">
-          Sign in
-        </Link>{" "}
-        to see live review submissions.
-      </p>
+      <div className="mt-4 space-y-4">
+        {verdictButtons}
+        <p className="text-sm text-muted-ink">
+          <Link href="/login?next=/review" className="text-forest">
+            Sign in
+          </Link>{" "}
+          to see the reviews and filter them by verdict.
+        </p>
+      </div>
     );
   }
 
   if (loading) return <p role="status" className="mt-2 text-sm text-muted-ink">Loading reviews…</p>;
   if (error) return <p role="alert" className="mt-2 text-sm text-destructive">Could not load reviews: {error}</p>;
 
-  const counts: Record<string, number> = {};
-  for (const r of reviews) counts[r.verdict] = (counts[r.verdict] ?? 0) + 1;
+  const shown = filter ? reviews.filter((r) => r.verdict === filter) : reviews;
 
   return (
     <div className="mt-4 space-y-6">
       {viewMissing && (
         <p className="text-sm text-muted-ink">Showing only your own reviews. Everyone’s reviews will appear here once the site’s review list is switched on.</p>
       )}
-      <div className="flex flex-wrap gap-3">
-        {VERDICT_VOCAB.map((v) => (
-          <div
-            key={v.key}
-            className="flex items-center gap-2 rounded-lg border border-border bg-card px-3 py-2"
-          >
-            <span
-              aria-hidden
-              className="mono flex h-6 w-6 items-center justify-center rounded-full text-xs font-semibold"
-              style={{ backgroundColor: v.color, color: v.textColor }}
-            >
-              {v.symbol}
-            </span>
-            <span className="text-sm">
-              <span className="mono font-semibold">{counts[v.key] ?? 0}</span>{" "}
-              <span className="text-muted-ink">{v.label}</span>
-            </span>
-          </div>
-        ))}
-      </div>
+      {verdictButtons}
 
-      {reviews.length === 0 ? (
-        <p className="text-sm text-muted-ink">No reviews submitted yet. Open any node page to be the first.</p>
+      {shown.length === 0 ? (
+        <p className="text-sm text-muted-ink">
+          {reviews.length === 0 ? "No reviews submitted yet. Open any node page to be the first." : "No reviews with this verdict yet."}
+        </p>
       ) : (
         <div className="overflow-x-auto rounded-lg border border-border" tabIndex={0} role="region" aria-label="Live review submissions table">
           <table className="w-full min-w-[600px] border-collapse text-sm">
@@ -110,7 +137,7 @@ export default function LiveReviewPanel() {
               </tr>
             </thead>
             <tbody>
-              {reviews.map((r) => {
+              {shown.map((r) => {
                 const v = VERDICT_VOCAB.find((x) => x.key === r.verdict);
                 const node = nodeById.get(r.node_id);
                 return (

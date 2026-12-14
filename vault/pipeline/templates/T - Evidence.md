@@ -12,7 +12,7 @@ created:
 updated:
 nodeID:
 draftID: # for example E-F1
-title: # the short headline, same as the file name without "EVD - "
+title: # the short headline, same as the file name without "EVD - "; no page or table citation such as "(Table 2, p. 4)" (JP, 2026-12-14)
 summary: # the headline plus the result, for hover tooltips
 source: # "[[sysrev/dgraph/source/<citekey>|<Author year>]]"
 citekey:
@@ -40,7 +40,7 @@ taskType: # written by node_task.py
 
 ## Evidence
 
-<The complete evidence statement in the past tense. Plain paragraph, not a quote and not a callout: the site shows it in the Paraphrased Quote tab of "Provenance: Quotes", next to Original Quote and Original Screenshot. The site hides ## Other Notes and drops each **Caption:** line.>
+<The complete evidence statement in the past tense. Plain paragraph, not a quote and not a callout: the site shows it in the Paraphrased Quote tab of "Provenance", next to Original Quote and Original Screenshot. The site hides ## Other Notes and drops each **Caption:** line.>
 
 > "<verbatim quote>" (<Author>, <year>, p. <N>, <section>)
 

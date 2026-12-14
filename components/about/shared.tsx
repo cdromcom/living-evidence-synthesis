@@ -94,7 +94,7 @@ export function AnnotatedPage({ ex }: { ex: AboutData["example"] }) {
     <>Linked pages open in the right sidebar.</>,
   ];
   return (
-    <div className="max-w-[57.5rem]">
+    <div className="max-w-[69rem]">
       {/* The miniature: outline only, no fill, so it reads as a drawing of a page. */}
       <figure className="relative" aria-label={`Drawing of the page for evidence ${ev.id}`}>
         <div className="rounded-lg border border-border">
@@ -168,7 +168,7 @@ export function NextLinks({ className = "" }: { className?: string }) {
 
 export function MethodsAndTools() {
   return (
-    <details className="border-t border-border pt-5">
+    <details className="pt-5">
       <summary className="cursor-pointer type-h3 font-semibold">Methods and tools</summary>
       <div className="mt-3 max-w-[36em] space-y-3 text-[15px] leading-relaxed text-ink/90 [&_a]:text-forest [&_a]:underline [&_a]:underline-offset-2">
         <p>

@@ -1,5 +1,5 @@
 import { getCurationStatusMatrix, NODE_TYPE_ORDER } from "@/lib/data";
-import { NODE_TYPE_BG_CLASS, VERDICT_VOCAB } from "@/lib/ui";
+import { NODE_TYPE_BG_CLASS } from "@/lib/ui";
 import NodeTypeBadge from "@/components/NodeTypeBadge";
 import LiveReviewPanel from "@/components/LiveReviewPanel";
 
@@ -29,6 +29,10 @@ export default function ReviewPage() {
         <h2 className="type-h2 font-semibold text-ink">
           Live review submissions
         </h2>
+        <p className="mt-1 max-w-[36em] text-sm text-muted-ink">
+          The seven verdicts on every node’s review form: the spec’s five states
+          plus two graded Edit states. Click one to filter the reviews.
+        </p>
         <LiveReviewPanel />
       </section>
 
@@ -99,39 +103,6 @@ export default function ReviewPage() {
         </div>
       </section>
 
-      <section className="mt-10">
-        <h2 className="type-h2 font-semibold text-ink">
-          Review verdict vocabulary
-        </h2>
-        <p className="mt-1 max-w-[36em] text-sm text-muted-ink">
-          The spec’s five-state vocabulary for human review of
-          AI-proposed discourse-node content (extended with two
-          severity-graded Edit states). These are the same options offered on each
-          node’s review form above. The form also offers the accuracy
-          review categories: selection relevancy, fidelity, quote grounding,
-          table or figure grounding, and seven error types.
-        </p>
-        <ul className="mt-4 space-y-2">
-          {VERDICT_VOCAB.map((v) => (
-            <li
-              key={v.key}
-              className="flex items-start gap-3 rounded-lg border border-border bg-card p-3.5"
-            >
-              <span
-                className="mono flex h-7 w-7 shrink-0 items-center justify-center rounded-full text-sm font-semibold"
-                aria-hidden
-                style={{ backgroundColor: v.color, color: v.textColor }}
-              >
-                {v.symbol}
-              </span>
-              <div>
-                <div className="text-sm font-semibold">{v.label}</div>
-                <div className="text-sm text-muted-ink">{v.description}</div>
-              </div>
-            </li>
-          ))}
-        </ul>
-      </section>
     </main>
   );
 }

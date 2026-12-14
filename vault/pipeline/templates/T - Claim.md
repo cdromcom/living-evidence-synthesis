@@ -43,7 +43,7 @@ tripod_llm_pct: # written by node_props.py
 
 ### Snippet: Quote(s) & Screenshots
 
-<!-- The site joins ## Claim (the Paraphrased Quote tab) and this section into one: heading "Provenance: Quotes" with three tabs, Paraphrased Quote | Original Quote | Original Screenshot (JP, 2026-12-14; the same on EVD, CLM, QUE and CVT pages). Keep this heading: write_nodes.py and vault_to_gsheet.py read it. -->
+<!-- The site joins ## Claim (the Paraphrased Quote tab) and this section into one: heading "Provenance" with three tabs, Paraphrased Quote | Original Quote | Original Screenshot (JP, 2026-12-14; the same on EVD, CLM, QUE and CVT pages). Keep this heading: write_nodes.py and vault_to_gsheet.py read it. -->
 
 > [!info] Quotes
 >

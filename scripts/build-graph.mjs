@@ -6,6 +6,8 @@ import fs from "node:fs";
 import path from "node:path";
 import matter from "gray-matter";
 
+// A trailing page citation on an evidence title, e.g. " (Table 2, p. 4)" (JP, 2026-12-14: superfluous and inconsistent).
+const EVD_PAGE_CITE = /\s*\((?:Table|Figure|Fig\.)[^()]*,\s*pp?\.\s*[\d\u2013-]+\)$/;
 const VAULT = path.join(process.cwd(), "vault");
 const OUT = path.join(process.cwd(), "lib", "graph-data.generated.json");
 const ID_MAP = path.join(process.cwd(), "lib", "node-ids.json");
@@ -427,7 +429,9 @@ function rewriteBody(body) {
     // A link without an alias shows the node's name, never the folder path it was written with
     // ([[sysrev/dgraph/evidence/EVD - x]] shows "EVD - x"), whether or not the node has a separate frontmatter title.
     const bare = targetRaw.split("#")[0].split("/").pop();
-    const label = (aliasRaw || (id && (realNameById.get(id) || fileNameById.get(id))) || bare).trim();
+    let label = (aliasRaw || (id && (realNameById.get(id) || fileNameById.get(id))) || bare).trim();
+    // Evidence links drop a trailing page citation such as " (Table 2, p. 4)", as the titles do (JP, 2026-12-14).
+    if (id && id.startsWith("EVD-")) label = label.replace(EVD_PAGE_CITE, "");
     if (id) {
       // A node's `summary` property (written by the pipeline) becomes the link's tooltip text.
       const tip = summaryById.get(id);
@@ -464,6 +468,8 @@ const nodes = rawNodes.map((n) => {
   if (n.type === "EVD") {
     // strip trailing " - @citekey"
     title = title.replace(/\s*-\s*@[^-]+$/, "");
+    // and a trailing page citation such as " (Table 2, p. 4)": the page lives in the quote, not the title (JP, 2026-12-14)
+    title = title.replace(EVD_PAGE_CITE, "");
   }
 
   const curationStatus = mapCurationStatus(fm.NodeFormality, fm.status);
