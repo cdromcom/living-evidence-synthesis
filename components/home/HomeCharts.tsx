@@ -1,7 +1,7 @@
-// Homepage (Option B, JP 2026-12-13): the node counts as one proportional bar,
-// then two small charts built from the graph, links by kind and sources by
-// publication year. Charts are HTML boxes, not scaled SVG, so their text stays
-// at its set size on phones.
+// Homepage (Option B, JP 2026-12-13): the node counts as one proportional bar
+// with each count hung from the left edge of its segment, then sources by
+// publication year as a stacked area chart. Text is HTML, not scaled SVG, so it
+// stays at its set size on phones.
 import Link from "next/link";
 import NodeTypeIcon from "@/components/NodeTypeIcon";
 import { NODE_TYPE_PLURAL } from "@/lib/ui";
@@ -28,18 +28,49 @@ const FILL: Record<NodeType, string> = {
 
 function Composition({ counts }: { counts: HomeData["counts"] }) {
   const total = TYPES.reduce((s, t) => s + counts[t], 0);
+  // Each count hangs from the left edge of its bar segment by a line that
+  // touches the bar. Labels sit on two rows so narrow neighbours do not
+  // overlap and no long line crosses a label: questions, evidence and sources
+  // low, claims and caveats high. A label near the right end sits to the left
+  // of its line. Phones are too narrow for this, so they keep a two-column grid.
+  const marks = TYPES.map((t, i) => {
+    const before = TYPES.slice(0, i).reduce((sum, u) => sum + counts[u], 0);
+    const left = (before / total) * 100;
+    return { t, left, row: t === "CLM" || t === "CVT" ? 0 : 1, flip: left > 82 };
+  });
   return (
     <div>
-      <div className="flex h-4 w-full gap-[3px] overflow-hidden rounded-[3px]" aria-hidden>
-        {TYPES.map((t) => (
-          <div key={t} style={{ flexGrow: counts[t], background: FILL[t] }} />
+      <div className="flex h-4 w-full overflow-hidden rounded-[3px]" aria-hidden>
+        {TYPES.map((t, i) => (
+          <div key={t} style={{ flexGrow: counts[t], background: FILL[t] }} className={i ? "border-l-[3px] border-paper" : ""} />
         ))}
       </div>
-      <ul className="mt-5 grid grid-cols-2 gap-x-6 gap-y-5 sm:grid-cols-5">
+      <ul className="relative hidden h-[164px] sm:block">
+        {marks.map(({ t, left, row, flip }) => (
+          <li key={t} className="absolute top-0" style={flip ? { right: `${100 - left}%` } : { left: `${left}%` }}>
+            <Link
+              href={`/nodes?type=${t}`}
+              className={`group flex ${flip ? "flex-row-reverse text-right" : ""}`}
+            >
+              <span aria-hidden className="block w-[3px] shrink-0" style={{ background: FILL[t], height: row ? 96 : 20 }} />
+              <span className={`block px-2.5 ${row ? "pt-[76px]" : "pt-0"}`}>
+                <span className="block font-heading text-[34px] font-semibold leading-none tabular-nums">{fmt(counts[t])}</span>
+                <span className={`mt-1.5 flex items-center gap-1.5 whitespace-nowrap text-[15px] text-muted-ink group-hover:text-ink group-hover:underline ${flip ? "justify-end" : ""}`}>
+                  <span style={{ color: MARK[t] }} className="inline-flex">
+                    <NodeTypeIcon type={t} />
+                  </span>
+                  {NODE_TYPE_PLURAL[t].toLowerCase()}
+                </span>
+              </span>
+            </Link>
+          </li>
+        ))}
+      </ul>
+      <ul className="mt-5 grid grid-cols-2 gap-x-6 gap-y-5 sm:hidden">
         {TYPES.map((t) => (
           <li key={t}>
             <Link href={`/nodes?type=${t}`} className="group block border-l-[3px] pl-3" style={{ borderColor: FILL[t] }}>
-              <span className="block font-heading text-[34px] font-semibold leading-none tabular-nums">{fmt(counts[t])}</span>
+              <span className="block font-heading text-[30px] font-semibold leading-none tabular-nums">{fmt(counts[t])}</span>
               <span className="mt-1.5 flex items-center gap-1.5 text-[15px] text-muted-ink group-hover:text-ink group-hover:underline">
                 <span style={{ color: MARK[t] }} className="inline-flex">
                   <NodeTypeIcon type={t} />
@@ -50,69 +81,69 @@ function Composition({ counts }: { counts: HomeData["counts"] }) {
           </li>
         ))}
       </ul>
-      <p className="mt-4 text-[15px] text-muted-ink">{fmt(total)} nodes in all.</p>
     </div>
   );
 }
 
-function LinkBars({ links }: { links: HomeData["links"] }) {
-  const rows = [
-    { label: "Caveat qualifies evidence", n: links.qualifies, color: MARK.CVT },
-    { label: "Evidence supports claim", n: links.supports, color: MARK.CLM },
-    { label: "Evidence derived from source", n: links.derivedFrom, color: MARK.SRC },
-  ];
-  const max = Math.max(...rows.map((r) => r.n));
+function SourceYears({ data }: { data: HomeData["sourcesByYear"] }) {
+  const { series, undated } = data;
+  const max = Math.max(...series.map((r) => r.reviewed + r.other));
+  const W = 600;
+  const H = 160;
+  const x = (i: number) => (i / (series.length - 1)) * W;
+  const y = (v: number) => H - (v / max) * H;
+  const lower = series.map((r, i) => `${x(i)},${y(r.reviewed)}`).join(" ");
+  const upper = series.map((r, i) => `${x(i)},${y(r.reviewed + r.other)}`).join(" ");
+  const back = series.map((r, i) => `${x(i)},${y(r.reviewed)}`).reverse().join(" ");
+  const reviewedTotal = series.reduce((s, r) => s + r.reviewed, 0);
+  const otherTotal = series.reduce((s, r) => s + r.other, 0);
   return (
     <figure className="rounded-lg border border-border bg-card p-5">
-      <figcaption>
-        <h3 className="type-h3 font-semibold">Links between nodes</h3>
-      </figcaption>
-      <ul className="mt-4 space-y-3.5">
-        {rows.map((r) => (
-          <li key={r.label}>
-            <div className="flex items-baseline justify-between gap-3 text-[15px]">
-              <span>{r.label}</span>
-              <span className="font-medium tabular-nums">{fmt(r.n)}</span>
-            </div>
-            <div className="mt-1.5 h-2 rounded-full bg-muted-surface">
-              <div className="h-2 rounded-full" style={{ width: `${(r.n / max) * 100}%`, background: r.color }} />
-            </div>
-          </li>
-        ))}
-      </ul>
-    </figure>
-  );
-}
-
-function SourceYears({ rows }: { rows: HomeData["sourcesByYear"] }) {
-  const dated = rows.filter((r) => /^\d{4}$/.test(r.year));
-  const undated = rows.filter((r) => !/^\d{4}$/.test(r.year)).reduce((s, r) => s + r.sources, 0);
-  const max = Math.max(...dated.map((r) => r.sources));
-  return (
-    <figure className="rounded-lg border border-border bg-card p-5">
-      <figcaption>
+      <figcaption className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2">
         <h3 className="type-h3 font-semibold">Sources by publication year</h3>
+        <span className="flex flex-wrap gap-x-4 gap-y-1 text-[14px] text-muted-ink">
+          <span className="flex items-center gap-1.5">
+            <span aria-hidden className="inline-block h-3 w-3 rounded-[2px]" style={{ background: FILL.SRC }} />
+            Peer reviewed ({reviewedTotal})
+          </span>
+          <span className="flex items-center gap-1.5">
+            <span aria-hidden className="inline-block h-3 w-3 rounded-[2px]" style={{ background: FILL.SRC, opacity: 0.4 }} />
+            Preprint or status not reported ({otherTotal})
+          </span>
+        </span>
       </figcaption>
       <div
-        className="mt-4 flex h-24 items-end gap-2"
+        className="relative mt-6 h-40"
         role="img"
-        aria-label={`Sources by year: ${dated.map((r) => `${r.year}, ${r.sources}`).join("; ")}.`}
+        aria-label={`Sources by year: ${series.map((r) => `${r.year}, ${r.reviewed + r.other} (${r.reviewed} peer reviewed)`).join("; ")}.`}
       >
-        {dated.map((r) => (
-          <div key={r.year} className="flex h-full flex-1 flex-col justify-end">
-            <span className="mb-1 text-center text-[12px] tabular-nums text-muted-ink">{r.sources}</span>
-            <div className="rounded-t-[2px]" style={{ height: `${(r.sources / max) * 70}%`, background: MARK.SRC }} />
-          </div>
+        <svg viewBox={`0 0 ${W} ${H}`} preserveAspectRatio="none" className="absolute inset-0 h-full w-full overflow-visible" aria-hidden>
+          <polygon points={`0,${H} ${lower} ${W},${H}`} fill={FILL.SRC} />
+          <polygon points={`${upper} ${back}`} fill={FILL.SRC} fillOpacity={0.4} />
+          <polyline points={upper} fill="none" stroke={MARK.SRC} strokeWidth={2} vectorEffect="non-scaling-stroke" />
+        </svg>
+        {series.map((r, i) => (
+          <span
+            key={r.year}
+            className="absolute -translate-x-1/2 -translate-y-full pb-1 text-[13px] font-medium tabular-nums text-ink"
+            style={{ left: `${(i / (series.length - 1)) * 100}%`, top: `${(y(r.reviewed + r.other) / H) * 100}%` }}
+          >
+            {r.reviewed + r.other}
+          </span>
         ))}
       </div>
-      <div className="flex gap-2 border-t border-ink/60 pt-1.5" aria-hidden>
-        {dated.map((r) => (
-          <span key={r.year} className="flex-1 text-center text-[12px] tabular-nums text-muted-ink">
+      <div className="relative mt-1.5 h-5 border-t border-ink/60" aria-hidden>
+        {series.map((r, i) => (
+          <span key={r.year} className="absolute top-1 -translate-x-1/2 text-[13px] tabular-nums text-muted-ink" style={{ left: `${(i / (series.length - 1)) * 100}%` }}>
             {r.year}
           </span>
         ))}
       </div>
-      {undated > 0 && <p className="mt-2 text-[14px] text-muted-ink">{undated} {undated === 1 ? "source has" : "sources have"} no reported year.</p>}
+      {undated > 0 && (
+        <p className="mt-3 text-[14px] text-muted-ink">
+          {undated} {undated === 1 ? "source has" : "sources have"} no reported year.
+        </p>
+      )}
     </figure>
   );
 }
@@ -139,9 +170,8 @@ export default function HomePageContent({ data }: { data: HomeData }) {
         </div>
       </section>
 
-      <section className="mt-10 grid gap-4 md:grid-cols-2" aria-label="Charts">
-        <LinkBars links={data.links} />
-        <SourceYears rows={data.sourcesByYear} />
+      <section className="mt-6" aria-label="Sources by publication year">
+        <SourceYears data={data.sourcesByYear} />
       </section>
 
       <section className="mt-14" aria-labelledby="claims-b">
