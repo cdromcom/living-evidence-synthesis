@@ -24,31 +24,31 @@ type Stop = { Icon: LucideIcon; n: number; label: string; note: React.ReactNode;
 
 function Journey({ stops }: { stops: Stop[] }) {
   return (
-    <ol className="grid gap-0 lg:grid-cols-4">
+    <ol className="grid gap-0 xl:grid-cols-4">
       {stops.map(({ Icon, n, label, note, action }, i) => (
-        <li key={label} className="relative pb-10 pl-14 lg:pb-0 lg:pl-0 lg:pr-6">
+        <li key={label} className="relative pb-10 pl-14 xl:pb-0 xl:pl-0 xl:pr-6">
           {/* The line to the next stop: down on phones, across on wide screens. */}
           {i < stops.length - 1 && (
             <>
-              <span className="absolute bottom-0 left-[21px] top-12 w-px bg-border lg:hidden" aria-hidden />
-              <span className="absolute left-14 right-2 top-[22px] hidden h-px bg-border lg:block" aria-hidden />
+              <span className="absolute bottom-0 left-[21px] top-12 w-px bg-border xl:hidden" aria-hidden />
+              <span className="absolute left-14 right-2 top-[22px] hidden h-px bg-border xl:block" aria-hidden />
             </>
           )}
-          <span className="absolute left-0 top-0 flex h-11 w-11 items-center justify-center rounded-full border border-forest text-forest lg:static">
+          <span className="absolute left-0 top-0 flex h-11 w-11 items-center justify-center rounded-full border border-forest text-forest xl:static">
             <Icon className="h-5 w-5" aria-hidden />
           </span>
           {action && (
-            <span className="absolute left-14 top-[2px] hidden max-w-[calc(100%-4.5rem)] bg-paper pr-2 text-[13px] leading-tight text-muted-ink lg:block">
+            <span className="absolute left-14 top-[2px] hidden max-w-[calc(100%-4.5rem)] bg-paper pr-2 text-[13px] leading-tight text-muted-ink xl:block">
               {action}
             </span>
           )}
-          <p className="font-heading text-[64px] font-semibold leading-none tracking-[-0.03em] tabular-nums lg:mt-6 lg:text-[88px]">
+          <p className="font-heading text-[64px] font-semibold leading-none tracking-[-0.03em] tabular-nums xl:mt-6 xl:text-[88px]">
             {fmt(n)}
           </p>
           <p className="mt-2 text-[17px] font-medium">{label}</p>
           <div className="mt-1 max-w-[17rem] text-[14px] leading-relaxed text-muted-ink">{note}</div>
           {action && (
-            <p className="mt-4 flex items-center gap-1.5 text-[13px] text-muted-ink lg:hidden">
+            <p className="mt-4 flex items-center gap-1.5 text-[13px] text-muted-ink xl:hidden">
               <ArrowDown className="h-3.5 w-3.5" aria-hidden />
               {action}
             </p>

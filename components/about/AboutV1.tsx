@@ -57,7 +57,7 @@ function Rel({ verb, links, className = "" }: { verb: string; links: number; cla
       <ArrowDown className="h-4 w-4 md:hidden" aria-hidden />
       <span>{verb}</span>
       <span className="hidden items-center md:flex" aria-hidden>
-        <span className="h-px flex-1 bg-muted-ink/50" />
+        <span className="h-px flex-1 bg-muted-ink/75" />
         <ArrowRight className="-ml-1 h-3.5 w-3.5" />
       </span>
       <span className="tabular-nums">{fmt(links)} links</span>
@@ -134,7 +134,7 @@ export default function AboutV1({ data }: { data: AboutData }) {
           <Rel verb="answer" links={links.answers} className="max-md:order-2" />
           <Kind type="QUE" count={counts.QUE} className="max-md:order-2" />
           <div className="flex items-center gap-3 text-[13px] text-muted-ink md:col-start-3 md:flex-col md:gap-1 max-md:order-1 max-md:pl-6">
-            <span className="hidden h-6 w-px bg-muted-ink/50 md:block" aria-hidden />
+            <span className="hidden h-6 w-px bg-muted-ink/75 md:block" aria-hidden />
             <span>comes from</span>
             <span className="tabular-nums">{fmt(links.derivedFrom)} links</span>
           </div>

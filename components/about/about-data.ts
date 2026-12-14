@@ -6,7 +6,7 @@ import { OVERARCHING_RQ } from "@/components/home/home-data";
 
 // The worked example: one claim with its evidence, caveats, source and
 // question. Chosen because it is small enough to draw (4 evidence pages from
-// one paper, 5 caveats, 1 question). Its text and every count come from the data.
+// one paper, 4 caveats, 1 question). Its text and every count come from the data.
 const EXAMPLE_CLAIM = "CLM-146";
 const EXAMPLE_EVIDENCE = "EVD-304";
 
@@ -25,16 +25,21 @@ function countEdges(from: NodeType, type: string, to: NodeType): number {
 }
 
 /** Claim -> question links. The graph build has no edge for these; each
- * question page lists the claims that answer it under "## Supported By". */
+ * question page lists the claims that answer it under "## Supported By" and
+ * "## Refuted By". A claim in either section counts as answering the question. */
 function claimQuestionLinks(): Map<string, Set<string>> {
   const byClaim = new Map<string, Set<string>>();
   for (const n of ALL_NODES) {
     if (n.type !== "QUE") continue;
-    const at = n.bodyMarkdown.indexOf("## Supported By");
-    if (at < 0) continue;
-    for (const m of n.bodyMarkdown.slice(at).matchAll(/\/nodes\/(CLM-\d+)/g)) {
-      if (!byClaim.has(m[1])) byClaim.set(m[1], new Set());
-      byClaim.get(m[1])!.add(n.id);
+    for (const heading of ["## Supported By", "## Refuted By"]) {
+      const at = n.bodyMarkdown.indexOf(heading);
+      if (at < 0) continue;
+      const rest = n.bodyMarkdown.slice(at + heading.length);
+      const end = rest.search(/\n## /);
+      for (const m of (end < 0 ? rest : rest.slice(0, end)).matchAll(/\/nodes\/(CLM-\d+)/g)) {
+        if (!byClaim.has(m[1])) byClaim.set(m[1], new Set());
+        byClaim.get(m[1])!.add(n.id);
+      }
     }
   }
   return byClaim;

@@ -13,11 +13,11 @@ import type { AboutData } from "./about-data";
 export const fmt = (n: number) => n.toLocaleString("en-US");
 
 export const FILL: Record<NodeType, string> = {
-  QUE: "var(--color-node-question)",
-  CLM: "var(--color-node-claim)",
-  EVD: "var(--color-node-evidence)",
-  CVT: "var(--color-node-caveat)",
-  SRC: "var(--color-node-source)",
+  QUE: "var(--color-node-question-fg)",
+  CLM: "var(--color-node-claim-fg)",
+  EVD: "var(--color-node-evidence-fg)",
+  CVT: "var(--color-node-caveat-fg)",
+  SRC: "var(--color-node-source-fg)",
 };
 
 export function TypeIcon({ type, size = 14 }: { type: NodeType; size?: number }) {
@@ -76,7 +76,7 @@ function Marker({ n, className = "" }: { n: number; className?: string }) {
 export function AnnotatedPage({ ex }: { ex: AboutData["example"] }) {
   const ev = ex.evidence;
   const notes: React.ReactNode[] = [
-    <>Every page starts as an Initial AI draft until a person reviews it.</>,
+    <>Evidence pages start as Initial AI draft until a person reviews them.</>,
     <>
       Show Quality Signals <Kbd>Q</Kbd> rates the paper, not the single finding.
     </>,

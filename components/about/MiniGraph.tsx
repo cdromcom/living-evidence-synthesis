@@ -1,9 +1,10 @@
 "use client";
 
-// One real claim and the pages around it, drawn as dots and lines in the node
-// colours. Titles show on hover or keyboard focus only. Columns follow the
-// structure diagram: caveats, evidence, claim, question; the source sits under
-// the evidence. Lines draw in once on load (skipped with reduced motion).
+// One real claim and the pages around it, drawn as dots and lines in the
+// darker -fg node colours, so each dot reaches 3:1 on the page. Titles show
+// on hover or keyboard focus only. Columns follow the structure diagram:
+// caveats, evidence, claim, question; the source sits under the evidence.
+// Lines draw in once on load (skipped with reduced motion).
 import { useState } from "react";
 import NodeTypeIcon from "@/components/NodeTypeIcon";
 import { NODE_TYPE_ICON_VAR, NODE_TYPE_LABELS } from "@/lib/ui";
@@ -19,11 +20,11 @@ const STEP: Record<NodeType, number> = { CVT: 62, EVD: 70, CLM: 0, QUE: 70, SRC:
 // Reveal order, bottom up: source, evidence, claim, question, then caveats.
 const DELAY: Record<NodeType, number> = { SRC: 0, EVD: 0.25, CLM: 0.55, QUE: 0.8, CVT: 1.05 };
 const FILL: Record<NodeType, string> = {
-  QUE: "var(--color-node-question)",
-  CLM: "var(--color-node-claim)",
-  EVD: "var(--color-node-evidence)",
-  CVT: "var(--color-node-caveat)",
-  SRC: "var(--color-node-source)",
+  QUE: "var(--color-node-question-fg)",
+  CLM: "var(--color-node-claim-fg)",
+  EVD: "var(--color-node-evidence-fg)",
+  CVT: "var(--color-node-caveat-fg)",
+  SRC: "var(--color-node-source-fg)",
 };
 
 type Placed = ExampleNode & { x: number; y: number };
@@ -80,7 +81,7 @@ export default function MiniGraph({ nodes, edges }: { nodes: ExampleNode[]; edge
               pathLength={1}
               fill="none"
               stroke={on ? "var(--color-ink)" : "var(--color-muted-ink)"}
-              strokeOpacity={active && !on ? 0.18 : on ? 0.9 : 0.5}
+              strokeOpacity={active && !on ? 0.18 : on ? 0.9 : 0.75}
               strokeWidth={on ? 2 : 1.25}
               className="about-draw"
               style={{ animationDelay: `${delay}s` }}
