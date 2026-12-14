@@ -1,13 +1,25 @@
 ---
 NodeFormality: draft
 human_reviewed: no
-aliases: # the complete long-form statement, "EVD - <statement>". The file name and title are the short headline (the bold sentence after the link in the SRC page).
-title: # short headline, same as the file name without "EVD - "
-summary: # headline plus result, for hover tooltips
+status: "test, not validated"
+aliases:
+  - "EVD - <the complete evidence statement, long form, past tense>"
+evd_tier: # primary | secondary | tertiary (see Spec - EVD tiers)
+evd_tier_reason: # one sentence
+supports_CLM: # links to the claims this evidence supports
+refutes_CLM: # links to the claims this evidence refutes
+created:
+updated:
+nodeID:
+draftID: # for example E-F1
+title: # the short headline, same as the file name without "EVD - "
+summary: # the headline plus the result, for hover tooltips
 source: # "[[sysrev/dgraph/source/<citekey>|<Author year>]]"
 citekey:
 run_id:
 tags:
+  - "dg/evd"
+  - "paper/<citekey>"
 page: # printed page of the quote
 check_detail_check:
 check_decision_model_score:
@@ -15,39 +27,81 @@ check_writing_rules:
 check_review_status:
 drafted_by:
 checked_by:
-evd_tier: # primary | secondary | tertiary (see Spec - EVD tiers)
-evd_tier_reason:
-answers_QUE:
-supports_EVD: # for secondary and tertiary EVDs
-created:
-updated:
-nodeID:
+cssclasses:
+  - dg-node
+appraisal_overall: # written by node_props.py
+tripod_llm_pct: # written by node_props.py
+taskType: # written by node_task.py
 ---
+
+## Source
+
+[[sysrev/dgraph/source/<citekey>|<Author year>]]
+
 ## Evidence
 
-The complete evidence statement (long form), then the quote and screenshot below it.
+<The complete evidence statement in the past tense. Plain paragraph, not a quote and not a callout: the site shows it in the Revised Quote tab.>
 
-> [!Screenshots of key figure/table and/or direct quotes from source that substantiate the evidence statement (e.g., reports of statistical tests, or key quotes from participants), with page numbers.]
+> "<verbatim quote>" (<Author>, <year>, p. <N>, <section>)
+
+> [!grounding]- Grounding screenshot: quote, p. <N>
+> **Caption:** The quote from <Author>, <year>, p. <N>, <section>, highlighted on the page.
+>
+> ![[<citekey>-evd-<draftID>-quote.png]]
+
+> [!grounding]- Grounding screenshot: Table <N>, p. <N>
+> **Caption:** Table <N> of <Author year>, the table that the numbers come from.
+>
+> ![[<citekey>-src-table<N>-p<PDF page>.png]]
 
 ## Methods Context
 
-PICOST mapping: What? = study design, outcome (O), tools or models (I). How? = comparison (C) and procedure. When? = timeframe (T). Who? = population (P). Put each element in its own paragraph inside a callout, and the verbatim quote under it.
-
-> [!info] Add methods details (with associated screenshots/quotes + page numbers) that contextualize how the evidence was produced that help us to understand/evaluate/use it. Specific details vary by methodology, but at a high level we want to know **What** observable measures/data were collected **How** (with what methods, analyses, etc.) from **Who** (which participants, what dataset, what population, etc.)
+> [!info] From the extraction card; the quotes behind these lines are in the extraction sheet, not yet on this page.
 
 ### What?
 
-> [!info] What **observable measures/data** were collected? Be as specific to the measure (not construct!!) as you can. E.g., __"mean pairwise similarity of alternative uses task responses as judged by two Upwork workers"__
+> **Diagnosis of interest:** <D>.
+>
+> **Outcome measured:** <each metric with its value and PDF page>.
+>
+> **Index test (AI system):** <I>.
 
 ### How?
 
-> [!info] How were the measures/data collected (i.e., with what **procedures/analyses/experimental design**)? Note: this can be easy to blur with the "what", and that's ok. Focus on getting the details capture, not getting the classification just right.
+> **Reference test:** <R>.
 
 ### When?
 
-> [!info] **Timeframe (PICOST T).** When were the data collected or the outcome measured (period, follow-up, model versions and dates)? Say "not reported" if the paper does not say. Quote the sentence below the callout.
+> **Timeframe:** <T, or "not reported">.
 
 ### Who?
-> [!info] Who was the data collected from (e.g., which participants in what context, what dataset, etc.)? As a heuristic: what is the population to which this evidence meant to generalize to?
+
+> **Population:** <P>.
 
 ## Other Notes
+
+> [!info] TRIPOD-LLM item 17 (Performance), EVD-specific. For the other items see [[sysrev/dgraph/source/<citekey>#TRIPOD-LLM reporting|the TRIPOD-LLM table of the source page]].
+
+| Measure | Value | Unit | PDF page |
+| --- | --- | --- | --- |
+| <measure> | <value> | <unit> | <page> |
+
+## Caveats
+
+> [!info] Caveats applying to this evidence
+
+- [[sysrev/dgraph/caveats/CVT - <headline>|CVT <draftID> - <complete caveat>]]: <one-line reason>
+
+## Supports Claim(s)
+
+> [!info] Claims this evidence supports (drafted from the paper; verify before citing)
+
+- [[sysrev/dgraph/claims/CLM - <claim>|CLM <draftID> - <claim>]]: <one-line reason>
+
+## Refutes Claim(s)
+
+> [!info] Claims this evidence refutes (drafted from the paper; verify before citing)
+
+- [[sysrev/dgraph/claims/CLM - <claim>|CLM <draftID> - <claim>]]: <one-line reason>
+
+<!-- Leave out Refutes Claim(s) when no claim is refuted. The pipeline adds the AI use footer (call_logger.py footer) and the Properties table (props_table.py) last; the site shows both through the "About this node" line. On the site the Evidence section becomes three tabs: Revised Quote (the statement), Original Quote (the plain > quote), Original Screenshot (the foldable grounding callouts). -->

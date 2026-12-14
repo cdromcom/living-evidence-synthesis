@@ -54,15 +54,22 @@ class Sheet:
     def url(self, tab): return f'https://docs.google.com/spreadsheets/d/{SHEET}/edit?gid={self.ids[tab]}'
 
 
-def push(sh, tab, vals, idcol, ids, ncols, urls):
+def push(sh, tab, vals, idcol, ids, ncols, urls, text_ab=True):
+    import re
+    if text_ab: vals = [[('\'' + str(r[0]) if re.fullmatch(r'\d{4}-\d{2}-\d{2}', str(r[0])) else r[0]), ('\'' + str(r[1]) if len(r) > 1 and re.fullmatch(r'\d{2}:\d{2}', str(r[1])) else (r[1] if len(r) > 1 else ''))] + list(r[2:]) for r in vals]   # JP, 2026-12-09: Date added and Run stay text like the older rows (USER_ENTERED turned them into serial numbers 46365 and 0.79)
     have = {r[0] for r in sh.get(f"'{tab}'!{idcol}2:{idcol}60000") if r}
     if any(i in have for i in ids): print(f'{tab}: some ids are already in the tab, not appended (an earlier attempt did it)'); return False
     rng = sh.append(tab, vals); first = int(''.join(c for c in rng.split('!')[1].split(':')[0] if c.isdigit())); last = first + len(vals) - 1
     sid = sh.ids[tab]; src = {'sheetId': sid, 'startRowIndex': 2, 'endRowIndex': 3, 'startColumnIndex': 0, 'endColumnIndex': ncols}; dst = {'sheetId': sid, 'startRowIndex': first - 1, 'endRowIndex': last, 'startColumnIndex': 0, 'endColumnIndex': ncols}
     sh.batch([{'copyPaste': {'source': src, 'destination': dst, 'pasteType': 'PASTE_FORMAT'}}, {'copyPaste': {'source': src, 'destination': dst, 'pasteType': 'PASTE_DATA_VALIDATION'}}])
+    # JP, 2026-12-09: the newest rows go to the top of the tab (rows 2 and down). A filter that hides values would make the move skip hidden rows, so it is cleared and set again with the same hidden values and a range that covers every data row.
+    bf = next((x.get('basicFilter') for x in sh.S.get(API, params={'fields': 'sheets(properties.sheetId,basicFilter)'}).json()['sheets'] if x['properties']['sheetId'] == sid), None)
+    if bf: sh.batch([{'clearBasicFilter': {'sheetId': sid}}])
+    sh.batch([{'moveDimension': {'source': {'sheetId': sid, 'dimension': 'ROWS', 'startIndex': first - 1, 'endIndex': last}, 'destinationIndex': 1}}])
+    if bf: bf['range']['endRowIndex'] = max(bf['range'].get('endRowIndex', 0), last); sh.batch([{'setBasicFilter': {'filter': bf}}])
     after = [r[0] for r in sh.get(f"'{tab}'!{idcol}2:{idcol}60000") if r]; miss = [i for i in ids if after.count(i) != 1]
     if miss: raise SystemExit(f'{tab}: {len(miss)} source ids not found exactly once after the append, for example {miss[:3]}')
-    print(f'{tab}: {len(vals)} rows added at rows {first} to {last}'); urls.append((tab, sh.url(tab))); return True
+    print(f'{tab}: {len(vals)} rows added (at rows {first} to {last}, then moved to the top, rows 2 to {len(vals) + 1})'); urls.append((tab, sh.url(tab))); return True
 
 
 def main():
@@ -78,7 +85,7 @@ def main():
         for a in pk['appends']:
             rows = [[('' if v is None else v) for v in r] for r in list(wb[a['temp_sheet']].iter_rows(values_only=True))[1:]]
             ok &= push(sh, a['tab'], rows, a['source_id_col'], a['source_ids'], a['columns'], urls)
-    if mr['count']: ok &= push(sh, mr['tab'], mr['values'], mr['source_id_col'], mr['source_ids'], len(mr['values'][0]), urls)
+    if mr['count']: ok &= push(sh, mr['tab'], mr['values'], mr['source_id_col'], mr['source_ids'], len(mr['values'][0]), urls, text_ab=False)
     if not ok: raise SystemExit('some tabs were not appended; nothing confirmed')
     if pk['appends'] or pk['search_rows'] or pk['log_row']: script('daily_candidates.py', 'confirm-all')
     if mr['count']: script('metaror_weekly.py', 'confirm')

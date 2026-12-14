@@ -9,7 +9,7 @@ Stages (one request per paper, or per paper with flagged findings, per stage; th
   1 picost      Gemini 4 Neon reads each PDF and returns PIRD-OT records (P, I, R, D, T, context, metrics) with locators and verbatim spans (prompts/pirdot-v1.md; the stage key and picost.json keep their old names)
   2 spans       local, free: PyMuPDF finds every span, returns bounding boxes, saves highlighted pages, checks that each number is on the page; flags low-confidence,
                 multi-page, scanned and not-found items
-  3 recheck     GPT-6.2 Sol re-extracts the flagged findings independently, without seeing Neon's values (prompts/recheck-v3.md)
+  3 recheck     GPT-6.2 Sol re-extracts the flagged findings from the PDF; since 2026-12-12 it is given each finding's statement and numbers list to know which finding is meant (prompts/recheck-v4.md)
   4 adjudicate  roles.adjudicate (Claude Sonnet 5.5 since 2026-11-27) decides, from the PDF, where Neon and Sol disagree (prompts/adjudicate-v2.md)
   5 checks      decision models score every finding (relevancy, fidelity, quote and table grounding); Sol vision on flagged, low-confidence and 10% sampled crops; Opus on rare disputes
   2b qmerge     (JP, 2026-11-28) question_merges.py proposes merges (EmbeddingGemma 2 candidates, a cheap model's judgement); STOP FOR REVIEW question_merges: the run stops before draft until JP has decided each proposal
@@ -36,6 +36,8 @@ from datetime import datetime, timezone
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import call_logger as cl, llm_batch as L, pdf_pages as pp, lives_stages as S, pirdot as PX
+import transformed_copy as TC
+import table_cells_check as TCC
 import fitz
 
 import config as C
@@ -44,7 +46,7 @@ MAX_PAPERS = LIM['max_papers']; CAP = LIM['cap_usd']; OVERRUN = LIM['overrun_fac
 TOK_PER_PAGE = TOK['per_page_input']   # input tokens per PDF page (measured on the 27 seed PDFs and billed calls)
 MAX_FINDINGS = LIM['worst_case_findings_per_paper']   # planning number for output budgets only; there is no cap on findings (JP, 2026-11-25)
 STAGE_MODEL = {'picost': C.ROLES['extract'], 'recheck': C.ROLES['recheck'], 'adjudicate': C.ROLES['adjudicate']}   # roles in pipeline/config/models.json
-STAGE_PROMPT = {'picost': 'pipeline/prompts/pirdot-v1.md', 'recheck': 'pipeline/prompts/recheck-v3.md', 'adjudicate': 'pipeline/prompts/adjudicate-v2.md'}
+STAGE_PROMPT = {'picost': 'pipeline/prompts/pirdot-v1.md', 'recheck': 'pipeline/prompts/recheck-v4.md', 'adjudicate': 'pipeline/prompts/adjudicate-v2.md'}
 def max_out(stage, n=0):   # n = pages for picost, flagged or disputed findings for recheck and adjudicate
     """Output plus thinking budget (max tokens) per request, from pipeline/config/pipeline.json. Measured on real runs: Neon 27,317 tokens for 10 pages and 12 findings (about 11,000 visible,
     16,000 thinking); Sol about 670 per flagged finding; Opus about 226 per dispute plus a thinking floor (it ran out at 1,450 on one dispute). Beyond 10 pages the picost growth is an extrapolation."""
@@ -174,6 +176,16 @@ def norm_num(v):
 
 
 # ---------------------------------------------------------------- requests per stage
+def recheck_line(f, pages):
+    """One finding of a recheck request (prompts/recheck-v4.md; JP, 2026-12-12): id, the first reader's statement, its metrics (PX.metrics_text), its numbers list
+    (value, table or figure, row, column, PDF page) and the pages to look at. Before v4 only the metrics were sent; for 36 of 134 findings rechecked in the
+    numbers redo of 2026-12-12 they were 'Not reported', and all 22 'not found' answers came from those (Shereefdeen 2025 EVD F24, Woelfle 2024 EVD F1).
+    The fixed instructions are the system prompt, sent before the PDF and this text, so a provider's prompt cache can reuse them when they are long enough (OpenAI needs 1,024 tokens; recheck-v4 is about 800, so 0 were cached in numbers redo 2). Statement and numbers list are sent whole."""
+    ns = [{k: n.get(k) for k in ('value', 'unit', 'table_or_figure', 'row', 'column', 'pdf_page') if n.get(k) not in (None, '')} for n in f.get('numbers', [])]
+    return (f"- {f['id']}: statement: {f.get('statement', '')}; metrics: {PX.metrics_text(f)[:200]}; numbers: {json.dumps(ns, ensure_ascii=False)}; "
+            f"section: {f.get('section', '')}; look at PDF pages {pages}")
+
+
 def build(stage, M, run):
     P = M.m['papers']; reqs = []; system = (VAULT / STAGE_PROMPT[stage]).read_text(encoding='utf-8')
     q = f"\nReview-level question (context only; the paper's own questions come first): {M.m['question']}\n" if M.m.get('question') else ''
@@ -190,7 +202,7 @@ def build(stage, M, run):
             for f in ps['findings']:
                 if f['id'] in fl:
                     pages = sorted({s.get('pdf_page') for s in f.get('spans', []) if s.get('pdf_page')} | {n.get('pdf_page') for n in f.get('numbers', []) if n.get('pdf_page')})
-                    lines.append(f"- {f['id']}: metrics: {PX.metrics_text(f)[:200]}; section: {f.get('section', '')}; look at PDF pages {pages}")
+                    lines.append(recheck_line(f, pages))
             pgs = sorted({s.get('pdf_page') for f in ps['findings'] if f['id'] in fl for s in f.get('spans', [])} | {n.get('pdf_page') for f in ps['findings'] if f['id'] in fl for n in f.get('numbers', [])}); sp, keep = slice_pdf(ex(p['pdf']), pgs, str(run / ck / 'slice_recheck.pdf'))
             reqs.append(L.Req(f'{ck}__recheck', STAGE_MODEL[stage], f"Pages: give every page as the PDF page (position in the file, first page = 1), never a printed page number. {excerpt_note(keep)}\nFindings to extract independently:\n" + '\n'.join(lines), system, sp, 'high', max_out('recheck', len(fl))))
         elif stage == 'adjudicate':
@@ -263,6 +275,7 @@ def stage_spans(M, run):
         if p.get('failed') or 'picost' not in p.get('stages', {}): continue
         out = run / ck; hl = out / 'highlights'; hl.mkdir(parents=True, exist_ok=True); ps = json.loads((out / 'picost.json').read_text()); doc = fitz.open(ex(p['pdf'])); flagged = {}; total = miss = 0; ptxt = ' '.join(pp.norm(pp.page_text(doc[i])) for i in range(len(doc)))
         pmap = p['preflight']['page_map']
+        TCC._CACHE.clear(); tc = TC.load(ck, p)   # cell-check cache is keyed by id(doc), which a new document can reuse; transformed copy (plan step A4, JP, 2026-12-11): a quote or number missing from the PDF text layer counts as found if the copy has it; None when the paper has no copy for this PDF, and then nothing below changes
         for f in ps.get('findings', []):
             repair_and_fix_pages(f, doc, pmap)
             why = []; regs = {}
@@ -275,6 +288,10 @@ def stage_spans(M, run):
             for k, s in enumerate(f.get('spans', [])):
                 total += 1; r = pp.find_quote(doc, s.get('text', ''))
                 s['found'] = r['found']; s['pages_found'] = r['pages']
+                if not r['found'] and tc and TC.find_quote(tc, s.get('text', ''))['found']:   # only the transformed copy has it: found, page from the A3 map, flag found_in_transformed_copy_only
+                    tq = TC.find_quote(tc, s['text'], hint_page=s.get('pdf_page')); s['found'] = True; s['found_in'] = 'transformed_copy_only'; s['pages_found'] = tq['pages']; why.append('found_in_transformed_copy_only')
+                    if tq['pages'] and s.get('pdf_page') not in tq['pages']: s['model_pdf_page'] = s.get('pdf_page'); s['pdf_page'] = tq['pages'][0]; s['printed_page'] = {e['pdf']: e['printed'] for e in pmap}.get(s['pdf_page']); s['page_corrected'] = True
+                    continue
                 if not r['found']: miss += 1; why.append('span_not_found'); continue
                 page = doc[r['pages'][0] - 1]; rects = pp.locate_rects(page, s['text']); s['bbox'] = [[round(x, 1) for x in (q.x0, q.y0, q.x1, q.y1)] for q in rects]
                 if rects: regs.setdefault(r['pages'][0], []).extend(s['bbox'])
@@ -286,12 +303,28 @@ def stage_spans(M, run):
                 m = pp.merge_regions(ex(p['pdf']), sorted(regs.items()), str(hl / f"{f['id']}_merged_p{'-'.join(map(str, sorted(regs)))}.png"), dpi=150); f['merged_screenshot'] = Path(m['out']).name if m.get('ok') else None
             for n in f.get('numbers', []):   # loosened (JP, 2026-11-25): look at each number inside the value, ignore single digits, and flag only if fewer than half of them are anywhere in the PDF text
                 toks = [t for t in re.findall(r'\d+(?:[.,]\d+)?', str(n.get('value', ''))) if len(re.sub(r'\D', '', t)) >= 2]
-                if toks and sum(1 for t in toks if pp.norm(t) in ptxt) / len(toks) < 0.5: why.append('number_not_in_pdf_text')
+                kind, _lab = TCC.label_kind(n.get('table_or_figure'))
+                for k_ in ('image_check', 'figure_value', 'cell_match', 'cell_text', 'cell_check', 'found_elsewhere', 'statement_check', 'image_check_result'): n.pop(k_, None)   # a rerun (numbers redo) starts from a clean entry
+                nc = TCC.non_cell_label(n) if kind else None
+                if nc:   # a caption, header, footnote, total, 'all rows' or 'not reported' label, or no row and no column (JP, 2026-12-12; the rule is table_cells_check.non_cell_label): no cell check, no image check; the statement check (stage 9, numbers_on_pages.check) looks for the value on the cited pages
+                    n['statement_check'] = nc
+                    if toks and sum(1 for t in toks if pp.norm(t) in ptxt) / len(toks) < 0.5 and not (tc and sum(1 for t in toks if pp.norm(t) in ptxt or TC.number_pages(tc, t) is not None) / len(toks) >= 0.5): why.append('number_not_in_pdf_text')
+                    continue
+                if toks and sum(1 for t in toks if pp.norm(t) in ptxt) / len(toks) < 0.5:
+                    if tc and sum(1 for t in toks if pp.norm(t) in ptxt or TC.number_pages(tc, t) is not None) / len(toks) >= 0.5:
+                        n['found_in'] = 'transformed_copy_only'; n['transformed_copy_pages'] = sorted({x for t in toks for x in (TC.number_pages(tc, t) or [])}); why.append('found_in_transformed_copy_only')
+                    elif kind == 'figure': n['figure_value'] = True; n['image_check'] = 'figure'; why.append('figure_value')   # change 4 (JP, 2026-12-11): a value read off a figure is not in a text layer by nature; stage 9 looks for it on the whole-figure crop (numbers_on_pages.image_check)
+                    else: why.append('number_not_in_pdf_text')
+                if kind == 'table':   # changes 1 and 2 (JP, 2026-12-11): the named cell of the named table, in the PDF, else in the transformed copy's table with the same label
+                    cc = TCC.cell_check(doc, n, tc); n['cell_match'] = cc['match']; n['cell_text'] = cc.get('cell'); n['cell_check'] = {k: v for k, v in cc.items() if k != 'cell'}
+                    if cc['match'] is False: n['found_elsewhere'] = bool(toks) and all(pp.norm(t) in ptxt for t in toks); why.append('number_not_in_named_cell')
+                    if cc['match'] == 'not_located': why.append('table_cell_not_located')   # visible flag (JP, 2026-12-12): the named row or column was not found, so the cell was not checked
+                    if cc['match'] is not True: n['image_check'] = 'table'   # JP addition, 2026-12-11: what the cell lookup leaves goes to the Liquid check on the whole-table crop in stage 9
             gaps = numbers_list_gaps(f); f['numbers_list_gaps'] = gaps
             if gaps['missing']: why.append('number_not_in_numbers_list')
             if gaps['no_location']: why.append('numbers_list_entry_without_location')
             f['flags'] = sorted(set(why))
-            if why: flagged[f['id']] = f['flags']
+            if why: flagged[f['id']] = f['flags']   # every flag, found_in_transformed_copy_only included, still sends the finding to the recheck stage (2026-12-11: kept as before until JP decides otherwise)
         qmiss = 0
         for kind, key_ in (('questions', 'original_wording'), ('claims', None), ('caveats', None)):   # the quotes behind the questions, claims and caveats must be in the PDF too
             for it in ps.get(kind, []):
@@ -303,7 +336,10 @@ def stage_spans(M, run):
                         r_ = pp.find_quote(doc, rep['text']); it['match'] = 'repaired'; it['text_model'] = qt
                         if key_: it[key_] = rep['text']
                         else: (it.get('span') or {})['text'] = rep['text']
-                if r_['found'] and it['match'] != 'repaired': it['match'] = pp.match_level(doc, it.get(key_) if key_ else it['span']['text'], r_['pages'][:1])
+                if qt and not r_['found'] and tc:
+                    tq = TC.find_quote(tc, it.get(key_) if key_ else (it.get('span') or {}).get('text', ''))
+                    if tq['found']: r_ = {'found': True, 'pages': tq['pages']}; it['match'] = 'transformed_copy_only'; it['found_in'] = 'transformed_copy_only'
+                if r_['found'] and it['match'] not in ('repaired', 'transformed_copy_only'): it['match'] = pp.match_level(doc, it.get(key_) if key_ else it['span']['text'], r_['pages'][:1])
                 it['found'] = bool(r_['found']); qmiss += 0 if it['found'] else 1
                 pgq = it.get('pdf_page') or (it.get('span') or {}).get('pdf_page') or (r_['pages'][0] if r_['pages'] else None)
                 if pgq: it['pdf_page'] = pgq; it['printed_page'] = {e['pdf']: e['printed'] for e in pmap}.get(pgq, it.get('printed_page'))
@@ -339,9 +375,10 @@ def run_stage(stage, M, mode):
     if job['id'] != 'standard' and not strag and L.poll_batch(job) == 'failed': raise Halt(f"stage {stage}: batch job {job['id']} failed or expired")
     first = {k: L.Res(**v) for k, v in job['results'].items()} if job['id'] == 'standard' else L.fetch_batch(job)
     results = S.cutoff_ladder(M, stage, reqs, first, mode)   # JP, 2026-11-27: a cut-off request is retried at medium effort, then in standard mode; the retries are paid and logged by their own stages (<stage>_cut1, <stage>_cut2)
-    actual = 0.0; failed = 0; held = 0
+    actual = 0.0; failed = 0; held = 0; toks = {'tokens_in': 0, 'tokens_out': 0, 'cached_tokens': 0}
     for r in reqs:
         x = first[r.id]; ck = r.id.split('__')[0]; c = L.cost(r.model, x.tin, x.tout, batch); actual += c   # cost of the first round only
+        toks['tokens_in'] += x.tin; toks['tokens_out'] += x.tout; toks['cached_tokens'] += x.cache_read   # cached_tokens: input tokens the provider says it served from its prompt cache (counted in tokens_in at the full price)
         cl.record(M.m['run_id'], stage, r.model, STAGE_PROMPT[stage], provider=L.provider_of(r.model), citekey=ck, effort=r.effort, tokens_in=x.tin, tokens_out=x.tout, latency_s=None, output_text=x.text or None, notes=f"mode={mode}; cost_usd={c:.4f}; finish={x.finish}; err={x.err}")
         p = M.m['papers'][ck]; x = results[r.id]   # the result after the ladder
         try:
@@ -359,7 +396,7 @@ def run_stage(stage, M, mode):
         except Exception as e:
             if str(x.err).startswith('needs JP'): held += 1; p['needs_jp'] = True; p['failed'] = f'needs JP: {stage} output cut off after every retry ({x.finish})'; M.event(f"[{ck}] {stage}: {p['failed']}")   # recoverable by JP: not counted as a failed paper
             else: failed += 1; p['failed'] = f'{stage}: {str(e)[:200]}'; M.event(f"[{ck}] {stage} did not complete: {p['failed']}")
-    M.m['spent_usd'] = round(M.m['spent_usd'] + actual, 4); st.update(status='done', actual_usd=round(actual, 4), ended=now(), failed=failed, needs_jp=held); M.save()
+    M.m['spent_usd'] = round(M.m['spent_usd'] + actual, 4); st.update(status='done', actual_usd=round(actual, 4), ended=now(), failed=failed, needs_jp=held, **toks); M.save()
     M.event(f"stage {stage}: done, actual ${actual:.3f} (expected ${expected:.3f}); total spent ${M.m['spent_usd']:.2f} of ${M.m['cap_usd']:.2f}")
     if M.m['spent_usd'] > M.m['cap_usd']: raise Halt('spend passed the cap')
     if actual > OVERRUN * expected: raise Halt(f'stage {stage} cost ${actual:.2f}, more than {OVERRUN}x its expected ${expected:.2f}')

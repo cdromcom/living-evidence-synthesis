@@ -1,43 +1,81 @@
 ---
 NodeFormality: draft
 human_reviewed: no
+status: "test, not validated"
 TruthValue: 0.5 # placeholder until a human rates the claim; do not read it as a rating
-aliases: # "CLM - <statement>" (the file name and title are the same statement, 10 to 200 characters)
+aliases:
+  - "CLM - <statement>" # the file name and title are the same statement, 10 to 200 characters
+supports_QUE: # links to the questions this claim supports
+refutes_QUE: # links to the questions this claim refutes
 created:
 updated:
 nodeID:
-title: # EVD and CVT: the short headline (also the file name); CLM and QUE: the statement itself (a CLM is more general than its EVDs: general subject first, a name may follow as "like X"; JP, 2026-12-05)
+draftID: # for example C-C1
+title: # the statement itself, general present tense; general subject first, a name may follow as "like X" (JP, 2026-12-05)
 summary: # one or two sentences for hover tooltips
 source: # "[[sysrev/dgraph/source/<citekey>|<Author year>]]"
 citekey:
 run_id:
 tags:
+  - "dg/clm"
+  - "paper/<citekey>"
+page:
 check_detail_check:
-check_decision_model_score:
 check_writing_rules:
 check_review_status:
 drafted_by:
 checked_by:
-page:
+cssclasses:
+  - dg-node
+appraisal_overall: # written by node_props.py
+tripod_llm_pct: # written by node_props.py
 ---
+
 ## Claim
 
-The complete claim statement.
+<The claim statement. When it repeats the title word for word the site leaves this section out.>
 
 ### Key Papers Making This Claim
 
 > [!info] Papers
+>
+> [[sysrev/dgraph/source/<citekey>|<Author year>]]
 
 ### Snippet: Quote(s) & Screenshots
 
 > [!info] Quotes
+>
+> "<verbatim quote>" (<Author>, <year>, p. <N>, <section>)
+
+> [!grounding]- Grounding screenshot: quote, p. <N>
+> **Caption:** The quote from <Author>, <year>, p. <N>, <section>, highlighted on the page.
+>
+> ![[<citekey>-clm-<draftID>-quote.png]]
 
 ### Supporting Evidence
 
-> [!info] EVDs that support the claim, from the cited paper
+> [!info] EVDs from the cited paper (drafted from the paper; verify before citing)
 
-### Answers Question(s)
+- [[sysrev/dgraph/evidence/EVD - <headline>|EVD <draftID> · <headline>]]: <one-line reason>
+
+### Refuting Evidence
+
+> [!info] EVDs from the cited paper that count against this claim (drafted from the paper; verify before citing)
+
+- [[sysrev/dgraph/evidence/EVD - <headline>|EVD <draftID> · <headline>]]: <one-line reason>
+
+### Supports Question(s)
+
+- [[sysrev/dgraph/questions/QUE - <question>|QUE <draftID> - <question>]]: <one-line reason>
+
+### Refutes Question(s)
+
+- [[sysrev/dgraph/questions/QUE - <question>|QUE <draftID> - <question>]]: <one-line reason>
 
 ### Caveats
 
 > [!info] Caveats that apply to the evidence under this claim
+
+- [[sysrev/dgraph/caveats/CVT - <headline>|CVT <draftID> - <complete caveat>]]
+
+<!-- Leave out Refuting Evidence, Supports Question(s), or Refutes Question(s) when empty. The site shows each H3 here as its own section; Claim, Snippet, Supporting Evidence, and Refuting Evidence start open. -->

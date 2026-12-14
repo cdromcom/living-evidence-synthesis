@@ -179,6 +179,28 @@ def image_question(x, text):
     return 'TEXT A:\n' + a, INTRO + (INS_CLM.replace('the passage', 'the highlighted passage') if x['ntype'] == 'CLM' else INS_CVT.replace('the passage', 'the highlighted passage'))
 
 
+def block_crop(M, x, cache, out_dir=None):
+    """Whole table or figure behind a QUOTE item ('F3 quote 2'), for Liquid's screenshot check (JP, 2026-12-11): a tight quote crop hides the rest of the
+    table, so a digit comparison on a table row could not see the column headers or neighbouring rows. When the quote sits in a table or figure (or is its
+    caption), the crop is the whole block with its caption and the quote still highlighted (pdf_pages.crop_quote whole_block=True), written to
+    <paper>/block_crops/ (or out_dir). Returns the PNG path, or None for a quote in ordinary text (the quote crop is used then)."""
+    m = re.match(r'(\S+) quote (\d+)$', x['nid'])
+    if x['ntype'] != 'QUOTE' or not m: return None
+    ck = x['paper']; p = M.m['papers'][ck]
+    if ck not in cache: f_ = M.dir / ck / 'picost.json'; cache[ck] = {f['id']: f for f in json.loads(f_.read_text(encoding='utf-8')).get('findings', [])} if f_.exists() else {}
+    f = cache[ck].get(m.group(1)); k = int(m.group(2))
+    if not f or k > len(f.get('spans', [])): return None
+    s = f['spans'][k - 1]; pdf = S.ex(p['pdf']); doc = fitz.open(pdf)
+    try:
+        w = s['text'].split(); tb = pp.text_between(doc, ' '.join(w[:8]), ' '.join(w[-8:]), s.get('pdf_page')); raw = tb['raw'] if tb else s['text']
+        out = Path(out_dir) if out_dir else M.dir / ck / 'block_crops'; out.mkdir(parents=True, exist_ok=True); path = out / f"{f['id']}_s{k}.png"
+        r = pp.crop_quote(doc, raw, str(path), kind='EVD', whole_block=True)
+    finally: doc.close()
+    if r.get('ok') and r.get('block'): return str(path)
+    if path.exists(): path.unlink()   # an ordinary quote crop: the stage's own quote crop is used instead
+    return None
+
+
 def add_image_scores(M):
     """Second verifier on every item that has a screenshot: Liquid d1.2-ultra looks at the image (JP, 2026-11-26). PIRD-OT slots and QUE rewordings are skipped (the screenshot shows one quote, not the Methods page or the reframing)."""
     f_ = M.dir / 'verification.json'
@@ -193,10 +215,14 @@ def add_image_scores(M):
             base = x['nid'].split()[0]; d = M.dir / x['paper'] / 'quote_crops'; k = {'Q': 'questions', 'C': 'claims', 'V': 'caveats'}.get(base[0])
             c = d / f'{base}_{k[0]}.png' if k else None; crop = str(c) if c and c.exists() else None; x['crop'] = crop
         if crop and Path(crop).exists(): todo.append(x)
+    cache = {}
+    for x in todo:   # a quote in a table or figure is shown whole, with its caption (JP, 2026-12-11)
+        try: x['crop_block'] = block_crop(M, x, cache)
+        except (FileNotFoundError, RuntimeError): x['crop_block'] = None   # the PDF has moved or does not open: the quote crop is used
     def run(x):
         state, q = image_question(x, x['text'])
         if x['ntype'] in ('CLM', 'CVT'): state = 'TEXT A:\n' + x['text']
-        r, e = dm.decide('liquid', state, {'ok': dm.noul(q)}, images=[x['crop']]); return (r or {}).get('answers', {}).get('ok', {}).get('noul')
+        r, e = dm.decide('liquid', state, {'ok': dm.noul(q)}, images=[x.get('crop_block') or x['crop']]); return (r or {}).get('answers', {}).get('ok', {}).get('noul')
     with cf.ThreadPoolExecutor(6) as ex_: res = list(ex_.map(run, todo))
     for x, sc in zip(todo, res):
         x['scores'].pop('liquid_image', None); x.pop('liquid_image_untested', None)

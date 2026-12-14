@@ -15,11 +15,13 @@ extend the discourse graph directly:
 4. Every node carries a `human_reviewed` field (`yes`/`no`) in its frontmatter,
    so you can tell AI-drafted nodes from human-checked ones.
 
-The vault has two parent folders: `vault/sysrev/` holds the systematic-review content
-(the discourse-graph nodes under `dgraph/`: questions, claims, evidence and its `Attachments/`,
-caveats, source; plus indexes, picost, reference) and `vault/pipeline/` holds the meta content about how the review is built and
-published (skills, templates, scripts, logs, legal, misc). Only `vault/Welcome.md` sits at
-the vault root.
+The vault has two parent folders: `vault/sysrev/` contains the systematic-review content
+(the discourse-graph nodes under `dgraph/`: questions, claims, evidence, caveats, and source,
+whose `src-attachments/` folder has the screenshot crops; plus indexes, picost, pirdot, and
+reference) and `vault/pipeline/` contains the meta content about how the review is built and
+published (skills, templates, scripts, logs, legal, misc). The vault root also has
+`Welcome.md`, the working logs `Log.md` and `LOG-batch03.md`, `TODO-JP.md`, and a `source/`
+folder with one older SRC file.
 
 Curation scripts and audit reports are in `vault/pipeline/scripts/` and `vault/pipeline/misc/`.
 The screening data for the underlying systematic review is in `data/` (see
@@ -43,9 +45,20 @@ the vault change and the regenerated JSON together.
 Note: `vault/sysrev/dgraph/source/pdfs/` (the full source paper PDFs) is deliberately
 excluded from this repo; publishing entire copyrighted articles publicly
 isn't something this project does. The embedded screenshot crops of
-individual tables/figures inside node markdown files are committed, under
-`vault/**/Attachments/`. Next only serves `public/`, so
+individual tables and figures inside node markdown files are committed, under
+`vault/` (mostly `vault/sysrev/dgraph/source/src-attachments/`). Next only serves `public/`, so
 `scripts/sync-attachments.mjs` (run from `preflight`, i.e. before both `dev`
 and `build`) copies the referenced crops into `public/vault-img/`, which is
-gitignored — the originals stay in the vault and the repo does not carry two
+gitignored; the originals stay in the vault and the repo does not carry two
 copies. It also prints any embed whose file is missing.
+
+### Design guides
+
+- [`docs/design/look-and-feel.md`](design/look-and-feel.md) is the guide to
+  reproduce the site's look, feel, and UX.
+- [`docs/design/readability-rules-2026-12-13.md`](design/readability-rules-2026-12-13.md)
+  lists the readability and hierarchy rules behind the type scale, each with
+  its source and page.
+- [Architecture](architecture.md) summarises the pages and the look;
+  [Rendering and prompts](rendering-and-prompts.md) and
+  [Source pages](source-pages.md) describe the node pages.

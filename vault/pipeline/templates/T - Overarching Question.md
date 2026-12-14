@@ -9,6 +9,8 @@ nodeID:
 title: # the short wording, ending with a question mark
 summary: # the short wording plus one sentence saying every paper question is a sub-question of this one
 source: # the project authors (no paper states this question)
+cssclasses:
+  - dg-node
 tags:
   - "dg/que"
   - "overarching-rq"

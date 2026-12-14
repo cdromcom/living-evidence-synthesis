@@ -65,6 +65,9 @@ def run_code_checks(M, log=print):
             else:
                 import ai_writing; items.append(ai_writing.item(pg_pdf, load_store().get('papers', {}).get(key, {}).get('provenance', [])))
         except Exception as e: items.append({'id': 'ai-writing', 'label': 'AI-writing check', 'tool': 'Pangram', 'status': 'unavailable', 'result': 'The AI-writing check could not run.', 'detail': f'{type(e).__name__}: {e}'[:200], 'url': '', 'checked_utc': now(), 'http_status': None, 'response_sha256': None, 'data': {}})
+        try:   # JP, 2026-12-10: the reuse license of every paper (is a public screenshot allowed?), from official pages first; the result never stops the run
+            import paper_license as PLX; items.append(PLX.provenance_item(PLX.lookup(key, rm.get('doi') or '', rm.get('title') or meta.get('title') or '', [rm.get('first_author')] if rm.get('first_author') else [], rm.get('year') or meta.get('year') or '', pdf)))
+        except Exception as e: items.append({'id': 'license', 'label': 'Reuse license for screenshots', 'tool': 'paper_license.py', 'status': 'unavailable', 'result': 'The license check could not run.', 'detail': f'{type(e).__name__}: {e}'[:200], 'url': '', 'checked_utc': now(), 'http_status': None})
         try: items.append(stat_item(pdf))
         except Exception as e: items.append({'id': 'stat-checks', 'label': 'Statistical accuracy (scripted)', 'tool': 'stat_checks.py', 'status': 'unavailable', 'result': 'The statistics checks could not run.', 'detail': f'{type(e).__name__}: {e}'[:300], 'url': '', 'checked_utc': now(), 'http_status': None})
         try:   # JP, 2026-11-28: every scripted row gets grounding quotes (sentence from the PDF, text read from the checked source); built from the items above, no model call
