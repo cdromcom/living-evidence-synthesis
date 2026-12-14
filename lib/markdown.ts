@@ -704,10 +704,10 @@ function switchPanel(name: string, inner: string): string {
 }
 
 /**
- * The one provenance section every node type uses (JP, 2026-12-14): heading "Provenance: Quotes" and always
+ * The one provenance section every node type uses (JP, 2026-12-14): heading "Provenance" (JP renamed it from "Provenance: Quotes" on 2026-12-14) and always
  * three tabs, Paraphrased Quote | Original Quote | Original Screenshot. A tab with nothing recorded says so.
  */
-function provenanceSection(paraphrase: string, quotes: string[], shots: string[], heading = "Provenance: Quotes", id = "provenance-quotes"): string {
+function provenanceSection(paraphrase: string, quotes: string[], shots: string[], heading = "Provenance", id = "provenance"): string {
   const none = (what: string) => `<p class="evd-empty">No ${what} recorded for this node.</p>`;
   return (
     `<h2 id="${id}">${heading}</h2><div class="evd-switch">` +
@@ -775,6 +775,9 @@ function simplifyQuestionMarkdown(md: string): string {
   }
   return lines
     .join("\n")
+    // Key Papers Asking Question: one list item per paper so the box can show them in columns (JP, 2026-12-14).
+    .replace(/^(> ?\[!info\] Papers\n(?:>\s*\n)?)((?:> ?\[[^\]\n]*\]\(\/nodes\/SRC-\d+\)\s*\n?)+)/gm,
+      (_m, head: string, links: string) => head + links.replace(/^> ?(\[)/gm, "> - $1"))
     .replace(/^> ?\[!info\] Claims that (?:support|refute|answer) this question\b[^\n]*\n(?:>[^\n]*(?:\n|$))*/gm, "")
     .replace(/ ?The extraction does not yet say whether an evidence item supports or refutes a claim\./g, "")
     .replace(
@@ -860,15 +863,15 @@ function questionSwitches(html: string): string {
     const split = body.search(/<h4\b/);
     const lead = split < 0 ? body : body.slice(0, split);
     const rest = takeGroundingShots(takeQuoteCallouts(lead, quotes), shots);
-    // "Provenance: Quotes (Jiang et al. 2025)": the same section, for the other paper that asks this question.
+    // "Provenance (Jiang et al. 2025)": the same section, for the other paper that asks this question.
     const paper = stripTags(heading).replace(/^Also asked in\s*/i, "").trim();
-    return provenanceSection(mainQuestion, quotes, shots, `Provenance: Quotes (${escapeHtml(decodeEntities(paper))})`, id) + `${rest.trim()}${split < 0 ? "" : body.slice(split)}`;
+    return provenanceSection(mainQuestion, quotes, shots, `Provenance (${escapeHtml(decodeEntities(paper))})`, id) + `${rest.trim()}${split < 0 ? "" : body.slice(split)}`;
   });
 }
 
 /**
  * Claim pages (JP, 2026-12-14): the "Snippet: Quote(s) & Screenshots" section
- * becomes "Provenance: Quotes" with the same switch as Evidence pages,
+ * becomes "Provenance" with the same switch as Evidence pages,
  * Original Quote | Original Screenshot, in place of the Quotes info box and its
  * camera button.
  */
@@ -955,10 +958,10 @@ function injectHeadingIds(html: string): { html: string; toc: TocItem[] } {
 export type AccordionPolicy = "open" | "EVD" | "CLM" | "QUE" | "CVT" | "SRC";
 
 const OPEN_SECTIONS: Record<Exclude<AccordionPolicy, "open">, string[]> = {
-  EVD: ["provenance: quotes"],
-  CLM: ["provenance: quotes", "supporting evidence", "refuting evidence"],
-  QUE: ["provenance: quotes", "supported by"],
-  CVT: ["provenance: quotes", "applies to"],
+  EVD: ["provenance"],
+  CLM: ["provenance", "supporting evidence", "refuting evidence"],
+  QUE: ["provenance", "supported by"],
+  CVT: ["provenance", "applies to"],
   SRC: [],
 };
 
@@ -1171,7 +1174,11 @@ export function renderMarkdownUnsanitized(
       : policy === "EVD"
         ? evidenceSwitch(tagged).replace(/(<h2 id="[^"]*">)\s*Methods Context\s*(<\/h2>)/, "$1Methods$2")
         : policy === "QUE"
-          ? questionSwitches(promoteSectionH3s(tagged))
+          ? questionSwitches(promoteSectionH3s(tagged)).replace(
+              // Key Papers Asking Question: the papers in columns (JP, 2026-12-14).
+              /(<span>Info: Papers<\/span><\/div><div class="callout-body">\s*)<ul>/g,
+              '$1<ul class="key-papers">'
+            )
           : policy === "CLM"
             ? claimSwitches(promoteSectionH3s(tagged), title)
             : policy === "CVT"

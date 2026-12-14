@@ -245,11 +245,11 @@ Linked nodes box (`components/LinkedNodes.tsx`): heading "Linked nodes (n)" in `
 - Hover or keyboard focus slides in a 176 px (`w-44`) panel, "On this page", listing h2 and h3 sections (h3 indented 12 px) with a left hairline, 15 px muted links. It slides away when the pointer leaves or focus goes elsewhere (150 ms; no transition with reduced motion). The hidden panel lets clicks through to the page.
 - The list ends with "About this node".
 
-### 2.6 Provenance: Quotes tabs (Paraphrased Quote / Original Quote / Original Screenshot)
+### 2.6 Provenance tabs (Paraphrased Quote / Original Quote / Original Screenshot)
 
 `lib/markdown.ts` (`evidenceSwitch`, `questionSwitches`), `components/NodeArticle.tsx` (`setupEvidenceSwitches`), `app/globals.css` (`.evd-tabs`, `.evd-tab`).
 
-- Every EVD, CLM, QUE and CVT page (JP, 2026-12-14): one section headed "Provenance: Quotes", always three panels: Paraphrased Quote (the node's own wording, default), Original Quote (the blockquotes), Original Screenshot (the grounding screenshots). A panel with nothing in it is left out.
+- Every EVD, CLM, QUE and CVT page (JP, 2026-12-14): one section headed "Provenance", always three panels: Paraphrased Quote (the node's own wording, default), Original Quote (the blockquotes), Original Screenshot (the grounding screenshots). A panel with nothing in it is left out.
 - QUE pages: Question | Original Quote | Original Screenshot; each "Also asked in ..." section gets Original Quote | Original Screenshot. A quote under an alternate wording is labelled with that wording.
 - Look: a segmented pill control. Track `rounded-full`, 1 px border, `--color-secondary-surface` fill, 2 px padding and gap. Tabs 14 px, weight 600, muted ink; the selected tab has the card fill, ink text, and a 1 px border ring.
 - Behaviour: WAI-ARIA tabs. Left and Right arrows wrap around; Home and End jump to the ends. A link to an id inside a hidden panel switches to that tab.
@@ -352,7 +352,7 @@ The left contents tab is fixed outside the column. Which sections start open is 
 |---|---|---|
 | QUE | Question, Supported By | Question / Original Quote / Original Screenshot tabs; "Also asked in ..." sections get Original Quote / Original Screenshot. Help tip: "Supported By lists the claims that answer this question, with their evidence." |
 | CLM | Claim, Snippet: Quote(s) & Screenshots, Supporting Evidence, Refuting Evidence | Weighted Evidence under the title. Vault H3 sections are shown as H2s (`promoteSectionH3s`). |
-| EVD | Provenance: Quotes | Paraphrased Quote / Original Quote / Original Screenshot tabs. The parent source's prompts are inserted after the Procedure entry. The parent source's appraisal tables open in the sidebar, and links to them are rewritten to open the sidebar. |
+| EVD | Provenance | Paraphrased Quote / Original Quote / Original Screenshot tabs. The parent source's prompts are inserted after the Procedure entry. The parent source's appraisal tables open in the sidebar, and links to them are rewritten to open the sidebar. |
 | CVT | Caveat, Supporting Quote, Applies To | Severity and type pills under the title. |
 | SRC | none | Summary callout in the secondary surface, full column width. Quality signals, Quality appraisal, and TRIPOD-LLM tables leave the article for the sidebar (print keeps them at the end). Layout B from Methods on. Prompts as a row of the Tools table. Unlinked findings gathered into one closed list. |
 
@@ -466,3 +466,10 @@ JP's writing rules (stated by JP for all LIVES text, 2026-12-13; they are not en
 - Name node types with their abbreviations and ids in project documents (QUE, EVD, CLM, CVT, SRC); on the site, readers see the words (see above).
 
 Open item: the site title in `app/layout.tsx` still uses an em dash. No general sentence-case rule for every label was found in the docs or commits.
+
+
+### Additions (JP, 2026-12-14)
+- Section heading "Provenance" (was "Provenance: Quotes"); per-paper sections on QUE pages read "Provenance (<paper>)" and start closed.
+- Links to other nodes in page bodies use body-text colour with a faint underline; purple only on hover or focus.
+- QUE "Key Papers Asking Question": papers listed in two or three columns inside the Info: Papers box.
+- /review: the seven verdicts appear once, as filter buttons with meaning and count.

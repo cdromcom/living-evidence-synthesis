@@ -1,5 +1,6 @@
 "use client";
 
+import { LayoutGrid, Rows3 } from "lucide-react";
 import Link from "next/link";
 import { useMemo, useState } from "react";
 import { useSearchParams } from "next/navigation";
@@ -38,6 +39,7 @@ export default function NodesExplorer({
   );
   const [statusFilter, setStatusFilter] = useState<string>("all");
   const [sortKey, setSortKey] = useState<SortKey>("title");
+  const [view, setView] = useState<"cards" | "table">("cards");
 
   const fuse = useMemo(
     () => new Fuse(nodes, { keys: ["title", "tags", "id"], threshold: 0.35 }),
@@ -89,6 +91,22 @@ export default function NodesExplorer({
           className="w-full max-w-sm rounded-md border border-border bg-card px-3 py-2 text-sm focus:border-forest focus:outline-none focus:ring-1 focus:ring-forest"
         />
         <div className="flex items-center gap-2 text-sm">
+          <div role="group" aria-label="View" className="mr-2 inline-flex rounded-md border border-border p-0.5">
+            {(["cards", "table"] as const).map((v) => (
+              <button
+                key={v}
+                type="button"
+                aria-pressed={view === v}
+                onClick={() => setView(v)}
+                className={`inline-flex items-center gap-1.5 rounded px-2.5 py-1 text-xs font-medium ${
+                  view === v ? "bg-forest text-paper" : "text-muted-ink hover:text-ink"
+                }`}
+              >
+                {v === "cards" ? <LayoutGrid size={14} aria-hidden /> : <Rows3 size={14} aria-hidden />}
+                {v === "cards" ? "Cards" : "Table"}
+              </button>
+            ))}
+          </div>
           <label htmlFor="nodes-sort" className="text-muted-ink">Sort</label>
           <select
             id="nodes-sort"
@@ -152,6 +170,35 @@ export default function NodesExplorer({
         </span>
       </div>
 
+      {view === "table" ? (
+        <div className="mt-6 overflow-x-auto rounded-lg border border-border" tabIndex={0} role="region" aria-label="Nodes table">
+          <table className="w-full min-w-[640px] border-collapse text-sm">
+            <caption className="sr-only">Nodes matching the filters</caption>
+            <thead>
+              <tr className="bg-muted-surface text-left text-xs font-semibold text-muted-ink">
+                <th scope="col" className="p-3">Type</th>
+                <th scope="col" className="p-3">ID</th>
+                <th scope="col" className="p-3">Title</th>
+                <th scope="col" className="p-3">Status</th>
+                <th scope="col" className="p-3 text-right">Connections</th>
+              </tr>
+            </thead>
+            <tbody>
+              {filtered.map((n) => (
+                <tr key={n.id} className="border-t border-border hover:bg-ink/[0.03]">
+                  <td className="p-3 align-top"><NodeTypeBadge type={n.type} /></td>
+                  <td className="mono p-3 align-top text-xs text-muted-ink whitespace-nowrap">{n.id}</td>
+                  <td className="p-3 align-top">
+                    <Link href={`/nodes/${n.id}`} className="hover:text-forest hover:underline">{n.shortLabel}</Link>
+                  </td>
+                  <td className="p-3 align-top"><StatusBadge status={n.curationStatus} /></td>
+                  <td className="mono p-3 text-right align-top text-xs">{degrees[n.id]}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      ) : (
       <ul className="mt-6 grid gap-3 sm:grid-cols-2">
         {filtered.map((n) => (
           <li key={n.id}>
@@ -174,6 +221,7 @@ export default function NodesExplorer({
           </li>
         ))}
       </ul>
+      )}
       {filtered.length === 0 && (
         <p className="mt-8 text-center text-sm text-muted-ink">
           No nodes match these filters.

@@ -39,7 +39,7 @@ tripod_llm_pct: # written by node_props.py
 
 ### Supporting Quote
 
-<!-- The site joins Caveat and Supporting Quote into one section: heading "Provenance: Quotes" with three tabs, Paraphrased Quote | Original Quote | Original Screenshot (JP, 2026-12-14; the same on EVD, CLM, QUE and CVT pages). Keep this heading: write_nodes.py and vault_to_gsheet.py read it. -->
+<!-- The site joins Caveat and Supporting Quote into one section: heading "Provenance" with three tabs, Paraphrased Quote | Original Quote | Original Screenshot (JP, 2026-12-14; the same on EVD, CLM, QUE and CVT pages). Keep this heading: write_nodes.py and vault_to_gsheet.py read it. -->
 
 > [!info] Quotes
 >
