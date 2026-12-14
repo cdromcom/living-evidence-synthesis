@@ -6,9 +6,9 @@ import type { Disclosure } from "@/lib/markdown";
 type Part = "ai" | "properties" | "references";
 
 /**
- * The quiet last line of a node page: who drafted it and when, whether a
- * person has checked it, and small Properties and References disclosures
- * that open their content right under the line.
+ * The end of a node page, as a short labelled list for skimming (JP,
+ * 2026-12-14): who drafted it, when, whether a person has checked it, and
+ * Properties and References toggles that open their content under the list.
  */
 export default function AboutNode({
   aiUse,
@@ -52,32 +52,31 @@ export default function AboutNode({
     </button>
   );
 
-  const items: ReactNode[] = [];
+  const rows: [string, ReactNode][] = [];
   if (aiUse) {
-    items.push(
-      <span key="ai">
-        {toggle("ai", "AI draft")} ({models}){date ? `, ${date}` : ""}
-        {status ? `, ${status}` : ""}
-      </span>
-    );
+    rows.push(["Drafted by", <>{models} {toggle("ai", "AI use details")}</>]);
+    if (date && date !== created) rows.push(["Date", date]);
+    if (status) rows.push(["Checked", status.charAt(0).toUpperCase() + status.slice(1)]);
   }
-  if (created) items.push(<span key="c">Created {created}</span>);
-  if (updated) items.push(<span key="u">Updated {updated}</span>);
-  if (properties) items.push(<span key="p">{toggle("properties", "Properties")}</span>);
-  if (references) items.push(<span key="r">{toggle("references", "References")}</span>);
-  if (items.length === 0) return null;
+  if (created) rows.push(["Created", created]);
+  if (updated) rows.push(["Updated", updated]);
+  const more: ReactNode[] = [];
+  if (properties) more.push(<span key="p">{toggle("properties", "Properties")}</span>);
+  if (references) more.push(<span key="r">{toggle("references", "References")}</span>);
+  if (more.length) rows.push(["More", <>{more.map((m, i) => <span key={i}>{i > 0 && <span aria-hidden="true"> · </span>}{m}</span>)}</>]);
+  if (rows.length === 0) return null;
 
   return (
     <div id="about-node" className="mt-12 border-t border-border pt-3 text-sm text-muted-ink">
-      <p className="max-w-[var(--measure)] leading-relaxed">
-        <span className="font-medium">About this node:</span>{" "}
-        {items.map((it, i) => (
-          <span key={i}>
-            {i > 0 && <span aria-hidden="true"> · </span>}
-            {it}
-          </span>
+      <p className="type-label mb-2">About this node</p>
+      <dl className="grid max-w-[var(--measure)] grid-cols-[6.5rem_minmax(0,1fr)] gap-x-4 gap-y-1 leading-relaxed">
+        {rows.map(([label, value]) => (
+          <div key={label} className="contents">
+            <dt className="font-medium text-ink/80">{label}</dt>
+            <dd className="m-0">{value}</dd>
+          </div>
         ))}
-      </p>
+      </dl>
       <div id="about-node-panel" className="mt-3 empty:hidden">
         {open === "ai" && aiUse && (
           <div id="ai-use" className="prose-node about-node-body" dangerouslySetInnerHTML={{ __html: aiUse.html }} />

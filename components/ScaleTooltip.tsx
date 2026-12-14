@@ -27,6 +27,7 @@ export default function ScaleTooltip({
   scale,
   current,
   description,
+  currentLabel = "this paper",
   children,
 }: {
   scale: Scale;
@@ -34,9 +35,13 @@ export default function ScaleTooltip({
   current: string;
   /** Sentence describing this chip's current value, shown above the scale. */
   description: string;
+  /** Marks the current step, e.g. "this paper" or "this claim". */
+  currentLabel?: string;
   children: ReactNode;
 }) {
   const id = useId();
+  // One width for the value column, so every label starts at the same place.
+  const valueWidth = `${Math.max(...scale.steps.map((s) => s.value.length))}ch`;
   const [open, setOpen] = useState(false);
   const [alignRight, setAlignRight] = useState(false);
   const wrapRef = useRef<HTMLSpanElement>(null);
@@ -109,9 +114,9 @@ export default function ScaleTooltip({
           <span className="block text-xs leading-snug text-ink/80">{description}</span>
 
           <span className="mt-2.5 block border-t border-border pt-2.5">
-            <span className="mb-1.5 block text-xs leading-snug text-muted-ink">
-              {scale.what}
-            </span>
+            {scale.what && (
+              <span className="mb-1.5 block text-xs leading-snug text-muted-ink">{scale.what}</span>
+            )}
             <span className="block space-y-1">
               {scale.steps.map((step) => {
                 const isCurrent = step.key === current;
@@ -126,13 +131,16 @@ export default function ScaleTooltip({
                       className={`mt-[0.3rem] h-2 w-2 shrink-0 rounded-full ${TONE_BG[step.tone]}`}
                       aria-hidden
                     />
-                    <span className={`shrink-0 tabular-nums ${isCurrent ? "font-semibold" : "font-medium"}`}>
+                    <span
+                      className={`shrink-0 tabular-nums ${isCurrent ? "font-semibold" : "font-medium"}`}
+                      style={{ minWidth: valueWidth }}
+                    >
                       {step.value}
                     </span>
                     {!sameText(step.value, step.label) && (
                       <span className="text-muted-ink">{step.label}</span>
                     )}
-                    {isCurrent && <span className="ml-auto shrink-0 text-xs text-forest">this paper</span>}
+                    {isCurrent && <span className="ml-auto shrink-0 text-xs text-forest">{currentLabel}</span>}
                   </span>
                 );
               })}

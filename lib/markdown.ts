@@ -761,6 +761,33 @@ function simplifyQuestionMarkdown(md: string): string {
 }
 
 /**
+ * Caveat pages (JP, 2026-12-14): the "Supporting Quote" subsection joins the
+ * Caveat section (caveatSwitches then puts it in tabs), and each Applies To
+ * entry keeps only its evidence link: the reason written after it is dropped.
+ * The vault files are not changed.
+ */
+function simplifyCaveatMarkdown(md: string): string {
+  return md
+    .replace(/^###\s+Supporting Quote\s*\n/m, "")
+    .replace(/^(\s*- \[[^\]\n]*\]\(\/nodes\/EVD-\d+(?: "[^"\n]*")?\)).*$/gm, "$1");
+}
+
+/** Caveat pages: the Caveat section becomes Statement | Original Quote | Original Screenshot, like Evidence pages. */
+function caveatSwitches(html: string): string {
+  return html.replace(/(<h2 id="caveat">[\s\S]*?<\/h2>)([\s\S]*?)(?=<h2 |$)/, (full, heading: string, body: string) => {
+    const quotes: string[] = [];
+    const shots: string[] = [];
+    const statement = takeGroundingShots(takeQuoteCallouts(body, quotes), shots);
+    if (quotes.length === 0 && shots.length === 0) return full;
+    const panels =
+      switchPanel("Statement", statement.trim()) +
+      (quotes.length ? switchPanel("Original Quote", quotes.join("")) : "") +
+      (shots.length ? switchPanel("Original Screenshot", shots.join("")) : "");
+    return `${heading}<div class="evd-switch">${panels}</div>`;
+  });
+}
+
+/**
  * Question pages: the Question section becomes a switch like the Evidence
  * one, Question | Original Quote | Original Screenshot, and each "Also asked
  * in ..." section's quotes and screenshots become Original Quote | Original
@@ -1066,6 +1093,7 @@ export function renderMarkdownUnsanitized(
   title = ""
 ): RenderedNode {
   if (policy === "QUE") md = simplifyQuestionMarkdown(md);
+  if (policy === "CVT") md = simplifyCaveatMarkdown(md);
   const withCallouts = transformCallouts(renderMath(isolateImageLines(md)));
   const parsed = marked.parse(withCallouts, { async: false }) as string;
   // Node pages show AI use and Properties in their footer line; the pipeline page keeps them inline.
@@ -1091,7 +1119,9 @@ export function renderMarkdownUnsanitized(
           ? questionSwitches(promoteSectionH3s(tagged))
           : policy === "CLM"
             ? claimSwitches(promoteSectionH3s(tagged))
-            : promoteSectionH3s(tagged);
+            : policy === "CVT"
+              ? caveatSwitches(promoteSectionH3s(tagged))
+              : promoteSectionH3s(tagged);
   const wrapped = wrapAccordionSections(sectioned, openPredicate(policy), {
     dropSectionMatching: policy === "CLM" && title ? { heading: "claim", text: title } : undefined,
   });
