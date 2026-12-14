@@ -40,7 +40,7 @@ taskType: # written by node_task.py
 
 ## Evidence
 
-<The complete evidence statement in the past tense. Plain paragraph, not a quote and not a callout: the site shows it in the Revised Quote tab.>
+<The complete evidence statement in the past tense. Plain paragraph, not a quote and not a callout: the site shows it in the Paraphrased Quote tab of "Provenance: Quotes", next to Original Quote and Original Screenshot. The site hides ## Other Notes and drops each **Caption:** line.>
 
 > "<verbatim quote>" (<Author>, <year>, p. <N>, <section>)
 

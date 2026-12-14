@@ -39,6 +39,8 @@ tripod_llm_pct: # written by node_props.py
 
 ### Supporting Quote
 
+<!-- The site joins Caveat and Supporting Quote into one section: heading "Provenance: Quotes" with three tabs, Paraphrased Quote | Original Quote | Original Screenshot (JP, 2026-12-14; the same on EVD, CLM, QUE and CVT pages). Keep this heading: write_nodes.py and vault_to_gsheet.py read it. -->
+
 > [!info] Quotes
 >
 > "<verbatim quote>" (<Author>, <year>, p. <N>, <section>)
@@ -50,6 +52,6 @@ tripod_llm_pct: # written by node_props.py
 
 ### Applies To
 
-- [[sysrev/dgraph/evidence/EVD - <headline>|EVD <draftID> · <headline>]]: <one-line reason>
+- [[sysrev/dgraph/evidence/EVD - <headline>|EVD <draftID> · <headline>]]
 
-<!-- build-graph.mjs reads the links under "### Applies To" and in appliesTo; keep both. -->
+<!-- Link only, no text after it: the site shows only the evidence link (JP, 2026-12-14). build-graph.mjs reads the links under "### Applies To" and in appliesTo; keep both. -->

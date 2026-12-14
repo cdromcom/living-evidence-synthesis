@@ -91,8 +91,10 @@ def crop(pdf, quote, kind, name, dry):
     tmp = ATT / name
     if dry: return name
     ATT.mkdir(parents=True, exist_ok=True); doc = fitz.open(pdf)
-    try: r = pp.crop_quote(doc, quote.strip().strip('"'), str(tmp), kind=kind, pad=0.5, tight_x=True, pad_x=3, max_aspect=8)   # (2026-12-07: a one-line quote gets whole lines of context above and below until the crop is at most 8 times wider than tall.) only the quote's own lines and column (JP, 2026-11-28): no neighbouring column, no cut-off lines above or below
+    try: r = pp.crop_quote(doc, quote.strip().strip('"'), str(tmp), kind=kind, pad=0.5, tight_x=True, pad_x=3, max_aspect=8, whole_block=(kind == 'EVD'))   # EVD: a quote in a table or figure gets the whole table or figure with its caption (JP, 2026-12-14)   # (2026-12-07: a one-line quote gets whole lines of context above and below until the crop is at most 8 times wider than tall.) only the quote's own lines and column (JP, 2026-11-28): no neighbouring column, no cut-off lines above or below
     finally: doc.close()
+    if r.get('ok') and kind in ('QUE', 'CLM', 'CVT'):   # crop to the highlighted text only, no context lines (JP, 2026-12-14); EVD crops keep their context lines
+        import crop_to_highlight; crop_to_highlight.crop_file(tmp, kind)
     return name if r.get('ok') else None
 
 
@@ -128,7 +130,7 @@ def build(n, nodes, notes, ck, short, pic, pdf, pdir, run_id, nid, today, dry, c
         return ''
     def stance(clm_id, target):   # JP link model 2026-12-05: the stance of a link is stored on the claim (CLM to QUE, EVD to CLM); no stance recorded counts as supports
         return (((nodes.get(clm_id) or {}).get('link_stance') or {}).get(target) or {}).get('stance') or 'supports'
-    ids2 = lambda lst, other: [link(nodes[x], notes) + (f': {why(x, other)}' if why(x, other) else '') for x in lst if x in nodes]   # a link line with its reason
+    ids2 = lambda lst, other: [link(nodes[x], notes) for x in lst if x in nodes]   # link only (JP, 2026-12-14): the one-line reason after a link repeated the node and is no longer written; why() stays for the link stance checks
     fm = ['---', 'NodeFormality: draft', 'human_reviewed: no', 'status: "test, not validated"']
     if t == 'CLM': fm.append('TruthValue: 0.5')
     fm += ['aliases:', f'  - {q(full)}'] + [f'  - {q("QUE - " + N.node_title(m))}' for m in also]   # a merged question keeps every wording as an alias
@@ -197,10 +199,10 @@ def build(n, nodes, notes, ck, short, pic, pdf, pdir, run_id, nid, today, dry, c
         # Supported By and Refuted By carry the relations: claims by stance, with the evidence under each claim and its own stance (JP link model, 2026-12-05)
         def claim_block(c, k_):
             kids = [e for e in (nodes[c].get('supports') or []) if e in nodes]
-            return [f'- {link(nodes[c], notes)}' + next((f': {why(c, k2)}' for k2 in mem if why(c, k2)), '')] + [f'    - {link(nodes[e], notes)} ({stance(c, e)})' + (f': {why(e, c)}' if why(e, c) else '') for e in kids] + ['']
+            return [f'- {link(nodes[c], notes)}'] + [f'    - {link(nodes[e], notes)} ({stance(c, e)})' for e in kids] + ['']   # links only, no reason after them (JP, 2026-12-14)
         for head, want, note, none_txt in (('## Supported By', 'supports', 'Claims that support this question, with the evidence under each claim (drafted from the paper; verify before citing)', 'None recorded.'), ('## Refuted By', 'refutes', 'Claims that refute this question, with the evidence under each claim (drafted from the paper; verify before citing)', 'None recorded. No claim of this paper refutes this question.')):
             sel = [c for c in clm if any(stance(c, k_) == want for k_ in mem if k_ in (nodes[c].get('answers_QUE') or []))]
-            out += [head, '', f'> [!info] {note}', ''] + ([ln for c in sel for ln in claim_block(c, mem)] if sel else [none_txt, ''])
+            out += [head, ''] + ([ln for c in sel for ln in claim_block(c, mem)] if sel else [none_txt, ''])   # no explainer note under the heading (JP, 2026-12-13)
     out += ['', cl.render_footer(calls, roles='extracted and drafted this node from the PDF', sections='all') if calls else '']
     return '\n'.join(out).rstrip() + '\n', shot
 

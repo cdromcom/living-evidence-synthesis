@@ -27,8 +27,8 @@ export default function ClaimTruthValue({ value }: { value: number }) {
     <ScaleTooltip
       scale={TRUTH_VALUE_SCALE}
       current={band}
-      currentLabel="this claim"
-      description={`Weighted Evidence ${pct}%: how well the cited evidence supports this claim.`}
+      hideSteps
+      description={`Weighted Evidence ${pct}%: how well the cited evidence supports this claim. A person sets it; every claim starts at 50% until rated.`}
     >
       <span className={`inline-flex items-center gap-2 rounded-full border bg-card px-3 py-1 text-xs ${TONE[band]}`}>
         <span className="font-semibold">Weighted Evidence {pct}%</span>

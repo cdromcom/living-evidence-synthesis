@@ -101,7 +101,7 @@ function pageTip(path: string, mod: string): { title: string; text: string } {
   if (id === "EVD")
     return {
       title: "On this evidence page",
-      text: "Switch between Revised Quote, Original Quote, and Original Screenshot to check the wording against the paper.",
+      text: "Switch between Paraphrased Quote, Original Quote, and Original Screenshot to check the wording against the paper.",
     };
   if (id === "SRC")
     return {

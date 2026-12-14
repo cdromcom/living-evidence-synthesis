@@ -26,8 +26,7 @@ export default function NodePageShortcuts() {
       const button = document.querySelector<HTMLElement>(`[data-page-key="${key}"]`);
       if (button) {
         e.preventDefault();
-        button.click();
-        button.focus();
+        button.click();   // no focus() after: it left a focus ring on the control (JP, 2026-12-14)
       }
     }
     window.addEventListener("keydown", onKey);

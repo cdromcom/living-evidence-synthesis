@@ -2,7 +2,7 @@
 NodeFormality: draft
 human_reviewed: no
 status: "test, not validated"
-TruthValue: 0.5 # placeholder until a human rates the claim; do not read it as a rating
+TruthValue: 0.5 # shown on the site as Weighted Evidence; placeholder until a person rates the claim, so do not read it as a rating
 aliases:
   - "CLM - <statement>" # the file name and title are the same statement, 10 to 200 characters
 supports_QUE: # links to the questions this claim supports
@@ -42,6 +42,8 @@ tripod_llm_pct: # written by node_props.py
 > [[sysrev/dgraph/source/<citekey>|<Author year>]]
 
 ### Snippet: Quote(s) & Screenshots
+
+<!-- The site joins ## Claim (the Paraphrased Quote tab) and this section into one: heading "Provenance: Quotes" with three tabs, Paraphrased Quote | Original Quote | Original Screenshot (JP, 2026-12-14; the same on EVD, CLM, QUE and CVT pages). Keep this heading: write_nodes.py and vault_to_gsheet.py read it. -->
 
 > [!info] Quotes
 >

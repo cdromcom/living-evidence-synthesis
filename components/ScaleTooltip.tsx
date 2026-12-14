@@ -28,6 +28,7 @@ export default function ScaleTooltip({
   current,
   description,
   currentLabel = "this paper",
+  hideSteps = false,
   children,
 }: {
   scale: Scale;
@@ -37,6 +38,8 @@ export default function ScaleTooltip({
   description: string;
   /** Marks the current step, e.g. "this paper" or "this claim". */
   currentLabel?: string;
+  /** Show only the description, without the list of levels (the Weighted Evidence card, JP 2026-12-14). */
+  hideSteps?: boolean;
   children: ReactNode;
 }) {
   const id = useId();
@@ -98,8 +101,13 @@ export default function ScaleTooltip({
 
       {/* Available to screen readers and to anyone who can't hover. */}
       <span className="sr-only">
-        {description} Scale:{" "}
-        {scale.steps.map((s) => (sameText(s.value, s.label) ? s.value : `${s.value}: ${s.label}`)).join("; ")}.
+        {description}
+        {!hideSteps && (
+          <>
+            {" "}Scale:{" "}
+            {scale.steps.map((s) => (sameText(s.value, s.label) ? s.value : `${s.value}: ${s.label}`)).join("; ")}.
+          </>
+        )}
       </span>
 
       {open && (
@@ -107,12 +115,13 @@ export default function ScaleTooltip({
           id={id}
           ref={popRef}
           role="tooltip"
-          className={`absolute top-full z-30 mt-1.5 w-[23rem] max-w-[calc(100vw-2rem)] rounded-lg border border-border bg-card p-3 text-left shadow-lg ${
+          className={`absolute top-full z-30 mt-1.5 ${hideSteps ? "w-72" : "w-[23rem]"} max-w-[calc(100vw-2rem)] rounded-lg border border-border bg-card p-3 text-left shadow-lg ${
             alignRight ? "right-0" : "left-0"
           }`}
         >
           <span className="block text-xs leading-snug text-ink/80">{description}</span>
 
+          {!hideSteps && (
           <span className="mt-2.5 block border-t border-border pt-2.5">
             {scale.what && (
               <span className="mb-1.5 block text-xs leading-snug text-muted-ink">{scale.what}</span>
@@ -147,7 +156,9 @@ export default function ScaleTooltip({
             </span>
           </span>
 
-          {scale.note && (
+          )}
+
+          {!hideSteps && scale.note && (
             <span className="mt-2 block border-t border-border pt-2 text-xs leading-snug text-muted-ink">
               {scale.note}
             </span>

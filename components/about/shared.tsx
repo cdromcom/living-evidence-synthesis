@@ -118,7 +118,7 @@ export function AnnotatedPage({ ex }: { ex: AboutData["example"] }) {
               </div>
               <div className="relative mt-4 flex flex-wrap gap-1 text-[12px] text-muted-ink">
                 <Marker n={3} note={notes[2]} className="-left-3 -top-3 sm:-left-4" />
-                <span className="rounded-full border border-border px-2 py-0.5 font-medium text-ink">Revised Quote</span>
+                <span className="rounded-full border border-border px-2 py-0.5 font-medium text-ink">Paraphrased Quote</span>
                 <span className="px-2 py-0.5">Original Quote</span>
                 <span className="px-2 py-0.5">Original Screenshot</span>
               </div>

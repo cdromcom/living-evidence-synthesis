@@ -677,7 +677,7 @@ function sameText(a: string, b: string): boolean {
 function evidenceSwitch(html: string): string {
   const section = html.match(/(<h2 id="evidence">[\s\S]*?<\/h2>)([\s\S]*?)(?=<h2 |$)/);
   if (!section) return html;
-  const [full, heading, body] = section;
+  const [full, , body] = section;
   const quotes: string[] = [];
   const shots: string[] = [];
   let statement = body.replace(/<blockquote>[\s\S]*?<\/blockquote>/g, (m) => {
@@ -692,20 +692,30 @@ function evidenceSwitch(html: string): string {
   );
   if (blockLabels.size) {
     for (let i = shots.length - 1; i >= 0; i--) {
-      const label = decodeEntities(stripTags((shots[i].match(/<div class="evd-shot-label">([\s\S]*?)<\/div>/) || [])[1] ?? ""));
+      const label = decodeEntities((shots[i].match(/data-shot-label="([^"]*)"/) || [])[1] ?? "");
       if (blockLabels.has(label)) shots.splice(i, 1);
     }
   }
-  if (quotes.length === 0 && shots.length === 0) return html;
-  const panels =
-    switchPanel("Revised Quote", statement.trim()) +
-    (quotes.length ? switchPanel("Original Quote", quotes.join("")) : "") +
-    (shots.length ? switchPanel("Original Screenshot", shots.join("")) : "");
-  return html.replace(full, () => `${heading}<div class="evd-switch">${panels}</div>`);
+  return html.replace(full, () => provenanceSection(statement, quotes, shots));
 }
 
 function switchPanel(name: string, inner: string): string {
   return `<div class="evd-panel" data-evd-tab="${name}">${inner}</div>`;
+}
+
+/**
+ * The one provenance section every node type uses (JP, 2026-12-14): heading "Provenance: Quotes" and always
+ * three tabs, Paraphrased Quote | Original Quote | Original Screenshot. A tab with nothing recorded says so.
+ */
+function provenanceSection(paraphrase: string, quotes: string[], shots: string[], heading = "Provenance: Quotes", id = "provenance-quotes"): string {
+  const none = (what: string) => `<p class="evd-empty">No ${what} recorded for this node.</p>`;
+  return (
+    `<h2 id="${id}">${heading}</h2><div class="evd-switch">` +
+    switchPanel("Paraphrased Quote", paraphrase.trim() || none("paraphrase")) +
+    switchPanel("Original Quote", quotes.join("") || none("quote")) +
+    switchPanel("Original Screenshot", shots.join("") || none("screenshot")) +
+    `</div>`
+  );
 }
 
 /** Cuts each foldable grounding-screenshot callout out of `html` and adds it to `shots` as a labelled figure. */
@@ -714,13 +724,11 @@ function takeGroundingShots(html: string, shots: string[]): string {
     /<details class="callout callout-grounding callout-foldable"><summary class="callout-title">([\s\S]*?)<\/summary><div class="callout-body">([\s\S]*?)<\/div><\/details>/g,
     (_m, summary: string, inner: string) => {
       const label = decodeEntities(stripTags(summary)).replace(/^Grounding screenshot:?\s*/i, "").trim();
-      const caption = inner.replace(/<figure class="grounding-img">[\s\S]*?<\/figure>/g, "").trim();
       const img = (inner.match(/<figure class="grounding-img">([\s\S]*?)<\/figure>/) || [])[1] || "";
       const pretty = label ? label.charAt(0).toUpperCase() + label.slice(1) : "Screenshot";
       shots.push(
-        `<figure class="evd-shot callout-grounding"><div class="evd-shot-label">${escapeHtml(pretty)}</div>${img}` +
-          (caption ? `<figcaption>${caption.replace(/<\/?p>/g, "")}</figcaption>` : "") +
-          `</figure>`
+        // No label ("Quote, p. 14") and no caption under the screenshot (JP, 2026-12-14); the label stays as an attribute so a duplicate table screenshot can be found.
+        `<figure class="evd-shot callout-grounding" data-shot-label="${escapeHtml(pretty)}">${img}</figure>`
       );
       return "";
     }
@@ -788,25 +796,37 @@ function simplifyCaveatMarkdown(md: string): string {
 }
 
 /**
- * Evidence pages (JP, 2026-12-14): each entry under Caveats and Supports Claim(s) keeps only its caveat or claim link;
- * the one-line reason written after it is dropped. The vault files are not changed.
+ * Evidence, Claim and Caveat pages (JP, 2026-12-14): a list entry that starts with a link to a question, claim,
+ * evidence or caveat node keeps only that link; the one-line reason written after it is dropped. Evidence pages
+ * also drop the Other Notes section (a table of numbers that adds nothing for readers). Grounding screenshots on
+ * every node page drop their "Caption:" line. The vault files are not changed; write_nodes.py no longer writes the reasons.
  */
-function simplifyEvidenceMarkdown(md: string): string {
-  return md.replace(/^(\s*- \[[^\]\n]*\]\(\/nodes\/(?:CVT|CLM)-\d+(?: "[^"\n]*")?\)).*$/gm, "$1");
+function linksOnly(md: string): string {
+  return md.replace(/^(\s*- \[[^\]\n]*\]\(\/nodes\/(?:QUE|CLM|EVD|CVT)-\d+(?: "[^"\n]*")?\)).*$/gm, "$1");
+}
+
+function dropSection(md: string, heading: RegExp): string {
+  const lines = md.split("\n");
+  const start = lines.findIndex((l) => heading.test(l));
+  if (start < 0) return md;
+  const level = (lines[start].match(/^#+/) || [""])[0].length;
+  let end = start + 1;
+  while (end < lines.length && !(new RegExp(`^#{1,${level}}\\s`).test(lines[end]) || /^> \[!info\]- AI use/.test(lines[end]))) end++;
+  lines.splice(start, end - start);
+  return lines.join("\n");
+}
+
+function dropGroundingCaptions(md: string): string {
+  return md.replace(/^> ?\*\*Caption:\*\*[^\n]*\n(?:>\s*\n)?/gm, "");
 }
 
 /** Caveat pages: the Caveat section becomes Statement | Original Quote | Original Screenshot, like Evidence pages. */
 function caveatSwitches(html: string): string {
-  return html.replace(/(<h2 id="caveat">[\s\S]*?<\/h2>)([\s\S]*?)(?=<h2 |$)/, (full, heading: string, body: string) => {
+  return html.replace(/<h2 id="caveat">[\s\S]*?<\/h2>([\s\S]*?)(?=<h2 |$)/, (_full, body: string) => {
     const quotes: string[] = [];
     const shots: string[] = [];
     const statement = takeGroundingShots(takeQuoteCallouts(body, quotes), shots);
-    if (quotes.length === 0 && shots.length === 0) return full;
-    const panels =
-      switchPanel("Statement", statement.trim()) +
-      (quotes.length ? switchPanel("Original Quote", quotes.join("")) : "") +
-      (shots.length ? switchPanel("Original Screenshot", shots.join("")) : "");
-    return `${heading}<div class="evd-switch">${panels}</div>`;
+    return provenanceSection(statement, quotes, shots);
   });
 }
 
@@ -817,6 +837,7 @@ function caveatSwitches(html: string): string {
  * Screenshot. The "Also stated as: ..." wordings stay with the question text.
  */
 function questionSwitches(html: string): string {
+  let mainQuestion = "";
   return html.replace(/(<h2 id="([^"]+)">[\s\S]*?<\/h2>)([\s\S]*?)(?=<h2 |$)/g, (full, heading: string, id: string, body: string) => {
     const quotes: string[] = [];
     const shots: string[] = [];
@@ -832,22 +853,16 @@ function questionSwitches(html: string): string {
           return wording ? rest.replace(wording[0], `<p>${wording[1]}</p>`) : rest;
         })
         .join("");
-      if (quotes.length === 0 && shots.length === 0) return full;
-      const panels =
-        switchPanel("Reworded Question", question.trim()) +
-        (quotes.length ? switchPanel("Original Quote", quotes.join("")) : "") +
-        (shots.length ? switchPanel("Original Screenshot", shots.join("")) : "");
-      return `${heading}<div class="evd-switch">${panels}</div>`;
+      mainQuestion = question;
+      return provenanceSection(question, quotes, shots);
     }
     if (!id.startsWith("also-asked-in-")) return full;
     const split = body.search(/<h4\b/);
     const lead = split < 0 ? body : body.slice(0, split);
     const rest = takeGroundingShots(takeQuoteCallouts(lead, quotes), shots);
-    if (quotes.length === 0 && shots.length === 0) return full;
-    const panels =
-      (quotes.length ? switchPanel("Original Quote", quotes.join("")) : "") +
-      (shots.length ? switchPanel("Original Screenshot", shots.join("")) : "");
-    return `${heading}<div class="evd-switch">${panels}</div>${rest.trim()}${split < 0 ? "" : body.slice(split)}`;
+    // "Provenance: Quotes (Jiang et al. 2025)": the same section, for the other paper that asks this question.
+    const paper = stripTags(heading).replace(/^Also asked in\s*/i, "").trim();
+    return provenanceSection(mainQuestion, quotes, shots, `Provenance: Quotes (${escapeHtml(decodeEntities(paper))})`, id) + `${rest.trim()}${split < 0 ? "" : body.slice(split)}`;
   });
 }
 
@@ -857,17 +872,23 @@ function questionSwitches(html: string): string {
  * Original Quote | Original Screenshot, in place of the Quotes info box and its
  * camera button.
  */
-function claimSwitches(html: string): string {
-  return html.replace(/<h2 id="(snippet[^"]*)">[\s\S]*?<\/h2>([\s\S]*?)(?=<h2 |$)/g, (full, id: string, body: string) => {
+function claimSwitches(html: string, title: string): string {
+  // The claim's own wording moves into the Paraphrased Quote tab; its separate Claim section goes.
+  let claim = "";
+  html = html.replace(/<h2 id="claim">[\s\S]*?<\/h2>([\s\S]*?)(?=<h2 |$)/, (_m, body: string) => {
+    claim = body.replace(/<div class="callout[\s\S]*$/, "").trim();
+    return "";
+  });
+  if (!claim && title) claim = `<p>${escapeHtml(title)}</p>`;
+  let done = false;
+  html = html.replace(/<h2 id="(snippet[^"]*)">[\s\S]*?<\/h2>([\s\S]*?)(?=<h2 |$)/, (_full, _id: string, body: string) => {
     const quotes: string[] = [];
     const shots: string[] = [];
     const rest = takeGroundingShots(takeQuoteCallouts(body, quotes), shots);
-    if (quotes.length === 0 && shots.length === 0) return full;
-    const panels =
-      (quotes.length ? switchPanel("Original Quote", quotes.join("")) : "") +
-      (shots.length ? switchPanel("Original Screenshot", shots.join("")) : "");
-    return `<h2 id="${id}">Provenance: Quotes</h2><div class="evd-switch">${panels}</div>${rest.trim()}`;
+    done = true;
+    return provenanceSection(claim, quotes, shots) + rest.trim();
   });
+  return done ? html : provenanceSection(claim, [], []) + html;
 }
 
 /**
@@ -934,10 +955,10 @@ function injectHeadingIds(html: string): { html: string; toc: TocItem[] } {
 export type AccordionPolicy = "open" | "EVD" | "CLM" | "QUE" | "CVT" | "SRC";
 
 const OPEN_SECTIONS: Record<Exclude<AccordionPolicy, "open">, string[]> = {
-  EVD: ["evidence"],
-  CLM: ["claim", "snippet: quote(s) & screenshots", "provenance: quotes", "supporting evidence", "refuting evidence"],
-  QUE: ["question", "supported by"],
-  CVT: ["caveat", "supporting quote", "applies to"],
+  EVD: ["provenance: quotes"],
+  CLM: ["provenance: quotes", "supporting evidence", "refuting evidence"],
+  QUE: ["provenance: quotes", "supported by"],
+  CVT: ["provenance: quotes", "applies to"],
   SRC: [],
 };
 
@@ -1117,7 +1138,9 @@ export function renderMarkdownUnsanitized(
 ): RenderedNode {
   if (policy === "QUE") md = simplifyQuestionMarkdown(md);
   if (policy === "CVT") md = simplifyCaveatMarkdown(md);
-  if (policy === "EVD") md = simplifyEvidenceMarkdown(md);
+  if (policy === "EVD" || policy === "CLM" || policy === "CVT") md = linksOnly(md);
+  if (policy === "EVD") md = dropSection(md, /^##\s+Other Notes\s*$/);
+  if (policy !== "open") md = dropGroundingCaptions(md);
   const withCallouts = transformCallouts(renderMath(isolateImageLines(md)));
   const parsed = marked.parse(withCallouts, { async: false }) as string;
   // Node pages show AI use and Properties in their footer line; the pipeline page keeps them inline.
@@ -1142,12 +1165,11 @@ export function renderMarkdownUnsanitized(
         : policy === "QUE"
           ? questionSwitches(promoteSectionH3s(tagged))
           : policy === "CLM"
-            ? claimSwitches(promoteSectionH3s(tagged))
+            ? claimSwitches(promoteSectionH3s(tagged), title)
             : policy === "CVT"
               ? caveatSwitches(promoteSectionH3s(tagged))
               : promoteSectionH3s(tagged);
   const wrapped = wrapAccordionSections(sectioned, openPredicate(policy), {
-    dropSectionMatching: policy === "CLM" && title ? { heading: "claim", text: title } : undefined,
   });
   return {
     html: wrapped,
