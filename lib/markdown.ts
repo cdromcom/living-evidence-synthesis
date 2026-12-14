@@ -1,9 +1,12 @@
 import { marked } from "marked";
+import EVD_QUOTE_BLOCKS_JSON from "./evd-quote-blocks.json";
 import { ROW_LABEL_TO_ID } from "./qualityLabels";
 import katex from "katex";
 import { sanitizeRenderedHtml } from "./sanitize";
 import { openSync, readSync, closeSync } from "node:fs";
 import { join } from "node:path";
+
+const EVD_QUOTE_BLOCKS: Record<string, string> = EVD_QUOTE_BLOCKS_JSON;
 
 /** Pixel size of a synced PNG in public/vault-img (read from its header), so the img can reserve its space. */
 function pngSize(filename: string): { width: number; height: number } | null {
@@ -682,6 +685,17 @@ function evidenceSwitch(html: string): string {
     return "";
   });
   statement = takeGroundingShots(statement, shots);
+  // A quote screenshot that already shows its whole table or figure (lib/evd-quote-blocks.json, written by
+  // pipeline/scripts/evd_block_crops.py) makes the separate screenshot of that same table or figure a duplicate.
+  const blockLabels = new Set(
+    shots.map((sh) => EVD_QUOTE_BLOCKS[(sh.match(/\/vault-img\/([^"?]+)/) || [])[1] ?? ""]).filter((l): l is string => !!l)
+  );
+  if (blockLabels.size) {
+    for (let i = shots.length - 1; i >= 0; i--) {
+      const label = decodeEntities(stripTags((shots[i].match(/<div class="evd-shot-label">([\s\S]*?)<\/div>/) || [])[1] ?? ""));
+      if (blockLabels.has(label)) shots.splice(i, 1);
+    }
+  }
   if (quotes.length === 0 && shots.length === 0) return html;
   const panels =
     switchPanel("Revised Quote", statement.trim()) +
@@ -771,6 +785,14 @@ function simplifyCaveatMarkdown(md: string): string {
   return md
     .replace(/^###\s+Supporting Quote\s*\n/m, "")
     .replace(/^(\s*- \[[^\]\n]*\]\(\/nodes\/EVD-\d+(?: "[^"\n]*")?\)).*$/gm, "$1");
+}
+
+/**
+ * Evidence pages (JP, 2026-12-14): each entry under Caveats and Supports Claim(s) keeps only its caveat or claim link;
+ * the one-line reason written after it is dropped. The vault files are not changed.
+ */
+function simplifyEvidenceMarkdown(md: string): string {
+  return md.replace(/^(\s*- \[[^\]\n]*\]\(\/nodes\/(?:CVT|CLM)-\d+(?: "[^"\n]*")?\)).*$/gm, "$1");
 }
 
 /** Caveat pages: the Caveat section becomes Statement | Original Quote | Original Screenshot, like Evidence pages. */
@@ -1095,6 +1117,7 @@ export function renderMarkdownUnsanitized(
 ): RenderedNode {
   if (policy === "QUE") md = simplifyQuestionMarkdown(md);
   if (policy === "CVT") md = simplifyCaveatMarkdown(md);
+  if (policy === "EVD") md = simplifyEvidenceMarkdown(md);
   const withCallouts = transformCallouts(renderMath(isolateImageLines(md)));
   const parsed = marked.parse(withCallouts, { async: false }) as string;
   // Node pages show AI use and Properties in their footer line; the pipeline page keeps them inline.
