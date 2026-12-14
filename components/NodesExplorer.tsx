@@ -90,35 +90,6 @@ export default function NodesExplorer({
           placeholder="Search by title or tag…"
           className="w-full max-w-sm rounded-md border border-border bg-card px-3 py-2 text-sm focus:border-forest focus:outline-none focus:ring-1 focus:ring-forest"
         />
-        <div className="flex items-center gap-2 text-sm">
-          <div role="group" aria-label="View" className="mr-2 inline-flex rounded-md border border-border p-0.5">
-            {(["cards", "table"] as const).map((v) => (
-              <button
-                key={v}
-                type="button"
-                aria-pressed={view === v}
-                onClick={() => setView(v)}
-                className={`inline-flex items-center gap-1.5 rounded px-2.5 py-1 text-xs font-medium ${
-                  view === v ? "bg-forest text-paper" : "text-muted-ink hover:text-ink"
-                }`}
-              >
-                {v === "cards" ? <LayoutGrid size={14} aria-hidden /> : <Rows3 size={14} aria-hidden />}
-                {v === "cards" ? "Cards" : "Table"}
-              </button>
-            ))}
-          </div>
-          <label htmlFor="nodes-sort" className="text-muted-ink">Sort</label>
-          <select
-            id="nodes-sort"
-            value={sortKey}
-            onChange={(e) => setSortKey(e.target.value as SortKey)}
-            className="rounded-md border border-border bg-card px-2 py-1.5 text-sm"
-          >
-            <option value="title">Title</option>
-            <option value="degree">Connections</option>
-            <option value="updated">Recently updated</option>
-          </select>
-        </div>
       </div>
 
       <div className="mt-4 flex flex-wrap items-center gap-2">
@@ -165,9 +136,35 @@ export default function NodesExplorer({
             Clear filters
           </button>
         )}
-        <span className="mono ml-auto text-xs text-muted-ink">
-          {filtered.length} of {nodes.length}
-        </span>
+        <div className="ml-auto flex items-center gap-2 text-xs">
+          <div role="group" aria-label="View" className="mr-2 inline-flex rounded-md border border-border p-0.5">
+            {(["cards", "table"] as const).map((v) => (
+              <button
+                key={v}
+                type="button"
+                aria-pressed={view === v}
+                onClick={() => setView(v)}
+                className={`inline-flex items-center gap-1.5 rounded px-2.5 py-1 text-xs font-medium ${
+                  view === v ? "bg-forest text-paper" : "text-muted-ink hover:text-ink"
+                }`}
+              >
+                {v === "cards" ? <LayoutGrid size={14} aria-hidden /> : <Rows3 size={14} aria-hidden />}
+                {v === "cards" ? "Cards" : "Table"}
+              </button>
+            ))}
+          </div>
+          <label htmlFor="nodes-sort" className="sr-only">Sort</label>
+          <select
+            id="nodes-sort"
+            value={sortKey}
+            onChange={(e) => setSortKey(e.target.value as SortKey)}
+            className="rounded-full border border-border bg-card px-3 py-1 text-xs"
+          >
+            <option value="title">Sort: Title</option>
+            <option value="degree">Sort: Connections</option>
+            <option value="updated">Sort: Updated</option>
+          </select>
+        </div>
       </div>
 
       {view === "table" ? (

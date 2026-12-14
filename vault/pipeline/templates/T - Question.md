@@ -35,7 +35,7 @@ answers_RQ: # primary only: the PIRD-OT letters of the overarching question that
 
 ## Question
 
-<!-- The site shows this section under the heading "Provenance" with three tabs, Paraphrased Quote | Original Quote | Original Screenshot (JP, 2026-12-14; the same on EVD, CLM, QUE and CVT pages); each "Also asked in <paper>" section becomes "Provenance (<paper>)" with the same three tabs. Quote screenshots are cropped to the highlighted text only (crop_to_highlight.py). -->
+<!-- The site shows this section under the heading "Provenance" with three tabs, Paraphrased Quote | Original Quote | Original Screenshot (JP, 2026-12-14; the same on EVD, CLM, QUE and CVT pages); each "Also asked in <paper>" section becomes "Provenance: <paper>" with the same three tabs. Quote screenshots are cropped to the highlighted text only (crop_to_highlight.py). -->
 
 <The question, in its canonical wording.>
 

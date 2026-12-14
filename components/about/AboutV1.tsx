@@ -9,7 +9,6 @@ import type { AboutData } from "./about-data";
 import MiniGraph from "./MiniGraph";
 import { AnnotatedPage, FILL, MethodsAndTools, NextLinks, TypeDefinitions, TypeIcon, fmt } from "./shared";
 
-const LINK = "text-forest underline underline-offset-2";
 
 function Step({ type, id, title, children }: { type: NodeType; id: string; title: string; children: React.ReactNode }) {
   return (
@@ -83,14 +82,6 @@ export default function AboutV1({ data }: { data: AboutData }) {
           <div className="pt-8">
             <MiniGraph nodes={ex.nodes} edges={ex.edges} />
           </div>
-          <figcaption className="mt-4 max-w-[30rem] text-[14px] leading-relaxed text-muted-ink">
-            Claim{" "}
-            <Link href={`/nodes/${ex.claim.id}`} className={`mono ${LINK}`}>
-              {ex.claim.id}
-            </Link>{" "}
-            with the {ex.claim.evidence} evidence pages that support it, the {ex.claim.caveats} caveats on them and the question it
-            answers, all inside the frame of the paper they come from. Point at a dot, or tab to it, to read its title.
-          </figcaption>
         </figure>
       </header>
 
