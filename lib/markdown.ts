@@ -754,6 +754,7 @@ function simplifyQuestionMarkdown(md: string): string {
   return lines
     .join("\n")
     .replace(/^> ?\[!info\] Claims that (?:support|refute|answer) this question\b[^\n]*\n(?:>[^\n]*(?:\n|$))*/gm, "")
+    .replace(/ ?The extraction does not yet say whether an evidence item supports or refutes a claim\./g, "")
     .replace(
       /^(\s*- \[[^\]\n]*\]\(\/nodes\/(?:CLM|EVD)-\d+(?: "[^"\n]*")?\))(.*)$/gm,
       (_m, link: string, rest: string) => link + (/^ \(refutes\)/.test(rest) ? " (refutes)" : "")
@@ -789,7 +790,7 @@ function caveatSwitches(html: string): string {
 
 /**
  * Question pages: the Question section becomes a switch like the Evidence
- * one, Question | Original Quote | Original Screenshot, and each "Also asked
+ * one, Reworded Question | Original Quote | Original Screenshot, and each "Also asked
  * in ..." section's quotes and screenshots become Original Quote | Original
  * Screenshot. The "Also stated as: ..." wordings stay with the question text.
  */
@@ -811,7 +812,7 @@ function questionSwitches(html: string): string {
         .join("");
       if (quotes.length === 0 && shots.length === 0) return full;
       const panels =
-        switchPanel("Question", question.trim()) +
+        switchPanel("Reworded Question", question.trim()) +
         (quotes.length ? switchPanel("Original Quote", quotes.join("")) : "") +
         (shots.length ? switchPanel("Original Screenshot", shots.join("")) : "");
       return `${heading}<div class="evd-switch">${panels}</div>`;

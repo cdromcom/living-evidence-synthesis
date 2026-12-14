@@ -7,7 +7,7 @@ import { shouldIgnoreShortcut } from "./Kbd";
 /**
  * Node page keys, shown as key caps on the controls they press and listed in
  * the "?" panel: 1 to 5 open or close a Linked nodes group (same numbers as the
- * graph filters), Q shows or hides Quality Signals, C shows or hides the citation.
+ * graph filters), Q shows or hides Quality Signals, C shows or hides the citation, R opens or closes Review this node.
  */
 export default function NodePageShortcuts() {
   useEffect(() => {
@@ -23,7 +23,7 @@ export default function NodePageShortcuts() {
         group.querySelector<HTMLElement>("summary")?.focus();
         return;
       }
-      const button = document.querySelector<HTMLButtonElement>(`[data-page-key="${key}"]`);
+      const button = document.querySelector<HTMLElement>(`[data-page-key="${key}"]`);
       if (button) {
         e.preventDefault();
         button.click();

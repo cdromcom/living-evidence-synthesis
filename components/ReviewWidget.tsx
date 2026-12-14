@@ -1,5 +1,6 @@
 "use client";
 
+import { KBD_CLASS } from "@/lib/ui";
 import { useEffect, useId, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
@@ -196,9 +197,14 @@ export default function ReviewWidget({ nodeId, nodeTitle }: { nodeId: string; no
     <section aria-labelledby={`${uid}-h`} className="rounded-lg border border-border bg-card">
       {/* Collapsed until clicked, to keep the sidebar quiet (JP, 2026-12-13). */}
       <details className="group">
-      <summary className="flex cursor-pointer list-none items-center justify-between gap-2 rounded-lg p-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-forest [&::-webkit-details-marker]:hidden">
-        <h2 id={`${uid}-h`} className="type-panel font-semibold text-ink">
+      <summary
+        aria-keyshortcuts="R"
+        data-page-key="r"
+        className="flex cursor-pointer list-none items-center justify-between gap-2 rounded-lg p-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-forest [&::-webkit-details-marker]:hidden"
+      >
+        <h2 id={`${uid}-h`} className="type-panel flex items-center gap-2 font-semibold text-ink">
           Review this node
+          <kbd aria-hidden className={KBD_CLASS}>R</kbd>
         </h2>
         <svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" className="shrink-0 text-muted-ink transition-transform group-open:rotate-180">
           <path d="M6 9l6 6 6-6" />
