@@ -341,7 +341,7 @@ Top to bottom in the reading column:
 
 1. Chip row: type chip with id, status badge, and a "Rating n" pill when there is a rating.
 2. Title: h1 `.type-title`, up to `max-w-3xl`. SRC pages show the APA title, not the citekey.
-3. CLM only: truth value bar (`components/ClaimTruthValue.tsx`). CVT only: severity and caveat type pills (`components/CaveatMeta.tsx`).
+3. CLM only: Weighted Evidence bar (`components/ClaimTruthValue.tsx`). CVT only: severity and caveat type pills (`components/CaveatMeta.tsx`).
 4. Toggle row: Show Citation (when the node has citation data), Show Quality Signals (SRC and EVD only).
 5. The article (`.prose-node`), 32 px below.
 6. "About this node" line.
@@ -351,7 +351,7 @@ The left contents tab is fixed outside the column. Which sections start open is 
 | Type | Sections open at first | Page-specific layout |
 |---|---|---|
 | QUE | Question, Supported By | Question / Original Quote / Original Screenshot tabs; "Also asked in ..." sections get Original Quote / Original Screenshot. Help tip: "Supported By lists the claims that answer this question, with their evidence." |
-| CLM | Claim, Snippet: Quote(s) & Screenshots, Supporting Evidence, Refuting Evidence | Truth value under the title. Vault H3 sections are shown as H2s (`promoteSectionH3s`). |
+| CLM | Claim, Snippet: Quote(s) & Screenshots, Supporting Evidence, Refuting Evidence | Weighted Evidence under the title. Vault H3 sections are shown as H2s (`promoteSectionH3s`). |
 | EVD | Evidence | Revised Quote / Original Quote / Original Screenshot tabs. The parent source's prompts are inserted after the Procedure entry. The parent source's appraisal tables open in the sidebar, and links to them are rewritten to open the sidebar. |
 | CVT | Caveat, Supporting Quote, Applies To | Severity and type pills under the title. |
 | SRC | none | Summary callout in the secondary surface, full column width. Quality signals, Quality appraisal, and TRIPOD-LLM tables leave the article for the sidebar (print keeps them at the end). Layout B from Methods on. Prompts as a row of the Tools table. Unlinked findings gathered into one closed list. |

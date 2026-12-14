@@ -166,13 +166,13 @@ export const DATA_QUALITY_SCALE: Scale = {
 };
 
 export const TRUTH_VALUE_SCALE: Scale = {
-  what: "Curator-assessed confidence in this claim.",
+  what: "",
   steps: [
-    { key: "high", tone: "green", value: "66-100%", label: "Well supported by the cited evidence" },
+    { key: "high", tone: "green", value: "66-100%", label: "Strong support" },
     { key: "medium", tone: "gold", value: "33-65%", label: "Mixed or partial support" },
-    { key: "low", tone: "red", value: "0-32%", label: "Weakly supported or contested" },
+    { key: "low", tone: "red", value: "0-32%", label: "Weak or contested support" },
   ],
-  note: "A curator's judgment, not a computed statistic.",
+  note: "Set by a person. Every claim starts at 50% until rated.",
 };
 
 export const CAVEAT_SEVERITY_SCALE: Scale = {

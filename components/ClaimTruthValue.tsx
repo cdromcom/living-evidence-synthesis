@@ -19,7 +19,7 @@ function bandFor(v: number): keyof typeof TONE {
   return "low";
 }
 
-/** Visual truth-value indicator for CLM/EP nodes: a percentage badge plus a small fill bar. */
+/** Weighted Evidence for a claim (the TruthValue property): a percentage badge plus a small fill bar. */
 export default function ClaimTruthValue({ value }: { value: number }) {
   const pct = Math.round(value * 100);
   const band = bandFor(value);
@@ -27,10 +27,11 @@ export default function ClaimTruthValue({ value }: { value: number }) {
     <ScaleTooltip
       scale={TRUTH_VALUE_SCALE}
       current={band}
-      description={`Truth value ${pct}%: curator-assessed confidence that this claim is well-supported by the cited evidence, on a 0-100% scale.`}
+      currentLabel="this claim"
+      description={`Weighted Evidence ${pct}%: how well the cited evidence supports this claim.`}
     >
       <span className={`inline-flex items-center gap-2 rounded-full border bg-card px-3 py-1 text-xs ${TONE[band]}`}>
-        <span className="font-semibold">Truth value {pct}%</span>
+        <span className="font-semibold">Weighted Evidence {pct}%</span>
         <span className="h-1.5 w-16 overflow-hidden rounded-full bg-muted-surface">
           <span
             className={`block h-full rounded-full ${BAR_COLOR[band]}`}

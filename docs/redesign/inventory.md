@@ -57,7 +57,7 @@ Global layout (`app/layout.tsx`): `<html lang="en" data-theme>`, Google Fonts `<
 | `ReviewWidget` | C | `nodeId` | node page | Supabase verdict form (7 verdicts, proposed text, note up to 2000 chars, consent checkbox), shows others' reviews by alias. |
 | `LiveReviewPanel` | C | none | review page | Latest 200 reviews, sign-in gated. |
 | `SourceCitation` | C | `node` | node page | APA line, DOI link. |
-| `ClaimTruthValue` | S | `value: number` | node page | Truth-value bar with `ScaleTooltip`. |
+| `ClaimTruthValue` | S | `value: number` | node page | Weighted Evidence bar with `ScaleTooltip`. |
 | `CaveatMeta` | S | `severity?`, `caveatType?` | node page | Chips with tooltips. |
 | `TopBadges` | S | `node` | node page | 1,356 lines. Builds all trust-signal chips (TOP, Rigor, Integrity, 5Cs, tasks, FAIR). Largest single component. |
 | `ChipRows` | S | `chips: ReactNode[]` (+ `chunkChips` helper) | TopBadges | Rows of 4. |
@@ -187,7 +187,7 @@ Whether `NODE_TYPE_TEXT_CLASS` is used on dark backgrounds was not traced **[unv
 
 1. Static, per-node pages for all 232 nodes with stable `/nodes/<ID>` URLs (citable).
 2. Node body rendering: callouts, accordions with the source/open policy, TOC, field lists, quote collapse, table captions, figure embeds with alt text and missing-figure placeholders, KaTeX at build time, mermaid with fit and fullscreen, sanitised HTML.
-3. Header badges: type, id, curation status, rating; APA citation; claim truth value; caveat severity and type.
+3. Header badges: type, id, curation status, rating; APA citation; claim Weighted Evidence; caveat severity and type.
 4. Trust signals: TOP badges, Rigor, Integrity, 5Cs, evaluative tasks, FAIR scores, the Quality Signals table with scale tooltips, SourceCredibility box with Altmetric.
 5. Prompt disclosure on SRC and EVD pages and the `/prompts` grid with verbatim prompts.
 6. Inbound and outbound edges grouped by type on every node page.

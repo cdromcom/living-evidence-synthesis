@@ -27,6 +27,7 @@ export function sectionsFor(mod: string): { title: string; rows: Row[] }[] {
         { keys: ["5"], label: "Open or close linked Sources" },
         { keys: ["Q"], label: "Show or hide Quality Signals" },
         { keys: ["C"], label: "Show or hide citation" },
+        { keys: ["R"], label: "Open or close Review this node" },
       ],
     },
     {
