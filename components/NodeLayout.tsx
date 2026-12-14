@@ -350,7 +350,7 @@ export default function NodeLayout({
               ref={bodyRef}
             >
               <div className="sticky top-0 z-10 flex items-start justify-between gap-3 border-b border-border bg-paper py-3">
-                <h2 className="type-panel font-semibold">{shot ? shot.label.replace(/^Grounding screenshot:?\s*/i, "Screenshot: ") : row ? row.label : "Quality tables"}</h2>
+                <h2 className="type-panel font-semibold">{shot ? "Original Screenshot" : row ? row.label : "Quality tables"}</h2>
                 <button
                   ref={closeRef}
                   type="button"

@@ -779,7 +779,7 @@ function simplifyQuestionMarkdown(md: string): string {
     .replace(/ ?The extraction does not yet say whether an evidence item supports or refutes a claim\./g, "")
     .replace(
       /^(\s*- \[[^\]\n]*\]\(\/nodes\/(?:CLM|EVD)-\d+(?: "[^"\n]*")?\))(.*)$/gm,
-      (_m, link: string, rest: string) => link + (/^ \(refutes\)/.test(rest) ? " (refutes)" : "")
+      (_m, link: string) => link   // links only, with no "(refutes)" or reason after them (JP, 2026-12-14)
     );
 }
 
