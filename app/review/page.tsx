@@ -6,7 +6,7 @@ import LiveReviewPanel from "@/components/LiveReviewPanel";
 export const metadata = {
   title: "Review — Living Evidence Synthesis",
   description:
-    "Curation status across the corpus and live reviewer verdicts on node accuracy, selection relevancy, fidelity, grounding and error types.",
+    "Curation status across the corpus and live reviewer verdicts on node accuracy, selection relevancy, fidelity, grounding, and error types.",
 };
 
 export default function ReviewPage() {

@@ -4,7 +4,7 @@ import GraphExplorer from "@/components/GraphExplorer";
 export const metadata = {
   title: "Graph — Living Evidence Synthesis",
   description:
-    "An interactive map of how questions, claims, evidence, caveats and sources connect.",
+    "An interactive map of how questions, claims, evidence, caveats, and sources connect.",
 };
 
 export default function GraphPage() {

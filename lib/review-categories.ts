@@ -38,7 +38,7 @@ export const JUDGMENT_DIMENSIONS: JudgmentDimension[] = [
     help: "Does the node's wording stay faithful to what the paper says?",
     verdicts: [
       { label: "Met", verdict: "correct", help: "The wording is faithful to the paper." },
-      { label: "Partially Met", verdict: "edit", help: "Mostly faithful, but scope, polarity or a number is off." },
+      { label: "Partially Met", verdict: "edit", help: "Mostly faithful, but scope, polarity, or a number is off." },
       { label: "Unmet", verdict: "wrong", help: "The wording misstates the paper." },
       { label: "NA", verdict: "na" },
     ],
@@ -76,7 +76,7 @@ export const ERROR_TYPES = [
   { slug: "claim-not-in-paper", label: "Claim not in the paper" },
   { slug: "paper-contradicts-itself", label: "Paper contradicts itself" },
   { slug: "wrong-page-reference", label: "Wrong page reference" },
-  { slug: "credited-to-wrong-model", label: "Credited to the wrong model, rater or condition" },
+  { slug: "credited-to-wrong-model", label: "Credited to the wrong model, rater, or condition" },
   { slug: "missing-comparator", label: "Missing comparator" },
   { slug: "row-column-shift", label: "Row or column shift" },
 ] as const;

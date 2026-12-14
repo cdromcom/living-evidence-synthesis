@@ -77,7 +77,7 @@ export default function AboutV1({ data }: { data: AboutData }) {
           </h1>
           <p className="mt-8 max-w-[32rem] text-[17px] leading-relaxed">
             LIVES (Living Evidence Synthesis) answers this question from published benchmarks. Every question, claim,
-            piece of evidence, caveat and source has its own page.
+            piece of evidence, caveat, and source has its own page.
           </p>
           <NextLinks className="mt-8" />
         </div>
