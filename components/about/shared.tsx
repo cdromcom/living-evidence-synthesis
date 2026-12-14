@@ -90,47 +90,47 @@ export function AnnotatedPage({ ex }: { ex: AboutData["example"] }) {
     <>
       Show Quality Signals <Kbd>Q</Kbd> rates the paper, not the single finding.
     </>,
-    <>The tabs switch between the revised quote, the original quote, and a screenshot of the page in the paper.</>,
+    <>The tabs switch between the paraphrased quote, the original quote, and a screenshot of the page in the paper.</>,
     <>Linked pages open in the right sidebar.</>,
   ];
   return (
-    <div className="max-w-[46rem]">
+    <div className="max-w-[57.5rem]">
       {/* The miniature: outline only, no fill, so it reads as a drawing of a page. */}
       <figure className="relative" aria-label={`Drawing of the page for evidence ${ev.id}`}>
         <div className="rounded-lg border border-border">
-          <div className="flex items-center gap-1.5 border-b border-border px-3 py-2" aria-hidden>
+          <div className="flex items-center gap-2 border-b border-border px-4 py-3.5" aria-hidden>
             <span className="h-2 w-2 rounded-full bg-border" />
             <span className="h-2 w-2 rounded-full bg-border" />
             <span className="h-2 w-2 rounded-full bg-border" />
-            <span className="mono ml-2 truncate text-[12px] text-muted-ink">/nodes/{ev.id}</span>
+            <span className="mono ml-2 truncate text-[15px] text-muted-ink">/nodes/{ev.id}</span>
           </div>
-          <div className="grid gap-5 p-4 sm:grid-cols-[minmax(0,1fr)_9.5rem] sm:p-5">
+          <div className="grid gap-7 p-5 sm:grid-cols-[minmax(0,1fr)_12rem] sm:px-7 sm:py-10">
             <div className="min-w-0">
               <div className="relative flex flex-wrap items-center gap-2">
                 <Marker n={1} note={notes[0]} className="-left-3 -top-3 sm:-left-4" />
                 <NodeTypeBadge type="EVD" id={ev.id} />
                 <span className="rounded-full border border-border px-2 py-0.5 text-xs font-semibold text-muted-ink">Initial AI draft</span>
               </div>
-              <p className="mt-2 font-heading text-[19px] font-semibold leading-snug">{ev.title}</p>
-              <div className="relative mt-2 inline-flex items-center gap-1.5 rounded-full border border-border py-0.5 pl-2.5 pr-1 text-[12px]">
+              <p className="mt-4 font-heading text-[25px] font-semibold leading-snug">{ev.title}</p>
+              <div className="relative mt-3 inline-flex items-center gap-1.5 rounded-full border border-border py-1 pl-3 pr-1.5 text-[15px]">
                 <Marker n={2} note={notes[1]} className="-right-8 -top-2" />
                 Show Quality Signals <Kbd className="!px-1 !py-0">Q</Kbd>
               </div>
-              <div className="relative mt-4 flex flex-wrap gap-1 text-[12px] text-muted-ink">
+              <div className="relative mt-7 flex flex-wrap gap-1.5 text-[15px] text-muted-ink">
                 <Marker n={3} note={notes[2]} className="-left-3 -top-3 sm:-left-4" />
                 <span className="rounded-full border border-border px-2 py-0.5 font-medium text-ink">Paraphrased Quote</span>
                 <span className="px-2 py-0.5">Original Quote</span>
                 <span className="px-2 py-0.5">Original Screenshot</span>
               </div>
-              <p className="mt-2 line-clamp-3 text-[13px] leading-relaxed text-ink/85">{ev.finding}</p>
+              <p className="mt-5 line-clamp-3 text-[17px] leading-relaxed text-ink/85">{ev.finding}</p>
             </div>
             <div className="relative border-t border-border pt-3 sm:border-l sm:border-t-0 sm:pl-4 sm:pt-0">
               <Marker n={4} note={notes[3]} className="-top-3 right-0 sm:-left-3 sm:right-auto" />
-              <p className="font-heading text-[13px] font-semibold">Linked nodes</p>
-              <ul className="mt-2 space-y-1.5" aria-hidden>
+              <p className="font-heading text-[17px] font-semibold">Linked nodes</p>
+              <ul className="mt-3 space-y-2" aria-hidden>
                 {(["CLM", "CVT", "SRC"] as NodeType[]).map((t) => (
-                  <li key={t} className="flex items-center gap-1 text-[12px]">
-                    <TypeIcon type={t} size={12} />
+                  <li key={t} className="flex items-center gap-1.5 text-[15px]">
+                    <TypeIcon type={t} size={15} />
                     {NODE_TYPE_PLURAL[t]}
                   </li>
                 ))}
@@ -138,13 +138,6 @@ export function AnnotatedPage({ ex }: { ex: AboutData["example"] }) {
             </div>
           </div>
         </div>
-        <figcaption className="mt-2 text-[13px] text-muted-ink">
-          Drawn from the page for evidence{" "}
-          <Link href={`/nodes/${ev.id}`} className="mono text-forest underline underline-offset-2">
-            {ev.id}
-          </Link>
-          . Point at a number, or tab to it, to read its note.
-        </figcaption>
       </figure>
     </div>
   );

@@ -1139,6 +1139,8 @@ export function renderMarkdownUnsanitized(
   if (policy === "QUE") md = simplifyQuestionMarkdown(md);
   if (policy === "CVT") md = simplifyCaveatMarkdown(md);
   if (policy === "EVD" || policy === "CLM" || policy === "CVT") md = linksOnly(md);
+  // Claim pages: no explainer note under Supporting Evidence, Refuting Evidence or Caveats (JP, 2026-12-14).
+  if (policy === "CLM") md = md.replace(/^> ?\[!info\] (?:EVDs from the cited paper|Caveats that apply to the evidence under this claim)[^\n]*\n(?:>[^\n]*\n)*\n?/gm, "");
   if (policy === "EVD") md = dropSection(md, /^##\s+Other Notes\s*$/);
   if (policy !== "open") md = dropGroundingCaptions(md);
   const withCallouts = transformCallouts(renderMath(isolateImageLines(md)));

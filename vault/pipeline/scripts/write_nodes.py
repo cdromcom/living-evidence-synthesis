@@ -178,13 +178,13 @@ def build(n, nodes, notes, ck, short, pic, pdf, pdir, run_id, nid, today, dry, c
         sup = [x for x in (n.get('supports') or []) if x in nodes]
         out += ['## Claim', '', N.node_title(n), '', '### Key Papers Making This Claim', '', '> [!info] Papers', '>', f'> {src}', '', '### Snippet: Quote(s) & Screenshots', '', '> [!info] Quotes', '>'] + qline + gl
         sup_s = [x for x in sup if stance(i, x) == 'supports']; sup_r = [x for x in sup if stance(i, x) == 'refutes']
-        out += ['### Supporting Evidence', '', '> [!info] EVDs from the cited paper (drafted from the paper; verify before citing)', ''] + [f'- {x}' for x in ids2(sup_s, i)] + ['']
-        if sup_r: out += ['### Refuting Evidence', '', '> [!info] EVDs from the cited paper that count against this claim (drafted from the paper; verify before citing)', ''] + [f'- {x}' for x in ids2(sup_r, i)] + ['']
+        out += ['### Supporting Evidence', ''] + [f'- {x}' for x in ids2(sup_s, i)] + ['']
+        if sup_r: out += ['### Refuting Evidence', ''] + [f'- {x}' for x in ids2(sup_r, i)] + ['']
         aq = [x for x in (n.get('answers_QUE') or []) if x in nodes]
         if [x for x in aq if stance(i, x) == 'supports']: out += ['### Supports Question(s)', ''] + [f'- {x}' for x in ids2([x for x in aq if stance(i, x) == 'supports'], i)] + ['']
         if [x for x in aq if stance(i, x) == 'refutes']: out += ['### Refutes Question(s)', ''] + [f'- {x}' for x in ids2([x for x in aq if stance(i, x) == 'refutes'], i)] + ['']
         cv = sorted({c for e in sup for c, v in nodes.items() if v['type'] == 'CVT' and e in (v.get('applies_to') or [])})
-        if cv: out += ['### Caveats', '', '> [!info] Caveats that apply to the evidence under this claim', ''] + [f'- {x}' for x in ids(cv)] + ['']
+        if cv: out += ['### Caveats', '']   # no explainer notes on claim pages (JP, 2026-12-14) + [f'- {x}' for x in ids(cv)] + ['']
     elif t == 'CVT':
         out += ['## Source', '', src, '', '### Caveat', '', n.get('limitation', ''), '', '### Supporting Quote', '', '> [!info] Quotes', '>'] + qline + gl
         out += ['### Applies To', ''] + [f'- {x}' for x in ids2(n.get('applies_to') or [], i)] + ['']
