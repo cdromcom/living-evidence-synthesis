@@ -279,17 +279,40 @@ function isConnected(a, b) {
 }
 
 const byId = new Map(rawNodes.map((n) => [n.id, n]));
+const frontMatterQuestionLinks = []; // [type, CLM id, QUE id], added after the main pass
 
 for (const n of rawNodes) {
   if (n.type === "QUE") {
-    const supportingClaims = extractSection(n.body, [
-      /^###\s+Supporting Claims/i,
-    ]);
-    for (const clmId of extractTopLevelListLinks(supportingClaims)) {
-      addEdge("addresses", clmId, n.id);
-      markConnected(clmId, n.id);
+    // Claims under "## Supported By" support the question; claims under "## Refuted By" refute it
+    // (JP, 2026-12-14: the build looked for "### Supporting Claims", a heading no page uses, so no claim was linked to its question).
+    for (const [re, type] of [
+      [/^##\s+Supported By/i, "supports"],
+      [/^##\s+Refuted By/i, "refutes"],
+      [/^###\s+Supporting Claims/i, "supports"],
+    ]) {
+      for (const clmId of extractTopLevelListLinks(extractSection(n.body, [re]))) {
+        if (byId.get(clmId)?.type !== "CLM") continue;
+        addEdge(type, clmId, n.id);
+        markConnected(clmId, n.id);
+      }
     }
   } else if (n.type === "CLM") {
+    // The claim's own front matter lists its questions too. These are added after this loop, and only for pairs
+    // the question pages leave out: where the two disagree on support or refute, the question page wins.
+    for (const [key, type] of [["supports_QUE", "supports"], ["refutes_QUE", "refutes"]]) {
+      const list = n.frontmatter[key];
+      if (!Array.isArray(list)) continue;
+      for (const raw of list) {
+        const m = String(raw).match(/\[\[([^\]]+)\]\]/);
+        const queId = m && resolveWikilink(m[1]);
+        if (queId && byId.get(queId)?.type === "QUE") frontMatterQuestionLinks.push([type, n.id, queId]);
+      }
+    }
+    for (const evdId of extractTopLevelListLinks(extractSection(n.body, [/^###\s+Refuting Evidence/i]))) {
+      if (byId.get(evdId)?.type !== "EVD") continue;
+      addEdge("refutes", evdId, n.id);
+      markConnected(evdId, n.id);
+    }
     const supportingEvidence = extractSection(n.body, [
       /^###\s+Supporting Evidence/i,
     ]);
@@ -310,6 +333,11 @@ for (const n of rawNodes) {
     const supportsClaims = extractSection(n.body, [/^##\s+Supports Claim/i]);
     for (const clmId of extractLinksFromText(supportsClaims)) {
       addEdge("supports", n.id, clmId);
+      markConnected(n.id, clmId);
+    }
+    for (const clmId of extractLinksFromText(extractSection(n.body, [/^##\s+Refutes Claim/i]))) {
+      if (byId.get(clmId)?.type !== "CLM") continue;
+      addEdge("refutes", n.id, clmId);
       markConnected(n.id, clmId);
     }
     const sourceSection = extractSection(n.body, [
@@ -342,6 +370,13 @@ for (const n of rawNodes) {
     }
   }
 }
+
+// Claim-to-question links from claim front matter, only for pairs the question pages leave out.
+for (const [type, clmId, queId] of frontMatterQuestionLinks) {
+  if (isConnected(clmId, queId)) continue;
+  addEdge(type, clmId, queId);
+}
+for (const [, clmId, queId] of frontMatterQuestionLinks) markConnected(clmId, queId);
 
 // SRC: generic `mentions` edges from inline wikilinks throughout the body,
 // deduped against any pair already connected by a typed edge.
