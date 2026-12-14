@@ -215,12 +215,13 @@ function tuckUnlinkedFindings(root: HTMLElement) {
  * Layout experiments for Source pages (JP, 2026-12-13): `?layout=a|b|c` sets
  * data-layout on the article and marks Methods and every top-level section
  * after it (.lay-sec, data-sec = its heading id), so globals.css can lay out
- * that part of the page three ways. No parameter: the default layout.
+ * that part of the page three ways. No parameter: option B.
  */
 function markLayout(root: HTMLElement) {
   delete root.dataset.layout;
-  const layout = new URLSearchParams(window.location.search).get("layout");
-  if (!layout || !["a", "b", "c"].includes(layout)) return;
+  // Option B (grid) is the default on Source pages (JP, 2026-12-13); ?layout=a|c|none still compare.
+  const layout = new URLSearchParams(window.location.search).get("layout") ?? "b";
+  if (!["a", "b", "c"].includes(layout)) return;
   const sections = Array.from(root.querySelectorAll<HTMLDetailsElement>(":scope > details.accordion-section"));
   const start = sections.findIndex((d) => d.querySelector(":scope > summary > h2#methods"));
   if (start < 0) return;
