@@ -4,7 +4,7 @@ human_reviewed: no
 status: "test, not validated"
 aliases:
   - "QUE - How much does it cost per research report to check clinical trial outcomes with LLMs?"
-overarchingRQ: "[[sysrev/indexes/QUE - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks|Overarching RQ - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks?]]"
+overarchingRQ: "[[sysrev/indexes/QUE - How accurately, quickly, and cost-effectively can AI models evaluate scholarly work in benchmarks|Overarching RQ - How accurately, quickly, and cost-effectively can AI models evaluate scholarly work in benchmarks?]]"
 created: 2026-12-06
 updated: 2026-12-06
 nodeID: 01a24d4a-1e13-790c-a352-9778c05e0fc1
@@ -68,7 +68,7 @@ How much does it cost per research report to check clinical trial outcomes with 
 
 > [!info] The project-level research question that every question from a paper serves
 
-- [[sysrev/indexes/QUE - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks|Overarching RQ - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks?]]
+- [[sysrev/indexes/QUE - How accurately, quickly, and cost-effectively can AI models evaluate scholarly work in benchmarks|Overarching RQ - How accurately, quickly, and cost-effectively can AI models evaluate scholarly work in benchmarks?]]
 
 ### Key Papers Asking Question
 
@@ -142,7 +142,7 @@ None recorded. No claim of this paper refutes this question.
 | `human_reviewed` | False |
 | `status` | test, not validated |
 | `aliases` | QUE - How much does it cost per research report to check clinical trial outcomes with LLMs? |
-| `overarchingRQ` | [[sysrev/indexes/QUE - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks/Overarching RQ - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks?]] |
+| `overarchingRQ` | [[sysrev/indexes/QUE - How accurately, quickly, and cost-effectively can AI models evaluate scholarly work in benchmarks/Overarching RQ - How accurately, quickly, and cost-effectively can AI models evaluate scholarly work in benchmarks?]] |
 | `created` | 2026-12-06 |
 | `updated` | 2026-12-06 |
 | `nodeID` | 01a24d4a-1e13-790c-a352-9778c05e0fc1 |

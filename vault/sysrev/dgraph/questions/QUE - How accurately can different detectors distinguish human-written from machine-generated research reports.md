@@ -4,7 +4,7 @@ human_reviewed: no
 status: "test, not validated"
 aliases:
   - "QUE - How accurately can detectors distinguish human-written from machine-generated research reports?"
-overarchingRQ: "[[sysrev/indexes/QUE - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks|Overarching RQ - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks?]]"
+overarchingRQ: "[[sysrev/indexes/QUE - How accurately, quickly, and cost-effectively can AI models evaluate scholarly work in benchmarks|Overarching RQ - How accurately, quickly, and cost-effectively can AI models evaluate scholarly work in benchmarks?]]"
 created: 2026-12-06
 updated: 2026-12-06
 nodeID: 01a24d39-3116-76b6-ada7-06bd139ad641
@@ -69,7 +69,7 @@ How accurately can detectors distinguish human-written from machine-generated re
 
 > [!info] The project-level research question that every question from a paper serves
 
-- [[sysrev/indexes/QUE - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks|Overarching RQ - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks?]]
+- [[sysrev/indexes/QUE - How accurately, quickly, and cost-effectively can AI models evaluate scholarly work in benchmarks|Overarching RQ - How accurately, quickly, and cost-effectively can AI models evaluate scholarly work in benchmarks?]]
 
 ### Key Papers Asking Question
 
@@ -159,7 +159,7 @@ How accurately can detectors distinguish human-written from machine-generated re
 | `human_reviewed` | False |
 | `status` | test, not validated |
 | `aliases` | QUE - How accurately can detectors distinguish human-written from machine-generated research reports? |
-| `overarchingRQ` | [[sysrev/indexes/QUE - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks/Overarching RQ - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks?]] |
+| `overarchingRQ` | [[sysrev/indexes/QUE - How accurately, quickly, and cost-effectively can AI models evaluate scholarly work in benchmarks/Overarching RQ - How accurately, quickly, and cost-effectively can AI models evaluate scholarly work in benchmarks?]] |
 | `created` | 2026-12-06 |
 | `updated` | 2026-12-06 |
 | `nodeID` | 01a24d39-3116-76b6-ada7-06bd139ad641 |

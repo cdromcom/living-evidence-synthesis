@@ -4,7 +4,7 @@ human_reviewed: no
 status: "test, not validated"
 aliases:
   - "QUE - How well can LLMs find support for claims when the evidence is scattered across a research report?"
-overarchingRQ: "[[sysrev/indexes/QUE - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks|Overarching RQ - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks?]]"
+overarchingRQ: "[[sysrev/indexes/QUE - How accurately, quickly, and cost-effectively can AI models evaluate scholarly work in benchmarks|Overarching RQ - How accurately, quickly, and cost-effectively can AI models evaluate scholarly work in benchmarks?]]"
 created: 2026-12-06
 updated: 2026-12-06
 nodeID: 01a24d3b-e779-7c0f-99c6-62c19cd3a9b7
@@ -69,7 +69,7 @@ How well can LLMs find support for claims when the evidence is scattered across 
 
 > [!info] The project-level research question that every question from a paper serves
 
-- [[sysrev/indexes/QUE - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks|Overarching RQ - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks?]]
+- [[sysrev/indexes/QUE - How accurately, quickly, and cost-effectively can AI models evaluate scholarly work in benchmarks|Overarching RQ - How accurately, quickly, and cost-effectively can AI models evaluate scholarly work in benchmarks?]]
 
 ### Key Papers Asking Question
 
@@ -140,7 +140,7 @@ How well can LLMs find support for claims when the evidence is scattered across 
 | `human_reviewed` | False |
 | `status` | test, not validated |
 | `aliases` | QUE - How well can LLMs find support for claims when the evidence is scattered across a research report? |
-| `overarchingRQ` | [[sysrev/indexes/QUE - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks/Overarching RQ - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks?]] |
+| `overarchingRQ` | [[sysrev/indexes/QUE - How accurately, quickly, and cost-effectively can AI models evaluate scholarly work in benchmarks/Overarching RQ - How accurately, quickly, and cost-effectively can AI models evaluate scholarly work in benchmarks?]] |
 | `created` | 2026-12-06 |
 | `updated` | 2026-12-06 |
 | `nodeID` | 01a24d3b-e779-7c0f-99c6-62c19cd3a9b7 |

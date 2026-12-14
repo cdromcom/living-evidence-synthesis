@@ -8,7 +8,7 @@ import type { NodeType } from "@/lib/data-shared";
 import { QuestionText } from "@/components/home/shared";
 import type { AboutData } from "./about-data";
 import MiniGraph from "./MiniGraph";
-import { AnnotatedPage, FILL, MethodsAndTools, NextLinks, NotHere, TypeDefinitions, TypeIcon, fmt } from "./shared";
+import { AnnotatedPage, FILL, MethodsAndTools, NextLinks, TypeDefinitions, TypeIcon, fmt } from "./shared";
 
 const LINK = "text-forest underline underline-offset-2";
 
@@ -153,13 +153,6 @@ export default function AboutV1({ data }: { data: AboutData }) {
           How to read a page
         </h2>
         <AnnotatedPage ex={ex} />
-      </section>
-
-      <section className="mt-24" aria-labelledby="not-heading">
-        <h2 id="not-heading" className="type-h2 mb-6 font-semibold">
-          What this site does not do
-        </h2>
-        <NotHere />
       </section>
 
       <div className="mt-20">

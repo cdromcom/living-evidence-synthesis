@@ -1805,3 +1805,19 @@ body:has(main.graph-page) > footer { display: none; }
     transform: scale(1);
   }
 }
+
+/* Right sidebar: a thin, short-thumbed scrollbar instead of the full-height default (JP, 2026-12-13). */
+.panel-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: color-mix(in srgb, var(--color-muted-ink) 55%, transparent) transparent;
+}
+.panel-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+.panel-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.panel-scroll::-webkit-scrollbar-thumb {
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--color-muted-ink) 55%, transparent);
+}

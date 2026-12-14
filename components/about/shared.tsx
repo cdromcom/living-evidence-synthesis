@@ -1,8 +1,8 @@
 // Pieces both About page directions use: the type definitions, the annotated
-// miniature of a real evidence page, the "not on this site" list with links,
+// miniature of a real evidence page, the next links,
 // and the closed Methods and tools section.
 import Link from "next/link";
-import { ChevronDown, Cpu, GitPullRequest, Lock } from "lucide-react";
+import { ChevronDown } from "lucide-react";
 import NodeTypeBadge from "@/components/NodeTypeBadge";
 import NodeTypeIcon from "@/components/NodeTypeIcon";
 import Kbd from "@/components/Kbd";
@@ -57,14 +57,24 @@ export function TypeDefinitions() {
   );
 }
 
-/** Numbered marker that ties a spot on the miniature to its note. */
-function Marker({ n, className = "" }: { n: number; className?: string }) {
+/** Numbered marker on the miniature: hover or focus shows its note in a card. */
+function Marker({ n, note, className = "" }: { n: number; note: React.ReactNode; className?: string }) {
   return (
-    <span
-      aria-hidden
-      className={`absolute z-10 flex h-6 w-6 items-center justify-center rounded-full bg-forest text-[12px] font-semibold text-paper ring-2 ring-paper ${className}`}
-    >
-      {n}
+    <span className={`group absolute z-10 ${className}`}>
+      <button
+        type="button"
+        aria-describedby={`about-note-${n}`}
+        className="flex h-6 w-6 cursor-help items-center justify-center rounded-full bg-forest text-[12px] font-semibold text-paper ring-2 ring-paper transition-transform hover:scale-110 focus-visible:scale-110 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest"
+      >
+        {n}
+      </button>
+      <span
+        id={`about-note-${n}`}
+        role="tooltip"
+        className="pointer-events-none invisible absolute left-1/2 top-8 z-20 w-64 -translate-x-1/2 rounded-lg border border-border bg-card px-3 py-2 text-left text-[13px] font-normal leading-snug text-ink opacity-0 shadow-md transition-opacity group-focus-within:visible group-focus-within:opacity-100 group-hover:visible group-hover:opacity-100"
+      >
+        {note}
+      </span>
     </span>
   );
 }
@@ -97,17 +107,17 @@ export function AnnotatedPage({ ex }: { ex: AboutData["example"] }) {
           <div className="grid gap-5 p-4 sm:grid-cols-[minmax(0,1fr)_9.5rem] sm:p-5">
             <div className="min-w-0">
               <div className="relative flex flex-wrap items-center gap-2">
-                <Marker n={1} className="-left-3 -top-3 sm:-left-4" />
+                <Marker n={1} note={notes[0]} className="-left-3 -top-3 sm:-left-4" />
                 <NodeTypeBadge type="EVD" id={ev.id} />
                 <span className="rounded-full border border-border px-2 py-0.5 text-xs font-semibold text-muted-ink">Initial AI draft</span>
               </div>
               <p className="mt-2 font-heading text-[19px] font-semibold leading-snug">{ev.title}</p>
               <div className="relative mt-2 inline-flex items-center gap-1.5 rounded-full border border-border py-0.5 pl-2.5 pr-1 text-[12px]">
-                <Marker n={2} className="-right-8 -top-2" />
+                <Marker n={2} note={notes[1]} className="-right-8 -top-2" />
                 Show Quality Signals <Kbd className="!px-1 !py-0">Q</Kbd>
               </div>
               <div className="relative mt-4 flex flex-wrap gap-1 text-[12px] text-muted-ink">
-                <Marker n={3} className="-left-3 -top-3 sm:-left-4" />
+                <Marker n={3} note={notes[2]} className="-left-3 -top-3 sm:-left-4" />
                 <span className="rounded-full border border-border px-2 py-0.5 font-medium text-ink">Revised Quote</span>
                 <span className="px-2 py-0.5">Original Quote</span>
                 <span className="px-2 py-0.5">Original Screenshot</span>
@@ -115,7 +125,7 @@ export function AnnotatedPage({ ex }: { ex: AboutData["example"] }) {
               <p className="mt-2 line-clamp-3 text-[13px] leading-relaxed text-ink/85">{ev.finding}</p>
             </div>
             <div className="relative border-t border-border pt-3 sm:border-l sm:border-t-0 sm:pl-4 sm:pt-0">
-              <Marker n={4} className="-top-3 right-0 sm:-left-3 sm:right-auto" />
+              <Marker n={4} note={notes[3]} className="-top-3 right-0 sm:-left-3 sm:right-auto" />
               <p className="font-heading text-[13px] font-semibold">Linked nodes</p>
               <ul className="mt-2 space-y-1.5" aria-hidden>
                 {(["CLM", "CVT", "SRC"] as NodeType[]).map((t) => (
@@ -144,42 +154,12 @@ export function AnnotatedPage({ ex }: { ex: AboutData["example"] }) {
             <span>{note}</span>
           </li>
         ))}
-        <li className="flex gap-3 pt-1 text-muted-ink">
-          <span className="w-6 shrink-0" />
-          <span>
-            <Kbd>?</Kbd> shows shortcuts and <Kbd>⌘K</Kbd> searches
-          </span>
-        </li>
       </ol>
     </div>
   );
 }
 
 const LINK = "text-forest underline underline-offset-2";
-
-export function NotHere() {
-  return (
-    <ul className="grid gap-x-10 gap-y-3 text-[15px] sm:grid-cols-3">
-      <li className="flex items-start gap-3">
-        <Lock className="mt-0.5 h-5 w-5 shrink-0 text-muted-ink" aria-hidden />
-        <span>No editing here: the site is a read-only copy of the research vault</span>
-      </li>
-      <li className="flex items-start gap-3">
-        <GitPullRequest className="mt-0.5 h-5 w-5 shrink-0 text-muted-ink" aria-hidden />
-        <span>
-          <Link href="/contribute" className={LINK}>
-            Contribute
-          </Link>{" "}
-          opens a pull request for a curator to review
-        </span>
-      </li>
-      <li className="flex items-start gap-3">
-        <Cpu className="mt-0.5 h-5 w-5 shrink-0 text-muted-ink" aria-hidden />
-        <span>No AI calls on the site: drafting happens offline</span>
-      </li>
-    </ul>
-  );
-}
 
 /** Where to go next: the graph, the node lists, review status and contributing. */
 export function NextLinks({ className = "" }: { className?: string }) {
