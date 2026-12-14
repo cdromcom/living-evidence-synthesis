@@ -101,7 +101,7 @@ function pageTip(path: string, mod: string): { title: string; text: string } {
   if (id === "EVD")
     return {
       title: "On this evidence page",
-      text: "Switch between Revised Quote, Original Quote and Original Screenshot to check the wording against the paper.",
+      text: "Switch between Revised Quote, Original Quote, and Original Screenshot to check the wording against the paper.",
     };
   if (id === "SRC")
     return {
@@ -119,13 +119,13 @@ function pageTip(path: string, mod: string): { title: string; text: string } {
       title: "On the graph",
       text: "Click a dot to open its page, or Shift-click to preview it. Keys 1 to 5 show or hide each node type.",
     };
-  return { title: "Find a page", text: `Press ${mod} K to search every question, claim, evidence, caveat and source.` };
+  return { title: "Find a page", text: `Press ${mod} K to search every question, claim, evidence, caveat, and source.` };
 }
 
 const FAQ: { q: string; a: React.ReactNode }[] = [
   {
     q: "What is LIVES?",
-    a: "A living synthesis of how accurately, quickly and cost-effectively AI models evaluate scholarly work in benchmarks. Every question, claim, piece of evidence, caveat and source paper has its own page.",
+    a: "A living synthesis of how accurately, quickly, and cost-effectively AI models evaluate scholarly work in benchmarks. Every question, claim, piece of evidence, caveat, and source paper has its own page.",
   },
   {
     q: "Who wrote these pages?",

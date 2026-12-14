@@ -134,7 +134,7 @@ export const STATISTICAL_CONSISTENCY_SCALE: Scale = {
     { key: "issues-found", tone: "red", value: "Issues", label: STATISTICAL_CONSISTENCY_LABELS["issues-found"] },
     { key: "not-applicable", tone: "gray", value: "n/a", label: STATISTICAL_CONSISTENCY_LABELS["not-applicable"] },
   ],
-  note: "statcheck-style recomputation of test statistic, df and p-value.",
+  note: "statcheck-style recomputation of test statistic, df, and p-value.",
 };
 
 export const STATISTICAL_POWER_SCALE: Scale = {

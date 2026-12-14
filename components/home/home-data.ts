@@ -6,7 +6,7 @@ import { ALL_EDGES, ALL_NODES, getBestSupportedClaims, getCounts, getNodeById, t
 // field on all 50 QUE files in the vault (sysrev/dgraph/questions/*.md). The
 // graph build does not carry it, so it is copied here; update it if it changes.
 export const OVERARCHING_RQ =
-  "How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks?";
+  "How accurately, quickly, and cost-effectively can AI models evaluate scholarly work in benchmarks?";
 
 export type LinkCounts = { supports: number; qualifies: number; derivedFrom: number };
 

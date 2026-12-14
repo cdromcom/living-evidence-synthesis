@@ -7,7 +7,7 @@ import NodeArticle from "@/components/NodeArticle";
 export const metadata = {
   title: "Data pipeline — Living Evidence Synthesis",
   description:
-    "How papers become nodes: extraction, curation, review and publication of the evidence graph.",
+    "How papers become nodes: extraction, curation, review, and publication of the evidence graph.",
 };
 
 /** The Welcome.md section from its "## 🛠️" heading up to the next "## " heading. */

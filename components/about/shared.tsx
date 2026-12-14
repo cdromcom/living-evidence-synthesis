@@ -80,7 +80,7 @@ export function AnnotatedPage({ ex }: { ex: AboutData["example"] }) {
     <>
       Show Quality Signals <Kbd>Q</Kbd> rates the paper, not the single finding.
     </>,
-    <>The tabs switch between the revised quote, the original quote and a screenshot of the page in the paper.</>,
+    <>The tabs switch between the revised quote, the original quote, and a screenshot of the page in the paper.</>,
     <>Linked pages open in the right sidebar.</>,
   ];
   return (
