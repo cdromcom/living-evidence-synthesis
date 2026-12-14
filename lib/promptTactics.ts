@@ -3,7 +3,7 @@
 // Hand-coded from each source's TRIPOD-LLM item 9a (prompt design), 6c (inference
 // settings) and 6d (output), cross-checked against its Methods section. This is a
 // curator judgement per paper, not something derived from frontmatter tags, so it
-// lives here rather than being recomputed at build time — if a source's prompt
+// lives here rather than being recomputed at build time. If a source's prompt
 // description changes, this file has to be updated by hand alongside it.
 //
 // Coding is conservative: a tactic is recorded only where the source states it.
@@ -53,7 +53,7 @@ export type PromptTactics = {
   /**
    * The prompt as printed in the paper's PDF, in full, rather than the excerpt
    * the TRIPOD row quotes. Present only for sources whose PDF actually prints
-   * one — many report the prompt only as "see the supplement", and inventing a
+   * one; many report the prompt only as "see the supplement", and inventing a
    * plausible reconstruction would be worse than an honest gap.
    */
   fullPrompts?: { role: "System prompt" | "User prompt"; text: string }[];
@@ -105,7 +105,7 @@ export const PROMPT_TACTICS: PromptTactics[] = [
     "temperature": null,
     "prompt": "System prompts were initiated by introducing GPT-3.5 as an 'expert in systematic reviews' for PRISMA guidelines and an 'expert in clinical trial design' for CONSORT-A guidelines",
     "locator": "TRIPOD 9a · §2.6, p.3",
-    "reading": "Names the tactic outright — “in-context expert impersonation.” Each item asks for quote, then reasoning, then a bracketed rating; re-run up to three times when the model skipped items.",
+    "reading": "Names the tactic outright: “in-context expert impersonation.” Each item asks for quote, then reasoning, then a bracketed rating; re-run up to three times when the model skipped items.",
     "prompts": [
       {
         "item": "9a",
@@ -210,7 +210,7 @@ export const PROMPT_TACTICS: PromptTactics[] = [
     "temperature": null,
     "prompt": "The processes of data entry and prompt development were done iteratively until data were appropriately uploaded and a sensical output was obtained (ie, these processes were not prespecified).",
     "locator": "TRIPOD 9a · Methods, p.2",
-    "reading": "Rare candour about un-prespecified prompting. Three ingestion routes piloted — PDF upload, full text, then Methods+Results pasted from Word — and only the third worked.",
+    "reading": "Rare candour about un-prespecified prompting. Three ingestion routes piloted (PDF upload, full text, then Methods+Results pasted from Word), and only the third worked.",
     "prompts": [
       {
         "item": "9a",
@@ -282,7 +282,7 @@ export const PROMPT_TACTICS: PromptTactics[] = [
     "temperature": "0 (greedy)",
     "prompt": "OpenReviewer uses a system prompt that conditions the LLM on its reviewer role and defines a fixed set of reviewer guidelines",
     "locator": "TRIPOD 9a · §3.3, p.3",
-    "reading": "Role and procedure are fixed by design — the contribution is a fine-tuned model, so the prompt is deliberately held constant at temperature 0.",
+    "reading": "Role and procedure are fixed by design: the contribution is a fine-tuned model, so the prompt is deliberately kept constant at temperature 0.",
     "prompts": [
       {
         "item": "9a",
@@ -315,7 +315,7 @@ export const PROMPT_TACTICS: PromptTactics[] = [
     "temperature": null,
     "prompt": "we used only one single standardized prompt to ensure comparability across LLMs… We used a simple prompt to enact a scenario where researchers that are not trained in prompt engineering would use LLMs",
     "locator": "TRIPOD 9a · §4.1, p.17",
-    "reading": "Deliberately un-engineered — the naïve prompt is the research design. Still specifies a turn-by-turn procedure through the QUADAS-2 signalling questions.",
+    "reading": "Deliberately un-engineered: the naïve prompt is the research design. Still specifies a turn-by-turn procedure through the QUADAS-2 signalling questions.",
     "prompts": [
       {
         "item": "9a",
@@ -496,7 +496,7 @@ export const PROMPT_TACTICS: PromptTactics[] = [
     "temperature": null,
     "prompt": "The prompt consists of a detailed task instruction along with descriptions of three classes, which is followed by four demonstrations selected from the training set (one each for ACCURATE and IRRELEVANT, and two for NOT_ACCURATE)",
     "locator": "TRIPOD 6c · §2.5.4, p.4–5",
-    "reading": "Class-balanced demonstrations — the only source that reports how its exemplars were distributed across labels. Retrieval depth varied at 5, 10 and 20 sentences.",
+    "reading": "Class-balanced demonstrations: the only source that reports how its exemplars were distributed across labels. Retrieval depth varied at 5, 10 and 20 sentences.",
     "prompts": [
       {
         "item": "9a",
@@ -540,7 +540,7 @@ export const PROMPT_TACTICS: PromptTactics[] = [
     "temperature": null,
     "prompt": "We experimented with various numbers of in-context examples… and found that the best performance was achieved using 15 idea examples (random seed 100).",
     "locator": "TRIPOD 6c · Implementation Settings, p.6",
-    "reading": "Treats exemplar count as a tuned hyperparameter, then compares against zero-shot, DSPy and TextGRAD on a train/validation/test split — the only source to optimise prompt wording automatically.",
+    "reading": "Treats exemplar count as a tuned hyperparameter, then compares against zero-shot, DSPy and TextGRAD on a train/validation/test split. It is the only source to optimise prompt wording automatically.",
     "prompts": [
       {
         "item": "9a",
@@ -610,7 +610,7 @@ export const PROMPT_TACTICS: PromptTactics[] = [
     "temperature": null,
     "prompt": "The AI platforms were prompted with ten case studies with open-ended questions",
     "locator": "TRIPOD 9a · Study Procedure, p.84",
-    "reading": "Two output genres from the same models — free-text answers to ethics cases, and drafted SOPs across 16 IRB topics. Prompt text lives only in supplementary material.",
+    "reading": "Two output genres from the same models: free-text answers to ethics cases, and drafted SOPs across 16 IRB topics. Prompt text lives only in supplementary material.",
     "prompts": [
       {
         "item": "9a",
@@ -651,7 +651,7 @@ export const PROMPT_TACTICS: PromptTactics[] = [
     "temperature": null,
     "prompt": "Below is the summary of a research proposal. Can you generate an ICD for the study participants?",
     "locator": "TRIPOD 9a · p.127",
-    "reading": "The one source that varies prompt delivery: every query set is given twice — concatenated into a single prompt, then again one at a time as a dialogue — though no test compares the two conditions.",
+    "reading": "The one source that varies prompt delivery: every query set is given twice (concatenated into a single prompt, then again one at a time as a dialogue), though no test compares the two conditions.",
     "prompts": [
       {
         "item": "9a",
@@ -679,7 +679,7 @@ export const PROMPT_TACTICS: PromptTactics[] = [
     "temperature": null,
     "prompt": "SYSTEM_PROMPT = “You are a highly skilled medical research assistant with extensive knowledge of randomized controlled trials and CONSORT guidelines…”",
     "locator": "TRIPOD 6c · Appendix, p.S-3",
-    "reading": "Four-field structured output — criterion, chain-of-thought rationale, MET/NOT MET, and a self-reported confidence used to filter the 21,041-article run.",
+    "reading": "Four-field structured output: criterion, chain-of-thought rationale, MET/NOT MET, and a self-reported confidence used to filter the 21,041-article run.",
     "prompts": [
       {
         "item": "9a",
@@ -751,7 +751,7 @@ export const PROMPT_TACTICS: PromptTactics[] = [
     "temperature": null,
     "prompt": "P1 includes the full paper text (P) and conference review form (RF). P2 adds the reviewer guide (RG). P3 adds the code of ethics (CE) and code of conduct (CC). P4 adds guidelines for the area chair (AC). P5 adds the statistics of the previous year's conference.",
     "locator": "TRIPOD 6c · Appendix D, p.13",
-    "reading": "A nested context ladder — each bundle strictly contains the last, so the ablation isolates what each added document buys. Four review-question formats explored alongside.",
+    "reading": "A nested context ladder: each bundle strictly contains the last, so the ablation isolates what each added document buys. Four review-question formats explored alongside.",
     "prompts": [
       {
         "item": "9a",
@@ -796,7 +796,7 @@ export const PROMPT_TACTICS: PromptTactics[] = [
         "locator": "Box 1, p.6"
       }
     ],  
-    "fullPromptSource": "Box 1, p.6 — the paper prints its GPT-4 / PRECIS-2 prompt in full",
+    "fullPromptSource": "Box 1, p.6: the paper prints its GPT-4 / PRECIS-2 prompt in full",
     "fullPrompts": [
       {
         "role": "System prompt",
@@ -857,7 +857,7 @@ export const PROMPT_TACTICS: PromptTactics[] = [
     "temperature": "0",
     "prompt": "we utilized the extracted title and methodology section of the papers to construct the prompt for ChatGPT. We requested ChatGPT to provide evaluations and summaries of the novelty of the methodology section, with a constraint of staying within 200 words.",
     "locator": "TRIPOD 9a · §3.2, p.12",
-    "reading": "Prompting is a feature-extraction step, not the object of study — the LLM summary becomes an input stream to a SciBERT classifier. Results averaged over three rounds.",
+    "reading": "Prompting is a feature-extraction step, not the object of study; the LLM summary becomes an input stream to a SciBERT classifier. Results averaged over three rounds.",
     "prompts": [
       {
         "item": "9a",
@@ -917,7 +917,7 @@ export const PROMPT_TACTICS: PromptTactics[] = [
     "temperature": "0",
     "prompt": "The prompt template (Appendix C) was finalized before the start of the experiment.",
     "locator": "TRIPOD 9a · §3, p.2",
-    "reading": "The only source to state its prompt was frozen before data collection — a genuine pre-specification claim. Four reference-context settings from title-only up to full PDF.",
+    "reading": "The only source to state its prompt was frozen before data collection, a genuine pre-specification claim. Four reference-context settings from title-only up to full PDF.",
     "prompts": [
       {
         "item": "9a",
@@ -946,7 +946,7 @@ export const PROMPT_TACTICS: PromptTactics[] = [
     "temperature": "0, seed 42",
     "prompt": "In our experiments, both approaches utilized the same simplistic, general task instruction (Appendix A)… The prompt was not customized for our dataset that is rich in math and physics papers.",
     "locator": "TRIPOD 9a · §2.2, p.3",
-    "reading": "Deliberately generic instruction, held identical across five reasoning models. The varied axis is ingestion — PDF attachment versus raw LaTeX source.",
+    "reading": "Deliberately generic instruction, kept identical across five reasoning models. The varied axis is ingestion: PDF attachment versus raw LaTeX source.",
     "prompts": [
       {
         "item": "9a",
@@ -978,7 +978,7 @@ export const PROMPT_TACTICS: PromptTactics[] = [
     "temperature": "0.3",
     "prompt": "a professional reviewer in computer science and machine learning",
     "locator": "TRIPOD 9a · Appendix A, p.10 · Methods",
-    "reading": "The broadest sweep: zero-shot and few-shot compared, input switched between the human review and the paper itself, and three output genres — aspect scores, generated reviews, and multiple-choice answers.",
+    "reading": "The broadest sweep: zero-shot and few-shot compared, input switched between the human review and the paper itself, and three output genres: aspect scores, generated reviews, and multiple-choice answers.",
     "prompts": [
       {
         "item": "9a",

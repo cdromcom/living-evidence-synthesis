@@ -18,7 +18,7 @@ function esc(s: string): string {
  * plain `<details>`, so it needs no JavaScript to open.
  *
  * Both are driven by the same data, so they cannot disagree about what a paper
- * reported — only about where the block is placed.
+ * reported, only about where the block is placed.
  */
 export function promptBlockHtml(srcId: string, opts: { inherited?: boolean } = {}): string {
   const prompts = promptsFor(srcId);

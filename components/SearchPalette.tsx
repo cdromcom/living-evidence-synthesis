@@ -86,7 +86,7 @@ export default function SearchPalette() {
         // One dialog at a time: not over the keyboard shortcuts panel.
         if (document.querySelector('[aria-labelledby="shortcuts-title"]')) return;
         // Functional update (not the closed-over `open`) since this listener
-        // is registered once at mount and never re-registered — resetting
+        // is registered once at mount and never re-registered; resetting
         // the query lives here, inside the event handler, rather than an
         // effect keyed on `open`, since only opening (not closing) should
         // clear it.

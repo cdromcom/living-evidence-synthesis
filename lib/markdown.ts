@@ -37,7 +37,7 @@ const CALLOUT_LABELS: Record<string, string> = {
 
 /**
  * Obsidian renders each callout type with a Lucide icon baked into its own
- * app chrome — that icon simply doesn't exist on the web (no equivalent
+ * app chrome; that icon simply doesn't exist on the web (no equivalent
  * asset ships here), so callouts rendered flat text-only, title but no
  * glyph. These are small inline SVGs standing in for the missing icons,
  * one shape per type, colored via `currentColor` so each inherits its
@@ -68,11 +68,11 @@ function calloutIconSvg(type: string): string {
  * ✅⚠️❌➖) as a 4-level good→bad status scale. Full-saturation rainbow
  * emoji read as loud/inconsistent next to the rest of the page's restrained
  * palette, and rely on hue alone (a real accessibility problem for
- * red/green color-blindness — ~8% of men). Swapped for one shared,
+ * red/green color-blindness, ~8% of men). Swapped for one shared,
  * single-hue icon family (shape encodes the level, not color): solid dot =
  * good, half dot = partial/concern, ring = bad, dash = not applicable.
  * Applies to both emoji sets identically since they're the same underlying
- * 4-level scale under different glyphs — except inside the Quality
+ * 4-level scale under different glyphs, except inside the Quality
  * appraisal table, which is a risk-of-bias scale and so fills the circle
  * with the *risk*, not the compliance (see APPRAISAL_ICON_MAP).
  */
@@ -187,7 +187,7 @@ function transformCallouts(md: string): string {
     }) as string;
     // A grounding screenshot sits inside its own foldable callout, so it must not also be folded as a figure embed.
     if (type === "grounding") innerHtml = innerHtml.replace(/<p>\s*(<img [^>]*>)\s*<\/p>/g, '<figure class="grounding-img">$1</figure>');
-    // Titles can carry inline markdown (e.g. `> [!success] **TL;DR**`) — parse
+    // Titles can carry inline markdown (e.g. `> [!success] **TL;DR**`); parse
     // it instead of escaping, so it renders as `<strong>TL;DR</strong>`
     // rather than literal asterisks.
     const titleHtml = title ? (marked.parseInline(title.replace(/^🪏\s*/, ""), { async: false }) as string) : ""; // older pages had an emoji in the title; the page draws its own icon
@@ -269,7 +269,7 @@ function escapeAttr(s: string): string {
 
 /**
  * `marked` emits fenced ```mermaid blocks as an inert, HTML-escaped
- * `<pre><code class="language-mermaid">` — no diagram ever renders. Mermaid's
+ * `<pre><code class="language-mermaid">`, so no diagram ever renders. Mermaid's
  * client-side runtime looks for `<div class="mermaid">` elements containing
  * the raw diagram source, so swap the wrapper; the code's HTML-entity
  * escaping is preserved (and still correct) since the browser decodes it
@@ -287,14 +287,14 @@ function stripTags(html: string): string {
 }
 
 /**
- * Renders `$…$` and `$$…$$` to HTML with KaTeX, at build time — no client-side
+ * Renders `$…$` and `$$…$$` to HTML with KaTeX, at build time; no client-side
  * math runtime ships.
  *
  * The delimiter rule has to survive a corpus full of dollar amounts
  * ("$0.038 per paper versus o3 at $0.321"). Requiring that no whitespace sit
  * immediately inside the delimiters separates the two cleanly: real math like
  * `$\hat{p}_{i,g} = 1$` keeps its internal spaces, while a currency pair always
- * has a space before the closing `$`. Checked against every vault file — 40
+ * has a space before the closing `$`. Checked against every vault file: 40
  * matches, all genuine LaTeX, no false positives.
  *
  * Runs before marked so KaTeX's markup is emitted as raw HTML, and math
@@ -321,7 +321,7 @@ function renderMath(md: string): string {
 
 /**
  * A figure embed sits on its own line but usually directly under the quote it
- * illustrates, with no blank line between them — so marked folds the image into
+ * illustrates, with no blank line between them, so marked folds the image into
  * the quote's paragraph. Give each image its own block (respecting any
  * blockquote prefix) so it can be lifted into a `<figure>` afterwards; a
  * `<details>` element is not valid inside a `<p>`.
@@ -344,7 +344,7 @@ function isolateImageLines(md: string): string {
 /**
  * Turns a crop's filename into something a reader can place. The vault names
  * them `<citekey>-<what>-p<page>[-<n>].png`, so the page number and what was
- * cropped are both recoverable — which is exactly the caption a table or figure
+ * cropped are both recoverable, which is exactly the caption a table or figure
  * lifted straight out of a paper needs in order not to be presented as ours.
  */
 function describeCrop(filename: string): { label: string; page: string | null } {
@@ -393,7 +393,7 @@ function renderFigureEmbeds(html: string): string {
       if (!alt.trim() || /\.(png|jpe?g|gif|webp|svg)$/i.test(alt.trim())) {
         alt = page ? `${label} from the source paper, p. ${page}` : `${label} from the source paper`;
       }
-      const cite = page ? `${label} — reproduced from the source paper, p.&nbsp;${page}` : `${label} — reproduced from the source paper`;
+      const cite = page ? `${label}, reproduced from the source paper, p.&nbsp;${page}` : `${label}, reproduced from the source paper`;
       const summary = page ? `${label} · p.&nbsp;${page}` : label;
       return (
         `<details class="figure-embed">` +
@@ -415,7 +415,7 @@ function renderFigureEmbeds(html: string): string {
  *
  * The section answers "which claims address this question", but the evidence
  * nested beneath outnumbers the claims several times over (QUE-001: 8 claims,
- * 32 evidence items), so the claims — the actual answer — are buried. The claims
+ * 32 evidence items), so the claims (the actual answer) are buried. The claims
  * stay visible and each claim's evidence folds behind a count.
  */
 function collapseNestedEvidence(html: string): string {
@@ -442,7 +442,7 @@ function collapseNestedEvidence(html: string): string {
  * Collapses the long verbatim quotes inside Methods Context.
  *
  * These run to a median of ~336 characters and there are several per subsection,
- * so they crowd out the curator's own summary of the method — which is the part
+ * so they crowd out the curator's own summary of the method, which is the part
  * a reader is usually there for. Collapsed, each shows its opening words and its
  * citation, and expands on click. Only quotes past `MIN` collapse; a short one
  * costs nothing to leave in place.
@@ -461,7 +461,7 @@ function collapseLongQuotes(html: string): string {
   const collapsed = body.replace(/<p>(&quot;|“)([\s\S]*?)<\/p>/g, (whole, openQuote, rest) => {
     const plain = stripTags(`${openQuote}${rest}`).replace(/&quot;/g, '"').trim();
     if (plain.length < MIN) return whole;
-    // Split the trailing attribution — "(Author, Year, p. N)" — off the preview,
+    // Split the trailing attribution, "(Author, Year, p. N)", off the preview,
     // so the summary says who is being quoted without opening the quote.
     const citeMatch = plain.match(/(\([^()]*\d{4}[^()]*\))\s*$/);
     const cite = citeMatch ? citeMatch[1] : "";
@@ -483,10 +483,10 @@ function collapseLongQuotes(html: string): string {
  * Promotes an italic line sitting directly above a table into that table's
  * `<caption>`.
  *
- * A table lifted out of a paper has to say so — otherwise the site presents
+ * A table lifted out of a paper has to say so; otherwise the site presents
  * someone else's numbers as if we assembled them. Writing the attribution as a
  * plain italic line keeps the vault file readable in Obsidian, where `<caption>`
- * would not render at all; the convention is `*Table N — Author Year, p. N*`
+ * would not render at all; the convention is `*Table N, Author Year, p. N*`
  * immediately before the table, with no blank line between.
  */
 function promoteTableCaptions(html: string): string {
@@ -505,8 +505,8 @@ function promoteTableCaptions(html: string): string {
 function renderFieldLists(html: string): string {
   // `(?!</p>)` matters more than it looks: with a plain lazy `[\s\S]*?` the
   // engine backtracks across paragraph boundaries to satisfy the {2,}, so a run
-  // starting at one label swallows every paragraph up to the *next* label —
-  // including quotes and figures — and rebuilding from the label pairs alone
+  // starting at one label swallows every paragraph up to the *next* label,
+  // including quotes and figures, and rebuilding from the label pairs alone
   // then drops them. Confining each item to a single paragraph keeps the
   // transform incapable of losing content.
   // Two label conventions live in the vault: EVD Methods Context writes
@@ -619,7 +619,7 @@ function wrapH3Subsections(html: string, isOpen: (text: string, level: 2 | 3) =>
  * bodies (Description, Methods Context, Other Notes, Caveats, Supports
  * Claim(s), ...) can be collapsed independently, and wraps each H2
  * section's own H3 subsections (e.g. Methods Context's What?/How?/Who?) the
- * same way. The "Source" section is left alone — it's just the citation
+ * same way. The "Source" section is left alone; it's just the citation
  * link, not worth collapsing, and users expect it visible immediately.
  * Sections start open so nothing looks different from before until a reader
  * chooses to collapse one; the native <details> element also means an
@@ -877,7 +877,7 @@ const OPEN_SECTIONS: Record<Exclude<AccordionPolicy, "open">, string[]> = {
  * Methods Context.
  *
  * The prompts belong next to the procedure they were part of, not stacked at
- * the top of the page above the abstract — a reader meets "Claude was prompted
+ * the top of the page above the abstract, where a reader meets "Claude was prompted
  * once with the Appendix-A instruction" and the prompt itself should be right
  * there. Falls back to the end of Methods Context when a node writes its
  * procedure without that label, and returns the page unchanged when there is no
@@ -907,7 +907,7 @@ function insertAfterProcedure(html: string, block: string): string {
  * nestAtAGlanceDiagram above).
  *
  * The prompt belongs right where the diagram it fed shows the prompt-template
- * step, not stacked at the top of the page above the abstract — a reader
+ * step, not stacked at the top of the page above the abstract, where a reader
  * meeting the flowchart's "Prompt template" node should be able to see the
  * actual prompt without scrolling back up. Wrapping it in a "Prompt" dt gives
  * it the same bold-label treatment as Design/Tools/Procedure/Sample, and
@@ -920,7 +920,7 @@ function insertAfterProcedure(html: string, block: string): string {
  * requires 2+ consecutive `**Label.**` paragraphs), then to the end of the
  * Methods section when there is no field list at all, and returns the page
  * unchanged when there is no Methods section. A source without an "At a
- * glance" diagram is never altered — it keeps its prompt block at the top of
+ * glance" diagram is never altered; it keeps its prompt block at the top of
  * the page instead (see app/nodes/[id]/page.tsx).
  */
 function insertBeforeAtAGlance(html: string, block: string): string {
@@ -943,17 +943,17 @@ function insertBeforeAtAGlance(html: string, block: string): string {
  * Moves the mermaid diagram that follows an empty "At a glance" `<dd>` into
  * that `<dd>`.
  *
- * renderFieldLists only folds `**Label.**` paragraphs into the field list —
+ * renderFieldLists only folds `**Label.**` paragraphs into the field list;
  * a fenced ```mermaid block is its own following sibling, outside the `<dl>`
  * entirely, so it (and anything injected before it) sat flush with the
  * field list's own left edge instead of the value column every other entry
  * (including the injected Prompt box) lines up in. Nesting it in the dd
- * puts it in that same grid cell, so its left edge matches automatically —
+ * puts it in that same grid cell, so its left edge matches automatically;
  * no measurement, no duplicated width value to keep in sync.
  *
  * "At a glance" is always the field list's last entry in the corpus today,
  * so the diagram actually sits past the list's own closing `</dl>`, not
- * directly after the empty dd — that closing tag is optional here (matched
+ * directly after the empty dd; that closing tag is optional here (matched
  * and put back immediately after the now-filled dd) so this still works if
  * a future entry ever follows "At a glance" instead.
  */

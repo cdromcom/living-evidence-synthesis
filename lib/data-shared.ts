@@ -74,14 +74,14 @@ export function getFiveCs(node: Pick<GraphNode, "tags">): FiveC[] {
 }
 
 /**
- * Evaluative Task taxonomy — what research-evaluation capability a finding
+ * Evaluative Task taxonomy: what research-evaluation capability a finding
  * is *about* (e.g. "risk-of-bias assessment", "novelty assessment"), as
  * distinct from the appraisal/* tags above (which rate how trustworthy the
  * *source study itself* is). Only EVD/CLM nodes carry these, since only
  * they represent a specific finding about LLM performance on some task.
  * Grouped by the 5C branch each leaf belongs to, with a sixth "Cross-cutting"
  * bucket for findings about the evaluator's general behavior (prompt
- * sensitivity, cost, fine-tuning) rather than one specific evaluative task —
+ * sensitivity, cost, fine-tuning) rather than one specific evaluative task;
  * added 2026-08 per advisor feedback distinguishing "how good is this study"
  * from "what does the evidence say about LLMs doing X".
  */
@@ -155,7 +155,7 @@ export function getEvaluativeTasks(node: Pick<GraphNode, "tags">): EvaluativeTas
 
 /**
  * COS TOP (Transparency and Openness Promotion) Guidelines standards,
- * https://www.cos.io/initiatives/top-guidelines — the four covered here are
+ * https://www.cos.io/initiatives/top-guidelines; the four covered here are
  * derived from data already authored in each SRC file's own TRIPOD-LLM
  * reporting table (items 14c–14f). TOP defines three levels (1 Disclosed,
  * 2 Shared and Cited, 3 Certified); we only ever assign 1 or 2 here, since
@@ -169,7 +169,7 @@ export const TOP_STANDARD_ORDER = [
 ] as const;
 export type TopStandard = (typeof TOP_STANDARD_ORDER)[number];
 
-// Labels deliberately drop "Transparency"/"Study" prefixes — these chips
+// Labels deliberately drop "Transparency"/"Study" prefixes; these chips
 // render under the "Openness" group header, so the word "Transparency" is
 // redundant/misleading there now that Transparency means something else
 // on this page (TRIPOD-LLM reporting compliance, above).
@@ -183,8 +183,8 @@ export const TOP_STANDARD_LABELS: Record<TopStandard, string> = {
 export type TopLevel = "level-2-shared" | "level-1-disclosed" | "not-disclosed" | "not-applicable";
 
 export const TOP_LEVEL_LABELS: Record<TopLevel, string> = {
-  "level-2-shared": "Level 2 — Shared and Cited",
-  "level-1-disclosed": "Level 1 — Disclosed",
+  "level-2-shared": "Level 2 (Shared and Cited)",
+  "level-1-disclosed": "Level 1 (Disclosed)",
   "not-disclosed": "Not Disclosed",
   "not-applicable": "Not Applicable",
 };
@@ -217,7 +217,7 @@ export function getTopSignals(node: Pick<GraphNode, "tags">): TopSignal[] {
  * Source-level reproducibility check, from each SRC file's Quality
  * Appraisal table (Reproducibility domain: ●/◐/○). Distinct from TOP's
  * own "Computational Transparency" verification standard, which requires an
- * independent party to actually re-run the study — this is a retrospective
+ * independent party to actually re-run the study; this is a retrospective
  * assessment of whether reproducibility was addressed, not a verified
  * reproduction. Keys are unchanged from the earlier risk-worded scheme so
  * vault tags (`trust/reproducibility/*`) don't need renaming; only the
@@ -242,7 +242,7 @@ export function getReproducibilityRisk(node: Pick<GraphNode, "tags">): Reproduci
 
 /**
  * The other four domains of each SRC file's Quality Appraisal table
- * (Construct/Internal/External validity, Statistical rigor — same
+ * (Construct/Internal/External validity, Statistical rigor, same
  * 🟢/🟡/🔴 scale as Reproducibility, and the same `appraisal/*` tag
  * namespace already used per-EVD elsewhere in the vault, just applied here
  * at the whole-paper level).
@@ -265,7 +265,7 @@ export const VALIDITY_DOMAIN_LABELS: Record<ValidityDomain, string> = {
 /**
  * These 4 domains are genuine risk-of-bias judgments, unlike every other
  * quality-appraisal row (which uses REPRODUCIBILITY_RISK_LABELS's
- * addressed/not-addressed language) — so this is the one place "risk"
+ * addressed/not-addressed language), so this is the one place "risk"
  * wording is kept, reusing the same low-risk/some-concerns/high-risk keys.
  */
 export const VALIDITY_RISK_LABELS: Record<ReproducibilityRisk, string> = {
@@ -302,12 +302,12 @@ export function getValiditySignals(node: Pick<GraphNode, "tags">): ValiditySigna
  * NIH/NINDS-style study-design rigor signals
  * (ninds.nih.gov .../maximizing-data-transparency-rigor-icons). Unlike the
  * TOP/appraisal tags above, these two aren't extracted from a structured
- * table row — no SRC file has one for sample-size justification or
+ * table row; no SRC file has one for sample-size justification or
  * exploratory/confirmatory framing. Grounded instead in direct textual
  * evidence checked across the whole corpus: every "sample size"/"power
  * analysis" mention in all 27 files is a caveat about its ABSENCE, and none
  * of the 27 are registered, protocolled, or claim a confirmatory
- * pre-specified hypothesis — one even says its own result is "suggestive,
+ * pre-specified hypothesis; one even says its own result is "suggestive,
  * not confirmatory." So every paper here reads as exploratory/
  * hypothesis-generating with no a priori sample-size justification.
  */
@@ -327,7 +327,7 @@ export function getStudyType(node: Pick<GraphNode, "tags">): StudyType | null {
 }
 
 /**
- * Data leakage / train-test contamination risk — is there a chance the
+ * Data leakage / train-test contamination risk: is there a chance the
  * evaluation data (or information about it) reached the model outside the
  * intended eval channel, via pretraining exposure to the test items
  * themselves *or* via prompt-development reuse of eval data? Not a TOP or
@@ -337,7 +337,7 @@ export function getStudyType(node: Pick<GraphNode, "tags">): StudyType | null {
  * corpus overlap. Verified against all 27 sources via two keyword passes
  * over the full corpus (leakage/contamination/held-out/pretraining-exposure
  * terms, then a second pass for memorization/cutoff/training-corpus
- * phrasing) before marking anything `not-addressed` — that value means the
+ * phrasing) before marking anything `not-addressed`; that value means the
  * paper doesn't discuss this, not that leakage is absent.
  */
 export const DATA_LEAKAGE_LABELS: Record<ReproducibilityRisk | "not-addressed", string> = {
@@ -361,7 +361,7 @@ export function getDataLeakageSignal(node: Pick<GraphNode, "tags">): Reproducibi
  * Shared reader for the "did the paper address X" family of checks (data
  * leakage, baseline adequacy, train/dev/test split hygiene, multiple-
  * comparisons correction, human-baseline comparability, confidence
- * intervals, effect sizes, exact p-values, spin) — same 4-level scale
+ * intervals, effect sizes, exact p-values, spin), same 4-level scale
  * everywhere: `{namespace}/{key}/{addressed|partial|unresolved|
  * not-addressed}`. Each is hand-classified per source by reading the paper,
  * never inferred from the presence/absence of other fields. Namespace
@@ -417,12 +417,12 @@ export function getSpinSignal(node: Pick<GraphNode, "tags">) {
   return getTaggedCheck(node, "spin", "integrity");
 }
 /**
- * AI Writing Check — an independent Pangram (pangram.com) AI-text-detection
+ * AI Writing Check: an independent Pangram (pangram.com) AI-text-detection
  * recheck of the paper's own prose, distinct from the TOP "AI disclosure"
  * transparency signal (whether authors *say* they used AI to write). Silent
  * unless actually run: as of 2026-08 only sources whose statistical-accuracy row
  * check flagged an issue ("issues-found") have been checked, as a broader
- * integrity recheck prompted by that flag — absence of this tag means "not
+ * integrity recheck prompted by that flag; absence of this tag means "not
  * yet checked," not "clean." See pipeline/misc/scripts/pangram_check.py in the vault.
  */
 export function getAiWritingCheck(node: Pick<GraphNode, "tags">) {
@@ -435,7 +435,7 @@ export const AI_WRITING_CHECK_LABELS: Record<ReproducibilityRisk | "not-addresse
   "not-addressed": "Not checked",
 };
 /**
- * Ablation Experiment(s) — does the paper isolate a component's
+ * Ablation Experiment(s): does the paper isolate a component's
  * contribution by removing/varying it and re-measuring (a prompt
  * component, a pipeline stage, a training-data slice, a model variant),
  * rather than only reporting end-to-end numbers? A design-time choice, so
@@ -453,14 +453,14 @@ export function getCodeCheck(node: Pick<GraphNode, "tags">) {
 }
 
 /**
- * Code Quality — FAIR-software compliance of a source's released code
+ * Code Quality: FAIR-software compliance of a source's released code
  * repository, per the fair-software.eu 5-criteria checklist (open
  * repository, license, package-registry listing, citation metadata,
  * quality-checklist badge), computed via the `howfairis` tool (2026-08).
  * Distinct from Data/Code Check above (which only ask "does the link
  * work"): this asks "does the repo follow baseline open-source-software
  * hygiene." Only supports GitHub/GitLab repos (howfairis's own
- * limitation) — silent (no tag) for sources with no code, or code hosted
+ * limitation); no tag for sources with no code, or code hosted
  * elsewhere (HuggingFace, OSF), same "not yet checked" convention as
  * Statistical Power.
  */
@@ -475,18 +475,18 @@ export function getCodeQualityFair(node: Pick<GraphNode, "tags">): CodeQualitySc
 }
 
 /**
- * Data Quality — FAIRness of a source's released dataset, on a 0-24 scale
+ * Data Quality: FAIRness of a source's released dataset, on a 0-24 scale
  * (FAIR-Checker's 12 semantic-web metrics, 0-2 each), computed 2026-08.
  * Unlike Code Quality (howfairis, GitHub/GitLab-only), this covers every
  * platform a source's data happens to live on (GitHub, OSF, HuggingFace)
- * on one consistent scale — but FAIR-Checker alone can't see inside a
+ * on one consistent scale, but FAIR-Checker alone can't see inside a
  * plain GitHub repo (GitHub pages carry none of the schema.org/JSON-LD
  * metadata the tool looks for), so every GitHub-hosted dataset would
  * otherwise flatline at the same score (2 for having a URL + 2 for HTTPS,
  * nothing else) regardless of actual repo content. For GitHub/GitLab
  * sources, the score is topped up +2 if the repo has a real LICENSE file
  * (per howfairis, which reads repo content directly rather than page
- * metadata) — a deliberate, documented hybrid, not a raw single-tool
+ * metadata): a deliberate, documented hybrid, not a raw single-tool
  * score. See pipeline/misc/data_quality_2026-08.md in the vault for exactly which
  * sources got the license top-up and why.
  */
@@ -503,7 +503,7 @@ export function getDataQualityFair(node: Pick<GraphNode, "tags">): DataQualitySc
 // Repository/Code Check reuse the same addressed/partial/unresolved/
 // not-addressed tag vocabulary as the other checks above, but read oddly
 // with the generic "Addressed"/"Unresolved" wording for a link-liveness
-// check — this gives them their own live/dead phrasing instead.
+// check; this gives them their own live/dead phrasing instead.
 export const REPO_CHECK_LABELS: Record<ReproducibilityRisk | "not-addressed", string> = {
   "low-risk": "Live",
   "some-concerns": "Partially reachable",
@@ -532,11 +532,11 @@ const RIGOR_CHECK_LABELS_RAW = {
 
 /**
  * Statistical power (a priori sample-size justification via a power
- * calculation) — deliberately absent rather than a graded 4-level check
+ * calculation), deliberately absent rather than a graded 4-level check
  * like the others above. Per explicit direction: only render this chip
  * for a source that actually reports running (or explicitly discussing)
  * a power analysis; every source that's silent on it gets no chip at all,
- * not a muted "not-addressed" one — a benchmarking paper with no power
+ * not a muted "not-addressed" one; a benchmarking paper with no power
  * analysis is the norm here, not a flag-worthy gap (see the NIH/NINDS
  * rigor note above: none of the 27 sources report one). Corpus-checked
  * before shipping rather than assumed: only add `rigor/statistical-power/
@@ -562,7 +562,7 @@ export function getStatisticalPower(node: Pick<GraphNode, "tags">): StatisticalP
 
 /**
  * Research-integrity disclosures: Ethical approval (TRIPOD-LLM item 13),
- * Funding (14a), Conflicts of interest (14b) — same source table and
+ * Funding (14a), Conflicts of interest (14b), same source table and
  * ✅/⚠️/❌/➖ scale as the TOP-aligned tags, but these aren't TOP
  * standards (TOP covers transparency of data/code/methods specifically),
  * so they live in their own `integrity/` tag namespace.
@@ -623,16 +623,16 @@ export const EDGE_TYPE_LABELS: Record<EdgeType, string> = {
  * Forensic-metascience checks run against each EVD node's own quoted
  * numbers (F1 = 2PR/(P+R) consistency, Cohen's κ ∈ [-1,1] bounds, and
  * confidence-interval ordering + point-in-interval containment). Only
- * published where the check pattern actually matched text in that node —
+ * published where the check pattern actually matched text in that node;
  * see scripts' commit history for what was tried and dropped (a naive GRIM
- * — percentage-vs-denominator — check produced false positives from
+ * (percentage-vs-denominator) check produced false positives from
  * ambiguous "X% (N)" prose and was not published).
  *
  * `reproduction-check` (added 2026-08) is a stronger variant: instead of
  * recomputing from numbers already printed in the paper, it recomputes the
  * EVD's headline statistic from the paper's own *released raw data*
  * (results: match | mismatch | partial), where doing so was computationally
- * feasible without re-running an LLM or retraining a model — see
+ * feasible without re-running an LLM or retraining a model; see
  * pipeline/misc/reproducibility_triage_*.md in the vault for the full audit of which
  * sources were attempted and why others were blocked.
  */

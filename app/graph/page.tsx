@@ -2,7 +2,7 @@ import { ALL_EDGES, ALL_NODES } from "@/lib/data";
 import GraphExplorer from "@/components/GraphExplorer";
 
 export const metadata = {
-  title: "Graph — Living Evidence Synthesis",
+  title: "Graph | Living Evidence Synthesis",
   description:
     "An interactive map of how questions, claims, evidence, caveats, and sources connect.",
 };

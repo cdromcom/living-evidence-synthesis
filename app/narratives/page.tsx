@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 
 export const metadata = {
-  title: "Narratives — Living Evidence Synthesis",
+  title: "Narratives | Living Evidence Synthesis",
   description:
     "Narrative walk-throughs of the evidence on LLMs for scientific peer review.",
 };

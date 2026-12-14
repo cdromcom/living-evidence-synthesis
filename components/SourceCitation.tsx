@@ -47,7 +47,7 @@ export default function SourceCitation({ node }: { node: GraphNode }) {
       setCopied(true);
       setTimeout(() => setCopied(false), 1500);
     } catch {
-      // clipboard blocked (e.g. insecure context) — button just won't confirm
+      // clipboard blocked (e.g. insecure context); button just won't confirm
     }
   }
 

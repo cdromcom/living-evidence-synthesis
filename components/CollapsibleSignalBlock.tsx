@@ -26,7 +26,7 @@ function ChevronGlyph({ expanded }: { expanded: boolean }) {
  * Collapses the whole Transparency/Openness/Rigor/Integrity chip block
  * behind one toggle, so a node with data in every group doesn't push the
  * article content four labeled blocks down by default. The button text
- * itself stays static ("Show Quality Signals" / "Hide Quality Signals", JP 2026-12-13) — `summary` (which
+ * itself stays static ("Show Quality Signals" / "Hide Quality Signals", JP 2026-12-13); `summary` (which
  * categories have data) is exposed only as an aria-label, so sighted users
  * get a short, stable label and screen-reader users still get the
  * category rundown before deciding whether to activate it.

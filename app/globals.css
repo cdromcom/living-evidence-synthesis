@@ -67,7 +67,7 @@
   --color-destructive: #b91c1c;
 
   /* A nested-card fill for cards that sit inside an already-tinted box
-     (e.g. the source credibility box) — softer than pure --color-card so
+     (e.g. the source credibility box), softer than pure --color-card so
      they don't read as stark white against a warm background. */
   --color-card-muted: color-mix(in srgb, var(--color-card) 55%, var(--color-secondary-surface));
 
@@ -329,7 +329,7 @@ h6 {
 }
 
 /* H3s are always sub-questions/subsections nested under a parent H2
-   (e.g. Methods Context's What?/How?/Who?) — indent them one level so the
+   (e.g. Methods Context's What?/How?/Who?); indent them one level so the
    nesting reads visually, not just via font size. */
 .prose-node h3 {
   margin-left: 0;
@@ -451,7 +451,7 @@ h6 {
 
 /* Authors bold structured labels inside quoted excerpts (e.g. blockquote
    "**Study design:** ..." lines under Methods Context) to mark up the
-   source's own structure — that's worth keeping. The same markdown habit
+   source's own structure; that's worth keeping. The same markdown habit
    creeping into plain paragraph prose just reads as noisy emphasis, so
    only headings and quotes stay bold; plain-paragraph bold is flattened
    back to normal weight. */
@@ -533,7 +533,7 @@ h6 {
 /* Quote cells (TRIPOD-LLM's "Quote" column and similar) are authored with
    markdown emphasis (`*"..."*`) so the quote is visually distinct from its
    `code`-styled page/section locator, but the quote itself should read as
-   plain black text, not italic/gray — italics there read as uncertainty,
+   plain black text, not italic/gray; italics there read as uncertainty,
    which isn't the intent. */
 .prose-node td em {
   color: var(--color-ink);
@@ -591,7 +591,7 @@ h6 {
 }
 
 /* The whole plotting area (not just the toolbar's Fullscreen button) opens
-   fullscreen on click — a diagram this size is the reason someone would
+   fullscreen on click. A diagram this size is the reason someone would
    click into it at all, so the click target might as well be the diagram
    itself rather than a small button above it. */
 .prose-node .mermaid {
@@ -612,8 +612,8 @@ h6 {
    get the theme background, `!important`: a browser's default UA stylesheet
    paints a fullscreened element white regardless of site theme, and that
    rule otherwise wins some browsers' cascade over an author rule of equal or
-   lower specificity even though it's non-!important — the shows-through-white
-   this was meant to fix. */
+   lower specificity even though it's non-!important (the shows-through-white
+   this was meant to fix). */
 .prose-node .mermaid-figure.is-fullscreen,
 .prose-node .mermaid-figure:fullscreen {
   display: flex;
@@ -677,7 +677,7 @@ h6 {
 /* Dark-mode callout and status-icon colours are set at the end of this file. */
 
 /* A callout's legend/definition-list content (used for the compliance-icon
-   key at the top of TRIPOD-LLM and Critical Appraisal tables) — a plain
+   key at the top of TRIPOD-LLM and Critical Appraisal tables): a plain
    paragraph crams "scope sentence + 4-item legend + aside" into one
    run-on block, which is what made these unskimmable. Render as loose
    label/value rows instead. */
@@ -701,7 +701,7 @@ h6 {
   color: var(--color-muted-ink);
 }
 
-/* Flat variant for a simple icon+label key (no separate definition column) —
+/* Flat variant for a simple icon+label key (no separate definition column):
    the TRIPOD-LLM compliance-icon legend. */
 .callout-legend-flat {
   display: flex;
@@ -745,7 +745,7 @@ h6 {
 
 /* Status icons for the 4-level good→bad scale used in the Critical
    Appraisal and TRIPOD-LLM tables (formerly 🟢🟡🔴 / ✅⚠️❌➖). One shared
-   muted slate hue for all four — shape (solid/half/ring/dash) carries the
+   muted slate hue for all four; shape (solid/half/ring/dash) carries the
    level, not color, so the tables read as one restrained system instead
    of a rainbow, and the distinction survives grayscale/print and doesn't
    rely on red/green hue perception. */
@@ -754,7 +754,7 @@ h6 {
   vertical-align: middle;
 }
 .status-icon {
-  color: #57534e; /* stone-600 — matches the .callout-note/.callout-quote accent already in use */
+  color: #57534e; /* stone-600, matches the .callout-note/.callout-quote accent already in use */
   vertical-align: -3px;
 }
 .status-icon-good {
@@ -782,7 +782,7 @@ h6 {
 }
 
 /* Collapsible top-level sections (Description, Methods Context, Other Notes,
-   Caveats, Supports Claim(s), ...) — native <details>/<summary> so an
+   Caveats, Supports Claim(s), ...) use native <details>/<summary> so an
    in-page anchor into a closed section auto-expands it, no JS needed. */
 .prose-node .accordion-section {
   position: relative;
@@ -863,7 +863,7 @@ h6 {
 }
 
 /* ---------------------------------------------------------------------------
-   Field lists — `**Label:** value` runs inside Methods Context subsections.
+   Field lists: `**Label:** value` runs inside Methods Context subsections.
    Written in Obsidian as consecutive paragraphs, which reads as one
    undifferentiated block; as a description list the labels align and the
    values become scannable without changing a word of the vault content.
@@ -955,7 +955,7 @@ h6 {
   color: var(--color-muted-ink);
 }
 
-/* Attribution for a table reproduced from a source paper — rendered above the
+/* Attribution for a table reproduced from a source paper, rendered above the
    table so it reads as a caption rather than a footnote. */
 .prose-node table caption.table-source {
   caption-side: top;
@@ -1085,7 +1085,7 @@ h6 {
   color: var(--color-muted-ink);
 }
 .prose-node .prompt-item { margin-left: 0.4rem; color: var(--color-border); }
-/* The full prompt keeps its own line breaks and numbering — it is an artifact,
+/* The full prompt keeps its own line breaks and numbering; it is an artifact,
    not prose, and rewrapping it would misrepresent what was sent. */
 .prose-node .prompt-verbatim {
   margin: 0 0 0.9em;

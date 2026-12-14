@@ -93,13 +93,13 @@ export function getForensicSignalsForSource(srcId: string): ForensicSignal[] {
 }
 
 /**
- * Statistical Consistency ("statcheck") — did an independent recheck of the
+ * Statistical Consistency ("statcheck"): did an independent recheck of the
  * paper's own reported numbers (recomputed CIs, kappa bounds, closure/
  * monotonicity of tables) turn up anything that doesn't add up? Prefers an
  * explicit `integrity/statcheck/*` tag on the source itself (an override,
  * e.g. for a purely qualitative paper with nothing to recompute); otherwise
  * derives a verdict from the `forensic/*` tags already authored per EVD
- * (`getForensicSignalsForSource`) — any non-clean result across any derived
+ * (`getForensicSignalsForSource`): any non-clean result across any derived
  * EVD marks the whole source "issues-found".
  */
 export function getStatisticalConsistency(
@@ -125,11 +125,11 @@ function readReportingCompliance(node: Pick<GraphNode, "tags" | "extras">): Repo
 }
 
 /**
- * TRIPOD-LLM reporting-guideline adherence — our own computed measure,
+ * TRIPOD-LLM reporting-guideline adherence: our own computed measure,
  * hand-scored against the checklist per EVD (tripod_llm_pct field). Checks the node's own tags first (the EVD case),
  * then falls back to scanning inbound derivedFrom edges (the SRC case: the
  * score is repeated identically across every EVD derivedFrom the same
- * source — verified consistent across all 27 sources — so the first one
+ * source (verified consistent across all 27 sources), so the first one
  * found is authoritative for the source as a whole).
  */
 export function getReportingCompliance(nodeId: string): ReportingCompliance | null {

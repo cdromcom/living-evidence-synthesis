@@ -2,7 +2,7 @@ import { getAboutData } from "@/components/about/about-data";
 import AboutV1 from "@/components/about/AboutV1";
 
 export const metadata = {
-  title: "About — LIVES",
+  title: "About | LIVES",
   description:
     "What LIVES is, how the discourse graph is built from papers, who checks it, and how to read a page.",
 };

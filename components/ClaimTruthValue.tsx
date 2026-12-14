@@ -19,7 +19,7 @@ function bandFor(v: number): keyof typeof TONE {
   return "low";
 }
 
-/** Visual truth-value indicator for CLM/EP nodes — a percentage badge plus a small fill bar. */
+/** Visual truth-value indicator for CLM/EP nodes: a percentage badge plus a small fill bar. */
 export default function ClaimTruthValue({ value }: { value: number }) {
   const pct = Math.round(value * 100);
   const band = bandFor(value);

@@ -80,9 +80,9 @@ import {
 
 
 // Transparency is now our own computed measure of adherence to reporting
-// guidelines (TRIPOD-LLM) — did the paper report what it did, in enough
+// guidelines (TRIPOD-LLM): did the paper report what it did, in enough
 // detail to assess and reproduce. Openness covers all four COS TOP
-// Guidelines standards (data, code, protocol, registration) — did the
+// Guidelines standards (data, code, protocol, registration): did the
 // authors make the underlying artifacts and commitments openly available.
 
 function ReportingComplianceGlyph() {
@@ -111,7 +111,7 @@ function ReportingComplianceBadge({ compliance, linkBase = "" }: { compliance: R
 }
 
 // level-2-shared = fully met (green), level-1-disclosed = partially met
-// (gold), not-disclosed = the standard was never addressed at all — that's
+// (gold), not-disclosed = the standard was never addressed at all; that's
 // an absence, not just unclear (red), not-applicable = doesn't apply to
 // this study (gray).
 const TOP_LEVEL_TONE: Record<TopLevel, Tone> = {
@@ -141,7 +141,7 @@ const DATA_LEAKAGE_TONE: Record<ReproducibilityRisk | "not-addressed", Tone> = {
   "not-addressed": "gray",
 };
 
-// Original glyph — two overlapping shapes with a "leak" drip, evoking
+// Original glyph: two overlapping shapes with a "leak" drip, evoking
 // train/eval data bleeding into each other. No established icon convention
 // found for this (it isn't a TOP or TRIPOD-LLM field).
 function DataLeakageGlyph() {
@@ -154,7 +154,7 @@ function DataLeakageGlyph() {
   );
 }
 
-// Original glyphs for the four Openness (TOP) standards — one recognizable
+// Original glyphs for the four Openness (TOP) standards, one recognizable
 // shape per standard, matched to its own tone color below rather than the
 // real OSF/COS badge artwork (which is fixed-color raster art and can't
 // take on our green/gold/red/gray scale).
@@ -162,7 +162,7 @@ function StandardGlyph({ standard }: { standard: TopStandard }) {
   const common = { width: 12, height: 12, viewBox: "0 0 24 24", fill: "none", stroke: "currentColor", strokeWidth: 2.4, strokeLinecap: "round" as const, strokeLinejoin: "round" as const, "aria-hidden": true };
   switch (standard) {
     case "study-protocol":
-      // clipboard — the study's pre-specified plan
+      // clipboard: the study's pre-specified plan
       return (
         <svg {...common}>
           <rect x="5" y="4" width="14" height="17" rx="2" />
@@ -171,7 +171,7 @@ function StandardGlyph({ standard }: { standard: TopStandard }) {
         </svg>
       );
     case "study-registration":
-      // ribbon seal — a claim staked and certified before results were known
+      // ribbon seal: a claim staked and certified before results were known
       return (
         <svg {...common}>
           <circle cx="12" cy="10" r="6.5" />
@@ -180,7 +180,7 @@ function StandardGlyph({ standard }: { standard: TopStandard }) {
         </svg>
       );
     case "data-transparency":
-      // database cylinder — the underlying data made shareable
+      // database cylinder: the underlying data made shareable
       return (
         <svg {...common}>
           <ellipse cx="12" cy="6" rx="7.5" ry="3" />
@@ -189,7 +189,7 @@ function StandardGlyph({ standard }: { standard: TopStandard }) {
         </svg>
       );
     case "code-transparency":
-      // angle brackets — the analysis code made shareable
+      // angle brackets: the analysis code made shareable
       return (
         <svg {...common}>
           <path d="M9 7 4 12l5 5" />
@@ -199,14 +199,14 @@ function StandardGlyph({ standard }: { standard: TopStandard }) {
   }
 }
 
-// Original glyphs for the four validity domains — no established open-
+// Original glyphs for the four validity domains; no established open-
 // licensed icon set exists for these (checked: Cochrane's RoB2 icon set is
 // CC BY-NC-ND, which forbids derivatives; nothing else turned up).
 function ValidityGlyph({ domain }: { domain: ValidityDomain }) {
   const common = { width: 12, height: 12, viewBox: "0 0 24 24", fill: "none", stroke: "currentColor", strokeWidth: 2.4, strokeLinecap: "round" as const, strokeLinejoin: "round" as const, "aria-hidden": true };
   switch (domain) {
     case "construct-validity":
-      // target — measuring the concept it's meant to measure
+      // target: measuring the concept it's meant to measure
       return (
         <svg {...common}>
           <circle cx="12" cy="12" r="8" />
@@ -215,7 +215,7 @@ function ValidityGlyph({ domain }: { domain: ValidityDomain }) {
         </svg>
       );
     case "internal-validity":
-      // linked chain — the causal link between design and outcome
+      // linked chain: the causal link between design and outcome
       return (
         <svg {...common}>
           <rect x="3" y="9" width="9" height="7" rx="3.5" />
@@ -223,7 +223,7 @@ function ValidityGlyph({ domain }: { domain: ValidityDomain }) {
         </svg>
       );
     case "external-validity":
-      // globe — generalization beyond the study's own setting
+      // globe: generalization beyond the study's own setting
       return (
         <svg {...common}>
           <circle cx="12" cy="12" r="8.5" />
@@ -231,7 +231,7 @@ function ValidityGlyph({ domain }: { domain: ValidityDomain }) {
         </svg>
       );
     case "statistical-rigor":
-      // bars with an error whisker — uncertainty-aware comparison
+      // bars with an error whisker: uncertainty-aware comparison
       return (
         <svg {...common}>
           <path d="M5 20V11M12 20V6M19 20v-4" />
@@ -241,7 +241,7 @@ function ValidityGlyph({ domain }: { domain: ValidityDomain }) {
   }
 }
 
-// Original glyphs for research-integrity disclosures — no established
+// Original glyphs for research-integrity disclosures; no established
 // open-licensed icon set found for these (checked: ICMJE's "conflict of
 // interest" material is a disclosure form, not an icon convention; no
 // canonical funding/ethics-approval badge turned up either).
@@ -249,7 +249,7 @@ function IntegrityGlyph({ kind }: { kind: IntegritySignalKind }) {
   const common = { width: 12, height: 12, viewBox: "0 0 24 24", fill: "none", stroke: "currentColor", strokeWidth: 2.4, strokeLinecap: "round" as const, strokeLinejoin: "round" as const, "aria-hidden": true };
   switch (kind) {
     case "coi-disclosure":
-      // balance scale — weighing competing interests
+      // balance scale: weighing competing interests
       return (
         <svg {...common}>
           <path d="M12 3v18M7 21h10" />
@@ -259,7 +259,7 @@ function IntegrityGlyph({ kind }: { kind: IntegritySignalKind }) {
         </svg>
       );
     case "funding-disclosure":
-      // coin — funding source
+      // coin: funding source
       return (
         <svg {...common}>
           <circle cx="12" cy="12" r="8.5" />
@@ -267,7 +267,7 @@ function IntegrityGlyph({ kind }: { kind: IntegritySignalKind }) {
         </svg>
       );
     case "ethical-approval":
-      // shield with check — approval/certification
+      // shield with check: approval/certification
       return (
         <svg {...common}>
           <path d="M12 3.5 19 6.5v5.5c0 5-3 8-7 9-4-1-7-4-7-9V6.5Z" />
@@ -278,7 +278,7 @@ function IntegrityGlyph({ kind }: { kind: IntegritySignalKind }) {
 }
 
 // Ethical approval, Funding disclosure, and Conflicts of interest are
-// literally TRIPOD-LLM items 13/14a/14b — link straight to that row.
+// literally TRIPOD-LLM items 13/14a/14b; link straight to that row.
 const INTEGRITY_HREF: Partial<Record<IntegritySignalKind, string>> = {
   "ethical-approval": "#tripod-13",
   "funding-disclosure": "#tripod-14a",
@@ -311,7 +311,7 @@ function IntegrityBadge({ kind, level, linkBase = "" }: { kind: IntegritySignalK
   );
 }
 
-// Registration and Protocol are literally TRIPOD-LLM items 14d/14c — link
+// Registration and Protocol are literally TRIPOD-LLM items 14d/14c; link
 // straight to that checklist row. Data/Code transparency aren't rendered as
 // their own chips any more (superseded by Dataset check / Code check), so
 // no entries are needed for them here.
@@ -346,7 +346,7 @@ function StandardBadge({ standard, level, linkBase = "" }: { standard: TopStanda
   );
 }
 
-// Gray "?" reminder chips — Extensibility work we haven't actually done yet
+// Gray "?" reminder chips: Extensibility work we haven't actually done yet
 // (computationally re-running the analysis, independently replicating the
 // study). Deliberately neutral/unscored, not a graded signal like the risk
 // badges above, so we never imply this checking has happened when it hasn't.
@@ -416,7 +416,7 @@ function DataLeakageBadge({ risk, linkBase = "" }: { risk: ReproducibilityRisk |
   );
 }
 
-// Original glyphs for the four new benchmarking-specific Rigor checks — same
+// Original glyphs for the four new benchmarking-specific Rigor checks, same
 // reasoning as the other original glyphs on this page: no established open-
 // licensed icon convention exists for these (they aren't TOP or TRIPOD-LLM
 // fields, and aren't in Cochrane's RoB2 set either).
@@ -437,7 +437,7 @@ type RigorCheckKind =
   | "ablation-experiments"
   | "ai-writing-check";
 
-// Where each Rigor sub-check's chip should navigate — the Quality Appraisal
+// Where each Rigor sub-check's chip should navigate: the Quality Appraisal
 // table row when one exists (`qa-<kind>`, tagged by lib/markdown.ts's
 // tagAppraisalRows), the TRIPOD-LLM checklist row when the check *is*
 // literally one of its items (prompt-engineering = item 9a), or omitted
@@ -462,7 +462,7 @@ function RigorCheckGlyph({ kind }: { kind: RigorCheckKind }) {
   const common = { width: 12, height: 12, viewBox: "0 0 24 24", fill: "none", stroke: "currentColor", strokeWidth: 2.4, strokeLinecap: "round" as const, strokeLinejoin: "round" as const, "aria-hidden": true };
   switch (kind) {
     case "baseline-adequacy":
-      // a reference line with a bar rising above it — score measured against a real floor
+      // a reference line with a bar rising above it: score measured against a real floor
       return (
         <svg {...common}>
           <path d="M3.5 17h17" />
@@ -470,7 +470,7 @@ function RigorCheckGlyph({ kind }: { kind: RigorCheckKind }) {
         </svg>
       );
     case "train-dev-test":
-      // three stacked, separated bands — clean split hygiene
+      // three stacked, separated bands: clean split hygiene
       return (
         <svg {...common}>
           <rect x="4" y="4" width="16" height="4.2" rx="1" />
@@ -479,7 +479,7 @@ function RigorCheckGlyph({ kind }: { kind: RigorCheckKind }) {
         </svg>
       );
     case "multiple-comparisons":
-      // a small grid — many pairwise comparisons at once
+      // a small grid: many pairwise comparisons at once
       return (
         <svg {...common}>
           <path d="M3.5 9h17M3.5 15h17M9 3.5v17M15 3.5v17" />
@@ -487,7 +487,7 @@ function RigorCheckGlyph({ kind }: { kind: RigorCheckKind }) {
         </svg>
       );
     case "human-baseline":
-      // a person silhouette next to a bar — LLM-vs-human comparison
+      // a person silhouette next to a bar: LLM-vs-human comparison
       return (
         <svg {...common}>
           <circle cx="8.5" cy="7" r="2.5" />
@@ -496,7 +496,7 @@ function RigorCheckGlyph({ kind }: { kind: RigorCheckKind }) {
         </svg>
       );
     case "confidence-intervals":
-      // an error bar — whisker caps around a point estimate
+      // an error bar: whisker caps around a point estimate
       return (
         <svg {...common}>
           <path d="M12 4v16M7.5 4h9M7.5 20h9" />
@@ -504,14 +504,14 @@ function RigorCheckGlyph({ kind }: { kind: RigorCheckKind }) {
         </svg>
       );
     case "effect-size":
-      // a delta — the standard symbol for a magnitude of difference
+      // a delta: the standard symbol for a magnitude of difference
       return (
         <svg {...common}>
           <path d="M12 4 20.5 19.5h-17Z" />
         </svg>
       );
     case "exact-p-values":
-      // a magnifying glass over a decimal point — precise, not thresholded
+      // a magnifying glass over a decimal point: precise, not thresholded
       return (
         <svg {...common}>
           <circle cx="10.5" cy="10.5" r="6.5" />
@@ -520,7 +520,7 @@ function RigorCheckGlyph({ kind }: { kind: RigorCheckKind }) {
         </svg>
       );
     case "spin":
-      // a looping arrow — reframing/re-spinning the same result
+      // a looping arrow: reframing/re-spinning the same result
       return (
         <svg {...common}>
           <path d="M5 12a7 7 0 0 1 12-5" />
@@ -530,7 +530,7 @@ function RigorCheckGlyph({ kind }: { kind: RigorCheckKind }) {
         </svg>
       );
     case "repository-check":
-      // a link — the repository URL itself resolving or not
+      // a link: the repository URL itself resolving or not
       return (
         <svg {...common}>
           <path d="M10 14 14 10" />
@@ -539,7 +539,7 @@ function RigorCheckGlyph({ kind }: { kind: RigorCheckKind }) {
         </svg>
       );
     case "code-check":
-      // a terminal prompt — code actually runnable, not just linked
+      // a terminal prompt: code actually runnable, not just linked
       return (
         <svg {...common}>
           <rect x="3.5" y="4.5" width="17" height="15" rx="1.5" />
@@ -548,7 +548,7 @@ function RigorCheckGlyph({ kind }: { kind: RigorCheckKind }) {
         </svg>
       );
     case "statcheck":
-      // an equals sign with a checkmark — an independently recomputed number
+      // an equals sign with a checkmark: an independently recomputed number
       // that does (or doesn't) match what the paper reported
       return (
         <svg {...common}>
@@ -557,7 +557,7 @@ function RigorCheckGlyph({ kind }: { kind: RigorCheckKind }) {
         </svg>
       );
     case "ai-writing-check":
-      // lines of prose with a magnifying glass over them — an independent
+      // lines of prose with a magnifying glass over them: an independent
       // tool scanning the paper's own text for signs of AI generation
       return (
         <svg {...common}>
@@ -567,7 +567,7 @@ function RigorCheckGlyph({ kind }: { kind: RigorCheckKind }) {
         </svg>
       );
     case "prompt-engineering":
-      // a chat bubble with a slider/tune mark — the prompt itself as a
+      // a chat bubble with a slider/tune mark: the prompt itself as a
       // deliberately engineered input, not just "we called the API"
       return (
         <svg {...common}>
@@ -576,7 +576,7 @@ function RigorCheckGlyph({ kind }: { kind: RigorCheckKind }) {
         </svg>
       );
     case "chance-corrected-metrics":
-      // a die face — the chance-level baseline a corrected metric adjusts against
+      // a die face: the chance-level baseline a corrected metric adjusts against
       return (
         <svg {...common}>
           <rect x="4" y="4" width="16" height="16" rx="3" />
@@ -588,7 +588,7 @@ function RigorCheckGlyph({ kind }: { kind: RigorCheckKind }) {
         </svg>
       );
     case "ablation-experiments":
-      // a component removed from a row — isolating one part's contribution
+      // a component removed from a row: isolating one part's contribution
       return (
         <svg {...common}>
           <rect x="3" y="9" width="5" height="6" rx="1" />
@@ -657,7 +657,7 @@ function StatisticalConsistencyBadge({ status, linkBase = "" }: { status: Statis
   );
 }
 
-// Statistical Power glyph — a small gauge/dial, distinct from the other
+// Statistical Power glyph: a small gauge/dial, distinct from the other
 // Rigor icons since this one only ever appears when a power analysis is
 // actually on record (see getStatisticalPower's doc comment).
 function StatisticalPowerGlyph() {
@@ -691,7 +691,7 @@ function StatisticalPowerBadge({ status, linkBase = "" }: { status: StatisticalP
   );
 }
 
-// Code Quality glyph — a small braces/brackets mark, distinct from the
+// Code Quality glyph: a small braces/brackets mark, distinct from the
 // repository-liveness glyphs since this measures the repo's own hygiene
 // (license, citation metadata, registry listing) rather than whether the
 // link resolves.
@@ -725,7 +725,7 @@ function CodeQualityBadge({ score, linkBase = "" }: { score: CodeQualityScore; l
   );
 }
 
-// Data Quality glyph — a small database/cylinder mark, distinct from the
+// Data Quality glyph: a small database/cylinder mark, distinct from the
 // code-braces glyph above since this measures the dataset's own FAIRness
 // rather than the code repo's software hygiene.
 function DataQualityGlyph() {
@@ -763,13 +763,13 @@ function DataQualityBadge({ score, linkBase = "" }: { score: DataQualityScore; l
 export default function TopBadges({ node }: { node: GraphNode }) {
   // Openness, Integrity, and the newer Rigor sub-checks (data leakage,
   // baseline adequacy, etc.) describe the paper's own practices/methodology,
-  // not an individual excerpt — so on an EVD page they're read off the
+  // not an individual excerpt, so on an EVD page they're read off the
   // parent SRC via its derivedFrom edge instead of the EVD's own (empty)
   // tags. Transparency and the validity-domain checks stay per-node below.
   const parentSource = node.type === "EVD" ? getParentSource(node.id) : null;
   const signalSource = parentSource ?? node;
-  // EVD pages don't render their own Quality Appraisal/TRIPOD-LLM tables —
-  // only the parent SRC page does — so every chip's anchor link must point
+  // EVD pages don't render their own Quality Appraisal/TRIPOD-LLM tables;
+  // only the parent SRC page does, so every chip's anchor link must point
   // at the SRC page's URL when this is an EVD, regardless of whether the
   // chip's underlying value came from the EVD's own tags or the parent's
   // (validity/compliance are read per-node above; openness/integrity/rigor
@@ -777,7 +777,7 @@ export default function TopBadges({ node }: { node: GraphNode }) {
   // the SRC page).
   const linkBase = parentSource ? `/nodes/${parentSource.id}` : "";
   // Registration/Protocol disclosure level is distinct from whether the
-  // claimed data/code repo actually resolves — but the old Data/Code
+  // claimed data/code repo actually resolves, but the old Data/Code
   // disclosure-level chips duplicated what Dataset check / Code check now
   // say more usefully (an actual liveness check, not just a disclosure
   // level), so only the two non-redundant TOP standards render here.
@@ -798,7 +798,7 @@ export default function TopBadges({ node }: { node: GraphNode }) {
   const promptEngineering = getPromptEngineering(signalSource);
   const chanceCorrectedMetrics = getChanceCorrectedMetrics(signalSource);
   // Spin / Statistical Consistency / Repository & Code Check describe the
-  // paper's own overall reporting practice, not one extracted finding —
+  // paper's own overall reporting practice, not one extracted finding;
   // same "paper-level, read via signalSource" reasoning as Openness/
   // Integrity/Rigor sub-checks above.
   // Hidden for now (JP, 2026-12-07): the Hype/spin quality check is removed from the quality tables; the tags stay in the data. Restore with: const spin = getSpinSignal(signalSource);
@@ -872,8 +872,8 @@ export default function TopBadges({ node }: { node: GraphNode }) {
    * survives as an abbreviation.
    */
   const SHORT: Record<string, string> = {
-    "Level 2 — Shared and Cited": "shared",
-    "Level 1 — Disclosed": "disclosed",
+    "Level 2 (Shared and Cited)": "shared",
+    "Level 1 (Disclosed)": "disclosed",
     "Not Disclosed": "missing",
     "Not Applicable": "NA",
     "Not applicable": "NA",
@@ -908,7 +908,7 @@ export default function TopBadges({ node }: { node: GraphNode }) {
    *
    * They are kept separate because they answer different questions, but the
    * FAIRness row has to distinguish three states rather than two. A live
-   * repository with no score is "unscored" — our gap — while "NA" is reserved
+   * repository with no score is "unscored" (our gap), while "NA" is reserved
    * for the case where the authors claim no artifact at all and there is
    * genuinely nothing to score. Reporting both as "NA" made a live, scoreable
    * repository look like an absent one; nine artifact pairs in the corpus are
@@ -1131,7 +1131,7 @@ export default function TopBadges({ node }: { node: GraphNode }) {
       <StandardBadge key={s.standard} standard={s.standard} level={s.level} linkBase={linkBase} />
     )),
     // Data Quality (FAIR-Checker) implies the data link was successfully
-    // reached and assessed, which already subsumes "is the link live" —
+    // reached and assessed, which already subsumes "is the link live";
     // same redundancy logic as Code Check vs. Code Quality above.
     repositoryCheck && dataQualityFair === null && (
       <RigorCheckBadge
@@ -1147,7 +1147,7 @@ export default function TopBadges({ node }: { node: GraphNode }) {
       <DataQualityBadge key="data-quality-fair" score={dataQualityFair} linkBase={linkBase} />
     ),
     // Code Quality (howfairis) implies the code repo was successfully
-    // reached and analyzed, which already subsumes "is the link live" —
+    // reached and analyzed, which already subsumes "is the link live";
     // showing both chips would be redundant, so Code Check only renders
     // when there's no Code Quality score to fall back on.
     codeCheck && codeQualityFair === null && (
@@ -1167,7 +1167,7 @@ export default function TopBadges({ node }: { node: GraphNode }) {
 
   // Rigor is organized into 5 labeled subrows rather than one flat/expandable
   // list: Validity (the 4 appraisal-domain risk verdicts), Design (how the
-  // study/experiment was set up — splits, baselines, leakage, prompting),
+  // study/experiment was set up: splits, baselines, leakage, prompting),
   // Analyses (statistical methods applied to the results), Reporting
   // (whether the paper's own numbers check out), and Interpretation (how
   // results were framed/theorized once in). Each renders only if it has at

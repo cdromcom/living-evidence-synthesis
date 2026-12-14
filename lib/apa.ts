@@ -5,7 +5,7 @@ type ApaAuthor = { given: string; family: string };
 /**
  * Sentence-cases a title per APA 7 (only first word, first word after a
  * colon, and proper nouns capitalized) while preserving tokens that are
- * already ALL CAPS (treated as acronyms — GPT, LLM, CONSORT, STROBE, ...)
+ * already ALL CAPS (treated as acronyms: GPT, LLM, CONSORT, STROBE, ...)
  * or that mix letters with digits/hyphens (GPT-4, COVID-19) rather than
  * blindly lowercasing them.
  */
@@ -53,9 +53,9 @@ export type ApaCitation = {
   authors: string;
   year: string;
   title: string;
-  /** Journal/venue name — italicized in APA. */
+  /** Journal/venue name, italicized in APA. */
   container: string;
-  /** "12(3)" — the volume number is italicized in APA, the (issue) is not; kept as one string for simplicity. */
+  /** "12(3)": the volume number is italicized in APA, the (issue) is not; kept as one string for simplicity. */
   volumeIssue: string;
   pages: string;
   url: string;

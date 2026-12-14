@@ -21,7 +21,7 @@ function cellText(cell: Cell): string {
 }
 
 // Rank a cell's underlying judgment from best to worst so sorting a signal
-// column clusters green→gold→red, with "no data" always last — the same
+// column clusters green→gold→red, with "no data" always last, the same
 // good→bad ordering the color coding used to carry, just expressed as a
 // sort key now that cells render in plain text.
 const TONE_RANK: Record<Tone, number> = { green: 0, gold: 1, red: 2, gray: 3 };

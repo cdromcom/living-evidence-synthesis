@@ -94,7 +94,7 @@ export function AnnotatedPage({ ex }: { ex: AboutData["example"] }) {
     <>Linked pages open in the right sidebar.</>,
   ];
   return (
-    <div className="grid items-start gap-10 lg:grid-cols-[minmax(0,1.35fr)_minmax(0,1fr)]">
+    <div className="max-w-[46rem]">
       {/* The miniature: outline only, no fill, so it reads as a drawing of a page. */}
       <figure className="relative" aria-label={`Drawing of the page for evidence ${ev.id}`}>
         <div className="rounded-lg border border-border">
@@ -143,18 +143,9 @@ export function AnnotatedPage({ ex }: { ex: AboutData["example"] }) {
           <Link href={`/nodes/${ev.id}`} className="mono text-forest underline underline-offset-2">
             {ev.id}
           </Link>
+          . Point at a number, or tab to it, to read its note.
         </figcaption>
       </figure>
-      <ol className="space-y-4 text-[15px] leading-relaxed">
-        {notes.map((note, i) => (
-          <li key={i} className="flex gap-3">
-            <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full border border-forest text-[12px] font-semibold text-forest">
-              {i + 1}
-            </span>
-            <span>{note}</span>
-          </li>
-        ))}
-      </ol>
     </div>
   );
 }

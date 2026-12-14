@@ -23,7 +23,7 @@ function iconSvg(path: string): string {
 /**
  * Wraps a rendered `.mermaid` block in a figure with a small toolbar: a
  * "fit to view" toggle (the diagram's native size is often wider than the
- * article column, so the default is a horizontal scroll — this scales it
+ * article column, so the default is a horizontal scroll; this scales it
  * down to see the whole shape at once) and a full screen toggle (for reading
  * the labels back at full size after fitting). The plotting area itself is
  * also a full screen toggle, so a reader doesn't have to aim for the button.
@@ -66,7 +66,7 @@ function wrapWithToolbar(block: HTMLDivElement) {
     e.stopPropagation();
     toggleFullscreen();
   });
-  // The plotting area itself also opens/closes full screen on click — a
+  // The plotting area itself also opens/closes full screen on click. A
   // diagram big enough to want full screen for is reason enough to make the
   // whole thing the click target, not just the small toolbar button.
   block.addEventListener("click", toggleFullscreen);
@@ -76,7 +76,7 @@ function wrapWithToolbar(block: HTMLDivElement) {
       active ? "Exit full screen" : "Full screen"
     }</span>`;
     figure.classList.toggle("is-fullscreen", active);
-    // Entering full screen defaults to Fit to view — the diagram's native
+    // Entering full screen defaults to Fit to view: the diagram's native
     // size assumes a narrow article column, so at full-viewport scale that
     // reads as one small corner of a mostly-empty screen until scaled up.
     if (active && !figure.classList.contains("is-fit")) setFit(true);
@@ -294,7 +294,7 @@ function setupEvidenceSwitches(root: HTMLElement) {
 
 /**
  * Renders a node's pre-built HTML body and boots mermaid for any
- * `.mermaid` blocks inside it (see lib/markdown.ts's activateMermaid) —
+ * `.mermaid` blocks inside it (see lib/markdown.ts's activateMermaid);
  * mermaid only runs client-side, so this can't happen in the server
  * component that renders the rest of the page.
  */
@@ -354,7 +354,7 @@ export default function NodeArticle({ html }: { html: string }) {
     const blocks = Array.from(el.querySelectorAll<HTMLDivElement>(".mermaid"));
     if (blocks.length === 0) return;
 
-    // Snapshot each diagram's source text synchronously, right now — before
+    // Snapshot each diagram's source text synchronously, right now, before
     // the async `import("mermaid")` gap. Some browser extensions (glossary/
     // dictionary term highlighters, translators) rewrite page text
     // asynchronously and can inject markup (e.g. <a class="glossary-...">)
@@ -374,7 +374,7 @@ export default function NodeArticle({ html }: { html: string }) {
           if (!cancelled) {
             blocks[i].innerHTML = svg;
             // mermaid's "neutral" theme sets an inline background-color on
-            // its own root <svg> (light gray, meant for a white page) — strip
+            // its own root <svg> (light gray, meant for a white page); strip
             // it so the diagram shows the site's own themed background
             // instead of a light rectangle sitting on top of it.
             blocks[i].querySelector("svg")?.style.removeProperty("background-color");

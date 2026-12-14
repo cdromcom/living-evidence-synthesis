@@ -428,7 +428,7 @@ export default function ReviewWidget({ nodeId, nodeTitle }: { nodeId: string; no
                       <span className="font-medium">{r.reviewer_name}</span>
                       <span className="text-muted-ink">
                         {" "}
-                        — {catLabel ? `${catLabel}: ` : ""}
+                        , {catLabel ? `${catLabel}: ` : ""}
                         {vLabel}
                       </span>
                       {r.note && <span className="text-muted-ink">: {r.note}</span>}

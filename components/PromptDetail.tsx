@@ -5,7 +5,7 @@ import { PROMPT_TACTICS, promptsFor } from "@/lib/promptTactics";
  * The prompts a paper reports, collapsed until asked for.
  *
  * The same fragments already sit in the TRIPOD-LLM table, but spread across
- * rows 9a, 6c, 6d and 9b in a table that is itself collapsed — so "what did
+ * rows 9a, 6c, 6d and 9b in a table that is itself collapsed, so "what did
  * they actually type at the model" is recoverable but not findable. This
  * gathers them in reading order behind one disclosure, on the pages where the
  * question comes up: a Source page, and an Evidence page via its parent.

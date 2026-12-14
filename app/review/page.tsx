@@ -4,7 +4,7 @@ import NodeTypeBadge from "@/components/NodeTypeBadge";
 import LiveReviewPanel from "@/components/LiveReviewPanel";
 
 export const metadata = {
-  title: "Review — Living Evidence Synthesis",
+  title: "Review | Living Evidence Synthesis",
   description:
     "Curation status across the corpus and live reviewer verdicts on node accuracy, selection relevancy, fidelity, grounding, and error types.",
 };
@@ -105,8 +105,8 @@ export default function ReviewPage() {
         </h2>
         <p className="mt-1 max-w-[36em] text-sm text-muted-ink">
           The spec’s five-state vocabulary for human review of
-          AI-proposed discourse-node content — extended with two
-          severity-graded Edit states — the same options offered on each
+          AI-proposed discourse-node content (extended with two
+          severity-graded Edit states). These are the same options offered on each
           node’s review form above. The form also offers the accuracy
           review categories: selection relevancy, fidelity, quote grounding,
           table or figure grounding, and seven error types.

@@ -2,7 +2,7 @@ import PromptTacticsExplorer from "@/components/PromptTacticsExplorer";
 import { PROMPT_TACTICS } from "@/lib/promptTactics";
 
 export const metadata = {
-  title: "Prompt Tactics — Living Evidence Synthesis",
+  title: "Prompt Tactics | Living Evidence Synthesis",
   description:
     "How the 27 source papers actually prompted their LLMs, coded across eleven dimensions with the prompt each paper reports.",
 };

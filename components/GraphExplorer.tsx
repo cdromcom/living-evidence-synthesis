@@ -86,13 +86,13 @@ type FGNode = {
   y?: number;
 };
 // Once the simulation runs, react-force-graph replaces each link's
-// source/target string in place with the actual FGNode it resolved to — the
+// source/target string in place with the actual FGNode it resolved to; the
 // type reflects both states rather than casting through `any` at each call
 // site that has to tell them apart.
 type FGLink = { source: string | FGNode; target: string | FGNode; type: string };
 // The canvas paint callbacks (nodeCanvasObject, nodePointerAreaPaint, and
 // the label-placement helpers below) only ever run for a node the
-// simulation has already positioned — x/y are required here rather than
+// simulation has already positioned; x/y are required here rather than
 // re-checked at every call site.
 type PositionedFGNode = FGNode & { x: number; y: number };
 
@@ -225,7 +225,7 @@ type TrustSignalOption = { key: string; label: string; group: string; test: (n: 
 
 // Mirrors every trust-signal chip shown on each SRC/EVD page (TopBadges.tsx
 // + lib/qualityColumns.ts, the same catalog the Evidence Quality table's
-// column picker draws from) — Openness (COS TOP standards + repo/code
+// column picker draws from): Openness (COS TOP standards + repo/code
 // liveness checks), the five Rigor subrows (Validity, Design, Analyses,
 // Reporting, Interpretation) and Integrity (disclosures). Transparency
 // (TRIPOD-LLM reporting) has no filter: it is a percentage with no
@@ -233,7 +233,7 @@ type TrustSignalOption = { key: string; label: string; group: string; test: (n: 
 // left out: those are unscored "not done yet" reminders, not real signals
 // to filter by.
 // The "did the paper address X" family of rigor checks (Step 6/6.b in the
-// extraction Skill) — one checkbox per chip, labeled with exactly the
+// extraction Skill), one checkbox per chip, labeled with exactly the
 // chip's own on-page text (no colon/sublabel: the chip itself never shows
 // its risk level as text either, only as the badge's dot color), testing
 // the same "was this handled well" positive condition the pre-existing
@@ -241,23 +241,23 @@ type TrustSignalOption = { key: string; label: string; group: string; test: (n: 
 const RIGOR_CHECK_DEFS_RAW: { id: string; label: string; group: string; getter: (n: GraphNode) => ReproducibilityRisk | "not-addressed" | null }[] = [
   { id: "data-repo-check", label: "Dataset check", group: "Openness", getter: getRepositoryCheck },
   { id: "code-check", label: "Code Check", group: "Openness", getter: getCodeCheck },
-  { id: "baseline-adequacy", label: "Baseline Adequacy", group: "Rigor — Design", getter: getBaselineAdequacy },
-  { id: "train-dev-test", label: "Train/Dev/Test Hygiene", group: "Rigor — Design", getter: getTrainDevTestHygiene },
-  { id: "human-baseline", label: "Human-Baseline Comparability", group: "Rigor — Design", getter: getHumanBaselineComparability },
-  { id: "data-leakage", label: "Data Leakage", group: "Rigor — Design", getter: getDataLeakageSignal },
-  { id: "prompt-engineering", label: "Prompt Engineering", group: "Rigor — Design", getter: getPromptEngineering },
-  { id: "ablation-experiments", label: "Ablation Experiment(s)", group: "Rigor — Design", getter: getAblationExperiments },
-  { id: "confidence-intervals", label: "Confidence Intervals", group: "Rigor — Analyses", getter: getConfidenceIntervals },
-  { id: "multiple-comparisons", label: "Multiple-Comparisons Correction", group: "Rigor — Analyses", getter: getMultipleComparisonsCorrection },
-  { id: "chance-corrected-metrics", label: "Chance-Corrected Metrics", group: "Rigor — Analyses", getter: getChanceCorrectedMetrics },
+  { id: "baseline-adequacy", label: "Baseline Adequacy", group: "Rigor: Design", getter: getBaselineAdequacy },
+  { id: "train-dev-test", label: "Train/Dev/Test Hygiene", group: "Rigor: Design", getter: getTrainDevTestHygiene },
+  { id: "human-baseline", label: "Human-Baseline Comparability", group: "Rigor: Design", getter: getHumanBaselineComparability },
+  { id: "data-leakage", label: "Data Leakage", group: "Rigor: Design", getter: getDataLeakageSignal },
+  { id: "prompt-engineering", label: "Prompt Engineering", group: "Rigor: Design", getter: getPromptEngineering },
+  { id: "ablation-experiments", label: "Ablation Experiment(s)", group: "Rigor: Design", getter: getAblationExperiments },
+  { id: "confidence-intervals", label: "Confidence Intervals", group: "Rigor: Analyses", getter: getConfidenceIntervals },
+  { id: "multiple-comparisons", label: "Multiple-Comparisons Correction", group: "Rigor: Analyses", getter: getMultipleComparisonsCorrection },
+  { id: "chance-corrected-metrics", label: "Chance-Corrected Metrics", group: "Rigor: Analyses", getter: getChanceCorrectedMetrics },
   // Hidden for now (JP, 2026-12-07): the Hype/spin quality check is removed from the quality tables; the tags stay in the data.
-  // { id: "spin", label: "spin", group: "Rigor — Interpretation", getter: getSpinSignal },
+  // { id: "spin", label: "spin", group: "Rigor: Interpretation", getter: getSpinSignal },
 ];
 
 // Row names come from the vault registry (see lib/qualityLabels.ts).
 const RIGOR_CHECK_DEFS = RIGOR_CHECK_DEFS_RAW.map((d) => ({ ...d, label: labelFor(d.id, d.label) }));
 
-// Only Registration and Protocol get their own filter checkboxes here — Data
+// Only Registration and Protocol get their own filter checkboxes here; Data
 // and Code transparency have a newer, more specific equivalent already below
 // (Dataset check / Code check, which test whether the claimed repo link is
 // actually live, not just whether it was disclosed), so a bare "Data"/"Code"
@@ -293,26 +293,26 @@ const TRUST_SIGNAL_OPTIONS_RAW: TrustSignalOption[] = [
     // Same ~60%-of-scale "meets baseline" bar as Code Quality's >=3/5.
     test: (n: GraphNode) => (getDataQualityFair(n) ?? 0) >= 15,
   },
-  // One checkbox per Validity domain — matches the four separate chips
+  // One checkbox per Validity domain; matches the four separate chips
   // (Construct validity, Internal validity, External validity, Statistical
   // rigor) actually shown under Rigor > Validity on SRC pages, rather than
   // three generic risk-level buckets aggregated across all four.
   ...VALIDITY_DOMAIN_ORDER.map((domain) => ({
     key: `validity:${domain}`,
     label: VALIDITY_DOMAIN_LABELS[domain],
-    group: "Rigor — Validity",
+    group: "Rigor: Validity",
     test: (n: GraphNode) => getValiditySignals(n).some((v) => v.domain === domain && v.risk === "low-risk"),
   })),
   {
     key: "statistical-power",
     label: "Statistical Power",
-    group: "Rigor — Analyses",
+    group: "Rigor: Analyses",
     test: (n: GraphNode) => getStatisticalPower(n) === "adequate",
   },
   {
     key: "statistic-accuracy",
     label: "statistic-accuracy",
-    group: "Rigor — Reporting",
+    group: "Rigor: Reporting",
     test: (n: GraphNode) => getStatisticalConsistency(n) === "consistent",
   },
   ...INTEGRITY_SIGNAL_ORDER.map((kind) => ({
@@ -431,7 +431,7 @@ function CheckboxDropdown({
   );
 }
 
-/** A compact, type-aware summary for the graph preview panel — not a blind character truncation. */
+/** A compact, type-aware summary for the graph preview panel, not a blind character truncation. */
 function nodeSummary(node: GraphNode, maxLen = 260): string | null {
   const pattern = SUMMARY_SECTION_BY_TYPE[node.type];
   const extracted = pattern ? extractSection(node.bodyMarkdown, pattern) : null;
@@ -458,9 +458,9 @@ export default function GraphExplorer({
   // Empty set = filter inactive (show everything, including nodes with no
   // Empty set means inactive; non-empty is OR'd across
   // whichever trust-signal checkboxes (Openness/Rigor/Transparency/Integrity)
-  // are selected — see TRUST_SIGNAL_OPTIONS.
+  // are selected; see TRUST_SIGNAL_OPTIONS.
   const [trustSignalFilter, setTrustSignalFilter] = useState<Set<string>>(new Set());
-  // Same empty-set-means-inactive convention — which evaluative task
+  // Same empty-set-means-inactive convention: which evaluative task
   // (risk-of-bias assessment, novelty assessment, etc.) a finding is
   // ABOUT, as distinct from the Quality Signals filter above (which rates
   // how trustworthy the source study itself is).
@@ -471,7 +471,7 @@ export default function GraphExplorer({
   const [expandedNeighbors, setExpandedNeighbors] = useState<Set<string>>(new Set());
 
   // force-graph defaults `width` to window.innerWidth when no width prop is
-  // given — not the actual rendered width of our (narrower) grid column. The
+  // given, not the actual rendered width of our (narrower) grid column. The
   // canvas then draws at that oversized width and gets silently clipped by
   // this container's overflow-hidden, so zoomToFit ("Fit to view") computes
   // its target scale against a virtual viewport far wider than what's
@@ -496,8 +496,8 @@ export default function GraphExplorer({
     return () => ro.disconnect();
   }, []);
 
-  // Fullscreen puts the whole explorer — filter chips, dropdowns and the
-  // right-hand panel included — into the fullscreen element, so nothing the
+  // Fullscreen puts the whole explorer (filter chips, dropdowns, and the
+  // right-hand panel included) into the fullscreen element, so nothing the
   // reader was using disappears when the canvas gets bigger.
   const shellRef = useRef<HTMLDivElement>(null);
   const [isFullscreen, setIsFullscreen] = useState(false);
@@ -523,7 +523,7 @@ export default function GraphExplorer({
 
   // Panel width is draggable. Kept in localStorage so the choice survives
   // navigating between the graph and a node page and back, which is the whole
-  // point of widening it — reading a long summary without leaving the graph.
+  // point of widening it: reading a long summary without leaving the graph.
   const PANEL_MIN = 220;
   const PANEL_MAX = 560;
   const [panelWidth, setPanelWidth] = useState(280);
@@ -536,7 +536,7 @@ export default function GraphExplorer({
         const saved = Number(window.localStorage.getItem("graph:panelWidth"));
         if (Number.isFinite(saved) && saved >= PANEL_MIN && saved <= PANEL_MAX) setPanelWidth(saved);
       } catch {
-        // private mode or blocked storage — the default width is fine
+        // private mode or blocked storage; the default width is fine
       }
     });
     return () => cancelAnimationFrame(id);
@@ -635,7 +635,7 @@ export default function GraphExplorer({
     return { nodes: fgNodes, links: fgLinks };
   }, [nodes, edges, typeFilter, statusFilter, trustSignalFilter, taskFilter]);
 
-  // Adjacency, built once per filtered graph — powers both hover/selection
+  // Adjacency, built once per filtered graph; powers both hover/selection
   // highlighting and focus (ego-network) mode.
   const neighborsOf = useMemo(() => {
     const map = new Map<string, Set<string>>();
@@ -669,8 +669,8 @@ export default function GraphExplorer({
   const nodeById = useMemo(() => new Map(graphData.nodes.map((n) => [n.id, n])), [graphData.nodes]);
 
   // Real per-frame label-overlap avoidance. A candidate label's screen rect
-  // is checked against three kinds of obstacles claimed so far this frame —
-  // other labels, every node's own dot, and every visible link line — and
+  // is checked against three kinds of obstacles claimed so far this frame
+  // (other labels, every node's own dot, and every visible link line), and
   // skipped entirely (not drawn cropped/underneath/through) if it collides
   // with any of them. Node-dot and link obstacles are seeded once per frame
   // in onRenderFramePre, before any label is considered.
@@ -848,12 +848,12 @@ export default function GraphExplorer({
   // Auto-fit only on the graph's first settle. Re-fitting on every engine
   // stop (which also fires after every filter/focus-mode change) zoomed out
   // further each time a large set of nodes came into view, shrinking dots
-  // past the point of legibility — hence the "blurry, overlapping" look.
+  // past the point of legibility, hence the "blurry, overlapping" look.
   // A user can always re-center manually with the "Fit to view" button.
   const hasAutoFittedRef = useRef(false);
   function handleEngineStop() {
     if (hasAutoFittedRef.current) return;
-    // A plain non-reactive "run once" guard — deliberately a ref, not state,
+    // A plain non-reactive "run once" guard, deliberately a ref, not state,
     // since turning it into state would re-render on every settle instead of
     // only the first. onEngineStop is a callback out of force-graph's own
     // internal d3-force loop rather than a DOM event, which the compiler
@@ -917,7 +917,7 @@ export default function GraphExplorer({
     return () => window.removeEventListener("keydown", onKey);
   }, []); // eslint-disable-line react-hooks/exhaustive-deps -- handlers use only setters and refs
 
-  // Short "phrase" labels, not full titles — keeps individual labels small
+  // Short "phrase" labels, not full titles; keeps individual labels small
   // enough that the collision check below can actually fit several at once.
   const MAX_LABEL_CHARS = 40;
   function shortLabel(title: string) {
@@ -992,7 +992,7 @@ export default function GraphExplorer({
    * Tries each side in turn and draws at the first position that doesn't
    * collide with anything already claimed this frame (other labels, node
    * dots, link lines). Returns false only if literally every side collides
-   * (dense-cluster edge case) — the label is then skipped rather than drawn
+   * (dense-cluster edge case); the label is then skipped rather than drawn
    * on top of something.
    */
   function placeLabel(
@@ -1014,7 +1014,7 @@ export default function GraphExplorer({
   // Runs once per frame, before any node is drawn. Seeds the obstacle set
   // with every node's own dot and every visible link line, then reserves
   // label space for the hovered/selected node(s) so they get first pick of
-  // position — all before any label-vs-label collision is considered.
+  // position, all before any label-vs-label collision is considered.
   function onRenderFramePre(ctx: CanvasRenderingContext2D, globalScale: number) {
     labelRectsRef.current = [];
     lineSegmentsRef.current = [];
@@ -1040,7 +1040,7 @@ export default function GraphExplorer({
       if (!id) continue;
       const n = nodeById.get(id);
       if (!n || n.x == null || n.y == null) continue;
-      // Just checked above — TS doesn't narrow FGNode's optional x/y into
+      // Just checked above; TS doesn't narrow FGNode's optional x/y into
       // PositionedFGNode's required ones from a `== null` guard on its own.
       placeLabel(n as PositionedFGNode, ctx, globalScale, true);
     }
@@ -1048,7 +1048,7 @@ export default function GraphExplorer({
 
   const nodeCanvasObject = useCallback(
     // The library's own callback type declares x/y optional (true before the
-    // first simulation tick) — this paint callback only ever runs after,
+    // first simulation tick); this paint callback only ever runs after,
     // when they're always set.
     (rawNode: FGNode, ctx: CanvasRenderingContext2D, globalScale: number) => {
       const node = rawNode as PositionedFGNode;
@@ -1085,11 +1085,11 @@ export default function GraphExplorer({
 
       // Progressive label disclosure: at low zoom only the highlighted
       // cluster is even a candidate; among candidates, a label only ever
-      // draws if it doesn't collide with one already claimed this frame —
+      // draws if it doesn't collide with one already claimed this frame;
       // so labels never overlap, they just thin out in crowded areas.
       // Priority (hover/selected) labels are already placed in
       // onRenderFramePre (after obstacles were seeded, so they still dodge
-      // every dot/line) — skip here to avoid drawing them a second time.
+      // every dot/line); skip here to avoid drawing them a second time.
       if (isPriority) return;
 
       const isCandidate = globalScale > 2.5 || (highlightId != null && highlightNeighbors?.has(node.id));
@@ -1098,8 +1098,8 @@ export default function GraphExplorer({
       placeLabel(node, ctx, globalScale, false);
     },
     // placeLabel (and the computeLabelRect/drawLabel/claimLabelRect it calls)
-    // doesn't close over any reactive component state — only refs
-    // (labelRectsRef, lineSegmentsRef) and its own arguments — so it's
+    // doesn't close over any reactive component state, only refs
+    // (labelRectsRef, lineSegmentsRef) and its own arguments, so it's
     // effectively stable across renders despite being redeclared each one;
     // omitted deliberately rather than listed as a dependency that would
     // always "change".
@@ -1375,7 +1375,7 @@ export default function GraphExplorer({
           onBackgroundClick={() => selectNode(null)}
           onEngineStop={handleEngineStop}
           // Low floor so zoomToFit ("Fit to view") can actually zoom out
-          // far enough to fit the full graph — a higher floor (e.g. 0.55)
+          // far enough to fit the full graph; a higher floor (e.g. 0.55)
           // silently clamps zoomToFit before it reaches the bbox-fitting scale.
           minZoom={0.05}
           onRenderFramePre={onRenderFramePre}

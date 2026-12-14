@@ -5,7 +5,7 @@ import { renderMarkdown } from "@/lib/markdown";
 import NodeArticle from "@/components/NodeArticle";
 
 export const metadata = {
-  title: "Data pipeline — Living Evidence Synthesis",
+  title: "Data pipeline | Living Evidence Synthesis",
   description:
     "How papers become nodes: extraction, curation, review, and publication of the evidence graph.",
 };
