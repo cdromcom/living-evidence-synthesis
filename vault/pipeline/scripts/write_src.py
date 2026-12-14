@@ -413,7 +413,8 @@ def grounding_blocks(body, doc, citekey, att_dir, source_cite, notes=None):
         if 'error' in r: recs.append({'cited': f'{kind} {num}', 'error': r['error']}); flags.append({'kind': 'screenshot', 'what': f"{kind} {num}: crop not made ({r['error']})"}); continue
         cap = re.sub(r'^\s*\S+\s+\S+\s*[.:]\s*', '', r['caption']); cap = re.split(r'(?<=[.!?])\s+(?=[A-Z(])', cap)[0]; cap = cap if len(cap) <= 220 else cap[:220].rsplit(' ', 1)[0].rstrip(' ,;:') + ' ...'
         label = f"{kind.capitalize()} {num}, p. {pm.get(pg) or pg}"; by = SL.cited_by_notes(notes or {}, kind, num) or SL.cited_by(body, kind, num)
-        blocks[(kind, num)] = [f'> [!grounding]- Grounding screenshot: {label}', f'> **Caption:** {cap}', '>'] + ([f"> **Cited by:** {', '.join(by)}", '>'] if by else []) + [f'> **Source:** {source_cite}, {label}.', '>', f'> ![[{name}]]']
+        # No Caption line (JP, 2026-12-14): the crop already shows the paper's own caption.
+        blocks[(kind, num)] = [f'> [!grounding]- Grounding screenshot: {label}'] + ([f"> **Cited by:** {', '.join(by)}", '>'] if by else []) + [f'> **Source:** {source_cite}, {label}.', '>', f'> ![[{name}]]']
         recs.append({'cited': f'{kind} {num}', **r})
     return blocks, recs, flags
 

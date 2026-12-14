@@ -99,7 +99,7 @@ def crop(pdf, quote, kind, name, dry):
 
 
 def grounding(label, caption, img):
-    return ['', f'> [!grounding]- Grounding screenshot: {label}', f'> **Caption:** {caption}', '>', f'> ![[{img}]]', '']
+    return ['', f'> [!grounding]- Grounding screenshot: {label}', f'> ![[{img}]]', '']   # no Caption line (JP, 2026-12-14); `caption` stays in the signature for callers
 
 
 def table_grounding(ck, short, notes_nt):

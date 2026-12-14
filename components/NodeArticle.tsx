@@ -120,7 +120,9 @@ const CAMERA_SVG =
 function attachGroundingCameras(root: HTMLElement) {
   root.querySelectorAll<HTMLDetailsElement>("details.callout-grounding:not(.grounding-src)").forEach((box) => {
     const summary = box.querySelector(":scope > summary");
-    const label = (summary?.textContent || "Grounding screenshot").trim();
+    // The page number label ("quote, p. 14") is not shown anywhere (JP, 2026-12-14).
+    const label = "Original Screenshot";
+    void summary;
     const html = box.querySelector(":scope > .callout-body")?.innerHTML ?? "";
     box.classList.add("grounding-src");
     const cam = document.createElement("button");
