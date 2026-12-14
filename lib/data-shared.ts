@@ -25,6 +25,7 @@ export type EdgeType =
   | "addresses"
   | "relatesTo"
   | "supports"
+  | "refutes"
   | "qualifies"
   | "derivedFrom"
   | "instantiates"
@@ -613,6 +614,7 @@ export const EDGE_TYPE_LABELS: Record<EdgeType, string> = {
   addresses: "Addresses",
   relatesTo: "Relates to",
   supports: "Supports",
+  refutes: "Refutes",
   qualifies: "Qualifies",
   derivedFrom: "Derived from",
   instantiates: "Instantiates",
