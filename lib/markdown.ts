@@ -1141,7 +1141,13 @@ export function renderMarkdownUnsanitized(
   if (policy === "EVD" || policy === "CLM" || policy === "CVT") md = linksOnly(md);
   // Claim pages: no explainer note under Supporting Evidence, Refuting Evidence or Caveats (JP, 2026-12-14).
   if (policy === "CLM") md = md.replace(/^> ?\[!info\] (?:EVDs from the cited paper|Caveats that apply to the evidence under this claim)[^\n]*\n(?:>[^\n]*\n)*\n?/gm, "");
-  if (policy === "EVD") md = dropSection(md, /^##\s+Other Notes\s*$/);
+  if (policy === "EVD") {
+    md = dropSection(md, /^##\s+Other Notes\s*$/);
+    // No explainer notes under Methods, Caveats or Supports Claim(s) (JP, 2026-12-14). The "Methods Context" heading reads
+    // "Methods" on the page; it is renamed after rendering because vault_to_gsheet.py and collapseLongQuotes use the vault name.
+    md = md
+      .replace(/^> ?\[!info\] (?:From the extraction card|Caveats applying to this evidence|Claims this evidence supports)[^\n]*\n(?:>[^\n]*\n)*\n?/gm, "");
+  }
   if (policy !== "open") md = dropGroundingCaptions(md);
   const withCallouts = transformCallouts(renderMath(isolateImageLines(md)));
   const parsed = marked.parse(withCallouts, { async: false }) as string;
@@ -1163,7 +1169,7 @@ export function renderMarkdownUnsanitized(
     policy === "open"
       ? tagged
       : policy === "EVD"
-        ? evidenceSwitch(tagged)
+        ? evidenceSwitch(tagged).replace(/(<h2 id="[^"]*">)\s*Methods Context\s*(<\/h2>)/, "$1Methods$2")
         : policy === "QUE"
           ? questionSwitches(promoteSectionH3s(tagged))
           : policy === "CLM"

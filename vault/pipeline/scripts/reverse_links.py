@@ -118,7 +118,7 @@ def main():
         related_cvts = sorted(evd_to_cvts.get(stem, []), key=title_key('caveats'))
         if related_cvts:
             cvt_lines = '\n\n'.join('- ' + link('caveats', cvt) for cvt in related_cvts)
-            caveats_body = f'> [!info] Caveats applying to this evidence\n\n{cvt_lines}'
+            caveats_body = cvt_lines   # no explainer note (JP, 2026-12-14)
         else:
             caveats_body = '> [!info] No caveats currently linked to this evidence.'
         text = insert_or_replace_section(text, '## Caveats', caveats_body)
