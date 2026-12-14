@@ -81,8 +81,6 @@ export default function NodeLayout({
   const [width, setWidth] = useState(MIN);
   const [maxWidth, setMaxWidth] = useState(MIN);
   const gridRef = useRef<HTMLDivElement>(null);
-  const mainRef = useRef<HTMLDivElement>(null);
-  const asideRef = useRef<HTMLElement>(null);
   const closeRef = useRef<HTMLButtonElement>(null);
   const bodyRef = useRef<HTMLDivElement>(null);
   // Parsed in the browser only; nothing renders from it before the panel opens.
@@ -193,38 +191,6 @@ export default function NodeLayout({
     return () => window.removeEventListener(OPEN_SHOT_EVENT, onShot);
   }, []);
 
-  // Tables that start below the end of the sidebar's content widen into the
-  // empty sidebar column (design pass, 2026-12-13). Not while a panel is open
-  // (it stays on screen as you scroll) and not below lg (one column).
-  const panelOpen = panel !== null;
-  useEffect(() => {
-    const main = mainRef.current;
-    const aside = asideRef.current;
-    if (!main || !aside) return;
-    let raf = 0;
-    const update = () => {
-      cancelAnimationFrame(raf);
-      raf = requestAnimationFrame(() => {
-        const wide = !panelOpen && !window.matchMedia(NARROW).matches;
-        const a = aside.getBoundingClientRect();
-        main.style.setProperty("--breakout", `${Math.max(0, a.right - main.getBoundingClientRect().right)}px`);
-        const clear = a.bottom + 24;
-        main.querySelectorAll<HTMLElement>(".prose-node .media-table").forEach((fig) => {
-          const free = wide && !fig.closest(".callout, .about-node-body, details.provenance-quiet") && fig.getBoundingClientRect().top > clear;
-          fig.classList.toggle("is-wide", free);
-        });
-      });
-    };
-    // Main resizes when a section opens or closes; the sidebar when Linked nodes open.
-    const ro = new ResizeObserver(update);
-    ro.observe(main);
-    ro.observe(aside);
-    return () => {
-      ro.disconnect();
-      cancelAnimationFrame(raf);
-    };
-  }, [panelOpen]);
-
   // Full screen, Copy and Download under the screenshot in the panel.
   const shotRef = useRef<HTMLDivElement>(null);
   const shotHtml = panel?.kind === "shot" ? panel.html : null;
@@ -333,7 +299,7 @@ export default function NodeLayout({
         {/* The reading column takes all the width the sidebar leaves (was a
             fixed 44rem): tables and figures use it, while running text keeps
             its 40rem measure (globals.css, --measure). */}
-        <div ref={mainRef} className="min-w-0">
+        <div className="min-w-0">
           {children}
           {/* Printing keeps the three tables at the end of the page (without ids, so links still find the sidebar copy). */}
           {tables.length > 0 && (
@@ -347,7 +313,7 @@ export default function NodeLayout({
             </div>
           )}
         </div>
-        <aside ref={asideRef} aria-label="Review and linked nodes" className={`relative min-w-0 ${panel ? "lg:sticky lg:top-4" : ""}`}>
+        <aside aria-label="Review and linked nodes" className={`relative min-w-0 ${panel ? "lg:sticky lg:top-4" : ""}`}>
           <div
             role="separator"
             aria-orientation="vertical"

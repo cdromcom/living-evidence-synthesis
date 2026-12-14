@@ -501,9 +501,9 @@ h6 {
   overflow-x: auto;
 }
 /* Inside the scroll box that media-tools adds, a table is a real table again.
-   The box is as wide as the table needs, up to the column (or the wider
-   space below the sidebar, see .is-wide): a four-column table of numbers
-   stays compact, and a table of sentences uses all the room it gets. */
+   The box is as wide as the table needs, never wider than the reading
+   column (JP, 2026-12-13: no breakout into the sidebar column); a wide table
+   scrolls sideways inside its box. */
 .prose-node .media-table {
   width: max-content;
   max-width: 100%;
@@ -1551,14 +1551,4 @@ body:has(main.graph-page) > footer { display: none; }
     padding-left: var(--space-2);
     background: var(--color-paper);
   }
-}
-/* Wide tables: when the sidebar column beside a table is empty (the table
-   starts below the end of the Review box and Linked nodes), the table takes
-   that space too. NodeLayout.tsx sets --breakout (the gap plus the sidebar
-   width) and adds .is-wide; body text keeps its 40rem measure. */
-.prose-node .media-table.is-wide {
-  max-width: calc(100% + var(--breakout, 0px));
-}
-@media print {
-  .prose-node .media-table.is-wide { max-width: 100%; }
 }
