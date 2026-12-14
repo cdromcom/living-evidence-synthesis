@@ -164,14 +164,14 @@ def build(n, nodes, notes, ck, short, pic, pdf, pdir, run_id, nid, today, dry, c
         out += ['## Source', '', src, '', '## Evidence', '', N.node_title(n), ''] + qlines + table_grounding(ck, short, nt)   # the complete evidence statement first (JP, 2026-11-29), then its quote
         if f:
             what = f"> **Diagnosis of interest:** {f.get('D', '')}.\n>\n> **Outcome measured:** {PX.metrics_text(f)}.\n>\n> **Index test (AI system):** {f.get('I', '')}."
-            out += ['## Methods Context', '', '> [!info] From the extraction card; the quotes behind these lines are in the extraction sheet, not yet on this page.', '', '### What?', '', what, '', '### How?', '', f"> **Reference test:** {f.get('R', '')}.", '', '### When?', '', f"> **Timeframe:** {f.get('T', '')}.", '', '### Who?', '', f"> **Population:** {f.get('P', '')}.", '']
+            out += ['## Methods Context', '', '### What?', '', what, '', '### How?', '', f"> **Reference test:** {f.get('R', '')}.", '', '### When?', '', f"> **Timeframe:** {f.get('T', '')}.", '', '### Who?', '', f"> **Population:** {f.get('P', '')}.", '']
             nums = f.get('numbers') or []
             out += ['## Other Notes', '', f'> [!info] TRIPOD-LLM item 17 (Performance), EVD-specific. For the other items see [[sysrev/dgraph/source/{ck}#TRIPOD-LLM reporting|the TRIPOD-LLM table of the source page]].', '']
             if nums: out += ['| Measure | Value | Unit | PDF page |', '| --- | --- | --- | --- |'] + [f"| {x.get('label', '')} | {x.get('value', '')} | {x.get('unit', '')} | {x.get('pdf_page', '')} |" for x in nums] + ['']
         cv = [x for x, v in nodes.items() if v['type'] == 'CVT' and i in (v.get('applies_to') or [])]; cl_ = [x for x, v in nodes.items() if v['type'] == 'CLM' and i in (v.get('supports') or [])]
-        if cv: out += ['## Caveats', '', '> [!info] Caveats applying to this evidence', ''] + [f'- {x}' for x in ids2(cv, i)] + ['']
+        if cv: out += ['## Caveats', ''] + [f'- {x}' for x in ids2(cv, i)] + ['']
         cs_ = [x for x in cl_ if stance(x, i) == 'supports']; cr_ = [x for x in cl_ if stance(x, i) == 'refutes']
-        if cs_: out += ['## Supports Claim(s)', '', '> [!info] Claims this evidence supports (drafted from the paper; verify before citing)', ''] + [f'- {x}' for x in ids2(cs_, i)] + ['']
+        if cs_: out += ['## Supports Claim(s)', ''] + [f'- {x}' for x in ids2(cs_, i)] + ['']
         if cr_: out += ['## Refutes Claim(s)', '', '> [!info] Claims this evidence refutes (drafted from the paper; verify before citing)', ''] + [f'- {x}' for x in ids2(cr_, i)] + ['']
         if not cl_: out += ['## Supports Claim(s)', '', '> [!info] No claim of this paper covers this evidence yet.', '']
     elif t == 'CLM':
@@ -184,7 +184,7 @@ def build(n, nodes, notes, ck, short, pic, pdf, pdir, run_id, nid, today, dry, c
         if [x for x in aq if stance(i, x) == 'supports']: out += ['### Supports Question(s)', ''] + [f'- {x}' for x in ids2([x for x in aq if stance(i, x) == 'supports'], i)] + ['']
         if [x for x in aq if stance(i, x) == 'refutes']: out += ['### Refutes Question(s)', ''] + [f'- {x}' for x in ids2([x for x in aq if stance(i, x) == 'refutes'], i)] + ['']
         cv = sorted({c for e in sup for c, v in nodes.items() if v['type'] == 'CVT' and e in (v.get('applies_to') or [])})
-        if cv: out += ['### Caveats', '']   # no explainer notes on claim pages (JP, 2026-12-14) + [f'- {x}' for x in ids(cv)] + ['']
+        if cv: out += ['### Caveats', ''] + [f'- {x}' for x in ids(cv)] + ['']   # no explainer notes on claim pages (JP, 2026-12-14)
     elif t == 'CVT':
         out += ['## Source', '', src, '', '### Caveat', '', n.get('limitation', ''), '', '### Supporting Quote', '', '> [!info] Quotes', '>'] + qline + gl
         out += ['### Applies To', ''] + [f'- {x}' for x in ids2(n.get('applies_to') or [], i)] + ['']
