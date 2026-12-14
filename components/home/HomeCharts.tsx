@@ -54,15 +54,11 @@ function Composition({ counts }: { counts: HomeData["counts"] }) {
 
 function SourceYears({ rows }: { rows: HomeData["sourcesByYear"] }) {
   const dated = rows.filter((r) => /^\d{4}$/.test(r.year));
-  const undated = rows.filter((r) => !/^\d{4}$/.test(r.year)).reduce((s, r) => s + r.sources, 0);
   const max = Math.max(...dated.map((r) => r.sources));
   return (
     <figure>
-      <figcaption>
-        <h3 className="type-h3 font-semibold">Sources by publication year</h3>
-      </figcaption>
       <div
-        className="mt-4 flex h-24 items-end gap-2"
+        className="flex h-24 items-end gap-2"
         role="img"
         aria-label={`Sources by year: ${dated.map((r) => `${r.year}, ${r.sources}`).join("; ")}.`}
       >
@@ -80,7 +76,6 @@ function SourceYears({ rows }: { rows: HomeData["sourcesByYear"] }) {
           </span>
         ))}
       </div>
-      {undated > 0 && <p className="mt-2 text-[14px] text-muted-ink">{undated} {undated === 1 ? "source has" : "sources have"} no reported year.</p>}
     </figure>
   );
 }
