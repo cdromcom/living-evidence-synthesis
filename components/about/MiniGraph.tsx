@@ -3,7 +3,8 @@
 // One real claim and the pages around it, drawn as dots and lines in the
 // darker -fg node colours, so each dot reaches 3:1 on the page. Titles show
 // on hover or keyboard focus only. Columns follow the structure diagram:
-// caveats, evidence, claim, question; the source sits under the evidence.
+// caveats, evidence, claim, question. The source is the master node: a frame
+// around every other dot, since each of them comes from that paper (JP, 2026-12-13).
 // Lines draw in once on load (skipped with reduced motion).
 import { useState } from "react";
 import NodeTypeIcon from "@/components/NodeTypeIcon";
@@ -12,8 +13,10 @@ import type { NodeType } from "@/lib/data-shared";
 import type { ExampleEdge, ExampleNode } from "./about-data";
 
 const W = 600;
-const SRC_Y = 370;
-const H = 395;
+const H = 340;
+// The source frame.
+const FX = 16;
+const FY = 16;
 const COL_X: Record<NodeType, number> = { CVT: 70, EVD: 250, CLM: 430, QUE: 550, SRC: 250 };
 const R: Record<NodeType, number> = { QUE: 17, CLM: 15, EVD: 11, CVT: 9, SRC: 14 };
 const STEP: Record<NodeType, number> = { CVT: 62, EVD: 70, CLM: 0, QUE: 70, SRC: 0 };
@@ -32,44 +35,52 @@ type Placed = ExampleNode & { x: number; y: number };
 function layout(nodes: ExampleNode[]): Map<string, Placed> {
   const out = new Map<string, Placed>();
   const byType = new Map<NodeType, ExampleNode[]>();
-  for (const n of nodes) byType.set(n.type, [...(byType.get(n.type) ?? []), n]);
+  for (const n of nodes.filter((n) => n.type !== "SRC")) byType.set(n.type, [...(byType.get(n.type) ?? []), n]);
   for (const [type, list] of byType) {
     list.forEach((n, i) => {
-      const y = type === "SRC" ? SRC_Y : 160 + (i - (list.length - 1) / 2) * STEP[type];
+      const y = 160 + (i - (list.length - 1) / 2) * STEP[type];
       out.set(n.id, { ...n, x: COL_X[type], y });
     });
   }
   return out;
 }
 
-function edgePath(a: Placed, b: Placed, i: number): string {
-  if (b.type === "SRC") {
-    // Evidence to source: bow to the right so the four lines stay apart.
-    const bend = a.x + 46 + i * 16;
-    return `M${a.x},${a.y} C${bend},${a.y} ${bend},${b.y} ${b.x},${b.y}`;
-  }
+function edgePath(a: Placed, b: Placed): string {
   const mx = (a.x + b.x) / 2;
   return `M${a.x},${a.y} C${mx},${a.y} ${mx},${b.y} ${b.x},${b.y}`;
 }
 
 export default function MiniGraph({ nodes, edges }: { nodes: ExampleNode[]; edges: ExampleEdge[] }) {
   const placed = layout(nodes);
+  const source = nodes.find((n) => n.type === "SRC");
+  const shown = edges.filter((e) => placed.has(e.from) && placed.has(e.to));
   const [active, setActive] = useState<string | null>(null);
   const near = new Set<string>();
   if (active) {
     near.add(active);
-    for (const e of edges) {
+    for (const e of shown) {
       if (e.from === active) near.add(e.to);
       if (e.to === active) near.add(e.from);
     }
   }
   const act = active ? placed.get(active) : undefined;
-  let srcIndex = 0;
 
   return (
     <div className="relative">
       <svg viewBox={`0 0 ${W} ${H}`} className="block h-auto w-full overflow-visible" role="group" aria-label="Claim and the pages linked to it">
-        {edges.map((e, i) => {
+        <rect
+          x={FX}
+          y={FY}
+          width={W - 2 * FX}
+          height={H - 2 * FY}
+          rx={18}
+          fill="none"
+          stroke="var(--color-node-source-fg)"
+          strokeWidth={1.75}
+          className="about-pop"
+          style={{ animationDelay: "0s", transformOrigin: "center" }}
+        />
+        {shown.map((e, i) => {
           const a = placed.get(e.from)!;
           const b = placed.get(e.to)!;
           const on = active && (e.from === active || e.to === active);
@@ -77,7 +88,7 @@ export default function MiniGraph({ nodes, edges }: { nodes: ExampleNode[]; edge
           return (
             <path
               key={i}
-              d={edgePath(a, b, b.type === "SRC" ? srcIndex++ : 0)}
+              d={edgePath(a, b)}
               pathLength={1}
               fill="none"
               stroke={on ? "var(--color-ink)" : "var(--color-muted-ink)"}
@@ -133,16 +144,19 @@ export default function MiniGraph({ nodes, edges }: { nodes: ExampleNode[]; edge
           {t === "CVT" ? "Caveats" : t === "EVD" ? "Evidence" : NODE_TYPE_LABELS[t]}
         </span>
       ))}
-      <span
-        aria-hidden
-        className="pointer-events-none absolute flex -translate-x-full -translate-y-1/2 items-center gap-1 whitespace-nowrap pr-6 text-[13px] text-muted-ink"
-        style={{ left: `${(COL_X.SRC / W) * 100}%`, top: `${(SRC_Y / H) * 100}%` }}
-      >
-        <span style={{ color: NODE_TYPE_ICON_VAR.SRC }} className="inline-flex">
-          <NodeTypeIcon type="SRC" />
-        </span>
-        Source
-      </span>
+      {source && (
+        <a
+          href={`/nodes/${source.id}`}
+          aria-label={`Source ${source.id}: ${source.title}`}
+          className="absolute flex -translate-y-1/2 items-center gap-1 whitespace-nowrap bg-paper px-1.5 text-[13px] text-muted-ink hover:text-ink hover:underline"
+          style={{ left: `${((FX + 14) / W) * 100}%`, top: `${((H - FY) / H) * 100}%` }}
+        >
+          <span style={{ color: NODE_TYPE_ICON_VAR.SRC }} className="inline-flex">
+            <NodeTypeIcon type="SRC" />
+          </span>
+          Source <span className="mono">{source.id}</span>
+        </a>
+      )}
 
       {act && (
         <div

@@ -90,8 +90,8 @@ export default function AboutV1({ data }: { data: AboutData }) {
             <Link href={`/nodes/${ex.claim.id}`} className={`mono ${LINK}`}>
               {ex.claim.id}
             </Link>{" "}
-            with the {ex.claim.evidence} evidence pages that support it, the {ex.claim.caveats} caveats on them, the
-            paper they come from and the question it answers. Point at a dot, or tab to it, to read its title.
+            with the {ex.claim.evidence} evidence pages that support it, the {ex.claim.caveats} caveats on them and the question it
+            answers, all inside the frame of the paper they come from. Point at a dot, or tab to it, to read its title.
           </figcaption>
         </figure>
       </header>
@@ -124,21 +124,26 @@ export default function AboutV1({ data }: { data: AboutData }) {
           The five kinds of page, counted
         </h2>
         <p className="mt-1 text-[15px] text-muted-ink">Each number links to the list of those pages.</p>
-        {/* Caveats qualify evidence, evidence supports claims, claims answer questions; evidence comes from sources. */}
-        <div className="mt-10 grid gap-4 md:grid-cols-[auto_minmax(0,1fr)_auto_minmax(0,1fr)_auto_minmax(0,1fr)_auto] md:items-center md:gap-y-6">
-          <Kind type="CVT" count={counts.CVT} />
-          <Rel verb="qualify" links={links.qualifies} />
-          <Kind type="EVD" count={counts.EVD} />
-          <Rel verb="support" links={links.supports} className="max-md:order-2" />
-          <Kind type="CLM" count={counts.CLM} className="max-md:order-2" />
-          <Rel verb="answer" links={links.answers} className="max-md:order-2" />
-          <Kind type="QUE" count={counts.QUE} className="max-md:order-2" />
-          <div className="flex items-center gap-3 text-[13px] text-muted-ink md:col-start-3 md:flex-col md:gap-1 max-md:order-1 max-md:pl-6">
-            <span className="hidden h-6 w-px bg-muted-ink/75 md:block" aria-hidden />
-            <span>comes from</span>
-            <span className="tabular-nums">{fmt(links.derivedFrom)} links</span>
+        {/* Sources are the master node: each source frames the caveats, evidence, claims and questions drawn from it. */}
+        <div className="relative mt-12 rounded-2xl border-[1.75px] px-5 pb-6 pt-10 md:px-8" style={{ borderColor: FILL.SRC }}>
+          <div className="absolute -top-5 left-5 bg-paper px-2 md:left-8">
+            <Link href="/nodes?type=SRC" className="group flex items-baseline gap-2">
+              <span className="font-heading text-[34px] font-semibold leading-none tabular-nums">{fmt(counts.SRC)}</span>
+              <span className="flex items-center gap-1.5 text-[15px] text-muted-ink group-hover:text-ink group-hover:underline">
+                <TypeIcon type="SRC" size={16} />
+                {NODE_TYPE_PLURAL.SRC}
+              </span>
+            </Link>
           </div>
-          <Kind type="SRC" count={counts.SRC} className="max-md:order-1 max-md:mb-4 max-md:pl-6 md:col-start-3" />
+          <div className="grid gap-4 md:grid-cols-[auto_minmax(0,1fr)_auto_minmax(0,1fr)_auto_minmax(0,1fr)_auto] md:items-center">
+            <Kind type="CVT" count={counts.CVT} />
+            <Rel verb="qualify" links={links.qualifies} />
+            <Kind type="EVD" count={counts.EVD} />
+            <Rel verb="support" links={links.supports} />
+            <Kind type="CLM" count={counts.CLM} />
+            <Rel verb="answer" links={links.answers} />
+            <Kind type="QUE" count={counts.QUE} />
+          </div>
         </div>
         <TypeDefinitions />
       </section>
