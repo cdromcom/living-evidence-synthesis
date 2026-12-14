@@ -235,8 +235,7 @@ function markLayout(root: HTMLElement) {
 /**
  * Turns each `.evd-switch` (see lib/markdown.ts's evidenceSwitch and
  * questionSwitches) into a tablist, one panel at a time, first panel first:
- * Revised Quote | Original Quote | Original Screenshot on Evidence pages,
- * Question | Original Quote | Original Screenshot on Question pages.
+ * Paraphrased Quote | Original Quote | Original Screenshot under "Provenance: Quotes" on every node page,
  * Left/Right (and Home/End) move between tabs, as in the WAI-ARIA tabs pattern.
  */
 function setupEvidenceSwitches(root: HTMLElement) {
