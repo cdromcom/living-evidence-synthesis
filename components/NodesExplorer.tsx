@@ -189,7 +189,7 @@ export default function NodesExplorer({
                   <td className="p-3 align-top"><NodeTypeBadge type={n.type} /></td>
                   <td className="mono p-3 align-top text-xs text-muted-ink whitespace-nowrap">{n.id}</td>
                   <td className="p-3 align-top">
-                    <Link href={`/nodes/${n.id}`} className="hover:text-forest hover:underline">{n.shortLabel}</Link>
+                    <Link href={`/nodes/${n.id}`} className="hover:text-forest">{n.shortLabel}</Link>
                   </td>
                   <td className="p-3 align-top"><StatusBadge status={n.curationStatus} /></td>
                   <td className="mono p-3 text-right align-top text-xs">{degrees[n.id]}</td>

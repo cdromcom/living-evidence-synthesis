@@ -445,17 +445,18 @@ h6 {
   color: var(--color-forest);
 }
 /* Links to other nodes read as body text until pointed at (JP, 2026-12-14):
-   a faint underline marks them, and the purple appears on hover or focus. */
+   no underline, ever; the purple appears on hover or focus. */
+.prose-node a[href^="/nodes/"],
+.prose-node a[href^="/nodes/"]:hover,
+.prose-node a[href^="/nodes/"]:focus-visible {
+  text-decoration: none;
+}
 .prose-node a[href^="/nodes/"] {
   color: inherit;
-  text-decoration: underline;
-  text-decoration-color: color-mix(in srgb, currentColor 35%, transparent);
-  text-underline-offset: 3px;
 }
 .prose-node a[href^="/nodes/"]:hover,
 .prose-node a[href^="/nodes/"]:focus-visible {
   color: var(--color-forest);
-  text-decoration-color: currentColor;
 }
 /* Key Papers Asking Question: the list of papers in two or three columns. */
 .prose-node ul.key-papers {

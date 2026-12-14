@@ -45,7 +45,7 @@ export default function LinkedNodes({ nodeId, inbound, outbound }: { nodeId: str
                   <ul className="mb-2 ml-6 mt-1 space-y-1.5">
                     {ofType.map((n) => (
                       <li key={n.id}>
-                        <Link href={`/nodes/${n.id}`} title={n.title} className="block text-sm leading-snug text-ink/85 hover:text-forest hover:underline">
+                        <Link href={`/nodes/${n.id}`} title={n.title} className="block text-sm leading-snug text-ink/85 hover:text-forest">
                           <span className="mono text-muted-ink">{n.id}</span> {n.title}
                         </Link>
                         {relations.get(n.id)!.size > 0 && <span className="text-sm text-muted-ink">{[...relations.get(n.id)!].join(", ")}</span>}
