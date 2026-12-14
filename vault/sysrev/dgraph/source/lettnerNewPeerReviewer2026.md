@@ -144,6 +144,7 @@ cvtNodes:
 ### 🔬 Methods
 
 - **Design:** Retrospective comparison of independent model and human ratings of risk of bias.
+
 **Tools**
 
 | Type | Tool |

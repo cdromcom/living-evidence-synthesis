@@ -141,6 +141,7 @@ cvtNodes:
 ### 🔬 Methods
 
 - **Design:** The researchers benchmarked free web chatbots against published expert ratings using a separate review sample for each appraisal tool.
+
 **Tools**
 
 | Type | Tool |

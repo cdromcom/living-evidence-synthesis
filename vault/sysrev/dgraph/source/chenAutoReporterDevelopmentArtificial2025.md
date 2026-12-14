@@ -140,6 +140,7 @@ cvtNodes:
 ### 🔬 Methods
 
 - **Design:** The authors selected a prompt on validation data, tested it on separate trial reports and protocols, and compared its ratings with published human ratings.
+
 **Tools**
 
 | Type | Tool |

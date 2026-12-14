@@ -802,6 +802,25 @@ function questionSwitches(html: string): string {
 }
 
 /**
+ * Claim pages (JP, 2026-12-14): the "Snippet: Quote(s) & Screenshots" section
+ * becomes "Provenance: Quotes" with the same switch as Evidence pages,
+ * Original Quote | Original Screenshot, in place of the Quotes info box and its
+ * camera button.
+ */
+function claimSwitches(html: string): string {
+  return html.replace(/<h2 id="(snippet[^"]*)">[\s\S]*?<\/h2>([\s\S]*?)(?=<h2 |$)/g, (full, id: string, body: string) => {
+    const quotes: string[] = [];
+    const shots: string[] = [];
+    const rest = takeGroundingShots(takeQuoteCallouts(body, quotes), shots);
+    if (quotes.length === 0 && shots.length === 0) return full;
+    const panels =
+      (quotes.length ? switchPanel("Original Quote", quotes.join("")) : "") +
+      (shots.length ? switchPanel("Original Screenshot", shots.join("")) : "");
+    return `<h2 id="${id}">Provenance: Quotes</h2><div class="evd-switch">${panels}</div>${rest.trim()}`;
+  });
+}
+
+/**
  * Only Evidence pages have real subsections (Methods Context's What?/How?...).
  * On the other node types every H3 is a whole section (a Source page's
  * Questions, Methods...; a Claim page's Key Papers, Supporting Evidence...; a
@@ -866,7 +885,7 @@ export type AccordionPolicy = "open" | "EVD" | "CLM" | "QUE" | "CVT" | "SRC";
 
 const OPEN_SECTIONS: Record<Exclude<AccordionPolicy, "open">, string[]> = {
   EVD: ["evidence"],
-  CLM: ["claim", "snippet: quote(s) & screenshots", "supporting evidence", "refuting evidence"],
+  CLM: ["claim", "snippet: quote(s) & screenshots", "provenance: quotes", "supporting evidence", "refuting evidence"],
   QUE: ["question", "supported by"],
   CVT: ["caveat", "supporting quote", "applies to"],
   SRC: [],
@@ -1070,7 +1089,9 @@ export function renderMarkdownUnsanitized(
         ? evidenceSwitch(tagged)
         : policy === "QUE"
           ? questionSwitches(promoteSectionH3s(tagged))
-          : promoteSectionH3s(tagged);
+          : policy === "CLM"
+            ? claimSwitches(promoteSectionH3s(tagged))
+            : promoteSectionH3s(tagged);
   const wrapped = wrapAccordionSections(sectioned, openPredicate(policy), {
     dropSectionMatching: policy === "CLM" && title ? { heading: "claim", text: title } : undefined,
   });

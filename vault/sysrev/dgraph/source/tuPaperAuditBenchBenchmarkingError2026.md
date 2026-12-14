@@ -156,6 +156,7 @@ cvtNodes:
 ### 🔬 Methods
 
 - **Design:** The authors benchmarked detection of planted errors, tested transfer to PubPeer issues, compared automated reviews with human reviews, and tested whether the benchmark supports detector training.
+
 **Tools**
 
 | Type | Tool |

@@ -148,6 +148,7 @@ cvtNodes:
 ### 🔬 Methods
 
 - **Design:** This head-to-head study compared standard and revised prompts on the same trial reports, using published human ratings as the reference.
+
 **Tools**
 
 | Type | Tool |
