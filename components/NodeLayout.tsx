@@ -346,7 +346,7 @@ export default function NodeLayout({
               aria-modal={sheet || undefined}
               onKeyDown={onPanelKey}
               aria-label={shot ? shot.label : row ? `Quality signal: ${row.label}` : "Quality tables"}
-              className="text-sm leading-snug max-lg:fixed max-lg:inset-x-0 max-lg:bottom-0 max-lg:z-50 max-lg:max-h-[85dvh] max-lg:overflow-y-auto max-lg:rounded-t-xl max-lg:border-t max-lg:border-border max-lg:bg-paper max-lg:px-4 max-lg:pb-6 max-lg:shadow-2xl lg:max-h-[calc(100vh-2rem)] lg:overflow-y-auto"
+              className="text-sm leading-snug max-lg:fixed max-lg:inset-x-0 max-lg:bottom-0 max-lg:z-50 max-lg:max-h-[85dvh] max-lg:overflow-y-auto max-lg:rounded-t-xl max-lg:border-t max-lg:border-border max-lg:bg-paper max-lg:px-4 max-lg:pb-6 max-lg:shadow-2xl lg:max-h-[calc(100vh-2rem)] lg:overflow-y-auto panel-scroll"
               ref={bodyRef}
             >
               <div className="sticky top-0 z-10 flex items-start justify-between gap-3 border-b border-border bg-paper py-3">

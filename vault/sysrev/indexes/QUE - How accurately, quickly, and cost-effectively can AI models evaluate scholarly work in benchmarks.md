@@ -6,8 +6,8 @@ aliases:
 created: 2026-11-29
 updated: 2026-12-06
 nodeID: 01a226a9-3412-79d3-9335-07cd1eff04fc
-title: "How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks?"
-summary: "How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks? Every question taken from a paper is a sub-question of this one."
+title: "How accurately, quickly, and cost-effectively can AI models evaluate scholarly work in benchmarks?"
+summary: "How accurately, quickly, and cost-effectively can AI models evaluate scholarly work in benchmarks? Every question taken from a paper is a sub-question of this one."
 source: "Jay Patel & Joel Chan"
 cssclasses:
   - dg-node

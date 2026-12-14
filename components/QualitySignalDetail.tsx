@@ -36,6 +36,21 @@ function reading(score: number | null): string {
   return "does not support the rating";
 }
 
+/** Justification text, closed until clicked; every justification in the sidebar starts closed (JP, 2026-12-13). */
+function Justification({ label = "Justification", children }: { label?: string; children: React.ReactNode }) {
+  return (
+    <details className="group mt-1.5">
+      <summary className="flex w-fit cursor-pointer list-none items-center gap-1.5 rounded text-xs font-medium text-muted-ink hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-forest [&::-webkit-details-marker]:hidden">
+        <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2.4} strokeLinecap="round" strokeLinejoin="round" aria-hidden className="shrink-0 transition-transform group-open:rotate-180">
+          <path d="M5 9l7 7 7-7" />
+        </svg>
+        {label}
+      </summary>
+      <div className="mt-1.5">{children}</div>
+    </details>
+  );
+}
+
 function ToolCheckItem({ check }: { check: ToolCheck }) {
   const date = formatDate(check.checked_utc);
   const tool = check.url ? (
@@ -49,7 +64,11 @@ function ToolCheckItem({ check }: { check: ToolCheck }) {
     <li className="border-t border-border/70 py-2 first:border-t-0">
       <p className="font-medium">{check.label}</p>
       {check.result && <p>{check.result}</p>}
-      {check.detail && <p className="text-muted-ink">{check.detail}</p>}
+      {check.detail && (
+        <Justification label="Details">
+          <p className="text-muted-ink">{check.detail}</p>
+        </Justification>
+      )}
       <p className="mt-0.5 text-xs text-muted-ink">
         {TOOL_STATUS[check.status] ?? words(check.status)}. Checked {date && `on ${date} `}with {tool}.
       </p>
@@ -103,18 +122,22 @@ function RatingBlocks({ ratings }: { ratings: SignalSection["ratings"] }) {
             <p className="font-medium">
               {r.rater}: <span className="font-normal">{words(r.rating)}</span>
             </p>
-            {r.quote && (
-              <blockquote className="mt-1.5 border-l-2 border-ink/25 pl-2.5 text-muted-ink">
-                {r.quote}
-              </blockquote>
-            )}
-            {where && <p className="mt-1 text-xs text-muted-ink">{where}</p>}
-            {r.screenshot && (
-              <ScreenshotToggle
-                file={r.screenshot}
-                page={r.pdf_page != null ? `PDF page ${r.pdf_page}` : r.printed_page ? `printed page ${r.printed_page}` : null}
-                rater={r.rater}
-              />
+            {(r.quote || where || r.screenshot) && (
+              <Justification>
+                {r.quote && (
+                  <blockquote className="border-l-2 border-ink/25 pl-2.5 text-muted-ink">
+                    {r.quote}
+                  </blockquote>
+                )}
+                {where && <p className="mt-1 text-xs text-muted-ink">{where}</p>}
+                {r.screenshot && (
+                  <ScreenshotToggle
+                    file={r.screenshot}
+                    page={r.pdf_page != null ? `PDF page ${r.pdf_page}` : r.printed_page ? `printed page ${r.printed_page}` : null}
+                    rater={r.rater}
+                  />
+                )}
+              </Justification>
             )}
           </div>
         );
@@ -172,7 +195,11 @@ function Section({ section, showHeading }: { section: SignalSection; showHeading
       ) : (
         <p className="text-sm font-semibold">Result: {final}</p>
       )}
-      {section.summary && <p className="mt-2">{section.summary}</p>}
+      {section.summary && (
+        <Justification label="Summary of the ratings">
+          <p>{section.summary}</p>
+        </Justification>
+      )}
       {section.ratings.length > 0 && (
         <p className="mt-1 text-xs text-muted-ink">{AGREEMENT[section.agreement] ?? ""}</p>
       )}
@@ -223,7 +250,11 @@ function TripodItem({ item }: { item: SignalSection }) {
           </summary>
           {note}
           <div className="pb-2 pl-[15px]">
-            {item.summary && <p className="mt-1">{item.summary}</p>}
+            {item.summary && (
+              <Justification label="Summary of the ratings">
+                <p>{item.summary}</p>
+              </Justification>
+            )}
             <RatingBlocks ratings={item.ratings} />
             <VerifierChecks checks={item.checks} />
           </div>

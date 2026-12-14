@@ -25,7 +25,7 @@ human_check_note: "Written and checked by JP in April 2026; the pipeline, node-t
 
 > [!question] In benchmarking experiments, how accurately, quickly, and cost-effectively can Large Language Models (LLMs), Pretrained Language Models (PLMs), other NLP models, fine-tuned systems, and AI agents evaluate scholarly abstracts, preprints, and full research reports, including journal articles, conference proceedings, and scholarly coursework, as well as research proposals and ethics-review materials?
 >
-> Source: Jay Patel & Joel Chan. Page: [[sysrev/indexes/QUE - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks|QUE - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks?]]
+> Source: Jay Patel & Joel Chan. Page: [[sysrev/indexes/QUE - How accurately, quickly, and cost-effectively can AI models evaluate scholarly work in benchmarks|QUE - How accurately, quickly, and cost-effectively can AI models evaluate scholarly work in benchmarks?]]
 
 > [!warning] The overarching research question MUST be provided by one or more human experts and then fine-tuned (refined) by them. The pipeline and the models never write or change it; they only use it to decide which questions, evidence and claims matter.
 

@@ -6,7 +6,7 @@ aliases:
   - "QUE - How well can NLP models identify inaccurate citations at scale?"
   - "QUE - How well can NLP models identify citation errors in biomedical research reports?"
   - "QUE - How well can NLP models screen research reports for citation errors?"
-overarchingRQ: "[[sysrev/indexes/QUE - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks|Overarching RQ - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks?]]"
+overarchingRQ: "[[sysrev/indexes/QUE - How accurately, quickly, and cost-effectively can AI models evaluate scholarly work in benchmarks|Overarching RQ - How accurately, quickly, and cost-effectively can AI models evaluate scholarly work in benchmarks?]]"
 created: 2026-11-29
 updated: 2026-11-29
 nodeID: 01a22514-b187-7612-a178-294f1f0b855d
@@ -72,7 +72,7 @@ How well can NLP models identify inaccurate citations at scale?
 
 > [!info] The project-level research question that every question from a paper serves
 
-- [[sysrev/indexes/QUE - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks|Overarching RQ - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks?]]
+- [[sysrev/indexes/QUE - How accurately, quickly, and cost-effectively can AI models evaluate scholarly work in benchmarks|Overarching RQ - How accurately, quickly, and cost-effectively can AI models evaluate scholarly work in benchmarks?]]
 
 ### Key Papers Asking Question
 
@@ -165,7 +165,7 @@ None recorded. The extraction does not yet say whether an evidence item supports
 | `human_reviewed` | False |
 | `status` | test, not validated |
 | `aliases` | QUE - How well can NLP models identify inaccurate citations at scale?; QUE - How well can NLP models identify citation errors in biomedical research reports?; QUE - How well can NLP models screen research reports for citation errors? |
-| `overarchingRQ` | [[sysrev/indexes/QUE - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks/Overarching RQ - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks?]] |
+| `overarchingRQ` | [[sysrev/indexes/QUE - How accurately, quickly, and cost-effectively can AI models evaluate scholarly work in benchmarks/Overarching RQ - How accurately, quickly, and cost-effectively can AI models evaluate scholarly work in benchmarks?]] |
 | `created` | 2026-11-29 |
 | `updated` | 2026-11-29 |
 | `nodeID` | 01a22514-b187-7612-a178-294f1f0b855d |
