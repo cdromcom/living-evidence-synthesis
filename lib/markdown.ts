@@ -54,8 +54,8 @@ const CALLOUT_ICONS: Record<string, string> = {
   quote: '<path d="M7 8.5c-1.7 0-3 1.3-3 3v1c0 1.7 1.3 3 3 3M7 8.5v7M17 8.5c-1.7 0-3 1.3-3 3v1c0 1.7 1.3 3 3 3M17 8.5v7"/>',
   abstract: '<path d="M6 4.5h9l3 3V19a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V5.5a1 1 0 0 1 1-1Z"/><path d="M8.5 9.5h7M8.5 13h7M8.5 16.5h4"/>',
   example: '<rect x="4" y="5.5" width="16" height="12" rx="1.5"/><path d="M4 9h16M9 9v8.5"/>',
-  // the pencil that Obsidian draws for these boxes (JP, 2026-11-29: no shovel)
-  grounding: '<path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/><path d="m15 5 4 4"/>',
+  // a camera: the box opens a screenshot of the paper (JP, 2026-12-13)
+  grounding: '<path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/>',
 };
 
 function calloutIconSvg(type: string): string {

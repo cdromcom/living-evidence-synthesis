@@ -87,6 +87,36 @@ function wrapWithToolbar(block: HTMLDivElement) {
 }
 
 /**
+ * A grounding screenshot box that follows a node link line (a list or a
+ * paragraph) becomes a small round camera button at the end of that line
+ * (JP, 2026-12-13); clicking it opens the screenshot and its details below.
+ * The line may sit inside a quote or note box. Boxes after a table stay where
+ * they are: the table's toolbar opens them.
+ */
+/** The last line of text in a list, paragraph, quote or note box, or null (a table, figure or anything else). */
+function lastLine(el: Element | null): Element | null {
+  if (!el) return null;
+  if (el.tagName === "P" || el.tagName === "LI") return el;
+  if (el.tagName === "UL" || el.tagName === "OL") return el.lastElementChild;
+  if (el.tagName === "BLOCKQUOTE") return lastLine(el.lastElementChild);
+  if (el.classList.contains("callout")) return lastLine(el.querySelector(":scope > .callout-body")?.lastElementChild ?? null);
+  return null;
+}
+
+function attachGroundingCameras(root: HTMLElement) {
+  root.querySelectorAll<HTMLDetailsElement>("details.callout-grounding:not(.grounding-cam)").forEach((box) => {
+    const host = lastLine(box.previousElementSibling);
+    if (!host) return;
+    const summary = box.querySelector(":scope > summary");
+    const label = (summary?.textContent || "Grounding screenshot").trim();
+    summary?.setAttribute("title", label);
+    summary?.setAttribute("aria-label", label);
+    box.classList.add("grounding-cam");
+    host.append(" ", box);
+  });
+}
+
+/**
  * Turns each `.evd-switch` (see lib/markdown.ts's evidenceSwitch and
  * questionSwitches) into a tablist, one panel at a time, first panel first:
  * Revised Quote | Original Quote | Original Screenshot on Evidence pages,
@@ -160,6 +190,7 @@ export default function NodeArticle({ html }: { html: string }) {
     const el = ref.current;
     if (!el) return;
     setupEvidenceSwitches(el);
+    attachGroundingCameras(el);
     return enhanceMedia(el);
   }, [html]);
 
