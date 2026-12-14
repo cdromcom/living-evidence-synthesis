@@ -57,7 +57,7 @@ function SourceYears({ rows }: { rows: HomeData["sourcesByYear"] }) {
   const undated = rows.filter((r) => !/^\d{4}$/.test(r.year)).reduce((s, r) => s + r.sources, 0);
   const max = Math.max(...dated.map((r) => r.sources));
   return (
-    <figure className="rounded-lg border border-border bg-card p-5">
+    <figure>
       <figcaption>
         <h3 className="type-h3 font-semibold">Sources by publication year</h3>
       </figcaption>
@@ -107,7 +107,7 @@ export default function HomePageContent({ data }: { data: HomeData }) {
         </div>
       </section>
 
-      <section className="mt-10 grid gap-4 md:grid-cols-2" aria-label="Charts">
+      <section className="mt-12" aria-label="Charts">
         <SourceYears rows={data.sourcesByYear} />
       </section>
 
