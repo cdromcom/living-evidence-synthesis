@@ -31,6 +31,26 @@
      In rem so text blocks and callouts share one right edge. */
   --measure: 40rem;
 
+  /* Line heights (design pass, 2026-12-13): three steps instead of the
+     seven that were in use (1.0 to 1.625). Headings tight, interface text
+     and table cells snug, running text open. */
+  --lh-heading: 1.25;
+  --lh-snug: 1.45;
+  --lh-text: 1.6;
+
+  /* Spacing scale (design pass, 2026-12-13): a 4 px base, steps 4, 8, 12, 16,
+     24, 32, 48. Every gap in the article uses one of these, and the rule of
+     proximity sets which: a heading sits closer to the text it introduces
+     (--space-3) than paragraphs sit to each other (--space-4), and a section
+     ends with more room (--space-6) than any gap inside it. */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+
   /* One accent in both themes (Dannaway p. 79): a darker step of X's purple
      (#7856ff) so links reach 7.0:1 on the page and 7.6:1 on cards, and the
      white label on the button fill 7.6:1. The token keeps its old name. */
@@ -238,7 +258,7 @@ h6 {
 .prose-node {
   max-width: 100%;
   /* Long body text: at least 1.5, here 1.6 (Dannaway pp. 179-180). */
-  line-height: 1.6;
+  line-height: var(--lh-text);
 }
 
 /* Keep running text near 65-75 characters a line (Dannaway p. 182); tables,
@@ -253,6 +273,10 @@ h6 {
 .prose-node .accordion-body > blockquote,
 .prose-node .field-list,
 .prose-node .callout:not(:has(table, img, figure, pre)),
+.prose-node .evd-panel > p,
+.prose-node .evd-panel > blockquote,
+.prose-node .evd-panel > ul,
+.prose-node .quote-collapse,
 .prose-node details.callout:not([open]),
 .prose-node details.provenance-quiet:not([open]) {
   max-width: var(--measure);
@@ -278,11 +302,11 @@ h6 {
 }
 .type-h2 {
   font-size: var(--fs-h2);
-  line-height: 1.25;
+  line-height: var(--lh-heading);
 }
 .type-h3 {
   font-size: var(--fs-h3);
-  line-height: 1.3;
+  line-height: var(--lh-heading);
 }
 /* Headings of side panels and cards (Review this node, Inbound, Outbound):
    body size in the heading face, so they read as headings without competing
@@ -320,12 +344,22 @@ h6 {
    colour: on Claim and Question pages it heads whole sections. */
 .prose-node h2 {
   font-size: var(--fs-h2);
-  line-height: 1.25;
+  line-height: var(--lh-heading);
 }
 .prose-node h3,
 .prose-node .accordion-body h3 {
   font-size: var(--fs-h3);
-  line-height: 1.3;
+  line-height: var(--lh-heading);
+}
+/* A heading inside a section body: more room above than below, so it reads
+   with the text it introduces. */
+.prose-node .accordion-body h2,
+.prose-node .accordion-body h3,
+.prose-node .accordion-body h4 {
+  margin: var(--space-5) 0 var(--space-2);
+}
+.prose-node .accordion-body > :is(h2, h3, h4):first-child {
+  margin-top: var(--space-3);
 }
 
 /* The same kind of section looks the same on every node type: lib/markdown.ts
@@ -334,18 +368,27 @@ h6 {
    A bare H3 left at the top level still gets the H2 look. */
 .prose-node > h3 {
   font-size: var(--fs-h2);
-  line-height: 1.25;
+  line-height: var(--lh-heading);
   padding-left: 0;
   border-left: 0;
-  margin-top: 1.6em;
+  margin: var(--space-6) 0 var(--space-3);
+}
+/* Top-level headings outside an accordion (the Source line on Evidence
+   pages) get the same spacing as a section heading. */
+.prose-node > h2 {
+  margin: var(--space-6) 0 var(--space-3);
+}
+.prose-node > h2:first-child,
+.prose-node > h3:first-child {
+  margin-top: 0;
 }
 
 /* A short explanatory line under a section heading (an `[!info]` callout with
    a sentence for its title, rendered by lib/markdown.ts), not a boxed notice. */
 .prose-node .section-note {
-  margin: 0.5em 0 0.9em;
+  margin: var(--space-2) 0 var(--space-4);
   font-size: var(--fs-secondary);
-  line-height: 1.5;
+  line-height: var(--lh-snug);
   color: var(--color-muted-ink);
 }
 .prose-node .section-note p {
@@ -353,13 +396,41 @@ h6 {
 }
 
 .prose-node p {
-  margin: 0.9em 0;
+  margin: var(--space-4) 0;
 }
 
 .prose-node ul,
 .prose-node ol {
-  margin: 0.9em 0;
+  margin: var(--space-4) 0;
   padding-left: 1.4em;
+}
+/* List rhythm: items 8 px apart; a nested list hugs the item it belongs to
+   (4 px), and items that hold paragraphs or nested lists (a claim with its
+   evidence, a Methods field with its sub-points) are set 12 px apart, so each
+   group reads as one block. */
+.prose-node li + li {
+  margin-top: var(--space-2);
+}
+.prose-node li > p {
+  margin: 0;
+}
+.prose-node li > p + p {
+  margin-top: var(--space-2);
+}
+.prose-node li > ul,
+.prose-node li > ol {
+  margin: var(--space-1) 0 0;
+}
+.prose-node li li + li {
+  margin-top: var(--space-1);
+}
+.prose-node li:has(> p, > ul, > ol) + li {
+  margin-top: var(--space-3);
+}
+/* A camera button after a nested list stays next to the list it grounds. */
+.prose-node li > ul + .grounding-cam-btn,
+.prose-node li > ol + .grounding-cam-btn {
+  margin: var(--space-1) 0 0;
 }
 
 .prose-node ul {
@@ -387,6 +458,11 @@ h6 {
 .prose-node p strong {
   font-weight: inherit;
 }
+/* A bold run that opens a list item ("Reference test (R):") is a field
+   label, the same as in a tight list item, so it stays bold. */
+.prose-node li > p > strong:first-child {
+  font-weight: 600;
+}
 .prose-node blockquote strong {
   font-weight: 500;
 }
@@ -405,9 +481,9 @@ h6 {
   background: var(--color-muted-surface);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-md);
-  padding: 0.9em;
+  padding: var(--space-4);
   overflow-x: auto;
-  margin: 1em 0;
+  margin: var(--space-4) 0;
 }
 
 .prose-node pre code {
@@ -418,16 +494,31 @@ h6 {
 .prose-node table {
   width: 100%;
   border-collapse: collapse;
-  margin: 1.2em 0;
+  margin: var(--space-5) 0;
   font-size: var(--fs-secondary);
+  line-height: var(--lh-snug);
   display: block;
   overflow-x: auto;
 }
+/* Inside the scroll box that media-tools adds, a table is a real table again.
+   The box is as wide as the table needs, never wider than the reading
+   column (JP, 2026-12-13: no breakout into the sidebar column); a wide table
+   scrolls sideways inside its box. */
+.prose-node .media-table {
+  width: max-content;
+  max-width: 100%;
+}
+.prose-node .media-scroll > table {
+  display: table;
+  width: auto;
+  margin: 0;
+}
 
+/* Cells: 8 px above and below, 12 px at the sides (was 5.6 and 8.4 px). */
 .prose-node th,
 .prose-node td {
   border: 1px solid var(--color-border);
-  padding: 0.4em 0.6em;
+  padding: var(--space-2) var(--space-3);
   text-align: left;
   vertical-align: top;
 }
@@ -435,7 +526,7 @@ h6 {
 .prose-node th {
   background: var(--color-muted-surface);
   font-family: var(--font-body);
-  font-weight: 500;
+  font-weight: 600;
   font-size: var(--fs-caption);
 }
 
@@ -453,7 +544,7 @@ h6 {
 }
 
 .prose-node .mermaid-figure {
-  margin: 1.2em 0;
+  margin: var(--space-5) 0;
   border: 1px solid var(--color-border);
   border-radius: var(--radius-md);
   background: var(--color-card);
@@ -551,8 +642,8 @@ h6 {
 
 .prose-node blockquote {
   border-left: 3px solid var(--color-border);
-  padding-left: 1em;
-  margin: 1em 0;
+  padding-left: var(--space-4);
+  margin: var(--space-4) 0;
   color: var(--color-ink);
 }
 
@@ -562,9 +653,8 @@ h6 {
   border-left: 3px solid var(--callout-accent);
   background: color-mix(in srgb, var(--callout-accent) 10%, var(--color-card));
   border-radius: var(--radius-md);
-  padding: 0.75em 1em;
-  margin: 1em 0;
-  font-size: 0.95em;
+  padding: var(--space-3) var(--space-4);
+  margin: var(--space-4) 0;
 }
 
 .callout-title {
@@ -576,7 +666,7 @@ h6 {
   font-size: var(--fs-caption);
   letter-spacing: 0.01em;
   color: var(--callout-accent);
-  margin-bottom: 0.4em;
+  margin-bottom: var(--space-2);
 }
 
 .callout-icon {
@@ -697,18 +787,27 @@ h6 {
 .prose-node .accordion-section {
   position: relative;
 }
-/* Top-level sections: a thin divider between heading rows (JP, 2026-12-13). */
+/* Top-level sections: a thin divider between heading rows (JP, 2026-12-13).
+   16 px from the divider to the heading and 12 px from the heading to its
+   text; an open section ends 32 px above the next divider, so the divider
+   belongs to the heading below it, not to the text above. */
 .prose-node > .accordion-section {
   margin-top: 0;
-  padding: 0.7em 0;
+  padding: var(--space-4) 0;
   border-top: 1px solid var(--color-border);
+}
+.prose-node > .accordion-section[open] {
+  padding-bottom: var(--space-6);
+}
+.prose-node .accordion-body > :last-child {
+  margin-bottom: 0;
 }
 .prose-node > .accordion-section:first-child { margin-top: 0; }
 /* Phones: the 16 px page padding is narrower than the chevron gutter. */
 @media (max-width: 639px) {
   .prose-node > .accordion-section { padding-left: 1.1rem; }
 }
-.prose-node > :not(.accordion-section) + .accordion-section { margin-top: 1.2em; }
+.prose-node > :not(.accordion-section) + .accordion-section { margin-top: var(--space-5); }
 .prose-node .accordion-section > summary {
   position: relative;
   display: flex;
@@ -744,7 +843,7 @@ h6 {
   margin: 0;
 }
 .prose-node .accordion-body > :first-child {
-  margin-top: 0.6em;
+  margin-top: var(--space-3);
 }
 .prose-node .accordion-section > summary:focus-visible {
   outline: 2px solid var(--color-forest);
@@ -772,12 +871,14 @@ h6 {
 .prose-node .field-list {
   display: grid;
   grid-template-columns: minmax(9rem, max-content) 1fr;
-  gap: 0.45em 1.1em;
-  margin: 0.9em 0;
+  gap: var(--space-2) var(--space-4);
+  margin: var(--space-4) 0;
 }
 .prose-node .field-list dt {
   font-weight: 500;
-  font-size: 0.9375rem;
+  font-size: var(--fs-secondary);
+  /* Baseline with the 17 px value beside it. */
+  padding-top: 0.1em;
   color: var(--color-muted-ink);
 }
 .prose-node .field-list dd {
@@ -800,7 +901,7 @@ h6 {
    that cites them off the screen.
    --------------------------------------------------------------------------- */
 .prose-node .figure-embed {
-  margin: 0.9em 0;
+  margin: var(--space-4) 0;
   border: 1px solid var(--color-border);
   border-radius: 0.5rem;
   background: var(--color-card);
@@ -927,7 +1028,7 @@ h6 {
    chevron in the same hanging gutter as the top level. */
 .prose-node .accordion-body .accordion-section {
   margin: 0 0 0 1.25rem;
-  padding: 0.5em 0;
+  padding: var(--space-3) 0;
   border-top: 1px solid var(--color-border);
 }
 .prose-node .accordion-body .accordion-section > summary h3 {
@@ -955,7 +1056,7 @@ h6 {
    as React on Source pages.
    --------------------------------------------------------------------------- */
 .prose-node .prompt-detail {
-  margin: 0.9em 0;
+  margin: var(--space-4) 0;
   border: 1px solid var(--color-border);
   border-radius: 0.5rem;
   background: var(--color-card);
@@ -1104,7 +1205,7 @@ details.provenance-quiet > summary:hover { color: var(--color-ink); }
 details.provenance-quiet table { font-size: var(--fs-caption); }
 
 /* Table and figure toolbar and full-screen view */
-.media-fig { margin: 1em 0; }
+.media-fig { margin: var(--space-5) 0; }
 .media-scroll { overflow-x: auto; }
 .media-clickable { cursor: zoom-in; }
 .media-toolbar {
@@ -1348,7 +1449,7 @@ a[data-tip]:hover::after, a[data-tip]:focus-visible::after {
 body:has(main.graph-page) > footer { display: none; }
 
 /* Right-sidebar tables and rows (components/NodeLayout.tsx, JP 2026-12-13). */
-.prose-rail { font-size: 0.875rem; }
+.prose-rail { font-size: var(--fs-caption); }
 .prose-rail table { min-width: 100%; }
 .prose-rail > :first-child { margin-top: 0; }
 .prose-rail tr.rail-target > td { background: color-mix(in srgb, var(--color-forest) 14%, transparent); }
@@ -1387,7 +1488,8 @@ body:has(main.graph-page) > footer { display: none; }
 .prose-node .cite {
   position: relative;
   vertical-align: super;
-  font-size: 0.68em;
+  /* Never under 12 px (JP's rule); 0.7em of 17 px body text is 11.9 px. */
+  font-size: max(12px, 0.7em);
   line-height: 0;
   margin-left: 0.08em;
   color: var(--color-muted-ink);
@@ -1401,8 +1503,8 @@ body:has(main.graph-page) > footer { display: none; }
   z-index: 20;
   white-space: nowrap;
   padding: 0.35em 0.6em;
-  font-size: 0.85rem;
-  line-height: 1.3;
+  font-size: var(--fs-caption);
+  line-height: var(--lh-snug);
   color: var(--color-ink);
   background: var(--color-card);
   border: 1px solid var(--color-border);
@@ -1411,9 +1513,266 @@ body:has(main.graph-page) > footer { display: none; }
 }
 
 /* Source pages: findings with no evidence page, tucked into one closed list. */
-.prose-node details.unlinked-findings { margin: 0.75em 0 0; }
+.prose-node details.unlinked-findings { margin: var(--space-3) 0 0; max-width: var(--measure); }
 .prose-node details.unlinked-findings > summary { cursor: pointer; color: var(--color-muted-ink); font-size: var(--fs-caption); }
 
 /* Screenshot toolbars sit under the image, at its bottom right corner; their menus open upward. */
 .media-image > .media-toolbar { margin: 0.35em 0 0; }
 .media-image .media-menu-list { top: auto; bottom: calc(100% + 2px); }
+
+/* ---------------------------------------------------------------------------
+   Tables in the article (design pass, 2026-12-13).
+   A short bold line right above a table ("Sample", "Tools") is its label: it
+   keeps its bold (plain-paragraph bold is flattened above) and sits 8 px above
+   the table instead of 60 px. On screens with a pointer the table's hover
+   toolbar moves up onto the label's line, so it no longer leaves an empty
+   30 px band between label and table.
+   --------------------------------------------------------------------------- */
+.prose-node :is(p, .section-note):has(+ .media-table) {
+  margin-bottom: var(--space-2);
+}
+.prose-node p:has(+ .media-table) > strong:first-child {
+  font-weight: 600;
+}
+/* A group label one line above a table's own label ("Sample" above "Main
+   corpus"). Written apart from the rule above: :has() cannot hold :has(). */
+.prose-node p:has(+ p + .media-table) > strong:only-child {
+  font-weight: 600;
+}
+.prose-node :is(p, .section-note):has(+ .media-table) + .media-table {
+  margin-top: 0;
+}
+@media (hover: hover) {
+  .prose-node .media-table { position: relative; }
+  /* The toolbar shows only while the table is hovered or focused; over a
+     long line it covers the line's end until the pointer leaves, so it gets
+     the page colour behind it. */
+  .prose-node :is(p:has(> strong:only-child), .section-note):not(.callout *):has(+ .media-table) + .media-table > .media-toolbar {
+    position: absolute;
+    right: 0;
+    bottom: calc(100% + var(--space-1));
+    margin: 0;
+    padding-left: var(--space-2);
+    background: var(--color-paper);
+  }
+}
+
+/* Methods fields (JP, 2026-12-13: "awful padding and nesting"). Each field
+   (Design, Population (P), Index test (I) ... Procedure, Test sets) is a
+   block, not a bullet: its bold label is a small heading on its own line,
+   the lead sentence sits under it, and the sub-points are one list with a
+   modest indent. Fields are 24 px apart, label to text 4 px, text to
+   sub-points 8 px, sub-points 4 px apart. Tables keep the text's left edge. */
+.prose-node .accordion-section:has(> summary > [id="methods"]) > .accordion-body > ul:has(> li > strong:first-child, > li > p:first-child > strong:first-child) {
+  list-style: none;
+  padding-left: 0;
+  /* Fields split into separate lists (a screenshot box or a table between
+     them) keep the same 24 px gap as fields in one list. */
+  margin-block: var(--space-5);
+}
+.prose-node .accordion-section:has(> summary > [id="methods"]) > .accordion-body > ul:first-child {
+  margin-top: var(--space-3);
+}
+.prose-node .accordion-section:has(> summary > [id="methods"]) > .accordion-body > ul > li:is(:has(> strong:first-child), :has(> p:first-child > strong:first-child)) {
+  margin: var(--space-5) 0 0;
+}
+.prose-node .accordion-section:has(> summary > [id="methods"]) > .accordion-body > ul > li:first-child:is(:has(> strong:first-child), :has(> p:first-child > strong:first-child)) {
+  margin-top: 0;
+}
+.prose-node .accordion-section:has(> summary > [id="methods"]) > .accordion-body > ul > li > strong:first-child,
+.prose-node .accordion-section:has(> summary > [id="methods"]) > .accordion-body > ul > li > p:first-child > strong:first-child {
+  display: block;
+  margin-bottom: var(--space-1);
+  font-size: var(--fs-secondary);
+  line-height: var(--lh-snug);
+}
+.prose-node .accordion-section:has(> summary > [id="methods"]) > .accordion-body > ul > li > :is(ul, ol) {
+  margin: var(--space-2) 0 0;
+  padding-left: 1.15em;
+}
+.prose-node .accordion-section:has(> summary > [id="methods"]) > .accordion-body > ul > li > :is(ul, ol) > li + li {
+  margin-top: var(--space-1);
+}
+.prose-node .accordion-section:has(> summary > [id="methods"]) > .accordion-body > ul > li > :is(ul, ol) > li::marker {
+  color: var(--color-muted-ink);
+}
+/* Table labels in Methods use the field-label size, so Sample and Tools read
+   as the same level as Population (P) and Index test (I). */
+.prose-node .accordion-section:has(> summary > [id="methods"]) > .accordion-body > p:has(> strong:only-child) {
+  font-size: var(--fs-secondary);
+  line-height: var(--lh-snug);
+}
+/* A table label after a field list starts a new block, 24 px down. */
+.prose-node .accordion-section:has(> summary > [id="methods"]) > .accordion-body > ul + p {
+  margin-top: var(--space-5);
+}
+
+/* ------------------------------------------------------------------------
+   Source-page layout experiments (JP, 2026-12-13), from Methods to the end
+   of the article. ?layout=a|b|c sets data-layout on the article and marks
+   Methods and the sections after it .lay-sec (NodeArticle.tsx, markLayout).
+   Below the widths set here every option falls back to the default single
+   column. Tables never grow past the reading column; they scroll inside.
+   A  Spec sheet: field labels in a left column, rows split by hairlines.
+   B  Grid: Methods fields in two columns, Evidence items in two columns,
+      Claims and Caveats side by side.
+   C  Running head: each section's heading stays in a left column, next to
+      its text, while you scroll through that section.
+   ------------------------------------------------------------------------ */
+.prose-node[data-layout] { container: lay / inline-size; }
+/* The container stops the first box's top margin from collapsing outward. */
+.prose-node[data-layout] > :first-child { margin-top: 0; }
+
+/* A: spec sheet */
+@container lay (min-width: 36rem) {
+  /* :is(ul, #lay-a) lifts this above the default Methods list margins, so
+     rows in separate lists sit as close as rows in one list. */
+  [data-layout="a"] .lay-sec > .accordion-body > ul:is(ul, #lay-a) {
+    max-width: none;
+    margin: 0;
+    padding-left: 0;
+    list-style: none;
+    clear: both;
+  }
+  [data-layout="a"] .lay-sec > .accordion-body > ul > li:is(li, #lay-a) {
+    position: relative;
+    margin: 0;
+    padding: var(--space-3) 0;
+    border-top: 1px solid var(--color-border);
+  }
+  [data-layout="a"] .lay-sec > .accordion-body > ul:is(ul, #lay-a):first-child { margin-top: var(--space-3); }
+  /* Methods fields: the label hangs in an 11rem column, the text beside it. */
+  [data-layout="a"] .lay-sec[data-sec="methods"] > .accordion-body > ul > li:is(li, #lay-a) {
+    padding-left: 11rem;
+  }
+  [data-layout="a"] .lay-sec[data-sec="methods"] > .accordion-body > ul > li > strong:first-child,
+  [data-layout="a"] .lay-sec[data-sec="methods"] > .accordion-body > ul > li > p:first-child > strong:first-child {
+    position: absolute;
+    left: 0;
+    top: var(--space-3);
+    width: 10rem;
+    font-size: var(--fs-secondary);
+    line-height: var(--lh-text);
+  }
+  /* A table's label (Sample, Tools, Table 1 ...) takes the same left column. */
+  [data-layout="a"] .lay-sec > .accordion-body > p:has(> strong:first-child):is(:has(+ .media-table), :has(+ p + .media-table)) {
+    float: left;
+    clear: both;
+    width: 10rem;
+    margin: 0;
+    padding-top: calc(var(--space-3) + 1px);
+    font-size: var(--fs-secondary);
+    line-height: var(--lh-snug);
+  }
+  [data-layout="a"] .lay-sec > .accordion-body > p:has(> strong:first-child):has(+ .media-table) + .media-table {
+    position: relative;
+    margin: 0 0 var(--space-3) 11rem;
+    padding-top: var(--space-3);
+    max-width: calc(100% - 11rem);
+  }
+  /* The row's hairline runs under the label column too, as on the field rows. */
+  [data-layout="a"] .lay-sec > .accordion-body > p:has(> strong:first-child):has(+ .media-table) + .media-table::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -11rem;
+    right: 0;
+    border-top: 1px solid var(--color-border);
+  }
+  [data-layout="a"] .lay-sec:not([data-sec="methods"]) > .accordion-body > ul { max-width: var(--measure); }
+  [data-layout="a"] .lay-sec > .accordion-body > p:has(> strong:first-child):has(+ p + .media-table) + p {
+    margin-top: var(--space-3);
+  }
+  [data-layout="a"] .lay-sec > .accordion-body > :is(.media-fig, .mermaid-figure, div, details):not(p + *) { clear: both; }
+}
+@container lay (min-width: 36rem) {
+ @media (hover: hover) {
+  /* The table toolbar shows in the label column, at the table's lower edge. */
+  [data-layout="a"] .lay-sec > .accordion-body > p:has(> strong:first-child):has(+ .media-table) + .media-table > .media-toolbar {
+    position: absolute;
+    right: auto;
+    left: -11rem;
+    top: auto;
+    bottom: 0;
+    width: 10rem;
+    padding: 0;
+    flex-direction: column;
+    align-items: flex-start;
+    background: none;
+  }
+ }
+}
+
+/* B: grid */
+@container lay (min-width: 44rem) {
+  [data-layout="b"] .lay-sec:is([data-sec="methods"], [data-sec="evidence"]) > .accordion-body {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: var(--space-6);
+    align-items: start;
+  }
+  [data-layout="b"] .lay-sec:is([data-sec="methods"], [data-sec="evidence"]) > .accordion-body > * { grid-column: 1 / -1; }
+  [data-layout="b"] .lay-sec:is([data-sec="methods"], [data-sec="evidence"]) > .accordion-body > ul { display: contents; }
+  [data-layout="b"] .lay-sec:is([data-sec="methods"], [data-sec="evidence"]) > .accordion-body > ul > li {
+    grid-column: auto;
+    margin: var(--space-3) 0 0;
+    padding-top: var(--space-3);
+    list-style: none;
+    border-top: 1px solid var(--color-border);
+  }
+  /* Methods: each field's label is the first line of its block. */
+  /* :is(li, #lay-b) lifts this above the default Methods margins: in the
+     grid the lists do not exist as boxes, so each field carries its gap. */
+  [data-layout="b"] .lay-sec[data-sec="methods"] > .accordion-body > ul > li:is(li, #lay-b) {
+    margin-top: var(--space-5);
+  }
+  [data-layout="b"] .lay-sec[data-sec="methods"] > .accordion-body > ul:first-child > li:is(li, #lay-b) {
+    margin-top: var(--space-3);
+  }
+  [data-layout="b"] .lay-sec[data-sec="methods"] > .accordion-body > ul > li:only-child {
+    grid-column: 1 / -1;
+    max-width: var(--measure);
+  }
+  [data-layout="b"] .lay-sec[data-sec="methods"] > .accordion-body > ul > li > strong:first-child,
+  [data-layout="b"] .lay-sec[data-sec="methods"] > .accordion-body > ul > li > p:first-child > strong:first-child {
+    display: block;
+    margin-bottom: var(--space-1);
+  }
+  [data-layout="b"] .lay-sec[data-sec="methods"] > .accordion-body > :is(p, .media-fig) { margin-top: var(--space-5); }
+  [data-layout="b"] .lay-sec[data-sec="methods"] > .accordion-body > p + :is(p, .media-fig) { margin-top: var(--space-2); }
+  /* Claims and Caveats side by side when they are next to each other. */
+  [data-layout="b"] > [data-sec="claims"]:has(+ [data-sec="caveats"]),
+  [data-layout="b"] > [data-sec="claims"] + [data-sec="caveats"] {
+    display: inline-block;
+    vertical-align: top;
+    width: calc(50% - var(--space-6) / 2);
+  }
+  [data-layout="b"] > [data-sec="claims"]:has(+ [data-sec="caveats"]) { margin-right: var(--space-6); }
+  [data-layout="b"] > :is([data-sec="claims"], [data-sec="caveats"]) > .accordion-body > ul { padding-left: 0; list-style: none; }
+  [data-layout="b"] > :is([data-sec="claims"], [data-sec="caveats"]) > .accordion-body > ul > li {
+    margin: 0;
+    padding: var(--space-2) 0;
+    border-top: 1px solid var(--color-border);
+  }
+}
+
+/* C: running head */
+@container lay (min-width: 36rem) {
+  [data-layout="c"] > .lay-sec {
+    display: grid;
+    grid-template-columns: 9.5rem minmax(0, 1fr);
+    column-gap: var(--space-6);
+  }
+  [data-layout="c"] > .lay-sec > summary {
+    grid-column: 1;
+    align-self: start;
+    position: sticky;
+    top: var(--space-4);
+    z-index: 1;
+  }
+  [data-layout="c"] > .lay-sec > summary h2 { font-size: var(--fs-h3); line-height: var(--lh-heading); }
+  [data-layout="c"] > .lay-sec::details-content { grid-column: 2; min-width: 0; }
+  [data-layout="c"] > .lay-sec > .accordion-body > :first-child { margin-top: 0; }
+  [data-layout="c"] > .lay-sec:not([open]) { grid-template-columns: 1fr; }
+  [data-layout="c"] > .lay-sec:not([open])::details-content { grid-column: 1; }
+}

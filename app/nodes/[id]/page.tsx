@@ -184,8 +184,8 @@ export default async function NodeDetailPage({
 
   return (
     <main id="main-content" tabIndex={-1} className="py-10">
-      {/* Two columns on wide screens (JP, 2026-12-13): a reading column of
-          about 44rem and a slim right rail, inside Header.tsx's own container
+      {/* Two columns on wide screens (JP, 2026-12-13): a reading column that
+          takes the width the slim right rail leaves (text lines stay at 40rem), inside Header.tsx's own container
           (mx-auto max-w-6xl px-4 sm:px-6) so the title lines up with the logo. */}
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
       <NodeLayout

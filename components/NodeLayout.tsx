@@ -294,8 +294,11 @@ export default function NodeLayout({
       <div
         ref={gridRef}
         style={{ "--rail-w": `${shown}px` } as React.CSSProperties}
-        className="grid grid-cols-[minmax(0,1fr)] gap-x-12 gap-y-10 lg:grid-cols-[minmax(0,44rem)_var(--rail-w)] lg:items-start lg:justify-between"
+        className="grid grid-cols-[minmax(0,1fr)] gap-x-12 gap-y-10 lg:grid-cols-[minmax(0,1fr)_var(--rail-w)] lg:items-start"
       >
+        {/* The reading column takes all the width the sidebar leaves (was a
+            fixed 44rem): tables and figures use it, while running text keeps
+            its 40rem measure (globals.css, --measure). */}
         <div className="min-w-0">
           {children}
           {/* Printing keeps the three tables at the end of the page (without ids, so links still find the sidebar copy). */}

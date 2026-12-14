@@ -69,7 +69,7 @@ export default function AboutNode({
 
   return (
     <div id="about-node" className="mt-12 border-t border-border pt-3 text-sm text-muted-ink">
-      <p className="leading-relaxed">
+      <p className="max-w-[var(--measure)] leading-relaxed">
         <span className="font-medium">About this node:</span>{" "}
         {items.map((it, i) => (
           <span key={i}>
