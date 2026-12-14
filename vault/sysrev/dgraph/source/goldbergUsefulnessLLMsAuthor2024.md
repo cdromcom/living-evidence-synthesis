@@ -126,6 +126,7 @@ cvtNodes:
 ### 🔬 Methods
 
 - **Design:** Voluntary field study during NeurIPS (Neural Information Processing Systems) submissions, with before-and-after surveys, comparisons of repeat submissions, and a test of score manipulation.
+
 **Tools**
 
 | Type | Tool |

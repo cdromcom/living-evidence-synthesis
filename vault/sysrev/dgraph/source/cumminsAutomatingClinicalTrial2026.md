@@ -146,6 +146,7 @@ cvtNodes:
 ### 🔬 Methods
 
 - **Design:** The authors followed a registered validation plan and treated the original manual COMPare assessments as a reference standard that could contain errors.
+
 **Tools**
 
 | Type | Tool |

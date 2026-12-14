@@ -138,6 +138,7 @@ cvtNodes:
 ### 🔬 Methods
 
 - **Design:** The authors compared abstract-level evidence retrieval and labeling on the original SciFact benchmark and the expanded SciFact-Open benchmark.
+
 **Tools**
 
 | Type | Tool |

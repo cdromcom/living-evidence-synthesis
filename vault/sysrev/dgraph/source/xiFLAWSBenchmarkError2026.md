@@ -125,6 +125,7 @@ cvtNodes:
 ### 🔬 Methods
 
 - **Design:** The authors tested whether models could locate deliberately inserted errors in research reports, rather than asking them to write full peer reviews.
+
 **Tools**
 
 | Type | Tool |
