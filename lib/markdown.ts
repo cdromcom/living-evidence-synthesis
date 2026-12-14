@@ -863,9 +863,9 @@ function questionSwitches(html: string): string {
     const split = body.search(/<h4\b/);
     const lead = split < 0 ? body : body.slice(0, split);
     const rest = takeGroundingShots(takeQuoteCallouts(lead, quotes), shots);
-    // "Provenance (Jiang et al. 2025)": the same section, for the other paper that asks this question.
+    // "Provenance: Jiang et al. 2025": the same section, for the other paper that asks this question.
     const paper = stripTags(heading).replace(/^Also asked in\s*/i, "").trim();
-    return provenanceSection(mainQuestion, quotes, shots, `Provenance (${escapeHtml(decodeEntities(paper))})`, id) + `${rest.trim()}${split < 0 ? "" : body.slice(split)}`;
+    return provenanceSection(mainQuestion, quotes, shots, `Provenance: ${escapeHtml(decodeEntities(paper))}`, id) + `${rest.trim()}${split < 0 ? "" : body.slice(split)}`;
   });
 }
 

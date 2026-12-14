@@ -469,7 +469,9 @@ Open item: the site title in `app/layout.tsx` still uses an em dash. No general 
 
 
 ### Additions (JP, 2026-12-14)
-- Section heading "Provenance" (was "Provenance: Quotes"); per-paper sections on QUE pages read "Provenance (<paper>)" and start closed.
+- Section heading "Provenance" (was "Provenance: Quotes"); per-paper sections on QUE pages read "Provenance: <Author> et al. <Year>" and start closed.
 - Links to other nodes in page bodies use body-text colour, never underlined; purple only on hover or focus.
 - QUE "Key Papers Asking Question": papers listed in two or three columns inside the Info: Papers box.
 - /review: the seven verdicts appear once, as filter buttons with meaning and count.
+- /nodes (List): no intro text, no count; chips, status, Cards | Table and Sort on one row.
+- /about: no caption under the header drawing; no divider above Methods and tools.
