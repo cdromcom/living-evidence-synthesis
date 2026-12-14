@@ -6,6 +6,8 @@ import { X } from "lucide-react";
 import Kbd from "@/components/Kbd";
 import type { RowDetail } from "@/lib/qualitySignalDetail";
 import type { RailTable } from "@/lib/markdown";
+import { OPEN_SHOT_EVENT, type ShotDetail } from "@/components/grounding-shot";
+import { enhanceMedia } from "@/components/media-tools";
 
 /** One Quality signals row, as the sidebar shows it. */
 export type RailRow = {
@@ -21,7 +23,10 @@ export type RailRow = {
   detail?: RowDetail;
 };
 
-type Panel = { kind: "row"; row: RailRow; trigger: HTMLElement | null } | { kind: "tables"; target: string; trigger: HTMLElement | null };
+type Panel =
+  | { kind: "row"; row: RailRow; trigger: HTMLElement | null }
+  | { kind: "tables"; target: string; trigger: HTMLElement | null }
+  | { kind: "shot"; label: string; html: string; trigger: HTMLElement | null };
 
 type RailApi = { selectedKey: string | null; openRow: (row: RailRow, trigger: HTMLElement | null) => void };
 
@@ -98,7 +103,9 @@ export default function NodeLayout({
     ro.observe(grid);
     return () => ro.disconnect();
   }, []);
-  const shown = Math.min(Math.max(width, MIN), maxWidth);
+  // A screenshot needs room: the sidebar widens to at least 30rem while one is open.
+  const base = Math.min(Math.max(width, MIN), maxWidth);
+  const shown = panel?.kind === "shot" ? Math.min(Math.max(base, 480), maxWidth) : base;
   const setAndStore = useCallback((w: number) => {
     setWidth(w);
     localStorage.setItem(STORE, String(Math.round(w)));
@@ -173,6 +180,24 @@ export default function NodeLayout({
       document.removeEventListener("click", onClick);
     };
   }, [index, tables]);
+
+  // A camera button on the page opens its grounding screenshot here.
+  useEffect(() => {
+    const onShot = (e: Event) => {
+      const d = (e as CustomEvent<ShotDetail>).detail;
+      setPanel({ kind: "shot", label: d.label, html: d.html, trigger: d.trigger });
+    };
+    window.addEventListener(OPEN_SHOT_EVENT, onShot);
+    return () => window.removeEventListener(OPEN_SHOT_EVENT, onShot);
+  }, []);
+
+  // Full screen, Copy and Download under the screenshot in the panel.
+  const shotRef = useRef<HTMLDivElement>(null);
+  const shotHtml = panel?.kind === "shot" ? panel.html : null;
+  useEffect(() => {
+    if (!shotHtml || !shotRef.current) return;
+    return enhanceMedia(shotRef.current);
+  }, [shotHtml]);
 
   // On open: focus the close button, open and show the targeted table row.
   useEffect(() => {
@@ -251,6 +276,7 @@ export default function NodeLayout({
   );
 
   const row = panel?.kind === "row" ? panel.row : null;
+  const shot = panel?.kind === "shot" ? panel : null;
   const matches = useMemo(() => {
     if (!row || !index) return [];
     const ids = new Set<string>();
@@ -316,12 +342,12 @@ export default function NodeLayout({
               role={sheet ? "dialog" : "region"}
               aria-modal={sheet || undefined}
               onKeyDown={onPanelKey}
-              aria-label={row ? `Quality signal: ${row.label}` : "Quality tables"}
+              aria-label={shot ? shot.label : row ? `Quality signal: ${row.label}` : "Quality tables"}
               className="text-sm leading-snug max-lg:fixed max-lg:inset-x-0 max-lg:bottom-0 max-lg:z-50 max-lg:max-h-[85dvh] max-lg:overflow-y-auto max-lg:rounded-t-xl max-lg:border-t max-lg:border-border max-lg:bg-paper max-lg:px-4 max-lg:pb-6 max-lg:shadow-2xl lg:max-h-[calc(100vh-2rem)] lg:overflow-y-auto"
               ref={bodyRef}
             >
               <div className="sticky top-0 z-10 flex items-start justify-between gap-3 border-b border-border bg-paper py-3">
-                <h2 className="type-panel font-semibold">{row ? row.label : "Quality tables"}</h2>
+                <h2 className="type-panel font-semibold">{shot ? shot.label.replace(/^Grounding screenshot:?\s*/i, "Screenshot: ") : row ? row.label : "Quality tables"}</h2>
                 <button
                   ref={closeRef}
                   type="button"
@@ -364,7 +390,10 @@ export default function NodeLayout({
                   ))}
                 </div>
               )}
-              {tables.length > 0 && (
+              {shot && (
+                <div ref={shotRef} key={shot.html} className="callout-grounding shot-panel prose-node prose-rail pt-3" dangerouslySetInnerHTML={{ __html: shot.html }} />
+              )}
+              {tables.length > 0 && !shot && (
                 // Right padding keeps the last column clear of an overlay scrollbar (macOS).
                 <div className="mt-6 lg:pr-4">
                   <h3 className="type-label">Full tables</h3>

@@ -1354,51 +1354,66 @@ body:has(main.graph-page) > footer { display: none; }
 .prose-rail tr.rail-target > td { background: color-mix(in srgb, var(--color-forest) 14%, transparent); }
 
 /* Grounding screenshot as a small round camera button at the end of a node
-   link line (JP, 2026-12-13). Closed: icon only. Open: the label, then the
-   screenshot and its details on their own lines under the node line. */
-.prose-node details.callout-grounding.grounding-cam {
-  display: inline-block;
-  vertical-align: middle;
-  margin: 0 0 0 0.25em;
-  padding: 0;
-  border: 0;
-  background: none;
-  width: auto;
-}
-.prose-node details.grounding-cam > summary.callout-title {
+   line or after a section heading (JP, 2026-12-13). The screenshot opens in the
+   right sidebar; the source box stays hidden in the page (shown when printing). */
+.prose-node details.grounding-src { display: none; }
+@media print { .prose-node details.grounding-src { display: block; } .grounding-cam-btn { display: none; } }
+.grounding-cam-btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   width: 28px;
   height: 28px;
-  margin: 0;
-  padding: 0;
+  margin-left: 0.25em;
+  vertical-align: middle;
   border: 1px solid var(--color-border);
   border-radius: 9999px;
   background: var(--color-card);
   color: var(--color-muted-ink);
+  cursor: pointer;
+  font-size: 1rem;
+  line-height: 1;
 }
-.prose-node details.grounding-cam > summary.callout-title:hover { border-color: var(--color-forest); color: var(--color-ink); }
-.prose-node details.grounding-cam > summary.callout-title::after { display: none; }
-.prose-node details.grounding-cam > summary.callout-title > svg { margin: 0; }
-.prose-node details.grounding-cam:not([open]) > summary.callout-title > span {
-  position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap;
+.grounding-cam-btn:hover { border-color: var(--color-forest); color: var(--color-ink); }
+.grounding-cam-btn:focus-visible { outline: 2px solid var(--color-forest); outline-offset: 2px; }
+.shot-panel img { max-width: 100%; height: auto; border: 1px solid var(--color-border); }
+.shot-panel p { margin: 0 0 0.4em; }
+/* Caption, Cited by and Source stack (label above value) in the sidebar. */
+.shot-panel .field-list { grid-template-columns: 1fr; gap: 0.1em; margin: 0 0 0.9em; }
+.shot-panel .field-list dd { margin-bottom: 0.55em; }
+
+/* Source-citation markers: small raised numbers after the words they support;
+   hovering shows the section and page. */
+.prose-node .cite {
+  position: relative;
+  vertical-align: super;
+  font-size: 0.68em;
+  line-height: 0;
+  margin-left: 0.08em;
+  color: var(--color-muted-ink);
+  cursor: help;
 }
-.prose-node details.grounding-cam[open] {
-  display: block;
-  margin: 0.5em 0 1em;
-  padding: 0.75em;
-  border: 1px solid var(--color-border);
-  border-radius: 8px;
+.prose-node .cite:hover::after {
+  content: attr(data-cite);
+  position: absolute;
+  left: 0;
+  bottom: 1.6em;
+  z-index: 20;
+  white-space: nowrap;
+  padding: 0.35em 0.6em;
+  font-size: 0.85rem;
+  line-height: 1.3;
+  color: var(--color-ink);
   background: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
 }
-.prose-node details.grounding-cam[open] > summary.callout-title {
-  width: auto;
-  height: 28px;
-  gap: 0.4em;
-  padding: 0 0.7em 0 0.5em;
-  font-size: var(--fs-caption);
-}
+
+/* Source pages: findings with no evidence page, tucked into one closed list. */
+.prose-node details.unlinked-findings { margin: 0.75em 0 0; }
+.prose-node details.unlinked-findings > summary { cursor: pointer; color: var(--color-muted-ink); font-size: var(--fs-caption); }
+
 /* Screenshot toolbars sit under the image, at its bottom right corner; their menus open upward. */
 .media-image > .media-toolbar { margin: 0.35em 0 0; }
 .media-image .media-menu-list { top: auto; bottom: calc(100% + 2px); }
