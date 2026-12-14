@@ -240,10 +240,10 @@ check('for every item type the judge is not the model that produced the item (Ne
 print('PIRD-OT migration (2026-12-04)')
 import pirdot as _PX
 _pp = V / 'pipeline/prompts'; _pv = (_pp / 'pirdot-v1.md').read_text(); _po = (_pp / 'pird-ot-v1.md').read_text()
-check('PIRD-OT: the batch runner reads pirdot-v1.md (extraction) and recheck-v3.md, the verifier reads verify-item-v2.md; the old picost-v7, recheck-v2 and verify-item-v1 files still exist as legacy', R.STAGE_PROMPT['picost'].endswith('pirdot-v1.md') and R.STAGE_PROMPT['recheck'].endswith('recheck-v3.md') and (_pp / 'verify-item-v2.md').exists() and all((_pp / x).exists() for x in ('picost-v7.md', 'recheck-v2.md', 'verify-item-v1.md')) and "S.prompt('verify-item-v2.md')" in (Path(__file__).parent / 'lives_verify.py').read_text())
+check('PIRD-OT: the batch runner reads pirdot-v1.md (extraction) and recheck-v4.md (since 2026-12-12), the verifier reads verify-item-v2.md; the old picost-v7, recheck-v2, recheck-v3 and verify-item-v1 files still exist as legacy', R.STAGE_PROMPT['picost'].endswith('pirdot-v1.md') and R.STAGE_PROMPT['recheck'].endswith('recheck-v4.md') and (_pp / 'verify-item-v2.md').exists() and all((_pp / x).exists() for x in ('picost-v7.md', 'recheck-v2.md', 'recheck-v3.md', 'verify-item-v1.md')) and "S.prompt('verify-item-v2.md')" in (Path(__file__).parent / 'lives_verify.py').read_text())
 check('PIRD-OT: pirdot-v1.md has the same body as pird-ot-v1.md (only the front matter differs), has no cap placeholders, and its finding schema has P I R D T context and metrics and no C or S slot', _pv.split('\n---\n', 1)[1] == _po.split('\n---\n', 1)[1] and '{MAX_' not in _pv and '"P": "", "I": "", "R": "", "D": "", "T": "", "context": ""' in _pv and '"metrics": [{"outcome": "accuracy | consistency | time | cost"' in _pv and '"C": ""' not in _pv and '"S": ""' not in _pv)
-_rc = (_pp / 'recheck-v3.md').read_text(); _vi = (_pp / 'verify-item-v2.md').read_text()
-check('PIRD-OT: recheck-v3 returns P I R D T context and metrics (no C, O or S slot); verify-item-v2 asks for the slots P I R D O T and names no PICOST slot', '"R": "", "D": "", "T": "", "context": ""' in _rc and '"metrics"' in _rc and '"C": ""' not in _rc and '"S": ""' not in _rc and '"slots": {"P": "yes", "I": "yes", "R": "yes", "D": "yes", "O": "yes", "S"' not in _vi and '"R": "yes", "D": "yes", "O": "yes", "T": "unsure"' in _vi and 'Comparator' not in _vi and 'Study design' not in _vi)
+_rc = (_pp / 'recheck-v4.md').read_text(); _vi = (_pp / 'verify-item-v2.md').read_text()
+check('PIRD-OT: recheck-v4 returns P I R D T context and metrics (no C, O or S slot); verify-item-v2 asks for the slots P I R D O T and names no PICOST slot', '"R": "", "D": "", "T": "", "context": ""' in _rc and '"metrics"' in _rc and '"C": ""' not in _rc and '"S": ""' not in _rc and '"slots": {"P": "yes", "I": "yes", "R": "yes", "D": "yes", "O": "yes", "S"' not in _vi and '"R": "yes", "D": "yes", "O": "yes", "T": "unsure"' in _vi and 'Comparator' not in _vi and 'Study design' not in _vi)
 _sc = (V / 'sysrev/pirdot/SCHEMA.md').read_text(); _sl = (V / 'sysrev/picost/SCHEMA.md').read_text()
 check('PIRD-OT: sysrev/pirdot/SCHEMA.md (version 2.0) defines P, I, R, D, T, context and metrics (outcome, measure, value, unit, pdf_page) and the four outcome labels; the PICOST SCHEMA.md still says version 1.0', all(x in _sc for x in ('version 2.0', '| `R` |', '| `D` |', '| `metrics` |', '`accuracy`, `consistency`, `time`, `cost`', '| `pdf_page` |')) and 'version 1.0' in _sl)
 check('PIRD-OT: batch size is 5 papers (config/pipeline.json limits.max_papers)', C.PIPE['limits']['max_papers'] == 5)
@@ -796,6 +796,93 @@ _sb = _SSM.apply('- **Design.** d\n\n- **Sample.** 3,797 reports; 1,000 held out
 check('Sample bullets become a Step, Number, Details table with sub-rows and the Procedure is kept', '| Initial sample | 3,797 reports | (p. 9) |' in _sb and '| Initial sample, held out | 1,000 reports |  |' in _sb and '- **Procedure.**' in _sb and 'continued' not in _sb)
 check('Sample check refuses a number that is not in the source', _SSM.check(_g, 'only 3,797 here p. 9') == ['1000'] and _SSM.check(_g, '3,797 and 1,000 p. 9') == [])
 check('a Not reported section is removed from a model page and a one-paragraph Summary becomes paragraphs', '### 📭 Not reported' not in _WSR.normalize_body('> [!success] **Summary**\n> A one. B two. C three. D four.\n\n### 📭 Not reported\n- x\n') and _WSR.normalize_body('> [!success] **Summary**\n> A one. B two. C three. D four.\n').count('>\n') >= 2)
+print('table cell checks (table_cells_check.py, JP 2026-12-11; no model calls)')
+import table_cells_check as _TCC
+check('label_kind: tables and figures are told apart, supplement and panel letters understood', [_TCC.label_kind(x) for x in ('Table 2', 'Supplement, Figure S14B', 'Fig. 3(a)', 'Table 4a', 'Text (Section 4)')] == [('table', 'Table 2'), ('figure', 'Figure S14'), ('figure', 'Figure 3'), ('table', 'Table 4'), (None, '')])
+_rows = [['Model', 'Kappa (95% CI)', 'F1'], ['GPT-4', '0.41 (0.30-0.52)', '0.77'], ['Claude', '0.58 (0.47-0.69)', '0.81']]
+check('cell lookup: the named cell is found and a value from another row is not taken for it', _TCC.locate(_rows, 'Claude', 'Kappa (95% CI)', '0.58')['match'] is True and _TCC.locate(_rows, 'Claude', 'Kappa (95% CI)', '0.41')['match'] is False and _TCC.locate(_rows, 'Gemini', 'Kappa', '0.41')['match'] == 'not_located')
+check('cell lookup: main number must match (0.59+/-0.05 is not 0.58+/-0.05), percent and fraction match, glued SD split', _TCC.value_matches('0.59±0.05', '0.58±0.05') is False and _TCC.value_matches('89%', '0.89') is True and _TCC.value_matches('36.4', '36.42.2') is True)
+check('strong label match: P is not R, RoB 1 is not RoB 2', not _TCC.strong('SCIFACT-ORIG P', 'SCIFACT-ORIG R') and not _TCC.strong('RoB 2 kappa', 'RoB 1 kappa') and _TCC.strong('Gwet AC2 (95% CI)', 'Gwet AC2 (95% CI)'))
+import lives_run as _LR2
+check('stage 2 imports the cell check and marks figure values (figure_value) instead of number_not_in_pdf_text', 'figure_value' in open(here / 'lives_run.py', encoding='utf-8').read() and hasattr(_LR2, 'TCC'))
+check('stage 9 numbers check sends image_check numbers to a reader on whole-table and whole-figure crops (Neon by default, Liquid behind numbers_check.image_reader)', hasattr(NP, 'image_check') and hasattr(NP, 'liquid_image_check') and 'image_checked' in open(here / 'numbers_on_pages.py', encoding='utf-8').read())
+print('stage 9 Neon reader (numbers_on_pages.py, JP 2026-12-12; no model calls)')
+check('Neon reader: config numbers_check names Neon as the default image reader, through llm_batch', NP.image_reader() == 'neon' and NP.NCFG.get('neon_model') == 'gemini-4-neon' and C.provider_of(NP.NCFG['neon_model']) == 'google')
+check('Neon reader: strict comparison of the main number (an SD or CI bound changed is not a match; a percent in a count cell is; a CI bound is not the main number; 0.80 is not 0.795)',
+      [NP.strict_compare(v, c) for v, c in (('0.68 (0.55-0.80)', '0.68 (0.55–0.80)'), ('0.68 (0.55-0.81)', '0.68 (0.55–0.80)'), ('35.9%', '12 (35.9%)'), ('0.55', '0.68 (0.55–0.80)'), ('89%', '0.89'), ('0.80', '0.795'))] == ['match', 'secondary differs', 'match', 'main differs', 'match', 'main differs'])
+check('Neon reader: a value that is one whole bracketed or ± part of the cell matches only when written the same (range, percent in a count cell, SD); 0.16 is not -0.16',
+      [NP.strict_compare(v, c) for v, c in (('0.68–0.96', '0.85 (0.68–0.96)'), ('0.68–0.97', '0.85 (0.68–0.96)'), ('90.5', '19 (90.5)'), ('90.6', '19 (90.5)'), ('0.14', '2.76(±0.14)'), ('0.15', '2.76(±0.14)'), ('0.16', '-0.16'))] == ['match', 'main differs', 'match', 'main differs', 'match', 'main differs', 'sign differs'])
+check('Neon reader: a number is scaled by 100 only between a fraction and a percent with a percent sign (5 is not 500%, 47 is not the CI bound 0.470); the control changes the last digit, the same on every run',
+      [NP.strict_compare('5', '500%'), NP.strict_compare('47', '0.556 (0.470-0.632)', role='lower'), NP.strict_compare('0.470', '0.556 (0.470-0.632)', role='lower'), NP.strict_compare('0.89', '89%')] == ['main differs', 'main differs', 'match', 'match'] and NP._alter_last('0.90') == NP._alter_last('0.90') == '0.95')
+_src9 = Path(NP.__file__).read_text(encoding='utf-8')
+check('Neon reader: reads with no rows, or with a third or more of their numbers not located, are read again from whole pages and the better transcription is kept (both rounds paid, own cap check)',
+      "tag='_wide'" in _src9 and 'wholepage' in _src9 and "st0.setdefault('wide_pages_round'" in _src9 and 'n_ok(' in _src9)
+_nr = [['Model', 'Kappa (95% CI)', 'F1'], ['GPT-4', '0.41 (0.30-0.52)', '0.77'], ['Claude', '0.58 (0.47-0.69)', '0.81']]
+check('Neon reader: table lookup on a transcription confirms the named cell and refuses a value whose CI bound was changed',
+      NP.table_lookup(_nr, {'row': 'Claude', 'column': 'Kappa (95% CI)', 'value': '0.58 (0.47-0.69)'})['match'] is True and NP.table_lookup(_nr, {'row': 'Claude', 'column': 'Kappa (95% CI)', 'value': '0.58 (0.47-0.68)'})['match'] is not True)
+_fv = [{'value': '28.3', 'series': 'GPT-4o', 'category': 'Domain 1', 'measure': 'exact match (%)', 'kind': 'data label'}, {'value': '40', 'kind': 'axis tick', 'measure': 'exact match (%)'}]
+check('Neon reader: figure lookup by label confirms a printed data label, not an axis tick, and not a value printed under other labels',
+      NP.figure_lookup(_fv, {'value': '28.3', 'row': 'Domain 1', 'column': 'GPT-4o exact match'})['match'] is True and NP.figure_lookup(_fv, {'value': '40', 'row': 'Domain 1'})['match'] == 'not_located'
+      and NP.figure_lookup(_fv, {'value': '28.3', 'row': 'Kappa reviewer pairs', 'column': 'Claude agreement'})['match'] == 'not_located')
+check('Neon reader: a table crop with a continuation page tells Neon the later image may continue the table; a figure asks for printed values only',
+      'continue' in NP._prompt({'kind': 'table', 'label': 'Table 2', 'images': ['a.png', 'b.png']}) and 'Do not estimate' in NP._prompt({'kind': 'figure', 'label': 'Figure 3', 'images': ['a.png']}))
+_wr = [['Rater', 'Kappa (95% CI)', 'Agreement (%, 95% CI)'], ['PRISMA (27 items)', '', ''], ['(3) Combined LLMs (consistent in 5/9)', '0.71 (0.68-0.74)', '2180/2899 (75%, 73%-77%)'], ['(3) Combined LLMs (consistent in 8/9)', '0.76 (0.72-0.79)', '1216/1416 (86%, 84%-88%)'],
+       ['Binary', '', ''], ['Reviewers', 'Accuracy', 'Class', 'MCC'], ['LLM-1', '0.857', 'Low risk', '0.586']]
+check('Neon reader: a number printed in the row label (5/9) is confirmed and 8/9 is not; a percent column takes the first percent of n/N (p%); a second header inside the table names the columns below it',
+      NP.table_lookup(_wr[:4], {'row': '(3) Combined LLMs (consistent in 5/9) (PRISMA)', 'column': 'Rater', 'value': '5/9'})['match'] is True and NP.table_lookup(_wr[:4], {'row': '(3) Combined LLMs (consistent in 5/9) (PRISMA)', 'column': 'Rater', 'value': '8/9'})['match'] is not True
+      and NP.table_lookup(_wr[:4], {'row': '(3) Combined LLMs (consistent in 5/9)', 'column': 'Agreement (%, 95% CI)', 'value': '75'})['match'] is True and NP.table_lookup(_wr, {'row': 'LLM-1', 'column': 'MCC', 'value': '0.586'})['match'] is True)
+class _FM:
+    def __init__(self, d): self.dir = d; self.m = {'spent_usd': 23.99, 'cap_usd': 24.0, 'stage_log': {}, 'papers': {}}
+    def save(self): pass
+    def event(self, msg): pass
+import tempfile as _tf
+try: NP.neon_reads(_FM(Path(_tf.mkdtemp())), {'x__p1_Table2': {'kind': 'table', 'label': 'Table 2', 'images': ['none.png'], 'numbers': [('F1', 0)]}}, 'batch'); _cap_ok = False
+except S.Halt: _cap_ok = True
+check('Neon reader: nothing is submitted when spent plus the worst case would pass the cap', _cap_ok)
+
+print('numbers redo 2 (JP 2026-12-12; no model calls): non-cell labels, recheck request, Numbers for JP tab, reuse of reads')
+_nc = [{'table_or_figure': 'Table 1', 'row': 'Caption', 'column': 'Not reported', 'value': '95'}, {'table_or_figure': 'Table 3 caption', 'row': '', 'column': '', 'value': '0.05'},
+       {'table_or_figure': 'Table 2', 'row': 'Q5: Appropriate data collection', 'column': 'Total', 'value': '21'}, {'table_or_figure': 'Table 1', 'row': 'Footnote c', 'column': 'Footnote', 'value': '89'},
+       {'table_or_figure': 'Table 2', 'row': 'All rows', 'column': 'Paper (study type)', 'value': '12'}, {'table_or_figure': 'Table 4', 'row': 'Header', 'column': 'F1 (95% CI)', 'value': '95'},
+       {'table_or_figure': 'Table 2', 'row': 'None', 'column': '', 'value': '3'}]
+_cell = [{'table_or_figure': 'Table 1', 'row': 'Test', 'column': 'All', 'value': '91'}, {'table_or_figure': 'Table 1', 'row': 'Total / Papers', 'column': 'Tokens', 'value': '28.5M'},
+         {'table_or_figure': 'Table 2', 'row': 'GPT-4', 'column': 'Kappa (95% CI)', 'value': '0.41'}, {'table_or_figure': 'Figure 1', 'row': 'Top box', 'column': 'Records', 'value': '108,713'}, {'table_or_figure': 'Table 2', 'row': '2019', 'column': '3', 'value': '41'}, {'table_or_figure': 'Fig. 1', 'row': 'none', 'column': '1', 'value': '7'}]
+check('non-cell labels: caption, header, footnote (with a mark), total, all rows, not reported and no row and no column are not table cells; All, Total / Papers and real labels are',
+      all(_TCC.non_cell_label(n) for n in _nc) and not any(_TCC.non_cell_label(n) for n in _cell) and _TCC.non_cell_label(_nc[1]).startswith('table_or_figure') and _TCC.non_cell_label(_nc[6]) == 'no row and no column')
+_lr_src = (here / 'lives_run.py').read_text(encoding='utf-8')
+_drows = [['Model', 'Dim.', 'GPT-5.2 self', 'Gemini-3.1-Pro', 'Δ'], ['GPT-5.5', 'method', '63.7', '43.1', '−20.6'], ['GPT-5.4-mini', 'problem', '36.4', '37.3', '+0.9']]
+check('cell lookup: a column printed Δ matches the label Delta, and a value whose sign differs from the cell is not a match (Zhang 2026 EVD F12, Table 18; JP, 2026-12-12)',
+      _TCC.locate(_drows, 'GPT-5.5 method', 'Delta', '−20.6')['match'] is True and _TCC.locate(_drows, 'GPT-5.5 method', 'Δ', '-20.6')['match'] is True
+      and _TCC.locate(_drows, 'GPT-5.5 method', 'Delta', '20.6')['match'] is not True and _TCC.locate(_drows, 'GPT-5.4-mini problem', 'Δ', '0.9')['match'] is True
+      and _TCC.score('Cohen κ', 'Cohen kappa') >= 90)
+check('non-cell labels: the rule is listed in one place (table_cells_check.NON_CELL_LABELS); stage 2 calls it before the cell check, sets statement_check, adds no table_cell_not_located flag and no image_check for these numbers',
+      set(_TCC.NON_CELL_LABELS) == {'caption', 'header', 'footnote', 'total', 'all rows', 'not reported'} and 'TCC.non_cell_label(n)' in _lr_src and _lr_src.index('TCC.non_cell_label(n)') < _lr_src.index('TCC.cell_check(doc, n, tc)')
+      and "n['statement_check'] = nc" in _lr_src and 'NON_CELL' not in _lr_src)
+import fitz as _fz, tempfile as _tf2
+_td = Path(_tf2.mkdtemp()); _doc = _fz.open(); _pg = _doc.new_page(); _pg.insert_text((72, 72), 'Table 1. Accuracy of 95 reviews (n = 112).'); _doc.save(str(_td / 'p.pdf')); _doc.close()
+(_td / 'P1').mkdir(); (_td / 'P1' / 'picost.json').write_text(json.dumps({'findings': [{'id': 'F1', 'statement': 'Accuracy was high.', 'spans': [{'pdf_page': 1}],
+    'numbers': [{'value': '95', 'table_or_figure': 'Table 1', 'row': 'Caption', 'column': 'Not reported', 'pdf_page': 1, 'statement_check': 'row: caption'}, {'value': '77', 'table_or_figure': 'Table 1', 'row': 'Caption', 'column': '', 'pdf_page': 1, 'statement_check': 'row: caption'}]}]}))
+class _FM2:
+    def __init__(self, d): self.dir = d; self.m = {'papers': {'P1': {'pdf': str(d / 'p.pdf')}}, 'stage_log': {}}
+_chk = NP.check(_FM2(_td), 'P1', {'pdf': str(_td / 'p.pdf')})[0]
+check('non-cell labels: stage 9 statement check takes the values of statement_check numbers (95 is on the cited page, 77 is not and goes to the Liquid screenshot check) and lists them in statement_check_numbers',
+      _chk['numbers'] == ['95', '77'] and _chk['not_on_cited_pages'] == ['77'] and [x['not_on_cited_pages'] for x in _chk['statement_check_numbers']] == [[], ['77']])
+_rf = {'id': 'F24', 'statement': '18 of 21 studies stated their aims clearly.', 'metrics': [], 'numbers': [{'value': '18', 'table_or_figure': 'Table 2', 'row': 'Q1: Statement of aims', 'column': 'Yes', 'pdf_page': 5}], 'section': 'Results'}
+_rl = R.recheck_line(_rf, [5])
+check('recheck request (recheck-v4): each finding line has the statement, the metrics text (Not reported here) and the numbers list with table, row, column and page; build() uses it',
+      '18 of 21 studies stated their aims clearly.' in _rl and 'metrics: Not reported' in _rl and '"value": "18"' in _rl and '"row": "Q1: Statement of aims"' in _rl and '"pdf_page": 5' in _rl and 'look at PDF pages [5]' in _rl and len(R.recheck_line({**_rf, 'numbers': [{'value': str(i), 'table_or_figure': 'Table 9', 'row': 'Row number ' + str(i), 'column': 'Column name'} for i in range(60)]}, [5])) > 4000
+      and 'lines.append(recheck_line(f, pages))' in _lr_src and "the first reader's numbers list" in (V / 'pipeline/prompts/recheck-v4.md').read_text())
+check('recheck request: run_stage records tokens in and out and the cached tokens the provider reports (cache_read) in the stage log', "toks['cached_tokens'] += x.cache_read" in _lr_src and '**toks' in _lr_src)
+import run_to_gsheet as _RG, sheet_style as _SS2
+_tdg = Path(_tf2.mkdtemp()); (_tdg / 'P1').mkdir(); (_tdg / 'P1' / 'picost.json').write_text(json.dumps({'findings': [{'id': 'F1', 'statement': 'Kappa was 0.41.'}, {'id': 'F2', 'statement': 'Accuracy was 95%.'}]}))
+_NC = {'image_checked': [{'paper': 'P1', 'finding': 'F1', 'value': '0.41', 'result': 'confirmed by Neon', 'reader': 'gemini-4-neon'}, {'paper': 'P1', 'finding': 'F1', 'value': '0.52', 'result': 'not confirmed: JP check', 'reader': 'gemini-4-neon', 'match': 'not_located', 'why': 'row not found', 'images': ['/x/P1/number_crops/Table-2_p5.png']}],
+       'flagged': [{'paper': 'P1', 'id': 'F2', 'pages': [3], 'tokens': ['95%', '12'], 'result': ['not found: JP check', 'seen on screenshot'], 'images': [], 'statement_check_numbers': [{'tokens': ['95%']}]}]}
+_rows = _RG.numbers_for_jp_rows(_tdg, _NC)
+check('Numbers for JP (EVD) tab: image numbers not confirmed and statement numbers not seen are rows (confirmed and seen are not); a number sent from the image check is marked; every header has a note; the dropdown has the five choices',
+      [(r[0][1], r[0][2]) for r in _rows] == [('F1', '0.52'), ('F2', '95%')] and 'not a table cell' in _rows[1][0][3] and _rows[0][0][11] == 'Kappa was 0.41.' and _rows[0][1].endswith('Table-2_p5.png')
+      and all(_SS2.note_for(_RG.NUMBERS_JP_T, h) for h in _RG.NUMBERS_JP_HDR) and len(_RG.NUMBERS_JP_CHOICES) == 5 and 'JP: number correct?' in _RG.NUMBERS_JP_HDR and 'JP: note' in _RG.NUMBERS_JP_HDR)
+_ta, _tb = _tdg / 'a', _tdg / 'b'; _ta.mkdir(); _tb.mkdir(); (_ta / 'x.png').write_bytes(b'1'); (_tb / 'x.png').write_bytes(b'1'); (_ta / 'y.png').write_bytes(b'1'); (_tb / 'y.png').write_bytes(b'2')
+check('reuse of an earlier run\'s Neon reads and Liquid answers only when every image has the same name and the same bytes', NP.same_images([_ta / 'x.png'], [_tb / 'x.png']) and not NP.same_images([_ta / 'y.png'], [_tb / 'y.png']) and not NP.same_images([_ta / 'x.png'], [_tb / 'y.png']) and hasattr(NP, 'reuse_reads'))
 print('packages')
 for pkg in ('pymupdf', 'anthropic', 'openai', 'openpyxl', 'pillow', 'requests'):
     try: print(f'  {pkg} {md.version(pkg)}'); ok += 1

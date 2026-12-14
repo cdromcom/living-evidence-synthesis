@@ -35,7 +35,7 @@ Every question that a paper asks (a QUE node) is a sub-question of this one: eac
 
 ## 🎯 Purposes
 
-This vault supports a **systematic review on the use of automated technologies (especially large language models) for research evaluation** — peer review, evidence appraisal, error detection, citation integrity, and reporting-quality assessment.
+This vault supports a **systematic review on the use of automated technologies (especially large language models) for research evaluation**: peer review, evidence appraisal, error detection, citation integrity, and reporting-quality assessment.
 
 Instead of one long literature-review document, the vault decomposes findings into atomic, linkable units called **discourse graph nodes**. Each node grounds itself in a verbatim quote and a screenshot from the source PDF, so claims survive without you needing to re-read the underlying papers.
 
@@ -72,9 +72,9 @@ Instead of one long literature-review document, the vault decomposes findings in
 
 > [!tip] Six ways in
 >
-> 🟦 **Top-down (recommended for first-time readers).** Open [[DGRAPH]] — a single nested index of every QUE → CLM → EVD → CVT path in the vault. Every node is a clickable wikilink.
+> 🟦 **Top-down (recommended for first-time readers).** Open [[DGRAPH]]: a single nested index of every QUE → CLM → EVD → CVT path in the vault. Every node is a clickable wikilink.
 >
-> 🟪 **Filter-by-property.** Open [[ESS - Demo]] — a live database with 22 pre-built views for slicing the corpus by node type, 5C research dimension, methodological rigor, severity, or workflow status. Best when you want "show me only EVDs from low-external-validity-risk papers" or similar property filters.
+> 🟪 **Filter-by-property.** Open [[ESS - Demo]]: a live database with 22 pre-built views for slicing the corpus by node type, 5C research dimension, methodological rigor, severity, or workflow status. Best when you want "show me only EVDs from low-external-validity-risk papers" or similar property filters.
 >
 > 🟩 **Question-first.** Browse the `questions/` folder. Each QUE file lists its supporting CLMs with EVDs nested underneath.
 >
@@ -82,7 +82,7 @@ Instead of one long literature-review document, the vault decomposes findings in
 >
 > 🕸️ **Claim-first.** Browse `claims/`. A claim that several papers make lists all of them, with the supporting EVDs and the questions it answers.
 >
-> 🏆 **Leaderboard view.** Open [[Review-Arena]] — a head-to-head leaderboard of who wins at each subtask: AI alone, Human alone, or Human + AI. Each Subtask cell links back to its QUE for the full evidence base.
+> 🏆 **Leaderboard view.** Open [[Review-Arena]]: a head-to-head leaderboard of who wins at each subtask: AI alone, Human alone, or Human + AI. Each Subtask cell links back to its QUE for the full evidence base.
 
 ---
 
@@ -123,17 +123,19 @@ Open any EVD and you'll find:
 
 > [!example] EVD node anatomy
 >
-> 🔗 **Source** — wikilink to the paper's bibliographic note.
+> 🔗 **Source**: wikilink to the paper's SRC note.
 >
-> 📋 **Description** — verbatim quote from the paper + a screenshot of just that quote (not the whole page) + grounding figure/table screenshot.
+> 📋 **Evidence**: the finding in plain words, the verbatim quote with its citation, and a grounding screenshot of the quote highlighted on the page. On the LIVES web app these are three tabs: Revised Quote, Original Quote, and Original Screenshot.
 >
-> 🧪 **Methods Context** — three sub-sections (What was measured, How it was measured, Who was measured), each with prose summary + verbatim quote + screenshot.
+> 🧪 **Methods Context**: four subsections (What?, How?, When?, Who?) with the fields from the extraction card (for example Index test, Reference test, Timeframe, and Population).
 >
-> 📝 **Other Notes** — informal observations.
+> 📝 **Other Notes**: informal observations; on newer pages, the TRIPOD-LLM item 17 (Performance) table for this finding.
 >
-> ⚠️ **Caveats** — auto-derived list of CVTs that constrain this evidence.
+> ⚠️ **Caveats**: auto-derived list of CVTs that constrain this evidence.
 >
-> 💡 **Supports Claim(s)** — auto-derived list of CLMs from the same paper that this evidence may back.
+> 💡 **Supports Claim(s)**: auto-derived list of CLMs from the same paper that this evidence may back.
+>
+> On the web app only the Evidence section starts open; the others open on a click. A grounding screenshot outside the Evidence section becomes a small camera button that opens the screenshot in the right sidebar, and the AI use note appears in the "About this node" line at the bottom of the page.
 
 
 See this example EVD. Hover then click:
@@ -154,8 +156,8 @@ CLMs, CVTs, and QUEs follow analogous structures with their own reverse-link sec
 
 > [!info] Two grounding layers
 >
-> 1. **Verbatim quote** — text you can search, copy, and audit.
-> 2. **Screenshot of the quote region** — visual proof that the quote came from the paper without re-reading the full PDF.
+> 1. **Verbatim quote**: text you can search, copy, and audit.
+> 2. **Screenshot of the quote region**: visual proof that the quote came from the paper without re-reading the full PDF.
 >
 > Together they let a reader trust a node at a glance. The quote can be paste-checked; the screenshot rules out fabrication.
 
@@ -165,16 +167,16 @@ CLMs, CVTs, and QUEs follow analogous structures with their own reverse-link sec
 
 > [!info] On every node
 >
-> - `NodeFormality: ReadyForInternal` — structurally complete; ready for human review and use.
-> - `NodeFormality: draft` — not yet trusted: flagged by the verbatim audit, or waiting for human review. Today 24 of 211 nodes are drafts (14 EVDs, 6 CLMs, 4 CVTs). `pipeline/misc/evd-validation/paraphrase_report.tsv` lists the quotes that diverge from their paper.
-> - **AI-use footer.** Every page written by the new pipeline ends with a collapsed footer that says which model and version made it, when, from which prompt (a link) and whether a person has checked it, following the GAMER checklist for reporting AI use. Older pages get a footer that says what is known and what is not. The project-wide answers are in `pipeline/provenance/AI-disclosure.md`; who wrote what, by date, is in `pipeline/provenance/model-history.md`.
-> - **Quality signal rows** (on each source page: validity, rigor, openness, reporting, and so on) use the names in `pipeline/templates/quality-signal-labels.json`, which is the one place a row is renamed. Two recent names: **Statistical Accuracy** (scripted checks on the paper's own numbers: percentages, GRIM and GRIMMER, sample sizes, confidence intervals, F1 and kappa, effect sizes and more) and **Hype/spin** (formerly Non-Significant Result Spin). Quality signals are produced by the optional Module Q, run only on request.
+> - `NodeFormality: ReadyForInternal`: structurally complete; ready for human review and use.
+> - `NodeFormality: draft`: not yet trusted: flagged by the verbatim audit, or waiting for human review. Today 24 of 211 nodes are drafts (14 EVDs, 6 CLMs, 4 CVTs). `pipeline/misc/evd-validation/paraphrase_report.tsv` lists the quotes that diverge from their paper.
+> - **AI-use footer.** Every page written by the new pipeline ends with a collapsed footer that says which model and version made it, when, from which prompt (a link) and whether a person has checked it, following the GAMER checklist for reporting AI use. On the LIVES web app this footer is the "AI draft" link in the "About this node" line at the bottom of each page. Older pages get a footer that says what is known and what is not. The project-wide answers are in `pipeline/provenance/AI-disclosure.md`; who wrote what, by date, is in `pipeline/provenance/model-history.md`.
+> - **Quality signal rows** (on each source page: validity, rigor, openness, reporting, and so on) use the names in `pipeline/templates/quality-signal-labels.json`, which is the one place a row is renamed. Two recent names: **Statistical Accuracy** (scripted checks on the paper's own numbers: percentages, GRIM and GRIMMER, sample sizes, confidence intervals, F1 and kappa, effect sizes and more) and **Hype/spin** (formerly Non-Significant Result Spin). Quality signals are produced by the optional Module Q, run only on request. On the LIVES web app the rows open with the Show Quality Signals button (key Q) on SRC and EVD pages; clicking a row opens its detail in the right sidebar, and the Quality signals, Quality appraisal, and TRIPOD-LLM reporting tables are shown in that sidebar, not in the article.
 
 ---
 
 ## 🏷️ Rigor tags on every EVD
 
-Every EVD's frontmatter carries 8 inherited **paper-level rigor tags**. They summarize how methodologically robust the *paper* is — not the EVD specifically — so you can filter for "show me only EVDs from papers that pass the basics" before diving in. There are two families: **critical-appraisal** tags (does the design support the conclusions?) and **TRIPOD-LLM** tags (did the authors *report* what TRIPOD-LLM expects?). They answer different questions.
+Every EVD's frontmatter carries 8 inherited **paper-level rigor tags**. They summarize how methodologically robust the *paper* is (not the EVD specifically), so you can filter for "show me only EVDs from papers that pass the basics" before diving in. There are two families: **critical-appraisal** tags (does the design support the conclusions?) and **TRIPOD-LLM** tags (did the authors *report* what TRIPOD-LLM expects?). They answer different questions.
 
 > [!info] Critical-appraisal tags (5 domains + 1 summary)
 >
@@ -188,13 +190,13 @@ Every EVD's frontmatter carries 8 inherited **paper-level rigor tags**. They sum
 >
 > | Domain | What it asks |
 > |---|---|
-> | `appraisal/construct-validity/...` | Does the metric (F1, accuracy, kappa, etc.) actually measure what the authors claim — including the deployment construct, not just an academic proxy? |
+> | `appraisal/construct-validity/...` | Does the metric (F1, accuracy, kappa, etc.) actually measure what the authors claim, including the deployment construct, not just an academic proxy? |
 > | `appraisal/internal-validity/...` | Could the comparison be biased? Test-set contamination, data leakage, confounded prompts, asymmetric scoring rules, LLM-as-judge circularity. |
 > | `appraisal/external-validity/...` | Do findings generalize beyond this dataset / model / domain? Sample restrictions (single discipline, single conference, English-only) live here. |
 > | `appraisal/statistical-rigor/...` | Confidence intervals, paired tests, multiple-comparison correction, sample size for the rare/important class. |
 > | `appraisal/reproducibility/...` | Code + data availability, deterministic outputs (seed/temperature reported?), proprietary-API dependencies, dated model snapshots. |
 >
-> Plus one summary tag: `appraisal/overall/L<n>-M<n>-H<n>` — counts of low / some-concerns / high domains. Example: `appraisal/overall/L2-M2-H1` = 2 low-risk, 2 some-concerns, 1 high-risk across the 5 domains. Higher L number = more rigorous.
+> Plus one summary tag: `appraisal/overall/L<n>-M<n>-H<n>`: counts of low / some-concerns / high domains. Example: `appraisal/overall/L2-M2-H1` = 2 low-risk, 2 some-concerns, 1 high-risk across the 5 domains. Higher L number = more rigorous.
 
 > [!info] TRIPOD-LLM tags (compliance bucket + raw proportion)
 >
@@ -207,12 +209,12 @@ Every EVD's frontmatter carries 8 inherited **paper-level rigor tags**. They sum
 >
 > The two TRIPOD-LLM tags condense those rows into a single proportion:
 >
-> - **`tripod-llm/compliance/<bucket>`** — bucketed reporting completeness.
+> - **`tripod-llm/compliance/<bucket>`**: bucketed reporting completeness.
 > - Proportion = ✅ / (✅ + ⚠️ + ❌); ➖ rows are excluded as not applicable.
 >   - `high` → ≥80% ✅ rate
->   - `moderate` → 60–80% ⚠️ rate
+>   - `moderate` → 60 to 80% ⚠️ rate
 >   - `low` → <60% ❌ rate
-> - **`tripod-llm/proportion/<NN>pct`** — the raw rounded percentage, useful for sorting (e.g., `tripod-llm/proportion/72pct`).
+> - **`tripod-llm/proportion/<NN>pct`**: the raw rounded percentage, useful for sorting (e.g., `tripod-llm/proportion/72pct`).
 >
 > **Important.** TRIPOD-LLM compliance and critical-appraisal rigor are *different things*. A paper can be ✅ across most TRIPOD-LLM items (it *says* a lot about its methods) yet still 🔴 on construct validity (the methods it describes don't actually support the deployment claim). Use both signals together. TRIPOD-LLM answers the question "did they tell us what we need to know?" and the appraisal answers the question "does what they did support what they conclude?"
 
@@ -236,11 +238,11 @@ Every EVD's frontmatter carries 8 inherited **paper-level rigor tags**. They sum
 >
 > - **Show me only EVDs from low-risk-on-external-validity papers** → click `appraisal/external-validity/low-risk`.
 > - **Show me only EVDs from papers reporting transparently** → click `tripod-llm/compliance/high`.
-> - **Find the most-rigorous-overall EVDs** → look for `appraisal/overall/L5-M0-H0` (none in this vault yet — most papers sit around L0-M3-H2).
+> - **Find the most-rigorous-overall EVDs** → look for `appraisal/overall/L5-M0-H0` (none in this vault yet; most papers sit around L0-M3-H2).
 
 > [!caution] Read before filtering
 >
-> The tags are **paper-level**, inherited by every EVD from the same paper. So all EVDs from a given paper share the same 8 tags. The tags don't tell you whether *this specific finding* is more or less rigorous than the paper average — they're a paper-level prior, not an EVD-level judgment. For per-EVD specifics, read the EVD's `## Other Notes` item-17 (Performance) mini-table and the source page's full Critical Appraisal section.
+> The tags are **paper-level**, inherited by every EVD from the same paper. So all EVDs from a given paper share the same 8 tags. The tags don't tell you whether *this specific finding* is more or less rigorous than the paper average; they're a paper-level prior, not an EVD-level judgment. For per-EVD specifics, read the EVD's `## Other Notes` item-17 (Performance) mini-table and the source page's full Critical Appraisal section.
 
 ---
 
@@ -280,7 +282,7 @@ flowchart TB
     end
 
     subgraph EX["2. Extract (PICOST first)"]
-        F["PICOST record per finding, saved as JSON<br/>every number has page, table, row, column<br/>Not reported if the paper is silent<br/>Results give EVDs, Discussion gives CVTs and CLMs,<br/>Introduction gives QUEs"]
+        F["PICOST record per finding, saved as JSON<br/>every number has page, table, row, column<br/>Not reported if the paper does not say<br/>Results give EVDs, Discussion gives CVTs and CLMs,<br/>Introduction gives QUEs"]
         G["Spotlight: Neon returns the exact quote,<br/>PyMuPDF finds it, boxes it and highlights the page<br/>a quote not found is a flag"]
         H["Checks: decision models (Liquid d1.2-ultra, Perplexity Decider 1.3)<br/>relevancy, fidelity, quote and table grounding<br/>every finding: Sol looks at the crop (pass, fail or cannot verify)<br/>Sonnet 5.5 only on rare disputes"]
         I["JP spot check A<br/>3 PICOST cards per paper<br/>an error stops the batch"]
@@ -411,9 +413,9 @@ flowchart TB
 | Part of the pipeline | Per paper | This batch (29 papers) | Notes |
 | --- | --- | --- | --- |
 | Extraction through verification (manifest `spent_usd`) | $2.54 on average (runs ranged $2.01 to $3.21) | $73.69 | PIRD extraction, quote checks, drafts, quality signals with two raters, content verification checks |
-| SRC page and node pages | about $0.48 | $14.02 (call-log estimate) | OpenAI writer $4.76, Google judge $4.12, Anthropic $5.14 |
+| SRC page and node pages | about $0.24 | $7.01 (per-call recorded cost, batch rate) | OpenAI writer $2.38, Google judge $2.06, Anthropic $2.57 |
 | Pangram AI-writing check (optional) | $3.11 on average at the bulk rate over the 9 papers checked; the longest, Tu 2026 (19,387 words), cost $7.76 | $33.01 for 9 papers | $0.04 per 100 words on the bulk route; priced per word, so long papers cost most |
-| **Total for papers that got every step** | **about $6 per paper with Pangram, $3 without** | **$120.72 for what was run** | The 18 papers without a Pangram result are not in the total |
+| **Total for papers that got every step** | **about $6 per paper with Pangram, $3 without** | **$113.71 for what was run** | The 18 papers without a Pangram result are not in the total |
 
 Money that was spent without adding to the result: $5.05 more than needed on 8 Pangram checks sent on the standard route (bulk is 20% cheaper), and $2.95 on a run that was stopped and replaced (`2026-12-05_o5-h1c-h2a`). Screening, search and the 2026-11-28 pilot are not in these numbers.
 
@@ -452,17 +454,17 @@ The pipeline sounds an alarm at each stop. Plan to be reachable at those times; 
 
 ## 📚 Further reading
 
-- **[[dgraph]]** — the comprehensive nested index.
-- **[[History]]** — every change made to the vault, newest first.
-- **[[Skill]]** — the skill for extracting nodes from new papers.
-- **[[Tools-and-Models]]** — the PDF tools and AI models, token budgets, prices, and the statistical-check and embedding tools (for maintainers).
-- **[[Pipeline-design-and-longevity]]** — how the pipeline is built to last, and how to swap models or customize it for another review.
-- **[[TIPS]]** — short practical lessons (Google Cloud billing, Zotero).
-- **[[Review-sheets-spec]]** — the step-by-step review sheets and the quality-signals benchmark sheet.
-- **[[T - EVD tiers]]** — primary, secondary and tertiary evidence.
-- **[[AI-disclosure]]** and **[[model-history]]** — how AI was used here (GAMER checklist) and which model wrote what, by date.
-- **[[LOG]]** — the working log of the benchmarking and pipeline-v2 sessions, with the prompt log beside it.
-- **[[LIVES-design-spec]]** — the design and development spec for the website.
+- **[[dgraph]]**: the comprehensive nested index.
+- **[[History]]**: every change made to the vault, newest first.
+- **[[Skill]]**: the skill for extracting nodes from new papers.
+- **[[Tools-and-Models]]**: the PDF tools and AI models, token budgets, prices, and the statistical-check and embedding tools (for maintainers).
+- **[[Pipeline-design-and-longevity]]**: how the pipeline is built to last, and how to swap models or customize it for another review.
+- **[[TIPS]]**: short practical lessons (Google Cloud billing, Zotero).
+- **[[Review-sheets-spec]]**: the step-by-step review sheets and the quality-signals benchmark sheet.
+- **[[T - EVD tiers]]**: primary, secondary and tertiary evidence.
+- **[[AI-disclosure]]** and **[[model-history]]**: how AI was used here (GAMER checklist) and which model wrote what, by date.
+- **[[LOG]]**: the working log of the benchmarking and pipeline-v2 sessions, with the prompt log beside it.
+- **[[LIVES-design-spec]]**: the design and development spec for the website.
 
 ---
 

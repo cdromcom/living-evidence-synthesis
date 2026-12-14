@@ -38,6 +38,14 @@
       "needs JP"
     ]
   },
+  "numbers_check": {
+    "_about": "Stage 9 image check of numbers (scripts/numbers_on_pages.py image_check), JP 2026-12-12: the reader of whole-table and whole-figure crops for numbers that stage 2 marked image_check ('table' or 'figure'). image_reader 'neon' (default): each distinct table or figure (paper, page, label; continuation pages added) is sent once to neon_model through the Batch API (llm_batch.submit_batch; standard mode when the run is in standard mode), Neon transcribes the table into rows and columns (a figure: the values printed on it with their labels), and code looks each number up by row and column (figure: by label) with a strict comparison of the main number and of every other number of two or more digits. 'liquid': the earlier Liquid yes/no question per number with a one-digit control (kept for comparison; it found 47 of 70 known cells, Neon 66 of 70, 0 wrong, on 2026-12-11). Neon's cost counts toward cap_usd (the run stops before submitting when spent plus the worst case passes the cap).",
+    "image_reader": "neon",
+    "neon_model": "gemini-4-neon",
+    "neon_effort": "low",
+    "neon_max_tokens": 12000,
+    "image_tokens_estimate": 2500
+  },
   "checks": {
     "dm_low": 0.6,
     "dm_spread": 0.35,

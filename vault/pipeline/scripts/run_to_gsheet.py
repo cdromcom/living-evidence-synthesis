@@ -99,6 +99,59 @@ def about_models_and_tools(M):
     return rows
 
 
+NUMBERS_JP_T = 'Numbers for JP (EVD)'
+NUMBERS_JP_HDR = ['Paper', 'EVD finding', 'Number', 'Check', 'Table or figure', 'PDF page', 'Row', 'Column', 'Neon read', 'Neon match', 'Why not confirmed',
+                  'EVD statement (first 200 characters)', 'Crop images', 'Crop (image)', 'JP: number correct?', 'JP: note']
+NUMBERS_JP_CHOICES = ['yes, correct where named', 'yes, but in another place', 'no, wrong value', 'no, not in the paper', 'cannot tell']
+CONFIRMED = ('confirmed by Neon', 'seen on screenshot')
+
+
+def numbers_for_jp_rows(d, NC):
+    """Rows of the Numbers for JP (EVD) tab (JP, 2026-12-12), from numbers_check.json: every image_checked number whose result is not confirmed (Neon, or
+    Liquid when that reader ran), then every statement number the Liquid screenshot check did not see (result other than 'seen on screenshot'; numbers that
+    stage 2 sent to the statement check because they are not table cells are among these). Each row ends with the path of the first image, for the picture column."""
+    st = {}
+    def statement(ck, fid):
+        if ck not in st:
+            f_ = d / ck / 'picost.json'; st[ck] = {f['id']: f.get('statement', '') for f in json.load(open(f_)).get('findings', [])} if f_.exists() else {}
+        return str(st[ck].get(fid, ''))[:200]
+    rows = []
+    for x in NC.get('image_checked', []):
+        if x.get('result') in CONFIRMED: continue
+        imgs = x.get('images') or []
+        rows.append(([x['paper'], x['finding'], str(x.get('value', '')), f"table or figure image ({'Neon' if 'neon' in str(x.get('reader', '')) else 'Liquid'})", x.get('table_or_figure') or '', x.get('pdf_page') or '',
+                      x.get('row') or '', x.get('column') or '', x.get('transcribed') or '', str(x.get('match', '')), x.get('why') or x.get('result') or '', statement(x['paper'], x['finding']),
+                      ', '.join(Path(i).name for i in imgs), '', '', ''], imgs[0] if imgs else None))
+    for x in NC.get('flagged', []):
+        rer = {t for y in x.get('statement_check_numbers') or [] for t in y.get('tokens', [])}
+        for t_, r_ in zip(x['tokens'], x['result']):
+            if r_ == 'seen on screenshot': continue
+            imgs = x.get('images') or []
+            rows.append(([x['paper'], x['id'], t_, 'statement number on screenshots (Liquid)' + (' (not a table cell: sent from the image check)' if t_ in rer else ''), '', ', '.join(map(str, x.get('pages', []))),
+                          '', '', '', '', r_, statement(x['paper'], x['id']), ', '.join(Path(i).name for i in imgs), '', '', ''], imgs[0] if imgs else None))
+    return rows
+
+
+def numbers_for_jp_tab(wb, d, NC, tab, thumbs):
+    """Builds the Numbers for JP (EVD) tab with the column notes of config/column_notes.json (by_sheet 'Numbers for JP*'), the house style (sheet_style.polish
+    through tab), a picture or an 'open screenshot' link (--link-images / --link-map) in Crop (image), and JP's two input columns: a dropdown and a note."""
+    rows = numbers_for_jp_rows(d, NC)
+    if not rows: return None
+    H = NUMBERS_JP_HDR; ic = H.index('Crop (image)') + 1; jp = H.index('JP: number correct?') + 1
+    ws = tab(NUMBERS_JP_T, H, [r for r, _ in rows], [30, 8, 10, 24, 16, 8, 24, 24, 20, 10, 40, 60, 30, 40, 22, 30], jp_from=jp, img=(ic,))
+    for c_ in range(1, len(H) + 1):   # this tab's own notes (config/column_notes.json) win over the general ones
+        t_ = SS.note_for(NUMBERS_JP_T, H[c_ - 1])
+        if t_: cm = Comment(t_, 'LIVES pipeline'); cm.width = 340; cm.height = 40 + 18 * (len(t_) // 48 + 1); ws.cell(1, c_).comment = cm
+    for i, (_, img) in enumerate(rows, 2): put_image(ws, d, i, ic, img, 420, thumbs, 'finding')
+    if 'Lists' not in wb.sheetnames:
+        ls = wb.create_sheet('Lists'); ls.append(['JP: number correct? (choices)']); ls.cell(1, 1).comment = Comment('The choices of the JP: number correct? dropdown in the Numbers for JP (EVD) tab.', 'LIVES pipeline')
+        for ch in NUMBERS_JP_CHOICES: ls.append([ch])
+        ls.column_dimensions['A'].width = 34
+    dv = DataValidation(type='list', formula1=f"=Lists!$A$2:$A${len(NUMBERS_JP_CHOICES) + 1}", allow_blank=True); ws.add_data_validation(dv)
+    dv.add(f'{get_column_letter(jp)}2:{get_column_letter(jp)}{ws.max_row}'); ws.auto_filter.ref = ws.dimensions
+    return ws
+
+
 def _build(a, out, thumbs, scale, quality, drop, link_dir):
     """One build of the workbook with the given picture settings (see build_workbook). Reads the run folder, writes nothing into it."""
     IMG.update(scale=scale, quality=quality, drop=set(drop), link_dir=link_dir, dropped=0, linked=0)
@@ -399,6 +452,7 @@ def _build(a, out, thumbs, scale, quality, drop, link_dir):
             for t_, f_, c_, r_ in zip(x['tokens'], x['found'], x['control'], x['result']):   # one row per number (was one cell per finding with every number joined)
                 nr.append([x['paper'], x['id'], ', '.join(map(str, x['pages'])), x['statement'], t_, round(f_, 2) if f_ is not None else '', round(c_, 2) if c_ is not None else '', r_, '', '', ''])
         tab('Numbers check (EVD findings)', ['Paper', 'Finding', 'Cited PDF pages', 'Statement (first 200 characters)', 'Number not in the text of the cited pages', 'Liquid d1.2-ultra: number appears on the screenshots (probability)', 'Control: same number with one digit changed (should be low)', 'Result', 'Screenshots looked at (image)', 'JP: are the numbers right? (yes/no)', 'JP: notes'], nr, [30, 8, 12, 60, 14, 14, 14, 24, 40, 16, 30], jp_from=10)
+        numbers_for_jp_tab(wb, d, NC, tab, thumbs)
     fa_f = d / 'failure_analysis.json'
     if fa_f.exists():
         FA = json.load(open(fa_f)); fr = [[x['paper'], x['ntype'], x['nid'], f"'Verification (all nodes)' row {x['row']} (cells A{x['row']}:AB{x['row']})", x['item'], x['passage'], x['sonnet_reason'], x['who_is_right'], x['failure_type'], x['reason'], x['fix'], '', ''] for x in sorted(FA, key=lambda x: (x['ntype'], x['row']))]

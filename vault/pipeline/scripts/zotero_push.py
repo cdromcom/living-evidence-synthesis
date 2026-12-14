@@ -3,13 +3,19 @@
 
   python3 zotero_push.py            dry run: lists what would be added, changes nothing
   python3 zotero_push.py --apply    adds the items
-  python3 zotero_push.py pdfs [--apply] [--max N] [--serp]   attaches PDFs to the JP include items that have none (JP, 2026-12-10); without --apply it only counts them
+  python3 zotero_push.py pdfs [--apply] [--max N] [--serp] [--supplements] [--doi DOI ...]   (--supplements: also write supplement links; off by default since 2026-12-11)
+  python3 zotero_push.py pdfs [--apply] [--max N] [--serp] [--doi DOI ...]   PDFs, versions and supplements of the JP include items (JP, 2026-12-10 and 2026-12-11)
+        Runs "find_pdfs.py run" on ~/.cache/lives-bench/zotero-pdfs (the DOI cache, PDF routes, step 3 versions, step 4 supplements lists), then for each JP include item:
+        uploads a PDF it found; writes the version into Extra ("Latest version DOI: ...", "Preprint (Archive): ...", "Version check (find_pdfs.py): ...", other Extra lines kept);
+        adds each code, data and supplement link of the supplements list as a linked-URL attachment titled "Supplement: <source> - <name> (<size>)". Nothing is downloaded from those links.
+        A link or line already on the item is not added again. Without --apply the find_pdfs.py steps still run on this computer, and the Zotero changes are printed, not made.
+        --max N: at most N papers sent to the PDF routes in this run (default 200). --doi: only these items (repeatable; for tests).
         --serp: also search Google Scholar through SerpAPI (one paid search per paper, key SERP_API_Key) for papers on the manual list not yet tried that way; not used in the weekly run
 
 PDFs: the free routes of find_pdfs.py (preprint-server links, Unpaywall, OpenAlex, Semantic Scholar, Europe PMC, the DOI landing page, arXiv title search; no SerpAPI, no pirate sources),
 then fetchpdf on the papers they missed (find_pdfs.py step 1b, JP 2026-12-11: PubMed Central XML, Crossref, Internet Archive Scholar, Zenodo, UMD library access; XML or HTML full text
 becomes a PDF marked as not the publisher's, and the XML or HTML is kept in ~/.cache/lives-bench/zotero-pdfs/fulltext).
-Each paper is tried once. Found PDFs are saved in ~/.cache/lives-bench/zotero-pdfs/pdfs/ and uploaded to Zotero as a child attachment of the item (group file storage).
+Each route is tried once per paper (the DOI cache ~/.cache/lives-bench/find_pdfs_doi_cache.json records it; a rate limit or time-out is tried again). Found PDFs are saved in ~/.cache/lives-bench/zotero-pdfs/pdfs/ and uploaded to Zotero as a child attachment of the item (group file storage).
 Papers no free route has go to ~/.cache/lives-bench/zotero-pdfs/manual.csv: run "find_pdfs.py manual ~/.cache/lives-bench/zotero-pdfs", save the PDFs to ~/Downloads,
 then "find_pdfs.py collect ~/.cache/lives-bench/zotero-pdfs"; the next "zotero_push.py pdfs --apply" (or the weekly run) uploads them.
 
@@ -83,7 +89,7 @@ def item(z, rec, w):
     return it
 
 
-PDF_DIR = Path.home() / '.cache/lives-bench/zotero-pdfs'
+PDF_DIR = Path(os.environ['ZOTERO_PDF_DIR']) if os.environ.get('ZOTERO_PDF_DIR') else Path.home() / '.cache/lives-bench/zotero-pdfs'   # env override for scratch test runs (JP, 2026-12-11)
 idoi = lambda i: ndoi(i['data'].get('DOI') or (re.search(r'DOI:\s*(\S+)', i['data'].get('extra', '')) or [None, ''])[1])
 
 
@@ -95,85 +101,122 @@ def has_pdf(z, i):
     return i['meta'].get('numChildren', 0) > 0 and any(c['data'].get('contentType') == 'application/pdf' for c in z.children(i['key']))
 
 
-def pdfs(apply, max_n, serp=False):
+SUPP_ON = '--supplements' in sys.argv   # supplement links are written to Zotero only with --supplements (JP, 2026-12-11)
+SUPP_KINDS = ('code', 'data', 'data file', 'supplement')   # manifest kinds written to Zotero; publisher main-text links and other cited files are left out
+V_LABELS = ('Latest version DOI:', 'Preprint (Archive):', 'Version check (find_pdfs.py):')
+HOSTS = {'github.com': 'GitHub', 'gitlab.com': 'GitLab', 'zenodo.org': 'Zenodo', 'osf.io': 'OSF', 'figshare.com': 'figshare', 'datadryad.org': 'Dryad', 'huggingface.co': 'Hugging Face', 'kaggle.com': 'Kaggle', 'codeocean.com': 'Code Ocean', 'physionet.org': 'PhysioNet'}
+uurl = lambda u: re.sub(r'^https?://(www\.)?', '', (u or '').strip()).rstrip('/').lower()   # one form of a link for the duplicate check
+
+
+def version_lines(doi, v):
+    """The Extra lines of the version record find_pdfs.py keeps in the DOI cache (JP's rule: cite the published or latest version, keep the older one as Archive)."""
+    out = [f"Latest version DOI: {v['latest_doi']}"] if v.get('latest_doi') and v['latest_doi'] != doi else []
+    out += [f'Preprint (Archive): {d}' for d in dict.fromkeys(x.strip() for x in (v.get('archive_doi') or '').split(';')) if d]
+    if v.get('version_relation'): out.append(f"Version check (find_pdfs.py): {v['version_relation']}")
+    return out
+
+
+def new_extra(old, lines):
+    """Old Extra with the find_pdfs.py version lines replaced by the current ones; every other line kept as it was."""
+    keep = [l for l in (old or '').splitlines() if not l.startswith(V_LABELS)]
+    return '\n'.join(keep + lines).strip()
+
+
+def supp_title(it):
+    u = urllib.parse.urlparse(it['url']); host = u.netloc.lower().removeprefix('www.')
+    src = next((v for k, v in HOSTS.items() if host == k or host.endswith('.' + k)), host)
+    path = urllib.parse.unquote(u.path).strip('/')
+    md = re.match(r'10\.5281/zenodo\.(\d+)|10\.6084/m9\.figshare\.(\d+)|10\.17605/osf\.io/(\w+)', path, re.I) if host == 'doi.org' else None
+    if md: return f'Supplement: {("Zenodo", "figshare", "OSF")[[g is not None for g in md.groups()].index(True)]} \u2013 record {next(g for g in md.groups() if g)}'
+    m = re.search(r'records?/(\d+)/files/(.+?)(?:/content)?$', path)
+    name = m.group(2) if m else (f'record {re.search(r"(\d+)$", path).group(1)}' if src == 'Zenodo' and re.search(r'records?/\d+$', path) else path or host)
+    n = it.get('size_bytes'); size = '' if not n else f' ({n / 1e9:.1f} GB)' if n >= 1e9 else f' ({n / 1e6:.1f} MB)' if n >= 1e6 else f' ({max(1, round(n / 1e3))} KB)'
+    return f'Supplement: {src} \u2013 {name[:120]}{size}'
+
+
+def supp_items(e):
+    """Code, data and supplement links of the paper's supplements list (DIR/manifests/*.json, written by find_pdfs.py step 4); one entry per link."""
+    p = Path(e.get('manifest') or '')
+    if not e.get('manifest') or not p.is_file(): return []
+    out = {}
+    for it in json.loads(p.read_text(encoding='utf-8')).get('items', []):
+        if it.get('kind') in SUPP_KINDS and not it['url'].endswith('-'): out.setdefault(uurl(it['url']), it)   # a link ending in a hyphen was cut at a line break in the PDF text; left out
+    return list(out.values())
+
+
+def write_extras(z, i, cache, apply, ckey):
+    """Write the version lines into Extra and the supplements as linked-URL attachments of Zotero item i; nothing that is already there is added again."""
+    e = cache.get(ckey) or {}; v = e.get('version') or {}; lines = version_lines(idoi(i), v) if v else []
+    old = i['data'].get('extra', ''); ex = new_extra(old, lines) if lines else old
+    have = {uurl(c['data'].get('url')) for c in (z.everything(z.children(i['key'])) if i['meta'].get('numChildren', 0) else []) if c['data'].get('itemType') == 'attachment' and c['data'].get('url')}
+    add = [it for it in supp_items(e) if uurl(it['url']) not in have] if SUPP_ON else []   # off unless --supplements (JP 2026-12-11: the lists mix cited tools with the paper's own code and data)
+    new_lines = [l for l in lines if l not in (old or '').splitlines()]
+    title = (i['data'].get('title') or '')[:70]
+    if ex != old: print(f'  {title}: Extra ' + ('; '.join(new_lines) if new_lines else 'version lines replaced'))
+    for it in add: print(f'  {title}: + {supp_title(it)}')
+    if not apply: return (ex != old), len(add)
+    if ex != old:
+        d = z.item(i['key'])['data']; d['extra'] = new_extra(d.get('extra', ''), lines); z.update_item(d)   # read again: the item's version may have changed
+    if add:
+        tpl = z.item_template('attachment', 'linked_url'); items = []
+        for it in add: t = dict(tpl); t.update(title=supp_title(it), url=it['url'], contentType=it.get('content_type') or ''); t.pop('parentItem', None); items.append(t)
+        for k in range(0, len(items), 50):
+            res = z.create_items(items[k:k + 50], parentid=i['key'])
+            if res.get('failed'): print('  supplement links failed:', str(res['failed'])[:200])
+    return (ex != old), len(add)
+
+
+def pdfs(apply, max_n, serp=False, only_dois=()):
+    """PDFs, versions and supplements of the JP include items, through find_pdfs.py run (the DOI cache, step 3 versions and step 4 supplements lists, JP 2026-12-11).
+    Without --apply: the find_pdfs.py steps run on this computer (PDF folder, DOI cache, supplements lists) and the Zotero changes are printed, not made."""
     sys.argv, argv = sys.argv[:1], sys.argv   # find_pdfs reads sys.argv at import
-    import find_pdfs as FP
-    sys.argv = argv; F = FP.F
-    SP.load_env(); F.load_env(); e = os.environ
+    import find_pdfs as FP, argparse
+    sys.argv = argv
+    SP.load_env(); FP.load_env(); e = os.environ
     z = zotero.Zotero(e['ZOTERO_LIBRARY_ID'], e['ZOTERO_LIBRARY_TYPE'], e['ZOTERO_API_KEY'])
     have = z.everything(z.collection_items_top(e['ZOTERO_COLLECTION_KEY']))
     recs = jp_includes(SP.Sheet(SP.session())); rd = {r['doi'] for r in recs} - {''}; rt = {norm(r['title']) for r in recs}
     inc = [i for i in have if (idoi(i) and idoi(i) in rd) or norm(i['data'].get('title')) in rt]
-    need = [i for i in inc if not has_pdf(z, i)]
+    if only_dois: inc = [i for i in inc if idoi(i) in only_dois]; print('only the items with DOI', ', '.join(only_dois))
+    pdf_in = {i['key']: has_pdf(z, i) for i in inc}; need = [i for i in inc if not pdf_in[i['key']]]
     print(f'JP include items in the folder: {len(inc)}; without a PDF: {len(need)}')
-    if not apply: print('dry run: nothing searched or uploaded (add --apply)'); return
-    (PDF_DIR / 'pdfs').mkdir(parents=True, exist_ok=True); F.PDFS = PDF_DIR
-    rows = FP.load_state(PDF_DIR); key = lambda doi, title: doi or 'title:' + norm(title)
-    byk = {key(r['DOI'], r['Title']): r for r in rows}
-    for i in need:   # each paper is tried once; manual ones wait for find_pdfs.py manual and collect
-        k = key(idoi(i), i['data'].get('title'))
-        if k not in byk:
-            r = {**{f: '' for f in FP.FIELDS}, 'DOI': idoi(i), 'Title': re.sub(r'\s+', ' ', i['data'].get('title') or '').strip(), 'Year': yr(i), 'status': 'todo'}
-            rows.append(r); byk[k] = r
-    tried = 0
-    for i in need:
-        r = byk[key(idoi(i), i['data'].get('title'))]
-        if r['status'] != 'todo' or tried >= max_n: continue
-        tried += 1; p = FP.paper(r); m = F.lookup(p)
-        b, name, u, fails = F.try_missing(p, 2)
-        nm = F.make_name(p, m) if b else ''; why = F.name_problem(nm) if b else ''
-        if b and not why:
-            (PDF_DIR / 'pdfs' / nm).write_bytes(b); r.update(status='found', source=name, file=nm, note='')
-        else:
-            r.update(status='manual', landing_url=i['data'].get('url') or (f'https://doi.org/{r["DOI"]}' if r['DOI'] else ''), note=(why or ' | '.join(fails))[:300])
-        print(f'{tried}. {r["status"]:7} {r["Title"][:70]}', flush=True); FP.save_state(PDF_DIR, rows)
-    # fetchpdf on the papers the free routes missed, once per paper (JP 2026-12-11): find_pdfs.py step 1b, XML or HTML full text kept in PDF_DIR/fulltext
-    fp = [byk[key(idoi(i), i['data'].get('title'))] for i in need]
-    fp = [r for r in fp if r['status'] == 'manual' and r['DOI'] and 'fetchpdf-tried' not in r['note']]
-    if fp:
-        meta = {r['DOI']: F.lookup(FP.paper(r)) for r in fp}
-        for r in fp: r['status'] = 'todo-serp'   # the status fetchpdf_step works on
-        FP.fetchpdf_step(PDF_DIR, rows, meta)
-        for r in fp:
-            if r['status'] == 'todo-serp': r['status'] = 'manual'
-            if r['status'] == 'manual': r['note'] = ('fetchpdf-tried; ' + r['note'])[:300]
-        FP.save_state(PDF_DIR, rows)
-    if serp:   # Google Scholar through SerpAPI for the manual list, once per paper (JP, 2026-12-10)
-        skey = FP.serp_key(); used = 0
-        for i in need:
-            r = byk[key(idoi(i), i['data'].get('title'))]
-            if r['status'] != 'manual' or 'serp-tried' in r['note'] or not r['Title']: continue
-            used += 1; p = FP.paper(r); links = []
-            try: urls = F.serp_urls(p, skey)
-            except Exception as ex: urls = []; links.append(f'SerpAPI failed ({type(ex).__name__})')
-            for u in urls[:6]:
-                try: b, _ = F.http(u, binary=True, headers={'Accept': 'application/pdf,*/*'})
-                except Exception: links.append(u); continue
-                ok, _w = F.verify(b, p)
-                if ok:
-                    nm = F.make_name(p, F.lookup(p))
-                    if not F.name_problem(nm): (PDF_DIR / 'pdfs' / nm).write_bytes(b); r.update(status='found', source='Google Scholar via SerpAPI', file=nm); break
-                links.append(u)
-            if r['status'] == 'manual': r['scholar_links'] = ' '.join(x for x in links if x.startswith('http')); r['note'] = ('serp-tried; ' + r['note'])[:300]
-            print(f'serp {used}. {r["status"]:7} {r["Title"][:70]}', flush=True); FP.save_state(PDF_DIR, rows)
-        print(f'SerpAPI searches used: {used}')
+    (PDF_DIR / 'pdfs').mkdir(parents=True, exist_ok=True)
+    rows = FP.load_state(PDF_DIR); byk = {FP.ck(r): r for r in rows}
+    row = lambda i: byk[FP.ck({'DOI': idoi(i), 'Title': re.sub(r'\s+', ' ', i['data'].get('title') or '').strip()})]
+    for i in inc:
+        r = {**{f: '' for f in FP.FIELDS}, 'DOI': idoi(i), 'Title': re.sub(r'\s+', ' ', i['data'].get('title') or '').strip(), 'Year': yr(i),
+             'status': 'in-zotero' if pdf_in[i['key']] else 'todo', 'landing_url': i['data'].get('url') or ''}
+        if FP.ck(r) not in byk: rows.append(r); byk[FP.ck(r)] = r
+        elif pdf_in[i['key']] and byk[FP.ck(r)]['status'] != 'in-zotero': byk[FP.ck(r)]['status'] = 'in-zotero'   # a PDF was attached in Zotero by hand
+    FP.save_state(PDF_DIR, rows)
+    # find_pdfs.py run: DOI cache, free routes, fetchpdf, SerpAPI only with --serp, versions, supplements lists (each route tried once per DOI)
+    FP.run(argparse.Namespace(out=str(PDF_DIR), input=None, doi=None, cache=str(FP.DOI_CACHE), retry=False, recheck_versions=False, no_manifest=False, serp=serp, serp_cap=40,
+                              max_fail=2, no_fetchpdf=False, vault=False, only={FP.ck(row(i)) for i in inc}, max_search=max_n))
+    rows = FP.load_state(PDF_DIR); byk = {FP.ck(r): r for r in rows}; cache = FP.load_cache(FP.DOI_CACHE)
     up = fail = 0
     for i in need:
-        r = byk[key(idoi(i), i['data'].get('title'))]
+        r = row(i)
         if r['status'] not in ('found', 'collected') or not (PDF_DIR / 'pdfs' / r['file']).exists(): continue
+        if not apply: print(f'  {r["Title"][:70]}: + PDF {r["file"]}'); continue
         res = z.attachment_simple([str(PDF_DIR / 'pdfs' / r['file'])], i['key'])
         if res.get('success') or res.get('unchanged'): r['status'] = 'in-zotero'; up += 1
         else: r['note'] = ('upload failed: ' + str(res.get('failure'))[:200]); fail += 1
         FP.save_state(PDF_DIR, rows)
+    ne = ns = 0
+    for i in inc:   # versions into Extra, supplements as linked-URL attachments (JP 2026-12-11)
+        x, n = write_extras(z, i, cache, apply, FP.ck(row(i))); ne += x; ns += n
     c = {}
-    for i in need: s_ = byk[key(idoi(i), i['data'].get('title'))]['status']; c[s_] = c.get(s_, 0) + 1
-    print(f'PDFs: searched {tried}; uploaded to Zotero {up}; upload failures {fail}; still without a PDF {len(need) - up} (by status {c}); manual list {PDF_DIR / "manual.csv"}')
+    for i in need: s_ = row(i)['status']; c[s_] = c.get(s_, 0) + 1
+    verb = 'changed' if apply else 'would change (dry run, nothing written to Zotero; add --apply)'
+    print(f'PDFs: uploaded to Zotero {up}; upload failures {fail}; still without a PDF {len(need) - up} (by status {c}); manual list {PDF_DIR / "manual.csv"}')
+    print(f'Zotero {verb}: Extra of {ne} items; supplement links {ns}')
 
 
 def main():
     if len(sys.argv) > 1 and sys.argv[1] == 'pdfs':
         mx = int(sys.argv[sys.argv.index('--max') + 1]) if '--max' in sys.argv else 200
-        return pdfs('--apply' in sys.argv, mx, '--serp' in sys.argv)
+        only = [ndoi(sys.argv[k + 1]) for k, x in enumerate(sys.argv) if x == '--doi']
+        return pdfs('--apply' in sys.argv, mx, '--serp' in sys.argv, only)
     apply = '--apply' in sys.argv; SP.load_env(); e = os.environ
     z = zotero.Zotero(e['ZOTERO_LIBRARY_ID'], e['ZOTERO_LIBRARY_TYPE'], e['ZOTERO_API_KEY'])
     have = z.everything(z.collection_items_top(e['ZOTERO_COLLECTION_KEY']))

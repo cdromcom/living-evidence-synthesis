@@ -201,7 +201,21 @@
    "Paper": "Folder name of the paper (first 40 characters)."
   },
   "Seed papers": {
-   "Title": "Title of the seed paper."
+   "Title": "Title of the seed paper, from the seed corpus file seed_corpus_2026-12-08.json (the file name of the PDF can differ slightly).",
+   "Seed group": "Where the PDF is kept: seed (the original 25 seed PDFs), open-data (vault folder off-shoot-papers/open-data) or closed-data (off-shoot-papers/closed-data). 121 PDFs were embedded on 2026-12-08.",
+   "Task": "Task code of the paper (E1, E3, E4, H1, H2, M1 to M4, or unlabeled), from the seed corpus file.",
+   "First author and year": "Taken from the PDF file name.",
+   "DOI": "DOI found for the paper (title search in OpenAlex, Crossref or arXiv, accepted only when title, first author and year match). Empty: no DOI found.",
+   "URL": "Address of the paper: https://doi.org/<DOI>, the arXiv abstract page for arXiv papers, or the landing page when the paper has no DOI.",
+   "License": "License of the version on the official page, in short form (cc-by, cc-by-nc, cc-by-nc-nd, cc-by-sa, cc0, arxiv-nonexclusive, publisher-standard-rights, all-rights-reserved). Empty: no license statement found yet.",
+   "Public screenshots": "May a screenshot of a figure or table be shown on the open web app? yes = CC BY, CC0 or public domain, with attribution; conditional = noncommercial, no-derivatives or share-alike terms, or the license is not yet confirmed; no = rights reserved or arXiv default license (use a short quote only); unknown = no DOI or no license found. A screening aid, not legal advice.",
+   "Why": "The reason for the decision in the Public screenshots column.",
+   "License page": "The page the license statement was read from (publisher page, arXiv abstract page, bioRxiv or medRxiv API, Crossref or Europe PMC record).",
+   "License quote": "The license wording as it appears on the page in the previous column (a field value when the source is an API record).",
+   "Evidence": "How the statement was obtained: official page (read by script), read in the browser, bioRxiv or medRxiv API, or a secondary record (Crossref or Europe PMC) when the publisher page could not be read.",
+   "Checked": "Date the license was last checked.",
+   "In old seed file": "TRUE if the paper was in the earlier 27-paper seed file.",
+   "Abstract or question used": "Abstract (or the question) that was embedded for this paper."
   },
   "Negatives": {
    "Title": "Title of a paper you gave as NOT relevant.",
@@ -212,6 +226,24 @@
    "Title": "Title of the dropped or duplicate record.",
    "Year": "Publication year of the record.",
    "DOI": "DOI of the dropped record. Blank when none."
+  },
+  "Numbers for JP*": {
+   "EVD finding": "Id of the EVD finding (evidence item: F1, F2 ...) in the paper's picost.json whose number is not confirmed.",
+   "Number": "The value as the extractor wrote it in the finding's numbers list (image check), or the number as it is written in the statement or in a numbers entry that is not a table cell (statement check by Liquid).",
+   "Check": "Which check left the number for JP: 'table or figure image (Neon)' = the whole-table or whole-figure crop read by Gemini 4 Neon; 'statement number on screenshots (Liquid)' = not in the text of the cited pages and not seen by Liquid. 'not a table cell' marks a number tied to a caption, header, footnote, total, 'all rows' or 'not reported' label, or to no row and no column (these skip the image check since 2026-12-12).",
+   "Table or figure": "Table or figure the extractor named for the number, for example Table 2 or Supplement, Figure S14B.",
+   "PDF page": "PDF page the extractor cited for the number (position in the file, first page = 1). For the statement check: the finding's cited PDF pages.",
+   "Row": "Row label the extractor gave for the number.",
+   "Column": "Column label the extractor gave for the number.",
+   "Neon read": "The cell (tables) or printed value (figures) that the lookup found in Neon's transcription, as Neon read it. Blank when no cell or value was found.",
+   "Neon match": "True: the value is in the named cell. False: Neon read a different value in a cell whose row and column labels agree closely (a likely extraction error). not_located: the row, column or value was not found, or several cells were possible.",
+   "Why not confirmed": "The reason the number goes to JP, in words (for example: row not found; value not in the named cell (main differs); no printed value on the figure equals the number). For the statement check, Liquid's result: not found: JP check; unclear (a changed number also scored high); too short to check by image; no screenshot.",
+   "Crop images": "File names of the images the check looked at: for Neon, the whole-table or whole-figure crops in RUN/<paper>/number_crops/ (a name ending in _continued is the next page of the table, _wholepage a whole page read in the second round); for Liquid, the crops and highlighted pages of the finding.",
+   "Paper": "The paper the EVD finding comes from (first author, year and a short title; the folder name in the run).",
+   "EVD statement (first 200 characters)": "The EVD finding's statement as the extractor wrote it, cut at 200 characters, so the number can be read in context.",
+   "Crop (image)": "The first of the crop images: a small picture in the cell, or an 'open screenshot' link to the full-size file on Google Drive when the sheet is built with --link-images and --link-map.",
+   "JP: number correct?": "Your check of the number against the paper, from the dropdown: yes, correct where named (the value is in the named table, row and column, or in the text); yes, but in another place (right value, wrong location); no, wrong value; no, not in the paper; cannot tell. Blank until you check it. Yours to fill; the script never overwrites it.",
+   "JP: note": "Your free text note about this number (for example where the value really is). Yours to fill; the script never overwrites it."
   }
  },
  "patterns": [

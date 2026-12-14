@@ -202,7 +202,13 @@ HIGHLIGHT = {'QUE': (1.0, 0.86, 0.68),   # light orange
              'CVT': (0.86, 0.86, 0.87)}  # soft gray
 
 
-def crop_quote(doc, quote: str, out: str, dpi: int = 250, pad: float = 14, kind: str = 'EVD', box_outline: bool = False, tight_x: bool = False, pad_x: float = 24, max_aspect: float = 0, max_context: int = 3) -> dict:   # box_outline draws a thin blue rectangle around the whole quote (JP, 2026-11-26)
+def crop_quote(doc, quote: str, out: str, dpi: int = 250, pad: float = 14, kind: str = 'EVD', box_outline: bool = False, tight_x: bool = False, pad_x: float = 24, max_aspect: float = 0, max_context: int = 3, whole_block: bool = False) -> dict:   # box_outline draws a thin blue rectangle around the whole quote (JP, 2026-11-26)
+    """Highlighted screenshot of a quote. Crop rule (JP, 2026-12-11), the same for every caller: the crop shows the quote's own lines plus at least one
+    full text line above and one below, in the quote's column, and never cuts a line in half (the crop is widened to the full width of every line it shows).
+    `pad` is used only on a side with no text line within 40 points (top of a column, or a figure or table next to the quote), and then never reaches into a line.
+    `max_aspect` adds more whole lines (up to `max_context` per side) while the crop is wider than `max_aspect` times its height.
+    whole_block=True (JP, 2026-12-11, stage 9 screenshot checks): when the quote sits in a table or figure (or is its caption), the crop is the WHOLE table or
+    figure with its caption (see visual_blocks), the quote still highlighted, at a DPI chosen by block_dpi; with no table or figure there, the ordinary quote crop is made."""
     hit = find_quote(doc, quote)
     if not hit['pages']: return {'ok': False, 'reason': 'quote not found'}
     page = doc[hit['pages'][0] - 1]
@@ -210,39 +216,241 @@ def crop_quote(doc, quote: str, out: str, dpi: int = 250, pad: float = 14, kind:
     if not rects: return {'ok': False, 'reason': 'found in text but no word coordinates (scanned or odd encoding)'}
     box = fitz.Rect(rects[0])
     for r in rects[1:]: box |= r
-    lines = {}   # one band per text line, drawn over the text at 35% opacity so it shows on shaded table rows too
-    for r in rects: lines.setdefault(round(r.y0 / 3), fitz.Rect(r)).include_rect(r)
-    for r in lines.values(): page.draw_rect(fitz.Rect(r.x0 - 1, r.y0 - 0.5, r.x1 + 1, r.y1 + 0.5), color=None, fill=HIGHLIGHT.get(kind, HIGHLIGHT['EVD']), fill_opacity=0.35, overlay=True)   # drawn over the page, see-through: a band behind the text vanished under shaded table rows (Bougie Table 5), which made the wrong row look highlighted
+    blk = block_for_rects(page, rects) if whole_block else None   # found before the highlight is drawn: the highlight is itself a drawing and would count as a graphic
+    _highlight(page, rects, kind)
     if box_outline: page.draw_rect(fitz.Rect(box.x0 - 3, box.y0 - 2, box.x1 + 3, box.y1 + 2), color=(0.1, 0.3, 0.75), fill=None, width=1.3, overlay=True)
+    if whole_block:
+        if blk:
+            d = block_dpi(blk['rect']); page.get_pixmap(dpi=d, clip=blk['rect']).save(out)
+            return {'ok': True, 'pdf_page': hit['pages'][0], 'out': out, 'size_px': Path(out).stat().st_size, 'context_lines': 0, 'block': blk['label'] or blk['what'], 'dpi': d}
     x0, x1 = page.rect.x0, page.rect.x1
     if tight_x:   # only the width of the quote's own column or table, so the text stays large enough to read in a spreadsheet cell
         x0 = max(page.rect.x0, box.x0 - pad_x); x1 = min(page.rect.x1, box.x1 + pad_x)
         if x1 - x0 < 260: mid = (x0 + x1) / 2; x0 = max(page.rect.x0, mid - 130); x1 = min(page.rect.x1, mid + 130)
-    clip = fitz.Rect(x0, max(page.rect.y0, box.y0 - pad), x1, min(page.rect.y1, box.y1 + pad))
-    ctx = 0
-    if max_aspect and clip.width / max(clip.height, 1) > max_aspect: clip, ctx = _add_context_lines(page, clip, box, max_aspect, max_context)
+    clip, ctx = _line_context(page, fitz.Rect(x0, box.y0, x1, box.y1), box, pad, max_aspect, max_context)
     page.get_pixmap(dpi=dpi, clip=clip).save(out)
     return {'ok': True, 'pdf_page': hit['pages'][0], 'out': out, 'size_px': Path(out).stat().st_size, 'context_lines': ctx}
 
 
-def _add_context_lines(page, clip, box, max_aspect, max_context):
-    """A quote that fills one wide line makes a strip too thin to read (JP and Joel, 2026-12-07: 1771 x 77 px). Add whole text lines above and below the quote, nearest first, until the crop is no wider than `max_aspect` times its height or `max_context` lines have been added on each side. The quote stays highlighted, so the added lines read as the page around it; a line is never cut: the crop is widened to the full extent of every line added, and a line that sits in another column is not used."""
-    bands = {}
-    for w in page.get_text('words'):
-        r = fitz.Rect(w[:4])
-        if r.x1 < clip.x0 or r.x0 > clip.x1: continue   # another column
-        bands.setdefault(round(r.y0 / 3), fitz.Rect(r)).include_rect(r)
-    lines = sorted(bands.values(), key=lambda r: r.y0)
-    above = [r for r in lines if r.y1 <= box.y0 + 1][::-1]; below = [r for r in lines if r.y0 >= box.y1 - 1]
-    out = fitz.Rect(clip); n_a = n_b = 0
-    while out.width / max(out.height, 1) > max_aspect and (n_a < max_context or n_b < max_context):
-        can_a = n_a < max_context and n_a < len(above) and out.y0 - above[n_a].y1 <= 14   # a gap of more than 14 points is a figure, a table or a new section: stop there
-        can_b = n_b < max_context and n_b < len(below) and below[n_b].y0 - out.y1 <= 14
-        if can_a and (n_a <= n_b or not can_b): r = above[n_a]; n_a += 1; out.y0 = min(out.y0, r.y0 - 0.5)
-        elif can_b: r = below[n_b]; n_b += 1; out.y1 = max(out.y1, r.y1 + 0.5)
-        else: break
+def _highlight(page, rects, kind):
+    lines = {}   # one band per text line, drawn over the text at 35% opacity so it shows on shaded table rows too
+    for r in rects: lines.setdefault(round(r.y0 / 3), fitz.Rect(r)).include_rect(r)
+    for r in lines.values(): page.draw_rect(fitz.Rect(r.x0 - 1, r.y0 - 0.5, r.x1 + 1, r.y1 + 0.5), color=None, fill=HIGHLIGHT.get(kind, HIGHLIGHT['EVD']), fill_opacity=0.35, overlay=True)   # drawn over the page, see-through: a band behind the text vanished under shaded table rows (Bougie Table 5), which made the wrong row look highlighted
+
+
+def _column_lines(page, box):
+    """Horizontal text lines (PyMuPDF 'dict' lines, full line boxes) that overlap the quote box sideways, i.e. lines of the quote's own column, top to bottom.
+    Lines in the same row band are joined into one (a table row split into cells reads as one line), so a row is never shown in part."""
+    out = []
+    for b in page.get_text('dict')['blocks']:
+        if b.get('type') != 0: continue
+        for l in b['lines']:
+            if abs(l['dir'][1]) > 0.1 or not ''.join(s['text'] for s in l['spans']).strip(): continue
+            r = fitz.Rect(l['bbox'])
+            if r.x1 < box.x0 or r.x0 > box.x1 or r.height < 2: continue
+            out.append(r)
+    out.sort(key=lambda r: (r.y0, r.x0)); rows = []
+    for r in out:
+        if rows and min(rows[-1].y1, r.y1) - max(rows[-1].y0, r.y0) > 0.5 * min(rows[-1].height, r.height): rows[-1] |= r
+        else: rows.append(fitz.Rect(r))
+    return rows
+
+
+def _line_context(page, clip, box, pad, max_aspect=0, max_context=3):
+    """Vertical extent of a quote crop (JP, 2026-12-11): one whole line above and one below the quote in its column (nearest line within 40 points), more whole lines
+    while the crop is wider than `max_aspect` times its height (JP and Joel, 2026-12-07: 1771 x 77 px strips; a gap of more than 14 points is a figure, a table or a
+    new section, so those extra lines stop there). A side without a line gets `pad` points, cut short so it never reaches into a line. The crop is widened to
+    the full extent of the quote's own lines and every added line, so no line is cut sideways either. Returns (clip, number of context lines added)."""
+    rows = _column_lines(page, box)
+    own = [r for r in rows if r.y1 > box.y0 + 1 and r.y0 < box.y1 - 1]
+    above = [r for r in rows if r.y1 <= box.y0 + 1][::-1]; below = [r for r in rows if r.y0 >= box.y1 - 1]
+    out = fitz.Rect(clip)
+    for r in own: out.x0 = min(out.x0, r.x0 - 2); out.x1 = max(out.x1, r.x1 + 2); out.y0 = min(out.y0, r.y0 - 0.5); out.y1 = max(out.y1, r.y1 + 0.5)
+    n_a = n_b = 0
+    def take(r, up):
+        if up: out.y0 = min(out.y0, r.y0 - 0.5)
+        else: out.y1 = max(out.y1, r.y1 + 0.5)
         out.x0 = min(out.x0, r.x0 - 2); out.x1 = max(out.x1, r.x1 + 2)
+    if above and out.y0 - above[0].y1 <= 40: take(above[0], True); n_a = 1
+    else: out.y0 = max(out.y0 - pad, (above[0].y1 + 0.5) if above else page.rect.y0)
+    if below and below[0].y0 - out.y1 <= 40: take(below[0], False); n_b = 1
+    else: out.y1 = min(out.y1 + pad, (below[0].y0 - 0.5) if below else page.rect.y1)
+    while max_aspect and out.width / max(out.height, 1) > max_aspect and (n_a < max_context or n_b < max_context):
+        can_a = 0 < n_a < max_context and n_a < len(above) and out.y0 - above[n_a].y1 <= 14
+        can_b = 0 < n_b < max_context and n_b < len(below) and below[n_b].y0 - out.y1 <= 14
+        if can_a and (n_a <= n_b or not can_b): take(above[n_a], True); n_a += 1
+        elif can_b: take(below[n_b], False); n_b += 1
+        else: break
+    for b in page.get_text('dict')['blocks']:   # a line that the crop's left or right edge would cut: take it whole when at least half of it is inside, else leave it out
+        if b.get('type') != 0: continue
+        for l in b['lines']:
+            r = fitz.Rect(l['bbox'])
+            if not ''.join(s_['text'] for s_ in l['spans']).strip() or r.y1 <= out.y0 + 1 or r.y0 >= out.y1 - 1 or (r.x0 >= out.x0 and r.x1 <= out.x1) or r.x1 <= out.x0 or r.x0 >= out.x1: continue
+            if (r & out).width >= 0.5 * r.width: out.x0 = min(out.x0, r.x0 - 2); out.x1 = max(out.x1, r.x1 + 2)
+            elif r.x0 < out.x0 < r.x1 and r.x1 < box.x0: out.x0 = r.x1 + 1
+            elif r.x0 < out.x1 < r.x1 and r.x0 > box.x1: out.x1 = r.x0 - 1
     return out & page.rect, n_a + n_b
+
+
+# ---------------------------------------------------------------- whole tables and figures for screenshot checks (JP, 2026-12-11)
+_CAPTION = re.compile(r'^\s*(?:Supplementary\s+|Suppl\.\s+)?(Table|TABLE|Figure|FIGURE|Fig\.|FIG\.|Fig)\s*(S?\d+)', re.I)
+_CAPTION_START = re.compile(_CAPTION.pattern + r'[A-Za-z]?(?:\s*[.:|—–-]|\s+(?-i:[A-Z(\d])|\s*$)', re.I)   # a real caption: 'Table 1.', 'Figure 4:', 'Figure 1 Flow chart'; not a sentence such as 'Table 3 presents' or 'Figure 4(A), the' (JP, 2026-12-11)
+
+
+def _label(kind, num):
+    return ('Table ' if kind.lower().startswith('tab') else 'Figure ') + num.upper()
+
+
+def _text_blocks(page):
+    """Non-empty horizontal text blocks of a page as (Rect, text), top to bottom."""
+    out = []
+    for b in page.get_text('dict')['blocks']:
+        if b.get('type') != 0: continue
+        t = ' '.join(s['text'] for l in b['lines'] for s in l['spans']).strip()
+        if t: out.append((fitz.Rect(b['bbox']), t, len(b['lines'])))
+    return sorted(out, key=lambda x: (x[0].y0, x[0].x0))
+
+
+def caption_blocks(page):
+    """Captions that start with 'Table N', 'Figure N', 'Fig. N' (optionally 'Supplementary'): [{'label': 'Figure 4', 'rect': Rect, 'text'}]. Built from text
+    lines, not blocks, because a text layer may store a caption and the next paragraph as one block (Jiang 2025 p4). The caption runs on while the next line
+    starts within 3 points of the caption's left edge or inside its width, is at most 14 points lower, has the same type size (within 0.6 points), and the gap
+    is not more than 1.6 times the caption's first line gap. A body sentence such as 'Table 4 shows' also starts that way; visual_blocks only uses a caption
+    that sits next to a table or graphic, which filters most of those out."""
+    lines = []
+    for bl in page.get_text('dict')['blocks']:
+        if bl.get('type') != 0: continue
+        for l in bl['lines']:
+            t = ''.join(sp['text'] for sp in l['spans']).strip()
+            if not t or abs(l['dir'][1]) > 0.1: continue
+            sizes = sorted(sp['size'] for sp in l['spans'] if sp['text'].strip())
+            lines.append((fitz.Rect(l['bbox']), t, round(sizes[len(sizes) // 2], 1)))   # median span size of the line
+    lines.sort(key=lambda x: (x[0].y0, x[0].x0)); out = []
+    for i, (r, t, sz) in enumerate(lines):
+        m = _CAPTION.match(t)
+        if not m or not _CAPTION_START.match(t) or (i and lines[i - 1][0].y1 > r.y0 + 1 and lines[i - 1][0].x1 < r.x0): continue   # not the start of a line
+        rect = fitz.Rect(r); last = r; gap0 = None
+        for r2, t2, sz2 in lines[i + 1:]:
+            if r2.y0 < last.y1 - 1: continue   # same row, another column
+            gap = r2.y0 - last.y1
+            if gap > 14 or (gap0 is not None and gap > 1.6 * gap0 + 1) or abs(sz2 - sz) > 0.6 or _CAPTION.match(t2) or not (abs(r2.x0 - rect.x0) <= 3 or (r2.x0 >= rect.x0 - 3 and r2.x1 <= rect.x1 + 3)): break
+            if gap0 is None: gap0 = max(gap, 0)
+            rect |= r2; last = r2
+        out.append({'label': _label(m.group(1), m.group(2)), 'rect': rect, 'text': t[:120]})
+    return out
+
+
+def _text_table(page, cap):
+    """A table drawn without ruled lines (find_tables finds nothing): the run of text blocks right above or right below its 'Table N' caption. Blocks are taken
+    nearest first while the gap is at most 36 points to the caption and 22 points between rows; a body paragraph (2 or more stacked lines, at least 180 points wide and
+    18 points tall, under 10% digits; a header row of cells side by side is one line tall) ends the run. The side with more digits is the table; a run taller than 70% of the page is refused. Returns the Rect or None."""
+    def run(side):
+        bl = [b for b in _text_blocks(page) if b[0].x1 > cap.x0 - 40 and b[0].x0 < cap.x1 + 40 and not b[0].intersects(cap)]
+        bl = [b for b in bl if (b[0].y1 <= cap.y0 + 1 if side < 0 else b[0].y0 >= cap.y1 - 1)]
+        bl.sort(key=lambda b: -b[0].y1 if side < 0 else b[0].y0); rect = None; digits = 0
+        for r, t, n in bl:
+            edge = (cap.y0 if rect is None else rect.y0) if side < 0 else (cap.y1 if rect is None else rect.y1)
+            gap = edge - r.y1 if side < 0 else r.y0 - edge
+            if gap > (36 if rect is None else 22): break
+            if n >= 2 and r.width >= 180 and r.height >= 18 and sum(c.isdigit() for c in t) < 0.1 * len(t): break   # a paragraph of body text (two-column lines are short, so line length is no test)
+            rect = fitz.Rect(r) if rect is None else rect | r; digits += sum(c.isdigit() for c in t)
+        return rect, digits
+    (ra, da), (rb, db) = run(-1), run(1)
+    best = ra if da >= db else rb
+    if best is None or max(da, db) < 6 or best.height > 0.7 * page.rect.height: return None   # most of a page is not a table found this way: use the ordinary crop
+    return best
+
+
+def _graphics(page):
+    """Rectangles of tables (find_tables), raster images and clusters of vector drawings on a page, overlapping or touching ones merged. Tiny marks
+    (rules under a heading, bullets, logos under 40 x 25 points) are dropped."""
+    rs = []
+    rot = page.rotation
+    try:
+        if rot: page.set_rotation(0)
+        rs += [('table', fitz.Rect(t.bbox)) for t in page.find_tables().tables]
+    except Exception: pass
+    finally:
+        if rot: page.set_rotation(rot)
+    try: rs += [('image', fitz.Rect(i['bbox'])) for i in page.get_image_info()]
+    except Exception: pass
+    try: rs += [('drawing', fitz.Rect(r)) for r in page.cluster_drawings()]
+    except Exception: pass
+    pr = page.rect; rs = [(k, r & pr) for k, r in rs if not r.is_empty]
+    rs = [(k, r) for k, r in rs if r.width >= 40 and r.height >= 25 and r.width * r.height < 0.97 * pr.width * pr.height]   # a full-page background box is not a figure
+    merged = True
+    while merged:
+        merged = False
+        for i in range(len(rs)):
+            for j in range(i + 1, len(rs)):
+                a, b = rs[i][1], rs[j][1]
+                if fitz.Rect(a.x0 - 6, a.y0 - 6, a.x1 + 6, a.y1 + 6).intersects(b):
+                    k = 'table' if 'table' in (rs[i][0], rs[j][0]) else rs[i][0]; rs[i] = (k, a | b); rs.pop(j); merged = True; break
+            if merged: break
+    return rs
+
+
+def visual_blocks(page):
+    """Whole tables and figures of a page, each with its caption: [{'rect', 'label' ('Table 2', 'Figure 4' or ''), 'what' ('table', 'image', 'drawing')}].
+    A graphic (see _graphics) takes the caption block that starts with Table/Figure/Fig. N and lies within 40 points above or below it, overlapping it sideways
+    (nearest first); a caption is used once. Text blocks that lie mostly inside the graphic (axis labels, legends) are inside the rectangle already; footnote
+    blocks right under a table that start with a note marker are added. The rectangle gets a 4-point margin."""
+    caps = caption_blocks(page); used = set(); out = []
+    for what, g in _graphics(page):
+        best = None
+        for i, c in enumerate(caps):
+            if i in used: continue
+            r = c['rect']
+            if r.x1 <= g.x0 or r.x0 >= g.x1: continue
+            gap = r.y0 - g.y1 if r.y0 >= g.y1 - 2 else (g.y0 - r.y1 if r.y1 <= g.y0 + 2 else (0 if r.intersects(g) else 99))
+            if gap <= 40 and (best is None or gap < best[0]): best = (gap, i)
+        rect = fitz.Rect(g); label = ''
+        if best: used.add(best[1]); rect |= caps[best[1]]['rect']; label = caps[best[1]]['label']
+        for b in page.get_text('dict')['blocks']:   # notes under a table: 'Note', 'Abbreviations', a footnote symbol or a small letter marker
+            if b.get('type') != 0: continue
+            r = fitz.Rect(b['bbox']); t = ' '.join(s['text'] for l in b['lines'] for s in l['spans']).strip()
+            if 0 <= r.y0 - rect.y1 <= 12 and r.x0 < rect.x1 and r.x1 > rect.x0 and re.match(r'(Notes?|Abbreviations?|Source)\b|[*†‡§¶]|[a-e]\s', t): rect |= r
+        out.append({'rect': fitz.Rect(rect.x0 - 4, rect.y0 - 4, rect.x1 + 4, rect.y1 + 4) & page.rect, 'label': label, 'what': what})
+    for i, c in enumerate(caps):   # tables without ruled lines: the text rows next to an unused 'Table N' caption
+        if i in used or not c['label'].startswith('Table'): continue
+        t = _text_table(page, c['rect'])
+        if t: rect = t | c['rect']; out.append({'rect': fitz.Rect(rect.x0 - 4, rect.y0 - 4, rect.x1 + 4, rect.y1 + 4) & page.rect, 'label': c['label'], 'what': 'table'})
+    return out
+
+
+def block_for_rects(page, rects):
+    """The table or figure (with caption) that holds a quote: the visual block that contains at least half of the quote's word boxes (the quote is in the
+    table or figure, or is its caption). None when the quote is ordinary body text."""
+    if not rects: return None
+    best = None
+    for blk in visual_blocks(page):
+        n = sum(1 for r in rects if blk['rect'].contains(fitz.Rect(r)) or (blk['rect'] & fitz.Rect(r)).get_area() >= 0.5 * fitz.Rect(r).get_area())
+        if n * 2 >= len(rects) and (best is None or blk['rect'].get_area() < best['rect'].get_area()): best = blk
+    return best
+
+
+def block_for_label(page, label):
+    """The table or figure on a page whose caption label matches 'Table 2', 'Figure 4B', 'Fig. 3(a)' and the like (the panel letter is ignored: the whole
+    figure is returned). None when there is no such caption next to a table or graphic on the page."""
+    m = _CAPTION.match(label or '')
+    if not m: return None
+    want = _label(m.group(1), m.group(2))
+    return next((b for b in visual_blocks(page) if b['label'] == want), None)
+
+
+def block_dpi(rect, target_px: int = 2400, lo: int = 150, hi: int = 300):
+    """DPI for a whole-block crop (JP, 2026-12-11): the longer side comes out near `target_px` pixels, between `lo` and `hi` DPI. A tall table gets more pixels
+    than a quote crop so its rows stay readable; a small figure is not blown up past 300 DPI. Files stay about 0.3 to 1.5 MB."""
+    return int(max(lo, min(hi, target_px * 72 / max(rect.width, rect.height, 1))))
+
+
+def crop_block(doc, pdf_page: int, blk: dict, out: str, rects=(), kind: str = 'EVD') -> dict:
+    """Render one whole table or figure (a visual_blocks entry) of `pdf_page` to `out`, with the word boxes in `rects` highlighted. Draws on the page, so pass a
+    freshly opened document (JP, 2026-12-11)."""
+    page = doc[pdf_page - 1]
+    if rects: _highlight(page, [fitz.Rect(r) for r in rects], kind)
+    d = block_dpi(blk['rect']); page.get_pixmap(dpi=d, clip=blk['rect']).save(out)
+    return {'ok': True, 'pdf_page': pdf_page, 'out': out, 'block': blk['label'] or blk['what'], 'dpi': d}
 
 
 def merge_regions(pdf, regions, out, dpi: int = 200, pad: float = 6, gap_px: int = 10, kind: str = 'EVD', max_height_px: int = 0) -> dict:

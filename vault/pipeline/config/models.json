@@ -185,6 +185,21 @@
    "pdf_input": false,
    "price_source": "press coverage 2026-11-27 ($0.042 per million input tokens, not confirmed on Liquid pages; the API returned \"model does not exist\" for id d1.3-ultra on 2026-11-27 12:00; it answered HTTP 200 on 2026-12-01 and is now the Liquid model in use, JP 2026-12-01)",
    "verified": null
+  },
+  "gpt-6.3-astra": {
+   "display": "GPT-6.3 Astra",
+   "provider": "openai",
+   "developer": "OpenAI",
+   "country": "US",
+   "weights": "closed",
+   "runs": "api",
+   "price_in": 8,
+   "price_out": 40,
+   "max_output_tokens": 128000,
+   "batch_discount": 0.5,
+   "pdf_input": true,
+   "price_source": "Launch coverage read 2026-12-12 (artificialanalysis.ai, llm-stats.com): $8 in / $40 out per million, cached input $0.40, batch half price; not yet read on the OpenAI pricing page",
+   "verified": null
   }
  },
  "roles": {
