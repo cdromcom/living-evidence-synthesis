@@ -9,7 +9,7 @@ export function chunkChips<T>(items: T[], size = 4): T[][] {
 
 /**
  * Lays out a list of chips in fixed rows of at most 4, regardless of
- * viewport width — a wide screen shouldn't cram 6+ chips onto one line just
+ * viewport width: a wide screen shouldn't cram 6+ chips onto one line just
  * because there's room.
  */
 export default function ChipRows({ chips }: { chips: ReactNode[] }) {

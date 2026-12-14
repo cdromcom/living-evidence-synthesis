@@ -94,7 +94,7 @@ const QUALITY_COLUMNS_RAW: QualityColumn[] = [
     (domain): QualityColumn => ({
       id: `validity-${domain}`,
       label: VALIDITY_DOMAIN_LABELS[domain],
-      group: "Rigor — Validity",
+      group: "Rigor: Validity",
       defaultVisible: true,
       value: (evd) => {
         const signal = getValiditySignals(evd).find((v) => v.domain === domain);
@@ -142,56 +142,56 @@ const QUALITY_COLUMNS_RAW: QualityColumn[] = [
   {
     id: "baseline-adequacy",
     label: "Baseline Adequacy",
-    group: "Rigor — Design",
+    group: "Rigor: Design",
     defaultVisible: false,
     value: (_evd, src) => riskCell(getBaselineAdequacy(src)),
   },
   {
     id: "train-dev-test",
     label: "Train/Dev/Test Hygiene",
-    group: "Rigor — Design",
+    group: "Rigor: Design",
     defaultVisible: false,
     value: (_evd, src) => riskCell(getTrainDevTestHygiene(src)),
   },
   {
     id: "human-baseline",
     label: "Human-Baseline Comparability",
-    group: "Rigor — Design",
+    group: "Rigor: Design",
     defaultVisible: false,
     value: (_evd, src) => riskCell(getHumanBaselineComparability(src)),
   },
   {
     id: "data-leakage",
     label: "Data Leakage",
-    group: "Rigor — Design",
+    group: "Rigor: Design",
     defaultVisible: false,
     value: (_evd, src) => riskCell(getDataLeakageSignal(src)),
   },
   {
     id: "prompt-engineering",
     label: "Prompt Engineering",
-    group: "Rigor — Design",
+    group: "Rigor: Design",
     defaultVisible: false,
     value: (_evd, src) => riskCell(getPromptEngineering(src)),
   },
   {
     id: "ablation-experiments",
     label: "Ablation Experiment(s)",
-    group: "Rigor — Design",
+    group: "Rigor: Design",
     defaultVisible: false,
     value: (_evd, src) => riskCell(getAblationExperiments(src)),
   },
   {
     id: "confidence-intervals",
     label: "Confidence Intervals",
-    group: "Rigor — Analyses",
+    group: "Rigor: Analyses",
     defaultVisible: false,
     value: (_evd, src) => riskCell(getConfidenceIntervals(src)),
   },
   {
     id: "statistical-power",
     label: "Statistical Power",
-    group: "Rigor — Analyses",
+    group: "Rigor: Analyses",
     defaultVisible: false,
     value: (_evd, src) => {
       const status = getStatisticalPower(src);
@@ -202,21 +202,21 @@ const QUALITY_COLUMNS_RAW: QualityColumn[] = [
   {
     id: "multiple-comparisons",
     label: "Multiple-Comparisons Correction",
-    group: "Rigor — Analyses",
+    group: "Rigor: Analyses",
     defaultVisible: false,
     value: (_evd, src) => riskCell(getMultipleComparisonsCorrection(src)),
   },
   {
     id: "chance-corrected-metrics",
     label: "Chance-Corrected Metrics",
-    group: "Rigor — Analyses",
+    group: "Rigor: Analyses",
     defaultVisible: false,
     value: (_evd, src) => riskCell(getChanceCorrectedMetrics(src)),
   },
   {
     id: "statistic-accuracy",
     label: "statistic-accuracy",
-    group: "Rigor — Reporting",
+    group: "Rigor: Reporting",
     defaultVisible: false,
     value: (_evd, src) => {
       const status = getStatisticalConsistency(src);
@@ -229,7 +229,7 @@ const QUALITY_COLUMNS_RAW: QualityColumn[] = [
   {
     id: "spin",
     label: "spin",
-    group: "Rigor — Interpretation",
+    group: "Rigor: Interpretation",
     defaultVisible: false,
     value: (_evd, src) => riskCell(getSpinSignal(src)),
   },

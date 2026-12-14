@@ -17,7 +17,7 @@ export const supabase = supabaseConfigured
 // Origin that sign-in emails should point back at.
 //
 // When a sign-in request sends no `emailRedirectTo`, Supabase falls back to
-// the project's Site URL — a single value shared by every user, so with it set
+// the project's Site URL, a single value shared by every user, so with it set
 // to http://localhost:3000 everyone got a link to their own machine. Sending
 // the origin explicitly keeps each sign-in on the site it started from.
 // `NEXT_PUBLIC_SITE_URL` pins that to a stable domain in production, because a

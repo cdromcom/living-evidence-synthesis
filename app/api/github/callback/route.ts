@@ -6,7 +6,7 @@ import { exchangeCodeForToken } from "@/lib/github";
  * set from a query parameter on /api/github/login, so it is attacker-supplied:
  * without this check, `?next=https://example.com` resolves to that origin and
  * carries the visitor straight off the site the moment they sign in. Only a
- * same-site path is honoured — a leading `//` (or `/\`) is a protocol-relative
+ * same-site path is honoured. A leading `//` (or `/\`) is a protocol-relative
  * URL to somewhere else, so it is rejected too.
  */
 function sameSitePath(raw: string | undefined): string {

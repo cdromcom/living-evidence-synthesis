@@ -45,7 +45,7 @@ export async function generateMetadata({
       : node.title;
   const typeLabel = NODE_TYPE_LABELS[node.type];
   return {
-    title: `${node.id} — ${titleText}`,
+    title: `${node.id}: ${titleText}`,
     description: `${typeLabel} node ${node.id} in the Living Evidence Synthesis discourse graph: ${titleText}`.slice(0, 300),
     alternates: { canonical: `/nodes/${node.id}` },
   };
@@ -84,7 +84,7 @@ export default async function NodeDetailPage({
     : "";
   // On a Source page whose Methods field list has an "At a glance" entry
   // (i.e. it has a diagram), the prompt belongs beside that diagram's own
-  // prompt-template step rather than stacked above the abstract — see
+  // prompt-template step rather than stacked above the abstract; see
   // lib/markdown.ts's insertBeforeAtAGlance. Sources without one keep the
   // prompt block at the top of the page (rendered by <PromptDetail> below).
   const hasAtAGlance = node.type === "SRC" && /\*\*At a glance\.?\*\*/i.test(node.bodyMarkdown);
@@ -162,7 +162,7 @@ export default async function NodeDetailPage({
     "tripodLlmPct",
   ]);
   // SRC nodes are filed under their citekey ("@louAAAR10AssessingAIs2025")
-  // so coding agents and the maintainer can find them by exact match — that's
+  // so coding agents and the maintainer can find them by exact match; that's
   // useful in the vault, but it's not a title. Show the real paper title
   // (already used by SourceCitation's APA line) to actual page viewers instead.
   const displayTitle =

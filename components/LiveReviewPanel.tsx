@@ -19,7 +19,7 @@ export default function LiveReviewPanel() {
 
   useEffect(() => {
     // `loading` is only ever read once the JSX below already knows `session`
-    // is truthy (the `!session` branch renders and returns first) — so
+    // is truthy (the `!session` branch renders and returns first), so
     // there's nothing to reset here when there's no session to fetch for.
     if (!session) return;
     loadReviews({ userId: session.user.id, limit: 200 }).then((r) => {

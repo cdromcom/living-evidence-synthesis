@@ -30,7 +30,7 @@ function LoginForm() {
     setStatus(null);
     // The email carries both a 6-digit code (the form below) and a link, so
     // `emailRedirectTo` decides where the link half lands. Without it Supabase
-    // uses the project's one Site URL for everybody — see authRedirectOrigin.
+    // uses the project's one Site URL for everybody; see authRedirectOrigin.
     const { error } = await supabase.auth.signInWithOtp({
       email,
       options: { emailRedirectTo: `${authRedirectOrigin()}${next}` },

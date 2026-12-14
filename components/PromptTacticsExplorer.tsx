@@ -54,7 +54,7 @@ export default function PromptTacticsExplorer({ rows }: { rows: PromptTactics[] 
         <h2 className="type-h2 font-semibold">Almost everyone prompts zero-shot, once</h2>
         <p className="mt-1 max-w-[36em] text-sm text-muted-ink">
           Every square is one of the {rows.length} sources that uses the tactic, ranked most to
-          least. Amber marks the tactics fewer than a quarter of the corpus uses — the corners of
+          least. Amber marks the tactics fewer than a quarter of the corpus uses: the corners of
           the design space that remain unexplored.
         </p>
 
@@ -90,7 +90,7 @@ export default function PromptTacticsExplorer({ rows }: { rows: PromptTactics[] 
         <h2 className="type-h2 font-semibold">The grid</h2>
         <p className="mt-1 max-w-[36em] text-sm text-muted-ink">
           A source with more than one shot column filled is one that <em>varied</em> shot count as
-          an experimental condition rather than fixing it — three sources do this. The last three
+          an experimental condition rather than fixing it. Three sources do this. The last three
           columns describe the run rather than the prompt. Across all eleven, the {rows.length}{" "}
           sources produce <strong className="text-ink">23 distinct combinations</strong>: only three
           papers share a bundle with anyone else, so there is no house style to speak of.

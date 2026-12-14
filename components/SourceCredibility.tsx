@@ -2,7 +2,7 @@ import type { GraphNode } from "@/lib/data";
 import type { ReactNode } from "react";
 import AltmetricBadge from "./AltmetricBadge";
 
-// Original glyph — no official PubPeer mark is licensed for reuse here.
+// Original glyph; no official PubPeer mark is licensed for reuse here.
 function PubPeerGlyph() {
   return (
     <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2.4} strokeLinecap="round" strokeLinejoin="round" aria-hidden>
@@ -12,7 +12,7 @@ function PubPeerGlyph() {
   );
 }
 
-// Original glyph — a partial ring, evoking the Altmetric attention donut.
+// Original glyph: a partial ring, evoking the Altmetric attention donut.
 function AltmetricGlyph() {
   return (
     <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2.4} strokeLinecap="round" aria-hidden>
@@ -54,7 +54,7 @@ const PEER_REVIEW_SHORT_LABEL: Record<string, string> = {
   "not-checked": "Not checked",
 };
 
-// Original glyph — an open book, for open peer-review reports.
+// Original glyph: an open book, for open peer-review reports.
 function PeerReviewGlyph() {
   return (
     <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2.4} strokeLinecap="round" strokeLinejoin="round" aria-hidden>
@@ -64,7 +64,7 @@ function PeerReviewGlyph() {
   );
 }
 
-// Original glyphs — no established open-licensed icon convention found for
+// Original glyphs; no established open-licensed icon convention found for
 // "editorial notice status" specifically.
 function CritiqueGlyph({ status }: { status: CritiqueStatus }) {
   const common = { width: 12, height: 12, viewBox: "0 0 24 24", fill: "none", stroke: "currentColor", strokeWidth: 2.4, strokeLinecap: "round" as const, strokeLinejoin: "round" as const, "aria-hidden": true };

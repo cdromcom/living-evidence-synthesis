@@ -131,7 +131,7 @@ function Rows({ rows, groupKey }: { rows: SignalRow[]; groupKey: string }) {
  *
  * Rules do the hierarchy the way a nutrition label does: a heavy rule opens the
  * panel, a medium rule separates categories, hairlines separate rows. Colour is
- * never the only signal — every dot is followed by its status in words.
+ * never the only signal: every dot is followed by its status in words.
  */
 export default function QualitySignalsTable({ groups }: { groups: SignalGroup[] }) {
   const live = groups

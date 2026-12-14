@@ -1,7 +1,7 @@
 import SynthesisCanvas from "@/components/SynthesisCanvas";
 
 export const metadata = {
-  title: "Synthesis — LIVES",
+  title: "Synthesis | LIVES",
   description: "An interactive canvas of the synthesis, embedded from the discourse-graph canvas viewer.",
 };
 

@@ -3,7 +3,7 @@ import { getAllNodes, getDegree } from "@/lib/data";
 import NodesExplorer, { type NodeListItem } from "@/components/NodesExplorer";
 
 export const metadata = {
-  title: "Nodes — Living Evidence Synthesis",
+  title: "Nodes | Living Evidence Synthesis",
   description:
     "Browse and filter every question, claim, evidence item, caveat, source, and pattern in the graph.",
 };

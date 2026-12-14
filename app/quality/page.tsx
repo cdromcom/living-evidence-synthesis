@@ -3,7 +3,7 @@ import { QUALITY_COLUMNS } from "@/lib/qualityColumns";
 import EvidenceQualityTable, { type QualityRow } from "@/components/EvidenceQualityTable";
 
 export const metadata = {
-  title: "Evidence Quality — Living Evidence Synthesis",
+  title: "Evidence Quality | Living Evidence Synthesis",
   description:
     "Quality and trust signals for each evidence node, side by side.",
 };

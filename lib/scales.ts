@@ -32,8 +32,8 @@ export const TONE_RING: Record<Tone, string> = {
 
 /**
  * One rung of a chip's scale. `value` is what the reader sees as the level
- * itself — a band like "4-5" for a scored chip, or the level's own name for
- * a categorical one — and `label` says what that level means.
+ * itself (a band like "4-5" for a scored chip, or the level's own name for
+ * a categorical one), and `label` says what that level means.
  */
 export type ScaleStep = {
   /** Matches the chip's current value, so the active rung can be marked. */
@@ -59,7 +59,7 @@ export type Scale = {
 // "risk" wording in `value`. Everything else that shares this 3-step ladder
 // (Reproducibility, Data leakage, Repo/Dataset checks, AI-writing check) is a
 // plain was-this-addressed checklist, and used to inherit "Low risk"/"Some
-// risk"/"High risk" as `value` regardless of the label passed in — which,
+// risk"/"High risk" as `value` regardless of the label passed in, which,
 // for Reproducibility specifically, duplicated its own `label` text verbatim.
 const riskOfBias = (labels: Record<string, string>): ScaleStep[] => [
   { key: "low-risk", tone: "green", value: "Low risk", label: labels["low-risk"] },
@@ -88,7 +88,7 @@ export const TOP_LEVEL_SCALE: Scale = {
     { key: "not-disclosed", tone: "red", value: "Not disclosed", label: TOP_LEVEL_LABELS["not-disclosed"] },
     { key: "not-applicable", tone: "gray", value: "n/a", label: TOP_LEVEL_LABELS["not-applicable"] },
   ],
-  note: "COS TOP Guidelines. Red means the standard was never addressed — an absence, not merely unclear.",
+  note: "COS TOP Guidelines. Red means the standard was never addressed: an absence, not merely unclear.",
 };
 
 export const DISCLOSURE_SCALE: Scale = {
@@ -114,7 +114,7 @@ export const RIGOR_CHECK_SCALE: Scale = {
 export const DATA_LEAKAGE_SCALE: Scale = {
   what: "Whether train/eval contamination was ruled out.",
   steps: [...addressed(DATA_LEAKAGE_LABELS), notAddressed(DATA_LEAKAGE_LABELS)],
-  note: "Gray is not a pass — it means the paper is silent on it.",
+  note: "Gray is not a pass. It means the paper does not mention it.",
 };
 
 export const REPO_CHECK_SCALE: Scale = {
@@ -143,7 +143,7 @@ export const STATISTICAL_POWER_SCALE: Scale = {
     { key: "adequate", tone: "green", value: "Adequate", label: STATISTICAL_POWER_LABELS.adequate },
     { key: "inadequate", tone: "red", value: "Underpowered", label: STATISTICAL_POWER_LABELS.inadequate },
   ],
-  note: "Sources silent on power get no chip at all rather than a muted one — for benchmarking papers that silence is the norm, not a flag.",
+  note: "Sources that do not mention power get no chip at all rather than a muted one. For benchmarking papers, not mentioning power is the norm, not a flag.",
 };
 
 export const CODE_QUALITY_SCALE: Scale = {
@@ -199,7 +199,7 @@ export const DATASET_CHECK_SCALE: Scale = {
     { key: "high-risk", tone: "red", value: "Dead", label: "Link does not resolve" },
     { key: "not-addressed", tone: "gray", value: "None", label: "No dataset claimed by the authors" },
   ],
-  note: "Gray means the paper claims no dataset — nothing to reach, and nothing to score for FAIRness.",
+  note: "Gray means the paper claims no dataset: nothing to reach, and nothing to score for FAIRness.",
 };
 
 export const CODE_CHECK_SCALE: Scale = {
@@ -210,7 +210,7 @@ export const CODE_CHECK_SCALE: Scale = {
     { key: "high-risk", tone: "red", value: "Dead", label: "Link does not resolve" },
     { key: "not-addressed", tone: "gray", value: "None", label: "No code repository claimed by the authors" },
   ],
-  note: "Gray means the paper claims no code — nothing to reach, and nothing to score for FAIRness.",
+  note: "Gray means the paper claims no code: nothing to reach, and nothing to score for FAIRness.",
 };
 
 /** Which band a 0-5 code-quality score falls in. */

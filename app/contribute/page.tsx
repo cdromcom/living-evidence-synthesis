@@ -1,7 +1,7 @@
 import ContributeForm from "@/components/ContributeForm";
 
 export const metadata = {
-  title: "Contribute — Living Evidence Synthesis",
+  title: "Contribute | Living Evidence Synthesis",
   description:
     "Draft a new node and open a pull request on GitHub, or review existing nodes.",
 };

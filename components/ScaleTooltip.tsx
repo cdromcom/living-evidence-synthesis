@@ -10,13 +10,13 @@ const useIsomorphicLayoutEffect = typeof window === "undefined" ? useEffect : us
 
 // A step's `value` and `label` sometimes collapse to the same word (e.g. a
 // disclosure level literally named "Disclosed" whose label dict also just
-// says "Disclosed") — showing that word twice in a row reads as a stutter,
+// says "Disclosed"), showing that word twice in a row reads as a stutter,
 // so the second copy is dropped rather than chasing every label dict by hand.
 const sameText = (a: string, b: string) => a.trim().toLowerCase() === b.trim().toLowerCase();
 
 /**
  * Wraps a signal chip and, on hover or keyboard focus, shows the whole scale
- * the chip is drawn from — every level, its color, and what that level means —
+ * the chip is drawn from (every level, its color, and what that level means),
  * with the chip's own value marked.
  *
  * A native `title` can't render a color swatch, and the color *is* half the
@@ -30,7 +30,7 @@ export default function ScaleTooltip({
   children,
 }: {
   scale: Scale;
-  /** The chip's own value — matched against each step's `key`. */
+  /** The chip's own value, matched against each step's `key`. */
   current: string;
   /** Sentence describing this chip's current value, shown above the scale. */
   description: string;
@@ -54,7 +54,7 @@ export default function ScaleTooltip({
   }, [children]);
 
   // Flip the popover to the chip's right edge when opening it on the left
-  // would push it past the viewport — chips sit in wrapped rows, so the last
+  // would push it past the viewport: chips sit in wrapped rows, so the last
   // chip in a row is routinely close enough to matter.
   useIsomorphicLayoutEffect(() => {
     if (!open || !popRef.current) return;
@@ -94,7 +94,7 @@ export default function ScaleTooltip({
       {/* Available to screen readers and to anyone who can't hover. */}
       <span className="sr-only">
         {description} Scale:{" "}
-        {scale.steps.map((s) => (sameText(s.value, s.label) ? s.value : `${s.value} — ${s.label}`)).join("; ")}.
+        {scale.steps.map((s) => (sameText(s.value, s.label) ? s.value : `${s.value}: ${s.label}`)).join("; ")}.
       </span>
 
       {open && (
