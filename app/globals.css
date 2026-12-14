@@ -1566,11 +1566,17 @@ body:has(main.graph-page) > footer { display: none; }
 .prose-node .accordion-section:has(> summary > [id="methods"]) > .accordion-body > ul:has(> li > strong:first-child, > li > p:first-child > strong:first-child) {
   list-style: none;
   padding-left: 0;
+  /* Fields split into separate lists (a screenshot box or a table between
+     them) keep the same 24 px gap as fields in one list. */
+  margin-block: var(--space-5);
+}
+.prose-node .accordion-section:has(> summary > [id="methods"]) > .accordion-body > ul:first-child {
+  margin-top: var(--space-3);
 }
 .prose-node .accordion-section:has(> summary > [id="methods"]) > .accordion-body > ul > li:is(:has(> strong:first-child), :has(> p:first-child > strong:first-child)) {
   margin: var(--space-5) 0 0;
 }
-.prose-node .accordion-section:has(> summary > [id="methods"]) > .accordion-body > ul > li:first-child {
+.prose-node .accordion-section:has(> summary > [id="methods"]) > .accordion-body > ul > li:first-child:is(:has(> strong:first-child), :has(> p:first-child > strong:first-child)) {
   margin-top: 0;
 }
 .prose-node .accordion-section:has(> summary > [id="methods"]) > .accordion-body > ul > li > strong:first-child,
@@ -1619,21 +1625,24 @@ body:has(main.graph-page) > footer { display: none; }
 
 /* A: spec sheet */
 @container lay (min-width: 36rem) {
-  [data-layout="a"] .lay-sec > .accordion-body > ul {
+  /* :is(ul, #lay-a) lifts this above the default Methods list margins, so
+     rows in separate lists sit as close as rows in one list. */
+  [data-layout="a"] .lay-sec > .accordion-body > ul:is(ul, #lay-a) {
     max-width: none;
-    margin: var(--space-3) 0 0;
+    margin: 0;
     padding-left: 0;
     list-style: none;
     clear: both;
   }
-  [data-layout="a"] .lay-sec > .accordion-body > ul > li {
+  [data-layout="a"] .lay-sec > .accordion-body > ul > li:is(li, #lay-a) {
     position: relative;
     margin: 0;
     padding: var(--space-3) 0;
     border-top: 1px solid var(--color-border);
   }
+  [data-layout="a"] .lay-sec > .accordion-body > ul:is(ul, #lay-a):first-child { margin-top: var(--space-3); }
   /* Methods fields: the label hangs in an 11rem column, the text beside it. */
-  [data-layout="a"] .lay-sec[data-sec="methods"] > .accordion-body > ul > li {
+  [data-layout="a"] .lay-sec[data-sec="methods"] > .accordion-body > ul > li:is(li, #lay-a) {
     padding-left: 11rem;
   }
   [data-layout="a"] .lay-sec[data-sec="methods"] > .accordion-body > ul > li > strong:first-child,
@@ -1712,8 +1721,13 @@ body:has(main.graph-page) > footer { display: none; }
     border-top: 1px solid var(--color-border);
   }
   /* Methods: each field's label is the first line of its block. */
-  [data-layout="b"] .lay-sec[data-sec="methods"] > .accordion-body > ul > li {
+  /* :is(li, #lay-b) lifts this above the default Methods margins: in the
+     grid the lists do not exist as boxes, so each field carries its gap. */
+  [data-layout="b"] .lay-sec[data-sec="methods"] > .accordion-body > ul > li:is(li, #lay-b) {
     margin-top: var(--space-5);
+  }
+  [data-layout="b"] .lay-sec[data-sec="methods"] > .accordion-body > ul:first-child > li:is(li, #lay-b) {
+    margin-top: var(--space-3);
   }
   [data-layout="b"] .lay-sec[data-sec="methods"] > .accordion-body > ul > li:only-child {
     grid-column: 1 / -1;
@@ -1760,4 +1774,5 @@ body:has(main.graph-page) > footer { display: none; }
   [data-layout="c"] > .lay-sec::details-content { grid-column: 2; min-width: 0; }
   [data-layout="c"] > .lay-sec > .accordion-body > :first-child { margin-top: 0; }
   [data-layout="c"] > .lay-sec:not([open]) { grid-template-columns: 1fr; }
+  [data-layout="c"] > .lay-sec:not([open])::details-content { grid-column: 1; }
 }

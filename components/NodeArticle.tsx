@@ -177,6 +177,7 @@ function tuckUnlinkedFindings(root: HTMLElement) {
  * that part of the page three ways. No parameter: the default layout.
  */
 function markLayout(root: HTMLElement) {
+  delete root.dataset.layout;
   const layout = new URLSearchParams(window.location.search).get("layout");
   if (!layout || !["a", "b", "c"].includes(layout)) return;
   const sections = Array.from(root.querySelectorAll<HTMLDetailsElement>(":scope > details.accordion-section"));
