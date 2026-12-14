@@ -2,6 +2,7 @@
 
 import { useEffect, useRef } from "react";
 import { enhanceMedia } from "./media-tools";
+import { openShot } from "./grounding-shot";
 
 const EXPAND_ICON =
   '<path d="M8 3H5a2 2 0 0 0-2 2v3M16 3h3a2 2 0 0 1 2 2v3M8 21H5a2 2 0 0 1-2-2v-3M16 21h3a2 2 0 0 0 2-2v-3"/>';
@@ -96,23 +97,76 @@ function wrapWithToolbar(block: HTMLDivElement) {
 /** The last line of text in a list, paragraph, quote or note box, or null (a table, figure or anything else). */
 function lastLine(el: Element | null): Element | null {
   if (!el) return null;
-  if (el.tagName === "P" || el.tagName === "LI") return el;
-  if (el.tagName === "UL" || el.tagName === "OL") return el.lastElementChild;
+  if (el.tagName === "P") return el;
+  // A loose list item wraps its text in <p>; the camera goes inside that <p> so it stays on the line.
+  if (el.tagName === "LI") return el.lastElementChild?.tagName === "P" ? el.lastElementChild : el;
+  if (el.tagName === "UL" || el.tagName === "OL") return lastLine(el.lastElementChild);
   if (el.tagName === "BLOCKQUOTE") return lastLine(el.lastElementChild);
   if (el.classList.contains("callout")) return lastLine(el.querySelector(":scope > .callout-body")?.lastElementChild ?? null);
   return null;
 }
 
+const CAMERA_SVG =
+  '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></svg>';
+
+/**
+ * Each grounding screenshot box becomes a small round camera button (JP,
+ * 2026-12-13): at the end of the node line it follows (a list item, a
+ * paragraph, or the last line of a quote box), or, when it follows a table or
+ * anything else, right after its section's heading. Clicking the camera opens
+ * the screenshot and its details in the right sidebar. The box itself stays in
+ * the page, hidden, so print and the table toolbar can still use it.
+ */
 function attachGroundingCameras(root: HTMLElement) {
-  root.querySelectorAll<HTMLDetailsElement>("details.callout-grounding:not(.grounding-cam)").forEach((box) => {
-    const host = lastLine(box.previousElementSibling);
-    if (!host) return;
+  root.querySelectorAll<HTMLDetailsElement>("details.callout-grounding:not(.grounding-src)").forEach((box) => {
     const summary = box.querySelector(":scope > summary");
     const label = (summary?.textContent || "Grounding screenshot").trim();
-    summary?.setAttribute("title", label);
-    summary?.setAttribute("aria-label", label);
-    box.classList.add("grounding-cam");
-    host.append(" ", box);
+    const html = box.querySelector(":scope > .callout-body")?.innerHTML ?? "";
+    box.classList.add("grounding-src");
+    const cam = document.createElement("button");
+    cam.type = "button";
+    cam.className = "grounding-cam-btn";
+    cam.title = label;
+    cam.setAttribute("aria-label", label);
+    cam.innerHTML = CAMERA_SVG;
+    cam.addEventListener("click", (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      openShot({ label, html, trigger: cam });
+    });
+    box.dataset.shot = "1";
+    box.addEventListener("lives:show", () => openShot({ label, html, trigger: cam }));
+    const host = lastLine(box.previousElementSibling);
+    if (host) {
+      host.append(" ", cam);
+      return;
+    }
+    const heading = box.closest("details.accordion-section")?.querySelector(":scope > summary > :is(h2, h3, h4)");
+    if (heading) heading.append(" ", cam);
+    else box.before(cam);
+  });
+}
+
+/**
+ * On Source pages some Evidence list items are findings with no evidence page
+ * of their own (plain bold text, no link). They move into one closed
+ * "More findings" list at the end of the section (JP, 2026-12-13).
+ */
+function tuckUnlinkedFindings(root: HTMLElement) {
+  root.querySelectorAll<HTMLUListElement>(".accordion-body > ul").forEach((ul) => {
+    const items = Array.from(ul.children).filter((li) => li.tagName === "LI");
+    const linked = items.filter((li) => li.querySelector(':scope > a[href^="/nodes/EVD-"], :scope > p > a[href^="/nodes/EVD-"]'));
+    const plain = items.filter((li) => !li.querySelector('a[href^="/nodes/"]'));
+    if (linked.length === 0 || plain.length === 0 || ul.dataset.tucked) return;
+    ul.dataset.tucked = "1";
+    const more = document.createElement("details");
+    more.className = "unlinked-findings";
+    const sum = document.createElement("summary");
+    sum.textContent = `${plain.length} more ${plain.length === 1 ? "finding" : "findings"} without an evidence page`;
+    const list = document.createElement("ul");
+    plain.forEach((li) => list.append(li));
+    more.append(sum, list);
+    ul.after(more);
   });
 }
 
@@ -190,6 +244,7 @@ export default function NodeArticle({ html }: { html: string }) {
     const el = ref.current;
     if (!el) return;
     setupEvidenceSwitches(el);
+    tuckUnlinkedFindings(el);
     attachGroundingCameras(el);
     return enhanceMedia(el);
   }, [html]);

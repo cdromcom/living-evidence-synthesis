@@ -197,6 +197,7 @@ function toolbar(s: Subject, host: HTMLElement, opts: { overlay?: boolean; onGro
     bar.append(
       button("Grounding screenshot (the table or figure as printed in the paper)", `${CAMERA}<span>Grounding</span>`, () => {
         if (opts.onGround) opts.onGround();
+        else if (s.grounding?.dataset.shot) s.grounding.dispatchEvent(new Event("lives:show"));
         else if (s.grounding instanceof HTMLDetailsElement) s.grounding.open = !s.grounding.open;
       })
     );
