@@ -60,17 +60,18 @@ STRAGGLER_MIN_REQUESTS = 8   # the 5-minute straggler rule applies only to stage
 
 
 def wait_jobs(M, jobs):
-    """Wait for batch jobs. Once all but about 10% of their requests are finished, the rest get STRAGGLER_MIN more minutes; then the jobs are cancelled, what finished is kept and the missing requests go to human review. Returns True if stragglers were cancelled."""
+    """Wait for batch jobs. Once every job is finished or has all but about 10% of its requests finished (judged per job since 2026-12-16; a job under 8 requests is always waited for), the rest get STRAGGLER_MIN more minutes; then the jobs are cancelled, what finished is kept and the missing requests go to human review. Returns True if stragglers were cancelled."""
     grace = L.STRAGGLER_MIN * 60; t90 = None
     while True:
         if not any(L.poll_batch(j) == 'running' for j in jobs): return any(j.get('straggler') for j in jobs)
         if (M.dir / 'STOP').exists():
             for j in jobs: L.cancel_batch(j)
             raise Halt('STOP file present: batch jobs cancelled')
-        prog = [x for x in (L.batch_progress(j) for j in jobs if j['provider'] != 'tinker') if x]
-        if prog:
+        live = [j for j in jobs if j['provider'] != 'tinker']; prog = [x for x in ((j['n'], j['n']) if L.poll_batch(j) != 'running' else L.batch_progress(j) for j in live) if x]   # a job that has ended counts as finished even if the provider's counts are missing
+        near = lambda d, n: d == n or (n >= STRAGGLER_MIN_REQUESTS and 0 < d >= n - L._tail_count(n))   # judged per job: one model finishing must not cancel another model's batch (2026-12-05_o2-e4a lost all 26 Neon answers); a job under 8 requests is always waited for
+        if prog and len(prog) == len(live):
             done = sum(x[0] for x in prog); tot = sum(x[1] for x in prog)
-            if tot >= STRAGGLER_MIN_REQUESTS and 0 < done < tot and done >= tot - L._tail_count(tot) and t90 is None:   # with fewer requests than this, a slow one is waited for: cancelling it would lose a whole rater   # needs at least one finished, so a lone slow request is not cut off
+            if done < tot and all(near(*x) for x in prog) and t90 is None:
                  t90 = time.time(); M.event(f'{done} of {tot} requests finished; the rest get {L.STRAGGLER_MIN} more minutes')
         if t90 and time.time() - t90 >= grace:
             M.event(f'stragglers after {L.STRAGGLER_MIN} minutes: cancelling the batch; finished results are kept and the rest go to human review')
@@ -170,7 +171,7 @@ def _dispatch(M, key, reqs, mode, cap_frac=1.0):
     res = {k: L.Res(**v) for k, v in json.loads(f.read_text()).items()}; actual = 0.0
     for r in reqs:
         x = res.get(r.id) or L.Res(r.id, False, err='missing'); c = L.cost(r.model, x.tin, x.tout, batch); actual += c
-        cl.record(M.m['run_id'], key, r.model, st.get('prompt', 'pipeline/prompts/draft-nodes-v6.md'), provider=L.provider_of(r.model), citekey=r.id.split('__')[0], effort=r.effort, tokens_in=x.tin, tokens_out=x.tout, output_text=x.text or None, notes=f'mode={mode}; cost_usd={c:.4f}; finish={x.finish}; err={x.err}')
+        cl.record(M.m['run_id'], key, r.model, st.get('prompt', 'pipeline/prompts/draft-nodes-v6.md'), provider=L.provider_of(r.model), citekey=r.id.split('__')[0], effort=r.effort, tokens_in=x.tin, tokens_out=x.tout, output_text=x.text or None, notes=f'mode={mode}; cost_usd={c:.4f}; finish={x.finish}; err={x.err}', model_version=getattr(x, 'model_version', None) or None)
     with M.lock: M.m['spent_usd'] = round(M.m['spent_usd'] + actual, 4); st.update(status='done', actual_usd=round(actual, 4), ended=now(), cache_read_tokens=sum(x.cache_read for x in res.values()), cache_write_tokens=sum(x.cache_write for x in res.values()), prompt_caching=L.caching_on()); M.save()   # 2026-12-05: provider-reported cache tokens
     M.event(f"stage {key}: done, actual ${actual:.3f} (worst case ${worst:.2f}); total spent ${M.m['spent_usd']:.2f} of ${M.m['cap_usd']:.2f}")
     if M.m['spent_usd'] > M.m['cap_usd']: raise Halt('spend passed the cap')
@@ -610,13 +611,13 @@ def stage_qs(M, mode):
     key = 'qs'; st = M.m['stage_log'].setdefault(key, {})
     if st.get('status') == 'done': return
     t0 = time.time(); st.setdefault('started_utc', time.strftime('%Y-%m-%dT%H:%M:%S+00:00', time.gmtime()))
-    GROUPS = {'q': [k for k in SIGNALS if not k.startswith('tripod-') and k not in DERIVED], 't': [k for k in SIGNALS if k.startswith('tripod-')]}   # two requests per rater: one thinking budget for the 27 quality signals and one for the 40 TRIPOD-LLM rows (a single request ran out of tokens on a long paper)
+    GROUPS = {'all': [k for k in SIGNALS if k not in DERIVED]}   # one request per rater, so the PDF is billed once; largest answers in the December 2026 runs at medium effort were 21,926 tokens for Opus 5.5 and 33,837 for Neon (both old requests added). At high effort Neon reached 65,792, more than one request allows: go back to two requests before raising the effort
     def sysfor(ks): return prompt('rate-signals-v3.md').replace('{SIGNALS}', '\n'.join(f'- `{k}`: {SIGNALS[k][0]} Allowed values: {SIGNALS[k][1]}.' for k in ks))
     sysg = {g: sysfor(ks) for g, ks in GROUPS.items()}; st['prompt'] = 'pipeline/prompts/rate-signals-v3.md'; reqs = []
     for ck, p in M.m['papers'].items():
         if p.get('failed'): continue
         for r, m, e in RATERS:
-            for g in GROUPS: reqs.append(L.Req(f'{ck}__qs-{r}-{g}', m, 'Rate the paper now.', sysg[g], ex(p['pdf']), e, 40000 if e == 'high' else 24000))   # High thinking uses most of a small budget and returns nothing (all 25 ratings were lost in the first rerun)
+            for g in GROUPS: reqs.append(L.Req(f'{ck}__qs-{r}-{g}', m, 'Rate the paper now.', sysg[g], ex(p['pdf']), e, 60000))   # High thinking uses most of a small budget and returns nothing (all 25 ratings were lost in the first rerun)
     res = dispatch(M, 'qs', reqs, mode); allowed = {k: [x.strip() for x in v[1].split('|')] for k, v in SIGNALS.items()}; out = {}; raws = {}; disputes = {}
     def read(ck, p, res_, rater, doc, keys, only=None):
         """Rows for one rater from the request ids `keys` (explicit, so a rater and the adjudicator may share a key such as 'sol')."""
@@ -654,7 +655,7 @@ def stage_qs(M, mode):
             fb_need[ck] = [x['signal'] for x in raw if needs_fallback(x, allowed[x['signal']])]; fb_by[ck] = fb_need[ck]
             for g, ks in GROUPS.items():
                 sgs = [k for k in ks if k in fb_need[ck]]
-                if sgs: reqs.append(L.Req(f'{ck}__qsfb-{g}', fb_model, 'Rate the paper now.', sysfor(sgs), ex(M.m['papers'][ck]['pdf']), fb_eff, 40000 if fb_eff == 'high' else 24000))
+                if sgs: reqs.append(L.Req(f'{ck}__qsfb-{g}', fb_model, 'Rate the paper now.', sysfor(sgs), ex(M.m['papers'][ck]['pdf']), fb_eff, 60000))
         res_fb = dispatch(M, 'qs_fallback', reqs, mode)
         for ck, sgs in fb_need.items():
             if not sgs: continue

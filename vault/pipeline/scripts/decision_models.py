@@ -71,9 +71,24 @@ def request_for(provider, state: str, questions: dict, images=None):
     raise ValueError(provider)
 
 
+def _dm_key(body):
+    import hashlib, json as _j; return hashlib.sha256(_j.dumps(body, sort_keys=True, ensure_ascii=False).encode()).hexdigest()
+
+
 def decide(provider, state, questions, retries=4, images=None):
-    """Returns (response_json, error). Retries on rate limits and server errors."""
-    url, headers, body = request_for(provider, state, questions, images); err = None
+    """Returns (response_json, error). Retries on rate limits and server errors. Recorded to LIVES_TAPE and answered from LIVES_REPLAY_FROM like llm_batch (JP, 2026-12-18)."""
+    import os, json as _j
+    url, headers, body = request_for(provider, state, questions, images); key = _dm_key({'url': url, 'body': body})
+    if os.environ.get('LIVES_REPLAY_FROM'):
+        import llm_batch as _L; e = _L._tape()['key'].get(key)
+        return (e['json'], e.get('error')) if e else (None, 'replay: no recorded answer')
+    out = _decide(url, headers, body, retries)
+    import llm_batch as _L; _L._tape_line({'key': key, 'id': f'decision:{provider}', 'model': provider, 'res': {'json': out[0], 'error': out[1]}})
+    return out
+
+
+def _decide(url, headers, body, retries):
+    err = None
     for attempt in range(retries):
         try:
             r = requests.post(url, headers=headers, json=body, timeout=120)

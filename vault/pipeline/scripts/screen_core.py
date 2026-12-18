@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """The one screening rule for every candidate source (JP, 2026-12-04, evening: new prompt and rating system, for NEW runs only; older records keep the Perplexity-decided Decision they were given).
 
+  NOW (JP, 2026-12-17): DECIDER = 'haiku': Haiku 5.5 decides every run with the approved prompt, batch mode, one retry batch (title-only wording); relevance 2 or 3 include, 1 maybe, 0 exclude. Its answers are in result['haiku'] and its PIRD-OT slots in result['pird']. Perplexity Decider 1.3 runs beside it on every record (Perplexity column) and decides the records Haiku gives no answer for (decider 'perplexity (fallback)'). The Sonnet columns stay blank. pird_retro.py passes decider='sonnet' (Sonnet 5.5 explains with PIRD-OT). The text below describes the earlier deciders, kept for a switch back.
+
   Decision = Sonnet 5.5 (batch API only): relevance 2 or 3 include, 1 maybe, 0 exclude, ERROR when Sonnet gave no answer after one retry batch.
   Fallback decider = Perplexity pplx-decider-v1.3 (choice question, title and abstract only). It decides a run only when the estimated Sonnet cost of the run (records x COST_PER_PAPER) is above MAX_SONNET_RUN_USD; then the Sonnet batch is NOT submitted,
   the Sonnet and PIRD-OT columns stay blank, and 'Sonnet cost estimate $X > $10; Perplexity decides this run' is printed and written to <workdir>/screen_log.txt. When Sonnet decides, Perplexity is not run (no second spend) unless also_perplexity=True
@@ -26,9 +28,12 @@ HERE = Path(__file__).resolve().parent
 PROMPT_FILE = HERE.parent / 'config' / 'screen_prompt_pirdot_2026-12-04.txt'   # the ONE prompt file for new runs (PIRD-OT prompt, JP 2026-12-04 evening); every screening script reads it through this module
 OLD_PROMPT_FILE = HERE.parent / 'config' / 'screen_prompt_2026-12-04.txt'   # the earlier approved prompt: older runs used it (perplexity_only, which catches up the older tabs, still does)
 COST_PER_PAPER = 0.0045   # USD per paper for the Sonnet batch with the PIRD-OT prompt: MEASURED from batch usage on 2026-12-05 (Zenodo records USD 0.0045, NBER records USD 0.0036, 30 NBER records with the first prompt USD 0.00303); the old prompt measured USD 0.00167. The higher Zenodo value is used so the USD 10 guard errs on the side of Perplexity. Refresh it from sonnet_usage.json after real runs.
+DECIDER = 'haiku'   # JP, 2026-12-17: Haiku 5.5 decides every run with the approved prompt (batch mode; eval of 447 JP labels: recall 86 of 88, Sonnet 85 of 88). Before that, since 2026-12-15: JP, 2026-12-15: Perplexity Decider 1.3 decides every run (recall and cost first; no Sonnet call, no Anthropic credit). Set to 'sonnet' to go back to Sonnet 5.5 with the USD 10 guard below.
+PPX_MAYBE_CUTOFF = 0.3   # JP, 2026-12-15: a record Perplexity rates 0 becomes maybe when its probabilities of relevance 1, 2 and 3 add up to this or more (recall on JP's 84 labels 0.95 instead of 0.92)
 MAX_SONNET_RUN_USD = 10   # USD: if records x COST_PER_PAPER is above this, the Sonnet batch is not submitted and Perplexity decides the run
 APPROVED_FILE = HERE.parent / 'config' / 'screen_prompt_approved.json'
 MODEL = 'claude-sonnet-5-5'; EFFORT = 'between_tools'
+HAIKU_MODEL = 'claude-haiku-5-5'; HAIKU_EFFORT = 'none'   # as in haiku_parallel.py and the 2026-12-17 eval
 SLOTS = ['P', 'I', 'R', 'D', 'O', 'T']   # the six PIRD-OT slots the prompt returns
 PIRD_HEAD = ['PIRD-OT: Population', 'PIRD-OT: Index test', 'PIRD-OT: Reference test', 'PIRD-OT: Diagnosis of interest', 'PIRD-OT: Outcome', 'PIRD-OT: Timeframe']   # the six tab columns, filled on new tabs only
 KEYS = ['relevance', 'ai', 'research_objects', 'benchmark', 'study_type', 'output_evaluated', 'quantitative_agreement', 'reason']
@@ -51,7 +56,11 @@ def check_prompt_approved(path=None):
     return sha
 
 
-def prompt_text(path=None): check_prompt_approved(path); return Path(path or PROMPT_FILE).read_text(encoding='utf-8').strip()
+def prompt_text(path=None):
+    check_prompt_approved(path)
+    import call_logger as _cl; st = _cl.repo_status(Path(path or PROMPT_FILE))['prompt_state']   # JP, 2026-12-18: the screening prompt must be on GitHub exactly as it is here
+    if st != 'committed': raise SystemExit(f'Refused: the screening prompt {Path(path or PROMPT_FILE).name} is not on GitHub as it is in the vault ({st}). Commit and push it, then start again.')
+    return Path(path or PROMPT_FILE).read_text(encoding='utf-8').strip()
 
 
 def decision_of(rel):
@@ -89,7 +98,7 @@ def sonnet_columns(z):
 
 
 def ask_perplexity(state, prompt):
-    """(relevance int or None, error text). Request code as screen_decision_ensemble.py: a dict-type 'choice' question, one retry, else None."""
+    """(relevance int or None, error text, probability of relevance 1 to 3 or None). Request code as screen_decision_ensemble.py: a dict-type 'choice' question, one retry, else None."""
     if os.environ.get('LIVES_OFFLINE'): raise RuntimeError('LIVES_OFFLINE is set: a Perplexity call was refused (the selftest must stub ask_perplexity)')
     os.environ.setdefault('LIVES_NO_PROBE', '1')
     import decision_models as dm
@@ -97,9 +106,9 @@ def ask_perplexity(state, prompt):
     q = {'relevance': dm.choice(prompt + SUFFIX, OPTIONS)}; err = None
     for _ in range(2):   # the first try and one retry
         r, err = dm.decide('perplexity', state, q)
-        try: return int(r['answers']['relevance']['choice']), None
+        try: a = r['answers']['relevance']; pr = a.get('probabilities'); return int(a['choice']), None, (sum(float(pr.get(k) or 0) for k in '123') if pr else None)
         except Exception: err = err or f'unreadable answer: {str(r)[:200]}'
-    return None, err
+    return None, err, None
 
 
 def _ids(papers):
@@ -107,33 +116,35 @@ def _ids(papers):
     return ids if len(set(ids)) == len(ids) and all(ids) else [f'row{n}' for n in range(len(papers))]
 
 
-def record_usage(wd, tag, res, L):
+def record_usage(wd, tag, res, L, model=MODEL):
     """Writes the real input tokens, output tokens and cost (batch price) of one batch result to <wd>/sonnet_usage.json (key = batch tag), so COST_PER_PAPER can be refreshed from it."""
     tin = sum(getattr(r, 'tin', 0) or 0 for r in res.values()); tout = sum(getattr(r, 'tout', 0) or 0 for r in res.values())
-    try: cost = L.cost(MODEL, tin, tout, batch=True)
+    try: cost = L.cost(model, tin, tout, batch=True)
     except Exception: cost = None
     f = Path(wd) / 'sonnet_usage.json'; u = json.loads(f.read_text()) if f.exists() else {}
     u[tag] = {'records': len(res), 'input_tokens': tin, 'output_tokens': tout, 'cost_usd': cost, 'cost_per_record_usd': (cost / len(res) if cost is not None and res else None)}
     f.write_text(json.dumps(u, indent=1), encoding='utf-8')
 
 
-def sonnet_answers(papers, ids, workdir, L=None, prompt=None):
+def sonnet_answers(papers, ids, workdir, L=None, prompt=None, model=MODEL, effort=EFFORT, tag='sonnet'):
     """Sonnet 5.5 alone in batch mode (llm_batch only). Returns {id: parsed answer}; ids without an answer after the retry batch are missing."""
     if L is None:
         if os.environ.get('LIVES_OFFLINE'): raise RuntimeError('LIVES_OFFLINE is set: a Sonnet batch call was refused (the selftest must stub sonnet_answers or pass L)')
         import llm_batch as L
     wd = Path(workdir); wd.mkdir(parents=True, exist_ok=True); jf = wd / 'jobs.json'; jobs = json.loads(jf.read_text()) if jf.exists() else {}
     Q = {i: (p['title'].strip(), (p.get('abstract') or '').strip()) for i, p in zip(ids, papers)}
-    mk = lambda xs: [L.Req(i, MODEL, f'Title: {Q[i][0]}\nAbstract: {Q[i][1]}', system=prompt, effort=EFFORT, max_tokens=1000) for i in xs]
+    extra = '\n\nNo more text can be supplied. Judge from what is given and return only the JSON object.' if tag == 'haiku' else ''   # Haiku sometimes asks for a missing abstract instead of rating (haiku_parallel.py retry)
+    mk = lambda xs, x='': [L.Req(i, model, f'Title: {Q[i][0]}\nAbstract: {Q[i][1] or ("(no abstract is available for this record)" if tag == "haiku" else "")}{x}', system=prompt, effort=effort, max_tokens=1000) for i in xs]
     def wait(job, tag):
         while L.poll_batch(job) == 'running': time.sleep(30)
-        res = L.fetch_batch(job); record_usage(wd, tag, res, L)
+        res = L.fetch_batch(job); record_usage(wd, tag, res, L, model)
         return {i: parse(r.text) for i, r in res.items() if r.ok and parse(r.text)}
-    if 'sonnet' not in jobs: jobs['sonnet'] = L.submit_batch(mk(list(Q))); jf.write_text(json.dumps(jobs), encoding='utf-8'); print('sonnet batch', jobs['sonnet']['id'], len(Q), time.strftime('%H:%M:%S'), flush=True)
-    out = wait(jobs['sonnet'], 'sonnet'); print('sonnet answers', len(out), 'of', len(Q), flush=True); miss = [i for i in Q if i not in out]
+    if tag not in jobs: jobs[tag] = L.submit_batch(mk(list(Q))); jf.write_text(json.dumps(jobs), encoding='utf-8'); print(tag, 'batch', jobs[tag]['id'], len(Q), time.strftime('%H:%M:%S'), flush=True)
+    out = wait(jobs[tag], tag); print(tag, 'answers', len(out), 'of', len(Q), flush=True); miss = [i for i in Q if i not in out]
     if miss:
-        if 'sonnet_retry' not in jobs: jobs['sonnet_retry'] = L.submit_batch(mk(miss)); jf.write_text(json.dumps(jobs), encoding='utf-8'); print('sonnet retry batch', jobs['sonnet_retry']['id'], len(miss), time.strftime('%H:%M:%S'), flush=True)
-        out.update(wait(jobs['sonnet_retry'], 'sonnet_retry')); print('sonnet answers after the second try', len(out), 'of', len(Q), flush=True)
+        rt = tag + '_retry'
+        if rt not in jobs: jobs[rt] = L.submit_batch(mk(miss, extra)); jf.write_text(json.dumps(jobs), encoding='utf-8'); print(tag, 'retry batch', jobs[rt]['id'], len(miss), time.strftime('%H:%M:%S'), flush=True)
+        out.update(wait(jobs[rt], rt)); print(tag, 'answers after the second try', len(out), 'of', len(Q), flush=True)
     return out
 
 
@@ -142,16 +153,42 @@ def log_line(wd, msg):
     with open(Path(wd) / 'screen_log.txt', 'a', encoding='utf-8') as fh: fh.write(time.strftime('%Y-%m-%d %H:%M:%S ') + msg + '\n')
 
 
-def screen(papers, workdir, L=None, workers=WORKERS, also_perplexity=None):
+def screen(papers, workdir, L=None, workers=WORKERS, also_perplexity=None, decider=None):
     """papers: dicts with title, abstract and (ideally) a unique source_id. See the module text: Sonnet 5.5 decides unless the estimated cost is above MAX_SONNET_RUN_USD (then Perplexity decides and Sonnet is not run)."""
     prompt = prompt_text()   # the guard: refuses before any call
     if not papers: return []
+    dec = decider or DECIDER   # pird_retro.py passes 'sonnet' (Sonnet 5.5 explains with PIRD-OT; JP 2026-12-17)
     if also_perplexity is None: also_perplexity = '--also-perplexity' in sys.argv or bool(os.environ.get('LIVES_ALSO_PERPLEXITY'))
     ids = _ids(papers); state = lambda p: f"Title: {p['title'].strip()}\nAbstract: {(p.get('abstract') or '').strip()}"
     wd = Path(workdir); wd.mkdir(parents=True, exist_ok=True); jf = wd / 'jobs.json'; est = len(papers) * COST_PER_PAPER
     started = jf.exists() and 'sonnet' in json.loads(jf.read_text())   # a Sonnet batch already submitted by a stopped run is waited for, not cost-checked again
-    sonnet_decides = started or est <= MAX_SONNET_RUN_USD
-    if not sonnet_decides: log_line(wd, f'Sonnet cost estimate ${est:.2f} > ${MAX_SONNET_RUN_USD:g}; Perplexity decides this run')
+    sonnet_decides = dec == 'sonnet' and (started or est <= MAX_SONNET_RUN_USD)
+    if dec == 'haiku':   # JP, 2026-12-17: Haiku 5.5 decides and Perplexity Decider 1.3 runs beside it on every record (a mixture of models); Perplexity is the fallback when Haiku gives no answer
+        log_line(wd, f'Haiku 5.5 decides this run, Perplexity Decider 1.3 runs beside it and is the fallback ({len(papers)} records; JP, 2026-12-17)')
+        import threading
+        box = {'ha': {}}; err = []
+        def run_haiku():
+            try: box['ha'] = sonnet_answers(papers, ids, workdir, L=L, prompt=prompt, model=HAIKU_MODEL, effort=HAIKU_EFFORT, tag='haiku')
+            except BaseException as e: err.append(e)
+        th = threading.Thread(target=run_haiku); th.start()
+        pprompt = perplexity_prompt(prompt)
+        with ThreadPoolExecutor(workers) as ex: pp = list(ex.map(lambda p: ask_perplexity(state(p), pprompt), papers))
+        th.join()
+        if err: log_line(wd, f'Haiku batch failed ({str(err[0])[:200]}); Perplexity decides every record of this run')
+        out = []; nfb = 0
+        for i, (prel, e, *q) in zip(ids, pp):
+            z = box['ha'].get(i); pq = q[0] if q else None
+            if z: rel, d, who, raised = z['relevance'], decision_of(z['relevance']), 'haiku', False
+            else:
+                raised = prel == 0 and pq is not None and pq >= PPX_MAYBE_CUTOFF; rel, who = prel, 'perplexity (fallback)'; d = 'maybe' if raised else decision_of(prel); nfb += 1
+            out.append({'source_id': i, 'decider': who, 'relevance': rel, 'decision': d, 'perplexity_p': pq, 'raised_by_cutoff': raised, 'sonnet': None, 'haiku': ({k: z.get(k) for k in KEYS} if z else None),
+                        'pird': (z.get('pird') if z else None) or None, 'perplexity_run': True, 'perplexity_relevance': prel, 'perplexity_error': e or ''})
+        if nfb: log_line(wd, f'{nfb} records had no Haiku answer; Perplexity decided them (fallback)')
+        with open(wd / 'pird.jsonl', 'a', encoding='utf-8') as fh:
+            for i, p, r in zip(ids, papers, out): fh.write(json.dumps({'id': i, 'title': p['title'].strip(), 'decider': r['decider'], 'relevance': r['relevance'], 'decision': r['decision'], 'perplexity_relevance': r['perplexity_relevance'], 'perplexity_p': r['perplexity_p'], **{k: (r['pird'] or {}).get(k, '') for k in SLOTS}}, ensure_ascii=False) + '\n')
+        return out
+    if dec == 'perplexity': log_line(wd, f'Perplexity Decider 1.3 decides this run ({len(papers)} records; JP, 2026-12-15)')
+    elif not sonnet_decides: log_line(wd, f'Sonnet cost estimate ${est:.2f} > ${MAX_SONNET_RUN_USD:g}; Perplexity decides this run')
     else: log_line(wd, f'Sonnet cost estimate ${est:.2f} for {len(papers)} records (limit ${MAX_SONNET_RUN_USD:g}); Sonnet 5.5 decides this run' + ('; Perplexity also runs (--also-perplexity)' if also_perplexity else ''))
     run_ppx = (not sonnet_decides) or also_perplexity
     import threading
@@ -168,12 +205,13 @@ def screen(papers, workdir, L=None, workers=WORKERS, also_perplexity=None):
     if th: th.join()
     if err: raise err[0]
     out = []
-    for i, p, (prel, e) in zip(ids, papers, pp):
+    for i, p, (prel, e, *q) in zip(ids, papers, pp):
+        pq = q[0] if q else None; raised = not sonnet_decides and prel == 0 and pq is not None and pq >= PPX_MAYBE_CUTOFF
         z = box['sa'].get(i) if sonnet_decides else None; rel = (z['relevance'] if z else None) if sonnet_decides else prel
-        out.append({'source_id': i, 'decider': 'sonnet' if sonnet_decides else 'perplexity', 'relevance': rel, 'decision': decision_of(rel), 'sonnet': ({k: z.get(k) for k in KEYS} if z else None), 'pird': (z.get('pird') if z else None) or None,
+        out.append({'source_id': i, 'decider': 'sonnet' if sonnet_decides else 'perplexity', 'relevance': rel, 'decision': 'maybe' if raised else decision_of(rel), 'perplexity_p': pq, 'raised_by_cutoff': raised, 'sonnet': ({k: z.get(k) for k in KEYS} if z else None), 'pird': (z.get('pird') if z else None) or None,
                     'perplexity_run': run_ppx, 'perplexity_relevance': prel if run_ppx else None, 'perplexity_error': (e or '') if run_ppx else ''})
     with open(wd / 'pird.jsonl', 'a', encoding='utf-8') as fh:   # the six slots of every record, blank when there are none
-        for i, p, r in zip(ids, papers, out): fh.write(json.dumps({'id': i, 'title': p['title'].strip(), 'decider': r['decider'], 'relevance': r['relevance'], **{k: (r['pird'] or {}).get(k, '') for k in SLOTS}}, ensure_ascii=False) + '\n')
+        for i, p, r in zip(ids, papers, out): fh.write(json.dumps({'id': i, 'title': p['title'].strip(), 'decider': r['decider'], 'relevance': r['relevance'], 'decision': r['decision'], 'perplexity_relevance': r['perplexity_relevance'], 'perplexity_p': r['perplexity_p'], **{k: (r['pird'] or {}).get(k, '') for k in SLOTS}}, ensure_ascii=False) + '\n')
     return out
 
 

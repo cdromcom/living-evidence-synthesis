@@ -288,7 +288,9 @@ def own_lines(lines, label):
 def word_lines(page, rect, gap=6.0, skip=None):
     """Text lines inside `rect` as [{'y': centre, 'segs': [{'x0', 'x1', 'text'}]}], top to bottom. Words are grouped into a line when their vertical centres
     are within 3 points, and into one segment (a cell) when the space between them is at most `gap` points."""
-    ws = sorted((w for w in page.get_text('words', clip=rect) if not (skip and skip.contains(fitz.Rect(w[:4])))), key=lambda w: ((w[1] + w[3]) / 2, w[0])); lines = []
+    words = page.get_text('words', clip=rect * page.derotation_matrix if page.rotation else rect)
+    if page.rotation: words = [(*(fitz.Rect(w[:4]) * page.rotation_matrix), *w[4:]) for w in words]   # `rect` and the lines are as the page is shown (Spiero 2026 Table 2; JP, 2026-12-16)
+    ws = sorted((w for w in words if not (skip and skip.contains(fitz.Rect(w[:4])))), key=lambda w: ((w[1] + w[3]) / 2, w[0])); lines = []
     for w in ws:
         c = (w[1] + w[3]) / 2
         if not lines or c - lines[-1]['y'] > 3: lines.append({'y': c, 'w': []})

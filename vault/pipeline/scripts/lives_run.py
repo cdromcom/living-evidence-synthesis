@@ -68,6 +68,7 @@ class Manifest:
     def __init__(self, run_id, d=None):
         import threading; self.lock = threading.RLock(); self.gem_files = GEM_FILES; self.dir = RUNS / run_id; self.path = self.dir / 'manifest.json'; self.dir.mkdir(parents=True, exist_ok=True)
         self.m = json.loads(self.path.read_text()) if self.path.exists() else d
+        os.environ.setdefault('LIVES_TAPE', str(self.dir / 'tape.jsonl'))   # every model answer of this run, for replay_run.py (JP, 2026-12-18)
     def save(self):
         with self.lock: tmp = self.path.with_suffix('.tmp'); tmp.write_text(json.dumps(self.m, indent=1, ensure_ascii=False, default=str), encoding='utf-8'); tmp.replace(self.path)   # atomic
     def event(self, msg):
@@ -83,7 +84,19 @@ def environment():
     here = Path(__file__).resolve().parent
     return {'python': platform.python_version(), 'platform': platform.platform(), 'packages': pk,
             'scripts_sha256': {f: sha((here / f).read_bytes())[:16] for f in ('lives_run.py', 'llm_batch.py', 'call_logger.py', 'pdf_pages.py')},
-            'prompts_sha256': {Path(p).name: sha((VAULT / p).read_bytes())[:16] for p in STAGE_PROMPT.values()}}
+            'prompts_sha256': {Path(p).name: sha((VAULT / p).read_bytes())[:16] for p in STAGE_PROMPT.values()}, 'seed': L.SEED, 'sampling': L.SAMPLING}
+
+
+def snapshot_code(run_dir):
+    """Save the code, config and prompts this run uses as run_dir/code_snapshot.zip, so replay_run.py can rebuild the run with the code of that day
+    (JP, 2026-12-18). Returns what the manifest records: file, SHA-256, the GitHub commit (origin/main) and the files that differ from it."""
+    import zipfile
+    P = VAULT / 'pipeline'; files = [f for f in sorted((P / 'scripts').glob('*.py'))] + [f for f in sorted((P / 'config').rglob('*')) if f.is_file() and '.pre-' not in f.name and f.name != '.DS_Store' and f.stat().st_size < 2e6] + sorted((P / 'prompts').glob('*.md'))
+    z = Path(run_dir) / 'code_snapshot.zip'
+    with zipfile.ZipFile(z, 'w', zipfile.ZIP_DEFLATED) as zf:
+        for f in files: zf.write(f, str(f.relative_to(VAULT)))
+    off = [str(f.relative_to(VAULT)) for f in files if cl.repo_status(f)['prompt_state'] != 'committed']
+    return {'snapshot': z.name, 'sha256': sha(z.read_bytes()), 'files': len(files), 'github_commit': cl._git(['rev-parse', cl.REPO_REF], cl.REPO) or None, 'files_not_on_github': off}
 
 
 # ---------------------------------------------------------------- helpers
@@ -379,7 +392,7 @@ def run_stage(stage, M, mode):
     for r in reqs:
         x = first[r.id]; ck = r.id.split('__')[0]; c = L.cost(r.model, x.tin, x.tout, batch); actual += c   # cost of the first round only
         toks['tokens_in'] += x.tin; toks['tokens_out'] += x.tout; toks['cached_tokens'] += x.cache_read   # cached_tokens: input tokens the provider says it served from its prompt cache (counted in tokens_in at the full price)
-        cl.record(M.m['run_id'], stage, r.model, STAGE_PROMPT[stage], provider=L.provider_of(r.model), citekey=ck, effort=r.effort, tokens_in=x.tin, tokens_out=x.tout, latency_s=None, output_text=x.text or None, notes=f"mode={mode}; cost_usd={c:.4f}; finish={x.finish}; err={x.err}")
+        cl.record(M.m['run_id'], stage, r.model, STAGE_PROMPT[stage], provider=L.provider_of(r.model), citekey=ck, effort=r.effort, tokens_in=x.tin, tokens_out=x.tout, latency_s=None, output_text=x.text or None, notes=f"mode={mode}; cost_usd={c:.4f}; finish={x.finish}; err={x.err}", model_version=getattr(x, 'model_version', None) or None)
         p = M.m['papers'][ck]; x = results[r.id]   # the result after the ladder
         try:
             if not x.ok or S.is_cut(x): raise ValueError(f'request not completed ({x.finish} {x.err})')
@@ -537,6 +550,10 @@ def main():
     cl.load_env()
     if a.recheck_numbers_list: return recheck_numbers_list(a.recheck_numbers_list)
     if a.mark_reviewed: return mark_reviewed(a.mark_reviewed, a.review_status)
+    if not a.dry_run and not os.environ.get('LIVES_REPLAY_FROM'):   # JP, 2026-12-18: every prompt a run can send must be on GitHub exactly as it is here, so each call can name the commit of its prompt
+        bad = cl.uncommitted_prompts(); lst = '\n'.join(f'  {f}: {st}' for f, st in bad)
+        if bad and not a.resume: sys.exit('Refused: these prompts are not on GitHub as they are in the vault. Commit and push them (branch and pull request), then start again:\n' + lst)
+        if bad: print('WARNING: the run continues (a resume is not stopped, so a waiting batch job does not expire), but calls with these prompts will be logged without a commit:\n' + lst)
     if a.resume:
         M = Manifest(a.resume)
         if not M.m: sys.exit('no such run')
@@ -591,6 +608,7 @@ def main():
             entry['pdf'] = str(src).replace(str(Path.home()), '~'); entry['preflight'] = preflight(src); entry['source_pdf'] = p.name; papers[ck] = entry
         M = Manifest(run_id, {'run_id': run_id, 'created_utc': now(), 'status': 'planned', 'screening': screening_info, 'jp_review': 'pending', 'mode': mode, 'cap_usd': a.cap, 'max_papers': MAX_PAPERS, 'overrun_factor': OVERRUN, 'max_span_miss': MAX_SPAN_MISS, 'spent_usd': 0.0,
                               'question': a.question, 'flag_medium': a.flag_medium, 'extract_effort': a.extract_effort, 'models': STAGE_MODEL, 'prompts': STAGE_PROMPT, 'environment': environment(), 'papers': papers, 'stage_log': {}})
+        if not a.dry_run: M.m['code'] = snapshot_code(M.dir)   # JP, 2026-12-18: the code of this day, for replay_run.py
         M.save()
     print(f"run {M.m['run_id']}: {len(M.m['papers'])} paper(s), mode {mode}, cap ${M.m['cap_usd']}")
     if a.dry_run:
@@ -613,6 +631,15 @@ def main():
     try:
         run_stage('picost', M, mode)
         if 'spans' not in M.m['stage_log'] or M.m['stage_log']['spans'].get('status') != 'done': stage_spans(M, M.dir); M.m['stage_log']['spans'] = {'status': 'done'}; M.save()
+        if M.m['stage_log'].get('tables_and_figures', {}).get('status') != 'done':   # JP, 2026-12-16: every captioned table and figure is saved as a picture in sysrev/tables-and-figures (free script, no model)
+            try:
+                import tables_and_figures as TF; rows_ = [r for _, rs in TF.add_papers([M.dir / 'manifest.json']) for r in rs]
+                M.m['stage_log']['tables_and_figures'] = {'status': 'done', 'pictures': sum(1 for r in rows_ if r['file']), 'look_first': sum(1 for r in rows_ if r['look_first'])}; M.save()
+                print(f"TABLES AND FIGURES: {M.m['stage_log']['tables_and_figures']['pictures']} pictures saved, {M.m['stage_log']['tables_and_figures']['look_first']} to look at first. Check them any time with: python3 {Path(__file__).parent}/tables_and_figures.py serve")
+                if any(r['file'] and (r['look_first'] or r['checked_by_human_expert'] == 'no') for r in rows_) and not __import__('os').environ.get('LIVES_OFFLINE'):   # JP, 2026-12-16: the checking page opens by itself; the run does not wait for JP
+                    try: TF.open_page()
+                    except Exception as e_: print(f'The checking page did not open ({type(e_).__name__}: {str(e_)[:120]}). The pictures are saved.')
+            except Exception as e_: M.m['stage_log']['tables_and_figures'] = {'status': 'failed', 'reason': f'{type(e_).__name__}: {str(e_)[:200]}'}; M.save(); print(f'TABLES AND FIGURES NOT SAVED ({type(e_).__name__}: {str(e_)[:120]}). The run goes on; repeat with: python3 {Path(__file__).parent}/tables_and_figures.py run {M.m["run_id"]}')
         if not gate_status(M, 'question_merges'):   # JP, 2026-11-28: question merging is decided early: proposals now, the run goes on with stages that do not need questions, and stops before draft until JP has decided
             try:
                 import question_merges as QM; pend = QM.propose_for_run(M); open_gate(M, 'question_merges', f'{len(pend)} proposal(s) for JP')
