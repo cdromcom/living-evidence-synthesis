@@ -9,7 +9,7 @@
 
 Printed page = the number printed on the page (the journal page), NOT the position in the PDF file. If the file prints no page
 numbers (preprints), the map falls back to the PDF position and marks it source='pdf-position'; record that in the locator."""
-import os, re, sys, unicodedata
+import json, os, re, sys, unicodedata
 from pathlib import Path
 import sys as _s, pathlib as _p; _s.path.insert(0, str(_p.Path(__file__).resolve().parent)); from pdf_dirs import task_dirs, all_pdfs, find_pdf
 import fitz  # PyMuPDF
@@ -293,7 +293,7 @@ def _line_context(page, clip, box, pad, max_aspect=0, max_context=3):
 
 
 # ---------------------------------------------------------------- whole tables and figures for screenshot checks (JP, 2026-12-11)
-_CAPTION = re.compile(r'^\s*(?:Supplementary\s+|Suppl\.\s+)?(Table|TABLE|Figure|FIGURE|Fig\.|FIG\.|Fig)\s*(S?\d+)', re.I)
+_CAPTION = re.compile(r'^\s*(?:Supplementa(?:ry|l)\s+|Suppl\.\s+)?(Table|TABLE|Figure|FIGURE|Fig\.|FIG\.|Fig)(?:\s+shell)?\s*([A-Z]?\d+)', re.I)   # also Table S2, Table A1 (appendix), and Table shell 1 (a planned table)
 _CAPTION_START = re.compile(_CAPTION.pattern + r'[A-Za-z]?(?:\s*[.:|—–-]|\s+(?-i:[A-Z(\d])|\s*$)', re.I)   # a real caption: 'Table 1.', 'Figure 4:', 'Figure 1 Flow chart'; not a sentence such as 'Table 3 presents' or 'Figure 4(A), the' (JP, 2026-12-11)
 
 
@@ -301,11 +301,25 @@ def _label(kind, num):
     return ('Table ' if kind.lower().startswith('tab') else 'Figure ') + num.upper()
 
 
+def _shown_text(page):
+    """Text blocks of page.get_text('dict') with every box and line direction as the page is SHOWN. PyMuPDF gives text positions for the page before its rotation,
+    while a picture of the page is cut in shown positions, so on a rotated page captions were missed and the crop showed the wrong area (Spiero 2026 Table 2,
+    PDF page 7; JP, 2026-12-16). Kept on the open document, so a page is read once per save (callers only read it; the checking page saved slowly, JP 2026-12-17)."""
+    memo = page.parent.__dict__.setdefault('_shown', {})
+    if page.number in memo: return memo[page.number]
+    bl = memo[page.number] = [b for b in page.get_text('dict')['blocks'] if b.get('type') == 0]
+    if page.rotation:
+        m = page.rotation_matrix; turn = fitz.Matrix(m.a, m.b, m.c, m.d, 0, 0)
+        for b in bl:
+            b['bbox'] = tuple(fitz.Rect(b['bbox']) * m)
+            for l in b['lines']: l['bbox'] = tuple(fitz.Rect(l['bbox']) * m); l['dir'] = tuple(fitz.Point(l['dir']) * turn)
+    return bl
+
+
 def _text_blocks(page):
     """Non-empty horizontal text blocks of a page as (Rect, text), top to bottom."""
     out = []
-    for b in page.get_text('dict')['blocks']:
-        if b.get('type') != 0: continue
+    for b in _shown_text(page):
         t = ' '.join(s['text'] for l in b['lines'] for s in l['spans']).strip()
         if t: out.append((fitz.Rect(b['bbox']), t, len(b['lines'])))
     return sorted(out, key=lambda x: (x[0].y0, x[0].x0))
@@ -318,65 +332,239 @@ def caption_blocks(page):
     is not more than 1.6 times the caption's first line gap. A body sentence such as 'Table 4 shows' also starts that way; visual_blocks only uses a caption
     that sits next to a table or graphic, which filters most of those out."""
     lines = []
-    for bl in page.get_text('dict')['blocks']:
-        if bl.get('type') != 0: continue
+    for bl in _shown_text(page):
         for l in bl['lines']:
             t = ''.join(sp['text'] for sp in l['spans']).strip()
             if not t or abs(l['dir'][1]) > 0.1: continue
             sizes = sorted(sp['size'] for sp in l['spans'] if sp['text'].strip())
             lines.append((fitz.Rect(l['bbox']), t, round(sizes[len(sizes) // 2], 1)))   # median span size of the line
-    lines.sort(key=lambda x: (x[0].y0, x[0].x0)); out = []
+    lines.sort(key=lambda x: (x[0].y0, x[0].x0)); out = []; rules = None
     for i, (r, t, sz) in enumerate(lines):
         m = _CAPTION.match(t)
-        if not m or not _CAPTION_START.match(t) or (i and lines[i - 1][0].y1 > r.y0 + 1 and lines[i - 1][0].x1 < r.x0): continue   # not the start of a line
-        rect = fitz.Rect(r); last = r; gap0 = None
+        if not m or not _CAPTION_START.match(t) or any(min(q.y1, r.y1) - max(q.y0, r.y0) > 0.5 * r.height and -2 < r.x0 - q.x1 < 8 for q, _, _ in lines): continue   # text right before it on the same line: not the start of a line. Text further left is the other column (JP, 2026-12-16)
+        if any(abs(q.x0 - r.x0) <= 2 and abs(z - sz) < 0.3 and -0.6 * r.height < r.y0 - q.y1 < 0.3 * r.height and not re.search(r'[.:?!]$', u) and len(u) < 60 for q, u, z in lines[:i]) and re.match(_CAPTION.pattern + r'\s*(\(|$)', t): continue   # the second line of a table cell: 'Results and' / 'Table 2 (p. 5)' (Shereefdeen 2025; from JP's boxes, 2026-12-16)
+        rect = fitz.Rect(r); last = r; gap0 = None; lt = t   # lt: text of the line above; a caption can end in a line 'Table 3.' (Zhang 2026 Figure 3)
+        if rules is None: rules = _rules(page)
         for r2, t2, sz2 in lines[i + 1:]:
-            if r2.y0 < last.y1 - 1: continue   # same row, another column
+            if r2.y0 < last.y1 - 0.3 * last.height or r2.x1 <= rect.x0 or r2.x0 >= rect.x1: continue   # same row, or another column. A raised mark makes a line taller, so some overlap with the line above is normal (Wahle 2022 Table 3)
             gap = r2.y0 - last.y1
-            if gap > 14 or (gap0 is not None and gap > 1.6 * gap0 + 1) or abs(sz2 - sz) > 0.6 or _CAPTION.match(t2) or not (abs(r2.x0 - rect.x0) <= 3 or (r2.x0 >= rect.x0 - 3 and r2.x1 <= rect.x1 + 3)): break
+            if gap > 14 or (gap0 is not None and gap > 1.6 * gap0 + 2) or abs(sz2 - sz) > 0.6 or (_CAPTION.match(t2) and not (re.fullmatch(_CAPTION.pattern + r'[a-z]?\.', t2, re.I) and not lt.endswith('.'))) or not (abs(r2.x0 - rect.x0) <= (12 if gap0 is None else 3) or (r2.x0 >= rect.x0 - 3 and r2.x1 <= rect.x1 + 3)): break
+            if any(last.y1 - 3 <= (q.y0 + q.y1) / 2 <= r2.y0 + 3 and q.x0 < rect.x1 and q.x1 > rect.x0 for q in rules): break   # a ruled line ends the caption: the table starts (Pitre 2023 Table 3; JP, 2026-12-16)
             if gap0 is None: gap0 = max(gap, 0)
-            rect |= r2; last = r2
-        out.append({'label': _label(m.group(1), m.group(2)), 'rect': rect, 'text': t[:120]})
+            rect |= r2; last = r2; lt = t2
+        if re.fullmatch(_CAPTION.pattern + r'\s*', t):   # 'FIGURE 1' in a coloured box, its title to the right on the same row (Okeke 2026; from JP's boxes, 2026-12-16)
+            for q, _, _ in lines:
+                if min(q.y1, r.y1) - max(q.y0, r.y0) > 0.5 * r.height and 0 <= q.x0 - rect.x1 < 60: rect |= q
+        abc = re.match(_CAPTION.pattern + r'([a-z])(?=\s*[.:|\u2014\u2013-]|\s|$)', t) if m.group(1).lower().startswith('tab') else None   # 'Table 4b | False positive...' stays Table 4b, apart from Table 4a (Kataoka 2025; JP, 2026-12-17)
+        out.append({'label': _label(m.group(1), m.group(2)) + (abc.group(3) if abc else ''), 'rect': rect, 'text': t[:120]})
     return out
 
 
+_SIZES = {}
+
+
+def _body_size(page):
+    """The type size of the body text around a page: the size of most characters on this page and the 3 pages before and after it."""
+    d = page.parent; key = (d.name, len(d)); n = {}
+    for i in range(max(0, page.number - 3), min(len(d), page.number + 4)):
+        k = (*key, i)
+        if not d.name or k not in _SIZES:
+            c = {}
+            for b in d[i].get_text('dict')['blocks']:
+                for l in b.get('lines', ()):
+                    for s in l['spans']: z = round(s['size'] * 2) / 2; c[z] = c.get(z, 0) + len(s['text'].strip())
+            _SIZES[k] = c
+        for z, v in _SIZES[k].items(): n[z] = n.get(z, 0) + v
+    return max(n, key=n.get) if n else 0
+
+
+_EDGES = {}
+
+
+def _edge_rows(page):
+    k = (page.parent.name, len(page.parent), page.number)
+    if not k[0]: return _find_edge_rows(page)
+    if k not in _EDGES: _EDGES[k] = _find_edge_rows(page)
+    return _EDGES[k]
+
+
+def _find_edge_rows(page):
+    """The first and the last row of text on a page: [(text without digits, Rect)]."""
+    rows = []
+    for b in _shown_text(page):
+        for l in b['lines']:
+            t = ''.join(s['text'] for s in l['spans']).strip(); r = fitz.Rect(l['bbox'])
+            if t and abs(l['dir'][1]) <= 0.1: rows.append((r, t))
+    if not rows: return []
+    out = []
+    for e in (min(rows, key=lambda q: q[0].y0)[0], max(rows, key=lambda q: q[0].y1)[0]):
+        row = sorted((q for q in rows if min(q[0].y1, e.y1) - max(q[0].y0, e.y0) > 0.4 * min(q[0].height, e.height)), key=lambda q: q[0].x0); u = fitz.Rect(row[0][0])
+        for q in row[1:]: u |= q[0]
+        out.append((re.sub(r'[\d\s]+', '', ''.join(q[1] for q in row)), u))
+    return out
+
+
+def _running_heads(page):
+    """The page's header and footer: its first or last row of text when that is only a page number or is also the first or last row 1 or 2 pages away."""
+    d = page.parent; near = {t for j in (-2, -1, 1, 2) if 0 <= page.number + j < len(d) for t, _ in _edge_rows(d[page.number + j])}
+    return [r for t, r in _edge_rows(page) if not t or t in near]
+
+
+def _small_items(page):
+    """What can belong to a table or figure and is surely not body text: text blocks set at least 0.8 points smaller than the body text or in a typewriter font, pictures and drawings of any
+    size: [(Rect, is_text)]. And the rest of the text (body text and headings): [Rect]."""
+    z0 = _body_size(page); small = []; body = []; heads = _running_heads(page)
+    for b in _shown_text(page):
+        ls = [l for l in b['lines'] if ''.join(s['text'] for s in l['spans']).strip()]
+        if not ls: continue
+        if abs(ls[0]['dir'][1]) > 0.1: continue
+        sp = [(s['size'], len(s['text'].strip()), bool(re.search(r'mono|courier|consol|typewriter|cmtt|lmtt', s['font'], re.I))) for l in ls for s in l['spans'] if s['text'].strip()]
+        n = sum(q[1] for q in sp); is_small = sum(q[1] for q in sp if q[0] > z0 - 0.8) < 0.2 * n or sum(q[1] for q in sp if q[2]) > 0.6 * n   # small capitals do not make a body line small (Jiang 2026 Table 4)
+        r = fitz.Rect(ls[0]['bbox'])
+        for l in ls[1:]: r |= fitz.Rect(l['bbox'])
+        if any((r & h).get_area() > 0.5 * r.get_area() for h in heads): (small.append((r, True, 'edge')) if re.search(r'[A-Za-z]', ''.join(s['text'] for l in ls for s in l['spans'])) else body.append(r)); continue   # first or last row of the page: only when it touches the table (see _grow)
+        (small.append((r, True)) if is_small else body.append(r))
+    m = page.rotation_matrix if page.rotation else fitz.Matrix(1, 1); rot = page.rotation
+    if rot: page.set_rotation(0)
+    g = [fitz.Rect(i['bbox']) for i in page.get_image_info()] + [fitz.Rect(q) for q in page.cluster_drawings()]
+    if rot: page.set_rotation(rot)
+    g = [q * m for q in g if q.width >= 8 and q.height >= 8 and q.get_area() < 0.9 * page.rect.get_area()]; caps = [c['rect'] for c in caption_blocks(page)]
+    small += [(q, False) for q in g if not any((q & c).get_area() > 0.6 * c.get_area() for c in caps) and not (q.height < 40 and any(q.intersects(h) for h in heads))]   # not an unseen outline around a caption (Wu 2026 Figure 15), not the coloured band of a header (Hasan 2024)
+    return small, body
+
+
+def _grow(box, side, small, stops, first, step, width, edge=5):
+    """The box with the small items that follow it above (side -1) or below (1): at most `first` points away for the first one and `step` for the next; they must lie inside
+    `width` (x0, x1). Ends at a stop (body text, a caption, another table or figure). Returns (Rect, items added)."""
+    box = fitz.Rect(box); got = []; rest = [q for q in small if not box.contains(q[0])]; again = True
+    while again:
+        again = False
+        for q in sorted(rest, key=lambda q: side * (q[0].y1 if side < 0 else q[0].y0)):
+            r = q[0]; gap = box.y0 - r.y1 if side < 0 else r.y0 - box.y1
+            if r.x0 < width[0] - 12 or r.x1 > width[1] + 12 or (r.y0 >= box.y0 - 1 if side < 0 else r.y1 <= box.y1 + 1): continue
+            if gap > (edge if len(q) > 2 else step if got else first): continue   # a header or footer is further away than a table's own first or last row
+            u = box | r
+            if any((s & u).get_area() > 0.15 * s.get_area() and not (s & box).get_area() > 0.15 * s.get_area() for s in stops): continue
+            box = u; got.append(q); rest.remove(q); again = True; break
+    return box, got
+
+
+def _rules(page):
+    """Horizontal ruled lines of a page at least 60 points wide (lines and thin boxes; pieces on the same height are joined), top to bottom, as shown."""
+    m = page.rotation_matrix if page.rotation else None; seg = []
+    for d in page.get_drawings():
+        for it in d['items']:
+            q = fitz.Rect(min(it[1].x, it[2].x), min(it[1].y, it[2].y), max(it[1].x, it[2].x), max(it[1].y, it[2].y)) if it[0] == 'l' else fitz.Rect(it[1]) if it[0] == 're' else None
+            if q is None: continue
+            if m: q = q * m
+            if q.height < 2 and q.width > 3: seg.append([q.x0, q.y0, q.x1, q.y1])
+    out = []
+    for q in sorted(seg, key=lambda q: (round(q[1]), q[0])):
+        if out and abs(out[-1][1] - q[1]) < 1.5 and q[0] <= out[-1][2] + 6: out[-1][2] = max(out[-1][2], q[2])
+        else: out.append(q)
+    return [fitz.Rect(q) for q in out if q[2] - q[0] >= 60]
+
+
+def _bold(page, r):
+    """Whether the text in a rectangle is bold, apart from line numbers."""
+    sp = [s for b in _shown_text(page) if fitz.Rect(b['bbox']).intersects(r) for l in b['lines'] if (fitz.Rect(l['bbox']) & r).get_area() > 0.5 * fitz.Rect(l['bbox']).get_area() for s in l['spans'] if re.search(r'[A-Za-z]', s['text'])]
+    return bool(sp) and all(s['flags'] & 16 or 'bold' in s['font'].lower() for s in sp)
+
+
+def _rows(page, box, side, first):
+    """The run of text blocks right above (side -1) or below (1) a box, nearest first, while the gap is at most `first` points to the box and 22 points between
+    rows. A body paragraph (2 or more stacked lines, at least 180 points wide and 18 points tall, under 10% digits) or another caption ends it: (Rect or None, digits, characters)."""
+    bl = [b for b in _text_blocks(page) if b[0].x1 > box.x0 - 40 and b[0].x0 < box.x1 + 40 and not b[0].intersects(box)]
+    bl = [b for b in bl if (b[0].y1 <= box.y0 + 1 if side < 0 else b[0].y0 >= box.y1 - 1)]
+    bl.sort(key=lambda b: -b[0].y1 if side < 0 else b[0].y0); rect = None; digits = chars = 0; runs = []
+    for w in sorted(page.get_text('words'), key=lambda w: w[5:8]):   # unbroken runs of words; one at least 300 points long is a line of body text, also when a line number stands before it (Cummins 2026 Tables 2 and 3)
+        q = fitz.Rect(w[:4]) * page.rotation_matrix if page.rotation else fitz.Rect(w[:4])
+        if runs and abs(runs[-1][0].y0 - q.y0) < 2 and -1 < q.x0 - runs[-1][0].x1 < 8: runs[-1][0] |= q; runs[-1][1] += w[4]
+        else: runs.append([q, w[4]])
+    prose = [q for q, t in runs if q.width >= 300 and sum(c.isdigit() for c in t) < 0.2 * len(t)]
+    for r, t, n in bl:
+        edge = (box.y0 if rect is None else rect.y0) if side < 0 else (box.y1 if rect is None else rect.y1)
+        gap = edge - r.y1 if side < 0 else r.y0 - edge
+        if gap > (first if rect is None else 22) or _CAPTION_START.match(t): break
+        if any((q & r).get_area() > 0.5 * q.get_area() for q in prose): break
+        if side > 0 and n == 1 and rect is not None and r.width >= 100 and _bold(page, r) and not any(q is not r and q.width > 20 and min(q.y1, r.y1) - max(q.y0, r.y0) > 0.5 * r.height for q, _, _ in bl): break   # a heading under the table (Cummins 2026 Table 3)
+        if n >= 2 and r.width >= 180 and r.height >= 18 and sum(c.isdigit() for c in t) < 0.1 * len(t): break   # a paragraph of body text (two-column lines are short, so line length is no test)
+        rect = fitz.Rect(r) if rect is None else rect | r; digits += sum(c.isdigit() for c in t); chars += len(t.replace(' ', ''))
+    return rect, digits, chars
+
+
+def _ruled_tables(page, cap, others, figures=()):
+    """Tables drawn with horizontal rules only (the usual LaTeX style; find_tables finds nothing) next to a 'Table N' caption: {side: (gap, Rect)}, side -1 above
+    and 1 below. From the rule nearest to the caption (at most 40 points away; sub-captions such as '(b) Evidence counts' count as caption) to the last rule with
+    the same edges (or the same centre, at most 60 points on) before the next caption. Needs 2 rules at least 20 points apart. Rows that go on below the last rule are added (a table
+    without a closing rule, Cheng 2026 Table S8). JP, 2026-12-16."""
+    rules = [q for q in _rules(page) if not any(q.x0 >= f.x0 - 1 and q.x1 <= f.x1 + 1 and f.y0 < q.y0 < f.y1 for f in figures)]; found = {}; cap = fitz.Rect(cap)   # not the axis lines of a figure
+    for r, t, n in reversed(_text_blocks(page)):
+        if re.match(r'\([a-e]\)\s', t) and 0 <= cap.y0 - r.y1 <= 16 and r.x0 < cap.x1 and r.x1 > cap.x0: cap |= r
+    for side in (-1, 1):
+        rs = [q for q in rules if q.x0 < cap.x1 and q.x1 > cap.x0 and (q.y1 <= cap.y0 + 2 if side < 0 else q.y0 >= cap.y1 - 2)]
+        rs.sort(key=lambda q: side * q.y0); box = None
+        stop = [o for o in others if o.x0 < cap.x1 and o.x1 > cap.x0 and (o.y0 < cap.y0 if side < 0 else o.y0 > cap.y0)]
+        lim = max((o.y1 for o in stop), default=page.rect.y0) if side < 0 else min((o.y0 for o in stop), default=page.rect.y1)
+        for q in rs:
+            if q.y0 < lim - 1 if side < 0 else q.y1 > lim + 1: break
+            if box is None:
+                gap = cap.y0 - q.y1 if side < 0 else q.y0 - cap.y1
+                if gap > 40: break
+                box = fitz.Rect(q); e = fitz.Rect(q); n = 1
+            elif (abs(q.x0 - e.x0) <= 6 and abs(q.x1 - e.x1) <= 6) or (abs(q.x0 + q.x1 - e.x0 - e.x1) <= 24 and max(box.y0 - q.y1, q.y0 - box.y1) <= 60): n += 1; box = fitz.Rect(min(box.x0, q.x0), min(box.y0, q.y0), max(box.x1, q.x1), max(box.y1, q.y1))
+        if box is None or box.height < 20: continue
+        if side > 0 and n == 2:   # two rules only: they may both belong to the header row
+            more, dg, _ = _rows(page, box, 1, 22)
+            if dg >= 6 and more.y1 < lim: box |= more
+        found[side] = (gap, box)
+    return found
+
+
 def _text_table(page, cap):
-    """A table drawn without ruled lines (find_tables finds nothing): the run of text blocks right above or right below its 'Table N' caption. Blocks are taken
-    nearest first while the gap is at most 36 points to the caption and 22 points between rows; a body paragraph (2 or more stacked lines, at least 180 points wide and
-    18 points tall, under 10% digits; a header row of cells side by side is one line tall) ends the run. The side with more digits is the table; a run taller than 70% of the page is refused. Returns the Rect or None."""
-    def run(side):
-        bl = [b for b in _text_blocks(page) if b[0].x1 > cap.x0 - 40 and b[0].x0 < cap.x1 + 40 and not b[0].intersects(cap)]
-        bl = [b for b in bl if (b[0].y1 <= cap.y0 + 1 if side < 0 else b[0].y0 >= cap.y1 - 1)]
-        bl.sort(key=lambda b: -b[0].y1 if side < 0 else b[0].y0); rect = None; digits = 0
-        for r, t, n in bl:
-            edge = (cap.y0 if rect is None else rect.y0) if side < 0 else (cap.y1 if rect is None else rect.y1)
-            gap = edge - r.y1 if side < 0 else r.y0 - edge
-            if gap > (36 if rect is None else 22): break
-            if n >= 2 and r.width >= 180 and r.height >= 18 and sum(c.isdigit() for c in t) < 0.1 * len(t): break   # a paragraph of body text (two-column lines are short, so line length is no test)
-            rect = fitz.Rect(r) if rect is None else rect | r; digits += sum(c.isdigit() for c in t)
-        return rect, digits
-    (ra, da), (rb, db) = run(-1), run(1)
-    best = ra if da >= db else rb
-    if best is None or max(da, db) < 6 or best.height > 0.7 * page.rect.height: return None   # most of a page is not a table found this way: use the ordinary crop
+    """A table drawn without ruled lines (find_tables finds nothing): the run of text blocks right above or right below its 'Table N' caption (_rows). The side
+    with more digits is the table; a run taller than 70% of the page is refused unless at least 10% of its characters are digits. Returns the Rect or None."""
+    a, b = _rows(page, cap, -1, 36), _rows(page, cap, 1, 36)
+    best, dg, ch = a if a[1] >= b[1] else b
+    if best is None or dg < 6 or (best.height > 0.7 * page.rect.height and dg < 0.1 * ch): return None   # most of a page is not a table found this way: use the ordinary crop
     return best
 
 
-def _graphics(page):
-    """Rectangles of tables (find_tables), raster images and clusters of vector drawings on a page, overlapping or touching ones merged. Tiny marks
+def _graphics(page, caps=()):
+    """With `caps` (caption rectangles) two graphics are not joined across a caption, and a found 'table' or drawing with a caption in its middle is dropped or cut
+    there: it holds two figures (Tyser 2024 Figures 1 and 2, PDF page 3; JP, 2026-12-16).
+    Rectangles of tables (find_tables), raster images and clusters of vector drawings on a page, overlapping or touching ones merged. Tiny marks
     (rules under a heading, bullets, logos under 40 x 25 points) are dropped."""
     rs = []
-    rot = page.rotation
-    try:
-        if rot: page.set_rotation(0)
-        rs += [('table', fitz.Rect(t.bbox)) for t in page.find_tables().tables]
+    rot = page.rotation; m = page.rotation_matrix
+    if rot: page.set_rotation(0)
+    try: rs += [('table', fitz.Rect(t.bbox)) for t in page.find_tables().tables]
     except Exception: pass
-    finally:
-        if rot: page.set_rotation(rot)
     try: rs += [('image', fitz.Rect(i['bbox'])) for i in page.get_image_info()]
     except Exception: pass
     try: rs += [('drawing', fitz.Rect(r)) for r in page.cluster_drawings()]
     except Exception: pass
+    if rot: page.set_rotation(rot); rs = [(k, r * m) for k, r in rs]   # positions as shown, like the captions and the crop
     pr = page.rect; rs = [(k, r & pr) for k, r in rs if not r.is_empty]
+    inside = lambda c, r: (c & r).get_area() > 0.6 * c.get_area() and c.y0 > r.y0 + 20 and c.y1 < r.y1 - 20
+    if any(k != 'image' and any(inside(c, r) for c in caps) for k, r in rs):
+        parts = [fitz.Rect(d['rect']) for d in page.get_drawings()] if any(k == 'drawing' and any(inside(c, r) for c in caps) for k, r in rs) else []
+        if rot: parts = [q * m for q in parts]
+        new = []
+        for k, r in rs:
+            cut = [c for c in caps if inside(c, r)]
+            if not cut or k == 'image': new.append((k, r)); continue
+            if k == 'drawing':   # the drawing's own pieces, grouped by being above or below each caption; a piece that reaches into a caption is an unseen (clipped) outline
+                grp = {}
+                for q in parts:
+                    q = q & r
+                    if (q.width < 1 and q.height < 1) or any(q.x0 < c.x1 and q.x1 > c.x0 and min(q.y1, c.y1) - max(q.y0, c.y0) > 3 for c in cut): continue
+                    key = tuple(0 if q.x1 <= c.x0 or q.x0 >= c.x1 else 1 if (q.y0 + q.y1) < (c.y0 + c.y1) else 2 for c in cut)
+                    grp[key] = grp[key] | q if key in grp else fitz.Rect(q)
+                if not any(q.width >= 40 and q.height >= 25 for q in grp.values()):   # nothing but the outline: its larger side of the caption (Wu 2026 Figure 15)
+                    c = cut[0]; grp = {0: fitz.Rect(r.x0, r.y0, r.x1, c.y0) if c.y0 - r.y0 >= r.y1 - c.y1 else fitz.Rect(r.x0, c.y1, r.x1, r.y1)}
+                new += [('drawing', q) for q in grp.values()]
+        rs = new
     rs = [(k, r) for k, r in rs if r.width >= 40 and r.height >= 25 and r.width * r.height < 0.97 * pr.width * pr.height]   # a full-page background box is not a figure
     merged = True
     while merged:
@@ -384,44 +572,244 @@ def _graphics(page):
         for i in range(len(rs)):
             for j in range(i + 1, len(rs)):
                 a, b = rs[i][1], rs[j][1]
-                if fitz.Rect(a.x0 - 6, a.y0 - 6, a.x1 + 6, a.y1 + 6).intersects(b):
+                if fitz.Rect(a.x0 - 6, a.y0 - 6, a.x1 + 6, a.y1 + 6).intersects(b) and not any(inside(c, a | b) and not inside(c, a) and not inside(c, b) for c in caps):
                     k = 'table' if 'table' in (rs[i][0], rs[j][0]) else rs[i][0]; rs[i] = (k, a | b); rs.pop(j); merged = True; break
             if merged: break
-    return rs
+    out = []
+    for k, r in rs:   # two captions side by side that both reach into one graphic: two figures, cut halfway between the captions
+        cs = sorted((c for c in caps if c.intersects(r)), key=lambda c: c.x0)
+        if k != 'image' and len(cs) == 2 and cs[0].x1 < cs[1].x0:
+            x = (cs[0].x1 + cs[1].x0) / 2; out += [(k, fitz.Rect(r.x0, r.y0, x, r.y1)), (k, fitz.Rect(x, r.y0, r.x1, r.y1))]
+        else: out.append((k, r))
+    return out
+
+
+def _with_notes(page, rect):
+    """A table's rectangle with the note blocks right under it."""
+    for b in _shown_text(page):   # notes under a table: 'Note', 'Abbreviations', a footnote symbol or a small letter marker
+        r = fitz.Rect(b['bbox']); t = ' '.join(s['text'] for l in b['lines'] for s in l['spans']).strip()
+        if 0 <= r.y0 - rect.y1 <= 12 and r.x0 < rect.x1 and r.x1 > rect.x0 and re.match(r'(Notes?|Abbreviations?|Source)\b|[*†‡§¶]|[a-e]\s', t): rect |= r
+    return rect
+
+
+CORRECTIONS = Path(__file__).resolve().parent.parent / 'provenance' / 'crop-corrections.json'
+_CORR = {'at': None, 'pages': {}}
+
+
+def page_key(page):
+    """A name for a page that follows its content, not its file or page number, so it is the same when a paper is joined with its supplements."""
+    import hashlib
+    t = norm(page.get_text()); b = t.encode() if len(t) > 80 else page.get_pixmap(dpi=40).samples
+    return hashlib.sha1(b + str([round(x) for x in page.rect]).encode()).hexdigest()[:20]
+
+
+def corrections():
+    """JP's marks from the checking page (tables_and_figures.py serve): {page_key: {'Table 2#1': {'status', 'label', 'rect', ...}}}."""
+    at = CORRECTIONS.stat().st_mtime_ns if CORRECTIONS.exists() else None
+    if at != _CORR['at']: _CORR.update(at=at, pages=json.loads(CORRECTIONS.read_text(encoding='utf-8'))['pages'] if at else {})
+    return _CORR['pages']
 
 
 def visual_blocks(page):
+    """Whole tables and figures of a page, each with its caption (see found_blocks), with JP's marks applied: a box JP approved or drew is used as it is, and a
+    box JP rejected is left out (JP, 2026-12-16). Every block has an 'id': its label and its order among blocks with that label on the page, 'Table 2#1'."""
+    out = found_blocks(page); n = {}
+    for b in out: n[b['label']] = n.get(b['label'], 0) + 1; b['id'] = f"{b['label']}#{n[b['label']]}"
+    all_ = corrections(); marks = all_.get(page_key(page), {}) if all_ else {}
+    for id_, m in marks.items():
+        at = next((i for i, b in enumerate(out) if b['id'] == id_), len(out))   # the order on the page is kept, so block_for_label still returns the first
+        out[at:at + 1] = [{'rect': fitz.Rect(m['rect']), 'label': m['label'], 'what': 'table' if m['label'].startswith('Table') else 'image', 'id': id_}] if m['status'] in ('correct', 'redrawn') else []
+    return out
+
+
+def found_blocks(page):
     """Whole tables and figures of a page, each with its caption: [{'rect', 'label' ('Table 2', 'Figure 4' or ''), 'what' ('table', 'image', 'drawing')}].
-    A graphic (see _graphics) takes the caption block that starts with Table/Figure/Fig. N and lies within 40 points above or below it, overlapping it sideways
+    A graphic (see _graphics) takes the caption block that starts with Table/Figure/Fig. N and lies within 40 points above or below it (60 for a table caption above its table), overlapping it sideways
     (nearest first); a caption is used once. Text blocks that lie mostly inside the graphic (axis labels, legends) are inside the rectangle already; footnote
     blocks right under a table that start with a note marker are added. The rectangle gets a 4-point margin."""
     caps = caption_blocks(page); used = set(); out = []
-    for what, g in _graphics(page):
+    found = [(k, g) for k, g in _graphics(page, [c['rect'] for c in caps]) if not any((g & c['rect']).get_area() > 0.8 * g.get_area() for c in caps)]   # not coloured words inside a caption (Wahle 2022 Table 2)
+    for what, g in sorted(found, key=lambda k: k[1].y0):   # top to bottom, so that a figure between two captions does not take the upper one's
         best = None
         for i, c in enumerate(caps):
             if i in used: continue
             r = c['rect']
             if r.x1 <= g.x0 or r.x0 >= g.x1: continue
             gap = r.y0 - g.y1 if r.y0 >= g.y1 - 2 else (g.y0 - r.y1 if r.y1 <= g.y0 + 2 else (0 if r.intersects(g) else 99))
-            if gap <= 40 and (best is None or gap < best[0]): best = (gap, i)
+            if what == 'table' and c['label'][0] == 'T' and r.y0 >= g.y1 - 2 and any(k == 'table' and q is not g and -2 <= q.y0 - r.y1 < gap - 8 and q.x0 < r.x1 and q.x1 > r.x0 for k, q in found): continue   # the caption stands on top of the next table, which is closer (Jiang 2024 Tables S2 to S4)
+            far = 60 if what == 'table' and c['label'][0] == 'T' and r.y1 <= g.y0 else 40   # a line that describes the table may stand between its caption and the table (Okeke 2026 Tables A1 and A2)
+            if gap <= far and (best is None or gap < best[0]): best = (gap, i)
         rect = fitz.Rect(g); label = ''
         if best: used.add(best[1]); rect |= caps[best[1]]['rect']; label = caps[best[1]]['label']
-        for b in page.get_text('dict')['blocks']:   # notes under a table: 'Note', 'Abbreviations', a footnote symbol or a small letter marker
-            if b.get('type') != 0: continue
-            r = fitz.Rect(b['bbox']); t = ' '.join(s['text'] for l in b['lines'] for s in l['spans']).strip()
-            if 0 <= r.y0 - rect.y1 <= 12 and r.x0 < rect.x1 and r.x1 > rect.x0 and re.match(r'(Notes?|Abbreviations?|Source)\b|[*†‡§¶]|[a-e]\s', t): rect |= r
+        rect = _with_notes(page, rect)
         out.append({'rect': fitz.Rect(rect.x0 - 4, rect.y0 - 4, rect.x1 + 4, rect.y1 + 4) & page.rect, 'label': label, 'what': what})
-    for i, c in enumerate(caps):   # tables without ruled lines: the text rows next to an unused 'Table N' caption
-        if i in used or not c['label'].startswith('Table'): continue
-        t = _text_table(page, c['rect'])
-        if t: rect = t | c['rect']; out.append({'rect': fitz.Rect(rect.x0 - 4, rect.y0 - 4, rect.x1 + 4, rect.y1 + 4) & page.rect, 'label': c['label'], 'what': 'table'})
+    for i, c in enumerate(caps):   # a figure further from its caption (a double-spaced caption or sub-captions between, up to 110 points), with all its parts on that side (Cheng 2026 Figure S6, Wadden 2022 Figure 5; JP, 2026-12-16)
+        if i in used or not c['label'].startswith('Figure'): continue
+        free = [b for b in out if not b['label'] and b['what'] != 'table' and b['rect'].width >= 90 and b['rect'].height >= 40 and b['rect'].x0 < c['rect'].x1 and b['rect'].x1 > c['rect'].x0]; best = None
+        for side in (-1, 1):
+            box = fitz.Rect(c['rect']); got = []
+            for b in sorted(free, key=lambda b: side * b['rect'].y0):
+                gap = box.y0 - b['rect'].y1 if side < 0 else b['rect'].y0 - box.y1
+                if gap < -8 or gap > (45 if got else 110): continue
+                u = box | b['rect']
+                if any(o is not c and (o['rect'] & u).get_area() > 0.5 * o['rect'].get_area() for o in caps): break
+                box = u; got.append(b)
+            if got and (best is None or got[0]['rect'].get_area() > best[1][0]['rect'].get_area()): best = (box, got)
+        if best:
+            used.add(i); out = [b for b in out if not any(b is g for g in best[1])]
+            out.append({'rect': fitz.Rect(best[0].x0 - 4, best[0].y0 - 4, best[0].x1 + 4, best[0].y1 + 4) & page.rect, 'label': c['label'], 'what': best[1][0]['what']})
+    left = [i for i, c in enumerate(caps) if i not in used and c['label'].startswith('Table')]   # tables find_tables does not see: between horizontal rules, else the text rows next to the caption
+    cand = {i: _ruled_tables(page, caps[i]['rect'], [x['rect'] for x in caps if x is not caps[i]], [b['rect'] for b in out if b['label'].startswith('Figure')]) for i in left}; pick = {}
+    taken = [b['rect'] for b in out if b['label']]; side = 0
+    for i in sorted(left, key=lambda i: len(cand[i])):   # captions with a table on one side only come first; they show on which side this page puts its captions (Zhang 2026 Tables 15 and 16)
+        c = {k: v for k, v in cand[i].items() if not any((v[1] & t).get_area() > 0.3 * v[1].get_area() for t in taken)}
+        if not c: continue
+        if len(c) == 2:
+            if side: k = -1 if side < 0 else 1
+            elif abs(c[-1][0] - c[1][0]) >= 8: k = min(c, key=lambda k: c[k][0])
+            else: k = max(c, key=lambda k: sum(x.isdigit() for w in _text_blocks(page) if (w[0] & c[k][1]).get_area() > 0.5 * w[0].get_area() for x in w[1]))
+        else: k = next(iter(c)); side += k
+        pick[i] = c[k][1]; taken.append(c[k][1])
+    for i in left:
+        c = caps[i]; t = pick.get(i) or _text_table(page, c['rect'])
+        if t: rect = _with_notes(page, t | c['rect']); out.append({'rect': fitz.Rect(rect.x0 - 4, rect.y0 - 4, rect.x1 + 4, rect.y1 + 4) & page.rect, 'label': c['label'], 'what': 'table'})
+    small, body = _small_items(page); mg = lambda r: fitz.Rect(r.x0 - 4, r.y0 - 4, r.x1 + 4, r.y1 + 4) & page.rect   # the rules below come from the boxes JP drew on the checking page (2026-12-16)
+    for b in [b for b in out if b['label'].startswith('Table')]:   # one table found in pieces, such as its shaded bands: joined when the edges are the same (Pitre 2023 Table 2)
+        for q in sorted((q for q in out if not q['label'] and q['what'] == 'table'), key=lambda q: q['rect'].y0):
+            a, r = b['rect'], q['rect']; u = a | r
+            c = next((x['rect'] for x in caps if x['label'] == b['label'] and x['rect'].intersects(a)), None)
+            if c is not None and c.y0 - a.y0 > a.y1 - c.y1: break   # the caption stands under this table: the next one is another table (Jiang 2024 Table S3)
+            if abs(a.x0 - r.x0) <= 6 and abs(a.x1 - r.x1) <= 6 and -8 <= r.y0 - a.y1 <= 60 and not any((x['rect'] & u).get_area() > 0.1 * x['rect'].get_area() for x in caps if x['label'] != b['label']): b['rect'] = u; out = [x for x in out if x is not q]
+    for i, c in enumerate(caps):   # a caption with nothing found: the small type or small pictures next to it, such as a code listing or a figure made of icons (Tu 2026 Table 11, Idahl 2025 Figure 8, Abdalla 2023 Figure 3)
+        if any(b['label'] == c['label'] and (b['rect'] & c['rect']).get_area() > 0.5 * c['rect'].get_area() for b in out): continue
+        stops = body + [x['rect'] for x in caps if x is not c] + [b['rect'] for b in out if b['label']]; stops = [x for x in stops if not (x & c['rect']).get_area() > 0.3 * x.get_area()]; best = None
+        free = [q for q in small if not any((q[0] & x['rect']).get_area() > 0.5 * q[0].get_area() for x in caps)]
+        for side in (-1, 1):
+            u, got = _grow(c['rect'], side, free, stops, 24, 20, (c['rect'].x0 - 20, c['rect'].x1 + 20))
+            if got and u.height - c['rect'].height >= 40 and (best is None or u.get_area() > best.get_area()): best = u
+        if best: out.append({'rect': mg(best), 'label': c['label'], 'what': 'table' if c['label'].startswith('Table') else 'drawing'})
+    for f in [b for b in out if b['label'].startswith('Figure')]:   # a figure box that runs into another caption took body text with it: cut at the last body text before its own caption (Abdalla 2023 Figure 6)
+        c = next((x['rect'] for x in caps if x['label'] == f['label'] and x['rect'].intersects(f['rect'])), None)
+        if c is None or not any(x['rect'] is not c and (x['rect'] & f['rect']).get_area() > 0.2 * x['rect'].get_area() for x in caps): continue
+        mid = [q for q in body if q.width > 0.5 * f['rect'].width and q.height > 18 and (q & f['rect']).get_area() > 0.5 * q.get_area() and not q.intersects(c)]
+        if mid and c.y0 - f['rect'].y0 > f['rect'].y1 - c.y1: f['rect'].y0 = max(q.y1 for q in mid if q.y1 <= c.y0 + 2) if any(q.y1 <= c.y0 + 2 for q in mid) else f['rect'].y0
+        elif mid and any(q.y0 >= c.y1 - 2 for q in mid): f['rect'].y1 = min(q.y0 for q in mid if q.y0 >= c.y1 - 2)
+    for f in [b for b in out if b['label'].startswith('Figure')]:   # the other panels of a figure: unlabelled pictures above or beside it with no other caption between (Wadden 2022 Figure 6, Goldberg 2024 Figure 4; JP, 2026-12-16)
+        c = next(x['rect'] for x in caps if x['label'] == f['label'] and x['rect'].intersects(f['rect'])); up = c.y0 - f['rect'].y0 > f['rect'].y1 - c.y1; again = True
+        while again:
+            again = False
+            for b in out:
+                a, q = f['rect'], b['rect']; u = a | q
+                if b['label'] or (b['what'] == 'table' and f['what'] != 'table') or q.width < 60 or q.height < 30 or (q.y1 > c.y0 + 8 if up else q.y0 < c.y1 - 8): continue
+                ox = min(a.x1, q.x1) - max(a.x0, q.x0); oy = min(a.y1, q.y1) - max(a.y0, q.y0)
+                if not ((ox > 0.5 * min(a.width, q.width) and oy > -45) or (oy > 0.5 * q.height and ox > -30)): continue
+                if any(x['rect'] is not c and not (x['rect'] & u).is_empty for x in caps) or any(x is not f and x['label'] and (x['rect'] & u).get_area() > 0.1 * x['rect'].get_area() for x in out): continue
+                f['rect'] = u; out = [x for x in out if x is not b]; again = True; break
+    for b in sorted((b for b in out if b['label']), key=lambda b: b['label'][0] != 'T'):   # tables first, so that a figure under a table does not take its last rows (Bougie 2024 Figure 3). Rows and notes in small type right next to it (notes: Cheng 2026 Table 1, Forero 2025 Table 1, Spiero 2026 Table 2; upper rows: Jiang 2026 Table 1)
+        c = next((x['rect'] for x in caps if x['label'] == b['label'] and x['rect'].intersects(b['rect'])), None)
+        if c is None: continue
+        a = b['rect']; stops = body + [x['rect'] for x in caps if x['rect'] is not c] + [x['rect'] for x in out if x is not b and x['label']]; n = 0
+        for side in (1, -1):
+            if side < 0 and c.y0 - a.y0 < a.y1 - c.y1: continue   # nothing above a caption that stands on top
+            far = lambda r, z: max(r.y0 - z.y1, z.y0 - r.y1, 0)
+            mine = [q for q in small if not any(x is not b and x['label'] and q[0].x0 < x['rect'].x1 and q[0].x1 > x['rect'].x0 and far(q[0], x['rect']) < far(q[0], a) for x in out)]   # a row nearer to another table is that table's row (Zhang 2026 Figure 7)
+            u, got = _grow(a, side, mine, stops, 18 if side > 0 and b['label'][0] == 'F' else 12, 12 if side > 0 and b['label'][0] == 'T' else 16, (a.x0, a.x1), 7 if b['label'][0] == 'T' else 5); a = u; n += len(got)
+        if b['label'][0] == 'T' and c.y0 - a.y0 < a.y1 - c.y1:   # notes in body type as wide as the table, on a page with narrower columns (Spiero 2026 Table 3)
+            for q in body:
+                if 0 <= q.y0 - a.y1 + 4 <= 14 and abs(q.x0 - a.x0) <= 12 and q.width > 0.85 * a.width and sorted(x.width for x in body)[len(body) // 2] < 0.7 * a.width: a |= q; n += 1; break
+        if n: b['rect'] = mg(a)
+    out = [b for b in out if b['label'] or not any(o['label'] and (o['rect'] & b['rect']).get_area() > 0.8 * b['rect'].get_area() for o in out)]   # the shaded rows of a table are not a block of their own: a quote in them gets the whole table (Spiero 2026 Table 2)
     return out
+
+
+sys.setrecursionlimit(max(sys.getrecursionlimit(), 20000))   # continued_table calls itself once per page of a long supplement
+
+
+def continued_table(doc, i, blocks, _from=0):
+    """See _continued_table. Each page is worked out once per `blocks` function (a long supplement without captions is followed page by page)."""
+    memo = blocks.__dict__.setdefault('memo', {}); k = (i, _from)
+    if k not in memo: memo[k] = _continued_table(doc, i, blocks, _from)
+    return memo[k]
+
+
+def _continued_table(doc, i, blocks, _from=0):
+    """The part on page i (0-based) of a table whose caption is on the page before or after: {'label', 'rect', 'of' (PDF page of the caption)} or None. It is a table without a
+    caption, with the same left and right edges (within 8 points), first on its page when the table began before, last when the table ends on the next page with its caption below.
+    blocks(i) gives visual_blocks of page i (JP, 2026-12-16: 'some pages included parts of a table that ran into other pages')."""
+    page = doc[i]; free = [b['rect'] for b in blocks(i) if not b['label'] and b['what'] == 'table']; caps = [c['rect'] for c in caption_blocks(page)]
+    same = lambda a, b: abs(a.x0 - b.x0) <= 12 and abs(a.x1 - b.x1) <= 12
+
+    def text_of(k):
+        hs = _running_heads(doc[k]); return [r for r, _, _ in _text_blocks(doc[k]) if not any(r.intersects(h) for h in hs) and 45 < r.y0 and r.y1 < doc[k].rect.y1 - 30]
+    text = text_of(i)
+    if not text: return None
+    for side in (-1, 1):
+        j = i + side
+        if not 0 <= j < len(doc) or (_from and side != _from): continue
+        tj = text_of(j); ends = lambda r: not any(q.y0 > r.y1 - 2 if side < 0 else q.y1 < r.y0 + 2 for q in tj)   # the table on the other page reaches the page break
+        prev = [(b['label'], b['rect'], j + 1) for b in blocks(j) if b['label'].startswith('Table') and ends(b['rect']) and any(x['label'] == b['label'] and x['rect'].intersects(b['rect']) and (x['rect'].y0 - b['rect'].y0 > b['rect'].y1 - x['rect'].y1) == (side > 0) for x in caption_blocks(doc[j]))]
+        if not prev and len([x for x in text if x.y0 < 200]) and not caption_blocks(doc[j]):
+            k = continued_table(doc, j, blocks, side) if 0 <= j + side < len(doc) else None
+            if k and ends(k['rect']): prev = [(k['label'], k['rect'], k['of'])]
+        for label, a, of in prev:
+            t = next((r for r in free if same(a, r)), None) if side > 0 else next((r for r in sorted(free, key=lambda r: r.y0) if same(a, r)), None)
+            if t is None and side < 0:   # no grid: the ruled lines with the edges of the table's own lines, or a first row of at least 3 cells, and the rows that follow; no caption before it
+                own = [q for q in _rules(doc[j]) if a.contains(q)]; w = max(own, key=lambda q: q.width) if own else a; top = min(x.y0 for x in text); lim = min((c.y0 for c in caps), default=page.rect.y1)
+                qs = [q for q in _rules(page) if abs(q.x0 - w.x0) <= 8 and abs(q.x1 - w.x1) <= 8 and top - 12 < q.y0 < lim and not (q.y0 > top + 12 and any(x.y1 < q.y0 and x.height > 30 and sum(c.isdigit() for c in tx) < 0.03 * len(tx) for x, tx, _ in _text_blocks(page) if x.y0 >= top - 1))]
+                row = min(((x, n) for x, _, n in _text_blocks(page) if x.y0 >= top - 1), key=lambda z: z[0].y0, default=None)
+                if qs and qs[-1].y1 - top >= 15: t = fitz.Rect(w.x0, min(top, qs[0].y0), w.x1, qs[-1].y1)
+                elif row and row[1] >= 3 and row[0].height < 20 and row[0].x0 > w.x0 - 8 and row[0].x1 < w.x1 + 8 and row[0].width > 0.5 * w.width: t = fitz.Rect(w.x0, row[0].y0, w.x1, row[0].y1)
+                if t is not None:
+                    more = _rows(page, t, 1, 22); t |= more[0] if more[1] >= 6 and more[0].y1 < lim else t; t = fitz.Rect(t.x0 - 4, t.y0 - 4, t.x1 + 4, t.y1 + 4)
+            if t is not None and any(re.match(r'(Box|Algorithm|Listing|Prompt)\s*\d', tx) for x, tx, _ in _text_blocks(page) if x.intersects(t)): t = None   # a box with its own title (Woelfle 2024 Box 1)
+            if t is None or any(q.y1 < t.y0 + 2 if side < 0 else q.y0 > t.y1 - 2 for q in text): continue
+            if side < 0:   # with its notes
+                small, body = _small_items(page); t, _ = _grow(t, 1, small, body + caps, 12, 12, (t.x0, t.x1))
+            return {'label': label, 'rect': t & page.rect, 'of': of}
+    return None
+
+
+def _painted(page):
+    """Everything drawn on a page except its running heads and a background that fills the page, with a 4-point margin."""
+    hs = _running_heads(page); u = fitz.Rect()
+    for _, r in page.get_bboxlog():
+        r = fitz.Rect(r) & page.rect
+        if not r.is_empty and r.get_area() <= 0.98 * page.rect.get_area() and not any(r.intersects(h) for h in hs): u |= r
+    return fitz.Rect(u.x0 - 4, u.y0 - 4, u.x1 + 4, u.y1 + 4) & page.rect
+
+
+def legend_figures(doc, blocks):
+    """Figures printed on pages of their own, without captions, after a page that lists only their captions (a 'Figures' or 'Figure legends' page; Chen 2025, Ying 2026;
+    JP, 2026-12-17): {page index: {'label', 'rect', 'of' (PDF page of the legends)}}. The figure pages are the first later pages with a graphic and no caption that have
+    a page size of their own or under 40 words (so not a page of text or the rest of a table), labelled in the order of the legends. The order can be wrong: Ying 2026
+    prints Figure 2 before Figure 1, and the words on the pages do not tell them apart, so these pictures go on the first list. blocks(i) gives visual_blocks of page i."""
+    out = {}
+    for L, page in enumerate(doc):
+        caps = [c for c in caption_blocks(page) if c['label'].startswith('Figure')]
+        if len(caps) < 2 or any(b['label'].startswith('Figure') for b in blocks(L)): continue
+        pages = [k for k in range(L + 1, min(len(doc), L + 3 * len(caps) + 6)) if k not in out and not caption_blocks(doc[k]) and (doc[k].rect != page.rect or len(doc[k].get_text().split()) < 40) and any(not b['label'] and b['what'] in ('image', 'drawing', 'table') for b in blocks(k))]
+        for c, k in zip(caps, pages): out[k] = {'label': c['label'], 'rect': _painted(doc[k]), 'of': L + 1}
+    return out
+
+
+def caption_after_table(doc, i, blocks):
+    """A table that fills page i without a caption, when the next page starts with that table's caption and has no table under it (Koechli 2026 Table 2; JP, 2026-12-17):
+    {'label', 'rect', 'of'} or None. blocks(i) gives visual_blocks of page i."""
+    page = doc[i]
+    if i + 1 >= len(doc) or caption_blocks(page): return None
+    t = max((b['rect'] for b in blocks(i) if not b['label'] and b['what'] == 'table'), key=lambda r: r.height, default=None)
+    if t is None or t.height < 0.5 * page.rect.height: return None
+    nxt = doc[i + 1]; hs = _running_heads(nxt); text = [r for r, _, _ in _text_blocks(nxt) if not any(r.intersects(h) for h in hs)]
+    c = next((c for c in caption_blocks(nxt) if c['label'].startswith('Table')), None)
+    if c is None or any(r.y1 < c['rect'].y0 - 2 and r.y0 > 40 for r in text) or any(b['label'] == c['label'] for b in blocks(i + 1)): return None
+    return {'label': c['label'], 'rect': t, 'of': i + 2}
 
 
 def block_for_rects(page, rects):
     """The table or figure (with caption) that holds a quote: the visual block that contains at least half of the quote's word boxes (the quote is in the
     table or figure, or is its caption). None when the quote is ordinary body text."""
     if not rects: return None
+    if page.rotation: rects = [fitz.Rect(r) * page.rotation_matrix for r in rects]
     best = None
     for blk in visual_blocks(page):
         n = sum(1 for r in rects if blk['rect'].contains(fitz.Rect(r)) or (blk['rect'] & fitz.Rect(r)).get_area() >= 0.5 * fitz.Rect(r).get_area())

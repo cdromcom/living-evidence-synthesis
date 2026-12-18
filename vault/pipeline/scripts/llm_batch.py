@@ -11,7 +11,7 @@
 The model decides the provider: claude-* Anthropic, gpt-* OpenAI, gemini-* Google, thinkingmachines/* Tinker. Keys come from ~/.config/lives-ai-raters/.env
 (ANTHROPIC_API_KEY, OPENAI_API_KEY, GEMINI_API_KEY, TINKER_API_KEY); keys are never printed or logged.
 Prices (USD per million tokens, list prices, batch = half): see PRICE. GPT-6.2 Sol and the Gemini prices come from third-party pages: confirm before relying on them."""
-import base64, concurrent.futures as cf, json, os, re, time, urllib.error, urllib.request
+import base64, concurrent.futures as cf, hashlib, json, os, re, time, urllib.error, urllib.request
 from dataclasses import dataclass, field
 from pathlib import Path
 import call_logger as cl, config as C
@@ -19,6 +19,14 @@ import call_logger as cl, config as C
 PRICE = {k: (v['price_in'], v['price_out']) for k, v in C.MODELS.items()}   # from pipeline/config/models.json
 BATCH_DISCOUNT = 0.5   # default; each model's own batch_discount in the registry wins
 GEMINI = 'https://generativelanguage.googleapis.com/v1beta'
+SEED = int(C.PIPE.get('seed', 13))   # config/pipeline.json "seed": sent wherever a provider accepts one (Gemini only, 2026-12-18)
+# What each provider lets a run fix (JP, 2026-12-18; recorded in every manifest as environment.sampling):
+SAMPLING = {
+ 'anthropic': 'model id, effort and thinking mode sent; temperature, top_p and seed not sent: Claude Opus 5.5 rejects sampling parameters, Sonnet 5.5 and Haiku 5.5 reject non-default values, and the API has no seed; Claude ids have no dated versions, so message.model is recorded per call',
+ 'openai': 'model id and reasoning effort sent; temperature and seed not sent: the Responses API with reasoning models does not take them; the model version in each response is recorded per call',
+ 'google': f'model id, thinking level and seed {SEED} sent; temperature left at the default: Google advises against lowering it for its thinking models (not re-checked for Gemini 4 Neon on 2026-12-18); modelVersion recorded per call',
+ 'decision-model': 'Perplexity Decider and Liquid d1: request body recorded in the tape; no sampling settings are offered',
+}
 
 
 @dataclass
@@ -48,6 +56,7 @@ class Res:
     err: str = ''
     cache_read: int = 0    # input tokens the provider served from its prompt cache (included in tin for OpenAI and Gemini; added into tin for Anthropic)
     cache_write: int = 0   # Anthropic only: input tokens written to the cache (included in tin)
+    model_version: str = ''   # the exact model version the provider says answered (Anthropic message.model, OpenAI model, Gemini modelVersion; JP, 2026-12-18)
 
 
 def provider_of(model):
@@ -68,6 +77,7 @@ def _pdf_b64(p):
 
 
 def _safe_id(i): return re.sub(r'[^A-Za-z0-9_-]', '_', i)[:64]
+def _batch_id(i): return _safe_id(i) if len(i) <= 64 else f'{_safe_id(i)[:55]}_{hashlib.sha1(i.encode()).hexdigest()[:8]}'   # providers allow 64 characters; a longer id keeps its start plus a hash, so quote_check ids that differ only at the end stay different (2026-12-16)
 
 
 # ------------------------------------------------------------------ prompt caching (JP, 2026-12-05)
@@ -111,7 +121,7 @@ def _anthropic_res(rid, message):
     text = ''.join(b.text for b in message.content if getattr(b, 'type', '') == 'text')
     u = message.usage; cr = getattr(u, 'cache_read_input_tokens', 0) or 0; cw = getattr(u, 'cache_creation_input_tokens', 0) or 0
     why = 'refusal (stop_reason refusal)' if str(message.stop_reason) == 'refusal' else ('empty reply' if not text.strip() else '')   # a refusal is HTTP 200; it is not an answer (harness audit, JP, 2026-12-09)
-    return Res(rid, not why, text, u.input_tokens + cr + cw, u.output_tokens, str(message.stop_reason), err=why, cache_read=cr, cache_write=cw)   # tin counts cached tokens at the full price: the cost and the cap stay conservative (cache reads are cheaper, see the manifest's cache_read_tokens)
+    return Res(rid, not why, text, u.input_tokens + cr + cw, u.output_tokens, str(message.stop_reason), err=why, cache_read=cr, cache_write=cw, model_version=str(getattr(message, 'model', '') or ''))   # tin counts cached tokens at the full price: the cost and the cap stay conservative (cache reads are cheaper, see the manifest's cache_read_tokens)
 
 
 # ------------------------------------------------------------------ OpenAI (Responses API)
@@ -123,6 +133,10 @@ def _openai_body(r):
 
 
 def _openai_res(rid, body):
+    x = _openai_res0(rid, body); x.model_version = str(body.get('model') or ''); return x
+
+
+def _openai_res0(rid, body):
     text = ''.join(c.get('text', '') for o in body.get('output', []) if o.get('type') == 'message' for c in o.get('content', []) if c.get('type') == 'output_text')
     u = body.get('usage', {}); return Res(rid, body.get('status') == 'completed', text, u.get('input_tokens', 0), u.get('output_tokens', 0), str(body.get('status')), '' if body.get('status') == 'completed' else json.dumps(body.get('incomplete_details') or body.get('error'))[:200], cache_read=(u.get('input_tokens_details') or {}).get('cached_tokens', 0) or 0)   # OpenAI caches automatically
 
@@ -131,12 +145,16 @@ def _openai_res(rid, body):
 def _gemini_body(r):
     pdfpart = [{'file_data': {'mime_type': 'application/pdf', 'file_uri': r.pdf_uri}}] if r.pdf_uri else ([{'inline_data': {'mime_type': 'application/pdf', 'data': _pdf_b64(r.pdf)}}] if r.pdf else [])
     parts = pdfpart + [{'inline_data': {'mime_type': 'image/png', 'data': _pdf_b64(i)}} for i in r.images] + [{'text': r.text}]
-    b = {'contents': [{'role': 'user', 'parts': parts}], 'generationConfig': {'maxOutputTokens': r.max_tokens, 'thinkingConfig': {'thinkingLevel': r.effort}}}
+    b = {'contents': [{'role': 'user', 'parts': parts}], 'generationConfig': {'maxOutputTokens': r.max_tokens, 'thinkingConfig': {'thinkingLevel': r.effort}, 'seed': SEED}}   # seed: JP, 2026-12-18
     if r.system: b['systemInstruction'] = {'parts': [{'text': r.system}]}
     return b
 
 
 def _gemini_res(rid, resp):
+    x = _gemini_res0(rid, resp); x.model_version = str(resp.get('modelVersion') or ''); return x
+
+
+def _gemini_res0(rid, resp):
     if 'error' in resp: return Res(rid, False, err=json.dumps(resp['error'])[:200])
     c = (resp.get('candidates') or [{}])[0]; text = ''.join(p.get('text', '') for p in c.get('content', {}).get('parts', []) if not p.get('thought')); u = resp.get('usageMetadata', {})
     fin = c.get('finishReason', ''); return Res(rid, fin == 'STOP' and bool(text), text, u.get('promptTokenCount', 0), (u.get('candidatesTokenCount') or 0) + (u.get('thoughtsTokenCount') or 0), fin, '' if fin == 'STOP' else f'finishReason {fin}', cache_read=u.get('cachedContentTokenCount') or 0)   # Gemini 4 caches implicitly
@@ -172,9 +190,72 @@ def gemini_delete(name):
     except Exception: return False
 
 
+# ------------------------------------------------------------------ tape: record every answer, replay a run without calling a model (JP, 2026-12-18)
+# LIVES_TAPE=<file>: every answer is appended as one JSON line {key, id, model, res}. key is the SHA-256 of the request content (model, system, text,
+# PDF and image bytes, effort, max_tokens), so the same request finds the same answer. LIVES_REPLAY_FROM=<tape file>: no model is called; each request
+# gets the recorded answer with the same key (else the same request id); a request with no recorded answer fails with 'replay: no recorded answer'.
+def _fsha(p):
+    try: return hashlib.sha256(Path(p).read_bytes()).hexdigest()
+    except Exception: return None
+
+
+def req_key(r):
+    d = {'model': r.model, 'system': r.system, 'text': r.text, 'pdf': _fsha(r.pdf) if r.pdf else None, 'images': [_fsha(i) for i in (r.images or [])],
+         'effort': r.effort, 'max_tokens': r.max_tokens, 'schema': r.schema}
+    return hashlib.sha256(json.dumps(d, sort_keys=True, ensure_ascii=False).encode()).hexdigest()
+
+
+import threading
+_TAPE_LOCK = threading.Lock()   # threads append at the same time (decision models, --fast): one whole line at a time
+
+
+def _tape_line(entry):
+    t = os.environ.get('LIVES_TAPE')
+    if not t or os.environ.get('LIVES_REPLAY_FROM'): return
+    line = json.dumps(entry, ensure_ascii=False, default=str) + '\n'
+    with _TAPE_LOCK, open(t, 'a', encoding='utf-8') as f: f.write(line)
+
+
+def tape_write(reqs_or_keys, results):
+    if not os.environ.get('LIVES_TAPE') or os.environ.get('LIVES_REPLAY_FROM'): return
+    keys = reqs_or_keys if isinstance(reqs_or_keys, dict) else {r.id: req_key(r) for r in reqs_or_keys}
+    models = {} if isinstance(reqs_or_keys, dict) else {r.id: r.model for r in reqs_or_keys}
+    for rid, x in results.items(): _tape_line({'key': keys.get(rid), 'id': rid, 'model': models.get(rid), 'res': vars(x)})
+
+
+_TAPE = None
+def _tape():
+    global _TAPE
+    if _TAPE is None:
+        _TAPE = {'key': {}, 'id': {}}
+        for line in open(os.environ['LIVES_REPLAY_FROM'], encoding='utf-8'):
+            e = json.loads(line); _TAPE['id'][e['id']] = e['res']
+            if e.get('key'): _TAPE['key'][e['key']] = e['res']
+    return _TAPE
+
+
+def replaying(): return bool(os.environ.get('LIVES_REPLAY_FROM'))
+
+
+REPLAY_MATCH = {'by_content': 0, 'by_id': 0, 'missing': 0}   # how each replayed request found its answer; replay_run.py reports it
+
+
+def replay(reqs):
+    """Answer from the tape: same request content first; the same request id only when LIVES_REPLAY_KEY_ONLY is not set (older runs, whose
+    answers carry no content key). A match by id means the request text may differ from the original; it is counted."""
+    t = _tape(); out = {}; key_only = bool(os.environ.get('LIVES_REPLAY_KEY_ONLY'))
+    for r in reqs:
+        e = t['key'].get(req_key(r)); how = 'by_content'
+        if not e and not key_only: e = t['id'].get(r.id); how = 'by_id'
+        ok = bool(e) and 'json' not in e and 'direct' not in e; REPLAY_MATCH[how if ok else 'missing'] += 1
+        out[r.id] = Res(**{**e, 'id': r.id}) if ok else Res(r.id, False, err='replay: no recorded answer')
+    return out
+
+
 def upload_pdfs(reqs, cache):
     """For Gemini requests whose PDF is at least FILE_API_MIN_MB, upload it (once per file; `cache` maps path to {'name','uri'}) and set pdf_uri. Returns the list of uploaded file names for later deletion."""
     new = []
+    if replaying(): return new
     for r in reqs:
         if provider_of(r.model) == 'google' and r.pdf and not r.pdf_uri and Path(r.pdf).stat().st_size >= FILE_API_MIN_MB * 1e6:
             if r.pdf not in cache: cache[r.pdf] = gemini_upload(r.pdf); new.append(cache[r.pdf]['name'])
@@ -219,6 +300,7 @@ def _tail_count(n):
 
 def run_standard(reqs, workers=4):
     """Parallel standard calls. Once all but about 10% of the requests have answered, the rest get STRAGGLER_MIN more minutes; a request that is still out then is dropped and marked for human review."""
+    if replaying(): return replay(reqs)
     for m in {r.model for r in reqs}: C.assert_allowed(m)   # origin policy
     plan_caching(reqs)
     ex = cf.ThreadPoolExecutor(workers); futs = {r.id: ex.submit(_one, r) for r in reqs}; out = {}; t90 = None
@@ -231,15 +313,16 @@ def run_standard(reqs, workers=4):
                 if rid not in out: out[rid] = Res(rid, False, err=STRAGGLER_MSG.format(STRAGGLER_MIN))
             break
         if len(out) < len(futs): time.sleep(0.5)
-    ex.shutdown(wait=False, cancel_futures=True); return {r.id: out[r.id] for r in reqs}
+    ex.shutdown(wait=False, cancel_futures=True); res = {r.id: out[r.id] for r in reqs}; tape_write(reqs, res); return res
 
 
 # ------------------------------------------------------------------ batch mode
 def submit_batch(reqs):
     """All requests must use one model. Returns a job dict (JSON-serializable) to store before waiting, so a crash can resume."""
-    _env(); models = {r.model for r in reqs}; assert len(models) == 1, 'one model per batch'; model = reqs[0].model; C.assert_allowed(model); pv = provider_of(model); ids = {r.id: _safe_id(r.id) for r in reqs}
+    if replaying(): return {'provider': 'tinker', 'model': reqs[0].model, 'id': 'parallel', 'replay': True, 'ids': {r.id: r.id for r in reqs}, 'n': len(reqs), 'submitted': time.time(), 'results': {k: vars(v) for k, v in replay(reqs).items()}}
+    _env(); models = {r.model for r in reqs}; assert len(models) == 1, 'one model per batch'; model = reqs[0].model; C.assert_allowed(model); pv = provider_of(model); ids = {r.id: _batch_id(r.id) for r in reqs}
     if len({*ids.values()}) != len(ids): raise ValueError('request ids collide after cleaning')
-    job = {'provider': pv, 'model': model, 'ids': ids, 'submitted': time.time(), 'n': len(reqs)}
+    job = {'provider': pv, 'model': model, 'ids': ids, 'submitted': time.time(), 'n': len(reqs), 'keys': {r.id: req_key(r) for r in reqs}}   # keys: for the tape
     if pv == 'google':   # Gemini batch refuses more than 65536 output tokens; larger budgets need standard mode
         for r in reqs: r.max_tokens = min(r.max_tokens, 65000)
     if pv == 'anthropic':
@@ -317,6 +400,7 @@ def fetch_batch(job):
         for it in items:
             k = back[(it.get('metadata') or {}).get('key')]; out[k] = _gemini_res(k, it.get('response') or {'error': it.get('error', 'no response')})
     for k in job['ids']: out.setdefault(k, Res(k, False, err=STRAGGLER_MSG.format(STRAGGLER_MIN) if job.get('straggler') else 'no result returned'))
+    if job.get('keys') and not job.get('taped'): tape_write(job['keys'], out); job['taped'] = True
     return out
 
 

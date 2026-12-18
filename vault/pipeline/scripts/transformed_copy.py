@@ -331,6 +331,7 @@ def table_check(ck, pdf):
         ptxt = pp.norm(page.get_text())
         for blk in pp.visual_blocks(page):
             if not (blk.get('label') or '').lower().startswith('table'): continue
+            if page.rotation: blk['rect'] = blk['rect'] * page.derotation_matrix   # blocks are as the page is shown, text and tables are read before its rotation (JP, 2026-12-16)
             t = by_label.get((TCC.label_kind(blk['label'])[1] or blk['label']).lower())
             try: ft = sum(len(x.extract()) for x in page.find_tables().tables if fitz.Rect(x.bbox).intersects(blk['rect']))
             except Exception: ft = None

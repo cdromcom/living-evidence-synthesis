@@ -35,13 +35,47 @@ def _git(args, cwd):
     except Exception: return ''
 
 
+REPO = Path(os.environ.get('LIVES_REPO') or Path.home() / 'Documents' / 'living-synthesis-site')   # GitHub checkout of cdromcom/living-evidence-synthesis; the vault is its vault/ folder
+REPO_REF = os.environ.get('LIVES_REPO_REF', 'origin/main')
+_TREE = {}
+
+
+def _repo_tree():
+    """{path under vault/: git blob hash} at REPO_REF, read once per process after a git fetch."""
+    if not _TREE and (REPO / '.git').exists():
+        _git(['fetch', '-q', 'origin'], REPO)
+        for line in _git(['ls-tree', '-r', REPO_REF, '--', 'vault'], REPO).splitlines():
+            meta, path = line.split('\t', 1); _TREE[path[len('vault/'):]] = meta.split()[2]
+    return _TREE
+
+
+def repo_status(p):
+    """Is this vault file, byte for byte, the file committed on GitHub (REPO_REF)? Returns prompt_file (vault path), prompt_commit, prompt_url, prompt_state."""
+    p = Path(p).resolve()
+    try: rel = str(p.relative_to(VAULT.resolve()))
+    except ValueError: return {'prompt_commit': None, 'prompt_url': None, 'prompt_state': 'outside the vault'}
+    tree = _repo_tree()
+    if not tree: return {'prompt_file': rel, 'prompt_commit': None, 'prompt_url': None, 'prompt_state': f'no GitHub checkout at {REPO}'}
+    b = p.read_bytes(); blob = hashlib.sha1(b'blob %d\0' % len(b) + b).hexdigest()
+    if rel not in tree: return {'prompt_file': rel, 'prompt_commit': None, 'prompt_url': None, 'prompt_state': 'uncommitted'}
+    if tree[rel] != blob: return {'prompt_file': rel, 'prompt_commit': None, 'prompt_url': None, 'prompt_state': 'changed since last commit'}
+    commit = _git(['log', '-1', '--format=%H', REPO_REF, '--', f'vault/{rel}'], REPO)
+    remote = _git(['remote', 'get-url', 'origin'], REPO).replace('git@github.com:', 'https://github.com/').removesuffix('.git')
+    return {'prompt_file': rel, 'prompt_commit': commit or None, 'prompt_url': f'{remote}/blob/{commit}/vault/{rel}' if commit else None, 'prompt_state': 'committed'}
+
+
+def uncommitted_prompts():
+    """Prompt files in pipeline/prompts (*.md) that are not on GitHub exactly as they are here. A run refuses to start while this list is not empty (JP, 2026-12-18)."""
+    return [(str(p.relative_to(VAULT)), st['prompt_state']) for p in sorted((VAULT / 'pipeline' / 'prompts').glob('*.md')) if (st := repo_status(p))['prompt_state'] != 'committed']
+
+
 def prompt_info(prompt_file):
     """SHA-256 of the prompt text, last commit that changed it, and a GitHub permalink (None if uncommitted or no GitHub remote)."""
     p = Path(prompt_file)
     if not p.is_absolute(): p = (Path.cwd() / p) if (Path.cwd() / p).exists() else (VAULT.parent / p if (VAULT.parent / p).exists() else VAULT / p)
     if not p.exists(): return {'prompt_file': str(prompt_file), 'prompt_sha256': None, 'prompt_commit': None, 'prompt_url': None, 'prompt_state': 'missing'}
     sha = hashlib.sha256(p.read_bytes()).hexdigest(); top = _git(['rev-parse', '--show-toplevel'], p.parent)
-    if not top: return {'prompt_file': str(prompt_file), 'prompt_sha256': sha, 'prompt_commit': None, 'prompt_url': None, 'prompt_state': 'not in a git repository'}
+    if not top: return {'prompt_file': str(prompt_file), 'prompt_sha256': sha, **repo_status(p)}   # the working vault is not a checkout: look the prompt up in the GitHub checkout (JP, 2026-12-18)
     rel = os.path.relpath(p, top); commit = _git(['log', '-1', '--format=%H', '--', rel], top); dirty = bool(_git(['status', '--porcelain', '--', rel], top))
     remote = _git(['remote', 'get-url', 'origin'], top).replace('git@github.com:', 'https://github.com/').removesuffix('.git')
     url = f'{remote}/blob/{commit}/{rel}' if commit and 'github.com' in remote and not dirty else None
@@ -55,12 +89,12 @@ def cost_usd(model, tin, tout):
 
 
 def record(run_id, step, model, prompt_file, provider=None, citekey=None, node=None, effort=None, tokens_in=None, tokens_out=None, latency_s=None,
-           output_text=None, harness='API', notes=None, run_dir=None):
+           output_text=None, harness='API', notes=None, run_dir=None, model_version=None):
     d = Path(run_dir) if run_dir else RUNS / run_id; d.mkdir(parents=True, exist_ok=True)
     rec = {'ts_utc': datetime.now(timezone.utc).isoformat(timespec='seconds'), 'run_id': run_id, 'step': step, 'citekey': citekey, 'node': node,
            'provider': provider or ('anthropic' if model.startswith('claude') else 'openai' if model.startswith('gpt') else 'tinker' if model.startswith('thinkingmachines') else 'decision-model'),
            'model_id': model, 'model': DISPLAY.get(model, model), 'effort': effort, **prompt_info(prompt_file), 'tokens_in': tokens_in, 'tokens_out': tokens_out,
-           'cost_usd_est': cost_usd(model, tokens_in, tokens_out), 'latency_s': latency_s, 'harness': harness,
+           'cost_usd_est': cost_usd(model, tokens_in, tokens_out), 'latency_s': latency_s, 'harness': harness, 'model_version': model_version,
            'output_sha256': hashlib.sha256(output_text.encode()).hexdigest() if output_text else None, 'notes': notes}
     if output_text:   # GAMER item 3: keep the unedited response, named by its hash
         (d / 'responses').mkdir(exist_ok=True); (d / 'responses' / f"{rec['output_sha256'][:12]}.txt").write_text(output_text, encoding='utf-8')
@@ -69,21 +103,39 @@ def record(run_id, step, model, prompt_file, provider=None, citekey=None, node=N
     return rec
 
 
+def _direct_call(model, body, call):
+    """Direct (not llm_batch) calls: answered from LIVES_REPLAY_FROM when replaying, else made and appended to LIVES_TAPE (JP, 2026-12-18).
+    Returns a dict text, tin, tout, stop, model_version."""
+    key = hashlib.sha256(json.dumps({'model': model, **body}, sort_keys=True, ensure_ascii=False, default=str).encode()).hexdigest()
+    if os.environ.get('LIVES_REPLAY_FROM'):
+        import llm_batch as L; e = L._tape()['key'].get(key)
+        if not e: raise RuntimeError('replay: no recorded answer for a direct call')
+        return e['direct']
+    out = call()
+    if os.environ.get('LIVES_TAPE'):
+        import llm_batch as L; L._tape_line({'key': key, 'id': f'direct:{model}', 'model': model, 'res': {'direct': out}})
+    return out
+
+
 def logged_anthropic(run_id, step, model, prompt_file, user_text, effort='high', max_tokens=16000, system=None, **meta):
     import anthropic; load_env(); t0 = time.time()
-    r = anthropic.Anthropic().messages.create(model=model, max_tokens=max_tokens, output_config={'effort': effort}, system=system or anthropic.NOT_GIVEN,
-                                              messages=[{'role': 'user', 'content': user_text}])
-    text = ''.join(b.text for b in r.content if b.type == 'text')
-    rec = record(run_id, step, model, prompt_file, 'anthropic', effort=effort, tokens_in=r.usage.input_tokens, tokens_out=r.usage.output_tokens,
-                 latency_s=round(time.time() - t0, 1), output_text=text, notes=' | '.join(x for x in (meta.pop('notes', None), f'stop_reason={r.stop_reason}') if x), **meta)   # stop_reason kept (harness audit, JP, 2026-12-09)
+    def call():
+        r = anthropic.Anthropic().messages.create(model=model, max_tokens=max_tokens, output_config={'effort': effort}, system=system or anthropic.NOT_GIVEN,
+                                                  messages=[{'role': 'user', 'content': user_text}])
+        return {'text': ''.join(b.text for b in r.content if b.type == 'text'), 'tin': r.usage.input_tokens, 'tout': r.usage.output_tokens, 'stop': str(r.stop_reason), 'model_version': str(r.model)}
+    x = _direct_call(model, {'system': system, 'text': user_text, 'effort': effort, 'max_tokens': max_tokens}, call); text = x['text']
+    rec = record(run_id, step, model, prompt_file, 'anthropic', effort=effort, tokens_in=x['tin'], tokens_out=x['tout'], model_version=x['model_version'],
+                 latency_s=round(time.time() - t0, 1), output_text=text, notes=' | '.join(v for v in (meta.pop('notes', None), f"stop_reason={x['stop']}") if v), **meta)   # stop_reason kept (harness audit, JP, 2026-12-09)
     return text, rec
 
 
 def logged_openai(run_id, step, model, prompt_file, user_text, effort='high', **meta):
     from openai import OpenAI; load_env(); t0 = time.time()
-    r = OpenAI().responses.create(model=model, input=user_text, reasoning={'effort': effort})
-    text = r.output_text; u = getattr(r, 'usage', None)
-    rec = record(run_id, step, model, prompt_file, 'openai', effort=effort, tokens_in=getattr(u, 'input_tokens', None), tokens_out=getattr(u, 'output_tokens', None),
+    def call():
+        r = OpenAI().responses.create(model=model, input=user_text, reasoning={'effort': effort}); u = getattr(r, 'usage', None)
+        return {'text': r.output_text, 'tin': getattr(u, 'input_tokens', None), 'tout': getattr(u, 'output_tokens', None), 'stop': str(getattr(r, 'status', '')), 'model_version': str(getattr(r, 'model', ''))}
+    x = _direct_call(model, {'text': user_text, 'effort': effort}, call); text = x['text']
+    rec = record(run_id, step, model, prompt_file, 'openai', effort=effort, tokens_in=x['tin'], tokens_out=x['tout'], model_version=x['model_version'],
                  latency_s=round(time.time() - t0, 1), output_text=text, notes=meta.pop('notes', None), **meta)
     return text, rec
 
