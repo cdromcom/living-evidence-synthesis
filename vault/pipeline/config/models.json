@@ -1,9 +1,48 @@
 {
  "_about": "The single registry of models (JP, 2026-11-25). To swap or add a model: edit this file (and, for a new provider, add a route in scripts/llm_batch.py). Scripts read prices, names, providers, roles and the origin policy from here. Prices are USD per million tokens, list prices; check 'price_source' and 'verified' before trusting one. Run scripts/selftest.py after any edit.",
  "policy": {
-  "_about": "Model-origin policy of 2026-11-25: hosted APIs only from developers in the allowed countries; open-weight models from any country may run locally if near the frontier. Change it here, not in code.",
+  "_about": "Model-origin policy, updated 2026-12-18 by JP: hosted APIs and models from developers in the US, Canada, every EU country, the UK, Norway, Iceland, Liechtenstein, Switzerland, Australia, New Zealand, Japan, Singapore and South Korea (ISO 3166 codes; UK and GB both accepted). Open-weight models from any country may run locally if near the frontier. Earlier (2026-11-25): hosted APIs from the US only. Change it here, not in code.",
   "hosted_api_allowed_countries": [
-   "US"
+   "US",
+   "CA",
+   "AT",
+   "BE",
+   "BG",
+   "HR",
+   "CY",
+   "CZ",
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "DE",
+   "GR",
+   "HU",
+   "IE",
+   "IT",
+   "LV",
+   "LT",
+   "LU",
+   "MT",
+   "NL",
+   "PL",
+   "PT",
+   "RO",
+   "SK",
+   "SI",
+   "ES",
+   "SE",
+   "GB",
+   "UK",
+   "NO",
+   "IS",
+   "LI",
+   "CH",
+   "AU",
+   "NZ",
+   "JP",
+   "SG",
+   "KR"
   ],
   "local_open_weight_allowed_countries": [
    "any"
@@ -200,6 +239,22 @@
    "pdf_input": true,
    "price_source": "Launch coverage read 2026-12-12 (artificialanalysis.ai, llm-stats.com): $8 in / $40 out per million, cached input $0.40, batch half price; not yet read on the OpenAI pricing page",
    "verified": null
+  },
+  "gemini-4-hydrogen": {
+   "display": "Gemini 4 Hydrogen",
+   "provider": "google",
+   "developer": "Google",
+   "country": "US",
+   "weights": "closed",
+   "runs": "api",
+   "price_in": 1.5,
+   "price_out": 7.5,
+   "max_output_tokens": 65536,
+   "batch_discount": 0.5,
+   "pdf_input": true,
+   "price_source": "Google AI Studio pricing page (aistudio.google.com/docs/pricing), read 2026-12-18: $1.50 / $7.50 standard, $0.75 / $3.75 batch",
+   "verified": null,
+   "notes": "Added 2026-12-18 for the screening comparison with Haiku 5.5 and Sonnet 5.5 (JP). Thinking tokens are billed as output."
   }
  },
  "roles": {
