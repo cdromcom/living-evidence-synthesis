@@ -8,13 +8,14 @@
   "P": "39 observational obesity studies from PubMed; 15 STROBE questions x 10 trials x 6 LLMs",
   "I": "6 LLMs with RAG, zero-shot, T=0.1: GPT 3.5-turbo-1106, GPT 4-0613, GPT 4-1106, Claude v1, PaLM 2, Gemini Pro",
   "C": "Gold answers from 1 medical professor (verified by 1 epidemiologist); across-question comparison",
-  "O": "% correct (all LLMs): Q8 stat software 33.52%, Q15 funding 35.81%, Q1 36.48% vs best Q12 68.31%",
+  "O": "% correct (all LLMs): Q8 stat software 33.5%, Q15 funding 35.8%, Q1 36.5% vs best Q12 68.3%",
   "S": "Cross-sectional benchmark (item-level aggregate analysis)",
   "T": "PubMed search 19 Dec 2023, articles from last 5 years; paper 2024",
   "numbers": [],
   "locators_status": "legacy-not-recorded",
-  "origin": "PICOST tab 2026-11-17 legacy",
+  "origin": "PICOST tab 2026-11-17 legacy; checked against the paper on 2026-12-19 and copied from the HAI sheet PICOST tab (version in pdf_checked)",
   "extraction_model": null,
   "verified_by": null,
-  "verified_on": null
+  "verified_on": null,
+  "pdf_checked": "JMIR Med Inform 2024;12:e59258 (published version)"
 }

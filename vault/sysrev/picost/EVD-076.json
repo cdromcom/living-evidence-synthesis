@@ -5,16 +5,17 @@
   "citekey": "wuAutomatedNoveltyEvaluationa",
   "source_id": "SRC-023",
   "finding": "Removing the knowledge-guided module from the novelty prediction model dropped accuracy from 0.84 to 0.74",
-  "P": "2,432 ICLR 2022 papers, binary method novelty; same held-out test split (~244)",
-  "I": "Ours-SciBERT (fine-tuned SciBERT knowledge fusion, HK + ChatGPT gpt-3.5-turbo LLMK inputs)",
+  "P": "2,432 ICLR 2022 papers, binary method novelty; same held-out test split (8:1:1)",
+  "I": "Ours-SciBERT (fine-tuned SciBERT knowledge fusion, HK + ChatGPT LLMK inputs)",
   "C": "Ablations: w/o knowledge-guided module, w/o SAR, w/o self-attention; SciBERT PLM baseline (F1 0.73)",
   "O": "Weighted F1/Acc: full 0.83/0.84; w/o knowledge-guided 0.73/0.74; w/o SAR 0.79/0.80; w/o self-attention 0.81/0.82",
   "S": "Component-ablation study",
   "T": "ICLR 2022 papers; paper 2024",
   "numbers": [],
   "locators_status": "legacy-not-recorded",
-  "origin": "PICOST tab 2026-11-17 legacy",
+  "origin": "PICOST tab 2026-11-17 legacy; checked against the paper on 2026-12-19 and copied from the HAI sheet PICOST tab (version in pdf_checked)",
   "extraction_model": null,
   "verified_by": null,
-  "verified_on": null
+  "verified_on": null,
+  "pdf_checked": "arXiv 2507.11330v1 (15 Jul 2025 preprint); published JASIST 76(11):1452-1469, doi 10.1002/asi.70005, could not be opened (Wiley bot check)"
 }

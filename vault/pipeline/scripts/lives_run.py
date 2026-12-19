@@ -6,9 +6,11 @@
 
 Stages (one request per paper, or per paper with flagged findings, per stage; the whole stage goes out as ONE batch or one parallel standard run):
   0 screening   (RETIRED per JP 2026-12-04: the three-embedding vote, Haiku and Sonnet as the decider are retired; --screen and the prompt for a dataset remain in the code but are not part of a run; screening is screen_core.screen, where Perplexity pplx-decider-v1.3 decides and Sonnet 5.5 is consulted) (JP, 2026-11-30) before the first step the run asks for a dataset (a .xlsx, .csv or Google Sheet with candidate papers and, in a tab named Seeds, example papers; or the vault's own papers as seeds) and screens the candidates and the given PDFs against the seeds with three local embedding models and a majority vote (screen_papers.py); JP reads the result and decides; nothing is dropped. --screen DATASET gives it without the question; --no-screen skips it
-  1 picost      Gemini 4 Neon reads each PDF and returns PIRD-OT records (P, I, R, D, T, context, metrics) with locators and verbatim spans (prompts/pirdot-v1.md; the stage key and picost.json keep their old names)
+  1 picost      Gemini 4 Neon reads each PDF and returns PIRD-OT records (P, I, R, D, T, context, metrics) with locators and verbatim spans (prompts/pirdot-v2.md since 2026-12-19, v1 before; the stage key and picost.json keep their old names)
   2 spans       local, free: PyMuPDF finds every span, returns bounding boxes, saves highlighted pages, checks that each number is on the page; flags low-confidence,
                 multi-page, scanned and not-found items
+  2g guard      local, free (JP, 2026-12-19; picost_guard.py, lives_verify.stage_guard): numbers and names that a finding's own PDF lacks and another paper of the run has,
+                'Not reported' timeframes where the PDF has a date, papers without a version; flagged findings join the Sol recheck; RUN/guard.json
   3 recheck     GPT-6.2 Sol re-extracts the flagged findings from the PDF; since 2026-12-12 it is given each finding's statement and numbers list to know which finding is meant (prompts/recheck-v4.md)
   4 adjudicate  roles.adjudicate (Claude Sonnet 5.5 since 2026-11-27) decides, from the PDF, where Neon and Sol disagree (prompts/adjudicate-v2.md)
   5 checks      decision models score every finding (relevancy, fidelity, quote and table grounding); Sol vision on flagged, low-confidence and 10% sampled crops; Opus on rare disputes
@@ -46,7 +48,7 @@ MAX_PAPERS = LIM['max_papers']; CAP = LIM['cap_usd']; OVERRUN = LIM['overrun_fac
 TOK_PER_PAGE = TOK['per_page_input']   # input tokens per PDF page (measured on the 27 seed PDFs and billed calls)
 MAX_FINDINGS = LIM['worst_case_findings_per_paper']   # planning number for output budgets only; there is no cap on findings (JP, 2026-11-25)
 STAGE_MODEL = {'picost': C.ROLES['extract'], 'recheck': C.ROLES['recheck'], 'adjudicate': C.ROLES['adjudicate']}   # roles in pipeline/config/models.json
-STAGE_PROMPT = {'picost': 'pipeline/prompts/pirdot-v1.md', 'recheck': 'pipeline/prompts/recheck-v4.md', 'adjudicate': 'pipeline/prompts/adjudicate-v2.md'}
+STAGE_PROMPT = {'picost': 'pipeline/prompts/pirdot-v2.md', 'recheck': 'pipeline/prompts/recheck-v4.md', 'adjudicate': 'pipeline/prompts/adjudicate-v2.md'}
 def max_out(stage, n=0):   # n = pages for picost, flagged or disputed findings for recheck and adjudicate
     """Output plus thinking budget (max tokens) per request, from pipeline/config/pipeline.json. Measured on real runs: Neon 27,317 tokens for 10 pages and 12 findings (about 11,000 visible,
     16,000 thinking); Sol about 670 per flagged finding; Opus about 226 per dispute plus a thinking floor (it ran out at 1,450 on one dispute). Beyond 10 pages the picost growth is an extrapolation."""
@@ -83,7 +85,7 @@ def environment():
         except Exception: pk[n] = None
     here = Path(__file__).resolve().parent
     return {'python': platform.python_version(), 'platform': platform.platform(), 'packages': pk,
-            'scripts_sha256': {f: sha((here / f).read_bytes())[:16] for f in ('lives_run.py', 'llm_batch.py', 'call_logger.py', 'pdf_pages.py')},
+            'scripts_sha256': {f: sha((here / f).read_bytes())[:16] for f in ('lives_run.py', 'llm_batch.py', 'call_logger.py', 'pdf_pages.py', 'picost_guard.py')},
             'prompts_sha256': {Path(p).name: sha((VAULT / p).read_bytes())[:16] for p in STAGE_PROMPT.values()}, 'seed': L.SEED, 'sampling': L.SAMPLING}
 
 
@@ -631,6 +633,9 @@ def main():
     try:
         run_stage('picost', M, mode)
         if 'spans' not in M.m['stage_log'] or M.m['stage_log']['spans'].get('status') != 'done': stage_spans(M, M.dir); M.m['stage_log']['spans'] = {'status': 'done'}; M.save()
+        if M.m['stage_log'].get('guard', {}).get('status') != 'done':   # JP, 2026-12-19: safeguards after six wrong PICOST cells (LOG.md); before the recheck so that flagged findings are re-extracted
+            try: import lives_verify as LV; LV.stage_guard(M)
+            except Exception as e_: M.m['stage_log']['guard'] = {'status': 'failed', 'reason': f'{type(e_).__name__}: {str(e_)[:200]}'}; M.save(); print(f'GUARD NOT RUN ({type(e_).__name__}: {str(e_)[:120]}). The run goes on; the findings were not checked against the other papers.')
         if M.m['stage_log'].get('tables_and_figures', {}).get('status') != 'done':   # JP, 2026-12-16: every captioned table and figure is saved as a picture in sysrev/tables-and-figures (free script, no model)
             try:
                 import tables_and_figures as TF; rows_ = [r for _, rs in TF.add_papers([M.dir / 'manifest.json']) for r in rs]

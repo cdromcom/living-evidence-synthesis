@@ -8,13 +8,14 @@
   "P": "112 SRs/MAs in pediatric surgery (Cullis et al.) for PRISMA/AMSTAR; 56 RCTs from PragMeta for PRECIS-2",
   "I": "Claude-3-Opus (PNG pages), Claude-2, GPT-4-32k-0613, GPT-3.5-turbo-16k-0613, Mixtral-8x22B; extract-quote-rate prompt, temp 0; asked to extract 1-3 quotes per item",
   "C": "Source publication full text (string similarity)",
-  "O": "Median quote similarity to full text 99% (PRISMA, AMSTAR, PRECIS-2); some quotes from prompt briefings (Claude, Mixtral)",
+  "O": "Median quote similarity to original full text 99% (one overall figure, all tools); some quotes shortened/rephrased; Claude-3-Opus, Claude-2, Mixtral sometimes quoted prompt briefings",
   "S": "Cross-sectional benchmark (quote fidelity)",
-  "T": "Not reported on page; models queried Aug 2023-Apr 2024 per Woelfle cost EVD (paper 2024)",
+  "T": "Models queried Aug 2023-Apr 2024 (GPT-3.5 Aug 7, 2023; Claude-2, GPT-4 Sep 2023; Claude-3-Opus, Mixtral-8x22B Apr 2024); data period of rated SRs/RCTs not reported in main text (paper 2024)",
   "numbers": [],
   "locators_status": "legacy-not-recorded",
-  "origin": "PICOST tab 2026-11-17 legacy",
+  "origin": "PICOST tab 2026-11-17 legacy; checked against the paper on 2026-12-19 and copied from the HAI sheet PICOST tab (version in pdf_checked)",
   "extraction_model": null,
   "verified_by": null,
-  "verified_on": null
+  "verified_on": null,
+  "pdf_checked": "J Clin Epidemiol 2024;175:111533 (published version, CC BY)"
 }

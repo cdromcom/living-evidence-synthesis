@@ -5,16 +5,17 @@
   "citekey": "wrightsonGPTRCTsUsing2025",
   "source_id": "SRC-022",
   "finding": "Fine-tuned Llama 2 improved from F1=0.63 (64% accuracy) to F1=0.84 (83% accuracy) on CONSORT guideline questions",
-  "P": "TEST split (20%) of 113 sports-medicine RCT reports (Schulz et al. 2020 dataset), 8 CONSORT text items",
-  "I": "Llama 2 70B (TogetherAI), zero-shot base vs fine-tuned on GPT-4-correct TRAIN labels; paper split into sections",
+  "P": "TEST split (20% of text-question pairs) of 113 sports-medicine RCT reports (Schulz et al. dataset, papers published 2020), 8 CONSORT text items (Q1-8)",
+  "I": "Llama 2 70B (TogetherAI), base vs fine-tuned on GPT-4 Turbo's correct TRAIN answers; TogetherAI default temperature/Top P=0.7; paper split into sections",
   "C": "Base Llama 2 70B (pre-fine-tuning); Schulz et al. labels as ground truth; ref GPT-4 Turbo F1 0.89",
   "O": "Pooled F1 0.63 -> 0.84; accuracy 64% (57-71%) -> 83% (77-88%)",
   "S": "Within-model before/after comparison on held-out test split",
-  "T": "Papers published 2020; Llama 2 version on TogetherAI mid-2024; paper 2025",
+  "T": "Papers published 2020; model run dates not reported; paper 2025",
   "numbers": [],
   "locators_status": "legacy-not-recorded",
-  "origin": "PICOST tab 2026-11-17 legacy",
+  "origin": "PICOST tab 2026-11-17 legacy; checked against the paper on 2026-12-19 and copied from the HAI sheet PICOST tab (version in pdf_checked)",
   "extraction_model": null,
   "verified_by": null,
-  "verified_on": null
+  "verified_on": null,
+  "pdf_checked": "BMJ Open 2025;15(3):e088735"
 }

@@ -5,12 +5,12 @@
   "citekey": "tyserAIDrivenReviewSystems2024",
   "source_id": "SRC-020",
   "finding": "GPT-4 Turbo ranked first in human preference for academic review quality with score 0.558",
-  "P": "150 papers (ICLR 2023/2024, NeurIPS 2022/2023, open-access Nature), 2 of 5 reviews per paper",
-  "I": "GPT-4 Turbo (2024-04-09), reviews generated with full P5 context",
+  "P": "150 papers with human reviews from OpenReview submissions (venues/years of the 150 not stated); 2 of 5 reviewers randomly assigned per paper",
+  "I": "GPT-4 Turbo (2024-04-09) reviews; LLM reviewers follow conference/journal guidelines (context documents for arena reviews not specified)",
   "C": "Human OpenReview reviews, Claude 3 Opus, Gemini Pro (Bard), Command R+; 5 expert evaluators (also GPT-4 Turbo as evaluator)",
   "O": "Bradley-Terry score: GPT-4 Turbo 0.558, Human 0.501, Command R+ 0.277, Claude 3 Opus 0.000, Gemini -0.522",
   "S": "Cross-sectional pairwise-preference benchmark (Reviewer Arena)",
-  "T": "ICLR 2023/2024, NeurIPS 2022/2023 + Nature papers; GPT-4 Turbo 2024-04-09; paper 2024",
+  "T": "Papers with OpenReview reviews (years not stated for this sample); GPT-4 Turbo 2024-04-09; run dates not reported in the paper; paper 2024",
   "numbers": [
     {
       "value": 0.558,
@@ -69,8 +69,9 @@
     }
   ],
   "locators_status": "legacy-not-recorded",
-  "origin": "PICOST tab 2026-11-17 legacy",
+  "origin": "PICOST tab 2026-11-17 legacy; checked against the paper on 2026-12-19 and copied from the HAI sheet PICOST tab (version in pdf_checked)",
   "extraction_model": null,
   "verified_by": null,
-  "verified_on": null
+  "verified_on": null,
+  "pdf_checked": "arXiv 2408.10365v1 (only version)"
 }

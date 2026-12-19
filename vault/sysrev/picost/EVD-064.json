@@ -8,13 +8,14 @@
   "P": "4,196 equations (1,049 correct + 3,147 GPT-4-synthesized) from 869 ACL papers (AAAR-1.0 EqInfer)",
   "I": "10 LLMs zero-shot incl. o3-mini, o1-preview, GPT-4o, Claude 3.5 Sonnet, Gemini 1.5 Pro; 2,000-word context",
   "C": "All-Positive baseline (F1 40%); other LLMs",
-  "O": "PRISMA Cohen's kappa 0.40 (GPT-3.5) to 0.51 (Claude-3-Opus/Claude-2) vs human rater 1 kappa 0.81; accuracy 63-70% vs 89%",
+  "O": "EqInfer F1: o3-mini 47.98% (best of 10 LLMs) vs All-Positive baseline 40.00%",
   "S": "Cross-sectional benchmark (zero-shot binary classification)",
   "T": "ACL Anthology papers 2019-2023; paper 2025",
   "numbers": [],
   "locators_status": "legacy-not-recorded",
-  "origin": "PICOST tab 2026-11-17 legacy",
+  "origin": "PICOST tab 2026-11-17 legacy; checked against the paper on 2026-12-19 and copied from the HAI sheet PICOST tab (version in pdf_checked)",
   "extraction_model": null,
   "verified_by": null,
-  "verified_on": null
+  "verified_on": null,
+  "pdf_checked": "ICML 2025 (PMLR 267) = arXiv 2410.22394v4 (25 May 2025); not verified from PDF: I, S"
 }

@@ -432,14 +432,22 @@ def main():
 
     # PICOST
     t = Tab(wb, "PICOST", [("EVD", 9), ("EVD title", 44), ("Source", 28), ("P", 34), ("I", 34), ("C", 34),
-                           ("O", 38), ("S", 26), ("T", 26), ("Numbers parsed", 9), ("Locators status", 18)],
+                           ("O", 38), ("S", 26), ("T", 26), ("Numbers parsed", 9), ("Locators status", 18),
+                           ("PDF checked (version used)", 30)],
             [("PICOST accurate?", 14, YNF), ("Notes", 40, None)], tab_color="00B0F0")
+    picost_written = {}   # EVD id -> the values written, for the read-back below (safeguard 4, LOG.md 2026-12-19)
     for e in by_type["EVD"]:
         pj = picost.get(e["id"])
         if not pj:
             continue
-        t.add([e["id"], pj["evd_title"], pj["citekey"], pj["P"], pj["I"], pj["C"], pj["O"], pj["S"], pj["T"],
-               len(pj["numbers"]), pj["locators_status"]])
+        if pj.get("evd_id") != e["id"] or pj.get("source_id") not in (None, evd_src.get(e["id"])):   # safeguard 1: the file must belong to this EVD and its paper
+            print("warning: %s.json names %s / %s, the vault says %s / %s; row left out" % (
+                e["id"], pj.get("evd_id"), pj.get("source_id"), e["id"], evd_src.get(e["id"])), file=sys.stderr)
+            continue
+        vals = [e["id"], pj["evd_title"], pj["citekey"], pj["P"], pj["I"], pj["C"], pj["O"], pj["S"], pj["T"],
+                len(pj["numbers"]), pj["locators_status"], pj.get("pdf_checked") or "not checked against the PDF"]
+        picost_written[e["id"]] = vals
+        t.add(vals)
     t.finish()
     n_picost = t.row - 3
 
@@ -487,8 +495,9 @@ def main():
                                          "and the accuracy column on SRC, CLM and CVT."),
         ("Legend: Wording OK?", "OK (green), Edit (yellow), Split (blue), Drop (red). Question wording on QUE."),
         ("Legend: JP label", "Include (green), Exclude (red). Screening decision for a paper."),
-        ("PICOST", "Legacy values imported from the 2026-11-17 PICOST tab. No page, table, row or column locators were "
-                   "recorded, so numbers are not yet checked against the PDFs (locators status 'legacy-not-recorded'). "
+        ("PICOST", "Values imported from the 2026-11-17 PICOST tab and, on 2026-12-19, checked cell by cell against each paper "
+                   "and copied from the HAI sheet's PICOST tab; 'PDF checked (version used)' names the paper version. No page, table, "
+                   "row or column locators were recorded for the numbers (locators status 'legacy-not-recorded'). "
                    "Benchmark # equals the EVD id number."),
         ("SCREENING", "The 27 seed papers are all Include. JP will add Include/Exclude sets of dozens more PDFs; "
                       "the dropdown and colours already cover rows down to 500. The decision-model columns are empty until a model run."),
@@ -502,6 +511,14 @@ def main():
     os.makedirs(os.path.dirname(os.path.abspath(a.out)), exist_ok=True)
     wb.save(a.out)
     print("wrote %s" % a.out)
+    # safeguard 4 (LOG.md 2026-12-19): read the PICOST tab back from the saved file and compare every row, found by its EVD id, with what was written
+    from openpyxl import load_workbook
+    ws_back = load_workbook(a.out, read_only=True)["PICOST"]
+    back = {r[0]: list(r[:len(next(iter(picost_written.values()), []))]) for r in ws_back.iter_rows(min_row=3, values_only=True) if r and r[0]}
+    bad = [k for k, v in picost_written.items() if back.get(k) != v] + [k for k in back if k not in picost_written]
+    if bad:
+        sys.exit("PICOST read-back failed for %d row(s): %s" % (len(bad), ", ".join(map(str, bad[:10]))))
+    print("PICOST read-back: %d rows match by EVD id" % len(picost_written))
     print("rows: SRC %d QUE %d CLM %d EVD %d CVT %d PICOST %d SCREENING %d" % (
         n_src, len(by_type["QUE"]), len(by_type["CLM"]), n_evd, len(by_type["CVT"]),
         n_picost, n_src))

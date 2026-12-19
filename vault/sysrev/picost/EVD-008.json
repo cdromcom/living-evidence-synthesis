@@ -10,11 +10,12 @@
   "C": "GPT-3.5-turbo-0613 and GPT-4 (in-context learning, top-5 evidence); other MultiVerS variants; oracle conditions",
   "O": "MultiVerS top-20: macro-F1 0.52 vs GPT-4 0.45, GPT-3.5 0.38; micro-F1 0.59 vs GPT-4 0.65, GPT-3.5 0.57; N_ACC F1 0.43 vs GPT-4 0.09 (PDF Table 4)",
   "S": "NLP model benchmark (held-out evaluation)",
-  "T": "Not reported (paper 2024)",
+  "T": "GPT models evaluated Feb 2024; MultiVerS run date not reported; paper 2024",
   "numbers": [],
   "locators_status": "legacy-not-recorded",
-  "origin": "PICOST tab 2026-11-17 legacy",
+  "origin": "PICOST tab 2026-11-17 legacy; checked against the paper on 2026-12-19 and copied from the HAI sheet PICOST tab (version in pdf_checked)",
   "extraction_model": null,
   "verified_by": null,
-  "verified_on": null
+  "verified_on": null,
+  "pdf_checked": "Bioinformatics 2024;40(7):btae420 (original article; a correction, doi 10.1093/bioinformatics/btag924, exists and was not checked)"
 }

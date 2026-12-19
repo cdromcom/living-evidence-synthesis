@@ -26,6 +26,7 @@ PICOST means Population, Intervention, Comparator, Outcome, Study design, Timefr
 | `extraction_model` | string or null | Model that extracted the record. `null` for legacy records. |
 | `verified_by` | string or null | Person who checked every number against the PDF. `null` until verified. |
 | `verified_on` | string or null | Date of that check (`YYYY-MM-DD`). `null` until verified. |
+| `pdf_checked` | string | Added 2026-12-19: the paper version the P, I, C, O, S, T values were checked against (for example `arXiv 2410.22394v4`), and any value that could not be checked from the PDF. |
 
 ### `numbers[]` items
 
@@ -55,5 +56,9 @@ All 77 files were imported from the PICOST tab of the Google Sheet "LIVES - AAA 
 
 Known defects in the legacy source (copied as is; fix when re-extracting):
 
-- EVD-064, EVD-065, EVD-066: the O cell was pasted from the Woelfle et al. rows and does not describe those papers. Check O against the paper.
+- EVD-064, EVD-065, EVD-066: the O cell was pasted from the Woelfle et al. rows and does not describe those papers. Fixed on 2026-12-19 in the HAI sheet and here (`misc/evd-validation/LOG.md`).
 - EVD-014, EVD-050, EVD-065, EVD-066, EVD-075: the vault titles were corrected on 2026-11-24 (`misc/evd-validation/2026-11-24-renames.json`). The legacy sheet text and O cell can still carry the pre-correction numbers (for example 16.3% for EVD-014, now 11.0%).
+
+## 2026-12-19 update
+
+All 77 files now carry the P, I, C, O, S, T values of the HAI sheet's PICOST tab after every cell was checked against its paper (80 cells changed there, 12 could not be checked; `misc/evd-validation/LOG.md`). Files were matched by EVD number and citekey; EVD-045 and EVD-047 join their three rows with ` || ` as before. `numbers`, `locators_status` and the `verified_*` fields are unchanged. `pipeline/scripts/picost_guard.py check` checks an exported PICOST tab for values that belong to another paper.

@@ -6,7 +6,7 @@
   "source_id": "SRC-018",
   "finding": "Randomization sequence generation reported in only 9.7 percent and allocation concealment in 15.25 percent of RCTs",
   "P": "21,041 open-access human RCT full texts from PubMed (of 53,137), medicine; high-confidence subset",
-  "I": "GPT-4o-mini (Azure), zero-shot, one prompt per CONSORT criterion over full text (PDF->XML); 21 of 25 items; high-confidence only",
+  "I": "GPT-4o-mini (Azure), zero-shot, one prompt per CONSORT criterion over full text (PDF->XML); items 3b, 6b, 7b, 14b excluded after expert validation; high-confidence only",
   "C": "None",
   "O": "% RCTs reporting: randomization sequence generation 9.7%, allocation concealment 15.25%, protocol access 2.22%",
   "S": "Large-scale cross-sectional analysis (LLM-automated)",
@@ -47,8 +47,9 @@
     }
   ],
   "locators_status": "legacy-not-recorded",
-  "origin": "PICOST tab 2026-11-17 legacy",
+  "origin": "PICOST tab 2026-11-17 legacy; checked against the paper on 2026-12-19 and copied from the HAI sheet PICOST tab (version in pdf_checked)",
   "extraction_model": null,
   "verified_by": null,
-  "verified_on": null
+  "verified_on": null,
+  "pdf_checked": "medRxiv 10.1101/2025.03.06.25323528v1 (preprint, 7 Mar 2025)"
 }
