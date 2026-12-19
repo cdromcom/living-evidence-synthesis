@@ -1,0 +1,462 @@
+[
+ {
+  "citekey": "woelfleBenchmarkingHumanAICollaboration2024",
+  "evd": "16",
+  "evd_sheet_row": "17",
+  "version": "J Clin Epidemiol 2024;175:111533 (published version, CC BY)",
+  "source": "alphaXiv answer_pdf_queries on ORIX repository copy of the published PDF (https://orix.ost.ch/bitstreams/7c690422-b992-4807-bae0-9746f4ee192a/download), DOI 10.1016/j.jclinepi.2024.111533; Table 2 minus signs cross-checked in vault table-parser cache of the same PDF (p5)",
+  "fields": {
+   "P": {
+    "status": "ok",
+    "value": "PRISMA ratings: 27 items x 112 pediatric-surgery SRs/MAs (up to 3,024; Cullis et al.)",
+    "where": "p. 2 Sec 2.1; p. 7 Table 3 PRISMA header",
+    "note": ""
+   },
+   "I": {
+    "status": "ok",
+    "value": "Ensemble of 9 runs (2x Claude-3-Opus, 2x Claude-2, 1x GPT-4, 2x GPT-3.5, 2x Mixtral-8x22B); consistency threshold 5/9-9/9, temp 0",
+    "where": "p. 3 Sec 2.3.1(3); p. 5 Sec 2.3.2 (temp 0); p. 7 Sec 3.1.3",
+    "note": "Fig 3 caption (p. 4) says '12 LLM ratings per tool', inconsistent with the nine assessments stated in the text; cell follows the text."
+   },
+   "C": {
+    "status": "ok",
+    "value": "Human consensus of 2 raters (reference); deferred items go to humans",
+    "where": "p. 2 Sec 2.1; p. 4 Sec 2.3.1(3)",
+    "note": ""
+   },
+   "O": {
+    "status": "ok",
+    "value": "PRISMA kappa 0.59 (5/9, 4% deferred) to 0.77 (9/9, 74% deferred); accuracy 75-88%",
+    "where": "p. 7 Table 3 PRISMA rows (3) 5/9 and 9/9; p. 1 Abstract",
+    "note": "Table 3: 5/9 kappa 0.59, 2180/2899 (75%), deferred 125/3024 (4%); 9/9 kappa 0.77, 679/776 (88%), deferred 2248/3024 (74%)."
+   },
+   "S": {
+    "status": "ok",
+    "value": "Cross-sectional benchmark (consistency-based LLM ensemble)",
+    "where": "p. 1 Abstract; p. 3 Sec 2.3",
+    "note": "Design label is the review's classification; the paper describes a benchmark of LLMs against existing human ratings."
+   },
+   "T": {
+    "status": "changed",
+    "value": "Models queried Aug 2023-Apr 2024 (GPT-3.5 Aug 7, 2023; Claude-2, GPT-4 Sep 2023; Claude-3-Opus, Mixtral-8x22B Apr 2024); data period of rated SRs/RCTs not reported in main text (paper 2024)",
+    "where": "p. 3, Table 1 (time of queries); pp. 2, 9-10 Methods/Limitations searched for data period",
+    "note": "Paper does report run dates (Table 1). Publication period of the 112 SRs and 56 RCTs is not given in the main text; supplement not accessible, so not checked there."
+   }
+  },
+  "evd_text_issue": ""
+ },
+ {
+  "citekey": "woelfleBenchmarkingHumanAICollaboration2024",
+  "evd": "32",
+  "evd_sheet_row": "33",
+  "version": "J Clin Epidemiol 2024;175:111533 (published version, CC BY)",
+  "source": "alphaXiv answer_pdf_queries on ORIX repository copy of the published PDF (https://orix.ost.ch/bitstreams/7c690422-b992-4807-bae0-9746f4ee192a/download), DOI 10.1016/j.jclinepi.2024.111533; Table 2 minus signs cross-checked in vault table-parser cache of the same PDF (p5)",
+  "fields": {
+   "P": {
+    "status": "ok",
+    "value": "112 SRs/MAs in pediatric surgery (Cullis et al.) for PRISMA/AMSTAR; 56 RCTs from PragMeta for PRECIS-2",
+    "where": "p. 2 Sec 2.1",
+    "note": ""
+   },
+   "I": {
+    "status": "ok",
+    "value": "Claude-3-Opus (PNG pages), Claude-2, GPT-4-32k-0613, GPT-3.5-turbo-16k-0613, Mixtral-8x22B; extract-quote-rate prompt, temp 0; API cost logged",
+    "where": "p. 2 Sec 2.2; p. 3 Table 1; p. 5 Sec 2.3.2 (temp 0); p. 8 Sec 3.3",
+    "note": ""
+   },
+   "C": {
+    "status": "ok",
+    "value": "Other LLMs (cost comparison)",
+    "where": "p. 3 Table 1; p. 8 Sec 3.3",
+    "note": ""
+   },
+   "O": {
+    "status": "ok",
+    "value": "Median cost per 100 papers: GPT-4 $115.00 vs Mixtral-8x22B $1.20 (~96x); Claude-3-Opus $40, Claude-2 $19, GPT-3.5 $6",
+    "where": "p. 3 Table 1 (median cost per publication); p. 8 Sec 3.3",
+    "note": "Text gives per-100-paper medians only for Mixtral ($1.20) and GPT-4 ($115.00); $40, $19 and $6 are Table 1 per-publication medians ($0.40, $0.19, $0.06) x 100. 115/1.20 = 95.8."
+   },
+   "S": {
+    "status": "ok",
+    "value": "Cross-sectional benchmark (efficiency logging)",
+    "where": "p. 3 Sec 2.3",
+    "note": "Design label is the review's classification; the paper describes a benchmark of LLMs against existing human ratings."
+   },
+   "T": {
+    "status": "ok",
+    "value": "Models queried Aug 2023-Apr 2024 (GPT-4 Sep 2023) (paper 2024)",
+    "where": "p. 3 Table 1",
+    "note": "Supported by Table 1 (GPT-3.5 Aug 7, 2023; Claude-2, GPT-4 Sep 2023; Claude-3-Opus, Mixtral Apr 2024). Data period of rated papers not in main text."
+   }
+  },
+  "evd_text_issue": "Per-100-paper costs for Claude-3-Opus ($40) and GPT-3.5 ($6) are derived from Table 1 per-publication medians, not stated as such in the text; values are consistent."
+ },
+ {
+  "citekey": "woelfleBenchmarkingHumanAICollaboration2024",
+  "evd": "43",
+  "evd_sheet_row": "44",
+  "version": "J Clin Epidemiol 2024;175:111533 (published version, CC BY)",
+  "source": "alphaXiv answer_pdf_queries on ORIX repository copy of the published PDF (https://orix.ost.ch/bitstreams/7c690422-b992-4807-bae0-9746f4ee192a/download), DOI 10.1016/j.jclinepi.2024.111533; Table 2 minus signs cross-checked in vault table-parser cache of the same PDF (p5)",
+  "fields": {
+   "P": {
+    "status": "ok",
+    "value": "112 SRs/MAs in pediatric surgery (Cullis et al.) for PRISMA/AMSTAR; 56 RCTs from PragMeta for PRECIS-2",
+    "where": "p. 2 Sec 2.1",
+    "note": ""
+   },
+   "I": {
+    "status": "ok",
+    "value": "None (human inter-rater reliability of the reference standard)",
+    "where": "p. 5 Sec 2.3.2; p. 8 Sec 3.2",
+    "note": ""
+   },
+   "C": {
+    "status": "changed",
+    "value": "Human rater 1 vs human rater 2 (PRISMA/AMSTAR: British pediatric surgeons; PRECIS-2: systematic reviewer/metaresearcher vs MSc epi student or clinical epidemiologist)",
+    "where": "p. 2 Sec 2.1",
+    "note": "PDF: PRECIS-2 rater 1 was an experienced systematic reviewer and metaresearcher (not described as a 'PRECIS-2 reviewer'); rater 2 was one of 2 MSc epidemiology students trained in PRECIS-2 or a senior clinical epidemiologist."
+   },
+   "O": {
+    "status": "ok",
+    "value": "Human IRR: PRISMA 91%, kappa 0.84; AMSTAR 88%, kappa 0.77; PRECIS-2 57%, weighted kappa 0.29",
+    "where": "p. 5 Table 2 Reliability columns (Human Rater 1 rows); p. 8 Sec 3.2",
+    "note": "PRISMA 2384/2619 and AMSTAR 936/1067 ratings (rater-2 ratings missing for 15 publications, footnote a); PRECIS-2 288/504."
+   },
+   "S": {
+    "status": "ok",
+    "value": "Secondary analysis of existing human ratings",
+    "where": "p. 2 Sec 2.1; p. 10 Acknowledgments",
+    "note": ""
+   },
+   "T": {
+    "status": "changed",
+    "value": "Human ratings from existing datasets (Cullis et al.; PragMeta); rating dates and data period not reported in main text; LLMs queried Aug 2023-Apr 2024 (paper 2024)",
+    "where": "p. 2 Sec 2.1; p. 3 Table 1; pp. 9-10 Limitations",
+    "note": "Old cell took the dates from another EVD, not from the PDF; now sourced to Table 1. Data period not in main text; supplement not checked."
+   }
+  },
+  "evd_text_issue": "'As the tools got harder' is the paper's interpretation (p. 9: decreasing IRR 'may also be reflected' by increasing complexity), not a tested result."
+ },
+ {
+  "citekey": "woelfleBenchmarkingHumanAICollaboration2024",
+  "evd": "45",
+  "evd_sheet_row": "46",
+  "version": "J Clin Epidemiol 2024;175:111533 (published version, CC BY)",
+  "source": "alphaXiv answer_pdf_queries on ORIX repository copy of the published PDF (https://orix.ost.ch/bitstreams/7c690422-b992-4807-bae0-9746f4ee192a/download), DOI 10.1016/j.jclinepi.2024.111533; Table 2 minus signs cross-checked in vault table-parser cache of the same PDF (p5)",
+  "fields": {
+   "P": {
+    "status": "ok",
+    "value": "PRISMA ratings (27 items x 112 pediatric-surgery SRs; up to 3,024), Cullis et al.",
+    "where": "p. 2 Sec 2.1; p. 7 Table 3 PRISMA header",
+    "note": ""
+   },
+   "I": {
+    "status": "ok",
+    "value": "Human-AI collaboration: human rater 1 + Claude-2 (extract-quote-rate prompt, temp 0); disagreements deferred",
+    "where": "p. 4-5 Sec 2.3.1(4); p. 5 Sec 2.3.2 (temp 0); p. 8 Sec 3.3",
+    "note": ""
+   },
+   "C": {
+    "status": "ok",
+    "value": "Human rater 1 alone (89%, kappa 0.81); other human+LLM pairs; human consensus as reference",
+    "where": "p. 5 Table 2 (Human Rater 1 PRISMA: 0.81, 89%); p. 7 Table 3",
+    "note": ""
+   },
+   "O": {
+    "status": "ok",
+    "value": "Human+Claude-2: kappa 0.92, acc 96%, 35% deferred vs human rater 1 alone 0.81; combined LLMs (9/9) 0.77; human+Mixtral also 0.92 (PDF Table 3)",
+    "where": "p. 7 Table 3 PRISMA rows (4) and (3) 9/9; p. 5 Table 2 for human rater 1",
+    "note": "Table 3: Human Rater 1 & Claude-2 0.92 (0.90-0.94), 1883/1970 (96%), deferred 1054/3024 (35%); & Mixtral 0.92 (0.89-0.94). Human-alone value comes from Table 2, not Table 3."
+   },
+   "S": {
+    "status": "ok",
+    "value": "Cross-sectional benchmark (simulated human-AI collaboration)",
+    "where": "p. 4-5 Sec 2.3.1(4)",
+    "note": "Design label is the review's classification; the paper describes a benchmark of LLMs against existing human ratings."
+   },
+   "T": {
+    "status": "changed",
+    "value": "Models queried Aug 2023-Apr 2024 (GPT-3.5 Aug 7, 2023; Claude-2, GPT-4 Sep 2023; Claude-3-Opus, Mixtral-8x22B Apr 2024); data period of rated SRs/RCTs not reported in main text (paper 2024)",
+    "where": "p. 3, Table 1 (time of queries); pp. 2, 9-10 Methods/Limitations searched for data period",
+    "note": "Paper does report run dates (Table 1). Publication period of the 112 SRs and 56 RCTs is not given in the main text; supplement not accessible, so not checked there."
+   }
+  },
+  "evd_text_issue": "Claude-2 ties Human+Mixtral-8x22B on kappa (0.92); Claude-2 is top on accuracy (96%). Paper inconsistency: Mixtral pair row is not bold in Table 3 though p. 8 lists it among significantly better pairs."
+ },
+ {
+  "citekey": "woelfleBenchmarkingHumanAICollaboration2024",
+  "evd": "45 (cont.)",
+  "evd_sheet_row": "47",
+  "version": "J Clin Epidemiol 2024;175:111533 (published version, CC BY)",
+  "source": "alphaXiv answer_pdf_queries on ORIX repository copy of the published PDF (https://orix.ost.ch/bitstreams/7c690422-b992-4807-bae0-9746f4ee192a/download), DOI 10.1016/j.jclinepi.2024.111533; Table 2 minus signs cross-checked in vault table-parser cache of the same PDF (p5)",
+  "fields": {
+   "P": {
+    "status": "ok",
+    "value": "AMSTAR ratings (11 items x 112 pediatric-surgery SRs; up to 1,232), Cullis et al.",
+    "where": "p. 2 Sec 2.1; p. 7 Table 3 AMSTAR header",
+    "note": ""
+   },
+   "I": {
+    "status": "ok",
+    "value": "Human-AI collaboration: human rater 1 + GPT-3.5-turbo-16k-0613 (extract-quote-rate prompt, temp 0); disagreements deferred",
+    "where": "p. 3 Table 1; pp. 4-5 Sec 2.3.1(4); p. 5 Sec 2.3.2",
+    "note": ""
+   },
+   "C": {
+    "status": "ok",
+    "value": "Human rater 1 alone (89%, kappa 0.80); other human+LLM pairs; human consensus as reference",
+    "where": "p. 5 Table 2 (Human Rater 1 AMSTAR: 0.80, 89%); p. 7 Table 3",
+    "note": ""
+   },
+   "O": {
+    "status": "ok",
+    "value": "Human+GPT-3.5: kappa 0.93, acc 96%, 52% deferred vs human rater 1 alone 0.80; combined LLMs (9/9) 0.82 (PDF Table 3)",
+    "where": "p. 7 Table 3 AMSTAR rows (4) GPT-3.5 and (3) 9/9; p. 5 Table 2",
+    "note": "Table 3: Human Rater 1 & GPT-3.5 0.93 (0.90-0.96), 563/587 (96%), deferred 645/1232 (52%); combined 9/9 0.82 (0.75-0.89)."
+   },
+   "S": {
+    "status": "ok",
+    "value": "Cross-sectional benchmark (simulated human-AI collaboration)",
+    "where": "pp. 4-5 Sec 2.3.1(4)",
+    "note": "Design label is the review's classification; the paper describes a benchmark of LLMs against existing human ratings."
+   },
+   "T": {
+    "status": "changed",
+    "value": "Models queried Aug 2023-Apr 2024 (GPT-3.5 Aug 7, 2023; Claude-2, GPT-4 Sep 2023; Claude-3-Opus, Mixtral-8x22B Apr 2024); data period of rated SRs/RCTs not reported in main text (paper 2024)",
+    "where": "p. 3, Table 1 (time of queries); pp. 2, 9-10 Methods/Limitations searched for data period",
+    "note": "Paper does report run dates (Table 1). Publication period of the 112 SRs and 56 RCTs is not given in the main text; supplement not accessible, so not checked there."
+   }
+  },
+  "evd_text_issue": "Paper contradicts itself: p. 8 text and abstract give the AMSTAR human-AI range as 91% (GPT-4) to 95% (Claude-3-Opus), but Table 3 shows Human+GPT-3.5 at 96% (563/587). The EVD follows Table 3."
+ },
+ {
+  "citekey": "woelfleBenchmarkingHumanAICollaboration2024",
+  "evd": "45 (cont.)",
+  "evd_sheet_row": "48",
+  "version": "J Clin Epidemiol 2024;175:111533 (published version, CC BY)",
+  "source": "alphaXiv answer_pdf_queries on ORIX repository copy of the published PDF (https://orix.ost.ch/bitstreams/7c690422-b992-4807-bae0-9746f4ee192a/download), DOI 10.1016/j.jclinepi.2024.111533; Table 2 minus signs cross-checked in vault table-parser cache of the same PDF (p5)",
+  "fields": {
+   "P": {
+    "status": "ok",
+    "value": "PRECIS-2 ratings (9 domains x 56 RCTs from PragMeta; up to 504)",
+    "where": "p. 2 Sec 2.1; p. 7 Table 3 PRECIS-2 header",
+    "note": ""
+   },
+   "I": {
+    "status": "ok",
+    "value": "Human-AI collaboration: human rater 1 + Claude-3-Opus (page images, temp 0); disagreements deferred",
+    "where": "p. 2 Sec 2.2 (PNG pages); pp. 4-5 Sec 2.3.1(4); p. 5 Sec 2.3.2 (temp 0)",
+    "note": ""
+   },
+   "C": {
+    "status": "ok",
+    "value": "Human rater 1 alone (75%, weighted kappa 0.57); other human+LLM pairs; human consensus as reference",
+    "where": "p. 5 Table 2 (Human Rater 1 PRECIS-2: 0.57, 75%); p. 7 Table 3",
+    "note": ""
+   },
+   "O": {
+    "status": "ok",
+    "value": "Human+Claude-3-Opus: weighted kappa 0.73, acc 83%, 75% deferred vs human rater 1 alone 0.57 (n.s.); combined LLMs (9/9) 0.49 (PDF Table 3)",
+    "where": "p. 7 Table 3 PRECIS-2 rows (4) Claude-3-Opus and (3) 9/9; p. 8 Sec 3.1.4",
+    "note": "Table 3: 0.73 (0.62-0.83), 106/127 (83%), deferred 377/504 (75%); CI overlaps human 0.48-0.65 (n.s.; p. 8 says only rater 2 + GPT-3.5 was significant). Combined 9/9 0.49 (0.20-0.73) at 88% deferred."
+   },
+   "S": {
+    "status": "ok",
+    "value": "Cross-sectional benchmark (simulated human-AI collaboration)",
+    "where": "pp. 4-5 Sec 2.3.1(4)",
+    "note": "Design label is the review's classification; the paper describes a benchmark of LLMs against existing human ratings."
+   },
+   "T": {
+    "status": "changed",
+    "value": "Models queried Aug 2023-Apr 2024 (GPT-3.5 Aug 7, 2023; Claude-2, GPT-4 Sep 2023; Claude-3-Opus, Mixtral-8x22B Apr 2024); data period of rated SRs/RCTs not reported in main text (paper 2024)",
+    "where": "p. 3, Table 1 (time of queries); pp. 2, 9-10 Methods/Limitations searched for data period",
+    "note": "Paper does report run dates (Table 1). Publication period of the 112 SRs and 56 RCTs is not given in the main text; supplement not accessible, so not checked there."
+   }
+  },
+  "evd_text_issue": ""
+ },
+ {
+  "citekey": "woelfleBenchmarkingHumanAICollaboration2024",
+  "evd": "47",
+  "evd_sheet_row": "50",
+  "version": "J Clin Epidemiol 2024;175:111533 (published version, CC BY)",
+  "source": "alphaXiv answer_pdf_queries on ORIX repository copy of the published PDF (https://orix.ost.ch/bitstreams/7c690422-b992-4807-bae0-9746f4ee192a/download), DOI 10.1016/j.jclinepi.2024.111533; Table 2 minus signs cross-checked in vault table-parser cache of the same PDF (p5)",
+  "fields": {
+   "P": {
+    "status": "ok",
+    "value": "112 SRs/MAs in pediatric surgery (Cullis et al.); PRISMA 27 items",
+    "where": "p. 2 Sec 2.1",
+    "note": ""
+   },
+   "I": {
+    "status": "changed",
+    "value": "Claude-3-Opus (PNG pages), Claude-2, GPT-4-32k-0613, GPT-3.5-turbo-16k-0613, Mixtral-8x22B; extract-quote-rate prompt, temp 0; zero-shot, run twice (GPT-4 2nd run on 25% only)",
+    "where": "p. 2 Sec 2.2; p. 3 Table 1; p. 5 Sec 2.3.2 (duplicate runs, temp 0); p. 6 Box 1; p. 8 Sec 3.3 (quote instruction)",
+    "note": "'2 runs' was too broad: the second GPT-4 run covered only 25% of publications (p. 5). 'Zero-shot' is not the paper's word; Box 1 prompt gives briefings but no worked examples; full templates are in the supplement (not checked)."
+   },
+   "C": {
+    "status": "ok",
+    "value": "Human rater 1 (89%, kappa 0.81); human consensus of 2 raters as reference",
+    "where": "p. 5 Table 2 Human Rater 1 row (PRISMA); p. 2 Sec 2.1",
+    "note": "Table 2: 0.81, 2686/3024 (89%)."
+   },
+   "O": {
+    "status": "ok",
+    "value": "PRISMA accuracy 63% (GPT-3.5) to 70% (Claude-3-Opus/Claude-2); kappa 0.40-0.51 vs human 89%",
+    "where": "p. 5 Table 2 PRISMA rows (2); p. 6 Sec 3.1.2; p. 1 Abstract",
+    "note": "Table 2: GPT-3.5 0.40, 1868/2943 (63%); Claude-3-Opus 0.51, 2073/2943 (70%); Claude-2 0.51, 2116/3024 (70%)."
+   },
+   "S": {
+    "status": "ok",
+    "value": "Cross-sectional benchmark (individual zero-shot LLMs)",
+    "where": "p. 3 Sec 2.3.1(2)",
+    "note": "Design label is the review's classification; the paper describes a benchmark of LLMs against existing human ratings."
+   },
+   "T": {
+    "status": "changed",
+    "value": "Models queried Aug 2023-Apr 2024 (GPT-3.5 Aug 7, 2023; Claude-2, GPT-4 Sep 2023; Claude-3-Opus, Mixtral-8x22B Apr 2024); data period of rated SRs/RCTs not reported in main text (paper 2024)",
+    "where": "p. 3, Table 1 (time of queries); pp. 2, 9-10 Methods/Limitations searched for data period",
+    "note": "Old cell took the dates from another EVD, not from the PDF; now sourced to Table 1. Data period not in main text; supplement not checked."
+   }
+  },
+  "evd_text_issue": "'Zero-shot' is not a term used in the paper (Box 1 prompt has briefings but no examples)."
+ },
+ {
+  "citekey": "woelfleBenchmarkingHumanAICollaboration2024",
+  "evd": "47 (cont.)",
+  "evd_sheet_row": "51",
+  "version": "J Clin Epidemiol 2024;175:111533 (published version, CC BY)",
+  "source": "alphaXiv answer_pdf_queries on ORIX repository copy of the published PDF (https://orix.ost.ch/bitstreams/7c690422-b992-4807-bae0-9746f4ee192a/download), DOI 10.1016/j.jclinepi.2024.111533; Table 2 minus signs cross-checked in vault table-parser cache of the same PDF (p5)",
+  "fields": {
+   "P": {
+    "status": "ok",
+    "value": "112 SRs/MAs in pediatric surgery (Cullis et al.); AMSTAR 11 items",
+    "where": "p. 2 Sec 2.1",
+    "note": ""
+   },
+   "I": {
+    "status": "changed",
+    "value": "Claude-3-Opus (PNG pages), Claude-2, GPT-4-32k-0613, GPT-3.5-turbo-16k-0613, Mixtral-8x22B; extract-quote-rate prompt, temp 0; zero-shot, run twice (GPT-4 2nd run on 25% only)",
+    "where": "p. 2 Sec 2.2; p. 3 Table 1; p. 5 Sec 2.3.2 (duplicate runs, temp 0); p. 6 Box 1; p. 8 Sec 3.3 (quote instruction)",
+    "note": "'2 runs' was too broad: the second GPT-4 run covered only 25% of publications (p. 5). 'Zero-shot' is not the paper's word; Box 1 prompt gives briefings but no worked examples; full templates are in the supplement (not checked)."
+   },
+   "C": {
+    "status": "ok",
+    "value": "Human rater 1 (89%, kappa 0.80); human consensus of 2 raters as reference",
+    "where": "p. 5 Table 2 Human Rater 1 row (AMSTAR); p. 2 Sec 2.1",
+    "note": "Table 2: 0.80, 1096/1232 (89%)."
+   },
+   "O": {
+    "status": "ok",
+    "value": "AMSTAR accuracy 53% (GPT-3.5) to 74% (Claude-3-Opus); kappa 0.27-0.56 vs human 89%",
+    "where": "p. 5 Table 2 AMSTAR rows (2); p. 6 Sec 3.1.2; p. 1 Abstract",
+    "note": "Table 2: GPT-3.5 0.27, 652/1232 (53%); Claude-3-Opus 0.56, 888/1199 (74%)."
+   },
+   "S": {
+    "status": "ok",
+    "value": "Cross-sectional benchmark (individual zero-shot LLMs)",
+    "where": "p. 3 Sec 2.3.1(2)",
+    "note": "Design label is the review's classification; the paper describes a benchmark of LLMs against existing human ratings."
+   },
+   "T": {
+    "status": "changed",
+    "value": "Models queried Aug 2023-Apr 2024 (GPT-3.5 Aug 7, 2023; Claude-2, GPT-4 Sep 2023; Claude-3-Opus, Mixtral-8x22B Apr 2024); data period of rated SRs/RCTs not reported in main text (paper 2024)",
+    "where": "p. 3, Table 1 (time of queries); pp. 2, 9-10 Methods/Limitations searched for data period",
+    "note": "Old cell took the dates from another EVD, not from the PDF; now sourced to Table 1. Data period not in main text; supplement not checked."
+   }
+  },
+  "evd_text_issue": "'Zero-shot' is not a term used in the paper (Box 1 prompt has briefings but no examples)."
+ },
+ {
+  "citekey": "woelfleBenchmarkingHumanAICollaboration2024",
+  "evd": "47 (cont.)",
+  "evd_sheet_row": "52",
+  "version": "J Clin Epidemiol 2024;175:111533 (published version, CC BY)",
+  "source": "alphaXiv answer_pdf_queries on ORIX repository copy of the published PDF (https://orix.ost.ch/bitstreams/7c690422-b992-4807-bae0-9746f4ee192a/download), DOI 10.1016/j.jclinepi.2024.111533; Table 2 minus signs cross-checked in vault table-parser cache of the same PDF (p5)",
+  "fields": {
+   "P": {
+    "status": "ok",
+    "value": "56 RCTs from PragMeta database; PRECIS-2 9 domains",
+    "where": "p. 2 Sec 2.1",
+    "note": ""
+   },
+   "I": {
+    "status": "changed",
+    "value": "Claude-3-Opus (PNG pages), Claude-2, GPT-4-32k-0613, GPT-3.5-turbo-16k-0613, Mixtral-8x22B; extract-quote-rate prompt, temp 0; zero-shot, run twice (GPT-4 2nd run on 25% only)",
+    "where": "p. 2 Sec 2.2; p. 3 Table 1; p. 5 Sec 2.3.2 (duplicate runs, temp 0); p. 6 Box 1; p. 8 Sec 3.3 (quote instruction)",
+    "note": "'2 runs' was too broad: the second GPT-4 run covered only 25% of publications (p. 5). 'Zero-shot' is not the paper's word; Box 1 prompt gives briefings but no worked examples; full templates are in the supplement (not checked)."
+   },
+   "C": {
+    "status": "ok",
+    "value": "Human rater 1 (75%, weighted kappa 0.57); human consensus of 2 raters as reference",
+    "where": "p. 5 Table 2 Human Rater 1 row (PRECIS-2); p. 2 Sec 2.1",
+    "note": "Table 2: weighted 0.57, 379/504 (75%)."
+   },
+   "O": {
+    "status": "ok",
+    "value": "PRECIS-2 accuracy 38% (GPT-4) to 55% (GPT-3.5); weighted kappa 0.01-0.12 vs human 75%",
+    "where": "p. 5 Table 2 PRECIS-2 rows (2); p. 6 Sec 3.1.2; p. 1 Abstract",
+    "note": "Table 2: GPT-4 0.02, 193/504 (38%); GPT-3.5 0.04, 265/486 (55%); Claude-2 0.01 (lowest); Claude-3-Opus 0.12 (highest). Point estimates are positive; only CI lower bounds are negative (checked in parser cache, minus glyph present only in CIs)."
+   },
+   "S": {
+    "status": "ok",
+    "value": "Cross-sectional benchmark (individual zero-shot LLMs)",
+    "where": "p. 3 Sec 2.3.1(2)",
+    "note": "Design label is the review's classification; the paper describes a benchmark of LLMs against existing human ratings."
+   },
+   "T": {
+    "status": "changed",
+    "value": "Models queried Aug 2023-Apr 2024 (GPT-3.5 Aug 7, 2023; Claude-2, GPT-4 Sep 2023; Claude-3-Opus, Mixtral-8x22B Apr 2024); data period of rated SRs/RCTs not reported in main text (paper 2024)",
+    "where": "p. 3, Table 1 (time of queries); pp. 2, 9-10 Methods/Limitations searched for data period",
+    "note": "Old cell took the dates from another EVD, not from the PDF; now sourced to Table 1. Data period not in main text; supplement not checked."
+   }
+  },
+  "evd_text_issue": "'Zero-shot' is not a term used in the paper (Box 1 prompt has briefings but no examples)."
+ },
+ {
+  "citekey": "woelfleBenchmarkingHumanAICollaboration2024",
+  "evd": "60",
+  "evd_sheet_row": "65",
+  "version": "J Clin Epidemiol 2024;175:111533 (published version, CC BY)",
+  "source": "alphaXiv answer_pdf_queries on ORIX repository copy of the published PDF (https://orix.ost.ch/bitstreams/7c690422-b992-4807-bae0-9746f4ee192a/download), DOI 10.1016/j.jclinepi.2024.111533; Table 2 minus signs cross-checked in vault table-parser cache of the same PDF (p5)",
+  "fields": {
+   "P": {
+    "status": "ok",
+    "value": "112 SRs/MAs in pediatric surgery (Cullis et al.) for PRISMA/AMSTAR; 56 RCTs from PragMeta for PRECIS-2",
+    "where": "p. 2 Sec 2.1",
+    "note": ""
+   },
+   "I": {
+    "status": "ok",
+    "value": "Claude-3-Opus (PNG pages), Claude-2, GPT-4-32k-0613, GPT-3.5-turbo-16k-0613, Mixtral-8x22B; extract-quote-rate prompt, temp 0; asked to extract 1-3 quotes per item",
+    "where": "p. 3 Table 1; p. 5 Sec 2.3.2; p. 8 Sec 3.3 ('extract 1-3 relevant quotes')",
+    "note": ""
+   },
+   "C": {
+    "status": "ok",
+    "value": "Source publication full text (string similarity)",
+    "where": "p. 5 Sec 2.3.3 (rapidfuzz/parasail); p. 8 Sec 3.3",
+    "note": ""
+   },
+   "O": {
+    "status": "changed",
+    "value": "Median quote similarity to original full text 99% (one overall figure, all tools); some quotes shortened/rephrased; Claude-3-Opus, Claude-2, Mixtral sometimes quoted prompt briefings",
+    "where": "p. 8 Sec 3.3",
+    "note": "PDF reports the 99% once overall, not separately for PRISMA, AMSTAR and PRECIS-2 (old cell's parenthesis implied per-tool values). Briefing quotes: Claude-3-Opus, Claude-2 and Mixtral-8x22B sometimes; GPT-4 and GPT-3.5 rarely."
+   },
+   "S": {
+    "status": "ok",
+    "value": "Cross-sectional benchmark (quote fidelity)",
+    "where": "p. 8 Sec 3.3",
+    "note": "Design label is the review's classification; the paper describes a benchmark of LLMs against existing human ratings."
+   },
+   "T": {
+    "status": "changed",
+    "value": "Models queried Aug 2023-Apr 2024 (GPT-3.5 Aug 7, 2023; Claude-2, GPT-4 Sep 2023; Claude-3-Opus, Mixtral-8x22B Apr 2024); data period of rated SRs/RCTs not reported in main text (paper 2024)",
+    "where": "p. 3, Table 1 (time of queries); pp. 2, 9-10 Methods/Limitations searched for data period",
+    "note": "Old cell took the dates from another EVD, not from the PDF; now sourced to Table 1. Data period not in main text; supplement not checked."
+   }
+  },
+  "evd_text_issue": "The 99% median is one overall figure across all tools and LLMs, not a PRISMA-specific result; per-tool quote medians are not in the main text."
+ }
+]

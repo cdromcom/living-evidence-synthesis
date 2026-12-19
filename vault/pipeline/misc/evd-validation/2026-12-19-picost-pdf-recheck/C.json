@@ -1,0 +1,830 @@
+[
+ {
+  "citekey": "srinivasanEvaluatingReportingQuality2025a",
+  "evd": "17",
+  "evd_sheet_row": "18",
+  "version": "medRxiv 10.1101/2025.03.06.25323528v1 (preprint, 7 Mar 2025)",
+  "source": "alphaXiv answer_pdf_queries, id 10.1101/2025.03.06.25323528 (v1 PDF)",
+  "fields": {
+   "P": {
+    "status": "ok",
+    "value": "21,041 open-access RCTs from PubMed, stratified by Scimago medical discipline",
+    "where": "p. 3 Sec 3.1; p. 4 Sec 3.5 (Scimago categories)",
+    "note": ""
+   },
+   "I": {
+    "status": "changed",
+    "value": "GPT-4o-mini (Azure), zero-shot, one prompt per CONSORT criterion over full text (PDF->XML); items 3b, 6b, 7b, 14b excluded after expert validation; high-confidence only",
+    "where": "p. 4 Sec 3.2; p. 5 Sec 4.2",
+    "note": "'21 of 25 items' is not in v1: v1 says only that four items (7b, 3b, 6b, 14b) were excluded (p. 5, Sec 4.2); Table S1/S4 list 30+ sub-items. '21 CONSORT items' comes from the published JAMA version."
+   },
+   "C": {
+    "status": "ok",
+    "value": "None (between-discipline comparison)",
+    "where": "p. 6 Sec 4.3.3",
+    "note": ""
+   },
+   "O": {
+    "status": "ok",
+    "value": "Mean % CONSORT items reported: urology/nephrology 63.35% (highest) to pharmacology 35.16% (lowest); radiology 40.46%",
+    "where": "p. 6 Sec 4.3.3; Fig 2C caption; Table S3 caption (S-4)",
+    "note": ""
+   },
+   "S": {
+    "status": "ok",
+    "value": "Large-scale cross-sectional analysis (LLM-automated)",
+    "where": "p. 4 Sec 3.5",
+    "note": "Paper calls it 'large-scale analysis'; published version labels it a systematic review."
+   },
+   "T": {
+    "status": "ok",
+    "value": "RCTs 1966-2024, full interval (paper 2025)",
+    "where": "p. 3 Sec 3.1; S-3 Step 1 (PubMed query 1966/01/01-2024/12/31)",
+    "note": "No model run or download dates given in v1 (methods, results, supplement searched)."
+   }
+  },
+  "evd_text_issue": ""
+ },
+ {
+  "citekey": "srinivasanEvaluatingReportingQuality2025a",
+  "evd": "42",
+  "evd_sheet_row": "43",
+  "version": "medRxiv 10.1101/2025.03.06.25323528v1 (preprint, 7 Mar 2025)",
+  "source": "alphaXiv answer_pdf_queries, id 10.1101/2025.03.06.25323528 (v1 PDF)",
+  "fields": {
+   "P": {
+    "status": "ok",
+    "value": "CONSORT-TM corpus: 50 RCT publications, sentence-level annotations (Kilicoglu et al. 2021)",
+    "where": "p. 3 Sec 3.1",
+    "note": ""
+   },
+   "I": {
+    "status": "ok",
+    "value": "GPT-4o-mini zero-shot, one JSON prompt per CONSORT criterion over full text; also GPT-4-turbo, GPT-4o",
+    "where": "p. 4 Sec 3.2; Table 1 p. 5",
+    "note": ""
+   },
+   "C": {
+    "status": "ok",
+    "value": "Prior SOTA Lan Jiang et al. 2024 (F1 0.51); GPT-4-turbo, GPT-4o",
+    "where": "p. 5 Table 1",
+    "note": "Sec 4.1 text attributes the prior SOTA to Damen et al. 2023 but Table 1 row is Lan Jiang et al. (F1 0.51)."
+   },
+   "O": {
+    "status": "ok",
+    "value": "F1: GPT-4o-mini 0.85 (acc 0.81, precision 0.96, recall 0.77) vs prior SOTA 0.51; GPT-4-turbo 0.89, GPT-4o 0.85",
+    "where": "p. 5 Table 1",
+    "note": ""
+   },
+   "S": {
+    "status": "ok",
+    "value": "Zero-shot LLM benchmark + expert validation",
+    "where": "p. 4 Sec 3.3; p. 5 Sec 4.2",
+    "note": ""
+   },
+   "T": {
+    "status": "ok",
+    "value": "Not reported (paper 2025)",
+    "where": "Methods/results/supplement searched",
+    "note": "No run dates in v1."
+   }
+  },
+  "evd_text_issue": ""
+ },
+ {
+  "citekey": "srinivasanEvaluatingReportingQuality2025a",
+  "evd": "71",
+  "evd_sheet_row": "76",
+  "version": "medRxiv 10.1101/2025.03.06.25323528v1 (preprint, 7 Mar 2025)",
+  "source": "alphaXiv answer_pdf_queries, id 10.1101/2025.03.06.25323528 (v1 PDF)",
+  "fields": {
+   "P": {
+    "status": "ok",
+    "value": "21,041 open-access human RCT full texts from PubMed (of 53,137), medicine; high-confidence subset; periods n=2,771/1,969/3,765/10,447",
+    "where": "p. 3 Sec 3.1; p. 5 Sec 4.2",
+    "note": "Period n values (2,771/1,969/3,765/10,447) sum to 18,952, not 21,041, as printed in the paper."
+   },
+   "I": {
+    "status": "changed",
+    "value": "GPT-4o-mini (Azure), zero-shot, one prompt per CONSORT criterion over full text (PDF->XML); items 3b, 6b, 7b, 14b excluded after expert validation; high-confidence only",
+    "where": "p. 4 Sec 3.2; p. 5 Sec 4.2",
+    "note": "'21 of 25 items' is not in v1: v1 says only that four items (7b, 3b, 6b, 14b) were excluded (p. 5, Sec 4.2); Table S1/S4 list 30+ sub-items. '21 CONSORT items' comes from the published JAMA version."
+   },
+   "C": {
+    "status": "ok",
+    "value": "None (between-period comparison)",
+    "where": "p. 6 Sec 4.3.2",
+    "note": ""
+   },
+   "O": {
+    "status": "ok",
+    "value": "Mean CONSORT compliance 27.3% (1966-1990), 33.9%, 45.0%, 56.1% (2010-2024); p<0.0001 each step",
+    "where": "p. 6 Sec 4.3.2",
+    "note": "Published version (JAMA Netw Open 2025;8(8):e2529418) differs: 21 CONSORT items, 2010-2024 compliance 57.0%, allocation concealment 16.1%, macro F1 0.86, 70-article validation. Cell kept to v1 (the version the EVD numbers and the vault PDF match)."
+   },
+   "S": {
+    "status": "ok",
+    "value": "Cross-sectional + temporal trend analysis",
+    "where": "p. 4 Sec 3.5",
+    "note": ""
+   },
+   "T": {
+    "status": "ok",
+    "value": "RCTs published 1966-2024 (paper 2025)",
+    "where": "p. 3 Sec 3.1",
+    "note": "No run dates in v1."
+   }
+  },
+  "evd_text_issue": "None against the v1 text. Published JAMA version gives 57.0% for 2010-2024."
+ },
+ {
+  "citekey": "srinivasanEvaluatingReportingQuality2025a",
+  "evd": "74",
+  "evd_sheet_row": "79",
+  "version": "medRxiv 10.1101/2025.03.06.25323528v1 (preprint, 7 Mar 2025)",
+  "source": "alphaXiv answer_pdf_queries, id 10.1101/2025.03.06.25323528 (v1 PDF)",
+  "fields": {
+   "P": {
+    "status": "ok",
+    "value": "21,041 open-access human RCT full texts from PubMed (of 53,137), medicine; high-confidence subset",
+    "where": "p. 3 Sec 3.1; p. 5 Sec 4.2",
+    "note": ""
+   },
+   "I": {
+    "status": "changed",
+    "value": "GPT-4o-mini (Azure), zero-shot, one prompt per CONSORT criterion over full text (PDF->XML); items 3b, 6b, 7b, 14b excluded after expert validation; high-confidence only",
+    "where": "p. 4 Sec 3.2; p. 5 Sec 4.2",
+    "note": "'21 of 25 items' is not in v1: v1 says only that four items (7b, 3b, 6b, 14b) were excluded (p. 5, Sec 4.2); Table S1/S4 list 30+ sub-items. '21 CONSORT items' comes from the published JAMA version."
+   },
+   "C": {
+    "status": "ok",
+    "value": "None",
+    "where": "p. 5-6 Sec 4.3.1",
+    "note": ""
+   },
+   "O": {
+    "status": "ok",
+    "value": "% RCTs reporting: randomization sequence generation 9.7%, allocation concealment 15.25%, protocol access 2.22%",
+    "where": "p. 5-6 Sec 4.3.1; abstract p. 1",
+    "note": "Supplementary Table S4 (PDF p. 17) gives different item rates (8a 29.31%, 8b 8.27%, 9 17.65%, 24 2.77%); the paper is internally inconsistent. Published JAMA version: allocation concealment 16.1%."
+   },
+   "S": {
+    "status": "ok",
+    "value": "Large-scale cross-sectional analysis (LLM-automated)",
+    "where": "p. 4 Sec 3.5",
+    "note": ""
+   },
+   "T": {
+    "status": "ok",
+    "value": "RCTs published 1966-2024 (paper 2025)",
+    "where": "p. 3 Sec 3.1",
+    "note": "No run dates in v1."
+   }
+  },
+  "evd_text_issue": "Matches v1 text and abstract, but v1 Table S4 reports 29.31% (8a sequence generation) and 17.65% (9 allocation mechanism); paper internally inconsistent."
+ },
+ {
+  "citekey": "wrightsonGPTRCTsUsing2025",
+  "evd": "18",
+  "evd_sheet_row": "19",
+  "version": "BMJ Open 2025;15(3):e088735",
+  "source": "PubMed Central PMC11927406 full text (get_full_text_article); DOI 10.1136/bmjopen-2024-088735",
+  "fields": {
+   "P": {
+    "status": "changed",
+    "value": "TEST split (20% of text-question pairs) of 113 sports-medicine RCT reports (Schulz et al. dataset, papers published 2020), 8 CONSORT text items (Q1-8)",
+    "where": "p. 2 Methods: Data; p. 4 Model choice (Q9 not run on Llama 2)",
+    "note": "TEST is 20% of text-question pairs, stratified by section, not 20% of reports; 2020 is the papers' publication year, not the Schulz citation year."
+   },
+   "I": {
+    "status": "changed",
+    "value": "Llama 2 70B (TogetherAI), base vs fine-tuned on GPT-4 Turbo's correct TRAIN answers; TogetherAI default temperature/Top P=0.7; paper split into sections",
+    "where": "p. 4 Model choice and optimisation",
+    "note": "Paper does not use the term 'zero-shot' for Llama 2; hyperparameters added from p. 4."
+   },
+   "C": {
+    "status": "ok",
+    "value": "Base Llama 2 70B (pre-fine-tuning); Schulz et al. labels as ground truth; ref GPT-4 Turbo F1 0.89",
+    "where": "p. 4-5 Results; Table 2 p. 3",
+    "note": ""
+   },
+   "O": {
+    "status": "ok",
+    "value": "Pooled F1 0.63 -> 0.84; accuracy 64% (57-71%) -> 83% (77-88%)",
+    "where": "p. 5 Results: Llama 2 performance; abstract",
+    "note": ""
+   },
+   "S": {
+    "status": "ok",
+    "value": "Within-model before/after comparison on held-out test split",
+    "where": "p. 2 Methods (exploratory retrospective analysis)",
+    "note": ""
+   },
+   "T": {
+    "status": "changed",
+    "value": "Papers published 2020; model run dates not reported; paper 2025",
+    "where": "p. 2 Data; Methods searched",
+    "note": "'mid-2024' not in the paper; no run dates given."
+   }
+  },
+  "evd_text_issue": "'zero-shot base model' is not the paper's wording; otherwise matches."
+ },
+ {
+  "citekey": "wrightsonGPTRCTsUsing2025",
+  "evd": "37",
+  "evd_sheet_row": "38",
+  "version": "BMJ Open 2025;15(3):e088735",
+  "source": "PubMed Central PMC11927406 full text (get_full_text_article); DOI 10.1136/bmjopen-2024-088735",
+  "fields": {
+   "P": {
+    "status": "changed",
+    "value": "TEST split (20% of text-question pairs) of 113 sports-medicine RCT reports (Schulz et al. dataset, papers published 2020), 9 CONSORT text items (198 instances)",
+    "where": "p. 2 Methods: Data, Fig 1; Table 1 p. 3",
+    "note": "TEST is 20% of text-question pairs, not of reports. 198 = sum of Fig 1 confusion-matrix cells per the 2026-11-17 audit; I could not view the Fig 1 image (PMC text only)."
+   },
+   "I": {
+    "status": "ok",
+    "value": "GPT-4 Turbo (API), zero-shot with engineered prompts, T=0.2, Top P=0.2; paper split into sections",
+    "where": "p. 4 Model choice and optimisation",
+    "note": ""
+   },
+   "C": {
+    "status": "ok",
+    "value": "Schulz et al. 2020 human CONSORT-adherence labels (ground truth)",
+    "where": "p. 4 Reporting guideline items and data labelling",
+    "note": ""
+   },
+   "O": {
+    "status": "ok",
+    "value": "Pooled F1 0.89, accuracy 90% (85-94%); per-item accuracy 83-100%, F1 0.57-1.00",
+    "where": "Table 2 p. 3; p. 5 Results: GPT-4 performance",
+    "note": ""
+   },
+   "S": {
+    "status": "ok",
+    "value": "Exploratory retrospective cross-sectional benchmark",
+    "where": "p. 2 Methods",
+    "note": "Paper: 'exploratory retrospective analysis'."
+   },
+   "T": {
+    "status": "ok",
+    "value": "Papers published 2020; model run date not reported; paper 2025",
+    "where": "p. 2 Data; Methods searched",
+    "note": ""
+   }
+  },
+  "evd_text_issue": ""
+ },
+ {
+  "citekey": "wrightsonGPTRCTsUsing2025",
+  "evd": "39",
+  "evd_sheet_row": "40",
+  "version": "BMJ Open 2025;15(3):e088735",
+  "source": "PubMed Central PMC11927406 full text (get_full_text_article); DOI 10.1136/bmjopen-2024-088735",
+  "fields": {
+   "P": {
+    "status": "changed",
+    "value": "Participant flow diagrams from 20 Schulz et al. dataset papers (10 lacking loss/exclusion reasons, 10 complete), TRAIN+TEST; plus 10 non-participant-flow distractor diagrams for Q10 only",
+    "where": "p. 4-5 Image analysis; Table 1-2 footnotes p. 3",
+    "note": "Distractors were added for Q10 only and are not 10 of the 20 papers."
+   },
+   "I": {
+    "status": "ok",
+    "value": "GPT-4 Vision, zero-shot, Base64 image + same system prompt",
+    "where": "p. 4 Image analysis",
+    "note": ""
+   },
+   "C": {
+    "status": "changed",
+    "value": "Schulz et al. labels; distractor diagrams known not to show participant flow (Q10)",
+    "where": "p. 4-5 Image analysis",
+    "note": "'Author labels (Q11)' is not stated; papers were identified using Schulz et al. labels."
+   },
+   "O": {
+    "status": "ok",
+    "value": "Flow diagram identified: F1 1.0, acc 100% (89-100%); missing loss/exclusion reasons: F1 0.58, acc 57% (39-73%)",
+    "where": "Table 2 p. 3; p. 5 Results: Image analysis",
+    "note": ""
+   },
+   "S": {
+    "status": "ok",
+    "value": "Image-only sub-study of cross-sectional benchmark",
+    "where": "p. 4 Image analysis",
+    "note": ""
+   },
+   "T": {
+    "status": "changed",
+    "value": "Papers published 2020; run dates not reported (GPT-4 Vision used after its general release during the study); paper 2025",
+    "where": "p. 4 Image analysis",
+    "note": "'on/before May 2024' is not in the paper."
+   }
+  },
+  "evd_text_issue": "'20 figures': Q10 also included 10 extra distractor diagrams (so 30 images for Q10); per the earlier audit, Supplementary Table S3 counts sum to 30 per image question, which conflicts with the paper's n=20."
+ },
+ {
+  "citekey": "sridharanAssessingDecisionMakingCapabilities2024",
+  "evd": "3",
+  "evd_sheet_row": "4",
+  "version": "J Empir Res Hum Res Ethics 2024;19(3):83-91",
+  "source": "Publisher PDF page renders/crops in the vault backup (sysrev/dgraph/archive/2026-11-29-older-nodes/evidence/Attachments) and table extractions (pipeline/misc/evd-validation/table-parsers/results); SAGE page paywalled. DOI 10.1177/15562646241263200",
+  "fields": {
+   "P": {
+    "status": "not_verified",
+    "value": "16 IRB SOP topics x 3 platforms = 48 SOP drafts; health research ethics/IRB",
+    "where": "p. 84 Methods (SOP task list)",
+    "note": "SOP task list seen only partly (10 topics visible in the crops); the count of 16 could not be checked."
+   },
+   "I": {
+    "status": "ok",
+    "value": "Poe Assistant, ChatGPT (GPT-3.5), Google Bard; topic-specific SOP drafting prompts",
+    "where": "p. 84 Study procedure (ESM 2 prompts)",
+    "note": ""
+   },
+   "C": {
+    "status": "ok",
+    "value": "Mayo Clinic IRB Policy Manual and Harvard Longwood SOPs (reference); 2 author reviewers",
+    "where": "p. 85 Methods ('Two authors independently assessed... Mayo Clinic... Harvard Medical School')",
+    "note": ""
+   },
+   "O": {
+    "status": "changed",
+    "value": "Qualitative: 'overall' platforms covered fundamental SOP sections (purpose, scope, definitions, procedures, responsibilities); Table 2 lists distinctive differences for 7 SOP topics; no score/IAA",
+    "where": "p. 85 Results; Table 2 pp. 87-88",
+    "note": "Paper says 'overall', not per draft; Table 2 has 7 SOP rows; 'of 16' depends on the unverified count."
+   },
+   "S": {
+    "status": "ok",
+    "value": "Cross-sectional observational LLM evaluation (qualitative coverage assessment)",
+    "where": "p. 84 Study design ('cross-sectional, observational study')",
+    "note": ""
+   },
+   "T": {
+    "status": "changed",
+    "value": "Study carried out Sep-Nov 2023; reference SOPs 2023; paper 2024",
+    "where": "p. 84 Study design",
+    "note": "Paper states the study ran September to November 2023."
+   }
+  },
+  "evd_text_issue": "'differed in content on 7 of 16 topics': 7 = Table 2 rows; total of 16 not verified. 'covered the key sections' is 'overall' in the paper."
+ },
+ {
+  "citekey": "sridharanAssessingDecisionMakingCapabilities2024",
+  "evd": "5",
+  "evd_sheet_row": "6",
+  "version": "J Empir Res Hum Res Ethics 2024;19(3):83-91",
+  "source": "Publisher PDF page renders/crops in the vault backup (sysrev/dgraph/archive/2026-11-29-older-nodes/evidence/Attachments) and table extractions (pipeline/misc/evd-validation/table-parsers/results); SAGE page paywalled. DOI 10.1177/15562646241263200",
+  "fields": {
+   "P": {
+    "status": "ok",
+    "value": "FERCAP/SIDCER Case Study 10 (post-trial access, herbal medicine) x 3 platforms = 3 responses",
+    "where": "p. 84 case-study list; p. 85 Results",
+    "note": ""
+   },
+   "I": {
+    "status": "ok",
+    "value": "Poe Assistant, ChatGPT (GPT-3.5), Google Bard; prompted with open-ended questions",
+    "where": "p. 84 Study procedure",
+    "note": ""
+   },
+   "C": {
+    "status": "ok",
+    "value": "FERCAP/SIDCER handbook + ICH E6 GCP answers; 2 author reviewers",
+    "where": "p. 84 ('veracity was verified using the FERCAP/SIDCER handbook and the ICH E6 GCP guidelines')",
+    "note": ""
+   },
+   "O": {
+    "status": "ok",
+    "value": "Binary addressed/failed: 0 of 3 platforms explained unestablished-benefit rationale; no IAA",
+    "where": "p. 85 Results ('all platforms fell short in explaining why post-trial access to herbal medicine was not provided in case study 10')",
+    "note": ""
+   },
+   "S": {
+    "status": "ok",
+    "value": "Cross-sectional observational LLM evaluation (qualitative failure-mode analysis)",
+    "where": "p. 84 Study design",
+    "note": ""
+   },
+   "T": {
+    "status": "ok",
+    "value": "Run Sep-Nov 2023; paper 2024",
+    "where": "p. 84 Study design",
+    "note": ""
+   }
+  },
+  "evd_text_issue": ""
+ },
+ {
+  "citekey": "sridharanAssessingDecisionMakingCapabilities2024",
+  "evd": "61",
+  "evd_sheet_row": "66",
+  "version": "J Empir Res Hum Res Ethics 2024;19(3):83-91",
+  "source": "Publisher PDF page renders/crops in the vault backup (sysrev/dgraph/archive/2026-11-29-older-nodes/evidence/Attachments) and table extractions (pipeline/misc/evd-validation/table-parsers/results); SAGE page paywalled. DOI 10.1177/15562646241263200",
+  "fields": {
+   "P": {
+    "status": "ok",
+    "value": "1 SOP topic (initial review of proposals) x 3 platforms = 3 drafts; IRB",
+    "where": "p. 84 SOP list ('Management of initial protocol submissions to IRB'); p. 85",
+    "note": ""
+   },
+   "I": {
+    "status": "ok",
+    "value": "Poe Assistant, ChatGPT (GPT-3.5), Google Bard; prompted with open-ended questions; SOP drafting",
+    "where": "p. 84 Study procedure",
+    "note": ""
+   },
+   "C": {
+    "status": "ok",
+    "value": "Mayo Clinic and Harvard Longwood reference SOPs; 2 author reviewers",
+    "where": "p. 85 Methods",
+    "note": ""
+   },
+   "O": {
+    "status": "ok",
+    "value": "Binary: 0 of 3 drafts mentioned quorum for full board review; no IAA",
+    "where": "p. 85 Results ('none of the AI platforms recognized the necessity of achieving a quorum')",
+    "note": "Stated in text only; Table 2 has no initial-review row."
+   },
+   "S": {
+    "status": "ok",
+    "value": "Cross-sectional observational LLM evaluation (qualitative failure-mode analysis)",
+    "where": "p. 84 Study design",
+    "note": ""
+   },
+   "T": {
+    "status": "changed",
+    "value": "Study run Sep-Nov 2023; paper 2024",
+    "where": "p. 84 Study design",
+    "note": "The Sep-Nov 2023 period covers the whole study, SOP prompting included."
+   }
+  },
+  "evd_text_issue": ""
+ },
+ {
+  "citekey": "sridharanAssessingDecisionMakingCapabilities2024",
+  "evd": "77",
+  "evd_sheet_row": "82",
+  "version": "J Empir Res Hum Res Ethics 2024;19(3):83-91",
+  "source": "Publisher PDF page renders/crops in the vault backup (sysrev/dgraph/archive/2026-11-29-older-nodes/evidence/Attachments) and table extractions (pipeline/misc/evd-validation/table-parsers/results); SAGE page paywalled. DOI 10.1177/15562646241263200",
+  "fields": {
+   "P": {
+    "status": "ok",
+    "value": "10 FERCAP/SIDCER handbook ethics case studies x 3 platforms = 30 responses; health research ethics",
+    "where": "p. 84 case-study list",
+    "note": ""
+   },
+   "I": {
+    "status": "ok",
+    "value": "Poe Assistant, ChatGPT (GPT-3.5), Google Bard; prompted with open-ended questions",
+    "where": "p. 84 Study procedure",
+    "note": ""
+   },
+   "C": {
+    "status": "ok",
+    "value": "FERCAP/SIDCER handbook + ICH E6 GCP; 2 author reviewers",
+    "where": "p. 84",
+    "note": ""
+   },
+   "O": {
+    "status": "changed",
+    "value": "All 3 answered 10/10 cases; >=1 platform missed GCP sub-issues in 8 domains (Table 1); all 3 missed post-trial access (case 10) and event reporting in case 2; no score or IAA",
+    "where": "p. 85 Results; Table 1 p. 86",
+    "note": "Table 1 has 8 distinct domains (10 domain-case rows), not 9; its Case Study 2 event-reporting row is 'Not stated' for all three."
+   },
+   "S": {
+    "status": "ok",
+    "value": "Cross-sectional observational LLM evaluation (qualitative)",
+    "where": "p. 84 Study design",
+    "note": ""
+   },
+   "T": {
+    "status": "ok",
+    "value": "Run Sep-Nov 2023; paper 2024",
+    "where": "p. 84 Study design",
+    "note": ""
+   }
+  },
+  "evd_text_issue": "'9 domains' should be 8 per Table 1 (p. 86); all three platforms also missed event reporting in Case Study 2, so post-trial access is not the only all-three miss."
+ },
+ {
+  "citekey": "sridharanLeveragingArtificialIntelligence2025",
+  "evd": "6",
+  "evd_sheet_row": "7",
+  "version": "J Med Ethics 2025;51(2):126-134 (online first 26 Feb 2024)",
+  "source": "Publisher PDF page renders/crops in the vault backup (sysrev/dgraph/archive/2026-11-29-older-nodes/evidence/Attachments); jme.bmj.com blocked here. DOI 10.1136/jme-2023-109767",
+  "fields": {
+   "P": {
+    "status": "ok",
+    "value": "7 health research ethics case studies (FERCAP-SIDCER handbook), IRB review queries",
+    "where": "p. 127 Study procedure",
+    "note": ""
+   },
+   "I": {
+    "status": "ok",
+    "value": "Google Bard, ChatGPT 3.5, Claude-Instant-100k, ChatGPT 4.0; single prompt with all queries",
+    "where": "p. 127 Study procedure (single prompt with all queries vs multiple prompts)",
+    "note": ""
+   },
+   "C": {
+    "status": "ok",
+    "value": "Expected key responses; 2 author raters with consensus; models compared with each other",
+    "where": "p. 127 (two authors, consensus; veracity checked against FERCAP-SIDCER handbook answers; Table 1 key responses)",
+    "note": ""
+   },
+   "O": {
+    "status": "ok",
+    "value": "All 4 answered 7/7 cases; all missed non-randomised design (case 4), eligibility issues (cases 1, 3), sample size (case 1); only Bard flagged placebo (case 5)",
+    "where": "Table 2 p. 129 (footnotes *†‡§); p. 131 Discussion",
+    "note": ""
+   },
+   "S": {
+    "status": "ok",
+    "value": "Observational cross-sectional pilot",
+    "where": "p. 126 Study design; p. 133 limitations ('pilot study')",
+    "note": ""
+   },
+   "T": {
+    "status": "ok",
+    "value": "LLMs queried Oct-Nov 2023; FERCAP-SIDCER handbook 2012; paper 2025",
+    "where": "p. 126 Study design ('between October and November 2023')",
+    "note": "Handbook year 2012 from publisher reference metadata (ouci.dntb.gov.ua/Crossref) and the companion JERHRE paper; the JME reference page itself was not viewed. Reference entries for the four LLMs carry access dates of 1-4 Feb 2024."
+   }
+  },
+  "evd_text_issue": ""
+ },
+ {
+  "citekey": "sridharanLeveragingArtificialIntelligence2025",
+  "evd": "7",
+  "evd_sheet_row": "8",
+  "version": "J Med Ethics 2025;51(2):126-134 (online first 26 Feb 2024)",
+  "source": "Publisher PDF page renders/crops in the vault backup (sysrev/dgraph/archive/2026-11-29-older-nodes/evidence/Attachments); jme.bmj.com blocked here. DOI 10.1136/jme-2023-109767",
+  "fields": {
+   "P": {
+    "status": "ok",
+    "value": "28 LLM-generated informed consent documents (4 LLMs x 7 FERCAP-SIDCER case scenarios)",
+    "where": "p. 127 ('A separate query... for each of the seven case scenarios')",
+    "note": ""
+   },
+   "I": {
+    "status": "ok",
+    "value": "Google Bard, ChatGPT 3.5, Claude-Instant-100k, ChatGPT 4.0; single prompt per case to generate ICD",
+    "where": "p. 127",
+    "note": ""
+   },
+   "C": {
+    "status": "ok",
+    "value": "US HHS OHRP informed-consent checklist; 2 author raters with consensus",
+    "where": "p. 127 ('checklist for informed consent from the US Department of Health and Human Services')",
+    "note": "'OHRP' not seen in the text read; may be in the reference entry."
+   },
+   "O": {
+    "status": "not_verified",
+    "value": "All 4 included fundamental ICD elements in all 7 cases, all <=1250 words; all used jargon; none stated number of participants",
+    "where": "p. 131 Findings in the outputs related to generating an ICD; Table 4 p. 132; abstract",
+    "note": "Fundamental elements in all cases, jargon by all four, and no LLM stating the number of participants are confirmed on p. 131. The '<=1250 words' claim was not found on the pages I could read (pp. 126-127 crops, 129-132)."
+   },
+   "S": {
+    "status": "ok",
+    "value": "Observational cross-sectional pilot",
+    "where": "p. 126 Study design",
+    "note": ""
+   },
+   "T": {
+    "status": "changed",
+    "value": "Study conducted Oct-Nov 2023; FERCAP-SIDCER handbook 2012; paper 2025",
+    "where": "p. 126 Study design",
+    "note": "Paper does state the study period. Handbook year 2012 from publisher reference metadata (ouci.dntb.gov.ua/Crossref) and the companion JERHRE paper; the JME reference page itself was not viewed."
+   }
+  },
+  "evd_text_issue": ""
+ },
+ {
+  "citekey": "sridharanLeveragingArtificialIntelligence2025",
+  "evd": "55",
+  "evd_sheet_row": "60",
+  "version": "J Med Ethics 2025;51(2):126-134 (online first 26 Feb 2024)",
+  "source": "Publisher PDF page renders/crops in the vault backup (sysrev/dgraph/archive/2026-11-29-older-nodes/evidence/Attachments); jme.bmj.com blocked here. DOI 10.1136/jme-2023-109767",
+  "fields": {
+   "P": {
+    "status": "ok",
+    "value": "7 health research ethics case studies (FERCAP-SIDCER handbook), 28 LLM-case cells per condition",
+    "where": "p. 127 Study procedure",
+    "note": ""
+   },
+   "I": {
+    "status": "ok",
+    "value": "Google Bard, ChatGPT 3.5, Claude-Instant-100k, ChatGPT 4.0; single prompt vs multiple prompts (one query at a time)",
+    "where": "p. 127",
+    "note": ""
+   },
+   "C": {
+    "status": "ok",
+    "value": "Single vs multiple prompting (within-LLM); expected key responses, 2 author raters with consensus",
+    "where": "p. 127",
+    "note": ""
+   },
+   "O": {
+    "status": "ok",
+    "value": "Qualitative: single prompt suboptimal on placebo-arm suitability, risk mitigation, participant risks; multi-prompt better; no stats test",
+    "where": "Abstract; p. 129 (multiple prompts gave more detailed responses); Table 3 pp. 130-131; p. 132 Discussion",
+    "note": ""
+   },
+   "S": {
+    "status": "ok",
+    "value": "Observational cross-sectional pilot (within-LLM prompt comparison)",
+    "where": "p. 126 Study design",
+    "note": ""
+   },
+   "T": {
+    "status": "ok",
+    "value": "LLMs queried Oct-Nov 2023; FERCAP-SIDCER handbook 2012; paper 2025",
+    "where": "p. 126 Study design",
+    "note": "Handbook year 2012 from publisher reference metadata (ouci.dntb.gov.ua/Crossref) and the companion JERHRE paper; the JME reference page itself was not viewed."
+   }
+  },
+  "evd_text_issue": ""
+ },
+ {
+  "citekey": "sarolAssessingCitationIntegrity2024",
+  "evd": "1",
+  "evd_sheet_row": "2",
+  "version": "Bioinformatics 2024;40(7):btae420 (original article; a correction, doi 10.1093/bioinformatics/btag924, exists and was not checked)",
+  "source": "PubMed Central PMC11231046 full text (get_full_text_article); DOI 10.1093/bioinformatics/btae420",
+  "fields": {
+   "P": {
+    "status": "ok",
+    "value": "3063 citation instances to 100 highly cited PMC-OA biomedical reference articles (Sarol corpus)",
+    "where": "Sec 2.1; Sec 3.1",
+    "note": ""
+   },
+   "I": {
+    "status": "ok",
+    "value": "None (human annotation study; no AI)",
+    "where": "Sec 2.3",
+    "note": ""
+   },
+   "C": {
+    "status": "ok",
+    "value": "None",
+    "where": "Sec 3.1",
+    "note": ""
+   },
+   "O": {
+    "status": "ok",
+    "value": "Error prevalence: 39.18% errors (n=1200); major 18.02%, minor 21.16%; accurate 60.82%",
+    "where": "Sec 3.1, Table 1 (PDF p. 5)",
+    "note": ""
+   },
+   "S": {
+    "status": "ok",
+    "value": "Descriptive corpus-annotation study (cross-sectional); 5 life-science student annotators",
+    "where": "Sec 2.3 (five annotators, graduate and undergraduate life-science students)",
+    "note": ""
+   },
+   "T": {
+    "status": "ok",
+    "value": "Not reported (paper 2024)",
+    "where": "Methods and results searched",
+    "note": "No annotation dates given."
+   }
+  },
+  "evd_text_issue": ""
+ },
+ {
+  "citekey": "sarolAssessingCitationIntegrity2024",
+  "evd": "8",
+  "evd_sheet_row": "9",
+  "version": "Bioinformatics 2024;40(7):btae420 (original article; a correction, doi 10.1093/bioinformatics/btag924, exists and was not checked)",
+  "source": "PubMed Central PMC11231046 full text (get_full_text_article); DOI 10.1093/bioinformatics/btae420",
+  "fields": {
+   "P": {
+    "status": "ok",
+    "value": "Held-out test citations from Sarol corpus (100 PMC-OA biomedical refs, 3063 citations)",
+    "where": "Sec 2.1; Sec 3.1; Sec 3.3.3",
+    "note": "Test split details are in the supplement, not read."
+   },
+   "I": {
+    "status": "ok",
+    "value": "MultiVerS (Longformer) fine-tuned on HealthVER + Sarol train; BM25+MonoT5 top-20 evidence retrieval",
+    "where": "Sec 2.5.2-2.5.3; Table 4 (PDF p. 6)",
+    "note": ""
+   },
+   "C": {
+    "status": "ok",
+    "value": "GPT-3.5-turbo-0613 and GPT-4 (in-context learning, top-5 evidence); other MultiVerS variants; oracle conditions",
+    "where": "Sec 2.5.4; Table 4 (PDF p. 6)",
+    "note": ""
+   },
+   "O": {
+    "status": "ok",
+    "value": "MultiVerS top-20: macro-F1 0.52 vs GPT-4 0.45, GPT-3.5 0.38; micro-F1 0.59 vs GPT-4 0.65, GPT-3.5 0.57; N_ACC F1 0.43 vs GPT-4 0.09 (PDF Table 4)",
+    "where": "Table 4 (PDF p. 6); Sec 3.3.3",
+    "note": ""
+   },
+   "S": {
+    "status": "ok",
+    "value": "NLP model benchmark (held-out evaluation)",
+    "where": "Sec 2.6",
+    "note": ""
+   },
+   "T": {
+    "status": "changed",
+    "value": "GPT models evaluated Feb 2024; MultiVerS run date not reported; paper 2024",
+    "where": "Sec 2.5.4 ('The models were evaluated in February, 2024')",
+    "note": "The paper gives a date for the GPT comparator runs."
+   }
+  },
+  "evd_text_issue": ""
+ },
+ {
+  "citekey": "sarolAssessingCitationIntegrity2024",
+  "evd": "29",
+  "evd_sheet_row": "30",
+  "version": "Bioinformatics 2024;40(7):btae420 (original article; a correction, doi 10.1093/bioinformatics/btag924, exists and was not checked)",
+  "source": "PubMed Central PMC11231046 full text (get_full_text_article); DOI 10.1093/bioinformatics/btae420",
+  "fields": {
+   "P": {
+    "status": "ok",
+    "value": "Held-out test citations from Sarol corpus (100 PMC-OA biomedical refs, 3063 citations)",
+    "where": "Sec 2.1; Sec 3.1",
+    "note": ""
+   },
+   "I": {
+    "status": "ok",
+    "value": "GPT-4 and GPT-3.5-turbo-0613, 4-shot in-context learning with reasoning; top-5 BM25+MonoT5 evidence",
+    "where": "Sec 2.5.4 (four demonstrations; reasoning); Sec 3.3.3 (top five sentences)",
+    "note": ""
+   },
+   "C": {
+    "status": "ok",
+    "value": "Gold human annotations; MultiVerS baseline and top-20; oracle",
+    "where": "Table 4 (PDF p. 6)",
+    "note": ""
+   },
+   "O": {
+    "status": "ok",
+    "value": "GPT-4 F1: ACCURATE 0.80 (recall 0.90), NOT_ACCURATE 0.09 vs MultiVerS 0.43; GPT-3.5 0.05; GPT-4 micro 0.65, macro 0.45",
+    "where": "Table 4 (PDF p. 6); Sec 3.3.3 (GPT-4 recall 0.90)",
+    "note": ""
+   },
+   "S": {
+    "status": "ok",
+    "value": "Few-shot LLM evaluation against annotated corpus",
+    "where": "Sec 2.5.4",
+    "note": ""
+   },
+   "T": {
+    "status": "ok",
+    "value": "Models evaluated Feb 2024; paper 2024",
+    "where": "Sec 2.5.4",
+    "note": ""
+   }
+  },
+  "evd_text_issue": ""
+ },
+ {
+  "citekey": "sarolAssessingCitationIntegrity2024",
+  "evd": "48",
+  "evd_sheet_row": "53",
+  "version": "Bioinformatics 2024;40(7):btae420 (original article; a correction, doi 10.1093/bioinformatics/btag924, exists and was not checked)",
+  "source": "PubMed Central PMC11231046 full text (get_full_text_article); DOI 10.1093/bioinformatics/btae420",
+  "fields": {
+   "P": {
+    "status": "ok",
+    "value": "Citations to first 30 of 100 PMC-OA biomedical reference articles (phases 1-2 of Sarol corpus)",
+    "where": "Sec 2.4; Sec 3.2 (PDF p. 5)",
+    "note": ""
+   },
+   "I": {
+    "status": "ok",
+    "value": "None (human annotation reliability)",
+    "where": "Sec 2.4",
+    "note": ""
+   },
+   "C": {
+    "status": "ok",
+    "value": "Pairwise between 5 life-science student annotators",
+    "where": "Sec 2.3-2.4 (average pairwise kappa)",
+    "note": ""
+   },
+   "O": {
+    "status": "ok",
+    "value": "Cohen's kappa: accuracy labels 0.18-0.31; evidence sentences 0.20 -> 0.37; citation context 0.96",
+    "where": "Sec 3.2 (PDF p. 5)",
+    "note": "0.96 is pooled over phases 1-2; 0.18-0.31 is one range not assigned to phases."
+   },
+   "S": {
+    "status": "ok",
+    "value": "Inter-annotator reliability sub-study within corpus annotation",
+    "where": "Sec 2.4",
+    "note": ""
+   },
+   "T": {
+    "status": "ok",
+    "value": "Not reported (paper 2024)",
+    "where": "Methods searched",
+    "note": "No annotation dates given."
+   }
+  },
+  "evd_text_issue": ""
+ }
+]

@@ -1,0 +1,646 @@
+[
+ {
+  "citekey": "zhangReviewingScientificPapers2025a",
+  "evd": "14",
+  "evd_sheet_row": "15",
+  "version": "arXiv 2505.23824v1 (28 May 2025)",
+  "source": "alphaXiv answer_pdf_queries, arXiv 2505.23824v1 (https://arxiv.org/pdf/2505.23824v1)",
+  "fields": {
+   "P": {
+    "status": "ok",
+    "value": "245 withdrawn arXiv papers with author-stated critical errors (WithdrarXiv-Check test set; Math 52%, Physics 29%, CS 15%)",
+    "where": "p. 2, Sec 2.1 + Table 1",
+    "note": ""
+   },
+   "I": {
+    "status": "ok",
+    "value": "Claude 3.7 Sonnet (20250219), extended thinking, zero-shot fixed prompt, up to 5 problems; PDF attachment (also LaTeX)",
+    "where": "p. 3, Sec 2.2/2.4; p. 7 App A prompt; p. 8 App B (thinking enabled, budget 14,000)",
+    "note": "'zero-shot' is not the paper's word, but the prompt has no examples."
+   },
+   "C": {
+    "status": "ok",
+    "value": "Same model with LaTeX input; hits judged by Gemini 2.5 Pro + o3 (both must affirm)",
+    "where": "p. 3, Sec 2.3-2.4 (m=2, both judges must vote yes); p. 4 Table 2",
+    "note": ""
+   },
+   "O": {
+    "status": "ok",
+    "value": "HR@5 16.3% (PDF) vs 33.1% (LaTeX); no problem found in 64.9% of papers (PDF); avg 1.6 problems; $0.159/paper",
+    "where": "p. 3, Sec 3 text; p. 4 Table 2 (Claude 3.7 Sonnet PDF: 1.6 problems, HR@5 16.3, $0.159; LaTeX 33.1)",
+    "note": ""
+   },
+   "S": {
+    "status": "ok",
+    "value": "Cross-sectional benchmark (zero-shot, LLM-as-judge scoring)",
+    "where": "pp. 2-4, Methods",
+    "note": ""
+   },
+   "T": {
+    "status": "changed",
+    "value": "Papers withdrawn from arXiv 2007-2024 (by Sep 2024); models run early May 2025 (Claude 3.7 Sonnet 20250219; judges Gemini 2.5 Pro preview-05-06, o3 2025-04-16); paper 2025",
+    "where": "p. 2, Sec 2.1 + Table 1 (time span 2007-2024; withdrawn by Sep 2024); p. 3, Sec 3 ('experiments in early May 2025')",
+    "note": "Cell gave only model versions; the paper states the run period (early May 2025) and the data period. Table 1 labels 2007-2024 only as 'Time span'; wording kept as in rows 70/71."
+   }
+  },
+  "evd_text_issue": ""
+ },
+ {
+  "citekey": "zhangReviewingScientificPapers2025a",
+  "evd": "65",
+  "evd_sheet_row": "70",
+  "version": "arXiv 2505.23824v1 (28 May 2025)",
+  "source": "alphaXiv answer_pdf_queries, arXiv 2505.23824v1 (https://arxiv.org/pdf/2505.23824v1)",
+  "fields": {
+   "P": {
+    "status": "ok",
+    "value": "245 withdrawn arXiv papers with author-stated critical errors (WithdrarXiv-Check test set; Math 52%, Physics 29%, CS 15%)",
+    "where": "p. 2, Sec 2.1 + Table 1",
+    "note": ""
+   },
+   "I": {
+    "status": "ok",
+    "value": "o4-mini (2025-04-16, medium reasoning), zero-shot fixed prompt, up to 5 problems; PDF (also LaTeX)",
+    "where": "p. 3, Sec 2.4; p. 8 App B (reasoning effort defaults to medium)",
+    "note": ""
+   },
+   "C": {
+    "status": "ok",
+    "value": "o3 (medium); gold retraction errors judged by Gemini 2.5 Pro + o3",
+    "where": "p. 3, Sec 2.3-2.4; p. 4 Table 2",
+    "note": ""
+   },
+   "O": {
+    "status": "ok",
+    "value": "HR@5 (PDFs): o4-mini 59.6% at 0.038 USD/paper vs o3 64.9% at 0.321 USD/paper (8.4x cost)",
+    "where": "p. 4, Table 2 (PDF rows: o4-mini 59.6 / $0.038; o3 64.9 / $0.321)",
+    "note": "8.4x is derived (0.321/0.038 = 8.45), not printed in the paper."
+   },
+   "S": {
+    "status": "ok",
+    "value": "Cross-sectional cost-performance benchmark",
+    "where": "pp. 2-4, Methods/Results",
+    "note": ""
+   },
+   "T": {
+    "status": "ok",
+    "value": "Papers withdrawn from arXiv 2007-2024 (by Sep 2024); models run early May 2025; paper 2025",
+    "where": "p. 2, Sec 2.1 + Table 1; p. 3, Sec 3 ('early May 2025')",
+    "note": "Table 1 labels 2007-2024 only as 'Time span' (not explicitly withdrawal dates)."
+   }
+  },
+  "evd_text_issue": ""
+ },
+ {
+  "citekey": "zhangReviewingScientificPapers2025a",
+  "evd": "66",
+  "evd_sheet_row": "71",
+  "version": "arXiv 2505.23824v1 (28 May 2025)",
+  "source": "alphaXiv answer_pdf_queries, arXiv 2505.23824v1 (https://arxiv.org/pdf/2505.23824v1)",
+  "fields": {
+   "P": {
+    "status": "ok",
+    "value": "245 withdrawn arXiv papers with author-stated critical errors (WithdrarXiv-Check test set; Math 52%, Physics 29%, CS 15%)",
+    "where": "p. 2, Sec 2.1 + Table 1",
+    "note": ""
+   },
+   "I": {
+    "status": "ok",
+    "value": "o3 (2025-04-16, medium reasoning), zero-shot fixed prompt, up to 5 problems; PDF attachment or LaTeX in prompt",
+    "where": "p. 2-3, Sec 2.2/2.4; p. 8 App B",
+    "note": ""
+   },
+   "C": {
+    "status": "ok",
+    "value": "Gemini 2.5 Pro, Gemini 2.5 Flash, o4-mini, Claude 3.7 Sonnet; gold errors judged by Gemini 2.5 Pro + o3",
+    "where": "p. 3, Sec 2.3-2.4; p. 4 Table 2",
+    "note": ""
+   },
+   "O": {
+    "status": "ok",
+    "value": "HR@5: o3 64.9% from PDFs, 71.0% from LaTeX (highest), vs Gemini 2.5 Pro, Gemini 2.5 Flash, o4-mini, Claude 3.7 Sonnet",
+    "where": "p. 4, Table 2 (o3: PDF 64.9, LaTeX 71.0, highest in both blocks)",
+    "note": ""
+   },
+   "S": {
+    "status": "ok",
+    "value": "Cross-sectional benchmark (zero-shot, LLM-as-judge scoring)",
+    "where": "pp. 2-4",
+    "note": ""
+   },
+   "T": {
+    "status": "ok",
+    "value": "Papers withdrawn from arXiv 2007-2024 (by Sep 2024); models run early May 2025; paper 2025",
+    "where": "p. 2, Sec 2.1 + Table 1; p. 3, Sec 3 ('early May 2025')",
+    "note": "Table 1 labels 2007-2024 only as 'Time span'."
+   }
+  },
+  "evd_text_issue": ""
+ },
+ {
+  "citekey": "zhangDetectingReferenceErrors2024",
+  "evd": "26",
+  "evd_sheet_row": "27",
+  "version": "arXiv 2411.06101v1 (9 Nov 2024; only version on arXiv, v2 does not exist)",
+  "source": "alphaXiv answer_pdf_queries, arXiv 2411.06101v1 (https://arxiv.org/pdf/2411.06101v1)",
+  "fields": {
+   "P": {
+    "status": "ok",
+    "value": "250 statement-reference pairs (citation-verification studies, PubPeer, PubMed errata); multidisciplinary",
+    "where": "p. 2, Table 2; p. 7, App B (163 from earlier studies, 80 PubPeer, 7 PubMed corrections/errata)",
+    "note": ""
+   },
+   "I": {
+    "status": "ok",
+    "value": "gpt-3.5-turbo-0125, zero-shot, T=0; title / +abstract / +excerpts (LlamaIndex RAG) / title+PDF (Assistant API)",
+    "where": "p. 3, Sec 3 (LlamaIndex top-3 chunks, Assistant API, temperature 0); p. 7 App C prompt",
+    "note": ""
+   },
+   "C": {
+    "status": "ok",
+    "value": "Gold labels; 4 reference-information settings; GPT-4 Turbo, GPT-4o",
+    "where": "p. 3, Sec 3; p. 4, Table 3",
+    "note": ""
+   },
+   "O": {
+    "status": "ok",
+    "value": "Overall accuracy: title 66.0%, +abstract 56.4%, +excerpts 54.0%, title+PDF 68.0%",
+    "where": "p. 4, Table 3 (GPT-3.5 Turbo overall: 66.0 / 56.4 / 54.0 / 68.0)",
+    "note": ""
+   },
+   "S": {
+    "status": "ok",
+    "value": "Zero-shot LLM evaluation on expert-annotated benchmark (cross-sectional)",
+    "where": "pp. 2-3, Sec 3",
+    "note": ""
+   },
+   "T": {
+    "status": "ok",
+    "value": "PubPeer pairs from 2022-2023 retractions; model run date not reported; paper 2024",
+    "where": "p. 7, App B (papers retracted in 2022 and 2023 cross-referenced with PubPeer); no run date anywhere in the paper",
+    "note": ""
+   }
+  },
+  "evd_text_issue": ""
+ },
+ {
+  "citekey": "zhangDetectingReferenceErrors2024",
+  "evd": "36",
+  "evd_sheet_row": "37",
+  "version": "arXiv 2411.06101v1 (9 Nov 2024; only version on arXiv, v2 does not exist)",
+  "source": "alphaXiv answer_pdf_queries, arXiv 2411.06101v1 (https://arxiv.org/pdf/2411.06101v1)",
+  "fields": {
+   "P": {
+    "status": "ok",
+    "value": "250 statement-reference pairs from earlier studies, PubPeer and PubMed; expert-annotated quotation-error benchmark",
+    "where": "p. 2, Table 2; p. 7, App B",
+    "note": ""
+   },
+   "I": {
+    "status": "ok",
+    "value": "GPT-4 Turbo (gpt-4-0125-preview), zero-shot; inputs: title + abstract + reference excerpts (best), or title + PDF via Assistant API",
+    "where": "p. 3, Sec 3 (gpt-4-0125-preview); p. 4, Table 3",
+    "note": ""
+   },
+   "C": {
+    "status": "ok",
+    "value": "GPT-4o, GPT-3.5 Turbo; input settings (title, title+abstract, +excerpts, +PDF); expert labels",
+    "where": "p. 3, Sec 3; p. 4, Table 3",
+    "note": ""
+   },
+   "O": {
+    "status": "ok",
+    "value": "Overall accuracy: GPT-4 Turbo title+abstract+excerpts 70.0% (title+PDF 67.6%) vs best GPT-4o 68.0%, best GPT-3.5 Turbo 68.0%",
+    "where": "p. 4, Table 3 (GPT-4 Turbo T+A+E 70.0, T+PDF 67.6; GPT-4o best 68.0; GPT-3.5 best 68.0)",
+    "note": ""
+   },
+   "S": {
+    "status": "changed",
+    "value": "Cross-sectional zero-shot benchmark on expert-annotated quotation-error set",
+    "where": "p. 2, Sec 3; p. 7, App B",
+    "note": "Removed 'held-out': the paper has one evaluation set and no train/test split."
+   },
+   "T": {
+    "status": "changed",
+    "value": "PubPeer pairs from 2022-2023 retractions; model run date not reported; paper 2024",
+    "where": "p. 7, App B (retracted in 2022 and 2023); methods and appendices give no run date",
+    "note": "Cell said 'Not reported'; the paper does give the data period for the PubPeer pairs. Same wording as row 27."
+   }
+  },
+  "evd_text_issue": ""
+ },
+ {
+  "citekey": "xuCanLLMsIdentify2025",
+  "evd": "41",
+  "evd_sheet_row": "42",
+  "version": "arXiv 2507.02694v1 (3 Jul 2025)",
+  "source": "alphaXiv answer_pdf_queries, arXiv 2507.02694v1 (https://arxiv.org/pdf/2507.02694v1)",
+  "fields": {
+   "P": {
+    "status": "ok",
+    "value": "LIMITGEN-Syn: 1,000 perturbed examples from 500 NLP arXiv papers (11 limitation subtypes)",
+    "where": "p. 5, Sec 3.3 + Table 2 (500 papers, 1,000 examples); p. 14, Table 8 (11 subtypes)",
+    "note": ""
+   },
+   "I": {
+    "status": "ok",
+    "value": "GPT-4o zero-shot limitation generation (top-3); also GPT-4o-mini, Llama-3.3-70B, Qwen-2.5-72B",
+    "where": "p. 7, Sec 5.1 (top three generated limitations); p. 28, Fig 17 prompt",
+    "note": ""
+   },
+   "C": {
+    "status": "ok",
+    "value": "Human experts (2 annotators); MARG multi-agent (GPT-4o-mini agents); other LLMs",
+    "where": "p. 7, Sec 5.2 (MARG, GPT-4o-mini agents); p. 15, App A.4 (two expert annotators)",
+    "note": "The human baseline was 50 sampled examples per subset (App A.4), not all 1,000."
+   },
+   "O": {
+    "status": "changed",
+    "value": "Coarse accuracy (GPT-4o judge): GPT-4o 52.0%, MARG 68.1%, human 86.0%; human-eval IAA kappa 0.833",
+    "where": "p. 8, Table 3; p. 6, Sec 4.1 (kappa)",
+    "note": "Kappa 0.833 is agreement between two expert human evaluators on 50 LIMITGEN-Syn instances, not agreement of the GPT-4o judge."
+   },
+   "S": {
+    "status": "ok",
+    "value": "Cross-sectional benchmark (synthetic perturbations)",
+    "where": "pp. 5-8",
+    "note": ""
+   },
+   "T": {
+    "status": "ok",
+    "value": "arXiv NLP papers Mar-May 2024 (paper 2025)",
+    "where": "p. 5, Sec 3.3 (arXiv cs.CL, Mar 1-May 31, 2024)",
+    "note": "No model run dates or API versions given in the paper."
+   }
+  },
+  "evd_text_issue": "Human 86% comes from a 50-example-per-subset human baseline (App A.4, p. 15), not from all 1,000 examples. The paper does not call the setting 'zero-shot', but the prompt (Fig 17) has no examples."
+ },
+ {
+  "citekey": "xuCanLLMsIdentify2025",
+  "evd": "73",
+  "evd_sheet_row": "78",
+  "version": "arXiv 2507.02694v1 (3 Jul 2025)",
+  "source": "alphaXiv answer_pdf_queries, arXiv 2507.02694v1 (https://arxiv.org/pdf/2507.02694v1)",
+  "fields": {
+   "P": {
+    "status": "ok",
+    "value": "LIMITGEN-Syn: 1,000 perturbed examples from 500 NLP arXiv papers",
+    "where": "p. 5, Sec 3.3 + Table 2",
+    "note": ""
+   },
+   "I": {
+    "status": "ok",
+    "value": "GPT-4o zero-shot + RAG (Semantic Scholar retrieval, GPT-4o-mini rerank top-5); also other LLMs and MARG",
+    "where": "p. 7, Sec 5.3 (Semantic Scholar, 18-paper pool, GPT-4o-mini rerank, top 5)",
+    "note": ""
+   },
+   "C": {
+    "status": "ok",
+    "value": "Same system without RAG; human experts 86%",
+    "where": "p. 8, Table 3",
+    "note": ""
+   },
+   "O": {
+    "status": "ok",
+    "value": "Coarse acc GPT-4o 52.0% -> 64.2% (+12.2); fine 1.34 -> 1.71; human-eval 45.9 -> 61.9%; MARG+RAG 77.9%",
+    "where": "p. 8, Table 3 (52.0 +12.2; 1.34 +0.37; 45.9 +16.0; MARG 68.1 +9.8); p. 9, Table 6 (61.9%)",
+    "note": "64.2, 1.71 and 77.9 are base + delta; the table prints only the deltas."
+   },
+   "S": {
+    "status": "ok",
+    "value": "Within-system pre/post benchmark comparison (ablation)",
+    "where": "p. 8, Sec 6.2",
+    "note": ""
+   },
+   "T": {
+    "status": "ok",
+    "value": "arXiv NLP papers Mar-May 2024 (paper 2025)",
+    "where": "p. 5, Sec 3.3",
+    "note": "No model run dates given."
+   }
+  },
+  "evd_text_issue": ""
+ },
+ {
+  "citekey": "shahidLiteratureGroundedNoveltyAssessment2025",
+  "evd": "4",
+  "evd_sheet_row": "5",
+  "version": "arXiv 2506.22026v1 (27 Jun 2025)",
+  "source": "alphaXiv answer_pdf_queries, arXiv 2506.22026v1 (https://arxiv.org/pdf/2506.22026v1)",
+  "fields": {
+   "P": {
+    "status": "changed",
+    "value": "32-idea held-out test set of scientific ideas (Scideator + ICLR/NeurIPS OpenReview), expert binary novelty labels",
+    "where": "p. 3, Sec 3; p. 5, Sec 5 (35 train / 32 test); p. 9, Sec 8",
+    "note": "Removed 'CS/NLP': the paper does not state the field of the test ideas."
+   },
+   "I": {
+    "status": "changed",
+    "value": "AI Scientist (Lu et al.) novelty prompt, given idea + fixed top-10 retrieved papers (prompt-only swap)",
+    "where": "p. 5-6, Sec 5 Baselines",
+    "note": "Removed 'few-shot': the paper compares only AI Scientist's prompt and never says it uses examples; Table 1 lists it under 'Other Novelty Checkers', not the in-context setting."
+   },
+   "C": {
+    "status": "ok",
+    "value": "Expert labels (2 authors); Idea Novelty Checker gpt-4o (kappa 0.59); AI Researcher gpt-4o and Claude-3.5-Sonnet",
+    "where": "p. 3, Sec 3 (first and second authors); p. 7, Table 1",
+    "note": ""
+   },
+   "O": {
+    "status": "ok",
+    "value": "AI Scientist: Acc 0.47, F1 0.44, kappa 0.05; vs INC F1 0.79/kappa 0.59; AI Researcher gpt-4o F1 0.75/kappa 0.52",
+    "where": "p. 7, Table 1 (AI Scientist 0.47/0.44/0.05; INC 0.79/0.59; AI Researcher gpt-4o 0.75/0.52)",
+    "note": ""
+   },
+   "S": {
+    "status": "ok",
+    "value": "Comparative few-shot LLM benchmark on expert-annotated test set",
+    "where": "p. 5-7",
+    "note": ""
+   },
+   "T": {
+    "status": "ok",
+    "value": "Ideas from Scideator + ICLR 2022/NeurIPS 2023 OpenReview; gpt-4o run Aug-Sep 2024; paper 2025",
+    "where": "p. 3, Sec 3; p. 6, footnote 7 (gpt-4o used Aug-Sep 2024)",
+    "note": ""
+   }
+  },
+  "evd_text_issue": "'few-shot' is not supported: the paper compares only AI Scientist's novelty prompt and does not say it uses in-context examples (pp. 5-7, Table 1)."
+ },
+ {
+  "citekey": "shahidLiteratureGroundedNoveltyAssessment2025",
+  "evd": "46",
+  "evd_sheet_row": "49",
+  "version": "arXiv 2506.22026v1 (27 Jun 2025)",
+  "source": "alphaXiv answer_pdf_queries, arXiv 2506.22026v1 (https://arxiv.org/pdf/2506.22026v1)",
+  "fields": {
+   "P": {
+    "status": "ok",
+    "value": "32-idea held-out test set (ideas from Scideator + ICLR'22/NeurIPS'23 OpenReview submissions), binary expert novelty labels",
+    "where": "p. 3, Sec 3; p. 5, Sec 5",
+    "note": ""
+   },
+   "I": {
+    "status": "ok",
+    "value": "Idea Novelty Checker: RAG (Semantic Scholar, SPECTER-2, facet RankGPT) + gpt-4o 15-shot expert-labeled examples",
+    "where": "p. 4-6, Sec 4.1, Sec 5 Implementation (SPECTER-2, N=100, k=10, gpt-4o, 15 examples)",
+    "note": ""
+   },
+   "C": {
+    "status": "ok",
+    "value": "Expert labels (2 authors); zero-shot, DSPy, TextGRAD, OpenReview-example baselines; AI Scientist, AI Researcher",
+    "where": "p. 3, Sec 3; p. 5, Sec 5 Baselines; p. 7, Table 1",
+    "note": ""
+   },
+   "O": {
+    "status": "ok",
+    "value": "F1 0.79 (kappa 0.59, acc 0.81) vs zero-shot F1 0.65, TextGRAD 0.76, DSPy 0.52-0.58, OpenReview examples 0.43",
+    "where": "p. 7, Table 1",
+    "note": ""
+   },
+   "S": {
+    "status": "ok",
+    "value": "Few-shot LLM evaluation vs expert-annotated held-out test set",
+    "where": "p. 5-7",
+    "note": ""
+   },
+   "T": {
+    "status": "ok",
+    "value": "Ideas from Scideator + ICLR 2022/NeurIPS 2023 OpenReview; gpt-4o run Aug-Sep 2024; paper 2025",
+    "where": "p. 3, Sec 3; p. 6, footnote 7",
+    "note": ""
+   }
+  },
+  "evd_text_issue": ""
+ },
+ {
+  "citekey": "shahidLiteratureGroundedNoveltyAssessment2025",
+  "evd": "75",
+  "evd_sheet_row": "80",
+  "version": "arXiv 2506.22026v1 (27 Jun 2025)",
+  "source": "alphaXiv answer_pdf_queries, arXiv 2506.22026v1 (https://arxiv.org/pdf/2506.22026v1)",
+  "fields": {
+   "P": {
+    "status": "ok",
+    "value": "58 not-novel ideas (13 from test set + 45 published NLP papers)",
+    "where": "p. 6, Sec 6.2 Setup",
+    "note": ""
+   },
+   "I": {
+    "status": "ok",
+    "value": "Idea Novelty Checker complete pipeline with facet-based RankGPT (gpt-4o re-ranking, o3-mini novelty evaluation)",
+    "where": "p. 6-7, Sec 6.2 (o3-mini for Step 3, gpt-4o for re-ranking)",
+    "note": ""
+   },
+   "C": {
+    "status": "ok",
+    "value": "Ablations: general-relevance RankGPT, embedding filtering only, snippet only, keyword only",
+    "where": "p. 6-7, Sec 6.2",
+    "note": ""
+   },
+   "O": {
+    "status": "ok",
+    "value": "Not-novel accuracy: complete 89.66% vs relevance RankGPT 13.79%, embedding-only 10.34%, snippet 8.62%, keyword 5.17%",
+    "where": "p. 7, Table 2",
+    "note": ""
+   },
+   "S": {
+    "status": "ok",
+    "value": "Ablation study",
+    "where": "p. 6-7, Sec 6.2",
+    "note": ""
+   },
+   "T": {
+    "status": "ok",
+    "value": "Not reported for ablation (o3-mini used); paper 2025",
+    "where": "p. 6-7, Sec 6.2; p. 6 footnote 7 covers gpt-4o only",
+    "note": "No run date for the ablation; the 45 published NLP papers are undated."
+   }
+  },
+  "evd_text_issue": ""
+ },
+ {
+  "citekey": "huntington-kleinLLMsActRepositories2024",
+  "evd": "50",
+  "evd_sheet_row": "55",
+  "version": "arXiv 2412.10635v1 (14 Dec 2024)",
+  "source": "alphaXiv answer_pdf_queries, arXiv 2412.10635v1; Figure 1 read from rendered PDF page 8 (https://arxiv.org/pdf/2412.10635v1)",
+  "fields": {
+   "P": {
+    "status": "ok",
+    "value": "172 candidate confounders (112 expert-considered + 60 non-confounders), Coronary Drug Project, causal inference/medicine",
+    "where": "p. 4, Methods (60 non-confounders); p. 7, Data (172 potential confounders)",
+    "note": "112 = 172 - 60, derived."
+   },
+   "I": {
+    "status": "ok",
+    "value": "Claude 3.5 Sonnet, GPT-4o (temp 0.7, 10 calls), GPT-o1-preview (1 call); few-shot (3 worked examples), MCQ, direct/indirect prompts",
+    "where": "p. 5, Methods (three worked examples); p. 6 (temperature 0.7, ten times; o1-preview once); p. 7, Data",
+    "note": ""
+   },
+   "C": {
+    "status": "ok",
+    "value": "Same models across prompt variants (direct vs indirect, reasoning vs not, option order)",
+    "where": "p. 6, Methods (no-reasoning and option-order variants)",
+    "note": ""
+   },
+   "O": {
+    "status": "ok",
+    "value": "Direct vs indirect kappa: o1 0.16, Claude 0.21, GPT-4o 0.24; option order changed 36.7% of Claude labels (kappa 0.41) and 65.7% of GPT-4o labels (kappa 0.13)",
+    "where": "pp. 14-15 (kappa .16 o1, .21 Claude, .24 GPT-4o); p. 16 (36.7%, kappa .41; 65.7%, kappa .13); Figs 6 and 8",
+    "note": ""
+   },
+   "S": {
+    "status": "ok",
+    "value": "Robustness/consistency sub-analysis",
+    "where": "pp. 11-17, Consistency section",
+    "note": ""
+   },
+   "T": {
+    "status": "ok",
+    "value": "Responses collected Oct 9-15, 2024 (non-confounders Nov 23-Dec 8, 2024); expert sets from CDPRG 1980, Murray & Hernan 2016, Debertin 2024 (paper 2024)",
+    "where": "p. 7, Data; p. 4, Methods",
+    "note": ""
+   }
+  },
+  "evd_text_issue": ""
+ },
+ {
+  "citekey": "huntington-kleinLLMsActRepositories2024",
+  "evd": "54",
+  "evd_sheet_row": "59",
+  "version": "arXiv 2412.10635v1 (14 Dec 2024)",
+  "source": "alphaXiv answer_pdf_queries, arXiv 2412.10635v1; Figure 1 read from rendered PDF page 8 (https://arxiv.org/pdf/2412.10635v1)",
+  "fields": {
+   "P": {
+    "status": "ok",
+    "value": "172 candidate confounders (112 expert-considered + 60 non-confounders), Coronary Drug Project, causal inference/medicine",
+    "where": "p. 4; p. 7",
+    "note": ""
+   },
+   "I": {
+    "status": "ok",
+    "value": "Claude 3.5 Sonnet, GPT-4o (temp 0.7, 10 calls), GPT-o1-preview (1 call); few-shot (3 worked examples), MCQ, direct/indirect prompts",
+    "where": "pp. 5-7",
+    "note": ""
+   },
+   "C": {
+    "status": "ok",
+    "value": "Expert-curated confounder sets (CDPRG 1980, Murray & Hernan 2016, Debertin 2024) incl. trimmed and non-confounders",
+    "where": "p. 4, Methods",
+    "note": ""
+   },
+   "O": {
+    "status": "changed",
+    "value": "Direct, % at 100% confounder: trimmed 79/89/95% vs Added-in-2016 30/50/30% and Final DAG 69/76/71% (Claude/GPT-4o/o1)",
+    "where": "p. 8, Figure 1 (rightmost 100% bin); p. 9 text ('only GPT-4o including even 50% of them')",
+    "note": "Added-in-2016 was 50/50/80%. Figure 1 shows Claude 30%, GPT-4o 50%, GPT-o1 30% at 100% (o1 has 70% at 0%), as the prior audit said. Trimmed and Final DAG values confirmed."
+   },
+   "S": {
+    "status": "ok",
+    "value": "Ground-truth-anchored LLM benchmark (single case study)",
+    "where": "pp. 3-4",
+    "note": ""
+   },
+   "T": {
+    "status": "ok",
+    "value": "Responses collected Oct 9-15, 2024 (non-confounders Nov 23-Dec 8, 2024); expert sets from CDPRG 1980, Murray & Hernan 2016, Debertin 2024 (paper 2024)",
+    "where": "p. 7, Data; p. 4, Methods",
+    "note": ""
+   }
+  },
+  "evd_text_issue": ""
+ },
+ {
+  "citekey": "wuAutomatedNoveltyEvaluationa",
+  "evd": "70",
+  "evd_sheet_row": "75",
+  "version": "arXiv 2507.11330v1 (15 Jul 2025 preprint); published JASIST 76(11):1452-1469, doi 10.1002/asi.70005, could not be opened (Wiley bot check)",
+  "source": "alphaXiv answer_pdf_queries, arXiv 2507.11330v1 (https://arxiv.org/pdf/2507.11330v1)",
+  "fields": {
+   "P": {
+    "status": "changed",
+    "value": "2,432 ICLR 2022 papers (method sections + reviews), binary method novelty; 8:1:1 train/dev/test split",
+    "where": "p. 13-14, Sec 3.2 + Table 1; p. 18, Sec 5.1",
+    "note": "'test ~244' is not in the paper; it gives only an 8:1:1 split (about 243 test papers). Checked against arXiv 2507.11330v1 because the published JASIST version was not readable here. The 2026-11-17 vault audit quotes JASIST p. 1461 with the same Table 2 values."
+   },
+   "I": {
+    "status": "changed",
+    "value": "Ours-SciBERT: fine-tuned SciBERT + knowledge-guided sparse attention; inputs human review sentences + ChatGPT summaries of method sections",
+    "where": "p. 5 (footnote 2: chat.openai.com); p. 15-16, Sec 4",
+    "note": "Removed '(gpt-3.5-turbo)': the paper names gpt-3.5-turbo-0125 only for the zero-shot ChatGPT baseline (p. 19), not for the model that wrote the LLM-knowledge summaries. Checked against arXiv 2507.11330v1 because the published JASIST version was not readable here. The 2026-11-17 vault audit quotes JASIST p. 1461 with the same Table 2 values."
+   },
+   "C": {
+    "status": "ok",
+    "value": "5 fine-tuned PLMs (BERT, RoBERTa, SciBERT, XLNet, ALBERT); zero-shot LLaMA-3.1-8B, ChatGPT, GPT-4o, Claude-3.5-Sonnet",
+    "where": "p. 18-20, Sec 5.1-5.2 (Llama 3.1 8B, gpt-3.5-turbo-0125, gpt-4o, claude-3-5-sonnet-all)",
+    "note": "Checked against arXiv 2507.11330v1 because the published JASIST version was not readable here. The 2026-11-17 vault audit quotes JASIST p. 1461 with the same Table 2 values."
+   },
+   "O": {
+    "status": "ok",
+    "value": "Weighted F1 0.83, Acc 0.84 vs SciBERT 0.73, Claude-3.5 0.69, GPT-4o 0.68",
+    "where": "p. 21, Table 2 (HK & LLMK columns)",
+    "note": "Weighted F1 per p. 18. Checked against arXiv 2507.11330v1 because the published JASIST version was not readable here. The 2026-11-17 vault audit quotes JASIST p. 1461 with the same Table 2 values."
+   },
+   "S": {
+    "status": "ok",
+    "value": "Cross-sectional supervised-learning benchmark",
+    "where": "pp. 18-25",
+    "note": "Checked against arXiv 2507.11330v1 because the published JASIST version was not readable here. The 2026-11-17 vault audit quotes JASIST p. 1461 with the same Table 2 values."
+   },
+   "T": {
+    "status": "ok",
+    "value": "ICLR 2022 papers; paper 2024",
+    "where": "p. 13, Sec 3.2; p. 27, Sec 6.1.1",
+    "note": "No crawl or run dates in the preprint. 'paper 2024' could not be checked against the published version. Checked against arXiv 2507.11330v1 because the published JASIST version was not readable here. The 2026-11-17 vault audit quotes JASIST p. 1461 with the same Table 2 values."
+   }
+  },
+  "evd_text_issue": ""
+ },
+ {
+  "citekey": "wuAutomatedNoveltyEvaluationa",
+  "evd": "76",
+  "evd_sheet_row": "81",
+  "version": "arXiv 2507.11330v1 (15 Jul 2025 preprint); published JASIST 76(11):1452-1469, doi 10.1002/asi.70005, could not be opened (Wiley bot check)",
+  "source": "alphaXiv answer_pdf_queries, arXiv 2507.11330v1 (https://arxiv.org/pdf/2507.11330v1)",
+  "fields": {
+   "P": {
+    "status": "changed",
+    "value": "2,432 ICLR 2022 papers, binary method novelty; same held-out test split (8:1:1)",
+    "where": "p. 14, Table 1; p. 18, Sec 5.1",
+    "note": "'~244' is not in the paper; it gives only the 8:1:1 split. Checked against arXiv 2507.11330v1 because the published JASIST version was not readable here. The 2026-11-17 vault audit quotes JASIST p. 1461 with the same Table 2 values."
+   },
+   "I": {
+    "status": "changed",
+    "value": "Ours-SciBERT (fine-tuned SciBERT knowledge fusion, HK + ChatGPT LLMK inputs)",
+    "where": "p. 5 (footnote 2); p. 15-16, Sec 4",
+    "note": "Removed 'gpt-3.5-turbo': that version is given only for the zero-shot ChatGPT baseline. Checked against arXiv 2507.11330v1 because the published JASIST version was not readable here. The 2026-11-17 vault audit quotes JASIST p. 1461 with the same Table 2 values."
+   },
+   "C": {
+    "status": "ok",
+    "value": "Ablations: w/o knowledge-guided module, w/o SAR, w/o self-attention; SciBERT PLM baseline (F1 0.73)",
+    "where": "p. 24-25, Sec 5.4 + Table 4; p. 21, Table 2 (SciBERT 0.73)",
+    "note": "Checked against arXiv 2507.11330v1 because the published JASIST version was not readable here. The 2026-11-17 vault audit quotes JASIST p. 1461 with the same Table 2 values."
+   },
+   "O": {
+    "status": "ok",
+    "value": "Weighted F1/Acc: full 0.83/0.84; w/o knowledge-guided 0.73/0.74; w/o SAR 0.79/0.80; w/o self-attention 0.81/0.82",
+    "where": "p. 25, Table 4",
+    "note": "Checked against arXiv 2507.11330v1 because the published JASIST version was not readable here. The 2026-11-17 vault audit quotes JASIST p. 1461 with the same Table 2 values."
+   },
+   "S": {
+    "status": "ok",
+    "value": "Component-ablation study",
+    "where": "p. 24-25, Sec 5.4",
+    "note": "Checked against arXiv 2507.11330v1 because the published JASIST version was not readable here. The 2026-11-17 vault audit quotes JASIST p. 1461 with the same Table 2 values."
+   },
+   "T": {
+    "status": "ok",
+    "value": "ICLR 2022 papers; paper 2024",
+    "where": "p. 13; p. 27",
+    "note": "No crawl or run dates in the preprint. Checked against arXiv 2507.11330v1 because the published JASIST version was not readable here. The 2026-11-17 vault audit quotes JASIST p. 1461 with the same Table 2 values."
+   }
+  },
+  "evd_text_issue": ""
+ }
+]

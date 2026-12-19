@@ -1,0 +1,508 @@
+[
+ {
+  "citekey": "akyonEvaluatingCapabilitiesGenerative2024",
+  "evd": "23",
+  "evd_sheet_row": "24",
+  "version": "JMIR Med Inform 2024;12:e59258 (published version)",
+  "source": "PubMed get_full_text_article PMC11411230 (doi 10.2196/59258); full-text XML of the published article, so section/table given, not PDF page",
+  "fields": {
+   "P": {
+    "status": "ok",
+    "value": "39 observational obesity studies from PubMed (33 for Claude v1); 15 STROBE questions x 10 trials",
+    "where": "Methods: Paper Selection; Benchmark Pipeline; LLMs (Claude v1 limited to 33 papers); Results para 1",
+    "note": ""
+   },
+   "I": {
+    "status": "ok",
+    "value": "6 LLMs with RAG, zero-shot, T=0.1: GPT 3.5-turbo-1106, GPT 4-0613, GPT 4-1106, Claude v1, PaLM 2, Gemini Pro 1.0",
+    "where": "Methods: Benchmark Pipeline (text-ada-embedding-002, LanceDB); LLMs + Table 2 (versions, Gemini Pro 1.0); temperature 0.1",
+    "note": "'zero-shot' is not a word the paper uses; it fits the method (system prompt + question + retrieved chunks, no examples given)."
+   },
+   "C": {
+    "status": "ok",
+    "value": "Gold answers from 1 medical professor (verified by 1 epidemiologist); other LLMs",
+    "where": "Methods: Benchmark Development (medical professor; epidemiology expert verified)",
+    "note": ""
+   },
+   "O": {
+    "status": "changed",
+    "value": "% correct: GPT-3.5-turbo 66.9%, GPT-4-1106 65.6% (p=.06), PaLM 2 62.1%, Claude v1 58.3%, Gemini 49.2%, GPT-4-0613 44.1%",
+    "where": "Results para 1-2 + Table 3",
+    "note": "Paper prints P=.06 for GPT-4-1106 vs GPT-3.5-Turbo (Results), not .061."
+   },
+   "S": {
+    "status": "ok",
+    "value": "Cross-sectional benchmark",
+    "where": "Methods: Design of Study",
+    "note": "Paper's own label is 'methodological research design'; journal article type 'Qualitative Study'. 'Cross-sectional benchmark' is a fair description, not contradicted."
+   },
+   "T": {
+    "status": "ok",
+    "value": "PubMed search 19 Dec 2023, articles from last 5 years; paper 2024",
+    "where": "Methods: Paper Selection (search 19 Dec 2023, past 5 years); Results (28/39 before GPT-3.5/GPT-4-0613 cutoff)",
+    "note": "No model run dates given; Table 2 lists model version dates only (GPT-3.5-Turbo and GPT-4-1106 'November 6, 2023'; GPT-4-0613 'June 13, 2023'), and the LLMs text gives contradictory version dates."
+   }
+  },
+  "evd_text_issue": "evd_text gives p = .061; the paper prints P=.06 (Results, comparison of GPT-4-1106 and GPT-3.5-Turbo-1106)."
+ },
+ {
+  "citekey": "akyonEvaluatingCapabilitiesGenerative2024",
+  "evd": "24",
+  "evd_sheet_row": "25",
+  "version": "JMIR Med Inform 2024;12:e59258 (published version)",
+  "source": "PubMed get_full_text_article PMC11411230 (doi 10.2196/59258); full-text XML of the published article, so section/table given, not PDF page",
+  "fields": {
+   "P": {
+    "status": "ok",
+    "value": "39 observational obesity studies from PubMed; 15 STROBE questions x 10 trials (5850 QA pairs)",
+    "where": "Methods: Paper Selection; Benchmark Pipeline; LLMs (Claude v1 limited to 33 papers); Results para 1",
+    "note": ""
+   },
+   "I": {
+    "status": "ok",
+    "value": "GPT 4-0613 with RAG (LanceDB + ada-002 embeddings), zero-shot, T=0.1",
+    "where": "Methods: Benchmark Pipeline (text-ada-embedding-002, LanceDB); LLMs + Table 2 (versions, Gemini Pro 1.0); temperature 0.1",
+    "note": "'zero-shot' is not a word the paper uses; it fits the method (system prompt + question + retrieved chunks, no examples given)."
+   },
+   "C": {
+    "status": "ok",
+    "value": "Gemini Pro 1.0, GPT 3.5-turbo-1106 and other LLMs; gold answers from 1 medical professor",
+    "where": "Methods: Benchmark Development (medical professor; epidemiology expert verified)",
+    "note": ""
+   },
+   "O": {
+    "status": "ok",
+    "value": "% correct: GPT-4-0613 44.1% vs Gemini Pro 49.2% (p<.001) vs GPT-3.5-turbo 66.9%",
+    "where": "Results para 2 + Table 3 (Gemini Pro 49.2% vs GPT-4-0613 44.1%, P<.001)",
+    "note": ""
+   },
+   "S": {
+    "status": "ok",
+    "value": "Cross-sectional benchmark",
+    "where": "Methods: Design of Study",
+    "note": "Paper's own label is 'methodological research design'; journal article type 'Qualitative Study'. 'Cross-sectional benchmark' is a fair description, not contradicted."
+   },
+   "T": {
+    "status": "ok",
+    "value": "PubMed search 19 Dec 2023; 28/39 articles pre Sep-2021 cutoff; paper 2024",
+    "where": "Methods: Paper Selection (search 19 Dec 2023, past 5 years); Results (28/39 before GPT-3.5/GPT-4-0613 cutoff)",
+    "note": "No model run dates given; Table 2 lists model version dates only (GPT-3.5-Turbo and GPT-4-1106 'November 6, 2023'; GPT-4-0613 'June 13, 2023'), and the LLMs text gives contradictory version dates."
+   }
+  },
+  "evd_text_issue": ""
+ },
+ {
+  "citekey": "akyonEvaluatingCapabilitiesGenerative2024",
+  "evd": "56",
+  "evd_sheet_row": "61",
+  "version": "JMIR Med Inform 2024;12:e59258 (published version)",
+  "source": "PubMed get_full_text_article PMC11411230 (doi 10.2196/59258); full-text XML of the published article, so section/table given, not PDF page",
+  "fields": {
+   "P": {
+    "status": "ok",
+    "value": "39 observational obesity studies from PubMed; 15 STROBE questions x 10 trials x 6 LLMs",
+    "where": "Methods: Paper Selection; Benchmark Pipeline; LLMs (Claude v1 limited to 33 papers); Results para 1",
+    "note": ""
+   },
+   "I": {
+    "status": "ok",
+    "value": "6 LLMs with RAG, zero-shot, T=0.1: GPT 3.5-turbo-1106, GPT 4-0613, GPT 4-1106, Claude v1, PaLM 2, Gemini Pro",
+    "where": "Methods: Benchmark Pipeline (text-ada-embedding-002, LanceDB); LLMs + Table 2 (versions, Gemini Pro 1.0); temperature 0.1",
+    "note": "'zero-shot' is not a word the paper uses; it fits the method (system prompt + question + retrieved chunks, no examples given)."
+   },
+   "C": {
+    "status": "ok",
+    "value": "Gold answers from 1 medical professor (verified by 1 epidemiologist); across-question comparison",
+    "where": "Methods: Benchmark Development (medical professor; epidemiology expert verified)",
+    "note": ""
+   },
+   "O": {
+    "status": "changed",
+    "value": "% correct (all LLMs): Q8 stat software 33.5%, Q15 funding 35.8%, Q1 36.5% vs best Q12 68.3%",
+    "where": "Results para 2 + Table 4",
+    "note": "Table 4 and text give one decimal (Q8 1971 (33.5), Q15 2107 (35.8), Q1 2147 (36.5), Q12 4025 (68.3)); the two-decimal values are not in the paper. Multimedia Appendix 1 not checked."
+   },
+   "S": {
+    "status": "ok",
+    "value": "Cross-sectional benchmark (item-level aggregate analysis)",
+    "where": "Methods: Design of Study",
+    "note": "Paper's own label is 'methodological research design'; journal article type 'Qualitative Study'. 'Cross-sectional benchmark' is a fair description, not contradicted."
+   },
+   "T": {
+    "status": "ok",
+    "value": "PubMed search 19 Dec 2023, articles from last 5 years; paper 2024",
+    "where": "Methods: Paper Selection (search 19 Dec 2023, past 5 years); Results (28/39 before GPT-3.5/GPT-4-0613 cutoff)",
+    "note": "No model run dates given; Table 2 lists model version dates only (GPT-3.5-Turbo and GPT-4-1106 'November 6, 2023'; GPT-4-0613 'June 13, 2023'), and the LLMs text gives contradictory version dates."
+   }
+  },
+  "evd_text_issue": ""
+ },
+ {
+  "citekey": "alharbiAutomatedAssessmentReporting2024",
+  "evd": "9",
+  "evd_sheet_row": "10",
+  "version": "Appl Sci 2024;14(22):10323 (published version, online 10 Nov 2024)",
+  "source": "Publisher full-text HTML https://www.mdpi.com/2076-3417/14/22/10323 read via WebFetch (doi 10.3390/app142210323); PDF download blocked by network, so section/table given, not PDF page",
+  "fields": {
+   "P": {
+    "status": "ok",
+    "value": "20 systematic-review abstracts from 4 orthodontic journals (AJO-DO, JO, EJO, AO), 12-item PRISMA-for-abstracts",
+    "where": "Methods (4 journals, random 5 SRs per journal); Table 2 (12 items)",
+    "note": ""
+   },
+   "I": {
+    "status": "ok",
+    "value": "ChatGPT 3.5 (free chat UI), expert-impersonation system prompt + chain-of-thought, abstract pasted in",
+    "where": "Methods (GPT-3.5 'offered at no cost'; abstracts copied from PubMed and pasted in; expert-impersonation system prompt; chain-of-thought in final user prompt)",
+    "note": "Paper does not name the interface; 'free chat UI' follows from 'no cost' + pasted into ChatGPT. Major deviations needed up to three re-prompts; runs per abstract not stated."
+   },
+   "C": {
+    "status": "ok",
+    "value": "2 human reviewers (authors) consensus ratings",
+    "where": "Methods (two reviewers F.A. and S.A., the authors; disagreements resolved by discussion to consensus)",
+    "note": ""
+   },
+   "O": {
+    "status": "ok",
+    "value": "Per-item % reported, Fisher p: perfect agreement 3/12; significant difference only eligibility (90% vs 60%, p=0.028); 11/12 n.s.",
+    "where": "Results + Table 2 (perfect agreement items 1, 2, 10; eligibility 18 (90%) vs 12 (60%), p=0.028; all other p>0.05)",
+    "note": ""
+   },
+   "S": {
+    "status": "ok",
+    "value": "Cross-sectional observational study",
+    "where": "Methods ('This cross-sectional observational study')",
+    "note": ""
+   },
+   "T": {
+    "status": "ok",
+    "value": "Abstracts published 2018-2022; ChatGPT 3.5 accessed 30 May 2024; paper 2024",
+    "where": "Methods (publications 2018-2022; abstracts submitted to ChatGPT 30 May 2024)",
+    "note": ""
+   }
+  },
+  "evd_text_issue": "Methods say chi-square or Fisher's exact tests were used; evd_text names Fisher's exact test only (not checked which test each p comes from)."
+ },
+ {
+  "citekey": "alharbiAutomatedAssessmentReporting2024",
+  "evd": "10",
+  "evd_sheet_row": "11",
+  "version": "Appl Sci 2024;14(22):10323 (published version, online 10 Nov 2024)",
+  "source": "Publisher full-text HTML https://www.mdpi.com/2076-3417/14/22/10323 read via WebFetch (doi 10.3390/app142210323); PDF download blocked by network, so section/table given, not PDF page",
+  "fields": {
+   "P": {
+    "status": "ok",
+    "value": "20 RCT abstracts from 4 orthodontic journals (AJO-DO, JO, EJO, AO), 17-item CONSORT-A",
+    "where": "Methods (4 journals, random 5 RCTs per journal); Table 1 (17 items)",
+    "note": "p. 3 scoring formula divides by 19 - NA items although the checklist has 17 items (paper inconsistency)."
+   },
+   "I": {
+    "status": "ok",
+    "value": "ChatGPT 3.5 (free chat UI), expert-impersonation system prompt + chain-of-thought, abstract pasted in",
+    "where": "Methods (GPT-3.5 'offered at no cost'; abstracts copied from PubMed and pasted in; expert-impersonation system prompt; chain-of-thought in final user prompt)",
+    "note": "Paper does not name the interface; 'free chat UI' follows from 'no cost' + pasted into ChatGPT. Major deviations needed up to three re-prompts; runs per abstract not stated."
+   },
+   "C": {
+    "status": "ok",
+    "value": "2 human reviewers (authors) consensus ratings",
+    "where": "Methods (two reviewers F.A. and S.A., the authors; disagreements resolved by discussion to consensus)",
+    "note": ""
+   },
+   "O": {
+    "status": "changed",
+    "value": "Per-item % reported, Fisher p: perfect agreement 6/17 per text (Table 1 shows 5: trial design 100% vs 80%, p=0.11); significant: randomization (100% vs 55%, p=0.001), recruitment (p<0.001); 15/17 n.s.",
+    "where": "Results + Table 1",
+    "note": "Results text lists trial design among six perfect-agreement items, but Table 1 shows 20 (100%) vs 16 (80%), p=0.11; only items 1, 2, 5, 6, 15 are 20/20 in both. Other numbers match Table 1."
+   },
+   "S": {
+    "status": "ok",
+    "value": "Cross-sectional observational study",
+    "where": "Methods ('This cross-sectional observational study')",
+    "note": ""
+   },
+   "T": {
+    "status": "ok",
+    "value": "Abstracts published 2018-2022; ChatGPT 3.5 accessed 30 May 2024; paper 2024",
+    "where": "Methods (publications 2018-2022; abstracts submitted to ChatGPT 30 May 2024)",
+    "note": ""
+   }
+  },
+  "evd_text_issue": "Methods say chi-square or Fisher's exact tests were used; evd_text names Fisher's exact test only. Paper's own text/table conflict on the number of perfect-agreement items (6 vs 5) does not affect the 15/17 claim."
+ },
+ {
+  "citekey": "robertsComparativeStudyChatGPT2023",
+  "evd": "11",
+  "evd_sheet_row": "12",
+  "version": "BMJ Health Care Inform 2023;30(1):e100830 (published version)",
+  "source": "PubMed get_full_text_article PMC10583079 (doi 10.1136/bmjhci-2023-100830) + PMC page for references; figures 1-2 are images that could not be read",
+  "fields": {
+   "P": {
+    "status": "ok",
+    "value": "30 implant-dentistry RCT abstracts (Menne, Pandis & Faggion 2021 SR)",
+    "where": "Methods para 1; ref 5 = Menne MC, Pandis N, Faggion CM, J Periodontol 2021 ('Reporting quality of abstracts of randomized controlled trials related to implant dentistry')",
+    "note": ""
+   },
+   "I": {
+    "status": "changed",
+    "value": "ChatGPT GPT-3.5 (no version pin), fixed prompt scoring each CONSORT-A domain (example in Fig. 1); number of runs not reported",
+    "where": "Methods ('performed using the GPT3.5 model'; prompt per CONSORT-A domain, Fig. 1)",
+    "note": "The paper never states a single run, and the prompt is shown only as an image (Fig. 1) that could not be read, so 'zero-shot' and 'with CONSORT-A item definitions' could not be confirmed; removed. Restore them if Fig. 1 shows them."
+   },
+   "C": {
+    "status": "ok",
+    "value": "2 clinician reviewers (consensus >=80%, then one reviewer solo)",
+    "where": "Methods para 1 (two clinician reviewers from the Menne et al. study, consensus >=80%, then one reviewer)",
+    "note": ""
+   },
+   "O": {
+    "status": "changed",
+    "value": "Bland-Altman mean difference in overall compliance score % between human evaluation and ChatGPT = 4.92% (printed 95% CI 0.62%, 0.37% likely typo)",
+    "where": "Abstract Results; Results para 1; Fig. 2 (image, not readable)",
+    "note": "The text does not state the direction of subtraction ('human - ChatGPT' unsupported); Fig. 2 axis labels could not be read."
+   },
+   "S": {
+    "status": "ok",
+    "value": "Cross-sectional method-comparison / agreement study",
+    "where": "Methods (Bland-Altman agreement, Welch t-test, Pearson r)",
+    "note": ""
+   },
+   "T": {
+    "status": "ok",
+    "value": "Not reported (paper 2023)",
+    "where": "Methods, Results, whole text searched",
+    "note": "No date of ChatGPT use given. Received 14 Jun 2023, published 12 Oct 2023. Intro wrongly says ChatGPT was unveiled 'November 2023'."
+   }
+  },
+  "evd_text_issue": ""
+ },
+ {
+  "citekey": "robertsComparativeStudyChatGPT2023",
+  "evd": "12",
+  "evd_sheet_row": "13",
+  "version": "BMJ Health Care Inform 2023;30(1):e100830 (published version)",
+  "source": "PubMed get_full_text_article PMC10583079 (doi 10.1136/bmjhci-2023-100830) + PMC page for references; figures 1-2 are images that could not be read",
+  "fields": {
+   "P": {
+    "status": "ok",
+    "value": "30 implant-dentistry RCT abstracts (Menne, Pandis & Faggion 2021 SR)",
+    "where": "Methods para 1; ref 5 = Menne MC, Pandis N, Faggion CM, J Periodontol 2021 ('Reporting quality of abstracts of randomized controlled trials related to implant dentistry')",
+    "note": ""
+   },
+   "I": {
+    "status": "changed",
+    "value": "ChatGPT GPT-3.5 (no version pin), fixed prompt scoring each CONSORT-A domain (example in Fig. 1); number of runs not reported",
+    "where": "Methods ('performed using the GPT3.5 model'; prompt per CONSORT-A domain, Fig. 1)",
+    "note": "The paper never states a single run, and the prompt is shown only as an image (Fig. 1) that could not be read, so 'zero-shot' and 'with CONSORT-A item definitions' could not be confirmed; removed. Restore them if Fig. 1 shows them."
+   },
+   "C": {
+    "status": "ok",
+    "value": "2 clinician reviewers (consensus >=80%, then one reviewer solo)",
+    "where": "Methods para 1 (two clinician reviewers from the Menne et al. study, consensus >=80%, then one reviewer)",
+    "note": ""
+   },
+   "O": {
+    "status": "changed",
+    "value": "Per-domain mean abs. OCS difference: conclusion highest 0.764 (reported 95% CI 0.186-0.280 excludes it), Welch p=0.001, r=0.06",
+    "where": "Results para 2 + Table 1 (Conclusion row)",
+    "note": "Table 1 prints P=0.001 (Welch's t-test) for conclusion, not p<0.001; Methods set significance at P<0.001."
+   },
+   "S": {
+    "status": "ok",
+    "value": "Cross-sectional method-comparison / agreement study",
+    "where": "Methods (Bland-Altman agreement, Welch t-test, Pearson r)",
+    "note": ""
+   },
+   "T": {
+    "status": "ok",
+    "value": "Not reported (paper 2023)",
+    "where": "Methods, Results, whole text searched",
+    "note": "No date of ChatGPT use given. Received 14 Jun 2023, published 12 Oct 2023. Intro wrongly says ChatGPT was unveiled 'November 2023'."
+   }
+  },
+  "evd_text_issue": ""
+ },
+ {
+  "citekey": "robertsComparativeStudyChatGPT2023",
+  "evd": "13",
+  "evd_sheet_row": "14",
+  "version": "BMJ Health Care Inform 2023;30(1):e100830 (published version)",
+  "source": "PubMed get_full_text_article PMC10583079 (doi 10.1136/bmjhci-2023-100830) + PMC page for references; figures 1-2 are images that could not be read",
+  "fields": {
+   "P": {
+    "status": "ok",
+    "value": "30 implant-dentistry RCT abstracts (Menne, Pandis & Faggion 2021 SR)",
+    "where": "Methods para 1; ref 5 = Menne MC, Pandis N, Faggion CM, J Periodontol 2021 ('Reporting quality of abstracts of randomized controlled trials related to implant dentistry')",
+    "note": ""
+   },
+   "I": {
+    "status": "changed",
+    "value": "ChatGPT GPT-3.5 (no version pin), fixed prompt scoring each CONSORT-A domain (example in Fig. 1); number of runs not reported",
+    "where": "Methods ('performed using the GPT3.5 model'; prompt per CONSORT-A domain, Fig. 1)",
+    "note": "The paper never states a single run, and the prompt is shown only as an image (Fig. 1) that could not be read, so 'zero-shot' and 'with CONSORT-A item definitions' could not be confirmed; removed. Restore them if Fig. 1 shows them."
+   },
+   "C": {
+    "status": "ok",
+    "value": "2 clinician reviewers (consensus >=80%, then one reviewer solo)",
+    "where": "Methods para 1 (two clinician reviewers from the Menne et al. study, consensus >=80%, then one reviewer)",
+    "note": ""
+   },
+   "O": {
+    "status": "changed",
+    "value": "Per-domain Pearson r: intervention 0.02, number analysed 0.04, objective 0.06, conclusion 0.06 (lowest); highest trial design 0.49, blinding 0.44 (Welch p=0.054, 0.091)",
+    "where": "Results para 2 + Table 1 (Pearson r column)",
+    "note": "Table 1: number analysed r=0.04 is below objective 0.06 (tied with conclusion 0.06), so 'objective weakest' holds only for the text. The p-values in Table 1 are Welch's t-test, not tests of r; 'n.s.' replaced by the printed values."
+   },
+   "S": {
+    "status": "ok",
+    "value": "Cross-sectional method-comparison / agreement study",
+    "where": "Methods (Bland-Altman agreement, Welch t-test, Pearson r)",
+    "note": ""
+   },
+   "T": {
+    "status": "ok",
+    "value": "Not reported (paper 2023)",
+    "where": "Methods, Results, whole text searched",
+    "note": "No date of ChatGPT use given. Received 14 Jun 2023, published 12 Oct 2023. Intro wrongly says ChatGPT was unveiled 'November 2023'."
+   }
+  },
+  "evd_text_issue": "evd_text says agreement was least on intervention and objective (r = 0.02, 0.06), as the paper's text says, but Table 1 shows number analysed r = 0.04 below objective, and conclusion tied at 0.06. The paper's text also calls harms (0.32) and trial registration (0.34) the strongest, while Table 1 shows trial design 0.49 and blinding 0.44 higher."
+ },
+ {
+  "citekey": "hasanIntegratingLargeLanguage2024",
+  "evd": "27",
+  "evd_sheet_row": "28",
+  "version": "BMJ Evid Based Med 2024;29(6):394-398 (published version)",
+  "source": "PubMed abstract only, PMID 38383136 (doi 10.1136/bmjebm-2023-112597); full text paywalled at ebm.bmj.com, no open copy found",
+  "fields": {
+   "P": {
+    "status": "not_verified",
+    "value": "307 non-randomised studies from 36 Cochrane systematic reviews (medicine) with ROBINS-I assessments",
+    "where": "Abstract only",
+    "note": "Full text paywalled (BMJ EBM), no open copy found; only the PubMed abstract could be read. Abstract does not give 307 studies or 36 Cochrane reviews."
+   },
+   "I": {
+    "status": "not_verified",
+    "value": "GPT-4 via ChatGPT Plus, zero-shot; Methods + Results copy-pasted from Word-converted text",
+    "where": "Abstract (GPT-4 confirmed)",
+    "note": "Full text paywalled (BMJ EBM), no open copy found; only the PubMed abstract could be read. ChatGPT Plus, zero-shot and copy-paste of Methods/Results not in the abstract."
+   },
+   "C": {
+    "status": "not_verified",
+    "value": "Published Cochrane reviewers' ROBINS-I judgments",
+    "where": "Abstract ('human reviewers')",
+    "note": "Full text paywalled (BMJ EBM), no open copy found; only the PubMed abstract could be read. Abstract says 'human reviewers', not Cochrane reviewers."
+   },
+   "O": {
+    "status": "not_verified",
+    "value": "Overall RoB: raw agreement 61%, weighted kappa 0.13, Kendall tau 0.35; domains 31-71% raw, kappa 0.02-0.28",
+    "where": "Abstract (overall raw agreement 61%, Kendall 0.35 confirmed)",
+    "note": "Full text paywalled (BMJ EBM), no open copy found; only the PubMed abstract could be read. Weighted kappa 0.13 and domain kappa 0.02-0.28 not checkable. Earlier audit (2026-11-17) quotes Table 1 per cent agreements 47/46/71/31/37/42/36% and 61% overall, consistent with 'domains 31-71% raw'."
+   },
+   "S": {
+    "status": "ok",
+    "value": "Methodological agreement study (single case)",
+    "where": "Abstract ('framework and case study'; evaluates GPT-4 agreement with human reviewers)",
+    "note": ""
+   },
+   "T": {
+    "status": "not_verified",
+    "value": "GPT-4 accessed Aug 2023; Cochrane SRs citing ROBINS-I (dates not reported); paper 2024",
+    "where": "Abstract only",
+    "note": "Full text paywalled (BMJ EBM), no open copy found; only the PubMed abstract could be read. 'GPT-4 accessed Aug 2023' not checkable."
+   }
+  },
+  "evd_text_issue": "Not checkable: weighted kappa 0.13, 307 studies and 36 reviews are not in the abstract; 61% and Kendall 0.35 match the abstract."
+ },
+ {
+  "citekey": "leucutaRiskBiasAssessment2025",
+  "evd": "53",
+  "evd_sheet_row": "58",
+  "version": "Diagnostics 2025;15(12):1451 (published version)",
+  "source": "PubMed get_full_text_article PMC12191753 (doi 10.3390/diagnostics15121451); full-text XML incl. Tables 1-3, so section/table given, not PDF page",
+  "fields": {
+   "P": {
+    "status": "ok",
+    "value": "10 diagnostic-accuracy articles (diabetes, PubMed), QUADAS-2 patient-selection domain (120 assessments)",
+    "where": "2.1; Table 3 (patient selection n=30 per model, total 79/120)",
+    "note": ""
+   },
+   "I": {
+    "status": "ok",
+    "value": "ChatGPT 4o, Grok 3, Gemini 2.0 Flash, DeepSeek V3; zero-shot via web UI, PDF upload, new session per article",
+    "where": "2.4 (public web-based interfaces, same prompt, PDF upload, new session per article)",
+    "note": "'Zero-shot' is not the paper's word; the single prompt gives no examples."
+   },
+   "C": {
+    "status": "ok",
+    "value": "2-author expert consensus QUADAS-2 assessments",
+    "where": "2.3 and 2.6 (two authors, consensus)",
+    "note": ""
+   },
+   "O": {
+    "status": "ok",
+    "value": "Qualitative error themes (consecutive sampling, case-control, exclusions); patient-selection correct 65.83% (Gemini 50%, GPT-4o 76.67%)",
+    "where": "3.4.1 (patient-selection reasoning errors); Table 3 (patient selection: ChatGPT 4o 23 (76.67), Gemini 15 (50), total 79 (65.83))",
+    "note": ""
+   },
+   "S": {
+    "status": "ok",
+    "value": "Qualitative reasoning-error analysis within cross-sectional benchmark",
+    "where": "2.6, 3.4",
+    "note": ""
+   },
+   "T": {
+    "status": "ok",
+    "value": "PubMed search 9 May 2025 (most recent articles); paper 2025",
+    "where": "2.1 (search 9 May 2025, most recent first)",
+    "note": "No model run dates given ('publicly available versions ... at the time of the study', 4.1)."
+   }
+  },
+  "evd_text_issue": ""
+ },
+ {
+  "citekey": "leucutaRiskBiasAssessment2025",
+  "evd": "59",
+  "evd_sheet_row": "64",
+  "version": "Diagnostics 2025;15(12):1451 (published version)",
+  "source": "PubMed get_full_text_article PMC12191753 (doi 10.3390/diagnostics15121451); full-text XML incl. Tables 1-3, so section/table given, not PDF page",
+  "fields": {
+   "P": {
+    "status": "ok",
+    "value": "10 diagnostic-accuracy articles (diabetes, PubMed, 7 specialties), 11 QUADAS-2 signaling questions (110 per model)",
+    "where": "2.1; 3.1 (7 specialties); 3.3 (110 = 11 questions x 10 articles)",
+    "note": "Two non-diagnostic articles were also run (3.5) but are outside the 110."
+   },
+   "I": {
+    "status": "ok",
+    "value": "Grok 3, ChatGPT 4o, DeepSeek V3, Gemini 2.0 Flash; zero-shot via web UI, PDF upload",
+    "where": "2.4 (public web-based interfaces, same prompt, PDF upload, new session per article)",
+    "note": "'Zero-shot' is not the paper's word; the single prompt gives no examples."
+   },
+   "C": {
+    "status": "ok",
+    "value": "2-author expert consensus QUADAS-2 assessments; models compared",
+    "where": "2.3 and 2.6 (two authors, consensus)",
+    "note": ""
+   },
+   "O": {
+    "status": "ok",
+    "value": "% correct (answer + reasoning): mean 72.95%; Grok 3 77.27%, GPT-4o 75.45%, DeepSeek 71.82%, Gemini 67.27%",
+    "where": "3.3; Table 2 (Grok 3 85/110 (77.27), ChatGPT4o 83 (75.45), DeepSeek V3 79 (71.82), Gemini 74 (67.27)); Discussion para 1 (mean 72.95%)",
+    "note": "Abstract and 3.3 text say 'ranging from 74.45% to 67.27%', contradicting Table 2's 77.27% for Grok 3."
+   },
+   "S": {
+    "status": "ok",
+    "value": "Cross-sectional benchmark",
+    "where": "2, 3.3",
+    "note": ""
+   },
+   "T": {
+    "status": "ok",
+    "value": "PubMed search 9 May 2025 (most recent articles); paper 2025",
+    "where": "2.1 (search 9 May 2025, most recent first)",
+    "note": "No model run dates given ('publicly available versions ... at the time of the study', 4.1)."
+   }
+  },
+  "evd_text_issue": "None against Table 2; note the paper's abstract and 3.3 give the top of the range as 74.45%, while Table 2 and the Discussion give 77.27%."
+ }
+]
