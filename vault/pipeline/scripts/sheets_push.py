@@ -11,7 +11,8 @@ It prints the URL of every tab it changed (JP wants those links). Nothing is wri
 Credential: a Google service account key (JSON file). Put its path in /Users/ppatel/.config/lives-ai-raters/.env as GOOGLE_SERVICE_ACCOUNT_FILE=/path/key.json and share the
 spreadsheet with the service account's e-mail address as Editor. Without the key the script says so and exits with 2 (the weekly run then falls back to the Claude session).
 """
-import json, os, subprocess, sys
+import json, os, subprocess, sys, re
+from urllib.parse import quote
 from pathlib import Path
 
 SCRIPTS = Path(__file__).resolve().parent; CFG = json.loads((SCRIPTS.parent / 'config' / 'candidate_sheet_tabs.json').read_text()); SHEET = CFG['sheet_id']
@@ -47,25 +48,31 @@ def col(n):   # 0-based index to letters
 
 class Sheet:
     def __init__(self, S): self.S = S; self.ids = {p['title']: p['sheetId'] for p in (x['properties'] for x in S.get(API, params={'fields': 'sheets.properties(sheetId,title)'}).json()['sheets'])}
-    def get(self, rng): r = self.S.get(f'{API}/values/{rng}', params={'majorDimension': 'ROWS'}); r.raise_for_status(); return r.json().get('values', [])
+    def get(self, rng): r = self.S.get(f"{API}/values/{quote(rng, safe='')}", params={'majorDimension': 'ROWS'}); r.raise_for_status(); return r.json().get('values', [])
     def append(self, tab, vals):
-        r = self.S.post(f"{API}/values/'{tab}'!A1:append", params={'valueInputOption': 'USER_ENTERED', 'insertDataOption': 'INSERT_ROWS'}, json={'values': vals}); r.raise_for_status(); return r.json()['updates']['updatedRange']
+        r = self.S.post(f"{API}/values/{quote(chr(39) + tab + chr(39) + '!A1', safe='')}:append", params={'valueInputOption': 'USER_ENTERED', 'insertDataOption': 'INSERT_ROWS'}, json={'values': vals}); r.raise_for_status(); return r.json()['updates']['updatedRange']
     def batch(self, reqs): r = self.S.post(f'{API}:batchUpdate', json={'requests': reqs}); r.raise_for_status()
     def url(self, tab): return f'https://docs.google.com/spreadsheets/d/{SHEET}/edit?gid={self.ids[tab]}'
 
 
 def push(sh, tab, vals, idcol, ids, ncols, urls, text_ab=True):
-    import re
     if text_ab: vals = [[('\'' + str(r[0]) if re.fullmatch(r'\d{4}-\d{2}-\d{2}', str(r[0])) else r[0]), ('\'' + str(r[1]) if len(r) > 1 and re.fullmatch(r'\d{2}:\d{2}', str(r[1])) else (r[1] if len(r) > 1 else ''))] + list(r[2:]) for r in vals]   # JP, 2026-12-09: Date added and Run stay text like the older rows (USER_ENTERED turned them into serial numbers 46365 and 0.79)
     have = {r[0] for r in sh.get(f"'{tab}'!{idcol}2:{idcol}60000") if r}
-    if any(i in have for i in ids): print(f'{tab}: some ids are already in the tab, not appended (an earlier attempt did it)'); return False
+    if ids and all(i in have for i in ids): print(f'{tab}: all {len(ids)} rows are already there (added by an earlier attempt)'); urls.append((tab, sh.url(tab))); return True   # JP, 2026-12-15: a run that stopped between tabs can be finished
+    old = [i for i in ids if i in have]
+    if old: print(f'{tab}: {len(old)} of {len(ids)} rows skipped, their source ids are already in the tab: {old[:5]}'); vals = [v for v, i in zip(vals, ids) if i not in have]; ids = [i for i in ids if i not in have]   # JP, 2026-12-15: skip these and add the rest (a newer title or version of a listed record stopped the whole tab)
+    sid = sh.ids[tab]; bf = next((x.get('basicFilter') for x in sh.S.get(API, params={'fields': 'sheets(properties.sheetId,basicFilter)'}).json()['sheets'] if x['properties']['sheetId'] == sid), None)
+    if bf: sh.batch([{'clearBasicFilter': {'sheetId': sid}}])
     rng = sh.append(tab, vals); first = int(''.join(c for c in rng.split('!')[1].split(':')[0] if c.isdigit())); last = first + len(vals) - 1
     sid = sh.ids[tab]; src = {'sheetId': sid, 'startRowIndex': 2, 'endRowIndex': 3, 'startColumnIndex': 0, 'endColumnIndex': ncols}; dst = {'sheetId': sid, 'startRowIndex': first - 1, 'endRowIndex': last, 'startColumnIndex': 0, 'endColumnIndex': ncols}
     sh.batch([{'copyPaste': {'source': src, 'destination': dst, 'pasteType': 'PASTE_FORMAT'}}, {'copyPaste': {'source': src, 'destination': dst, 'pasteType': 'PASTE_DATA_VALIDATION'}}])
     # JP, 2026-12-09: the newest rows go to the top of the tab (rows 2 and down). A filter that hides values would make the move skip hidden rows, so it is cleared and set again with the same hidden values and a range that covers every data row.
-    bf = next((x.get('basicFilter') for x in sh.S.get(API, params={'fields': 'sheets(properties.sheetId,basicFilter)'}).json()['sheets'] if x['properties']['sheetId'] == sid), None)
-    if bf: sh.batch([{'clearBasicFilter': {'sheetId': sid}}])
-    sh.batch([{'moveDimension': {'source': {'sheetId': sid, 'dimension': 'ROWS', 'startIndex': first - 1, 'endIndex': last}, 'destinationIndex': 1}}])
+    if first > 2: sh.batch([{'moveDimension': {'source': {'sheetId': sid, 'dimension': 'ROWS', 'startIndex': first - 1, 'endIndex': last}, 'destinationIndex': 1}}])
+    cf = next(x for x in sh.S.get(API, params={'fields': 'sheets(properties(sheetId,gridProperties.rowCount),conditionalFormats)'}).json()['sheets'] if x['properties']['sheetId'] == sid)   # JP, 2026-12-15: rows added to an empty tab pushed the Decision colors below the data; set them back to row 2 and down
+    for k, r in enumerate(cf.get('conditionalFormats', [])):
+        v = r.get('booleanRule', {}).get('condition', {}).get('values', [{}])[0].get('userEnteredValue', ''); m = re.fullmatch(r'(=\$[A-Z]+)\d+(=".*")', v)
+        if m and r['ranges'][0].get('startRowIndex', 0) > 1:
+            r['booleanRule']['condition']['values'][0]['userEnteredValue'] = f'{m[1]}2{m[2]}'; [g.update(startRowIndex=1, endRowIndex=cf['properties']['gridProperties']['rowCount']) for g in r['ranges']]; sh.batch([{'updateConditionalFormatRule': {'index': k, 'sheetId': sid, 'rule': r}}])
     if bf: bf['range']['endRowIndex'] = max(bf['range'].get('endRowIndex', 0), last); sh.batch([{'setBasicFilter': {'filter': bf}}])
     after = [r[0] for r in sh.get(f"'{tab}'!{idcol}2:{idcol}60000") if r]; miss = [i for i in ids if after.count(i) != 1]
     if miss: raise SystemExit(f'{tab}: {len(miss)} source ids not found exactly once after the append, for example {miss[:3]}')

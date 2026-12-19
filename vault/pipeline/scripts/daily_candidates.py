@@ -168,9 +168,10 @@ def score_rows(new, src, query_id, now):
             au = re.sub(r"^\[|\]$|'", '', str(au)); doi = CR.norm_doi(p.get('doi') or '')
             url = (f'https://doi.org/{doi}' if doi else '') or next(iter(re.findall(r'https?://[^\s\',\]]+', str(p.get('urls') or ''))), '') or str(p.get('fullTextUrl') or '').replace('None', '')
             row = [now.strftime('%Y-%m-%d'), now.strftime('%H:%M'), f'{src.capitalize()}: {query_id}', r['decision'], '', p['title'].strip(), str(p.get('year') or ''), ''] + [''] * len(MODELS) + ['', doi, str(p.get('venue') or '').replace('None', ''), url, au, ('' if (p.get('abstract') or '') == 'None' else (p.get('abstract') or '')), p.get('source_id') or '', '', '', SCR.ppx_cell(r)] + SCR.sonnet_columns(r['sonnet']) + SCR.pird_columns(r) + PD.decide_row(r)
+            if r.get('raised_by_cutoff'): row[19] = f"Perplexity rated this 0, but its probability of relevance 1 to 3 is {r['perplexity_p']:.2f} (cutoff {SCR.PPX_MAYBE_CUTOFF}), so it is maybe"   # JP, 2026-12-15
             if emb is not None:   # note column (blank otherwise): both scores and flags; the Decision stays Sonnet's
                 ms, ls = emb['max_seed'][n], emb['lr'][n]; sk1, sk2 = ms < thr, ls < lthr
-                row[19] = f"embedding compare ({mk}): max-seed {ms:.3f} {'would skip' if sk1 else 'would keep'} (threshold {thr:.3f}); regression {ls:.2f} {'would skip' if sk2 else 'would keep'} (threshold {lthr:.2f})"
+                row[19] = (row[19] + '; ' if row[19] else '') + f"embedding compare ({mk}): max-seed {ms:.3f} {'would skip' if sk1 else 'would keep'} (threshold {thr:.3f}); regression {ls:.2f} {'would skip' if sk2 else 'would keep'} (threshold {lthr:.2f})"
                 if r['decision'] in ('include', 'maybe', 'exclude'):
                     cl = 'exclude' if r['decision'] == 'exclude' else 'include_maybe'
                     for k, sk in (('max_seed', sk1), ('lr', sk2)): LAST_EMBED[f"{k}_would_{'skip' if sk else 'keep'}_{cl}"] += 1
@@ -364,7 +365,7 @@ def package(title=None, since=None):
         if s_.get('screened'):
             z = scr.setdefault(s_['source'], [0, 0, 0]); z[0] += s_.get('include', 0); z[1] += s_.get('maybe', 0); z[2] += s_.get('exclude', 0)
     for r in brows:
-        z = scr.get({'PubMed': 'pubmed', 'Europe PMC': 'epmc', 'ACL Anthology': 'acl', 'arXiv': 'arxiv', 'OpenAlex': 'openalex', 'PsyArXiv': 'psyarxiv', 'OSF Preprints and other OSF servers': 'osf', 'Crossref preprint prefixes': 'crossref', 'bioRxiv': 'biorxiv', 'medRxiv': 'medrxiv', 'HAL': 'hal', 'Zenodo': 'zenodo', 'Semantic Scholar': 'semanticscholar', 'DBLP': 'dblp', 'IEEE Xplore': 'ieee', 'SSRN': 'ssrn', 'Citation chasing (OpenAlex)': 'citations'}.get(r[1], ''), [0, 0, 0]); r[9], r[10], r[11] = r[9] + z[0], r[10] + z[1], r[11] + z[2]
+        z = scr.get({'PubMed': 'pubmed', 'Europe PMC': 'epmc', 'ACL Anthology': 'acl', 'arXiv': 'arxiv', 'OpenAlex': 'openalex', 'PsyArXiv': 'psyarxiv', 'OSF Preprints and other OSF servers': 'osf', 'Crossref preprint prefixes': 'crossref', 'bioRxiv': 'biorxiv', 'medRxiv': 'medrxiv', 'HAL': 'hal', 'Zenodo': 'zenodo', 'Semantic Scholar': 'semanticscholar', 'DBLP': 'dblp', 'IEEE Xplore': 'ieee', 'SSRN': 'ssrn', 'Citation chasing (OpenAlex and Semantic Scholar)': 'citations'}.get(r[1], ''), [0, 0, 0]); r[9], r[10], r[11] = r[9] + z[0], r[10] + z[1], r[11] + z[2]
     M = st.get('metaror') or {}; mrows = [list(r) for r in M.get('log', [])[M.get('log_sent', 0):]]   # the weekly MetaROR step (metaror_weekly.py): its rows go to the MetaROR tab, only its Search log rows and the Update log note are written here
     N_ = st.get('nber') or {}; nrows = [list(r) for r in N_.get('log', [])[N_.get('log_sent', 0):]]   # the weekly NBER step (nber_weekly.py), same way
     ai = {}

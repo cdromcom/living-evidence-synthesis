@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Citation chasing for the weekly update (JP, 2026-12-10; protocol v4 section 5b, "Citation chasing (Stage III)").
+"""Citation chasing every other week (JP, 2026-12-10; every other Friday since JP 2026-12-17, counted from 2026-12-11; protocol v5 section 5b, "Citation chasing (every other week)").
 
   python3 citation_chase.py run [--dry] [--max-forward N]   chase the JP include records, queue the new records for screening
   python3 citation_chase.py bench [--n 15]                  compare OpenAlex with Semantic Scholar on a sample of seeds (no queuing)
@@ -8,9 +8,9 @@
 Seeds: every record JP marked include ("yes" in a "JP: relevant?" column of any tab of the screening workbook; the same rule as zotero_push.py),
 so records found by citation chasing and then included by JP become seeds in the next round.
 Backward: the works each seed cites (OpenAlex referenced_works), once per seed. Forward: the works that cite each seed (OpenAlex filter cites:),
-for every seed every week, so new citing papers are caught. Both directions keep works published 2023 or later (the protocol's time criterion);
-at most --max-forward citing works per seed per week (default 2000; a seed that hits the cap is named in the log).
-New records go through daily_candidates.ingest (deduplication against every record already seen from any source, then the Sonnet 5.5 screen
+for every seed every round (every other week), so new citing papers are caught. Both directions keep works published 2023 or later (the protocol's time criterion);
+at most --max-forward citing works per seed per round (default 2000; a seed that hits the cap is named in the log).
+New records go through daily_candidates.ingest (deduplication against every record already seen from any source, then the Haiku 5.5 screen (screen_core.py DECIDER, JP 2026-12-17)
 by "daily_candidates.py screen-pending") and land in the tab "Candidates by source: Citation chasing". One Search log row per round.
 Provenance (which seed and which direction led to each record) is appended to <state folder>/citation_chase_provenance.jsonl.
 Stopping rule: a round that has no new seed only re-checks forward citations; the chase stops growing when JP includes no new record
@@ -23,8 +23,19 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import daily_candidates as DC, sheets_push as SP, zotero_push as ZP
 
 STATE = DC.DIR / 'citation_chase.json'; PROV = DC.DIR / 'citation_chase_provenance.jsonl'
-LABEL = 'Citation chasing (OpenAlex)'   # the label stays (Search log, email, PRISMA); since 2026-12-10 the round also adds Semantic Scholar records; SOURCE = 'citations'
-SEL = 'id,doi,title,publication_year,abstract_inverted_index,authorships,primary_location'
+LABEL = 'Citation chasing (OpenAlex and Semantic Scholar)'   # both indexes are named in the Search log and the PRISMA diagram (JP, 2026-12-15; TARCiS item 10)
+SOURCE = 'citations'
+SEL = 'id,doi,title,publication_year,abstract_inverted_index,authorships,primary_location,language'
+EN = set('the of and for with to an on by from is are using how can what at or as its it between via not through based towards toward into in'.split())
+OTHER = set('entre de la el los las del y en un una para por con que es le les des du et dans une sur pour au aux da dos das em na nos uma der das und von im zur mit ein eine di il della dello delle per nella cosa noi puoi yang untuk dalam pada dan berbahasa manusia penulis sa ng ang ve bir het een och att'.split())
+
+
+def non_english(title, lang=None):
+    """True for a title that is not in English (JP, 2026-12-15: these are filtered out). lang is OpenAlex's language code; it is never enough alone, because OpenAlex also gives other languages to papers with an English title."""
+    L = [c for c in title if c.isalpha()]; w = re.findall(r'[^\W\d_]+', title.lower()); en = sum(x in EN for x in w); ot = sum(x in OTHER for x in w); foreign = lang not in (None, '', 'en')
+    if sum(ord(c) > 0x24f for c in L) > 0.1 * len(L): return True   # Arabic, Cyrillic, Greek, Vietnamese and other scripts
+    if en == 0 and sum(any(ord(c) > 0x7f for c in x) for x in w) >= 2: return True   # two or more words with accented letters and no English function word
+    return (foreign and en == 0) or (ot > en and (en == 0 or foreign or ot >= en + 2))
 
 
 def http(url, headers=None, tries=4):
@@ -52,7 +63,7 @@ def rec(w):
     return {'title': (w.get('title') or '').strip(), 'abstract': ab(w.get('abstract_inverted_index')), 'doi': doi,
             'authors': ', '.join(((a.get('author') or {}).get('display_name') or '') for a in (w.get('authorships') or [])[:12]),
             'year': str(w.get('publication_year') or ''), 'venue': pl.get('display_name') or '', 'urls': f'https://doi.org/{doi}' if doi else w.get('id', ''),
-            'elicitId': w.get('id', '').rsplit('/', 1)[-1]}
+            'elicitId': w.get('id', '').rsplit('/', 1)[-1], 'language': w.get('language')}
 
 
 def backward(ids):
@@ -152,7 +163,7 @@ def run(dry, cap):
             for r in s2_list(s['doi'], 'references', s2key): add_s2(r, 'backward', s)
         for r in s2_list(s['doi'], 'citations', s2key): add_s2(r, 'forward', s)
     unresolved = sum(1 for v in st['seeds'].values() if not v['openalex'])
-    recs = list(cand.values()); seen = DC.load_state()['seen']
+    recs = [r for r in cand.values() if not non_english(r['title'], r.get('language'))]; foreign = len(cand) - len(recs); kept = {r['elicitId'] for r in recs}; [p.update(left_out='title is not in English') for p in prov if p['record'] not in kept]; seen = DC.load_state()['seen']
     unseen = [r for r in recs if not any(k in seen for k in DC.keys_of(r))]   # the same DOI-or-title check ingest makes against every record seen from any source
     noabs0 = sum(1 for r in unseen if not r['abstract']); filled = fill_abstracts(unseen, s2key); noabs = sum(1 for r in unseen if not r['abstract'])
     print(f'not seen in any source before: {len(unseen)} (the records that need screening); without abstract {noabs0}, filled {filled} (Semantic Scholar, Europe PMC), still without {noabs}', flush=True)
@@ -167,7 +178,7 @@ def run(dry, cap):
     for s in st['seeds'].values():
         if s['openalex']: s['backward_done'] = True
         if s['doi']: s['s2_backward_done'] = True
-    note = f'round {rnd}: {len(new_seeds)} new seeds; abstracts filled {filled}, still missing {noabs} (screened on title)' + ('' if new_seeds else ' (no new seed: forward re-check only)') + (f'; {unresolved} seeds not in OpenAlex' if unresolved else '') + (f'; forward cap {cap} hit for {len(capped)} seeds' if capped else '')
+    note = f'round {rnd}: {len(new_seeds)} new seeds; abstracts filled {filled}, still missing {noabs} (screened on title); {foreign} works left out because the title is not in English' + ('' if new_seeds else ' (no new seed: forward re-check only)') + (f'; {unresolved} seeds not in OpenAlex' if unresolved else '') + (f'; forward cap {cap} hit for {len(capped)} seeds' if capped else '')
     st['rounds'].append({'date': today, 'round': rnd, 'seeds': len(st['seeds']), 'new_seeds': len(new_seeds), 'candidates': len(recs), **agg}); STATE.write_text(json.dumps(st, indent=1))
     row = [today, LABEL, f'Backward and forward from {len(st["seeds"])} JP include records', 'works published 2023 or later', len(recs), len(recs), noabs, agg['already_seen'], agg['new'], 0, 0, 0, note]
     with DC.locked():   # one Search log row per round, written with the Boolean rows by daily_candidates.py package

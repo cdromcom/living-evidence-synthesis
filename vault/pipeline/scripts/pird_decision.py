@@ -54,8 +54,9 @@ def decide(ai, research_objects, benchmark, quantitative_agreement, output_evalu
 
 def decide_row(r):
     """The two tab cells [Decision (PIRD-based), PIRD decision basis] of one screen() result r (keys 'sonnet' and 'pird'); ERROR when Sonnet gave no answer."""
-    z = r.get('sonnet'); s = r.get('pird') or {}
-    if not z: return ['ERROR', 'No Sonnet answer, so no PIRD extraction for this row.']
+    z = r.get('sonnet') or r.get('haiku'); s = r.get('pird') or {}   # Haiku 5.5 decides since 2026-12-17 (JP)
+    if not z and str(r.get('decider')).startswith('perplexity'): return ['', 'Not run: Perplexity Decider 1.3 screened this row and does not extract PIRD.']   # JP, 2026-12-15
+    if not z: return ['ERROR', f"No {'Haiku' if r.get('decider') == 'haiku' else 'Sonnet'} answer, so no PIRD extraction for this row."]
     return list(decide(z.get('ai'), z.get('research_objects'), z.get('benchmark'), z.get('quantitative_agreement'), z.get('output_evaluated'), z.get('study_type'), s.get('R', ''), s.get('O', '')))
 
 
