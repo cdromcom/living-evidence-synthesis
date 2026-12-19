@@ -1,0 +1,646 @@
+[
+ {
+  "citekey": "bougieGenerativeAdversarialReviews2024a",
+  "evd": "20",
+  "evd_sheet_row": "21",
+  "version": "arXiv 2412.10415v1 (9 Dec 2024)",
+  "source": "alphaXiv answer_pdf_queries 2412.10415v1",
+  "fields": {
+   "P": {
+    "status": "ok",
+    "value": "200 ICLR 2023 papers (OpenReview), 2 randomly assigned reviews per paper",
+    "where": "p. 10, Sec. 5.1; p. 9, Sec. 5 Datasets",
+    "note": "Sec. 5.1 does not name the conference; Sec. 5 says experiments are primarily on ICLR 2023 (OpenReview). Version: alphaXiv reported no PDF for a v2; v1 is the only readable version."
+   },
+   "I": {
+    "status": "ok",
+    "value": "GAR reviewer agent (graph-based paper representation, memory, persona modules), GPT-4o-mini backbone",
+    "where": "p. 1-2 (abstract, intro); p. 9, Sec. 5 Implementation (all agents GPT-4o-mini)",
+    "note": ""
+   },
+   "C": {
+    "status": "changed",
+    "value": "Human OpenReview reviews; AI-Scientist, ReviewerGPT, AI-Review, OpenReviewer (all GPT-4o-mini)",
+    "where": "p. 10, Sec. 5.1 and Table 1; p. 11 (BT model, xi_1 = 0); p. 9 Implementation",
+    "note": "Removed '(anchor)': the paper anchors the BT scale with xi_1 = 0 but never says which reviewer is xi_1; ReviewerGPT's 0.000 only implies it."
+   },
+   "O": {
+    "status": "changed",
+    "value": "Bradley-Terry (GPT-4o judge): GAR 0.684 vs human 0.523, AI-Scientist 0.242, ReviewerGPT 0.000, AI-Review -0.365, OpenReviewer -0.632; no significance test reported",
+    "where": "p. 10, Table 1; p. 11, Sec. 5.1 text",
+    "note": "Removed 'paired t p<0.002': that test (p. 11-12, Sec. 5.3) belongs to the acceptance-F1 vs human 0.49 comparison; Table 1 and Sec. 5.1 report no test. Added AI-Review -0.365 from Table 1. Table 1 caption says 'GPT-4 evaluators' while text says GPT-4o."
+   },
+   "S": {
+    "status": "ok",
+    "value": "Pairwise-preference benchmark, LLM-as-judge (GPT-4o)",
+    "where": "p. 10, Sec. 5.1",
+    "note": ""
+   },
+   "T": {
+    "status": "ok",
+    "value": "ICLR 2023 submissions (paper 2024)",
+    "where": "p. 9, Sec. 5; p. 1 arXiv stamp 9 Dec 2024",
+    "note": "No run or data-collection dates given in the paper."
+   }
+  },
+  "evd_text_issue": "Minor: Sec. 5.1 says 200 papers but does not name ICLR 2023 (inferred from Sec. 5 'primarily ICLR 2023'); Table 1 caption says GPT-4, text says GPT-4o. Numbers 0.68/0.52 match Table 1 (0.684/0.523)."
+ },
+ {
+  "citekey": "bougieGenerativeAdversarialReviews2024a",
+  "evd": "21",
+  "evd_sheet_row": "22",
+  "version": "arXiv 2412.10415v1 (9 Dec 2024)",
+  "source": "alphaXiv answer_pdf_queries 2412.10415v1",
+  "fields": {
+   "P": {
+    "status": "changed",
+    "value": "NeurIPS 2023, ICLR 2022, ICLR 2023 papers (OpenReview); number of papers not stated for this experiment",
+    "where": "p. 14-15, Sec. 5.9 and Table 7",
+    "note": "Sec. 5.9 gives no sample size; '1,000 papers' per dataset is the Sec. 5.3 acceptance-prediction setting (p. 11-12), not stated for the human-likeness experiment. Version: alphaXiv reported no PDF for a v2; v1 is the only readable version."
+   },
+   "I": {
+    "status": "ok",
+    "value": "GAR reviewer agent (graph-based memory, persona, multi-round refinement), GPT-4o-mini backbone",
+    "where": "p. 1-2; p. 9 Implementation; p. 15 Sec. 5.9",
+    "note": ""
+   },
+   "C": {
+    "status": "ok",
+    "value": "AI-Scientist, OpenReviewer, ReviewerGPT, AI-Review (GPT-4o-mini)",
+    "where": "p. 15, Table 7",
+    "note": ""
+   },
+   "O": {
+    "status": "ok",
+    "value": "GPT-4o human-likeness (1-5): GAR 3.89-4.02 vs AI-Scientist 3.34-3.39, AI-Review 3.30-3.42, ReviewerGPT 3.25-3.29, OpenReviewer 2.43-2.45",
+    "where": "p. 15, Table 7",
+    "note": "Table 7: GAR 3.89/4.02/3.99; AI-Scientist 3.34/3.39/3.38; AI-Review 3.30/3.42/3.38; ReviewerGPT 3.26/3.25/3.29; OpenReviewer 2.45/2.43/2.43. GAR values starred, star undefined in Table 7."
+   },
+   "S": {
+    "status": "ok",
+    "value": "LLM-as-judge cross-dataset evaluation",
+    "where": "p. 14-15, Sec. 5.9",
+    "note": ""
+   },
+   "T": {
+    "status": "ok",
+    "value": "NeurIPS 2023, ICLR 2022, ICLR 2023 submissions (paper 2024)",
+    "where": "p. 9, Sec. 5 Datasets; p. 15 Table 7",
+    "note": "No run dates given."
+   }
+  },
+  "evd_text_issue": "'3,000 NeurIPS and ICLR research reports' is not stated for this experiment: Sec. 5.9 gives no paper count."
+ },
+ {
+  "citekey": "bougieGenerativeAdversarialReviews2024a",
+  "evd": "22",
+  "evd_sheet_row": "23",
+  "version": "arXiv 2412.10415v1 (9 Dec 2024)",
+  "source": "alphaXiv answer_pdf_queries 2412.10415v1",
+  "fields": {
+   "P": {
+    "status": "ok",
+    "value": "1,000 papers each from NeurIPS 2023, ICLR 2022, ICLR 2023 (OpenReview); official accept/reject decisions as ground truth",
+    "where": "p. 11, Sec. 5.3; p. 12, Table 3 caption",
+    "note": "Version: alphaXiv reported no PDF for a v2; v1 is the only readable version."
+   },
+   "I": {
+    "status": "ok",
+    "value": "GAR multi-agent reviewer + meta-reviewer (and GAR> score-threshold 6 variant), GPT-4o-mini backbone; 20 runs",
+    "where": "p. 9 (meta-reviewer, GAR> threshold; Implementation: 20 runs, GPT-4o-mini); p. 12 (threshold score 6)",
+    "note": "'20 independent runs' is stated in the Implementation paragraph as applying to 'all results reported'."
+   },
+   "C": {
+    "status": "ok",
+    "value": "Human F1 0.49 (NeurIPS consistency study); AI-Scientist, OpenReviewer, ReviewerGPT, AI-Review; random, always-reject",
+    "where": "p. 12, Table 3",
+    "note": "Human 0.49 is cited to the NeurIPS consistency experiment (Beygelzimer et al. 2021); the text calls it the 'NeurIPS 2023 consistency study'."
+   },
+   "O": {
+    "status": "ok",
+    "value": "Acceptance F1 NeurIPS/ICLR22/ICLR23: GAR 0.61/0.66/0.60; GAR> 0.62/0.67/0.69; AI-Scientist 0.51/0.57/0.55; human 0.49 (PDF Table 3)",
+    "where": "p. 12, Table 3",
+    "note": "Text (p. 11) calls 0.66 GAR's 'average' F1; Table 3 shows 0.66 is the ICLR 22 value (mean about 0.62)."
+   },
+   "S": {
+    "status": "ok",
+    "value": "Classification benchmark vs ground-truth decisions",
+    "where": "p. 11-12, Sec. 5.3",
+    "note": ""
+   },
+   "T": {
+    "status": "ok",
+    "value": "NeurIPS 2023, ICLR 2022, ICLR 2023 submissions; run dates not reported; paper 2024",
+    "where": "p. 9, Sec. 5; p. 11, Sec. 5.3",
+    "note": ""
+   }
+  },
+  "evd_text_issue": ""
+ },
+ {
+  "citekey": "darcyMARGMultiAgentReview2024",
+  "evd": "57",
+  "evd_sheet_row": "62",
+  "version": "arXiv 2401.04259v1 (8 Jan 2024)",
+  "source": "alphaXiv answer_pdf_queries 2401.04259v1",
+  "fields": {
+   "P": {
+    "status": "changed",
+    "value": "9 NLP/HCI researchers' own papers (1 each); total rated comments not stated",
+    "where": "p. 13, Sec. 7.1 (9 volunteers, upload a paper PDF); p. 14 (asked about authorship); p. 15 Table 5; p. 21 footnote 9",
+    "note": "'~333 rated comments' is not in the paper; it can only be derived from Table 5 per-review averages (37.1 x 9). 'Own papers' rests on 'their respective authors' (footnote 9) and the authorship question. Version: alphaXiv reported no PDF for a v2; v1 is the only readable version."
+   },
+   "I": {
+    "status": "ok",
+    "value": "MARG-S multi-agent reviewer (gpt-4-0613, 8k)",
+    "where": "p. 8 footnote 4; p. 24 App. A (gpt-4-0613, 8192 tokens)",
+    "note": ""
+   },
+   "C": {
+    "status": "ok",
+    "value": "SARG-B single-agent GPT-4; LiZCa (Liang et al. 2023); ratings by 9 paper authors",
+    "where": "p. 13, Sec. 7 (MARG-S, LiZCa, SARG-B)",
+    "note": ""
+   },
+   "O": {
+    "status": "changed",
+    "value": "Good comments/review: MARG-S 3.7 vs SARG-B 1.7 (p=0.09) vs LiZCa 0.3 (p=0.003); good-comment share vs SARG-B p=0.02 per-comment, 0.12 per-user; 71% specific",
+    "where": "p. 15, Table 5 and Sec. 7.2-7.3; p. 16, Figs 5 and 7",
+    "note": "p=0.02/0.12 were attached to the count of good comments but belong to the proportion of good comments (Sec. 7.3); the count test (Sec. 7.2, related-sample t-test) gives p=0.09 vs SARG-B and p=0.003 vs LiZCa."
+   },
+   "S": {
+    "status": "ok",
+    "value": "Within-subjects user study",
+    "where": "p. 13-14, Sec. 7.1 (each participant rated all three methods' reviews)",
+    "note": ""
+   },
+   "T": {
+    "status": "ok",
+    "value": "Not reported (paper 2024)",
+    "where": "searched whole PDF; p. 3 footnote 2, p. 8 footnote 4",
+    "note": "No study or run dates; only that vision GPT-4 and larger models were not available to the authors at the time."
+   }
+  },
+  "evd_text_issue": ""
+ },
+ {
+  "citekey": "darcyMARGMultiAgentReview2024",
+  "evd": "58",
+  "evd_sheet_row": "63",
+  "version": "arXiv 2401.04259v1 (8 Jan 2024)",
+  "source": "alphaXiv answer_pdf_queries 2401.04259v1",
+  "fields": {
+   "P": {
+    "status": "ok",
+    "value": "30 papers from ARIES corpus with real reviewer comments",
+    "where": "p. 8, Sec. 6 (30-paper ARIES subset; comments extracted by GPT-4 from all reviews)",
+    "note": "Version: alphaXiv reported no PDF for a v2; v1 is the only readable version."
+   },
+   "I": {
+    "status": "ok",
+    "value": "MARG-S multi-agent reviewer (gpt-4-0613); GPT-4 as alignment judge",
+    "where": "p. 8, Sec. 6 and 6.1; footnote 4 (gpt-4-0613)",
+    "note": ""
+   },
+   "C": {
+    "status": "ok",
+    "value": "SARG-B, SARG-TP, MARG-TP, LiZCa, MARG-S ablations, human reviewers",
+    "where": "p. 11, Table 2 (10 rows incl. 4 MARG-S ablations and Human)",
+    "note": ""
+   },
+   "O": {
+    "status": "ok",
+    "value": "Recall: MARG-S 15.84 vs SARG-TP 10.62, LiZCa 9.67, human 9.42; precision MARG-S 4.41 vs LiZCa 9.96, human 12.00",
+    "where": "p. 11, Table 2",
+    "note": ""
+   },
+   "S": {
+    "status": "ok",
+    "value": "Held-out automated benchmark",
+    "where": "p. 8, Sec. 6",
+    "note": "Paper calls the 30 papers 'our test set'."
+   },
+   "T": {
+    "status": "ok",
+    "value": "Not reported (paper 2024)",
+    "where": "searched whole PDF",
+    "note": "No run dates reported."
+   }
+  },
+  "evd_text_issue": ""
+ },
+ {
+  "citekey": "louAAAR10AssessingAIs2025",
+  "evd": "15",
+  "evd_sheet_row": "16",
+  "version": "ICML 2025 (PMLR 267) = arXiv 2410.22394v4 (25 May 2025)",
+  "source": "alphaXiv answer_pdf_queries 2410.22394v4",
+  "fields": {
+   "P": {
+    "status": "changed",
+    "value": "11,376 review segments from 380 human reviews of 100 OpenReview papers (ReviewCritique, from Du et al. 2024), 40+ expert deficiency labels",
+    "where": "p. 6, Sec. 3.4; p. 11, Table 7 caption",
+    "note": "AAAR-1.0 says only that papers and reviews were crawled from OpenReview; it does not name ICLR (or any venue/year) for ReviewCritique. Version: Published ICML 2025 version (arXiv v4 carries the PMLR 267 header)."
+   },
+   "I": {
+    "status": "changed",
+    "value": "Claude Opus (Claude 3 family; Table 7 reproduced from Du et al. 2024); Labeling-All/Select-Deficient prompts + Both/Either-No ensembling",
+    "where": "p. 10, Sec. 5.4; p. 11, Table 7 and caption; p. 16, App. B.2",
+    "note": "Removed the claude-3-5-sonnet-20240620 remark: that snapshot (App. B.2) is for the authors' own runs, while Table 7's 'Claude Opus' comes from Du et al. 2024 and is cited to Anthropic 2024b (Claude 3 family). Removed 'zero-shot': not stated, and prompts are only in figures."
+   },
+   "C": {
+    "status": "changed",
+    "value": "40+ AI expert labels; GPT-4, Gemini 1.5, Llama3-8B/70B, Qwen2-72B",
+    "where": "p. 6, Sec. 3.4; p. 11, Table 7",
+    "note": "Table 7 lists 'Gemini 1.5', not 'Gemini 1.5 Pro'."
+   },
+   "O": {
+    "status": "ok",
+    "value": "Segment-level F1: Claude Opus 21.99% (P 16.94, R 42.12, Either-No); GPT-4 20.66%; Gemini 1.5 20.34%; Llama3-70B 18.43%",
+    "where": "p. 11, Table 7",
+    "note": "Best F1 per model: Claude Opus 21.99 (Either-No, P 16.94, R 42.12); GPT-4 20.66 (Either-No); Gemini 1.5 20.34 (Either-No); Llama3-70B 18.43 (Either-No)."
+   },
+   "S": {
+    "status": "not_verified",
+    "value": "Cross-sectional benchmark (zero-shot)",
+    "where": "p. 10, Sec. 5.4; App. E Figs 11-13",
+    "note": "Cross-sectional benchmark confirmed; 'zero-shot' cannot be checked: AAAR does not use the term and these results are reproduced from Du et al. 2024 (prompts not shown in text)."
+   },
+   "T": {
+    "status": "changed",
+    "value": "OpenReview submissions (venue and years not stated in this paper; results from Du et al. 2024); run dates not reported; paper 2025",
+    "where": "p. 6, Sec. 3.4; p. 10, Sec. 5.4",
+    "note": "AAAR-1.0 does not say the ReviewCritique papers are ICLR submissions."
+   }
+  },
+  "evd_text_issue": "'100 ICLR research reports' is not supported by AAAR-1.0 (it says OpenReview only); 'zero-shot' is not stated. GPT-4 20.7% and Claude Opus 22% match Table 7 (20.66, 21.99)."
+ },
+ {
+  "citekey": "louAAAR10AssessingAIs2025",
+  "evd": "44",
+  "evd_sheet_row": "45",
+  "version": "ICML 2025 (PMLR 267) = arXiv 2410.22394v4 (25 May 2025)",
+  "source": "alphaXiv answer_pdf_queries 2410.22394v4",
+  "fields": {
+   "P": {
+    "status": "ok",
+    "value": "993 ICLR 2023 papers with multi-reviewer weakness lists (AAAR-1.0 Weakness task)",
+    "where": "p. 5-6, Sec. 3.3; p. 10, Table 6; p. 17, Table 11",
+    "note": "Version: Published ICML 2025 version (arXiv v4 carries the PMLR 267 header)."
+   },
+   "I": {
+    "status": "not_verified",
+    "value": "10 LLMs (GPT-4o, Claude 3.5 Sonnet, Gemini 1.5 Pro, o1-preview, o3-mini, open-source) + AI-SCI, zero-shot, split-combine full text",
+    "where": "p. 9, Sec. 5.3 (split-combine, 3,000-word pieces for closed models); p. 10, Table 6; App. E Fig 13",
+    "note": "Models, AI-SCI and split-combine verified; 'zero-shot' could not be verified (the term is not used and the Weakness prompt is only shown as an image, Fig 13)."
+   },
+   "C": {
+    "status": "ok",
+    "value": "Human ICLR 2023 reviewer weaknesses; other LLMs; AI-SCI agent (GPT-4o)",
+    "where": "p. 10, Table 6",
+    "note": ""
+   },
+   "O": {
+    "status": "ok",
+    "value": "ITF-IDF diversity: humans 7.69 vs GPT-4o 5.95 (best LLM); S-F1 GPT-4o 47.73%; AI-SCI 2.23",
+    "where": "p. 10, Table 6; p. 17, Table 12",
+    "note": "Human ITF-IDF 7.69; GPT-4o 5.95 (highest LLM; Gemini 1.5 Pro 5.88); GPT-4o S-F1 47.73; AI-SCI 2.23."
+   },
+   "S": {
+    "status": "not_verified",
+    "value": "Cross-sectional benchmark (zero-shot)",
+    "where": "p. 9-10, Sec. 5.3",
+    "note": "Cross-sectional benchmark confirmed; 'zero-shot' not stated (prompts only in figures)."
+   },
+   "T": {
+    "status": "ok",
+    "value": "ICLR 2023 submissions; paper 2025",
+    "where": "p. 5, Sec. 3.3",
+    "note": "Crawl and run dates not reported."
+   }
+  },
+  "evd_text_issue": ""
+ },
+ {
+  "citekey": "louAAAR10AssessingAIs2025",
+  "evd": "64",
+  "evd_sheet_row": "69",
+  "version": "ICML 2025 (PMLR 267) = arXiv 2410.22394v4 (25 May 2025)",
+  "source": "alphaXiv answer_pdf_queries 2410.22394v4",
+  "fields": {
+   "P": {
+    "status": "ok",
+    "value": "4,196 equations (1,049 correct + 3,147 GPT-4-synthesized) from 869 ACL papers (AAAR-1.0 EqInfer)",
+    "where": "p. 7, Table 1 caption; p. 15, Table 9; p. 4, Sec. 3.1 step 4",
+    "note": "Sec. 3.1 step 3 (p. 3) gives 1,449/4,347 before the expert check; 1,049 pairs remain after it. Version: Published ICML 2025 version (arXiv v4 carries the PMLR 267 header)."
+   },
+   "I": {
+    "status": "not_verified",
+    "value": "10 LLMs zero-shot incl. o3-mini, o1-preview, GPT-4o, Claude 3.5 Sonnet, Gemini 1.5 Pro; 2,000-word context",
+    "where": "p. 7, Table 1 and Sec. 5.1 (1,000 words each side = 2,000); App. E Fig 11",
+    "note": "Models and 2,000-word context verified; 'zero-shot' not stated (EqInfer prompt is only an image, Fig 11)."
+   },
+   "C": {
+    "status": "ok",
+    "value": "All-Positive baseline (F1 40%); other LLMs",
+    "where": "p. 7, Table 1",
+    "note": ""
+   },
+   "O": {
+    "status": "changed",
+    "value": "EqInfer F1: o3-mini 47.98% (best of 10 LLMs) vs All-Positive baseline 40.00%",
+    "where": "p. 7, Table 1 and Sec. 5.1",
+    "note": "Exact values from Table 1 (48%/40% were rounded)."
+   },
+   "S": {
+    "status": "not_verified",
+    "value": "Cross-sectional benchmark (zero-shot binary classification)",
+    "where": "p. 3, Sec. 3.1; p. 7, Sec. 5.1",
+    "note": "Binary classification benchmark confirmed; 'zero-shot' not stated."
+   },
+   "T": {
+    "status": "ok",
+    "value": "ACL Anthology papers 2019-2023; paper 2025",
+    "where": "p. 3, Sec. 3.1 (accepted papers 2019-2023 from ACL Anthology)",
+    "note": "Run dates not reported."
+   }
+  },
+  "evd_text_issue": ""
+ },
+ {
+  "citekey": "sonWhenAICoScientists2025",
+  "evd": "49",
+  "evd_sheet_row": "54",
+  "version": "arXiv 2505.11855v1 (17 May 2025)",
+  "source": "alphaXiv answer_pdf_queries 2505.11855v1",
+  "fields": {
+   "P": {
+    "status": "ok",
+    "value": "SPOT benchmark: 83 STEM manuscripts, 91 author-confirmed errors (47 source papers, 10 domains); 83 x 6 = 498 model-instance evaluations",
+    "where": "p. 4, Table 1; p. 7, Sec. 3.2 (498 = 83 x 6)",
+    "note": "Version: alphaXiv reported no PDF for a v2; v1 is the only readable version."
+   },
+   "I": {
+    "status": "ok",
+    "value": "6 proprietary multimodal LLMs (o3, GPT-4.1, Gemini-2.5-Pro, Gemini-2.0-Flash-Lite, Claude-3.7-Sonnet +/-Thinking); zero-shot, text+images, 8 runs",
+    "where": "p. 5, Sec. 3; p. 6, Fig 4; p. 4, Sec. 2.3; p. 32, App. F.2 Generation Prompt (instructions only)",
+    "note": ""
+   },
+   "C": {
+    "status": "ok",
+    "value": "Other models; perfect-calibration diagonal vs pass@4",
+    "where": "p. 6, Fig 4 right (dashed diagonal = perfect calibration, vs pass@4)",
+    "note": ""
+   },
+   "O": {
+    "status": "changed",
+    "value": "Confidence (unbiased pass@K estimate over 8 runs): full confidence in 2 of 498 model-instance evaluations, both o3; KDE: most models cluster near zero",
+    "where": "p. 7, Sec. 3.2; p. 6, Fig 4 left; p. 24, App. C.1 Eq. 5",
+    "note": "'Detected in 8/8 runs' is not in the paper: confidence is p = 1 - C(8-c,K)/C(8,K), which equals 1 whenever fewer than K of 8 runs miss the error; K for the full-confidence cases is not stated."
+   },
+   "S": {
+    "status": "ok",
+    "value": "Post-hoc calibration sub-analysis of benchmark",
+    "where": "p. 6-7, Sec. 3.2",
+    "note": ""
+   },
+   "T": {
+    "status": "changed",
+    "value": "Papers mostly published 2024 (10 from 2025; 3 earlier, revised after 2024) via WithdrarXiv/PubPeer; models o3 2025-04-16, GPT-4.1 2025-04-14 etc.; run dates not reported (paper 2025)",
+    "where": "p. 2-3, Sec. 2.1 Stage 2; p. 29, App. E 'Date'; p. 5, Table 2",
+    "note": "'Post-2024' is inaccurate: the paper filters for papers 'published from 2024 onward' (bulk 2024, ten from 2025, three pre-2023 kept because revisions came after 2024 and first error notices in March 2024). Model dates are snapshot names, not run dates."
+   }
+  },
+  "evd_text_issue": "'(error re-detected in all 8 runs)' is not supported: the paper defines confidence via the unbiased pass@K estimator (App. C), which reaches 1 without detection in all 8 runs when K > 1; K is not stated."
+ },
+ {
+  "citekey": "sonWhenAICoScientists2025",
+  "evd": "62",
+  "evd_sheet_row": "67",
+  "version": "arXiv 2505.11855v1 (17 May 2025)",
+  "source": "alphaXiv answer_pdf_queries 2505.11855v1",
+  "fields": {
+   "P": {
+    "status": "ok",
+    "value": "SPOT benchmark: 83 STEM manuscripts, 91 author-confirmed errors (47 source papers, 10 domains); Equation/Proof 37 errors, Figure duplication 27",
+    "where": "p. 4, Table 1",
+    "note": "Version: alphaXiv reported no PDF for a v2; v1 is the only readable version."
+   },
+   "I": {
+    "status": "changed",
+    "value": "o3 (2025-04-16) zero-shot, full paper as text+images, provider-recommended settings (else temp 0.6), 8 runs, GPT-4.1 judge",
+    "where": "p. 4, Sec. 2.3; p. 30, App. F.1; p. 32, F.2",
+    "note": "Temperature 0.6 is only the fallback when a provider gives no recommended parameters; the paper does not say o3 ran at 0.6."
+   },
+   "C": {
+    "status": "ok",
+    "value": "GPT-4.1, Gemini-2.5-Pro, Gemini-2.0-Flash-Lite, Claude-3.7-Sonnet +/-Thinking",
+    "where": "p. 6, Fig 4 and Sec. 3.1",
+    "note": ""
+   },
+   "O": {
+    "status": "ok",
+    "value": "pass@4 Equation/Proof: o3 62.6% vs Gemini-2.5-Pro 36.4%, others <5%; Figure dup: o3 0%, GPT-4.1 44.4%, Claude-Think 33.3%",
+    "where": "p. 6, Sec. 3.1 text",
+    "note": "Appendix G tables differ from the text: o3 equation/proof pass@4 67.5 (Table 4), Gemini-2.5-Pro 38.4 (Table 6); figure duplication GPT-4.1 41.1 (Table 5), Claude-Thinking 34.9 (Table 8), Gemini-2.5-Pro 5.5 (text 0%), o3 0.0. Cell keeps the text values."
+   },
+   "S": {
+    "status": "ok",
+    "value": "Error-category breakdown of cross-sectional benchmark",
+    "where": "p. 6, Sec. 3.1; p. 34-35, App. G",
+    "note": ""
+   },
+   "T": {
+    "status": "changed",
+    "value": "Papers mostly published 2024 (10 from 2025; 3 earlier, revised after 2024) via WithdrarXiv/PubPeer; models o3 2025-04-16, GPT-4.1 2025-04-14 etc.; run dates not reported (paper 2025)",
+    "where": "p. 2-3, Sec. 2.1 Stage 2; p. 29, App. E 'Date'; p. 5, Table 2",
+    "note": "'Post-2024' is inaccurate: the paper filters for papers 'published from 2024 onward' (bulk 2024, ten from 2025, three pre-2023 kept because revisions came after 2024 and first error notices in March 2024). Model dates are snapshot names, not run dates."
+   }
+  },
+  "evd_text_issue": "Matches the Sec. 3.1 text (p. 6), but the paper contradicts itself: Appendix G gives o3 67.5% and Gemini-2.5-Pro 38.4% on equation/proof, GPT-4.1 41.1% on figure duplication."
+ },
+ {
+  "citekey": "sonWhenAICoScientists2025",
+  "evd": "63",
+  "evd_sheet_row": "68",
+  "version": "arXiv 2505.11855v1 (17 May 2025)",
+  "source": "alphaXiv answer_pdf_queries 2505.11855v1",
+  "fields": {
+   "P": {
+    "status": "ok",
+    "value": "SPOT benchmark: 83 STEM manuscripts, 91 author-confirmed errors (47 source papers, 10 domains)",
+    "where": "p. 1 abstract; p. 4, Table 1",
+    "note": "Version: alphaXiv reported no PDF for a v2; v1 is the only readable version."
+   },
+   "I": {
+    "status": "changed",
+    "value": "o3 (2025-04-16) zero-shot, full paper as interleaved text+images, JSON output, provider-recommended settings (else temp 0.6), 8 runs; GPT-4.1 judge",
+    "where": "p. 4, Sec. 2.3 and footnote 4; p. 30, App. F.1; p. 32, F.2",
+    "note": "Temperature 0.6 is only the fallback when a provider gives no recommended parameters."
+   },
+   "C": {
+    "status": "ok",
+    "value": "9 other multimodal LLMs (GPT-4.1, Gemini-2.5-Pro, Claude-3.7, Qwen2.5-VL, Llama-4 etc.); author-confirmed errors as truth",
+    "where": "p. 5, Table 2 and Sec. 3",
+    "note": ""
+   },
+   "O": {
+    "status": "ok",
+    "value": "o3 precision 6.1%, recall 21.1%, pass@1 18.4%, pass@4 37.8%; Gemini-2.5-Pro recall 10.1%, pass@4 25.9%",
+    "where": "p. 5, Table 2 and Sec. 3.1",
+    "note": ""
+   },
+   "S": {
+    "status": "ok",
+    "value": "Cross-sectional benchmark",
+    "where": "p. 5, Sec. 3",
+    "note": ""
+   },
+   "T": {
+    "status": "changed",
+    "value": "Papers mostly published 2024 (10 from 2025; 3 earlier, revised after 2024) via WithdrarXiv/PubPeer; models o3 2025-04-16, GPT-4.1 2025-04-14 etc.; run dates not reported (paper 2025)",
+    "where": "p. 2-3, Sec. 2.1 Stage 2; p. 29, App. E 'Date'; p. 5, Table 2",
+    "note": "'Post-2024' is inaccurate: the paper filters for papers 'published from 2024 onward' (bulk 2024, ten from 2025, three pre-2023 kept because revisions came after 2024 and first error notices in March 2024). Model dates are snapshot names, not run dates."
+   }
+  },
+  "evd_text_issue": ""
+ },
+ {
+  "citekey": "idahlOpenReviewerSpecializedLarge2025",
+  "evd": "67",
+  "evd_sheet_row": "72",
+  "version": "arXiv 2412.11948v3 (18 Mar 2025)",
+  "source": "alphaXiv answer_pdf_queries 2412.11948v3",
+  "fields": {
+   "P": {
+    "status": "ok",
+    "value": "400 held-out NeurIPS 2024 + ICLR 2025 papers with OpenReview reviews",
+    "where": "p. 4, Sec. 4",
+    "note": "Version: Latest arXiv version (v3, 18 Mar 2025); the NAACL 2025 demo version was not checked."
+   },
+   "I": {
+    "status": "ok",
+    "value": "OpenReviewer (Llama-3.1-8B-Instruct full fine-tuned on ~79K reviews); greedy decoding, same prompts",
+    "where": "p. 2, Sec. 3.2.1 (~79K reviews); p. 3, Sec. 3.4 (full fine-tune Llama-3.1-8B-Instruct); p. 4, Sec. 4 (greedy, same prompts)",
+    "note": ""
+   },
+   "C": {
+    "status": "ok",
+    "value": "Human reviewers; Llama-3.1-8B/70B-Instruct, Claude-3.5-Sonnet (Oct 22), GPT-4o (2024-11-20)",
+    "where": "p. 4, Sec. 4",
+    "note": ""
+   },
+   "O": {
+    "status": "ok",
+    "value": "Mean recommendation (1-10): OpenReviewer 5.4 +/- 1.1 = humans 5.4 +/- 1.2; GPT-4o 7.7, Claude 7.6, Llama-8B 8.1",
+    "where": "p. 5, Table 2",
+    "note": "Llama-3.1-70B 6.9 +/- 2.8 omitted from cell."
+   },
+   "S": {
+    "status": "ok",
+    "value": "Cross-sectional benchmark",
+    "where": "p. 4, Sec. 4",
+    "note": ""
+   },
+   "T": {
+    "status": "ok",
+    "value": "NeurIPS 2024 + ICLR 2025 test papers; training ICLR/NeurIPS 2022 onward; paper 2025",
+    "where": "p. 2, Sec. 3.2.1; p. 4, Sec. 4",
+    "note": "Run dates not reported."
+   }
+  },
+  "evd_text_issue": ""
+ },
+ {
+  "citekey": "idahlOpenReviewerSpecializedLarge2025",
+  "evd": "68",
+  "evd_sheet_row": "73",
+  "version": "arXiv 2412.11948v3 (18 Mar 2025)",
+  "source": "alphaXiv answer_pdf_queries 2412.11948v3",
+  "fields": {
+   "P": {
+    "status": "ok",
+    "value": "400 held-out NeurIPS 2024 + ICLR 2025 papers with OpenReview reviews",
+    "where": "p. 4, Sec. 4",
+    "note": "Version: Latest arXiv version (v3, 18 Mar 2025); the NAACL 2025 demo version was not checked."
+   },
+   "I": {
+    "status": "ok",
+    "value": "OpenReviewer (Llama-3.1-8B-Instruct full fine-tuned on ~79K reviews); greedy decoding",
+    "where": "p. 2, Sec. 3.2.1 (~79K reviews); p. 3, Sec. 3.4 (full fine-tune Llama-3.1-8B-Instruct); p. 4, Sec. 4 (greedy, same prompts)",
+    "note": ""
+   },
+   "C": {
+    "status": "ok",
+    "value": "Human reviewer recommendations; GPT-4o (2024-11-20), Claude-3.5-Sonnet, Llama-3.1-8B/70B-Instruct",
+    "where": "p. 4, Sec. 4",
+    "note": ""
+   },
+   "O": {
+    "status": "ok",
+    "value": "Exact match to >=1 human: 55.5% vs GPT-4o 23.8%; avg error 0.96 vs 2.34",
+    "where": "p. 4, Table 1 and Sec. 4.1",
+    "note": ""
+   },
+   "S": {
+    "status": "ok",
+    "value": "Cross-sectional benchmark",
+    "where": "p. 4, Sec. 4",
+    "note": ""
+   },
+   "T": {
+    "status": "ok",
+    "value": "NeurIPS 2024 + ICLR 2025 test papers; paper 2025",
+    "where": "p. 2, Sec. 3.2.1; p. 4, Sec. 4",
+    "note": "Run dates not reported."
+   }
+  },
+  "evd_text_issue": ""
+ },
+ {
+  "citekey": "idahlOpenReviewerSpecializedLarge2025",
+  "evd": "69",
+  "evd_sheet_row": "74",
+  "version": "arXiv 2412.11948v3 (18 Mar 2025)",
+  "source": "alphaXiv answer_pdf_queries 2412.11948v3",
+  "fields": {
+   "P": {
+    "status": "changed",
+    "value": "400 held-out NeurIPS 2024 + ICLR 2025 papers; pairwise judgments of OpenReviewer vs each of 4 LLMs",
+    "where": "p. 4, Sec. 4; p. 5, Sec. 4.2 and Fig 2",
+    "note": "'1600 pairwise judgments' is not stated; it is 400 x 4 arithmetic. Version: Latest arXiv version (v3, 18 Mar 2025); the NAACL 2025 demo version was not checked."
+   },
+   "I": {
+    "status": "ok",
+    "value": "OpenReviewer (fine-tuned Llama-3.1-8B); judged by GPT-4o (2024-11-20) vs human expert reviews",
+    "where": "p. 3, Sec. 3.4; p. 5, Sec. 4.2 (GPT-4o 2024-11-20 judge vs expert reviews)",
+    "note": ""
+   },
+   "C": {
+    "status": "ok",
+    "value": "Llama-3.1-8B-Instruct, Llama-3.1-70B-Instruct, Claude-3.5-Sonnet, GPT-4o (2024-11-20)",
+    "where": "p. 4, Sec. 4",
+    "note": ""
+   },
+   "O": {
+    "status": "ok",
+    "value": "OpenReviewer win rate: vs GPT-4o 60%, Claude 69%, Llama-8B 70%, Llama-70B 76%",
+    "where": "p. 5, Fig 2 and Sec. 4.2",
+    "note": "Fig 2 also gives ties/losses: vs GPT-4o 10%/30%, Claude 12%/19%, Llama-70B 12%/12%, Llama-8B 20%/10%."
+   },
+   "S": {
+    "status": "ok",
+    "value": "Arena-style pairwise preference evaluation (LLM-as-judge)",
+    "where": "p. 4-5, Sec. 4.2",
+    "note": ""
+   },
+   "T": {
+    "status": "ok",
+    "value": "NeurIPS 2024 + ICLR 2025 test papers; paper 2025",
+    "where": "p. 2, Sec. 3.2.1; p. 4, Sec. 4",
+    "note": "Run dates not reported."
+   }
+  },
+  "evd_text_issue": ""
+ }
+]

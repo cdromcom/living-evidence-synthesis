@@ -1,0 +1,646 @@
+[
+ {
+  "citekey": "liangCanLargeLanguage2024a",
+  "evd": "2",
+  "evd_sheet_row": "3",
+  "version": "NEJM AI 2024;1(8), doi 10.1056/AIoa2400196 (main text); arXiv 2310.01783v1 for Methods details that the NEJM AI PDF moves to its Supplementary Appendix (not included in the PDF read)",
+  "source": "https://par.nsf.gov/servlets/purl/10617069 (NEJM AI version, read via alphaXiv answer_pdf_queries); alphaXiv answer_pdf_queries 2310.01783v1",
+  "fields": {
+   "P": {
+    "status": "ok",
+    "value": "308 researchers from 110 US institutions (AI/CS, computational biology), each uploading own paper posted after Sep 2021",
+    "where": "NEJM AI p.1 Abstract, p.3 Fig 1C caption, p.4 User study; arXiv v1 p.10 Methods",
+    "note": "NEJM abstract/p.4 say '110 institutions'; Fig 1C says '110 U.S. institutions'. 'After Sep 2021': Not stated in the NEJM AI main text (deferred to its Supplementary Appendix, which I could not open); confirmed in arXiv v1 p.10 ('published after 9/2021')."
+   },
+   "I": {
+    "status": "ok",
+    "value": "GPT-4 single-pass prompt over parsed PDF (~6,500 tokens), 4-section structured feedback",
+    "where": "NEJM AI p.3 Fig 1A caption; arXiv v1 p.3 and pp.8-9 Methods",
+    "note": "Four sections in NEJM Fig 1A. 'Single pass' and 6,500-token input: Not stated in the NEJM AI main text (deferred to its Supplementary Appendix, which I could not open); confirmed in arXiv v1 pp.8-9."
+   },
+   "C": {
+    "status": "ok",
+    "value": "Human reviewer feedback (respondents' self-reported comparison)",
+    "where": "NEJM AI p.8 'Researchers find LLM feedback helpful'; arXiv v1 p.18 Fig 4c",
+    "note": ""
+   },
+   "O": {
+    "status": "ok",
+    "value": "5-pt Likert: 82.4% rated GPT-4 more beneficial than >= some human reviewers; 57.4% helpful/very helpful; 17.5% inferior to most",
+    "where": "NEJM AI p.1 Abstract, p.8; arXiv v1 p.18 Fig 4a,c",
+    "note": "57.4% = 50.3 helpful + 7.1 very helpful; 82.4% = 41.9+20.1+18.8+1.6 (Fig 4c); 17.5% = 'much less helpful than most'. 1-5 scale read from arXiv v1 Fig 4; NEJM Fig 4 page not returned but its text gives the same percentages."
+   },
+   "S": {
+    "status": "ok",
+    "value": "Prospective user-study survey (self-selected)",
+    "where": "NEJM AI p.4 Prospective user study ('biases of self-selection')",
+    "note": ""
+   },
+   "T": {
+    "status": "ok",
+    "value": "Recruited arXiv authors of Jan-Mar 2023 preprints; papers post-Sep 2021 (paper 2024)",
+    "where": "arXiv v1 p.11 Methods (recruitment), p.10 (papers after 9/2021)",
+    "note": "Recruitment of arXiv authors with CS/comp-bio preprints Jan-Mar 2023: Not stated in the NEJM AI main text (deferred to its Supplementary Appendix, which I could not open); confirmed in arXiv v1 p.11. Neither version gives the survey run dates."
+   }
+  },
+  "evd_text_issue": ""
+ },
+ {
+  "citekey": "liangCanLargeLanguage2024a",
+  "evd": "30",
+  "evd_sheet_row": "31",
+  "version": "NEJM AI 2024;1(8), doi 10.1056/AIoa2400196 (main text); arXiv 2310.01783v1 for Methods details that the NEJM AI PDF moves to its Supplementary Appendix (not included in the PDF read)",
+  "source": "https://par.nsf.gov/servlets/purl/10617069 (NEJM AI version, read via alphaXiv answer_pdf_queries); alphaXiv answer_pdf_queries 2310.01783v1",
+  "fields": {
+   "P": {
+    "status": "ok",
+    "value": "Random 500 of 1,709 ICLR 2022+2023 papers (OpenReview), ML",
+    "where": "arXiv v1 p.10 Methods (random sample of 500 ICLR papers), p.8 ICLR dataset; NEJM AI p.8",
+    "note": "Not stated in the NEJM AI main text (deferred to its Supplementary Appendix, which I could not open); confirmed in arXiv v1 p.10 (NEJM main text says only 'a randomly sampled subset')."
+   },
+   "I": {
+    "status": "ok",
+    "value": "GPT-4 zero-shot single-pass 4-section feedback; comments extracted by GPT-4; human aspect-coding (11 aspects)",
+    "where": "NEJM AI p.3 Fig 1, p.4, p.8; arXiv v1 p.9-10 Methods",
+    "note": ""
+   },
+   "C": {
+    "status": "ok",
+    "value": "Human reviewer comments on same papers; coded by 2 ML annotators",
+    "where": "arXiv v1 p.10 ('two researchers with a background in machine learning performed the annotations')",
+    "note": "Not stated in the NEJM AI main text (deferred to its Supplementary Appendix, which I could not open); confirmed in arXiv v1 p.10. The paper does not say every comment was coded by both annotators."
+   },
+   "O": {
+    "status": "ok",
+    "value": "Log frequency ratio GPT-4/human: implications 7.27x more; novelty 10.69x less; ablations 6.71x less; more datasets 2.19x more",
+    "where": "NEJM AI p.7 Fig 3 caption and p.8 text; arXiv v1 p.5, p.17 Fig 3",
+    "note": ""
+   },
+   "S": {
+    "status": "ok",
+    "value": "Retrospective comparative content analysis",
+    "where": "NEJM AI p.2 Methods (retrospective evaluation), p.8",
+    "note": ""
+   },
+   "T": {
+    "status": "ok",
+    "value": "ICLR 2022 + 2023 papers (paper 2024)",
+    "where": "arXiv v1 p.8 Overview of the ICLR dataset",
+    "note": "ICLR 2022 and 2023: Not stated in the NEJM AI main text (deferred to its Supplementary Appendix, which I could not open); confirmed in arXiv v1 p.8. No model run dates given (NEJM p.6 only says March and June 2023 GPT-4 checkpoints were compared for consistency)."
+   }
+  },
+  "evd_text_issue": "evd_text says aspects of 'each review comment' were coded by 2 annotators; the paper says only that two ML researchers performed the annotations (arXiv v1 p.10), not that each comment was double-coded."
+ },
+ {
+  "citekey": "liangCanLargeLanguage2024a",
+  "evd": "33",
+  "evd_sheet_row": "34",
+  "version": "NEJM AI 2024;1(8), doi 10.1056/AIoa2400196 (main text); arXiv 2310.01783v1 for Methods details that the NEJM AI PDF moves to its Supplementary Appendix (not included in the PDF read)",
+  "source": "https://par.nsf.gov/servlets/purl/10617069 (NEJM AI version, read via alphaXiv answer_pdf_queries); alphaXiv answer_pdf_queries 2310.01783v1",
+  "fields": {
+   "P": {
+    "status": "ok",
+    "value": "3,096 accepted papers, 15 Nature family journals, 8,745 human reviews (multidisciplinary); replication 1,709 ICLR papers",
+    "where": "NEJM AI p.1 Abstract, p.2 Methods; arXiv v1 p.8 Methods",
+    "note": "NEJM p.2 says 8,745 'comments from human reviewers'; arXiv v1 p.8 says 8,745 reviews."
+   },
+   "I": {
+    "status": "ok",
+    "value": "GPT-4 zero-shot single-pass 4-section feedback (~6,500 tokens); GPT-4 extract-then-match pipeline (match F1 0.824)",
+    "where": "NEJM AI p.3 Fig 1, p.4 (match F1 82.4%); arXiv v1 pp.8-9",
+    "note": "6,500-token input: Not stated in the NEJM AI main text (deferred to its Supplementary Appendix, which I could not open); confirmed in arXiv v1 pp.8-9."
+   },
+   "C": {
+    "status": "ok",
+    "value": "Individual human reviewers (human-human overlap controlled for comment count); shuffled-LLM null",
+    "where": "NEJM AI p.4 (controlling for number of comments), p.5 Fig 2A, p.7 shuffle",
+    "note": ""
+   },
+   "O": {
+    "status": "ok",
+    "value": "Pairwise hit rate: GPT-4 vs human 30.85% vs human-human 28.58% (Nature); ICLR 39.23% vs 35.25%",
+    "where": "NEJM AI p.1 Abstract, p.4-6; Fig 2A-B p.5",
+    "note": ""
+   },
+   "S": {
+    "status": "ok",
+    "value": "Retrospective benchmark vs published human reviews",
+    "where": "NEJM AI p.2 Methods, Retrospective evaluation",
+    "note": ""
+   },
+   "T": {
+    "status": "ok",
+    "value": "Nature papers Jan 2022-Jun 2023; ICLR 2022+2023 (paper 2024)",
+    "where": "arXiv v1 p.8 Methods (Nature papers published Jan 1, 2022-Jun 17, 2023; ICLR 2022 and 2023)",
+    "note": "Not stated in the NEJM AI main text (deferred to its Supplementary Appendix, which I could not open); confirmed in arXiv v1 p.8. No model run dates given."
+   }
+  },
+  "evd_text_issue": ""
+ },
+ {
+  "citekey": "liangCanLargeLanguage2024a",
+  "evd": "72",
+  "evd_sheet_row": "77",
+  "version": "NEJM AI 2024;1(8), doi 10.1056/AIoa2400196 (main text); arXiv 2310.01783v1 for Methods details that the NEJM AI PDF moves to its Supplementary Appendix (not included in the PDF read)",
+  "source": "https://par.nsf.gov/servlets/purl/10617069 (NEJM AI version, read via alphaXiv answer_pdf_queries); alphaXiv answer_pdf_queries 2310.01783v1",
+  "fields": {
+   "P": {
+    "status": "ok",
+    "value": "3,096 Nature-family papers (15 journals) and 1,709 ICLR 2022+2023 papers with human reviews",
+    "where": "NEJM AI p.1 Abstract, p.2 Methods",
+    "note": ""
+   },
+   "I": {
+    "status": "ok",
+    "value": "GPT-4 zero-shot feedback; extract-then-match pipeline; shuffle test within journal x category / conference year",
+    "where": "NEJM AI p.7 (shuffle within same journal and Nature category); arXiv v1 pp.9-10 (ICLR: same conference year)",
+    "note": "ICLR same-conference-year shuffle: Not stated in the NEJM AI main text (deferred to its Supplementary Appendix, which I could not open); confirmed in arXiv v1 pp.9-10."
+   },
+   "C": {
+    "status": "ok",
+    "value": "Real vs shuffled GPT-4 feedback (null model)",
+    "where": "NEJM AI p.7, p.5 Fig 2A caption",
+    "note": ""
+   },
+   "O": {
+    "status": "changed",
+    "value": "Pairwise hit rate: Nature 30.85% -> 0.43%; ICLR 39.23% -> 3.91% (p<0.001); global 57.55% -> 1.13% (Nature)",
+    "where": "NEJM AI p.7 text; p.5 Fig 2 caption (error bars 95% CI; *P<0.05; ****P<0.001)",
+    "note": "Only the p threshold changed. NEJM AI marks the shuffle comparison **** and defines ****P<0.001; arXiv v1 p.16 caption defines ****P<0.0001. The test is not named in either version."
+   },
+   "S": {
+    "status": "ok",
+    "value": "Null-model permutation (shuffling) experiment",
+    "where": "NEJM AI p.7 'LLMs Generate Paper-Specific Feedback'",
+    "note": ""
+   },
+   "T": {
+    "status": "ok",
+    "value": "Nature papers Jan 2022-Jun 2023; ICLR 2022+2023 (paper 2024)",
+    "where": "arXiv v1 p.8 Methods",
+    "note": "Not stated in the NEJM AI main text (deferred to its Supplementary Appendix, which I could not open); confirmed in arXiv v1 p.8. No model run dates given."
+   }
+  },
+  "evd_text_issue": "evd_text gives p < 0.0001, which matches arXiv v1 (p.16, ****P<0.0001); the NEJM AI version (p.5 Fig 2 caption) defines **** as P<0.001."
+ },
+ {
+  "citekey": "liuReviewerGPTExploratoryStudy2023",
+  "evd": "28",
+  "evd_sheet_row": "29",
+  "version": "arXiv 2306.00622v1 (only version)",
+  "source": "alphaXiv answer_pdf_queries 2306.00622v1",
+  "fields": {
+   "P": {
+    "status": "ok",
+    "value": "119 {checklist question, paper} pairs from 15 NeurIPS 2022 papers (OpenReview), author 'Yes' answers",
+    "where": "p.1 Abstract; p.27 Sec 4.1 Papers",
+    "note": "p.2 Introduction says 'NeurIPS 2023' (typo); abstract and Sec 4.1 say NeurIPS 2022."
+   },
+   "I": {
+    "status": "ok",
+    "value": "GPT-4 (8k, API), zero-shot, relevant paper sections as input, majority vote of 3 responses",
+    "where": "p.28 Sec 4.1 Prompting (gpt-4 8k, relevant sections), p.28 Sec 4.2 (majority of 3 responses)",
+    "note": "Temperature 1.0, top_p 1.0 (p.28) not in cell; not needed."
+   },
+   "C": {
+    "status": "ok",
+    "value": "Hand-labeled ground truth (1 CS grad student); author-submitted checklist answers",
+    "where": "p.27 Manual Labels (one CS graduate student, first author)",
+    "note": ""
+   },
+   "O": {
+    "status": "ok",
+    "value": "Accuracy: GPT-4 86.6% vs authors 86.6%; 92.8% excluding figure-only items",
+    "where": "p.28 Sec 4.2; p.29 (92.8% after removing the 8 figure-only items); Table 2 p.29",
+    "note": ""
+   },
+   "S": {
+    "status": "ok",
+    "value": "Cross-sectional zero-shot LLM evaluation",
+    "where": "pp.27-28 Sec 4",
+    "note": ""
+   },
+   "T": {
+    "status": "ok",
+    "value": "NeurIPS 2022 papers; GPT-4 accessed 20-23 May 2023; paper 2023",
+    "where": "p.28 footnote 5 (accessed 5/20/23-5/23/23); p.27 NeurIPS 2022",
+    "note": ""
+   }
+  },
+  "evd_text_issue": ""
+ },
+ {
+  "citekey": "liuReviewerGPTExploratoryStudy2023",
+  "evd": "31",
+  "evd_sheet_row": "32",
+  "version": "arXiv 2306.00622v1 (only version)",
+  "source": "alphaXiv answer_pdf_queries 2306.00622v1",
+  "fields": {
+   "P": {
+    "status": "ok",
+    "value": "13 hand-constructed short CS papers, each with one inserted error",
+    "where": "p.1 Abstract; p.4 Sec 3.1",
+    "note": ""
+   },
+   "I": {
+    "status": "changed",
+    "value": "GPT-4 via ChatGPT (May 3/12 2023 builds); Prompt-Direct, Prompt-OneShot, Prompt-Parts (a few sentences at a time; single sentences for main claims); 3 responses each",
+    "where": "pp.4-5 Sec 3.1 Methods; p.5 Sec 3.2",
+    "note": "Prompt-Parts gives 'a few sentences at a time'; only the main-claim sentences are given one at a time (p.5)."
+   },
+   "C": {
+    "status": "ok",
+    "value": "Other prompt strategies; 8 other LLMs (Bard, Vicuna, Koala, Alpaca, LLaMa, Dolly, OpenAssistant, StableLM)",
+    "where": "p.5 Sec 3.2 (other models tried with Prompt-Direct); p.1 Abstract",
+    "note": ""
+   },
+   "O": {
+    "status": "ok",
+    "value": "Errors detected: Parts 7/13, OneShot 6/13, Direct 5/13, overall 7/13 (53.8%); 2 false alarms; other LLMs 0/13",
+    "where": "p.6 Table 1 Overall row (Direct 5, OneShot 6, Parts 7, Overall 7 correct; Overall 2 false alarms); p.2 footnote 1",
+    "note": "53.8% is 7/13 computed, not printed in the paper."
+   },
+   "S": {
+    "status": "ok",
+    "value": "Controlled benchmark on hand-constructed adversarial corpus",
+    "where": "p.4 Sec 3.1",
+    "note": ""
+   },
+   "T": {
+    "status": "ok",
+    "value": "GPT-4 ChatGPT builds May 3 and May 12 2023; paper 2023",
+    "where": "p.5 Sec 3.1 (ChatGPT May 3 and May 12 builds)",
+    "note": ""
+   }
+  },
+  "evd_text_issue": "evd_text says 'one sentence at a time'; the paper gives parts 'a few sentences at a time', with single sentences only for the main claims (p.5)."
+ },
+ {
+  "citekey": "liuReviewerGPTExploratoryStudy2023",
+  "evd": "34",
+  "evd_sheet_row": "35",
+  "version": "arXiv 2306.00622v1 (only version)",
+  "source": "alphaXiv answer_pdf_queries 2306.00622v1",
+  "fields": {
+   "P": {
+    "status": "changed",
+    "value": "10 hand-constructed abstract pairs (one superior by design)",
+    "where": "p.1 Abstract; p.33 Sec 5.1/5.3; p.34 Table 3",
+    "note": "Removed 'CS': the pairs include non-CS abstracts (pair 1 is a coffee and walking-speed study, p.33). The paper says 13 pairs in Sec 5.1 (p.33) but 10 everywhere else and in Table 3."
+   },
+   "I": {
+    "status": "ok",
+    "value": "GPT-4 via ChatGPT (May 3/12 2023 builds), zero-shot pairwise selection, 3 responses per pair",
+    "where": "p.33 Sec 5.1-5.2 (ChatGPT May 3/12 builds; three responses per prompt)",
+    "note": ""
+   },
+   "C": {
+    "status": "ok",
+    "value": "Superior abstract by construction (author-designed ground truth)",
+    "where": "p.33 Sec 5.1",
+    "note": ""
+   },
+   "O": {
+    "status": "ok",
+    "value": "Overall 4 of 10 correct (40% accuracy); failures incl. positive-result bias, prompt injection, bombastic language",
+    "where": "p.34 Table 3 (Overall 4 correct, 6 wrong); p.2",
+    "note": "A pair counts as correct only if all 3 responses chose the better abstract. 40% is computed (paper says errs in 6 of 10)."
+   },
+   "S": {
+    "status": "ok",
+    "value": "Controlled adversarial benchmark",
+    "where": "p.33 Sec 5",
+    "note": ""
+   },
+   "T": {
+    "status": "ok",
+    "value": "GPT-4 ChatGPT builds May 3 and May 12 2023; paper 2023",
+    "where": "p.33 Sec 5.1",
+    "note": ""
+   }
+  },
+  "evd_text_issue": ""
+ },
+ {
+  "citekey": "zhouLLMReliableReviewer2024",
+  "evd": "25",
+  "evd_sheet_row": "26",
+  "version": "LREC-COLING 2024, pp. 9340-9351 (2024.lrec-main.816)",
+  "source": "https://aclanthology.org/2024.lrec-main.816.pdf via alphaXiv answer_pdf_queries",
+  "fields": {
+   "P": {
+    "status": "ok",
+    "value": "427 official ICLR-2017 reviews with 1.3k human aspect scores (PeerRead), CS/ML",
+    "where": "p.9341 Sec 3.1 PeerRead dataset",
+    "note": ""
+   },
+   "I": {
+    "status": "ok",
+    "value": "GPT-3.5-turbo-0613 (16k for whole paper), temp 0.3; few-shot (5 examples) given the human review; also zero-shot, MCQ, paper-only",
+    "where": "p.9343 Sec 3.2 (version 0613, temperature 0.3); p.9342 Table 1; p.9349 App. A.1 (few-shot Example1-Example5)",
+    "note": ""
+   },
+   "C": {
+    "status": "ok",
+    "value": "Most-frequent-score baseline; gold human aspect scores; paper-only input conditions",
+    "where": "p.9342 Table 1 (row 1 most frequent score)",
+    "note": ""
+   },
+   "O": {
+    "status": "ok",
+    "value": "Pearson r: given review few-shot 0.651 (Spearman 0.659) vs baseline 0.333; given paper only 0.131-0.258",
+    "where": "p.9342 Table 1 (row 3 few-shot: Pearson 0.651, Spearman 0.659; baseline 0.333; given-paper rows 5-8: 0.228, 0.131, 0.258, 0.248)",
+    "note": ""
+   },
+   "S": {
+    "status": "ok",
+    "value": "Zero-/few-shot evaluation on existing benchmark",
+    "where": "pp.9341-9343 Sec 3",
+    "note": ""
+   },
+   "T": {
+    "status": "ok",
+    "value": "ICLR-2017 reviews; models version 0613 (paper 2024)",
+    "where": "p.9341 Sec 3.1; p.9343",
+    "note": "No run dates reported in the paper."
+   }
+  },
+  "evd_text_issue": ""
+ },
+ {
+  "citekey": "zhouLLMReliableReviewer2024",
+  "evd": "35",
+  "evd_sheet_row": "36",
+  "version": "LREC-COLING 2024, pp. 9340-9351 (2024.lrec-main.816)",
+  "source": "https://aclanthology.org/2024.lrec-main.816.pdf via alphaXiv answer_pdf_queries",
+  "fields": {
+   "P": {
+    "status": "changed",
+    "value": "RR-MCQ: 196 MCQs from 55 reviews of 14 ICLR-2023 papers (CS/ML); 788 aspect labels by 2 experienced students",
+    "where": "p.9345 Sec 5.1",
+    "note": "Paper says 'two experienced students in the domain', not graduate students."
+   },
+   "I": {
+    "status": "ok",
+    "value": "GPT-4-0613 two-step (section selection -> MCQ answer), temp 0.3; also GPT-3.5-turbo-0613 pipelines",
+    "where": "p.9346 Sec 5.2 (GPT-3.5-turbo-0613, GPT-4-0613, two-step); p.9343 (temperature 0.3 unless marked)",
+    "note": ""
+   },
+   "C": {
+    "status": "ok",
+    "value": "GPT-3.5->GPT-3.5 and GPT-4->GPT-3.5 pipelines; gold answers from review-rebuttal threads",
+    "where": "p.9347 Table 7; p.9345 Sec 5.1 (questions from review-rebuttal forum)",
+    "note": ""
+   },
+   "O": {
+    "status": "ok",
+    "value": "GPT-4->GPT-4: macro F1 0.330, micro F1 0.350; macro (exact-match) acc 0.276, micro acc 0.710; GPT-3.5->GPT-3.5 macro acc 0.128",
+    "where": "p.9347 Table 7 (GPT-4->GPT-4: macro acc 0.276, macro F1 0.330, micro acc 0.710, micro F1 0.350; GPT-3.5->GPT-3.5 macro acc 0.128)",
+    "note": ""
+   },
+   "S": {
+    "status": "ok",
+    "value": "Zero-/few-shot evaluation on new benchmark",
+    "where": "p.9345 Sec 5",
+    "note": ""
+   },
+   "T": {
+    "status": "ok",
+    "value": "ICLR-2023 review forums; models version 0613 (paper 2024)",
+    "where": "p.9345 Sec 5.1; p.9346",
+    "note": "No run dates reported in the paper."
+   }
+  },
+  "evd_text_issue": ""
+ },
+ {
+  "citekey": "tyserAIDrivenReviewSystems2024",
+  "evd": "38",
+  "evd_sheet_row": "39",
+  "version": "arXiv 2408.10365v1 (only version)",
+  "source": "alphaXiv answer_pdf_queries 2408.10365v1; Figure 14 read from arxiv.org/pdf/2408.10365v1 p.13 rendered in browser",
+  "fields": {
+   "P": {
+    "status": "changed",
+    "value": "150 papers with human reviews from OpenReview submissions (venues/years of the 150 not stated); 2 of 5 reviewers randomly assigned per paper",
+    "where": "p.4 Sec 3 Anonymous Human and LLM Evaluation; p.10 App. B Table 3",
+    "note": "The paper does not say which venues/years the 150 came from. Human reviews came from OpenReview, so 'open-access Nature' is unsupported for this sample. App. B Table 3 lists the collected pool (ICLR 2023/2024, NeurIPS 2022/2023) but does not tie it to the 150."
+   },
+   "I": {
+    "status": "changed",
+    "value": "GPT-4 Turbo (2024-04-09) reviews; LLM reviewers follow conference/journal guidelines (context documents for arena reviews not specified)",
+    "where": "p.4 Sec 2 Reviewer Arena item 1, Sec 3",
+    "note": "I found no statement that the arena reviews used the full P5 context; P5 is tied to Table 5 and Fig 14 (App. D-E)."
+   },
+   "C": {
+    "status": "ok",
+    "value": "Human OpenReview reviews, Claude 3 Opus, Gemini Pro (Bard), Command R+; 5 expert evaluators (also GPT-4 Turbo as evaluator)",
+    "where": "p.4 Sec 3; p.5 Table 2 (GPT-4 as evaluator)",
+    "note": ""
+   },
+   "O": {
+    "status": "ok",
+    "value": "Bradley-Terry score: GPT-4 Turbo 0.558, Human 0.501, Command R+ 0.277, Claude 3 Opus 0.000, Gemini -0.522",
+    "where": "p.5 Table 1",
+    "note": ""
+   },
+   "S": {
+    "status": "ok",
+    "value": "Cross-sectional pairwise-preference benchmark (Reviewer Arena)",
+    "where": "pp.4-5 Sec 3",
+    "note": ""
+   },
+   "T": {
+    "status": "changed",
+    "value": "Papers with OpenReview reviews (years not stated for this sample); GPT-4 Turbo 2024-04-09; run dates not reported in the paper; paper 2024",
+    "where": "p.4 Sec 3; App. B p.10",
+    "note": "Venue years and Nature were not stated for the 150 papers; no evaluation or run dates found in methods or appendices."
+   }
+  },
+  "evd_text_issue": "evd_text says the 150 reports were from 'ICLR, NeurIPS, and Nature'; the paper does not name the venues of the 150 and says the human reviews came from OpenReview (p.4), so Nature is unsupported."
+ },
+ {
+  "citekey": "tyserAIDrivenReviewSystems2024",
+  "evd": "51",
+  "evd_sheet_row": "56",
+  "version": "arXiv 2408.10365v1 (only version)",
+  "source": "alphaXiv answer_pdf_queries 2408.10365v1; Figure 14 read from arxiv.org/pdf/2408.10365v1 p.13 rendered in browser",
+  "fields": {
+   "P": {
+    "status": "changed",
+    "value": "Conference papers with human reviewer scores (venue and N not reported)",
+    "where": "p.13 App. D",
+    "note": "App. D names no venue and no N; the ICLR/NeurIPS attribution is not stated for this ablation."
+   },
+   "I": {
+    "status": "ok",
+    "value": "GPT-4 reviews with 5 cumulative prompt contexts P1-P5 (review form, guides, ethics, AC guidelines, prior-year stats)",
+    "where": "p.13 App. D (P1-P5 definitions)",
+    "note": ""
+   },
+   "C": {
+    "status": "ok",
+    "value": "Human OpenReview reviewers' scores; ablation across P1-P5",
+    "where": "p.13 App. D",
+    "note": ""
+   },
+   "O": {
+    "status": "changed",
+    "value": "Mean recommendation: human 5.88 (SD 1.61); P1 7.21; P2 7.58; P3 7.62; P4 4.61; P5 5.56",
+    "where": "p.13 App. D text and Figure 14 (P5 recommendation bar)",
+    "note": "P5 is given only in Figure 14. The rendered bar label reads 5.?6 (middle digit partly hidden by the error bar) and the bar top sits about 0.56 above the 5 gridline, so 5.56, not 5.36. Text says only that P5 'is near the human reviewer's score'."
+   },
+   "S": {
+    "status": "ok",
+    "value": "Context-ablation comparison study",
+    "where": "p.13 App. D",
+    "note": ""
+   },
+   "T": {
+    "status": "changed",
+    "value": "Venue/years and run dates not reported in the paper; GPT-4 snapshot not reported; paper 2024",
+    "where": "p.13 App. D",
+    "note": "App. D does not tie the ablation to ICLR 2023/2024 or NeurIPS 2022/2023."
+   }
+  },
+  "evd_text_issue": "evd_text gives P5 = 5.36; Figure 14 (p.13) shows 5.56. It also says 'ICLR and NeurIPS research reports', which App. D does not state."
+ },
+ {
+  "citekey": "tyserAIDrivenReviewSystems2024",
+  "evd": "52",
+  "evd_sheet_row": "57",
+  "version": "arXiv 2408.10365v1 (only version)",
+  "source": "alphaXiv answer_pdf_queries 2408.10365v1; Figure 14 read from arxiv.org/pdf/2408.10365v1 p.13 rendered in browser",
+  "fields": {
+   "P": {
+    "status": "changed",
+    "value": "Random 5% sample of the papers evaluated by human experts (n not stated); human-written (ICLR 2023 reviewer) and GPT-4 P5 reviews",
+    "where": "p.14 App. E",
+    "note": "The paper gives '5% of the papers evaluated by human experts' without a base N; '~7-8 of 150' is an inference."
+   },
+   "I": {
+    "status": "ok",
+    "value": "GPT-4 with full P5 context as review writer and as evaluator",
+    "where": "p.14 App. E Table 5 caption ('The LLM is GPT-4 with context P5')",
+    "note": ""
+   },
+   "C": {
+    "status": "changed",
+    "value": "Human-written reviews (writer: an ICLR 2023 reviewer); human review evaluator vs GPT-4 as evaluator",
+    "where": "p.14 App. E text and Table 5 caption",
+    "note": "The paper says the human review WRITER is an ICLR 2023 reviewer; the evaluator is 'the human review evaluator' and is not described as an ICLR reviewer."
+   },
+   "O": {
+    "status": "ok",
+    "value": "0-5 rubric, human eval: explains score 4.80 human vs 4.76 GPT-4; GPT-4 eval: 4.27 human vs 4.65 own; guides authors 4.66 vs 4.79",
+    "where": "p.14 Table 5; App. F",
+    "note": ""
+   },
+   "S": {
+    "status": "ok",
+    "value": "Blind 2x2 writer x evaluator cross-evaluation",
+    "where": "p.14 App. E-F (Blind Human Evaluation)",
+    "note": ""
+   },
+   "T": {
+    "status": "changed",
+    "value": "Human reviews by an ICLR 2023 reviewer; papers' venue/year and run dates not reported; GPT-4 snapshot not specified; paper 2024",
+    "where": "p.14 App. E",
+    "note": "Nature and NeurIPS are not mentioned for this sample."
+   }
+  },
+  "evd_text_issue": "evd_text says 'An ICLR 2023 reviewer blind-rated' the reviews; the paper says the human review writer is an ICLR 2023 reviewer (p.14) and does not describe the evaluator that way. The '7-8' count is inferred, not stated."
+ },
+ {
+  "citekey": "thelwallEvaluatingResearchQuality2024",
+  "evd": "19",
+  "evd_sheet_row": "20",
+  "version": "arXiv 2408.06752v2 (2024 preprint; matches the vault's 2024 Word preprint, Table 1 with 7 model-input rows)",
+  "source": "alphaXiv answer_pdf_queries 2408.06752v2 (v1 also read for comparison)",
+  "fields": {
+   "P": {
+    "status": "ok",
+    "value": "51 information science journal articles by the author, REF 1*-4* scores (single field)",
+    "where": "p.3 Sec 2.1 Data",
+    "note": "Some of the 51 were unpublished (rejected or not submitted)."
+   },
+   "I": {
+    "status": "ok",
+    "value": "GPT-3.5-turbo (API), zero-shot REF prompt, 30 iterations averaged; title vs abstract vs truncated full text",
+    "where": "pp.3-5 Sec 2 (API, REF system prompt, 30 iterations, three inputs)",
+    "note": ""
+   },
+   "C": {
+    "status": "ok",
+    "value": "Author's own REF scores (1 rater); input-format ablation; GPT-4o, GPT-4o-mini",
+    "where": "p.3 Sec 2.1; p.8 Table 1",
+    "note": ""
+   },
+   "O": {
+    "status": "ok",
+    "value": "Spearman r: abstracts 0.674, truncated text 0.625, titles 0.434",
+    "where": "p.8 Table 1 Human column",
+    "note": "The p.7 text gives 0.46 for titles where Table 1 gives 0.434. JDIS 2025;10(1):7-25 has the same numbers (vault diff 2026-11-20). arXiv v1 differs: its Table 1 has no truncated-text runs for 4o/4o-mini and gives human correlations titles 0.460, truncated 0.596, abstracts 0.650, 4o-mini 0.657, 4o 0.673."
+   },
+   "S": {
+    "status": "ok",
+    "value": "Within-corpus input-format ablation (convenience-sample LLM evaluation)",
+    "where": "p.3 Sec 2; p.1 Abstract (convenience sample)",
+    "note": ""
+   },
+   "T": {
+    "status": "ok",
+    "value": "Queries July 2024; paper 2024",
+    "where": "p.3 Sec 2 ('The queries were all submitted in July 2024')",
+    "note": ""
+   }
+  },
+  "evd_text_issue": ""
+ },
+ {
+  "citekey": "thelwallEvaluatingResearchQuality2024",
+  "evd": "40",
+  "evd_sheet_row": "41",
+  "version": "arXiv 2408.06752v2 (2024 preprint; matches the vault's 2024 Word preprint, Table 1 with 7 model-input rows)",
+  "source": "alphaXiv answer_pdf_queries 2408.06752v2 (v1 also read for comparison)",
+  "fields": {
+   "P": {
+    "status": "ok",
+    "value": "51 information science journal articles by the author, REF 1*-4* scores (single field)",
+    "where": "p.3 Sec 2.1 Data",
+    "note": ""
+   },
+   "I": {
+    "status": "ok",
+    "value": "GPT-4o (API), zero-shot REF 2021 prompt, 30 iterations averaged; abstract vs truncated full text input",
+    "where": "pp.3-5 Sec 2; p.8 Table 1",
+    "note": ""
+   },
+   "C": {
+    "status": "ok",
+    "value": "Author's own REF scores (1 rater); GPT-3.5-turbo, GPT-4o-mini; prior work r=0.51",
+    "where": "p.3; p.2 (prior ChatGPT 4 web study r=0.51); p.8 Table 1",
+    "note": ""
+   },
+   "O": {
+    "status": "ok",
+    "value": "Spearman r: GPT-4o abstracts 0.678 vs prior ChatGPT-4 web on full PDFs 0.51; GPT-4o truncated 0.675, GPT-3.5 abstracts 0.674; MAD 0.62",
+    "where": "p.8 Table 1 Human column (GPT-4o abstracts 0.678, truncated 0.675, GPT-3.5 abstracts 0.674); p.2 (prior 0.51); p.12 Table 3",
+    "note": "MAD 0.62 is the direct MAD for GPT-4o abstracts; regression MAD is 0.50. JDIS 2025;10(1):7-25 has the same numbers (vault diff 2026-11-20). arXiv v1 differs: its Table 1 has no truncated-text runs for 4o/4o-mini and gives human correlations titles 0.460, truncated 0.596, abstracts 0.650, 4o-mini 0.657, 4o 0.673."
+   },
+   "S": {
+    "status": "ok",
+    "value": "Single-author convenience-sample LLM evaluation",
+    "where": "p.1 Abstract (convenience sample of a single author)",
+    "note": ""
+   },
+   "T": {
+    "status": "ok",
+    "value": "Queries July 2024; paper 2024",
+    "where": "p.3 Sec 2",
+    "note": ""
+   }
+  },
+  "evd_text_issue": ""
+ }
+]
