@@ -483,3 +483,26 @@ link_orphans.py now proposes first (xlsx), applies only JP's decisions (--decisi
 
 ## 2026-11-29 older nodes archived, runs on GitHub
 152 older node pages (23 QUE, 28 CLM, 61 EVD, 40 CVT) and evidence/Attachments (712 images) moved to sysrev/dgraph/archive/2026-11-29-older-nodes with manifest.json; live dgraph is the four pilot papers only (19 QUE, 20 CLM, 72 EVD, 30 CVT); 1,760 links in live pages resolve. Duplicate run folders NOT removed: Bougie and Tyser exist in both 2026-11-27_batch02 and batch04 with different extractions; the live Tyser pages come from the older of the two (see TODO-JP). pipeline/runs: 3,634 JSON, JSONL, text and Markdown files (36.4 MB) pushed; PNG, JPG, PDF slices and spreadsheets stay local.
+
+## 2026-12-19 PICOST tab: 6 cells corrected (EVD 50, 54, 64, 65, 66)
+Agent: Claude (Anthropic), Claude Duet sessions; JP approved each change. Times are ET.
+
+**How the errors were found.** About 4:07 PM, a Claude session reading the PICOST tab for the error-type-rates work saw that the Outcome cells of EVD 64 (Lou et al. 2025, row 29), EVD 65 and EVD 66 (Zhang et al. 2025, rows 79 and 80) held Woelfle et al. 2024 numbers. It changed nothing. JP confirmed. The three cells were typed text, not formulas, and matched, in order, the zero-shot PRISMA, AMSTAR and PRECIS-2 results of EVD 47 (LIVES - EVD rows 50 to 52). EVD 64 to 66 sit at rows 69 to 71, 19 rows lower.
+
+**Corrections.**
+- About 6:00 PM, at JP's request: J29, J79 and J80 rewritten from each row's own EVD text (column E).
+- 6:01 to 6:05 PM, at JP's request: full audit of all 81 rows (not 79). For each row, C and D were checked against LIVES - EVD and LIVES-EVD-Benchmarking, E against Benchmarking column X, and G to L against E. Six papers were read on arXiv: Zhang & Abernethy 2024, Zhang et al. 2025 (v1 and v3), Bougie & Watanabe 2024, D'Arcy et al. 2024, Huntington-Klein & Murray 2024, Lou et al. 2025. No other row held another paper's content.
+- About 6:11 PM, after JP's yes: L13 and L14 (EVD 50, 54) said "Not reported", but the paper dates the responses Oct 9-15, 2024 (non-confounders Nov 23-Dec 8, 2024). J13 (EVD 50) read "(kappa 0.41 table vs .13 text)"; 0.41 is Claude 3.5 Sonnet and 0.13 is GPT-4o (36.7% and 65.7% of labels changed with option order). All three cells were rewritten and read back.
+
+**Why it happened.**
+- EVD 64 to 66 (likely cause, from this log and the 2026-12-04 sheet backup): in step 15 (2026-11-12), the Outcome cells of the 9 rows switched to column Q drafts were to be rewritten, with "EVD 47 rows lead with kappa". The kappa-first EVD 47 lines are the text found in rows 29, 79 and 80, while the real EVD 47 rows (65 to 67) still lead with accuracy. So that update was written by row position into the wrong rows, apparently while PICOST was ordered by LIVES - EVD row, and the tab was later sorted by paper. The step 15 check ("0 mismatches over 81 rows") compared column E text and labels, not the Outcome cells, so it missed this. The 2026-12-04 backup already has the wrong cells.
+- EVD 50 and 54 (likely cause): in step 8 the six PICOST fields were filled by subagents from each paper's LIVES page only, not from the PDF. The page did not give the run dates, so "Not reported" was written without a PDF check.
+- Version note, not corrected: EVD 14, 65 and 66 match arXiv 2505.23824v1. Version 3 (April 2026) used a new judge and reports lower hit rates (o3 48.2% PDF, 50.6% LaTeX; o4-mini 38.0%; Claude 3.7 Sonnet 11.0% and 24.1%; o3 $0.064 per paper). Which version to cite is JP's call.
+
+**Prevention (proposed, not yet built).**
+1. Write sheet cells by key (EVD number plus citekey), never by row position. A script checks the row's key before writing.
+2. Add a consistency check: every number in the Outcome cell must appear in the row's own EVD text or paper, and a number found in another row's EVD text is flagged.
+3. Add a paper cross-check: a tool or benchmark name in a row that belongs to another paper (PRISMA, AMSTAR or PRECIS-2 in a Lou or Zhang row) is flagged.
+4. Verify by reading the written cells back, not only the columns the step was about.
+5. Fill and check PICOST from the PDF. Write "Not reported" only after the PDF was searched.
+6. Record the paper version (for example arXiv vN) for each row.
