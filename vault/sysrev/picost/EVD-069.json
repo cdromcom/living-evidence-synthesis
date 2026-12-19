@@ -5,7 +5,7 @@
   "citekey": "idahlOpenReviewerSpecializedLarge2025",
   "source_id": "SRC-007",
   "finding": "OpenReviewer won against GPT-4o in 60% and against Llama-3.1-70B in 76% of LLM-as-judge preference evaluations",
-  "P": "400 held-out NeurIPS 2024 + ICLR 2025 papers; 1600 pairwise judgments",
+  "P": "400 held-out NeurIPS 2024 + ICLR 2025 papers; pairwise judgments of OpenReviewer vs each of 4 LLMs",
   "I": "OpenReviewer (fine-tuned Llama-3.1-8B); judged by GPT-4o (2024-11-20) vs human expert reviews",
   "C": "Llama-3.1-8B-Instruct, Llama-3.1-70B-Instruct, Claude-3.5-Sonnet, GPT-4o (2024-11-20)",
   "O": "OpenReviewer win rate: vs GPT-4o 60%, Claude 69%, Llama-8B 70%, Llama-70B 76%",
@@ -13,8 +13,9 @@
   "T": "NeurIPS 2024 + ICLR 2025 test papers; paper 2025",
   "numbers": [],
   "locators_status": "legacy-not-recorded",
-  "origin": "PICOST tab 2026-11-17 legacy",
+  "origin": "PICOST tab 2026-11-17 legacy; checked against the paper on 2026-12-19 and copied from the HAI sheet PICOST tab (version in pdf_checked)",
   "extraction_model": null,
   "verified_by": null,
-  "verified_on": null
+  "verified_on": null,
+  "pdf_checked": "arXiv 2412.11948v3 (18 Mar 2025)"
 }

@@ -8,13 +8,14 @@
   "P": "SPOT benchmark: 83 STEM manuscripts, 91 author-confirmed errors (47 source papers, 10 domains); 83 x 6 = 498 model-instance evaluations",
   "I": "6 proprietary multimodal LLMs (o3, GPT-4.1, Gemini-2.5-Pro, Gemini-2.0-Flash-Lite, Claude-3.7-Sonnet +/-Thinking); zero-shot, text+images, 8 runs",
   "C": "Other models; perfect-calibration diagonal vs pass@4",
-  "O": "Run-frequency confidence: full confidence (detected in 8/8 runs) in 2 of 498 evaluations, both o3; KDE peaks near 0",
+  "O": "Confidence (unbiased pass@K estimate over 8 runs): full confidence in 2 of 498 model-instance evaluations, both o3; KDE: most models cluster near zero",
   "S": "Post-hoc calibration sub-analysis of benchmark",
-  "T": "Post-2024 WithdrarXiv/PubPeer papers; models o3 2025-04-16, GPT-4.1 2025-04-14 etc. (paper 2025)",
+  "T": "Papers mostly published 2024 (10 from 2025; 3 earlier, revised after 2024) via WithdrarXiv/PubPeer; models o3 2025-04-16, GPT-4.1 2025-04-14 etc.; run dates not reported (paper 2025)",
   "numbers": [],
   "locators_status": "legacy-not-recorded",
-  "origin": "PICOST tab 2026-11-17 legacy",
+  "origin": "PICOST tab 2026-11-17 legacy; checked against the paper on 2026-12-19 and copied from the HAI sheet PICOST tab (version in pdf_checked)",
   "extraction_model": null,
   "verified_by": null,
-  "verified_on": null
+  "verified_on": null,
+  "pdf_checked": "arXiv 2505.11855v1 (17 May 2025)"
 }

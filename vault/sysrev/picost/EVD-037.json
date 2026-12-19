@@ -5,7 +5,7 @@
   "citekey": "wrightsonGPTRCTsUsing2025",
   "source_id": "SRC-022",
   "finding": "GPT-4 Turbo achieved F1=0.89 and 90% accuracy pooled across 9 CONSORT text questions on held-out clinical trial reports",
-  "P": "TEST split (20%) of 113 sports-medicine RCT reports (Schulz et al. 2020), 9 CONSORT text items (198 instances)",
+  "P": "TEST split (20% of text-question pairs) of 113 sports-medicine RCT reports (Schulz et al. dataset, papers published 2020), 9 CONSORT text items (198 instances)",
   "I": "GPT-4 Turbo (API), zero-shot with engineered prompts, T=0.2, Top P=0.2; paper split into sections",
   "C": "Schulz et al. 2020 human CONSORT-adherence labels (ground truth)",
   "O": "Pooled F1 0.89, accuracy 90% (85-94%); per-item accuracy 83-100%, F1 0.57-1.00",
@@ -13,8 +13,9 @@
   "T": "Papers published 2020; model run date not reported; paper 2025",
   "numbers": [],
   "locators_status": "legacy-not-recorded",
-  "origin": "PICOST tab 2026-11-17 legacy",
+  "origin": "PICOST tab 2026-11-17 legacy; checked against the paper on 2026-12-19 and copied from the HAI sheet PICOST tab (version in pdf_checked)",
   "extraction_model": null,
   "verified_by": null,
-  "verified_on": null
+  "verified_on": null,
+  "pdf_checked": "BMJ Open 2025;15(3):e088735"
 }

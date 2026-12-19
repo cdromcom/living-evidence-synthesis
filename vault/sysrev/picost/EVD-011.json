@@ -6,15 +6,16 @@
   "source_id": "SRC-012",
   "finding": "ChatGPT and human evaluators differed by mean 4.92% in overall compliance score on CONSORT-A",
   "P": "30 implant-dentistry RCT abstracts (Menne, Pandis & Faggion 2021 SR)",
-  "I": "ChatGPT GPT-3.5 (no version pin), zero-shot fixed prompt with CONSORT-A item definitions; single run",
+  "I": "ChatGPT GPT-3.5 (no version pin), fixed prompt scoring each CONSORT-A domain (example in Fig. 1); number of runs not reported",
   "C": "2 clinician reviewers (consensus >=80%, then one reviewer solo)",
-  "O": "Bland-Altman mean difference in overall compliance score % (human - ChatGPT) = 4.92% (printed 95% CI 0.62%, 0.37% likely typo)",
+  "O": "Bland-Altman mean difference in overall compliance score % between human evaluation and ChatGPT = 4.92% (printed 95% CI 0.62%, 0.37% likely typo)",
   "S": "Cross-sectional method-comparison / agreement study",
   "T": "Not reported (paper 2023)",
   "numbers": [],
   "locators_status": "legacy-not-recorded",
-  "origin": "PICOST tab 2026-11-17 legacy",
+  "origin": "PICOST tab 2026-11-17 legacy; checked against the paper on 2026-12-19 and copied from the HAI sheet PICOST tab (version in pdf_checked)",
   "extraction_model": null,
   "verified_by": null,
-  "verified_on": null
+  "verified_on": null,
+  "pdf_checked": "BMJ Health Care Inform 2023;30(1):e100830 (published version)"
 }

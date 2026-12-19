@@ -401,3 +401,36 @@ def add_bison_shadow(M):
         if (a['paper'], a['ntype'], a['nid']) == (b['paper'], b['ntype'], b['nid']): b['shadow_bison'] = sc; n += sc is not None
     f_.write_text(json.dumps(items, indent=1, ensure_ascii=False, default=str), encoding='utf-8')
     M.m['stage_log'].setdefault('bison_shadow', {}).update(status='done', items=n, model=dm.MODELS['baseten']); M.save(); return n
+
+
+def stage_guard(M):
+    """Safeguards 2, 3, 5 and 6 of LOG.md 2026-12-19 (picost_guard.py), on every paper of a run, by code only (no model, no cost). For each finding:
+    numbers of its metrics and statement that its own PDF lacks, and that another paper of the run has (a value written into the wrong paper's record);
+    tool, checklist, benchmark or model names that its own PDF lacks and one or two other papers of the run have; a T of 'Not reported' while the PDF
+    has a date; and a paper whose version the extractor left unknown. Findings with a 'flag' go to the Sol recheck (p['flagged'], also listed in p['guard_flagged']);
+    notes only go to guard.json. Writes RUN/guard.json and RUN/<paper>/picost.json is not changed."""
+    import picost_guard as G
+    P = M.m['papers']; txt = {}
+    for ck, p in P.items():
+        if p.get('failed') or not (M.dir / ck / 'picost.json').exists(): continue
+        try: d = fitz.open(str(Path(p['pdf']).expanduser())); txt[ck] = ' '.join(pp.page_text(d[i]) for i in range(len(d))); d.close()
+        except Exception as e: M.event(f'[{ck}] guard: PDF text not read ({type(e).__name__}); paper left out of the guard')
+    out = {}
+    for ck, own in txt.items():
+        ps = json.loads((M.dir / ck / 'picost.json').read_text(encoding='utf-8')); others = {k: t for k, t in txt.items() if k != ck}; rows = []
+        if not G.version_check((ps.get('paper') or {}).get('version')): rows.append({'finding': None, 'slot': 'paper.version', 'check': 'no paper version', 'level': 'flag', 'detail': ''})
+        for f in ps.get('findings', []):
+            vals = ' '.join([str(f.get('statement', ''))] + [str(m.get('value', '')) for m in f.get('metrics') or []])
+            miss, shift = G.numbers_check(vals, own, others)
+            if shift: rows.append({'finding': f['id'], 'slot': 'metrics/statement', 'check': 'numbers of another paper', 'level': 'flag', 'detail': shift})
+            elif miss: rows.append({'finding': f['id'], 'slot': 'metrics/statement', 'check': 'number not in own PDF text', 'level': 'note', 'detail': miss})
+            for k in ('P', 'I', 'R', 'D', 'T', 'context', 'statement'):
+                nm = G.names_check(f.get(k, ''), own, others)
+                if nm: rows.append({'finding': f['id'], 'slot': k, 'check': 'name from another paper', 'level': 'flag', 'detail': nm})
+            if G.not_reported_check(f.get('T', ''), own): rows.append({'finding': f['id'], 'slot': 'T', 'check': 'Not reported but the PDF has a date', 'level': 'note', 'detail': ''})
+        fl = sorted({r['finding'] for r in rows if r['level'] == 'flag' and r['finding']})
+        if fl: P[ck]['flagged'] = sorted(set(P[ck].get('flagged') or []) | set(fl)); P[ck]['guard_flagged'] = fl
+        out[ck] = rows
+        M.event(f"[{ck}] guard: {sum(r['level'] == 'flag' for r in rows)} flag(s), {sum(r['level'] == 'note' for r in rows)} note(s); {len(fl)} finding(s) sent to the recheck")
+    (M.dir / 'guard.json').write_text(json.dumps(out, indent=1, ensure_ascii=False, default=str), encoding='utf-8'); M.m['stage_log']['guard'] = {'status': 'done', 'papers': len(out)}; M.save()
+    return out

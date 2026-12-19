@@ -8,13 +8,14 @@
   "P": "245 withdrawn arXiv papers with author-stated critical errors (WithdrarXiv-Check test set; Math 52%, Physics 29%, CS 15%)",
   "I": "o3 (2025-04-16, medium reasoning), zero-shot fixed prompt, up to 5 problems; PDF attachment or LaTeX in prompt",
   "C": "Gemini 2.5 Pro, Gemini 2.5 Flash, o4-mini, Claude 3.7 Sonnet; gold errors judged by Gemini 2.5 Pro + o3",
-  "O": "PRECIS-2 weighted kappa 0.01 (Claude-2) to 0.12 (Claude-3-Opus) vs human rater 1 weighted kappa 0.57; accuracy 38-55% vs 75%",
+  "O": "HR@5: o3 64.9% from PDFs, 71.0% from LaTeX (highest), vs Gemini 2.5 Pro, Gemini 2.5 Flash, o4-mini, Claude 3.7 Sonnet",
   "S": "Cross-sectional benchmark (zero-shot, LLM-as-judge scoring)",
   "T": "Papers withdrawn from arXiv 2007-2024 (by Sep 2024); models run early May 2025; paper 2025",
   "numbers": [],
   "locators_status": "legacy-not-recorded",
-  "origin": "PICOST tab 2026-11-17 legacy",
+  "origin": "PICOST tab 2026-11-17 legacy; checked against the paper on 2026-12-19 and copied from the HAI sheet PICOST tab (version in pdf_checked)",
   "extraction_model": null,
   "verified_by": null,
-  "verified_on": null
+  "verified_on": null,
+  "pdf_checked": "arXiv 2505.23824v1 (28 May 2025)"
 }

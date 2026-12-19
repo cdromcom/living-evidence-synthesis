@@ -8,13 +8,14 @@
   "P": "172 candidate confounders (112 expert-considered + 60 non-confounders), Coronary Drug Project, causal inference/medicine",
   "I": "Claude 3.5 Sonnet, GPT-4o (temp 0.7, 10 calls), GPT-o1-preview (1 call); few-shot (3 worked examples), MCQ, direct/indirect prompts",
   "C": "Same models across prompt variants (direct vs indirect, reasoning vs not, option order)",
-  "O": "Direct vs indirect kappa: o1 0.16, Claude 0.21, GPT-4o 0.24; option order: 36.7% of Claude labels changed (kappa 0.41 table vs .13 text)",
+  "O": "Direct vs indirect kappa: o1 0.16, Claude 0.21, GPT-4o 0.24; option order changed 36.7% of Claude labels (kappa 0.41) and 65.7% of GPT-4o labels (kappa 0.13)",
   "S": "Robustness/consistency sub-analysis",
-  "T": "Not reported; expert sets from CDPRG 1980, Murray & Hernan 2016, Debertin 2024 (paper 2024)",
+  "T": "Responses collected Oct 9-15, 2024 (non-confounders Nov 23-Dec 8, 2024); expert sets from CDPRG 1980, Murray & Hernan 2016, Debertin 2024 (paper 2024)",
   "numbers": [],
   "locators_status": "legacy-not-recorded",
-  "origin": "PICOST tab 2026-11-17 legacy",
+  "origin": "PICOST tab 2026-11-17 legacy; checked against the paper on 2026-12-19 and copied from the HAI sheet PICOST tab (version in pdf_checked)",
   "extraction_model": null,
   "verified_by": null,
-  "verified_on": null
+  "verified_on": null,
+  "pdf_checked": "arXiv 2412.10635v1 (14 Dec 2024)"
 }

@@ -10,11 +10,12 @@
   "C": "Same model with LaTeX input; hits judged by Gemini 2.5 Pro + o3 (both must affirm)",
   "O": "HR@5 16.3% (PDF) vs 33.1% (LaTeX); no problem found in 64.9% of papers (PDF); avg 1.6 problems; $0.159/paper",
   "S": "Cross-sectional benchmark (zero-shot, LLM-as-judge scoring)",
-  "T": "Claude 3.7 Sonnet 20250219; judges Gemini 2.5 Pro preview-05-06, o3 2025-04-16; paper 2025",
+  "T": "Papers withdrawn from arXiv 2007-2024 (by Sep 2024); models run early May 2025 (Claude 3.7 Sonnet 20250219; judges Gemini 2.5 Pro preview-05-06, o3 2025-04-16); paper 2025",
   "numbers": [],
   "locators_status": "legacy-not-recorded",
-  "origin": "PICOST tab 2026-11-17 legacy",
+  "origin": "PICOST tab 2026-11-17 legacy; checked against the paper on 2026-12-19 and copied from the HAI sheet PICOST tab (version in pdf_checked)",
   "extraction_model": null,
   "verified_by": null,
-  "verified_on": null
+  "verified_on": null,
+  "pdf_checked": "arXiv 2505.23824v1 (28 May 2025)"
 }
