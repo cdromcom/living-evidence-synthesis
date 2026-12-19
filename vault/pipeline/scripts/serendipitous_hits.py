@@ -279,7 +279,7 @@ COLS = [('Row type', 120, 'Input = a seed paper that was chased (or the direct s
         ('Other tabs: where', 220, 'The other tabs of the workbook that hold the same record with a decision or a JP label (same DOI or same title, ignoring case and punctuation); blank = in no other tab.'),
         ('Other tabs: decision', 130, 'The Decision the record got in those tabs (several when it is in more than one); for a row marked duplicate there, the decision it had before it was marked.'),
         ('Other tabs: JP label', 120, "JP's relevant? label for the record in those tabs; blank = not labeled there."),
-        ('Duplicate of include or maybe elsewhere?', 130, 'yes = another tab already has this record as include or maybe, or JP labeled it yes there, so JP need not judge it again here; no = new to the include and maybe pool.'),
+        ('Unique?', 190, 'unique = in no other tab of the workbook and not one of the 27 seed papers (bold, blue cell; the row text stays black). not unique: one of the 27 seed papers = already in the review from the start. not unique: kept in other tab = another tab has it as include or maybe, or JP labeled it yes there, so JP need not judge it again here. not unique: excluded in other tab = another tab excluded it. Rows that are not unique have gray italic text (JP 2026-12-18).'),
         ('Note', 240, 'Anything to know about the row, for example a changed title.'),
         ('Decision', 100, 'include, maybe or exclude, from the deciding model: Haiku 5.5 relevance 2 or 3 = include, 1 = maybe, 0 = exclude; Perplexity decides only when Haiku gave no answer. Same rule and prompt as the other tabs.'),
         ('Decider', 120, 'haiku, or perplexity (fallback) when Haiku gave no answer.'),
@@ -306,7 +306,12 @@ def color_requests(sid, m, rgb):
         for v, h in DECISION_COLORS.items():
             q.append({'addConditionalFormatRule': {'index': len(q), 'rule': {'ranges': [{'sheetId': sid, 'startRowIndex': 1, 'endRowIndex': m + 1, 'startColumnIndex': k, 'endColumnIndex': k + 1}],
                       'booleanRule': {'condition': {'type': 'TEXT_EQ', 'values': [{'userEnteredValue': v}]}, 'format': {'backgroundColorStyle': rgb(h)}}}}})
-    d = P_col(names.index('Decision')); jp = names.index('JP: relevant? (yes/no)')   # whole row by the model Decision, up to JP's columns (which stay yellow); the cell rules above come first
+    u = names.index('Unique?'); q.append({'addConditionalFormatRule': {'index': len(q), 'rule': {'ranges': [{'sheetId': sid, 'startRowIndex': 1, 'endRowIndex': m + 1, 'startColumnIndex': u, 'endColumnIndex': u + 1}],
+              'booleanRule': {'condition': {'type': 'TEXT_EQ', 'values': [{'userEnteredValue': 'unique'}]}, 'format': {'backgroundColorStyle': rgb('CFE2F3'), 'textFormat': {'bold': True}}}}}})   # light blue, bold
+    d = P_col(names.index('Decision')); uc = P_col(u); jp = names.index('JP: relevant? (yes/no)')   # whole row by the model Decision, up to JP's columns (which stay yellow); the cell rules above come first
+    for v, h in DECISION_COLORS.items():   # rows found in another tab: same fill, gray italic text (Sheets applies only the first rule that matches a cell)
+        q.append({'addConditionalFormatRule': {'index': len(q), 'rule': {'ranges': [{'sheetId': sid, 'startRowIndex': 1, 'endRowIndex': m + 1, 'startColumnIndex': 0, 'endColumnIndex': jp}],
+                  'booleanRule': {'condition': {'type': 'CUSTOM_FORMULA', 'values': [{'userEnteredValue': f'=AND(${d}2="{v}",LEFT(${uc}2,10)="not unique")'}]}, 'format': {'backgroundColorStyle': rgb(h), 'textFormat': {'italic': True, 'foregroundColorStyle': rgb('808080')}}}}}})
     for v, h in DECISION_COLORS.items():
         q.append({'addConditionalFormatRule': {'index': len(q), 'rule': {'ranges': [{'sheetId': sid, 'startRowIndex': 1, 'endRowIndex': m + 1, 'startColumnIndex': 0, 'endColumnIndex': jp}],
                   'booleanRule': {'condition': {'type': 'CUSTOM_FORMULA', 'values': [{'userEnteredValue': f'=${d}2="{v}"'}]}, 'format': {'backgroundColorStyle': rgb(h)}}}}})
@@ -315,6 +320,19 @@ def color_requests(sid, m, rgb):
 
 def P_col(k):
     import sheets_push as P; return P.col(k)
+
+
+SEED27 = Path.home() / '.cache/lives-bench/screening/openalex_seed_test_v3.json'   # the 27 seed papers (titles from the PDF names, OpenAlex ids where found)
+
+
+def seed27(r):
+    """True when the record is one of the 27 seed papers: same OpenAlex id, or for the 5 seeds without an id, the same title by openalex_seed_test.same (JP 2026-12-18: MARG was a seed)."""
+    global _S27
+    if '_S27' not in globals():
+        import openalex_seed_test as OS
+        d = json.loads(SEED27.read_text()); _S27 = ({(x.get('openalex') or {}).get('id') for x in d} - {None}, [x['seed'] for x in d if not (x.get('openalex') or {}).get('id')], OS.same)
+    ids, titles, same = _S27
+    return r['openalex'] in ids or any(same(t, r['title']) for t in titles)
 
 
 def norm(t):
@@ -381,7 +399,7 @@ def push():
         hits = ot.get('doi:' + r['doi'].lower(), []) if r['doi'] else []
         hits = hits + [x for x in ot.get('t:' + norm(r['title']), []) if x not in hits] if len(norm(r['title'])) > 15 else hits
         jn = lambda xs: '; '.join(dict.fromkeys(x for x in xs if x))
-        dup = 'yes' if any(d in ('include', 'maybe') or j == 'yes' for _, d, j in hits) else 'no'
+        dup = 'not unique: one of the 27 seed papers' if seed27(r) else 'unique' if not hits else 'not unique: kept in other tab' if any(d in ('include', 'maybe') or j == 'yes' for _, d, j in hits) else 'not unique: excluded in other tab'
         oth = [jn(x[0] for x in hits), jn(x[1] for x in hits), jn(x[2] for x in hits), dup]
         out.append(['Output', r.get('found', ''), seed, direc, r['table'], r['match'], found, r.get('cite', ''), r['openalex'], r['doi'], r['title'], r['year'] or '', au, r['venue'],
                     r.get('cr_type', ''), r.get('cr_container', ''), r.get('cr_published', ''), r.get('cr_publisher', ''), r['abstract'][:4000], r['abstract_source'], r['seen']] + oth + [r.get('note', ''),
@@ -390,7 +408,7 @@ def push():
     order = {'include': 0, 'maybe': 1, 'exclude': 2, 'ERROR': 3}
     lost = [k for k in keep if k not in {r['openalex'] for r in recs}]
     if lost: print(f'warning: JP labels for {len(lost)} Record IDs have no row now (kept in jp_labels.json):', lost[:4])
-    out.sort(key=lambda x: (x[4] == '', order.get(x[dc], 3), x[10].lower()))
+    uq = names.index('Unique?'); out.sort(key=lambda x: (x[4] == '', order.get(x[dc], 3), x[uq] != 'unique', x[10].lower()))   # table-named first, then decision, unique before not unique
     rows += out; m = len(rows); assert all(len(r) == n for r in rows), {len(r) for r in rows}
     sid = bu([{'addSheet': {'properties': {'title': TAB, 'gridProperties': {'rowCount': m + 1, 'columnCount': n, 'frozenRowCount': 1, 'hideGridlines': True}}}}])['replies'][0]['addSheet']['properties']['sheetId']; sh.ids[TAB] = sid
     ss.put(P.API + '/values/' + P.quote(f"'{TAB}'!A1:{last}{m + 1}", safe=''), params={'valueInputOption': 'RAW'}, json={'values': [[c[0] for c in COLS]] + rows}).raise_for_status()
