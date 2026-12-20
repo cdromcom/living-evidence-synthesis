@@ -20,16 +20,19 @@
      caption 14 is the smallest text anywhere (chips, ids, badges, toolbar
      buttons, table headers, footnotes); secondary 15 is notes and metadata;
      body 17; h3 20; h2 24; page title 28 on phones and 32 from 640 px. */
-  --fs-caption: 0.875rem;
-  --fs-secondary: 0.9375rem;
-  --fs-body: 1.0625rem;
-  --fs-h3: 1.25rem;
-  --fs-h2: 1.5rem;
-  --fs-title: 1.75rem;
-  --fs-title-wide: 2rem;
-  /* Body line length: about 70 characters of 17 px Inter (Dannaway p. 182).
+  /* Scaled up about 7% (JP, 2026-12-20, DESIGN-LOG.md: "things look small"):
+     caption 15, secondary 16, body 18, h3 22, h2 26, title 30 / 36. The ratios
+     between steps stay about 1.2, so the hierarchy is the same, only larger. */
+  --fs-caption: 0.9375rem;
+  --fs-secondary: 1rem;
+  --fs-body: 1.125rem;
+  --fs-h3: 1.375rem;
+  --fs-h2: 1.625rem;
+  --fs-title: 1.875rem;
+  --fs-title-wide: 2.25rem;
+  /* Body line length: about 70 characters of 18 px Inter (Dannaway p. 182).
      In rem so text blocks and callouts share one right edge. */
-  --measure: 40rem;
+  --measure: 42rem;
 
   /* Line heights (design pass, 2026-12-13): three steps instead of the
      seven that were in use (1.0 to 1.625). Headings tight, interface text
@@ -222,11 +225,14 @@
   --font-body: Inter, ui-sans-serif, system-ui, -apple-system, sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
 
-  /* Smallest text 14px (was 13px; 12px before 2026-12-07), sm 15px. */
-  --text-xs: 0.875rem;
+  /* Smallest text 15px (14px before 2026-12-20, 13px before that), sm 16px, base 18px.
+     Chips, buttons and pills use these, so they grow with the type (JP, 2026-12-20). */
+  --text-xs: 0.9375rem;
   --text-xs--line-height: 1.5;
-  --text-sm: 0.9375rem;
+  --text-sm: 1rem;
   --text-sm--line-height: 1.55;
+  --text-base: 1.125rem;
+  --text-base--line-height: 1.6;
 
   --radius-sm: 0.3rem;
   --radius-md: 0.4rem;
@@ -441,8 +447,19 @@ h6 {
   list-style: decimal;
 }
 
+/* Every link reads as body text until pointed at (JP, 2026-12-20: "a cleaner, subtle look";
+   too many coloured, underlined links look cluttered). Hover and keyboard focus show the
+   purple and an underline; html[data-links="underline"] (Settings, ThemeToggle) underlines
+   links for readers who want a visible cue. */
 .prose-node a {
+  color: inherit;
+  text-decoration: none;
+}
+.prose-node a:hover,
+.prose-node a:focus-visible {
   color: var(--color-forest);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
 }
 /* Links to other nodes read as body text until pointed at (JP, 2026-12-14):
    no underline, ever; the purple appears on hover or focus. */
@@ -1852,3 +1869,58 @@ body:has(main.graph-page) > footer { display: none; }
 }
 /* A provenance tab with nothing recorded (JP, 2026-12-14: always three tabs). */
 .prose-node .evd-empty { color: var(--color-muted-ink); font-size: var(--fs-caption); }
+
+
+/* ---- Design review fixes, winter break 2026-12-20 (see DESIGN-LOG.md) ---- */
+
+/* Quiet links outside the article: body colour, purple and underline on hover or focus. */
+.link-quiet {
+  color: inherit;
+  text-decoration: none;
+  border-radius: var(--radius-sm);
+}
+.link-quiet:hover,
+.link-quiet:focus-visible {
+  color: var(--color-forest);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+/* Opt-in visible cue for links (Settings: "Underline links"), for readers who cannot rely on hover. */
+:root[data-links="underline"] .link-quiet,
+:root[data-links="underline"] .prose-node a {
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, currentColor 45%, transparent);
+  text-underline-offset: 0.2em;
+}
+
+/* A quiet secondary button: bordered pill, no fill. */
+.btn-quiet {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  min-height: 2.75rem;
+  padding: 0.375rem 1rem;
+  border: 1px solid var(--color-border);
+  border-radius: 9999px;
+  color: var(--color-ink);
+  font-size: var(--fs-secondary);
+  transition: border-color 120ms, color 120ms;
+}
+.btn-quiet:hover,
+.btn-quiet:focus-visible {
+  border-color: var(--color-forest);
+  color: var(--color-forest);
+}
+
+/* Help button placement (design review fix 10, JP 2026-12-20: "move the help button a bit as
+   needed"). On the graph it sat on top of the zoom and fit controls, and on the Synthesis board
+   on top of the canvas side panel: there it moves up above them. On phones it is a little smaller
+   and the footer gets room underneath, so it never covers the last line of a page. */
+body:has(main.graph-page) .lives-help,
+body:has(main .synthesis-board) .lives-help {
+  bottom: 4.5rem;
+}
+@media (max-width: 639px) {
+  .lives-help { right: 0.75rem; bottom: 0.75rem; }
+  .lives-help > button { width: 2.5rem; height: 2.5rem; }
+}

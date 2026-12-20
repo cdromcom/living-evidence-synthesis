@@ -23,9 +23,17 @@ export default function AuthStatus() {
 
   return (
     <div className="flex shrink-0 items-center gap-2 text-sm">
-      <span className="hidden max-w-[10rem] truncate text-muted-ink lg:inline">
-        {email}
-      </span>
+      {/* Initials in a circle, with the address on hover and for screen readers: the full address
+          pushed the search button's Ctrl K hint onto two lines (design review, 2026-12-20). */}
+      {email && (
+        <span
+          title={email}
+          className="hidden h-8 w-8 items-center justify-center rounded-full border border-border bg-muted-surface text-xs font-semibold uppercase text-muted-ink lg:inline-flex"
+        >
+          <span aria-hidden>{email.replace(/@.*/, "").replace(/[^a-z0-9]/gi, "").slice(0, 2)}</span>
+          <span className="sr-only">Signed in as {email}</span>
+        </span>
+      )}
       <button
         type="button"
         onClick={() => supabase?.auth.signOut()}

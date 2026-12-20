@@ -19,8 +19,26 @@ function bandFor(v: number): keyof typeof TONE {
   return "low";
 }
 
-/** Weighted Evidence for a claim (the TruthValue property): a percentage badge plus a small fill bar. */
-export default function ClaimTruthValue({ value }: { value: number }) {
+/**
+ * Weighted Evidence for a claim (the TruthValue property). Every claim starts at 0.5, which is
+ * a default, not a measurement, so until a person rates the claim (TruthValueRatedBy is set)
+ * the page shows a grey "Not rated yet" pill instead of a 50% bar (design review fix 5, 2026-12-20).
+ */
+export default function ClaimTruthValue({ value, ratedBy }: { value: number | null; ratedBy: string | null }) {
+  if (value === null || !ratedBy) {
+    return (
+      <ScaleTooltip
+        scale={TRUTH_VALUE_SCALE}
+        current=""
+        hideSteps
+        description="Weighted Evidence: how well the cited evidence supports this claim. A person sets it after reading the evidence; no one has rated this claim yet."
+      >
+        <span className="inline-flex items-center gap-2 rounded-full border border-border bg-card px-3 py-1 text-xs text-muted-ink">
+          <span className="font-semibold">Weighted Evidence: not rated yet</span>
+        </span>
+      </ScaleTooltip>
+    );
+  }
   const pct = Math.round(value * 100);
   const band = bandFor(value);
   return (
@@ -28,7 +46,7 @@ export default function ClaimTruthValue({ value }: { value: number }) {
       scale={TRUTH_VALUE_SCALE}
       current={band}
       hideSteps
-      description={`Weighted Evidence ${pct}%: how well the cited evidence supports this claim. A person sets it; every claim starts at 50% until rated.`}
+      description={`Weighted Evidence ${pct}%: how well the cited evidence supports this claim, rated by ${ratedBy}.`}
     >
       <span className={`inline-flex items-center gap-2 rounded-full border bg-card px-3 py-1 text-xs ${TONE[band]}`}>
         <span className="font-semibold">Weighted Evidence {pct}%</span>

@@ -17,6 +17,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import pirdot as PX, src_tools as ST, src_sample as SS, src_pirdot as SP, que_scope as QS, page_labels as PL, citekey_resolver as CR, timing as TM, call_logger as cl, config as C, llm_batch as L, pdf_pages as pp, methods_table_check as M, node_names as N, src_crops as K, src_sections as X, src_layout as SL
+import screen_rules as SR   # YEAR_FROM, year_ok: the review's start year (2023)
 import fitz
 fitz.TOOLS.mupdf_display_errors(False)
 
@@ -708,7 +709,7 @@ def main():
     ap.add_argument('--out', default=str(OUT_DEFAULT)); ap.add_argument('--attachments', help='folder for the table and figure crops (default: <out>/src-attachments)'); ap.add_argument('--citekey', action='append', default=[], metavar='PAPER=KEY', help='the vault citekey of a paper (the run folder name = the citekey, for example Bougie-et-al-2024-Generative-Adversarial-Reviews=bougieGenerativeAdversarialReviews2024a); needed when the script cannot find it'); ap.add_argument('--no-quality-ok', action='store_true', help='write the page even though the provenance store has no entry for the citekey (the Quality sections are then left out)'); ap.add_argument('--cap-usd', type=float, default=1.0, help='hard cap per stage')
     ap.add_argument('--parsers', default='mineru,pymupdf'); ap.add_argument('--no-judge', action='store_true'); ap.add_argument('--no-tools', action='store_true', help='leave the Tools list of Methods ungrouped (no Sonnet call)')
     ap.add_argument('--allow-unverified', action='store_true', help='write the SRC page although the content verification stop of the run is still open'); ap.add_argument('--all-nodes', action='store_true', help='write every drafted node, not only those that connect to a primary question (que_scope.py; the MVP default is primary only)')
-    ap.add_argument('--saved-answer', help='offline: use this saved model answer (a src_write_response.json or a text file) for the one --paper instead of calling the model; no judge runs'); ap.add_argument('--saved-prompt', default='unknown', help='prompt id the saved answer was written with'); a = ap.parse_args()
+    ap.add_argument('--saved-answer', help='offline: use this saved model answer (a src_write_response.json or a text file) for the one --paper instead of calling the model; no judge runs'); ap.add_argument('--saved-prompt', default='unknown', help='prompt id the saved answer was written with'); ap.add_argument('--allow-pre-2023', action='store_true', help='write a page for a paper published before 2023 (outside the review; JP, 2026-12-20)'); a = ap.parse_args()
     C.assert_allowed(SRC_MODEL); C.assert_allowed(JUDGE_MODEL); out = Path(a.out); out.mkdir(parents=True, exist_ok=True); att = Path(a.attachments) if a.attachments else out / 'src-attachments'; aud = out / 'src-audits'; aud.mkdir(parents=True, exist_ok=True)
     for d in (out, att):
         r_ = d.resolve()
@@ -724,6 +725,8 @@ def main():
     store = json.loads((VAULT / 'pipeline' / 'provenance' / 'provenance-quality-signals.json').read_text(encoding='utf-8')).get('papers', {})
     for k in keys:
         inp = load_inputs(a.run_id, k); ps = inp['picost']
+        if not SR.year_ok(ps['paper'].get('year')) and not a.allow_pre_2023:   # the review covers 2023 onward (JP, 2026-12-20); screening's year gate only left such papers out of counts, so seed papers from 2020 to 2022 reached the vault
+            raise SystemExit(f"stopped before any model call: {k} was published in {ps['paper'].get('year')}, before {SR.YEAR_FROM}, the review's start year; leave it out of the run (or pass --allow-pre-2023)")
         rs = ({**CR.resolve(ps['paper'], k), 'citekey': given[k], 'how': 'given', 'evidence': 'passed with --citekey'} if k in given else CR.resolve(ps['paper'], k))   # vault source page by DOI or pattern, then OpenAlex and Crossref, then a new key made with the vault convention; a person only if there is no author, title or year (JP, 2026-11-28)
         if not ps['paper'].get('doi') and (rs.get('meta') or {}).get('doi'): ps['paper']['doi'] = rs['meta']['doi']; ps['paper']['doi_source'] = f"citekey_resolver.py ({rs['how']})"   # a preprint has no DOI in the extraction: use the one found
         ck = rs['citekey'] or k; doc = fitz.open(inp['pdf']); P[k] = {'inp': inp, 'ck': ck, 'doc': doc, 'ck_res': rs}; print(f"{k}: citekey {ck} ({rs['how']}; {rs['evidence']})")

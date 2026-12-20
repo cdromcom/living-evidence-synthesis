@@ -61,7 +61,7 @@ export default function PromptDetail({
         {inherited && (
           <p className="mb-2 text-xs text-muted-ink">
             Read from{" "}
-            <Link href={`/nodes/${srcId}`} className="text-forest hover:underline">
+            <Link href={`/nodes/${srcId}`} className="link-quiet">
               {srcId}
             </Link>
             , the paper this evidence comes from.
@@ -108,7 +108,7 @@ export default function PromptDetail({
         </ul>
         <p className="mt-3 border-t border-border pt-2 text-xs text-muted-ink">
           Quoted verbatim from the paper.{" "}
-          <Link href="/prompts" className="text-forest hover:underline">
+          <Link href="/prompts" className="link-quiet">
             Compare prompting across all 27 sources →
           </Link>
         </p>

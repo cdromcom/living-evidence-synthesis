@@ -21,7 +21,7 @@ function Mark({ row, dim }: { row: PromptTactics; dim: PromptDimension }) {
   if (!used) return <span className="text-border">·</span>;
   const varied = SHOT.includes(dim) && variedShotCount(row);
   return (
-    <span className={varied ? "text-amber-600" : "text-forest"} title={varied ? "varied as a condition" : "used"}>
+    <span className="text-forest" title={varied ? "varied as a condition" : "used"}>
       {varied ? "◆" : "●"}
     </span>
   );
@@ -54,7 +54,7 @@ export default function PromptTacticsExplorer({ rows }: { rows: PromptTactics[] 
         <h2 className="type-h2 font-semibold">Almost everyone prompts zero-shot, once</h2>
         <p className="mt-1 max-w-[36em] text-sm text-muted-ink">
           Every square is one of the {rows.length} sources that uses the tactic, ranked most to
-          least. Amber marks the tactics fewer than a quarter of the corpus uses: the corners of
+          least. Hollow squares mark the tactics fewer than a quarter of the corpus uses: the corners of
           the design space that remain unexplored.
         </p>
 
@@ -62,17 +62,20 @@ export default function PromptTacticsExplorer({ rows }: { rows: PromptTactics[] 
           {counts.map((c) => {
             const rare = isRare(c.n, rows.length);
             return (
-              <div key={c.key} className="grid items-center gap-3" style={{ gridTemplateColumns: "12.5rem auto 2.75rem" }}>
-                <div className="text-xs lowercase text-ink">{c.label}</div>
+              // The label sits above the squares on phones and beside them from 640 px; the squares
+              // wrap rather than run off the screen (design review fix 10, 2026-12-20).
+              <div key={c.key} className="grid grid-cols-[minmax(0,1fr)_2.75rem] items-center gap-x-3 gap-y-1 sm:grid-cols-[12.5rem_minmax(0,1fr)_2.75rem]">
+                <div className="col-span-2 text-xs lowercase text-ink sm:col-span-1">{c.label}</div>
                 <div
-                  className="flex gap-[2px]"
+                  className="flex flex-wrap gap-[2px]"
                   role="img"
                   aria-label={`${c.n} of ${rows.length} sources use ${c.label}`}
                 >
                   {Array.from({ length: c.n }, (_, i) => (
                     <span
                       key={i}
-                      className={`h-[15px] w-[13px] rounded-[1.5px] ${rare ? "bg-amber-500" : "bg-forest"}`}
+                      // Rare tactics are hollow, not amber: amber is the question colour (one colour, one meaning; fix 11).
+                      className={`h-[15px] w-[13px] rounded-[1.5px] ${rare ? "border-[1.5px] border-forest bg-transparent" : "bg-forest"}`}
                     />
                   ))}
                 </div>
@@ -134,7 +137,7 @@ export default function PromptTacticsExplorer({ rows }: { rows: PromptTactics[] 
             <span className="text-forest">●</span> tactic used
           </span>
           <span>
-            <span className="text-amber-600">◆</span> varied as a condition
+            <span className="text-forest">◆</span> varied as a condition
           </span>
           <span>
             <span className="text-border">·</span> not used, or not reported

@@ -82,7 +82,7 @@ export default function SourceCitation({ node }: { node: GraphNode }) {
           </>
         )}
         {citation.url && (
-          <a href={citation.url} target="_blank" rel="noopener noreferrer" className="text-forest hover:underline">
+          <a href={citation.url} target="_blank" rel="noopener noreferrer" className="link-quiet">
             {citation.url}
           </a>
         )}

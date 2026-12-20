@@ -8,7 +8,7 @@ An existing non-empty page that this script did not write is never overwritten. 
 import argparse, json, re, shutil, sys
 from datetime import datetime
 from pathlib import Path
-import pirdot as PX, que_scope as QS, config as C, node_names as N, src_layout as SL, call_logger as cl, write_src as WS, write_overarching_rq as RQ
+import screen_rules as SR, pirdot as PX, que_scope as QS, config as C, node_names as N, src_layout as SL, call_logger as cl, write_src as WS, write_overarching_rq as RQ
 
 VAULT = C.VAULT
 DG = VAULT / 'sysrev' / 'dgraph'
@@ -46,11 +46,17 @@ def merge_second_paper(old, new, ck2, short2):
     old = re.sub(r'(### Key Papers Asking Question\n\n> \[!info\] Papers\n>\n(?:> .*\n)+)', lambda m: m.group(1) + f'> {src2}\n', old, count=1)
     def block(t, a, b):
         i = t.index(a); j = t.find(b, i + 1); return t[i:j if j >= 0 else len(t)]
+    def body_of(t):   # a section's text without its heading, blank lines or an explainer note (2026-12-20: was split('\n', 4), which dropped the first claim once the note went)
+        ls = t.split('\n')[1:]
+        while ls and (not ls[0].strip() or ls[0].lstrip().startswith('>')): ls = ls[1:]
+        return '\n'.join(ls)
     quote2 = block(new, '### Snippet: Quote(s) & Screenshots', '### ').split('\n', 1)[1] if '### Snippet' in new else ''
     quote2 = quote2.split('\n## ')[0]
-    sup2 = block(new, '## Supported By', '## Refuted By').split('\n', 4)[-1] if '## Supported By' in new else ''
-    ref2 = block(new, '## Refuted By', '> [!info]- AI use').split('\n', 4)[-1] if '## Refuted By' in new else ''   # JP link model: the second paper's refuting claims belong on the shared page too
-    add = f"\n### Also asked in {short2}\n{quote2.rstrip()}\n\n#### Supported By ({short2})\n\n{sup2.strip()}\n\n#### Refuted By ({short2})\n\n{ref2.strip()}\n"
+    sup2 = body_of(block(new, '## Supported By', '## Refuted By' if '## Refuted By' in new else '> [!info]- AI use')) if '## Supported By' in new else ''   # either stance section may be absent (2026-12-20)
+    ref2 = body_of(block(new, '## Refuted By', '> [!info]- AI use')) if '## Refuted By' in new else ''   # JP link model: the second paper's refuting claims belong on the shared page too
+    has = lambda t: '/CLM - ' in t or '[[sysrev/dgraph/claims/' in t or 'CLM ' in t
+    stance_parts = [f"#### Supported By ({short2})\n\n{sup2.strip()}\n" if has(sup2) else '', f"#### Refuted By ({short2})\n\n{ref2.strip()}\n" if has(ref2) else '']   # empty stance sections are left out (design review fix 2, 2026-12-20)
+    add = f"\n### Also asked in {short2}\n{quote2.rstrip()}\n\n" + ("\n".join(x for x in stance_parts if x) or f"#### Supported By ({short2})\n\nNo claim from this paper answers this question yet.\n")
     k = old.find('> [!info]- AI use')
     return (old[:k].rstrip() + '\n' + add + '\n' + old[k:]) if k >= 0 else old.rstrip() + '\n' + add
 
@@ -132,7 +138,7 @@ def build(n, nodes, notes, ck, short, pic, pdf, pdir, run_id, nid, today, dry, c
         return (((nodes.get(clm_id) or {}).get('link_stance') or {}).get(target) or {}).get('stance') or 'supports'
     ids2 = lambda lst, other: [link(nodes[x], notes) for x in lst if x in nodes]   # link only (JP, 2026-12-14): the one-line reason after a link repeated the node and is no longer written; why() stays for the link stance checks
     fm = ['---', 'NodeFormality: draft', 'human_reviewed: no', 'status: "test, not validated"']
-    if t == 'CLM': fm.append('TruthValue: 0.5')
+    if t == 'CLM': fm += ['TruthValue:', 'TruthValueRatedBy:']   # empty until a person rates the claim; the site shows "Not rated yet" (design review fix 5, 2026-12-20; was TruthValue: 0.5, which read as a real score)
     fm += ['aliases:', f'  - {q(full)}'] + [f'  - {q("QUE - " + N.node_title(m))}' for m in also]   # a merged question keeps every wording as an alias
     if t == 'EVD':
         fm += [f'evd_tier: {n.get("tier", "")}', f'evd_tier_reason: {q((f or {}).get("tier_reason", ""))}'] + ['supports_CLM:'] + yl(ids([x for x, v in nodes.items() if v['type'] == 'CLM' and i in (v.get('supports') or []) and stance(x, i) == 'supports'])) + ['refutes_CLM:'] + yl(ids([x for x, v in nodes.items() if v['type'] == 'CLM' and i in (v.get('supports') or []) and stance(x, i) == 'refutes']))
@@ -200,15 +206,22 @@ def build(n, nodes, notes, ck, short, pic, pdf, pdir, run_id, nid, today, dry, c
         def claim_block(c, k_):
             kids = [e for e in (nodes[c].get('supports') or []) if e in nodes]
             return [f'- {link(nodes[c], notes)}'] + [f'    - {link(nodes[e], notes)} ({stance(c, e)})' for e in kids] + ['']   # links only, no reason after them (JP, 2026-12-14)
-        for head, want, note, none_txt in (('## Supported By', 'supports', 'Claims that support this question, with the evidence under each claim (drafted from the paper; verify before citing)', 'None recorded.'), ('## Refuted By', 'refutes', 'Claims that refute this question, with the evidence under each claim (drafted from the paper; verify before citing)', 'None recorded. No claim of this paper refutes this question.')):
-            sel = [c for c in clm if any(stance(c, k_) == want for k_ in mem if k_ in (nodes[c].get('answers_QUE') or []))]
-            out += [head, ''] + ([ln for c in sel for ln in claim_block(c, mem)] if sel else [none_txt, ''])   # no explainer note under the heading (JP, 2026-12-13)
+        # An empty stance section is left out when the other one has claims, so the page never reads
+        # "Supported By: None recorded" above claims that answer the question (design review fix 2, 2026-12-20).
+        # With no claim either way, one Supported By section says so.
+        by_stance = {want: [c for c in clm if any(stance(c, k_) == want for k_ in mem if k_ in (nodes[c].get('answers_QUE') or []))] for want in ('supports', 'refutes')}
+        for head, want in (('## Supported By', 'supports'), ('## Refuted By', 'refutes')):
+            sel = by_stance[want]
+            if sel:
+                out += [head, ''] + [ln for c in sel for ln in claim_block(c, mem)]   # no explainer note under the heading (JP, 2026-12-13)
+            elif want == 'supports' and not by_stance['refutes']:
+                out += [head, '', 'No claim from this paper answers this question yet.', '']
     out += ['', cl.render_footer(calls, roles='extracted and drafted this node from the PDF', sections='all') if calls else '']
     return '\n'.join(out).rstrip() + '\n', shot
 
 
 def main():
-    ap = argparse.ArgumentParser(description=__doc__.split('\n')[0]); ap.add_argument('run_id'); ap.add_argument('paper'); ap.add_argument('citekey'); ap.add_argument('--dry', action='store_true'); ap.add_argument('--all-nodes', action='store_true', help='write every drafted node, not only those that connect to a primary question (que_scope.py)'); a = ap.parse_args()
+    ap = argparse.ArgumentParser(description=__doc__.split('\n')[0]); ap.add_argument('run_id'); ap.add_argument('paper'); ap.add_argument('citekey'); ap.add_argument('--dry', action='store_true'); ap.add_argument('--all-nodes', action='store_true', help='write every drafted node, not only those that connect to a primary question (que_scope.py)'); ap.add_argument('--allow-pre-2023', action='store_true', help='write nodes for a paper published before 2023 (outside the review)'); a = ap.parse_args()
     inp = WS.load_inputs(a.run_id, a.paper); pdir = inp['paper_dir']; pdf = str(inp['pdf']); dr = json.loads((pdir / 'drafts.json').read_text(encoding='utf-8')); pic = inp['picost']
     calls = [c for c in cl.read_calls(a.run_id) if c.get('citekey') == a.paper and not c['step'].startswith(('qs', 'src_', 'quote_check', 'checks_', 'verify'))]
     aud = SRC / 'src-audits' / f'{a.citekey}.audit.json'
@@ -221,6 +234,8 @@ def main():
         tm = QS.tiers_for(a.citekey, a.run_id, a.paper)
         if tm is None: sys.exit(f'no question tiers for {a.citekey} in pipeline/config/que_tiers.json: run que_tier.py propose {a.run_id} and que_tier.py review {a.run_id} (a person confirms the tiers), or pass --all-nodes')
         kept, out_ = QS.scope(nodes, tm); nodes = {i: n for i, n in nodes.items() if i in kept}; print(f'{len(kept)} of {len(kept) + len(out_)} nodes connect to a primary question; left out: {sorted(out_)}')
+    if not SR.year_ok(pic['paper'].get('year')) and not a.allow_pre_2023:   # the review covers 2023 onward (JP, 2026-12-20)
+        sys.exit(f"{a.citekey} was published in {pic['paper'].get('year')}, before {SR.YEAR_FROM}, the review's start year: no node pages written (pass --allow-pre-2023 to override)")
     p = pic['paper']; short = SL.readable_title(p.get('authors', ''), p.get('year', ''), '').strip(' -') or a.citekey; today = datetime.now().strftime('%Y-%m-%d'); res = {'written': 0, 'replaced_empty': 0, 'kept_ours': 0, 'skipped_foreign': [], 'screenshots': 0}
     for i, n in nodes.items():
         if n['type'] in ('EVD', 'CVT') and (notes.get(i) or {}).get('headline'): n['headline'] = notes[i]['headline']

@@ -25,11 +25,11 @@ export function HeroButtons({ className = "" }: { className?: string }) {
       <Link
         href="/graph"
         prefetch={false}
-        className="rounded-md bg-forest px-4 py-2 text-[15px] font-medium text-paper transition-opacity hover:opacity-90"
+        className="rounded-md bg-forest px-4 py-2 text-sm font-medium text-paper transition-opacity hover:opacity-90"
       >
         Explore the graph
       </Link>
-      <Link href="/nodes" className="rounded-md border border-border px-4 py-2 text-[15px] font-medium hover:bg-muted-surface">
+      <Link href="/nodes" className="rounded-md border border-border px-4 py-2 text-sm font-medium hover:bg-muted-surface">
         Browse all nodes
       </Link>
     </div>

@@ -15,21 +15,21 @@ function Step({ type, id, title, children }: { type: NodeType; id: string; title
     <li className="relative min-w-0 pl-5 lg:pl-0 lg:pt-6">
       {/* Coloured tick: on the left on phones, along the top on wide screens. */}
       <span className="absolute left-0 top-1 h-[calc(100%-0.5rem)] w-[3px] rounded-full lg:top-0 lg:h-[3px] lg:w-full" style={{ background: FILL[type] }} aria-hidden />
-      <p className="flex items-center gap-1.5 text-[14px] text-muted-ink">
+      <p className="flex items-center gap-1.5 text-xs text-muted-ink">
         <TypeIcon type={type} />
         {NODE_TYPE_LABELS[type]} <span className="mono">{id}</span>
       </p>
       <Link href={`/nodes/${id}`} className="mt-1.5 block font-heading text-[19px] font-semibold leading-snug hover:text-forest hover:underline">
         {title}
       </Link>
-      <div className="mt-2 text-[14px] leading-relaxed text-muted-ink">{children}</div>
+      <div className="mt-2 text-xs leading-relaxed text-muted-ink">{children}</div>
     </li>
   );
 }
 
 function Verb({ children }: { children: string }) {
   return (
-    <li aria-hidden className="flex items-center gap-1.5 py-1 pl-5 text-[13px] text-muted-ink lg:-mt-3 lg:flex-col lg:justify-start lg:gap-0 lg:px-3 lg:pt-0">
+    <li aria-hidden className="flex items-center gap-1.5 py-1 pl-5 text-xs text-muted-ink lg:-mt-3 lg:flex-col lg:justify-start lg:gap-0 lg:px-3 lg:pt-0">
       <ArrowDown className="h-3.5 w-3.5 lg:hidden" />
       <span className="whitespace-nowrap">{children}</span>
       <ArrowRight className="hidden h-4 w-4 lg:block" />
@@ -40,7 +40,7 @@ function Verb({ children }: { children: string }) {
 function Kind({ type, count, className = "" }: { type: NodeType; count: number; className?: string }) {
   return (
     <Link href={`/nodes?type=${type}`} className={`group block ${className}`}>
-      <span className="flex items-center gap-1.5 text-[15px] text-muted-ink group-hover:text-ink">
+      <span className="flex items-center gap-1.5 text-sm text-muted-ink group-hover:text-ink">
         <TypeIcon type={type} size={16} />
         <span className="group-hover:underline">{NODE_TYPE_PLURAL[type]}</span>
       </span>
@@ -51,7 +51,7 @@ function Kind({ type, count, className = "" }: { type: NodeType; count: number; 
 
 function Rel({ verb, links, className = "" }: { verb: string; links: number; className?: string }) {
   return (
-    <div className={`flex items-center gap-3 text-[13px] text-muted-ink md:flex-col md:items-stretch md:gap-1 md:px-3 md:text-center ${className}`}>
+    <div className={`flex items-center gap-3 text-xs text-muted-ink md:flex-col md:items-stretch md:gap-1 md:px-3 md:text-center ${className}`}>
       <ArrowDown className="h-4 w-4 md:hidden" aria-hidden />
       <span>{verb}</span>
       <span className="hidden items-center md:flex" aria-hidden>
@@ -72,7 +72,7 @@ export default function AboutV1({ data }: { data: AboutData }) {
         <div>
           {/* The research question is on the home page; here the page keeps a heading for screen readers only (JP, 2026-12-14). */}
           <h1 className="sr-only">About LIVES</h1>
-          <p className="max-w-[32rem] text-[17px] leading-relaxed">
+          <p className="max-w-[32rem] text-base leading-relaxed">
             LIVES (Living Evidence Synthesis) answers questions about how well AI models evaluate scholarly work, from published benchmarks. Every question, claim,
             piece of evidence, caveat, and source has its own page.
           </p>
@@ -112,13 +112,13 @@ export default function AboutV1({ data }: { data: AboutData }) {
         <h2 id="types-heading" className="type-h2 font-semibold">
           The five kinds of page, counted
         </h2>
-        <p className="mt-1 text-[15px] text-muted-ink">Each number links to the list of those pages.</p>
+        <p className="mt-1 text-sm text-muted-ink">Each number links to the list of those pages.</p>
         {/* Sources are the master node: each source frames the caveats, evidence, claims and questions drawn from it. */}
         <div className="relative mt-12 rounded-2xl border-[1.75px] px-5 pb-6 pt-10 md:px-8" style={{ borderColor: FILL.SRC }}>
           <div className="absolute -top-5 left-5 bg-paper px-2 md:left-8">
             <Link href="/nodes?type=SRC" className="group flex items-baseline gap-2">
               <span className="font-heading text-[34px] font-semibold leading-none tabular-nums">{fmt(counts.SRC)}</span>
-              <span className="flex items-center gap-1.5 text-[15px] text-muted-ink group-hover:text-ink group-hover:underline">
+              <span className="flex items-center gap-1.5 text-sm text-muted-ink group-hover:text-ink group-hover:underline">
                 <TypeIcon type="SRC" size={16} />
                 {NODE_TYPE_PLURAL.SRC}
               </span>

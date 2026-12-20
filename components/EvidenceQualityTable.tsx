@@ -20,6 +20,33 @@ function cellText(cell: Cell): string {
   return cell ? cell.text : "—";
 }
 
+// Ratings without traffic-light colours (JP, 2026-12-20: "explore subtle shades from the main
+// palette"). Each cell gets a level mark (more fill, more concern) and a light wash of the one
+// accent, the purple of links and focus, that deepens with concern: none for low concern, about
+// 8% for some, 18% for high. The pattern across a column shows at a glance in light and dark mode,
+// the marks carry it for colour-blind readers and in print, and screen readers get the words.
+const TONE_MARK: Record<Tone, string> = { green: "○", gold: "◐", red: "●", gray: "–" };
+export const TONE_WASH: Record<Tone, string | undefined> = {
+  green: undefined,
+  gold: "color-mix(in srgb, var(--color-forest) 8%, transparent)",
+  red: "color-mix(in srgb, var(--color-forest) 18%, transparent)",
+  gray: undefined,
+};
+function RatingCell({ cell }: { cell: Cell }) {
+  if (!cell) return <span className="text-muted-ink">—</span>;
+  return (
+    <span
+      className="-mx-1.5 -my-0.5 inline-flex items-baseline gap-1.5 rounded px-1.5 py-0.5"
+      style={{ background: TONE_WASH[cell.tone] }}
+    >
+      <span aria-hidden className="w-3 shrink-0 text-center text-muted-ink">
+        {TONE_MARK[cell.tone]}
+      </span>
+      <span>{cell.text}</span>
+    </span>
+  );
+}
+
 // Rank a cell's underlying judgment from best to worst so sorting a signal
 // column clusters green→gold→red, with "no data" always last, the same
 // good→bad ordering the color coding used to carry, just expressed as a
@@ -256,7 +283,13 @@ export default function EvidenceQualityTable({
         </div>
       )}
 
-      <div className="mt-4 overflow-x-auto" tabIndex={0} role="region" aria-label="Evidence quality table">
+      <p className="mt-4 flex flex-wrap gap-x-5 gap-y-1 text-xs text-muted-ink" aria-hidden>
+        <span>○ low concern</span>
+        <span className="rounded px-1" style={{ background: TONE_WASH.gold }}>◐ some concern</span>
+        <span className="rounded px-1" style={{ background: TONE_WASH.red }}>● high concern</span>
+        <span>– not addressed or not applicable</span>
+      </p>
+      <div className="mt-2 overflow-x-auto" tabIndex={0} role="region" aria-label="Evidence quality table">
         <table className="w-full min-w-[720px] border-collapse text-sm">
           <caption className="sr-only">Evidence quality signals by evidence node</caption>
           <thead>
@@ -301,14 +334,14 @@ export default function EvidenceQualityTable({
             {sorted.map((row) => (
               <tr key={row.evdId} className="border-b border-border align-top">
                 <td className="max-w-[28ch] py-2 pr-4">
-                  <Link href={`/nodes/${row.evdId}`} className="text-forest hover:underline">
+                  <Link href={`/nodes/${row.evdId}`} className="link-quiet">
                     {row.evdTitle}
                   </Link>
                 </td>
                 {showSource && (
                   <td className="py-2 pr-4">
                     {row.srcId ? (
-                      <Link href={`/nodes/${row.srcId}`} className="text-forest hover:underline">
+                      <Link href={`/nodes/${row.srcId}`} className="link-quiet">
                         {row.srcId}
                       </Link>
                     ) : (
@@ -318,7 +351,7 @@ export default function EvidenceQualityTable({
                 )}
                 {columns.map((c) => (
                   <td key={c.id} className="py-2 pr-4 text-ink/90">
-                    {cellText(row.values[c.id])}
+                    <RatingCell cell={row.values[c.id]} />
                   </td>
                 ))}
               </tr>

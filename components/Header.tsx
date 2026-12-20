@@ -16,8 +16,11 @@ const NAV = [
   // Narratives hidden (JP, 2026-12-07): replaced by Synthesis, an embedded canvas (https://dg-tldraw-web-view.vercel.app/c/sips2027).
   // { href: "/narratives", label: "Narratives" },
   { href: "/synthesis", label: "Synthesis" },
-  // Hidden for now (JP, 2026-12-07). Restore by uncommenting. The /quality page still exists.
-  // { href: "/quality", label: "Quality" },
+  // Quality and Prompts back in the menu (design review fix 8, JP, 2026-12-20): the sortable
+  // power view and the best data display on the site were reachable only by URL.
+  // Pipeline is linked from About; Narratives stays out until its essays are rebuilt from current nodes.
+  { href: "/quality", label: "Quality" },
+  { href: "/prompts", label: "Prompts" },
   { href: "/review", label: "Review" },
   { href: "/contribute", label: "Contribute" },
   { href: "/about", label: "About" },
@@ -49,8 +52,8 @@ export default function Header() {
           <span>LIVES</span>
         </Link>
 
-        <div className="contents min-[1280px]:flex min-[1280px]:items-center min-[1280px]:gap-10 min-[1280px]:px-6">
-        <nav aria-label="Main" className="hidden items-center gap-10 whitespace-nowrap text-sm text-muted-ink min-[1280px]:flex">
+        <div className="contents min-[1280px]:flex min-[1280px]:items-center min-[1280px]:gap-8 min-[1280px]:px-6">
+        <nav aria-label="Main" className="hidden items-center gap-7 whitespace-nowrap text-sm text-muted-ink min-[1280px]:flex">
           {NAV.map((item) => (
             <Link
               key={item.href}

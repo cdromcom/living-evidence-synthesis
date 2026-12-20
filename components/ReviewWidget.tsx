@@ -7,7 +7,7 @@ import { usePathname } from "next/navigation";
 import { supabase, supabaseConfigured, REVIEW_NOTE_MAX, type Verdict, type NodeReview } from "@/lib/supabase";
 import { loadReviews } from "@/lib/reviews";
 import { useAuth } from "@/lib/useAuth";
-import { VERDICT_VOCAB } from "@/lib/ui";
+import { ACTIVE_VERDICTS, VERDICT_VOCAB } from "@/lib/ui";
 import { CATEGORIES, OVERALL_DIMENSION, buildMultiIssueDraft, getCategory, verdictLabelFor, type Category } from "@/lib/review-categories";
 import InfoTip, { Tip } from "./InfoTip";
 
@@ -19,7 +19,7 @@ type Entry = { verdict: Verdict | ""; proposed: string; note: string };
 function optionsFor(cat: Category): { key: Verdict; label: string; help?: string }[] {
   if (cat.kind === "judgment") return cat.dimension.verdicts.map((v) => ({ key: v.verdict, label: v.label, help: v.help }));
   if (cat.kind === "error") return [{ key: "wrong", label: "Error present", help: "You found this kind of error on this node." }];
-  return VERDICT_VOCAB.map((v) => ({ key: v.key as Verdict, label: v.label, help: v.description }));
+  return ACTIVE_VERDICTS.map((v) => ({ key: v.key as Verdict, label: v.label, help: v.description }));
 }
 
 // A proposed correction belongs only to an Edit verdict; it is cleared on any
@@ -223,7 +223,7 @@ export default function ReviewWidget({ nodeId, nodeTitle }: { nodeId: string; no
         </p>
       ) : !session ? (
         <p className="text-sm text-muted-ink">
-          <Link href={`/login?next=${encodeURIComponent(pathname)}`} className="text-forest underline">
+          <Link href={`/login?next=${encodeURIComponent(pathname)}`} className="link-quiet font-semibold">
             Sign in
           </Link>{" "}
           to review this node or report a problem with it.

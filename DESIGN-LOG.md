@@ -1,0 +1,73 @@
+# Design log: winter break phase (December 2026 to January 2027)
+
+What changed in the site's design and in the pipeline rules behind it, newest first, with the reason for each change.
+The rules that come out of these changes are in `docs/design/site-design-rules.md` (site code) and in
+`vault/pipeline/skills/Skill.md`, section "Rules from the design review" (pipeline). Add a dated entry here for every
+later design change.
+
+## 2026-12-20: design review fixes (branch `design-review-fixes-2026-12-20`)
+
+Source: the LIVES design review of 2026-12-20, checked against the Design and UI study guide, and JP's decisions on it
+the same day. JP's decisions override the review where they differ: no change to the 1 to 5 keyboard hints on the
+type chips; keyboard hints stay at every width; links stay quiet rather than purple; type, chips and buttons scale up;
+the Synthesis canvas follows dark mode; sources only from 2023 onward; a hover card on the home bar chart; subtle shades from the main palette, not traffic-light colours, in the Quality table; fix the pipeline files so later runs do not repeat the errors.
+
+### Data and trust
+
+| Review fix | What changed | Files |
+| --- | --- | --- |
+| 1. Old node IDs open a 404 (17 Narratives links, about 70 of 73 review rows) | Every retired ID (343 from earlier extractions in `lib/node-ids.json`, plus the 37 pre-2023 nodes) now has a page: what the node was, why it is gone, and up to three current nodes with similar wording (matched by shared title words, labelled as unchecked). Verdicts are not moved onto new nodes, because each judged a specific text. Narratives is unlisted from the sitemap, marked "written for an earlier version of the graph", and stays out of the menu. A real 404 page has a search box and ways back in. The build now warns when Narratives or the Prompts data cite retired IDs. | `lib/retired.ts`, `components/RetiredNodePage.tsx`, `app/nodes/[id]/page.tsx`, `app/not-found.tsx`, `app/narratives/page.tsx`, `app/sitemap.ts`, `scripts/build-graph.mjs` |
+| 2. Question pages say "Supported By: None recorded" while claims answer them | On question pages, an empty stance section next to one that lists claims is hidden: 17 "Supported By: None recorded" sections above refuting claims (QUE-075 among them) and 31 empty "Refuted By" sections. The one question section with no claim either way says so in one line. The pipeline stops writing the empty section, and a merge bug that dropped the first claim of a second paper's stance list is fixed. | `lib/markdown.ts` (`dropEmptyStanceSections`), `vault/pipeline/scripts/write_nodes.py`, `vault/pipeline/templates/T - Question.md` |
+| 3. Review counts and node status disagree | Signed in, the Review page shows "Human-checked so far": current nodes with at least one verdict, per type, and how many verdicts sit on retired IDs. Rows for retired IDs are marked "retired" and open the retired page. Each node page shows a "Checked: N verdicts from M reviewers" pill beside the vault status. The vault-status table is renamed "Draft status in the vault" and says it is frozen at the last export. Signed out, the verdict cards are a legend, not disabled buttons. | `components/LiveReviewPanel.tsx`, `components/LiveNodeStatus.tsx`, `app/review/page.tsx` |
+| 5. "Weighted Evidence 50%" on every claim | A claim shows "Weighted Evidence: not rated yet" until a person rates it (`TruthValueRatedBy`). New claims are written with empty `TruthValue` and `TruthValueRatedBy` instead of 0.5. | `components/ClaimTruthValue.tsx`, `app/nodes/[id]/page.tsx`, `scripts/build-graph.mjs`, `vault/pipeline/scripts/write_nodes.py` |
+| 6. Effect sizes buried in prose; CLM-096 is a grid read as a list | Evidence pages show their headline result as a stat (for example "0.17, weighted kappa, 95% CI 0.02 to 0.32"); 192 of the 397 current EVDs have one the parser can read; the rest need the first-sentence rule on their next rewrite. Claim pages draw their evidence on one axis with intervals when three or more items share a measure (CLM-096: 18 weighted kappas). The pipeline now writes the effect size first. | `lib/keyResult.ts`, `components/KeyResultStat.tsx`, `components/ClaimResultsPlot.tsx`, Skill.md rule 4 |
+| 7. Verdict scale out of order; "Edit" overlaps "Edit: Minor issues" | Verdicts run Correct, Edit: Minor issues, Edit: Major issues, Wrong, Missing, N/A. Plain "Edit" is no longer offered; old Edit verdicts keep their label. Missing uses "+" instead of a refresh arrow. Existing verdicts are unchanged (42 of 73 are plain Edit; some "Minor" verdicts carry notes that start "Major:"): re-grading them is JP's call. | `lib/ui.ts`, `components/ReviewWidget.tsx`, `components/LiveReviewPanel.tsx` |
+| Sources before 2023 | The review covers 2023 onward. Three sources were older: SciFact (Wadden et al. 2020), SciFact-Open (Wadden et al. 2022) and Wahle et al. 2022. They and the 34 pages drawn only from them (2 QUE, 7 CLM, 13 EVD, 12 CVT) moved to `vault/sysrev/dgraph/archive/pre-2023/` (list in its README). The graph goes from 913 to 876 nodes and 3,037 to 2,934 edges. `write_src.py` and `write_nodes.py` now stop on a pre-2023 paper, and `build-graph.mjs` refuses to build with a pre-2023 source page. The home chart starts at 2023. 2023+ papers that use SciFact as a dataset still name it in their Methods Context; that is their method, not a LIVES source. | `vault/sysrev/dgraph/archive/pre-2023/`, `lib/graph-data.generated.json`, `lib/quality-signal-detail.generated.json`, `lib/data-shared.ts` (`REVIEW_START_YEAR`), pipeline scripts above |
+| Prompts says 27 sources, home says 36 | The Prompts audit covers the 27 sources of the first corpus, and only 4 of them are in the current graph; the page now says so. | `app/prompts/page.tsx` |
+
+### Look and feel
+
+| Change | Why | Files |
+| --- | --- | --- |
+| Type scale up about 7%: caption 14 to 15 px, body 17 to 18, h2 24 to 26, title 28/32 to 30/36; Tailwind `text-xs`, `text-sm`, `text-base` mapped to 15, 16, 18 px; fixed pixel sizes replaced by the scale; measure 40 to 42 rem | JP: "things look small right now"; same ratios, so the hierarchy is unchanged | `app/globals.css`, many components |
+| Quiet links everywhere (`link-quiet`, `.prose-node a`): body colour, purple and underline on hover or focus; an "Underline links" switch in the footer for readers who want a visible cue | JP: underlined, coloured links look cluttered. The switch keeps links findable without hover (WCAG 1.4.1) | `app/globals.css`, `components/LinkStyleToggle.tsx`, `app/layout.tsx`, `components/Footer.tsx`, link classes across components |
+| Quality and Prompts in the main menu; Pipeline linked from About and the footer | Review fix 8 | `components/Header.tsx`, `components/NavIcon.tsx`, `components/about/shared.tsx`, `components/Footer.tsx` |
+| Home chart: bars from 2023, zero bars for empty years, and a hover or focus card per bar listing that year's sources with links to their SRC pages; Escape closes it, a click pins it | JP's request; Tufte, even axis | `components/home/SourceYearsChart.tsx`, `components/home/home-data.ts` |
+| Quality table: level marks (○ ◐ ● –) beside the rating words, and a light wash of the accent purple that deepens with concern (none, 8%, 18%), with a legend | JP: no traffic-light colours in the 410 rows; explore subtle shades from the main palette | `components/EvidenceQualityTable.tsx` |
+| Synthesis canvas gets the site theme (`?theme=` and a `lives:theme` message on every switch) | JP: inherit dark mode. The canvas is a separate app (dg-tldraw-web-view) that forces light mode; it shows dark once that app reads the theme: cdromcom/dg-tldraw-web-view#1 adds that, the LIVES type colours and a 2023-onward node store, and takes effect where the canvas is deployed from it | `components/SynthesisCanvas.tsx` |
+| Prompts unit chart wraps on phones, label above the squares; rare tactics are hollow squares instead of amber (the question colour); the methods note is no longer set in mono | Review fixes 10 and 11 | `components/PromptTacticsExplorer.tsx`, `app/prompts/page.tsx` |
+| Help button moves above the graph's zoom controls and the Synthesis panel, and is a little smaller on phones | Review fix 10; JP: move it as needed | `app/globals.css` |
+| Signed-in header shows initials, not the full email | The address pushed the search hint onto two lines | `components/AuthStatus.tsx` |
+| List page sorts by Connections first and clamps titles with CSS (two lines) instead of cutting them at a fixed length | Quick wins | `components/NodesExplorer.tsx` |
+| Graph lays out 80 ticks before the first frame | It drifted for seconds after load (fix 12; fit-to-view on settle was already there) | `components/GraphExplorer.tsx` |
+| Contribute explains that adding a node uses GitHub while reviewing uses the emailed code | Fix 14, mixed messages | `app/contribute/page.tsx` |
+| Pipeline page says batches of up to five, matching `max_papers` | It said four in the text and three in the diagram | `vault/Welcome.md` |
+
+### Not done in this pass
+
+- The 1 to 5 shortcut hints on type chips (JP: leave them).
+- Turning Contribute into a guided checklist (fix 14, 1 to 2 days) and the graph's first-view labels (fix 12, beyond warm-up).
+- Re-grading old verdicts, and rebuilding the Narratives essays and the Prompts audit from the current corpus.
+- The badge-noise change ("Initial AI draft" on every node), which needs JP's call on what to show instead.
+
+### Suggested next: keyboard shortcuts
+
+- **Go to pages:** `g` then a letter, as in Linear and GitHub: `g h` home, `g g` graph, `g l` list, `g s` synthesis, `g q` quality, `g p` prompts, `g r` review.
+- **Move through a claim's evidence:** `j` and `k` (or `[` and `]`) for the next and previous evidence item of the same claim, from any evidence page.
+- **Open the paper:** `o` on an evidence or source page opens the source's DOI or PDF.
+- **Filter in place:** `/` focuses the filter box on List and Quality, `x` exports the Quality table.
+- **Review faster:** with the review form open, `Enter` saves and `n` goes to the next unchecked node of the same paper.
+- **Settings:** `t` switches light and dark, `u` switches link underlines.
+- **Charts:** arrow keys move between bars on the home chart, Escape closes the card (Escape already works).
+- **Command menu (Ctrl K):** add the guide's five commands: jump to node, filter by type, toggle AI-drafted, open paper, show my reviews.
+
+### Suggested next: accessibility for different readers
+
+- **Text size:** an A− / A+ control in the footer that scales the type tokens (one variable now), for low-vision readers.
+- **Reduced motion:** stop the graph's physics and the hover transitions when the system asks for reduced motion.
+- **Reading comfort:** an option for wider letter, word and line spacing (WCAG 1.4.12), which helps many dyslexic readers.
+- **A text view of the graph:** a "same nodes as a list" link on /graph for screen-reader and keyboard users.
+- **Plain-language glossary:** tooltips for PIRD-OT, RoB 2, kappa and the verdict names, for readers outside evidence synthesis.
+- **High contrast:** test Windows high-contrast (forced colours) mode, where the type colours disappear and only the icons remain.
+- **Screenshots in dark mode:** dim the white PDF crops slightly so they don't glare.
+- **Touch:** check every control reaches 44 px on phones; the review form's verdict pills already do.

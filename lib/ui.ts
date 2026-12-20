@@ -56,6 +56,9 @@ export function curationStatusTone(status: string): "draft" | "reviewed" | "othe
 // (white on the bright greens/ambers/roses is only about 2:1 to 3.7:1).
 export const VERDICT_TEXT_ON_BRIGHT = "#1a1410";
 
+// Ordered by severity (DESIGN-LOG 2026-12-20): Correct, minor edit, major edit, Wrong,
+// then Missing and N/A. Plain "Edit" is kept last, marked legacy, only so older verdicts
+// still have a label and colour; the review form does not offer it.
 export const VERDICT_VOCAB = [
   {
     symbol: "✓",
@@ -67,11 +70,11 @@ export const VERDICT_VOCAB = [
   },
   {
     symbol: "✎",
-    key: "edit",
+    key: "edit-minor",
     textColor: VERDICT_TEXT_ON_BRIGHT,
-    label: "Edit",
-    color: "var(--color-verdict-edit)",
-    description: "Substantially right, but a human reviewer revised wording, scope, or polarity.",
+    label: "Edit: Minor issues",
+    color: "var(--color-verdict-edit-minor)",
+    description: "Accurate in substance; needs a small wording or polish edit that does not change its meaning.",
   },
   {
     symbol: "✎",
@@ -83,14 +86,6 @@ export const VERDICT_VOCAB = [
       "Substantially right, but needs a significant revision (e.g. scope, polarity, or a key number) before it's trustworthy.",
   },
   {
-    symbol: "✎",
-    key: "edit-minor",
-    textColor: VERDICT_TEXT_ON_BRIGHT,
-    label: "Edit: Minor issues",
-    color: "var(--color-verdict-edit-minor)",
-    description: "Accurate, but a human reviewer made a small wording/polish edit that doesn't change its meaning.",
-  },
-  {
     symbol: "✗",
     key: "wrong",
     textColor: VERDICT_TEXT_ON_BRIGHT,
@@ -99,7 +94,7 @@ export const VERDICT_VOCAB = [
     description: "The AI-proposed content is incorrect and was rejected on review.",
   },
   {
-    symbol: "⟳",
+    symbol: "+",
     key: "missing",
     textColor: "#ffffff",
     label: "Missing",
@@ -114,7 +109,19 @@ export const VERDICT_VOCAB = [
     color: "var(--color-verdict-na)",
     description: "Not applicable / not yet reviewed.",
   },
+  {
+    symbol: "✎",
+    key: "edit",
+    textColor: VERDICT_TEXT_ON_BRIGHT,
+    label: "Edit",
+    color: "var(--color-verdict-edit)",
+    description: "Older verdict from before the scale was split into minor and major edits; no longer offered on the form.",
+    legacy: true,
+  },
 ] as const;
+
+/** Verdicts a reviewer can pick today (everything but the legacy plain "Edit"). */
+export const ACTIVE_VERDICTS = VERDICT_VOCAB.filter((v) => !("legacy" in v && v.legacy));
 
 // Chip icon colour: the darker -fg shade of each dot colour, at least 4.8:1 on the
 // chip in light and dark themes. Used on every type chip (graph filters, node

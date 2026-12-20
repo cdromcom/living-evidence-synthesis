@@ -1,0 +1,79 @@
+[Overview](../../README.md) | [Look and feel](look-and-feel.md) | [Readability rules](readability-rules-2026-12-13.md) | **Site design rules**
+
+---
+
+# Site design rules for the LIVES web app
+
+A short rule list for anyone, person or coding agent, who changes the site code. It collects the decisions of the
+design review of 2026-12-20 (see `DESIGN-LOG.md` at the repository root for what changed and why) so that later
+passes do not undo them. Where a rule and older notes disagree, this file wins; where JP says otherwise, JP wins.
+
+## Colour
+
+- **One colour, one meaning.** The five node types keep their Okabe–Ito colours everywhere: question amber
+  `--color-node-question`, claim green, evidence orange, caveat pink, source blue (tokens in `app/globals.css`).
+  Never reuse a type colour for anything else (for example amber for "rare" on the Prompts page, which is now a
+  hollow square), and never colour evidence red.
+- **The one accent is the purple `--color-forest`.** It marks focus, the active state, the primary button and a link
+  under the pointer. Nothing else is purple.
+- **Ratings carry no traffic-light colours in tables.** The Quality table's 410 rows use a level mark (○ low
+  concern, ◐ some concern, ● high concern, – not addressed or not applicable) beside the words, and a light wash of
+  the accent purple that deepens with concern (none, 8%, 18%; `TONE_WASH` in `EvidenceQualityTable.tsx`). Never green,
+  amber and red.
+- **Dark mode is not optional.** Every new surface uses the tokens (`bg-paper`, `bg-card`, `text-ink`,
+  `text-muted-ink`, `border-border`), not hex values. Embedded apps get the theme too: the Synthesis canvas is sent
+  `?theme=` and a `lives:theme` message (`components/SynthesisCanvas.tsx`).
+
+## Links
+
+- **Links are quiet** (JP, 2026-12-20: "a cleaner, subtle look"). In text they are the body colour with no
+  underline; the purple and an underline appear on hover and keyboard focus. Use the `link-quiet` class (or rely on
+  `.prose-node a` inside rendered node pages). Do not add `text-forest` or `underline` to a link.
+- Readers who want a visible cue turn on **Underline links** in the footer; it sets `data-links="underline"` on
+  `<html>` and is kept in `localStorage`. Any new link style has to respect that attribute.
+- Calls to action are buttons, not coloured links: `btn-quiet` for a secondary action, the filled purple button for
+  the one primary action on a page.
+
+## Type and size
+
+- The type scale is in `:root` in `app/globals.css` (`--fs-caption` 15 px up to `--fs-title-wide` 36 px) and
+  Tailwind's `text-xs`, `text-sm` and `text-base` are mapped to it (15, 16, 18 px). Use those, not pixel sizes
+  (`text-[13px]`), so the whole site scales from one place. Nothing on the site is smaller than 15 px.
+- Body text runs at most `--measure` (42 rem, about 70 characters). Mono is for IDs and code only, never for prose.
+
+## Numbers and charts
+
+- **Lead with the number.** An evidence page shows its headline result as a stat (`KeyResultStat`), read from the
+  first sentence of its `## Evidence` section; a claim page draws all its evidence on one axis
+  (`ClaimResultsPlot`). The pipeline writes that first sentence as "metric = value (95% CI low to high)"
+  (Skill.md, rule 4 of the design-review rules).
+- **A default is not a measurement.** Never draw a bar, percentage or score for a value nobody set: Weighted
+  Evidence shows "Not rated yet" until `TruthValueRatedBy` is filled.
+- Time axes are even: a year with no data gets a zero bar. The home chart starts at `REVIEW_START_YEAR` (2023).
+- Every chart is usable without a mouse: bars are buttons with a spoken label, hover cards also open on focus and
+  close with Escape, and a dot plot is a real table underneath.
+
+## Data on the page
+
+- Only sources from 2023 onward appear anywhere on the site (`REVIEW_START_YEAR`). The build refuses an older SRC
+  page.
+- A link to a node ID never ends in a bare 404: retired IDs have their own page (`components/RetiredNodePage.tsx`),
+  and the 404 page offers search and ways back in.
+- Live review verdicts are counted against current nodes only; verdicts on retired IDs are reported separately and
+  never moved onto a new node.
+- A badge or count must agree with every other place that shows the same thing (the node page's "Checked" pill and
+  the Review page's "Human-checked so far" both count live verdicts).
+
+## Keyboard and help
+
+- Single-key shortcuts must not collide with typing: they fire only when focus is not in a field.
+- Keyboard hints may show at every width (JP, 2026-12-20). The type chips' 1 to 5 hints stay as they are.
+- The help button sits bottom right; on pages with their own bottom-right controls (Graph, Synthesis) it moves up
+  above them (`.lives-help` rules at the end of `app/globals.css`).
+
+## Before you merge a design change
+
+1. Check the page in light and dark mode, at 1440 px and at 390 px wide.
+2. Tab through it: every control is reachable, visible on focus, and has a name.
+3. Search the diff for hex colours, `text-forest` on links, and pixel font sizes.
+4. Add a dated line to `DESIGN-LOG.md`.

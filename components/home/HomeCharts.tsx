@@ -7,6 +7,7 @@ import { NODE_TYPE_PLURAL } from "@/lib/ui";
 import type { NodeType } from "@/lib/data-shared";
 import { OVERARCHING_RQ, fmt, type HomeData } from "./home-data";
 import { HeroButtons, QuestionText } from "./shared";
+import SourceYearsChart from "./SourceYearsChart";
 
 const TYPES: NodeType[] = ["QUE", "CLM", "EVD", "CVT", "SRC"];
 // Marks use the darker -fg colours in light mode so thin bars reach 3:1 on the page.
@@ -38,7 +39,7 @@ function Composition({ counts }: { counts: HomeData["counts"] }) {
           <li key={t}>
             <Link href={`/nodes?type=${t}`} className="group block border-l-[3px] pl-3" style={{ borderColor: FILL[t] }}>
               <span className="block font-heading text-[34px] font-semibold leading-none tabular-nums">{fmt(counts[t])}</span>
-              <span className="mt-1.5 flex items-center gap-1.5 text-[15px] text-muted-ink group-hover:text-ink group-hover:underline">
+              <span className="mt-1.5 flex items-center gap-1.5 text-sm text-muted-ink group-hover:text-ink group-hover:underline">
                 <span style={{ color: MARK[t] }} className="inline-flex">
                   <NodeTypeIcon type={t} />
                 </span>
@@ -49,34 +50,6 @@ function Composition({ counts }: { counts: HomeData["counts"] }) {
         ))}
       </ul>
     </div>
-  );
-}
-
-function SourceYears({ rows }: { rows: HomeData["sourcesByYear"] }) {
-  const dated = rows.filter((r) => /^\d{4}$/.test(r.year));
-  const max = Math.max(...dated.map((r) => r.sources));
-  return (
-    <figure>
-      <div
-        className="flex h-24 items-end gap-2"
-        role="img"
-        aria-label={`Sources by year: ${dated.map((r) => `${r.year}, ${r.sources}`).join("; ")}.`}
-      >
-        {dated.map((r) => (
-          <div key={r.year} className="flex h-full flex-1 flex-col justify-end">
-            <span className="mb-1 text-center text-[12px] tabular-nums text-muted-ink">{r.sources}</span>
-            <div className="rounded-t-[2px]" style={{ height: `${(r.sources / max) * 70}%`, background: MARK.SRC }} />
-          </div>
-        ))}
-      </div>
-      <div className="flex gap-2 border-t border-ink/60 pt-1.5" aria-hidden>
-        {dated.map((r) => (
-          <span key={r.year} className="flex-1 text-center text-[12px] tabular-nums text-muted-ink">
-            {r.year}
-          </span>
-        ))}
-      </div>
-    </figure>
   );
 }
 
@@ -94,7 +67,7 @@ export default function HomePageContent({ data }: { data: HomeData }) {
         <h2 id="corpus-b" className="type-h2 font-semibold">
           What we know now
         </h2>
-        <p className="mt-1 max-w-[40rem] text-[15px] text-muted-ink">
+        <p className="mt-1 max-w-[40rem] text-sm text-muted-ink">
           Evidence backs claims, claims answer questions, and caveats qualify evidence.
         </p>
         <div className="mt-6">
@@ -103,7 +76,7 @@ export default function HomePageContent({ data }: { data: HomeData }) {
       </section>
 
       <section className="mt-12" aria-label="Charts">
-        <SourceYears rows={data.sourcesByYear} />
+        <SourceYearsChart rows={data.sourcesByYear.rows} undated={data.sourcesByYear.undated} />
       </section>
 
       <section className="mt-14" aria-labelledby="claims-b">
@@ -117,9 +90,9 @@ export default function HomePageContent({ data }: { data: HomeData }) {
                 href={`/nodes/${node.id}`}
                 className="flex h-full items-start gap-4 rounded-lg border border-border bg-card p-4 transition-colors hover:border-forest/40"
               >
-                <span className="mono w-6 shrink-0 pt-0.5 text-right text-[14px] text-muted-ink">{idx + 1}</span>
+                <span className="mono w-6 shrink-0 pt-0.5 text-right text-xs text-muted-ink">{idx + 1}</span>
                 <div className="min-w-0 flex-1">
-                  <span className="flex items-center gap-1.5 text-[14px] text-muted-ink">
+                  <span className="flex items-center gap-1.5 text-xs text-muted-ink">
                     <span style={{ color: MARK.CLM }} className="inline-flex">
                       <NodeTypeIcon type="CLM" />
                     </span>

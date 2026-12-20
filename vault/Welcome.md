@@ -264,7 +264,7 @@ Every EVD's frontmatter carries 8 inherited **paper-level rigor tags**. They sum
 ## 🛠️ The data pipeline: from PDFs to the LIVES web app
 
 > [!info] Updated 2026-11-25 (pipeline v2)
-> Papers go through the steps below in **batches of four (at most)**, with human checks along the way. The steps are in `pipeline/skills/Skill.md` and the run controls, drafting, checks and optional modules in `pipeline/skills/Skill-controls.md`; models, prices and tools are in `pipeline/skills/Tools-and-Models.md`. Quality signals are a separate, optional stage (Module Q) that runs only when asked.
+> Papers go through the steps below in **batches of up to five** (`max_papers` in `pipeline/config/pipeline.json`), with human checks along the way. The steps are in `pipeline/skills/Skill.md` and the run controls, drafting, checks and optional modules in `pipeline/skills/Skill-controls.md`; models, prices and tools are in `pipeline/skills/Tools-and-Models.md`. Quality signals are a separate, optional stage (Module Q) that runs only when asked.
 
 > [!info] Updated 2026-11-30 (MVP flow, six stops for a person)
 > The run now starts by **screening candidate papers** against seed papers (EmbeddingGemma 2, harrier-oss-v1-0.6b and DNA-VL-STEER-2B, majority vote; `screen_papers.py`), and JP chooses the papers. After the drafting stage: Sonnet 5.5 (high effort) proposes the **question tiers** and a person confirms them (only **primary questions** and the evidence, claims and caveats that connect to them go on); the drafter writes a **one-line reason for every link between nodes** and Sonnet 5.5 flags doubtful links; a person reviews the **node names**; a **human expert reviews the links**, doubts first, in the sheet tab *Links (review)*; JP then **verifies the content of every kept node against the paper** (source crops, link reasons and a table and figure caption check beside each node) before the quality-signal run and before any SRC page is drafted. The other stops are the question merges (early) and JP's validation in the review sheets. Details: `pipeline/skills/Skill.md` (MVP scope, link review, content verification, screening, caption check) and the LIVES-DP Explorer.
@@ -273,7 +273,7 @@ Every EVD's frontmatter carries 8 inherited **paper-level rigor tags**. They sum
 flowchart TB
     subgraph IN["1. Ingest and read"]
         Z0["Screen candidate papers<br/>3 local embedding models, majority vote<br/>against seed papers; JP chooses"]
-        A["Choose up to 3 papers<br/>PDFs, most recent version<br/>older versions go to the Archive folder"]
+        A["Choose up to 5 papers<br/>PDFs, most recent version<br/>older versions go to the Archive folder"]
         B["Preflight check (PyMuPDF)<br/>born-digital or scanned? columns?<br/>tables as images? page labels"]
         C1["Read 1: Gemini 4 Neon, High thinking<br/>PICOST findings in three tiers (primary, secondary, tertiary)<br/>with printed page numbers and verbatim spans"]
         C2["Read 2: PDF text layer<br/>PyMuPDF"]

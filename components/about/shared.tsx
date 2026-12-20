@@ -39,7 +39,7 @@ const TYPE_TEXT: Record<NodeType, string> = {
 export function TypeDefinitions() {
   return (
     <details className="group mt-6">
-      <summary className="inline-flex cursor-pointer items-center gap-1 text-[15px] text-forest hover:underline">
+      <summary className="inline-flex cursor-pointer items-center gap-1 text-sm text-muted-ink hover:text-forest hover:underline">
         <ChevronDown className="h-4 w-4 -rotate-90 transition-transform group-open:rotate-0" aria-hidden />
         What each kind of page means
       </summary>
@@ -49,7 +49,7 @@ export function TypeDefinitions() {
             <dt>
               <NodeTypeBadge type={t} />
             </dt>
-            <dd className="mt-1.5 max-w-[34em] text-[15px] leading-relaxed text-ink/90">{TYPE_TEXT[t]}</dd>
+            <dd className="mt-1.5 max-w-[34em] text-sm leading-relaxed text-ink/90">{TYPE_TEXT[t]}</dd>
           </div>
         ))}
       </dl>
@@ -64,14 +64,14 @@ function Marker({ n, note, className = "" }: { n: number; note: React.ReactNode;
       <button
         type="button"
         aria-describedby={`about-note-${n}`}
-        className="flex h-6 w-6 cursor-help items-center justify-center rounded-full bg-forest text-[12px] font-semibold text-paper ring-2 ring-paper transition-transform hover:scale-110 focus-visible:scale-110 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest"
+        className="flex h-6 w-6 cursor-help items-center justify-center rounded-full bg-forest text-xs font-semibold text-paper ring-2 ring-paper transition-transform hover:scale-110 focus-visible:scale-110 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest"
       >
         {n}
       </button>
       <span
         id={`about-note-${n}`}
         role="tooltip"
-        className="pointer-events-none invisible absolute left-1/2 top-8 z-20 w-64 -translate-x-1/2 rounded-lg border border-border bg-card px-3 py-2 text-left text-[13px] font-normal leading-snug text-ink opacity-0 shadow-md transition-opacity group-focus-within:visible group-focus-within:opacity-100 group-hover:visible group-hover:opacity-100"
+        className="pointer-events-none invisible absolute left-1/2 top-8 z-20 w-64 -translate-x-1/2 rounded-lg border border-border bg-card px-3 py-2 text-left text-xs font-normal leading-snug text-ink opacity-0 shadow-md transition-opacity group-focus-within:visible group-focus-within:opacity-100 group-hover:visible group-hover:opacity-100"
       >
         {note}
       </span>
@@ -102,7 +102,7 @@ export function AnnotatedPage({ ex }: { ex: AboutData["example"] }) {
             <span className="h-2 w-2 rounded-full bg-border" />
             <span className="h-2 w-2 rounded-full bg-border" />
             <span className="h-2 w-2 rounded-full bg-border" />
-            <span className="mono ml-2 truncate text-[15px] text-muted-ink">/nodes/{ev.id}</span>
+            <span className="mono ml-2 truncate text-sm text-muted-ink">/nodes/{ev.id}</span>
           </div>
           <div className="grid gap-7 p-5 sm:grid-cols-[minmax(0,1fr)_12rem] sm:px-7 sm:py-10">
             <div className="min-w-0">
@@ -112,24 +112,24 @@ export function AnnotatedPage({ ex }: { ex: AboutData["example"] }) {
                 <span className="rounded-full border border-border px-2 py-0.5 text-xs font-semibold text-muted-ink">Initial AI draft</span>
               </div>
               <p className="mt-4 font-heading text-[25px] font-semibold leading-snug">{ev.title}</p>
-              <div className="relative mt-3 inline-flex items-center gap-1.5 rounded-full border border-border py-1 pl-3 pr-1.5 text-[15px]">
+              <div className="relative mt-3 inline-flex items-center gap-1.5 rounded-full border border-border py-1 pl-3 pr-1.5 text-sm">
                 <Marker n={2} note={notes[1]} className="-right-8 -top-2" />
                 Show Quality Signals <Kbd className="!px-1 !py-0">Q</Kbd>
               </div>
-              <div className="relative mt-7 flex flex-wrap gap-1.5 text-[15px] text-muted-ink">
+              <div className="relative mt-7 flex flex-wrap gap-1.5 text-sm text-muted-ink">
                 <Marker n={3} note={notes[2]} className="-left-3 -top-3 sm:-left-4" />
                 <span className="rounded-full border border-border px-2 py-0.5 font-medium text-ink">Paraphrased Quote</span>
                 <span className="px-2 py-0.5">Original Quote</span>
                 <span className="px-2 py-0.5">Original Screenshot</span>
               </div>
-              <p className="mt-5 line-clamp-3 text-[17px] leading-relaxed text-ink/85">{ev.finding}</p>
+              <p className="mt-5 line-clamp-3 text-base leading-relaxed text-ink/85">{ev.finding}</p>
             </div>
             <div className="relative border-t border-border pt-3 sm:border-l sm:border-t-0 sm:pl-4 sm:pt-0">
               <Marker n={4} note={notes[3]} className="-top-3 right-0 sm:-left-3 sm:right-auto" />
-              <p className="font-heading text-[17px] font-semibold">Linked nodes</p>
+              <p className="font-heading text-base font-semibold">Linked nodes</p>
               <ul className="mt-3 space-y-2" aria-hidden>
                 {(["CLM", "CVT", "SRC"] as NodeType[]).map((t) => (
-                  <li key={t} className="flex items-center gap-1.5 text-[15px]">
+                  <li key={t} className="flex items-center gap-1.5 text-sm">
                     <TypeIcon type={t} size={15} />
                     {NODE_TYPE_PLURAL[t]}
                   </li>
@@ -143,12 +143,12 @@ export function AnnotatedPage({ ex }: { ex: AboutData["example"] }) {
   );
 }
 
-const LINK = "text-forest underline underline-offset-2";
+const LINK = "link-quiet"; // quiet links (JP, 2026-12-20)
 
 /** Where to go next: the graph, the node lists, review status and contributing. */
 export function NextLinks({ className = "" }: { className?: string }) {
   return (
-    <nav aria-label="Where to go next" className={`${className} flex flex-wrap items-center gap-x-6 gap-y-3 text-[15px]`}>
+    <nav aria-label="Where to go next" className={`${className} flex flex-wrap items-center gap-x-6 gap-y-3 text-sm`}>
       {/* No prefetch: /graph loads the whole graph (about 4 MB). */}
       <Link href="/graph" prefetch={false} className="rounded-md bg-forest px-4 py-2 font-medium text-paper hover:opacity-90">
         Explore the graph
@@ -162,6 +162,10 @@ export function NextLinks({ className = "" }: { className?: string }) {
       <Link href="/contribute" className={LINK}>
         Contribute
       </Link>
+      {/* The pipeline page, linked from About rather than the main menu (design review fix 8, 2026-12-20). */}
+      <Link href="/pipeline" className={LINK}>
+        How the pipeline works
+      </Link>
     </nav>
   );
 }
@@ -170,7 +174,7 @@ export function MethodsAndTools() {
   return (
     <details className="pt-5">
       <summary className="cursor-pointer type-h3 font-semibold">Methods and tools</summary>
-      <div className="mt-3 max-w-[36em] space-y-3 text-[15px] leading-relaxed text-ink/90 [&_a]:text-forest [&_a]:underline [&_a]:underline-offset-2">
+      <div className="mt-3 max-w-[36em] space-y-3 text-sm leading-relaxed text-ink/90 [&_a:hover]:text-forest [&_a:hover]:underline [&_a:focus-visible]:text-forest [&_a:focus-visible]:underline">
         <p>
           Pages are extracted and synthesized with Claude Code. The method is adapted from the{" "}
           <a href="https://github.com/oasisresearchlab/language-and-health-open-synthesis/blob/review-app-prototype/discourse-extraction/node-spec.md" target="_blank" rel="noopener noreferrer">
