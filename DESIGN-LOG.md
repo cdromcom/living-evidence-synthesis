@@ -30,7 +30,7 @@ the Synthesis canvas follows dark mode; sources only from 2023 onward; a hover c
 | Change | Why | Files |
 | --- | --- | --- |
 | Type scale up about 7%: caption 14 to 15 px, body 17 to 18, h2 24 to 26, title 28/32 to 30/36; Tailwind `text-xs`, `text-sm`, `text-base` mapped to 15, 16, 18 px; fixed pixel sizes replaced by the scale; measure 40 to 42 rem | JP: "things look small right now"; same ratios, so the hierarchy is unchanged | `app/globals.css`, many components |
-| Quiet links everywhere (`link-quiet`, `.prose-node a`): body colour, purple and underline on hover or focus; an "Underline links" switch in the footer for readers who want a visible cue | JP: underlined, coloured links look cluttered. The switch keeps links findable without hover (WCAG 1.4.1) | `app/globals.css`, `components/LinkStyleToggle.tsx`, `app/layout.tsx`, `components/Footer.tsx`, link classes across components |
+| Quiet links everywhere (`link-quiet`, `.prose-node a`): body colour, purple and underline on hover or focus; no underline switch (removed later the same day, see below) | JP: underlined, coloured links look cluttered | `app/globals.css`, link classes across components |
 | Quality and Prompts in the main menu; Pipeline linked from About and the footer | Review fix 8 | `components/Header.tsx`, `components/NavIcon.tsx`, `components/about/shared.tsx`, `components/Footer.tsx` |
 | Home chart: bars from 2023, zero bars for empty years, and a hover or focus card per bar listing that year's sources with links to their SRC pages; Escape closes it, a click pins it | JP's request; Tufte, even axis | `components/home/SourceYearsChart.tsx`, `components/home/home-data.ts` |
 | Quality table: level marks (○ ◐ ● –) beside the rating words, and a light wash of the accent purple that deepens with concern (none, 8%, 18%), with a legend | JP: no traffic-light colours in the 410 rows; explore subtle shades from the main palette | `components/EvidenceQualityTable.tsx` |
@@ -71,3 +71,19 @@ the Synthesis canvas follows dark mode; sources only from 2023 onward; a hover c
 - **High contrast:** test Windows high-contrast (forced colours) mode, where the type colours disappear and only the icons remain.
 - **Screenshots in dark mode:** dim the white PDF crops slightly so they don't glare.
 - **Touch:** check every control reaches 44 px on phones; the review form's verdict pills already do.
+
+## Follow-up, 2026-12-20 evening: source count and missing-value words
+
+| What | Change |
+| --- | --- |
+| Home charts disagreed (33 vs 32 sources) | There are 33 sources from 2023 on. SRC-058 (Zhang et al., mediation analysis) had `apaYear: "Not reported"`, so it fell out of the year chart. Its year (2026) and journal (JAMIA) come from its own OpenAlex check in `peerReviewNote`; its landing link is the arXiv page (2510.10762), since the journal DOI was not extracted. The year chart's total now counts sources without a year too. |
+| "Not reported" read as a value | 10 source pages had `doi: "Not reported"`, and 11 had a "https://doi.org/Not reported" link. `lib/apa.ts` and `SourceCredibility.tsx` now treat "Not reported" and "not available" as missing and only link a DOI that starts with "10.". |
+| Pipeline | `src_sections.py` drops those words before writing Properties, takes a missing year and venue from the OpenAlex note and then the citekey, and builds a DOI link only from a real DOI. `build-graph.mjs` warns about any SRC without a four-digit year. |
+
+## Follow-up, 2026-12-20 evening: toolbar, links and the pipeline page
+
+| What | Change | Files |
+| --- | --- | --- |
+| Cards/Table toggle | The toggle was a square box, taller than and out of line with the Sort menu. Type chips, the status and sort menus and the toggle are now all pills of one height (`h-9`). | `components/NodesExplorer.tsx` |
+| "Underline links" switch | Removed from the footer and everywhere else at JP's request ("I don't want it anywhere"). Links stay quiet: body colour, purple and underline on hover or focus. | `components/Footer.tsx`, `app/layout.tsx`, `app/globals.css`; `components/LinkStyleToggle.tsx` deleted |
+| Data pipeline page | The long Welcome.md section and its Mermaid diagram are replaced by three headline numbers and six stages to step through (click, or arrow keys). Each stage lists its steps with an icon for model, script or person, the tools named, and any loop back. Module Q sits below. Works in light and dark and on phones. | `app/pipeline/page.tsx`, `components/PipelineExplorer.tsx`, `lib/pipeline-stages.ts` |

@@ -61,19 +61,28 @@ export type ApaCitation = {
   url: string;
 };
 
+/** Words the extraction writes in place of a value it could not find ("Not reported", "not available"). */
+const MISSING = /^(not reported|not available|n\/a|na|none|unknown)?$/i;
+
+/** The value, or undefined when it is missing or one of the MISSING words (design review, 2026-12-20). */
+function given<T>(v: T | undefined): T | undefined {
+  return v === undefined || v === null || MISSING.test(String(v).trim()) ? undefined : v;
+}
+
 /** Builds an APA 7th-edition reference-list citation from a SRC node's extracted bibliographic extras. */
 export function formatApaCitation(node: Pick<GraphNode, "extras">): ApaCitation {
   const e = node.extras;
   const rawAuthors = e.apaAuthors as ApaAuthor[] | undefined;
   const title = e.apaTitle as string | undefined;
-  const container = e.apaContainer as string | undefined;
-  const year = e.apaYear as number | undefined;
-  const volume = e.apaVolume as string | undefined;
-  const issue = e.apaIssue as string | undefined;
-  const pages = e.apaPages as string | undefined;
-  const articleNumber = e.apaArticleNumber as string | undefined;
-  const doi = e.doi as string | undefined;
-  const landingUrl = e.apaLandingUrl as string | undefined;
+  const container = given(e.apaContainer as string | undefined);
+  const year = given(e.apaYear as number | string | undefined);
+  const volume = given(e.apaVolume as string | undefined);
+  const issue = given(e.apaIssue as string | undefined);
+  const pages = given(e.apaPages as string | undefined);
+  const articleNumber = given(e.apaArticleNumber as string | undefined);
+  const doi = [given(e.doi as string | undefined)].find((d) => d && /^10\./.test(String(d).trim()));
+  // "https://doi.org/Not reported" was written when the DOI was missing; drop a link that ends in a MISSING word.
+  const landingUrl = [given(e.apaLandingUrl as string | undefined)].find((u) => u && !/\/(not%20reported|not%20available|not reported|not available)$/i.test(String(u)));
 
   if (!title || !rawAuthors || rawAuthors.length === 0) {
     return { hasData: false, authors: "", year: "", title: "", container: "", volumeIssue: "", pages: "", url: "" };

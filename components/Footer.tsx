@@ -1,5 +1,4 @@
 import Link from "next/link";
-import LinkStyleToggle from "./LinkStyleToggle";
 
 const METHOD_SOURCE_URL =
   "https://github.com/oasisresearchlab/language-and-health-open-synthesis/tree/review-app-prototype/discourse-extraction";
@@ -26,7 +25,6 @@ export default function Footer() {
             be used for scientific peer review and evidence appraisal,
             published as a discourse graph.
           </p>
-          <LinkStyleToggle />
         </div>
 
         <nav aria-label="Footer" className="grid grid-flow-col grid-rows-3 gap-x-10 gap-y-1.5">

@@ -29,8 +29,8 @@ passes do not undo them. Where a rule and older notes disagree, this file wins; 
 - **Links are quiet** (JP, 2026-12-20: "a cleaner, subtle look"). In text they are the body colour with no
   underline; the purple and an underline appear on hover and keyboard focus. Use the `link-quiet` class (or rely on
   `.prose-node a` inside rendered node pages). Do not add `text-forest` or `underline` to a link.
-- Readers who want a visible cue turn on **Underline links** in the footer; it sets `data-links="underline"` on
-  `<html>` and is kept in `localStorage`. Any new link style has to respect that attribute.
+- There is no "Underline links" switch, in the footer or anywhere else (JP, 2026-12-20: "I don't want it anywhere").
+  Do not add one back.
 - Calls to action are buttons, not coloured links: `btn-quiet` for a secondary action, the filled purple button for
   the one primary action on a page.
 
@@ -77,3 +77,14 @@ passes do not undo them. Where a rule and older notes disagree, this file wins; 
 2. Tab through it: every control is reachable, visible on focus, and has a name.
 3. Search the diff for hex colours, `text-forest` on links, and pixel font sizes.
 4. Add a dated line to `DESIGN-LOG.md`.
+
+## Toolbars
+
+- Controls in one toolbar share a height and a shape: pills of `h-9` (chips, menus, segmented toggles such as
+  Cards/Table). A segmented toggle is a pill with pill segments inside, never a square box (JP, 2026-12-20).
+
+## The pipeline page
+
+- `/pipeline` is built from `lib/pipeline-stages.ts`, not from `vault/Welcome.md`. No Mermaid diagrams and no long
+  prose on the site (JP, 2026-12-20: "elegant, modern, interactive, condensed"). When the pipeline in
+  `vault/pipeline/skills/Skill.md` changes, update `lib/pipeline-stages.ts` in the same pull request.
