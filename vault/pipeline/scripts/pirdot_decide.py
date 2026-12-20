@@ -219,8 +219,12 @@ def write(tabs):
         todo = {k: v for k, v in mine.items() if k not in stale}
         if not todo: print(f'{t}: nothing to write'); continue
         add = [h for h in NEW_COLS if h not in head]
-        if add:   # header cells first, at the end of the row
-            start = len(head); rng = f"'{t}'!{SP.col(start)}1:{SP.col(start + len(add) - 1)}1"
+        if add:   # header cells first, at the end of the row; the grid gets the extra columns first, because a values write past the grid is refused
+            start = len(head)
+            grid = next(x['properties'] for x in sh.S.get(SP.API, params={'fields': 'sheets.properties(sheetId,title,gridProperties.columnCount)'}).json()['sheets'] if x['properties']['title'] == t)
+            short = start + len(add) - grid['gridProperties']['columnCount']
+            if short > 0: sh.batch([{'appendDimension': {'sheetId': grid['sheetId'], 'dimension': 'COLUMNS', 'length': short}}])
+            rng = f"'{t}'!{SP.col(start)}1:{SP.col(start + len(add) - 1)}1"
             r = sh.S.put(f"{SP.API}/values/{SP.quote(rng, safe='')}", params={'valueInputOption': 'RAW'}, json={'values': [add]}); r.raise_for_status()
             head = head + add; rows = [x + [''] * len(add) for x in rows]
         ix = G.index_by_key(head, rows, [cfg['key']])   # refuses the whole tab on a repeated key
