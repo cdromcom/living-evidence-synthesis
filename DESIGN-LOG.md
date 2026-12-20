@@ -77,5 +77,5 @@ the Synthesis canvas follows dark mode; sources only from 2023 onward; a hover c
 | What | Change |
 | --- | --- |
 | Home charts disagreed (33 vs 32 sources) | There are 33 sources from 2023 on. SRC-058 (Zhang et al., mediation analysis) had `apaYear: "Not reported"`, so it fell out of the year chart. Its year (2026) and journal (JAMIA) come from its own OpenAlex check in `peerReviewNote`; its landing link is the arXiv page (2510.10762), since the journal DOI was not extracted. The year chart's total now counts sources without a year too. |
-| "Not reported" read as a value | 11 source pages had `doi: "Not reported"`, and 10 had a "https://doi.org/Not reported" link. `lib/apa.ts` and `SourceCredibility.tsx` now treat "Not reported" and "not available" as missing and only link a DOI that starts with "10.". |
+| "Not reported" read as a value | 10 source pages had `doi: "Not reported"`, and 11 had a "https://doi.org/Not reported" link. `lib/apa.ts` and `SourceCredibility.tsx` now treat "Not reported" and "not available" as missing and only link a DOI that starts with "10.". |
 | Pipeline | `src_sections.py` drops those words before writing Properties, takes a missing year and venue from the OpenAlex note and then the citekey, and builds a DOI link only from a real DOI. `build-graph.mjs` warns about any SRC without a four-digit year. |
