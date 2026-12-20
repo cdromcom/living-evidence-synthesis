@@ -103,7 +103,7 @@ export default function NodesExplorer({
             onClick={() => toggleType(t)}
             aria-pressed={typeFilter.has(t)}
             title={NODE_TYPE_LABELS[t]}
-            className={`inline-flex items-center gap-1 rounded-full border px-3 py-1 text-xs font-semibold transition-colors ${
+            className={`inline-flex h-9 items-center gap-1 rounded-full border px-3 text-xs font-semibold transition-colors ${
               typeFilter.has(t)
                 ? "border-forest bg-forest text-paper"
                 : "border-border bg-card text-ink hover:bg-muted-surface"
@@ -118,7 +118,7 @@ export default function NodesExplorer({
           value={statusFilter}
           onChange={(e) => setStatusFilter(e.target.value)}
           aria-label="Filter by curation status"
-          className="rounded-full border border-border bg-card px-3 py-1 text-xs"
+          className="h-9 rounded-full border border-border bg-card px-3 text-xs"
         >
           <option value="all">All statuses</option>
           {statuses.map((s) => (
@@ -140,14 +140,14 @@ export default function NodesExplorer({
           </button>
         )}
         <div className="ml-auto flex items-center gap-2 text-xs">
-          <div role="group" aria-label="View" className="mr-2 inline-flex rounded-md border border-border p-0.5">
+          <div role="group" aria-label="View" className="inline-flex h-9 items-center gap-0.5 rounded-full border border-border bg-card p-0.5">
             {(["cards", "table"] as const).map((v) => (
               <button
                 key={v}
                 type="button"
                 aria-pressed={view === v}
                 onClick={() => setView(v)}
-                className={`inline-flex items-center gap-1.5 rounded px-2.5 py-1 text-xs font-medium ${
+                className={`inline-flex h-full items-center gap-1.5 rounded-full px-3 text-xs font-medium ${
                   view === v ? "bg-forest text-paper" : "text-muted-ink hover:text-ink"
                 }`}
               >
@@ -161,7 +161,7 @@ export default function NodesExplorer({
             id="nodes-sort"
             value={sortKey}
             onChange={(e) => setSortKey(e.target.value as SortKey)}
-            className="rounded-full border border-border bg-card px-3 py-1 text-xs"
+            className="h-9 rounded-full border border-border bg-card px-3 text-xs"
           >
             <option value="degree">Sort: Connections</option>
             <option value="title">Sort: Title</option>

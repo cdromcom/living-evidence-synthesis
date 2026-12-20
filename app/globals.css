@@ -449,8 +449,7 @@ h6 {
 
 /* Every link reads as body text until pointed at (JP, 2026-12-20: "a cleaner, subtle look";
    too many coloured, underlined links look cluttered). Hover and keyboard focus show the
-   purple and an underline; html[data-links="underline"] (Settings, ThemeToggle) underlines
-   links for readers who want a visible cue. */
+   purple and an underline. There is no switch for underlined links (JP removed it, 2026-12-20). */
 .prose-node a {
   color: inherit;
   text-decoration: none;
@@ -1885,14 +1884,6 @@ body:has(main.graph-page) > footer { display: none; }
   text-decoration: underline;
   text-underline-offset: 0.2em;
 }
-/* Opt-in visible cue for links (Settings: "Underline links"), for readers who cannot rely on hover. */
-:root[data-links="underline"] .link-quiet,
-:root[data-links="underline"] .prose-node a {
-  text-decoration: underline;
-  text-decoration-color: color-mix(in srgb, currentColor 45%, transparent);
-  text-underline-offset: 0.2em;
-}
-
 /* A quiet secondary button: bordered pill, no fill. */
 .btn-quiet {
   display: inline-flex;
