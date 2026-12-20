@@ -5,8 +5,9 @@
 # Living Evidence Synthesis (LIVES): AI-assisted Appraisal of Research
 
 A discourse-graph explorer built from the `living-synthesis` Obsidian vault
-(913 nodes in the 2026-12-07 corpus: 50 Questions, 184 Claims, 410 Evidence,
-233 Caveats and 36 Sources), styled after the
+(876 nodes since 2026-12-20: 48 Questions, 177 Claims, 397 Evidence,
+221 Caveats and 33 Sources, after the 37 pages drawn from pre-2023 sources moved to
+`vault/sysrev/dgraph/archive/pre-2023/`; 913 in the 2026-12-07 corpus), styled after the
 oasisresearchlab `language-and-health-open-synthesis` reference site
 (Cream + Forest design system) and following its `discourse-extraction`
 node spec/methodology.

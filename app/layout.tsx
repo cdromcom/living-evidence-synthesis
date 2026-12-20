@@ -21,6 +21,7 @@ const NO_FLASH_THEME_SCRIPT = `
     var stored = localStorage.getItem("theme");
     var theme = stored || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
     document.documentElement.setAttribute("data-theme", theme);
+    if (localStorage.getItem("links") === "underline") document.documentElement.setAttribute("data-links", "underline");
   } catch (e) {}
 })();
 `;

@@ -476,6 +476,9 @@ const nodes = rawNodes.map((n) => {
 
   const extras = {};
   if (fm.TruthValue !== undefined) extras.truthValue = fm.TruthValue;
+  // Who set Weighted Evidence. Without it the 0.5 that every claim starts at is a default, not a rating,
+  // and the site shows "Not rated yet" (design review fix 5, 2026-12-20).
+  if (fm.TruthValueRatedBy) extras.truthValueRatedBy = String(fm.TruthValueRatedBy);
   if (fm.type !== undefined) extras.caveatType = fm.type; // author-stated | inferred
   if (fm.severity !== undefined) extras.severity = fm.severity;
   if (fm.appraisal_overall !== undefined)
@@ -568,6 +571,33 @@ if (vanished.length) {
 }
 
 fs.mkdirSync(path.dirname(OUT), { recursive: true });
+// Hand-written pages that cite node IDs go stale when a paper is extracted again and its nodes
+// get new IDs (design review fix 1, 2026-12-20). Name every cited ID that is no longer a node;
+// the site opens a "retired node" page for it, but the text around it may no longer be true.
+{
+  const current = new Set(nodes.map((n) => n.id));
+  for (const rel of ["app/narratives/page.tsx", "lib/promptTactics.ts"]) {
+    const f = path.join(process.cwd(), rel);
+    if (!fs.existsSync(f)) continue;
+    const cited = [...new Set(fs.readFileSync(f, "utf8").match(/\b(?:QUE|CLM|EVD|CVT|SRC)-\d{3}\b/g) ?? [])];
+    const gone = cited.filter((id) => !current.has(id));
+    if (gone.length) console.warn(`WARNING: ${rel} cites ${gone.length} of ${cited.length} node IDs that are retired: ${gone.join(", ")}`);
+  }
+}
+
+// The review covers studies published from 2023 on (JP, 2026-12-20; REVIEW_START_YEAR in
+// lib/data-shared.ts). A source from an earlier year must not reach the site, so the build stops
+// and names it rather than publishing it: move the SRC page and every node drawn only from it to
+// vault/sysrev/dgraph/archive/pre-2023/ (see DESIGN-LOG.md, 2026-12-20, for the first such move).
+const REVIEW_START_YEAR = 2023;
+const preStart = nodes.filter((n) => n.type === "SRC" && /^\d{4}/.test(String(n.extras.apaYear ?? "")) && parseInt(String(n.extras.apaYear), 10) < REVIEW_START_YEAR);
+if (preStart.length && !process.env.ALLOW_PRE_2023) {
+  console.error(`ERROR: ${preStart.length} source(s) published before ${REVIEW_START_YEAR}, outside the review:`);
+  for (const n of preStart) console.error(`  ${n.id}  ${n.extras.apaYear}  ${n.filename}`);
+  console.error("Move them, and the EVD, CVT, CLM and QUE pages drawn only from them, to vault/sysrev/dgraph/archive/pre-2023/. Nothing was written.");
+  process.exit(1);
+}
+
 fs.writeFileSync(OUT, JSON.stringify({ nodes, edges }, null, 2));
 const sortedMap = Object.fromEntries(Object.entries(idMap).sort(([a], [b]) => a.localeCompare(b)));
 fs.writeFileSync(ID_MAP, JSON.stringify(sortedMap, null, 2) + "\n");
@@ -607,8 +637,11 @@ if (fs.existsSync(LABELS_SRC)) {
   const papers = {};
   let shotsCopied = 0;
   let shotsMissing = 0;
+  // Only papers that are a source in the graph: a paper moved to the archive (for example a pre-2023 source) keeps its provenance in the vault but not on the site (2026-12-20).
+  const srcCitekeys = new Set(nodes.filter((n) => n.type === "SRC").map((n) => n.extras.citekey));
   for (const [key, p] of Object.entries(source?.papers ?? {})) {
     if (!SAFE.test(key) || !p || typeof p !== "object") continue;
+    if (!srcCitekeys.has(key)) continue;
     const signals = {};
     for (const [sid, s] of Object.entries(p.signals ?? {})) {
       if (!s || typeof s !== "object") continue;

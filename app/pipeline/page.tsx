@@ -44,7 +44,7 @@ export default function PipelinePage() {
         <p className="mt-6 text-sm text-muted-ink">
           The pipeline description is not available in this build of the
           site. See the{" "}
-          <Link href="/about" className="text-forest">
+          <Link href="/about" className="link-quiet">
             About page
           </Link>{" "}
           for the method.

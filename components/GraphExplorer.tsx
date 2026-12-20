@@ -1395,6 +1395,10 @@ export default function GraphExplorer({
           linkDirectionalArrowRelPos={1}
           width={graphWidth || undefined}
           height={graphHeight}
+          // Lay most of the graph out before the first frame (warmupTicks) so it opens close to
+          // settled instead of drifting for seconds (design review fix 12, 2026-12-20); it still
+          // fits to view once the engine stops.
+          warmupTicks={80}
           cooldownTicks={100}
           backgroundColor="rgba(0,0,0,0)"
         />

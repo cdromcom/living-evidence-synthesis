@@ -3,7 +3,8 @@ import { ALL_NODES } from "@/lib/data";
 
 import { SITE_URL } from "@/lib/site";
 
-const PAGES = ["", "/graph", "/synthesis", "/narratives", "/nodes", "/quality", "/prompts", "/review", "/contribute", "/pipeline", "/about"];
+// /narratives is unlisted until its essays are rebuilt from current nodes (2026-12-20).
+const PAGES = ["", "/graph", "/synthesis", "/nodes", "/quality", "/prompts", "/review", "/contribute", "/pipeline", "/about"];
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [

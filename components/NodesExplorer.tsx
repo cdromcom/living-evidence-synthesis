@@ -33,12 +33,15 @@ export default function NodesExplorer({
   const searchParams = useSearchParams();
   const initialType = searchParams.get("type") as NodeType | null;
 
-  const [query, setQuery] = useState("");
+  // ?q= pre-fills the search (the 404 page's search box sends it; 2026-12-20).
+  const [query, setQuery] = useState(searchParams.get("q") ?? "");
   const [typeFilter, setTypeFilter] = useState<Set<NodeType>>(
     new Set(initialType ? [initialType] : [])
   );
   const [statusFilter, setStatusFilter] = useState<string>("all");
-  const [sortKey, setSortKey] = useState<SortKey>("title");
+  // Most connected first (design review quick win, 2026-12-20): alphabetical order put
+  // near-duplicate titles side by side and buried the hub nodes.
+  const [sortKey, setSortKey] = useState<SortKey>("degree");
   const [view, setView] = useState<"cards" | "table">("cards");
 
   const fuse = useMemo(
@@ -160,8 +163,8 @@ export default function NodesExplorer({
             onChange={(e) => setSortKey(e.target.value as SortKey)}
             className="rounded-full border border-border bg-card px-3 py-1 text-xs"
           >
-            <option value="title">Sort: Title</option>
             <option value="degree">Sort: Connections</option>
+            <option value="title">Sort: Title</option>
             <option value="updated">Sort: Updated</option>
           </select>
         </div>
@@ -186,7 +189,7 @@ export default function NodesExplorer({
                   <td className="p-3 align-top"><NodeTypeBadge type={n.type} /></td>
                   <td className="mono p-3 align-top text-xs text-muted-ink whitespace-nowrap">{n.id}</td>
                   <td className="p-3 align-top">
-                    <Link href={`/nodes/${n.id}`} className="hover:text-forest">{n.shortLabel}</Link>
+                    <Link href={`/nodes/${n.id}`} className="line-clamp-2 hover:text-forest" title={n.title}>{n.title}</Link>
                   </td>
                   <td className="p-3 align-top"><StatusBadge status={n.curationStatus} /></td>
                   <td className="mono p-3 text-right align-top text-xs">{degrees[n.id]}</td>
@@ -207,7 +210,8 @@ export default function NodesExplorer({
                 <NodeTypeBadge type={n.type} />
                 <span className="mono text-xs text-muted-ink" title={`${NODE_TYPE_LABELS[n.type]} node ${n.id}`}>{n.id}</span>
               </div>
-              <p className="font-medium leading-normal">{n.shortLabel}</p>
+              {/* Full title, cut by CSS after two lines rather than at a fixed character count (2026-12-20). */}
+              <p className="line-clamp-2 font-medium leading-normal" title={n.title}>{n.title}</p>
               <div className="mt-auto flex items-center justify-between pt-3">
                 <StatusBadge status={n.curationStatus} />
                 <span className="text-xs text-muted-ink">

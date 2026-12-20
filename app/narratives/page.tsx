@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 
 export const metadata = {
+  robots: { index: false },
   title: "Narratives | Living Evidence Synthesis",
   description:
     "Narrative walk-throughs of the evidence on LLMs for scientific peer review.",
@@ -11,7 +12,7 @@ function N({ id, children }: { id: string; children: ReactNode }) {
   return (
     <Link
       href={`/nodes/${id}`}
-      className="text-forest"
+      className="link-quiet"
     >
       {children}
     </Link>
@@ -24,10 +25,17 @@ export default function NarrativesPage() {
       <h1 className="type-title font-semibold">Narratives</h1>
       <p className="mt-1 text-sm text-muted-ink">
         Linear readings composed from the graph. Entry into this corpus is
-        normally non-linear; you can explore <Link className="text-forest" href="/graph" prefetch={false}>the graph</Link> or{" "}
-        <Link className="text-forest" href="/nodes">browse nodes</Link> directly.
+        normally non-linear; you can explore <Link className="link-quiet" href="/graph" prefetch={false}>the graph</Link> or{" "}
+        <Link className="link-quiet" href="/nodes">browse nodes</Link> directly.
         These essays instead walk through three of its strongest cross-cutting
         findings, citing through to the underlying nodes at every step.
+      </p>
+      {/* Design review fix 1 (2026-12-20): every node these essays cite was retired when the corpus was
+          extracted again, so the page is unlisted and says so; its links open each retired node's page. */}
+      <p role="note" className="mt-4 rounded-lg border border-border bg-muted-surface px-4 py-3 text-sm text-muted-ink">
+        Written for an earlier version of the graph. The nodes these essays cite have since been retired, so each link
+        opens a short page about the old node, with the closest current nodes. The essays will be rebuilt from the
+        current nodes.
       </p>
 
       <article className="prose-node mt-10">

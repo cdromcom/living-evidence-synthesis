@@ -755,7 +755,41 @@ function takeQuoteCallouts(html: string, quotes: string[]): string {
  * written after it is dropped, except the word "(refutes)" on an evidence item
  * that refutes its claim. The vault files are not changed.
  */
+/**
+ * A question page lists its claims under "## Supported By" and "## Refuted By". When one of
+ * the two has claims and the other says only "None recorded", the empty one is dropped, so a
+ * reader never sees "Supported By: None recorded" above three claims that answer the question
+ * (design review fix 2, 2026-12-20). When neither has a claim, one plain line says so.
+ */
+function dropEmptyStanceSections(md: string): string {
+  // Each paper on a shared question page has its own pair: "## Supported By" / "## Refuted By" for
+  // the first paper and "#### Supported By (Author 2025)" / "#### Refuted By (Author 2025)" for the
+  // papers under "### Also asked in". A block runs to the next heading of any level or the AI-use note.
+  const re = /^(##|####) (Supported|Refuted) By( \([^)\n]*\))?[ \t]*\n([\s\S]*?)(?=^#{1,6} |^> \[!info\]- AI use|$(?![\s\S]))/gm;
+  type Block = { full: string; kind: string; level: string; suffix: string; has: boolean };
+  const pairs = new Map<string, Block[]>();
+  for (const m of md.matchAll(re)) {
+    const blk: Block = { full: m[0], level: m[1], kind: m[2], suffix: m[3] ?? "", has: /\]\(\/nodes\/CLM-\d+/.test(m[4]) };
+    const key = `${m[1]}${m[3] ?? ""}`;
+    pairs.set(key, [...(pairs.get(key) ?? []), blk]);
+  }
+  let out = md;
+  for (const blocks of pairs.values()) {
+    const sup = blocks.find((x) => x.kind === "Supported");
+    const ref = blocks.find((x) => x.kind === "Refuted");
+    if (sup && ref && !sup.has && ref.has) out = out.replace(sup.full, "");
+    else if (sup && ref && sup.has && !ref.has) out = out.replace(ref.full, "");
+    else if (sup && ref && !sup.has && !ref.has) {
+      out = out.replace(ref.full, "").replace(sup.full, `${sup.level} Supported By${sup.suffix}\n\nNo claim answers this question yet.\n\n`);
+    } else if (sup && !ref && !sup.has) {
+      out = out.replace(sup.full, `${sup.level} Supported By${sup.suffix}\n\nNo claim answers this question yet.\n\n`);
+    } else if (ref && !sup && !ref.has) out = out.replace(ref.full, "");
+  }
+  return out;
+}
+
 function simplifyQuestionMarkdown(md: string): string {
+  md = dropEmptyStanceSections(md);
   const lines = md.split("\n");
   // An H3 block runs to the next H2 or H3; its H4s ("Also stated as: ...") go with it.
   const cut = (re: RegExp): string[] => {

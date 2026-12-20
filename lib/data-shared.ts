@@ -39,6 +39,13 @@ export type GraphEdge = {
 
 export const NODE_TYPE_ORDER: NodeType[] = ["QUE", "CLM", "EVD", "CVT", "SRC"];
 
+/**
+ * The review covers studies published from this year on (JP, 2026-12-20). Sources from
+ * earlier years are not cited anywhere on the site; build-graph.mjs leaves them out and
+ * the home chart starts here.
+ */
+export const REVIEW_START_YEAR = 2023;
+
 // Lives in lib/ui.ts so client components can use it without importing the graph data.
 export { NODE_TYPE_LABELS } from "./ui";
 

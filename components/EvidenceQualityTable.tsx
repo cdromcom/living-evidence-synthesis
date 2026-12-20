@@ -20,6 +20,22 @@ function cellText(cell: Cell): string {
   return cell ? cell.text : "—";
 }
 
+// A colour-free level mark before each rating (JP, 2026-12-20: no traffic-light colours in the
+// 410 rows). More fill means more concern, so a column's pattern shows at a glance in light and
+// dark mode, for colour-blind readers, and in print. Screen readers get the text only.
+const TONE_MARK: Record<Tone, string> = { green: "○", gold: "◐", red: "●", gray: "–" };
+function RatingCell({ cell }: { cell: Cell }) {
+  if (!cell) return <span className="text-muted-ink">—</span>;
+  return (
+    <span className="inline-flex items-baseline gap-1.5">
+      <span aria-hidden className="w-3 shrink-0 text-center text-muted-ink">
+        {TONE_MARK[cell.tone]}
+      </span>
+      <span>{cell.text}</span>
+    </span>
+  );
+}
+
 // Rank a cell's underlying judgment from best to worst so sorting a signal
 // column clusters green→gold→red, with "no data" always last, the same
 // good→bad ordering the color coding used to carry, just expressed as a
@@ -256,7 +272,13 @@ export default function EvidenceQualityTable({
         </div>
       )}
 
-      <div className="mt-4 overflow-x-auto" tabIndex={0} role="region" aria-label="Evidence quality table">
+      <p className="mt-4 flex flex-wrap gap-x-5 gap-y-1 text-xs text-muted-ink" aria-hidden>
+        <span>○ low concern</span>
+        <span>◐ some concern</span>
+        <span>● high concern</span>
+        <span>– not addressed or not applicable</span>
+      </p>
+      <div className="mt-2 overflow-x-auto" tabIndex={0} role="region" aria-label="Evidence quality table">
         <table className="w-full min-w-[720px] border-collapse text-sm">
           <caption className="sr-only">Evidence quality signals by evidence node</caption>
           <thead>
@@ -301,14 +323,14 @@ export default function EvidenceQualityTable({
             {sorted.map((row) => (
               <tr key={row.evdId} className="border-b border-border align-top">
                 <td className="max-w-[28ch] py-2 pr-4">
-                  <Link href={`/nodes/${row.evdId}`} className="text-forest hover:underline">
+                  <Link href={`/nodes/${row.evdId}`} className="link-quiet">
                     {row.evdTitle}
                   </Link>
                 </td>
                 {showSource && (
                   <td className="py-2 pr-4">
                     {row.srcId ? (
-                      <Link href={`/nodes/${row.srcId}`} className="text-forest hover:underline">
+                      <Link href={`/nodes/${row.srcId}`} className="link-quiet">
                         {row.srcId}
                       </Link>
                     ) : (
@@ -318,7 +340,7 @@ export default function EvidenceQualityTable({
                 )}
                 {columns.map((c) => (
                   <td key={c.id} className="py-2 pr-4 text-ink/90">
-                    {cellText(row.values[c.id])}
+                    <RatingCell cell={row.values[c.id]} />
                   </td>
                 ))}
               </tr>

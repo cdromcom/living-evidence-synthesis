@@ -135,7 +135,7 @@ export default function MiniGraph({ nodes, edges }: { nodes: ExampleNode[]; edge
         <span
           key={t}
           aria-hidden
-          className="pointer-events-none absolute top-0 flex -translate-x-1/2 -translate-y-full items-center gap-1 whitespace-nowrap pb-1 text-[13px] text-muted-ink"
+          className="pointer-events-none absolute top-0 flex -translate-x-1/2 -translate-y-full items-center gap-1 whitespace-nowrap pb-1 text-xs text-muted-ink"
           style={{ left: `${(COL_X[t] / W) * 100}%` }}
         >
           <span style={{ color: NODE_TYPE_ICON_VAR[t] }} className="inline-flex">
@@ -148,7 +148,7 @@ export default function MiniGraph({ nodes, edges }: { nodes: ExampleNode[]; edge
         <a
           href={`/nodes/${source.id}`}
           aria-label={`Source ${source.id}: ${source.title}`}
-          className="absolute flex -translate-y-1/2 items-center gap-1 whitespace-nowrap bg-paper px-1.5 text-[13px] text-muted-ink hover:text-ink hover:underline"
+          className="absolute flex -translate-y-1/2 items-center gap-1 whitespace-nowrap bg-paper px-1.5 text-xs text-muted-ink hover:text-ink hover:underline"
           style={{ left: `${((FX + 14) / W) * 100}%`, top: `${((H - FY) / H) * 100}%` }}
         >
           <span style={{ color: NODE_TYPE_ICON_VAR.SRC }} className="inline-flex">
@@ -161,7 +161,7 @@ export default function MiniGraph({ nodes, edges }: { nodes: ExampleNode[]; edge
       {act && (
         <div
           role="status"
-          className="pointer-events-none absolute z-10 w-[min(18rem,80vw)] rounded-md border border-border bg-card px-3 py-2 text-[13px] leading-snug shadow-sm"
+          className="pointer-events-none absolute z-10 w-[min(18rem,80vw)] rounded-md border border-border bg-card px-3 py-2 text-xs leading-snug shadow-sm"
           style={{
             left: `${(act.x / W) * 100}%`,
             top: `${(act.y / H) * 100}%`,

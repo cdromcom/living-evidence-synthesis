@@ -12,6 +12,10 @@ import { RAIL_TABLE_IDS, renderMarkdown, splitRailTables, type RailTable } from 
 import NodeLayout from "@/components/NodeLayout";
 import NodeTypeBadge from "@/components/NodeTypeBadge";
 import StatusBadge from "@/components/StatusBadge";
+import LiveNodeStatus from "@/components/LiveNodeStatus";
+import KeyResultStat from "@/components/KeyResultStat";
+import ClaimResultsPlot, { type ClaimResultRow } from "@/components/ClaimResultsPlot";
+import { extractKeyResult } from "@/lib/keyResult";
 import LinkedNodes from "@/components/LinkedNodes";
 import NodePageShortcuts from "@/components/NodePageShortcuts";
 import AboutNode from "@/components/AboutNode";
@@ -26,9 +30,12 @@ import PromptDetail from "@/components/PromptDetail";
 import { promptBlockHtml } from "@/lib/promptBlock";
 import ClaimTruthValue from "@/components/ClaimTruthValue";
 import CaveatMeta from "@/components/CaveatMeta";
+import RetiredNodePage from "@/components/RetiredNodePage";
+import { RETIRED_NODES, getRetiredNode } from "@/lib/retired";
 
 export function generateStaticParams() {
-  return ALL_NODES.map((n) => ({ id: n.id }));
+  // Retired IDs get a page too, so old links and old review verdicts never open a 404 (design review fix 1, 2026-12-20).
+  return [...ALL_NODES.map((n) => ({ id: n.id })), ...RETIRED_NODES.map((r) => ({ id: r.id }))];
 }
 
 export async function generateMetadata({
@@ -38,7 +45,12 @@ export async function generateMetadata({
 }) {
   const { id } = await params;
   const node = getNodeById(id);
-  if (!node) return { title: "Node not found" };
+  if (!node) {
+    const retired = getRetiredNode(id);
+    return retired
+      ? { title: `${id} (retired): ${retired.title}`, robots: { index: false } }
+      : { title: "Node not found" };
+  }
   const titleText =
     node.type === "SRC" && typeof node.extras.apaTitle === "string" && node.extras.apaTitle
       ? (node.extras.apaTitle as string)
@@ -71,9 +83,26 @@ export default async function NodeDetailPage({
 }) {
   const { id } = await params;
   const node = getNodeById(id);
-  if (!node) notFound();
+  if (!node) {
+    const retired = getRetiredNode(id);
+    if (retired) return <RetiredNodePage retired={retired} />;
+    notFound();
+  }
 
   const inbound = getInboundEdges(node.id);
+  // Headline numbers (design review fix 6, 2026-12-20): an evidence page's own result, and on a
+  // claim page every supporting or refuting evidence item's result on one axis.
+  const keyResult = node.type === "EVD" ? extractKeyResult(node.bodyMarkdown) : null;
+  const claimRows: ClaimResultRow[] =
+    node.type === "CLM"
+      ? inbound
+          .filter((e) => (e.type === "supports" || e.type === "refutes") && e.from.startsWith("EVD-"))
+          .flatMap((e) => {
+            const evd = getNodeById(e.from);
+            const result = evd ? extractKeyResult(evd.bodyMarkdown) : null;
+            return evd && result ? [{ id: evd.id, title: evd.title, stance: e.type as "supports" | "refutes", result }] : [];
+          })
+      : [];
   const outbound = getOutboundEdges(node.id);
   // EVD pages show their parent paper's prompts; SRC pages show their own.
   const promptSourceId = node.type === "EVD" ? getParentSource(node.id)?.id ?? null : null;
@@ -153,6 +182,7 @@ export default async function NodeDetailPage({
     "peerReviewUrl",
     "citekey",
     "truthValue",
+    "truthValueRatedBy",
     "caveatType",
     "severity",
     "rating",
@@ -201,6 +231,7 @@ export default async function NodeDetailPage({
       <div className="mb-2 flex flex-wrap items-center gap-2">
         <NodeTypeBadge type={node.type} id={node.id} />
         <StatusBadge status={node.curationStatus} />
+        <LiveNodeStatus nodeId={node.id} />
         {typeof rating === "number" && (
           <span
             title="Curator-assigned rating"
@@ -214,11 +245,16 @@ export default async function NodeDetailPage({
         {displayTitle}
       </h1>
 
-      {typeof truthValue === "number" && (
+      {node.type === "CLM" && (
         <div className="mt-3">
-          <ClaimTruthValue value={truthValue} />
+          <ClaimTruthValue
+            value={typeof truthValue === "number" ? truthValue : null}
+            ratedBy={typeof node.extras.truthValueRatedBy === "string" ? node.extras.truthValueRatedBy : null}
+          />
         </div>
       )}
+      {keyResult && <KeyResultStat result={keyResult} />}
+      {claimRows.length > 0 && <ClaimResultsPlot rows={claimRows} />}
       <CaveatMeta severity={caveatSeverity} caveatType={caveatType} />
 
       {/* Quality signals only for sources and evidence (JP, 2026-12-07): a claim, caveat or question can span several papers, so one paper's signals do not describe it. */}

@@ -16,7 +16,7 @@ const STEPS = [
           href="https://github.com/oasisresearchlab/language-and-health-open-synthesis/blob/review-app-prototype/discourse-extraction/node-spec.md"
           target="_blank"
           rel="noreferrer"
-          className="text-forest"
+          className="link-quiet"
         >
           discourse-extraction node spec
         </a>
@@ -61,7 +61,7 @@ const STEPS = [
         <code>ReadyForInternal</code>. This propose-then-commit step is
         required; nothing is treated as reviewed until a human has made that
         call. (For accuracy checks on already-published nodes, use the live{" "}
-        <a href="/review" className="text-forest">
+        <a href="/review" className="link-quiet">
           review
         </a>{" "}
         layer instead. Sign in and leave a verdict on any node’s page.)
@@ -88,10 +88,12 @@ export default function ContributePage() {
           Add a node to the graph
         </h1>
         <p className="max-w-[36em] text-muted-ink">
-          Sign in with GitHub, draft a node below, and we’ll fork this
-          repo into your account and commit your draft on a branch for you.
-          You review and open the pull request yourself on GitHub; nothing
-          is published without that final click.
+          Adding a node uses your GitHub account, because it ends in a pull
+          request: sign in with GitHub in the box below, draft the node, and
+          we’ll fork this repo into your account and commit your draft on a
+          branch. You review and open the pull request yourself; nothing is
+          published without that final click. (Reviewing existing nodes uses
+          the emailed sign-in code instead, from any node page.)
         </p>
       </header>
 
@@ -127,7 +129,7 @@ export default function ContributePage() {
           href="https://github.com/oasisresearchlab/language-and-health-open-synthesis/tree/review-app-prototype"
           target="_blank"
           rel="noreferrer"
-          className="text-forest"
+          className="link-quiet"
         >
           oasisresearchlab/language-and-health-open-synthesis
         </a>{" "}

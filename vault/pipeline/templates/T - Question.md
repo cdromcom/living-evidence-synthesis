@@ -73,6 +73,6 @@ answers_RQ: # primary only: the PIRD-OT letters of the overarching question that
 
 > [!info] Claims that refute this question, with the evidence under each claim (drafted from the paper; verify before citing)
 
-None recorded. No claim of this paper refutes this question.
+- [[sysrev/dgraph/claims/CLM - <claim>|CLM <draftID> - <claim>]]
 
-<!-- Leave out "Also stated as" when the paper words the question once. The link to the overarching question is the overarchingRQ property only: the site drops an "Overarching Question" subsection, so do not add one. On the site the Question section becomes tabs (Question, Original Quote, Original Screenshot), and the claim links under Supported By and Refuted By show without their reasons. Known gap (2026-12-13): build-graph.mjs reads CLM to QUE links only from a "### Supporting Claims" section, so these links are not yet edges in the site graph. -->
+<!-- Leave out "Also stated as" when the paper words the question once. The link to the overarching question is the overarchingRQ property only: the site drops an "Overarching Question" subsection, so do not add one. On the site the Question section becomes tabs (Question, Original Quote, Original Screenshot), and the claim links under Supported By and Refuted By show without their reasons. Leave out a stance section that has no claims when the other one has claims: never write "None recorded" under one heading while the other lists claims, because the page then reads as unanswered (design review fix 2, 2026-12-20). With no claim either way, keep only "## Supported By" with the line "No claim from this paper answers this question yet." build-graph.mjs reads both headings as CLM to QUE edges (supports, refutes). -->

@@ -1,6 +1,6 @@
 // Server-only figures for the homepage.
 // Everything here is counted from the graph build; nothing is typed in by hand.
-import { ALL_EDGES, ALL_NODES, getBestSupportedClaims, getCounts, getNodeById, type NodeType } from "@/lib/data";
+import { ALL_EDGES, ALL_NODES, REVIEW_START_YEAR, getBestSupportedClaims, getCounts, getNodeById, type NodeType } from "@/lib/data";
 
 // The project's overarching research question: the `overarchingRQ` frontmatter
 // field on all 50 QUE files in the vault (sysrev/dgraph/questions/*.md). The
@@ -18,17 +18,40 @@ function countLinks(from: NodeType, type: string, to: NodeType): number {
   return n;
 }
 
-/** Sources by publication year (the APA year on each SRC node). */
-function sourcesByYear(): { year: string; sources: number }[] {
-  const byYear = new Map<string, number>();
+export type YearSource = { id: string; title: string; label: string };
+export type YearRow = { year: string; sources: number; items: YearSource[] };
+
+/**
+ * Sources by publication year (the APA year on each SRC node), from REVIEW_START_YEAR to the
+ * latest year, with a zero bar for a year that has no source so the time axis stays even.
+ * Each row carries its sources so the bar's hover card can list and link them (JP, 2026-12-20).
+ */
+function sourcesByYear(): { rows: YearRow[]; undated: YearSource[] } {
+  const byYear = new Map<number, YearSource[]>();
+  const undated: YearSource[] = [];
   for (const n of ALL_NODES) {
     if (n.type !== "SRC") continue;
-    const y = String(n.extras.apaYear ?? "Not reported");
-    byYear.set(y, (byYear.get(y) ?? 0) + 1);
+    const title = typeof n.extras.apaTitle === "string" && n.extras.apaTitle ? (n.extras.apaTitle as string) : n.title;
+    const authors = Array.isArray(n.extras.apaAuthors) ? (n.extras.apaAuthors as { family?: string }[]) : [];
+    const first = authors[0]?.family?.trim() ?? "";
+    const y = parseInt(String(n.extras.apaYear ?? ""), 10);
+    const label = !first ? n.id : authors.length === 1 ? first : authors.length === 2 ? `${first} and ${authors[1]?.family ?? ""}` : `${first} et al.`;
+    const item: YearSource = { id: n.id, title, label };
+    if (Number.isNaN(y)) {
+      undated.push(item);
+      continue;
+    }
+    if (y < REVIEW_START_YEAR) continue; // outside the review's scope; such nodes should not be in the graph at all
+    byYear.set(y, [...(byYear.get(y) ?? []), item]);
   }
-  return Array.from(byYear.entries())
-    .map(([year, sources]) => ({ year, sources }))
-    .sort((a, b) => a.year.localeCompare(b.year));
+  const years = [...byYear.keys()];
+  const last = years.length ? Math.max(...years) : REVIEW_START_YEAR;
+  const rows: YearRow[] = [];
+  for (let y = REVIEW_START_YEAR; y <= last; y++) {
+    const items = (byYear.get(y) ?? []).sort((a, b) => a.title.localeCompare(b.title));
+    rows.push({ year: String(y), sources: items.length, items });
+  }
+  return { rows, undated };
 }
 
 export function getHomeData() {

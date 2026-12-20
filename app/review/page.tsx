@@ -30,16 +30,20 @@ export default function ReviewPage() {
           Live review submissions
         </h2>
         <p className="mt-1 max-w-[36em] text-sm text-muted-ink">
-          The seven verdicts on every node’s review form: the spec’s five states
-          plus two graded Edit states. Click one to filter the reviews.
+          The verdicts on every node’s review form, from correct to wrong, then
+          missing and not applicable. Click one to filter the reviews.
         </p>
         <LiveReviewPanel />
       </section>
 
       <section className="mt-10">
         <h2 className="type-h2 font-semibold text-ink">
-          Curation status by node type
+          Draft status in the vault, by node type
         </h2>
+        <p className="mt-1 max-w-[36em] text-sm text-muted-ink">
+          Each node’s status as written in the vault at the last export. A verdict saved on this site does not change
+          it until the vault is updated; the live count is under “Human-checked so far” above, once you sign in.
+        </p>
         <div className="mt-3 overflow-x-auto rounded-lg border border-border" tabIndex={0} role="region" aria-label="Curation status table">
           <table className="w-full min-w-[560px] border-collapse text-sm">
             <caption className="sr-only">Number of nodes by type and curation status</caption>
