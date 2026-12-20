@@ -49,10 +49,8 @@ export default function NodesExplorer({
     [nodes]
   );
 
-  const statuses = useMemo(
-    () => Array.from(new Set(nodes.map((n) => n.curationStatus))).sort(),
-    [nodes]
-  );
+  // Fixed, short labels (JP, 2026-12-20), so the menu stays narrow and the toolbar lines up.
+  const statuses = ["AI draft", "Human validated"];
 
   const filtered = useMemo(() => {
     let list = query.trim() ? fuse.search(query).map((r) => r.item) : nodes;

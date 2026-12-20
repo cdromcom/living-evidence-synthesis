@@ -47,8 +47,8 @@ export const GRAPH_SELECT_NODE_EVENT = "graph:select-node";
 
 /** Curation status -> a stable visual family (draft vs. reviewed vs. other). */
 export function curationStatusTone(status: string): "draft" | "reviewed" | "other" {
-  if (status === "Initial AI draft") return "draft";
-  if (status === "Reviewed") return "reviewed";
+  if (status === "AI draft") return "draft";
+  if (status === "Human validated") return "reviewed";
   return "other";
 }
 

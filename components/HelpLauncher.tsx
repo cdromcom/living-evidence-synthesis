@@ -129,7 +129,7 @@ const FAQ: { q: string; a: React.ReactNode }[] = [
   },
   {
     q: "Who wrote these pages?",
-    a: "An AI drafts each page from a paper and a person checks it. A page shows Initial AI draft until a reviewer checks it, then Reviewed.",
+    a: "An AI drafts each page from a paper and a person checks it. A page shows AI draft until a reviewer checks it, then Human validated.",
   },
   {
     q: "How do the five kinds of page fit together?",

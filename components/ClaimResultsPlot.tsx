@@ -6,6 +6,13 @@ export type ClaimResultRow = { id: string; title: string; stance: "supports" | "
 
 const fmt = (n: number) => String(n).replace("-", "−");
 
+/** "Weighted kappa" -> "weighted kappa", "Accuracy" -> "accuracy"; names and acronyms keep their case (Cohen's kappa, F1, AUROC). */
+const metricName = (m: string) => (/^[A-Z][a-z]/.test(m) && !/^(Cohen|Fleiss|Spearman|Pearson)/.test(m) ? m[0].toLowerCase() + m.slice(1) : m);
+
+/** The value with its interval, for the hover card and screen readers. */
+const valueText = (r: ClaimResultRow) =>
+  `${r.result.display}${r.result.ciLow !== null && r.result.ciHigh !== null ? ` (95% CI ${fmt(r.result.ciLow)} to ${fmt(r.result.ciHigh)})` : ""}`;
+
 /** About five or six round ticks between lo and hi. */
 function niceTicks(lo: number, hi: number): number[] {
   const raw = (hi - lo) / 5 || 1;
@@ -41,7 +48,7 @@ function Panel({ rows, heading }: { rows: ClaimResultRow[]; heading: string | nu
   const x = (v: number) => `${((v - a) / (b - a)) * 100}%`;
   const labels = shortLabels(rows);
   const sorted = [...rows].sort((p, q) => (labels.get(p.id) ?? "").localeCompare(labels.get(q.id) ?? ""));
-  const metric = `${rows[0].result.metric}${percent ? " (%)" : ""}`;
+  const metric = `${metricName(rows[0].result.metric)}${percent ? " (%)" : ""}`;
 
   return (
     <div className="mt-3">
@@ -55,43 +62,54 @@ function Panel({ rows, heading }: { rows: ClaimResultRow[]; heading: string | nu
         <thead className="sr-only">
           <tr>
             <th scope="col">Evidence</th>
-            <th scope="col">Value</th>
-            <th scope="col">Plot</th>
+            <th scope="col">Result</th>
           </tr>
         </thead>
         <tbody>
           {sorted.map((r) => (
             <tr key={r.id} className="border-t border-border/60">
-              <th scope="row" className="w-[28%] py-1 pr-3 text-left font-normal">
-                <Link href={`/nodes/${r.id}`} className="link-quiet line-clamp-1" title={r.title}>
+              <th scope="row" className="w-[42%] py-1.5 pr-4 text-left align-middle font-normal leading-snug">
+                <Link href={`/nodes/${r.id}`} className="link-quiet">
                   {labels.get(r.id)}
                 </Link>
               </th>
-              <td className="w-14 py-1 pr-3 text-right tabular-nums">
-                {r.result.display}
-                {r.stance === "refutes" && <span className="sr-only"> (refutes)</span>}
-              </td>
-              <td className="py-1" aria-hidden>
-                <div className="relative h-4">
-                  <div className="absolute inset-x-0 top-1/2 h-px bg-border" />
+              <td className="py-1.5 align-middle">
+                {/* No line across the row (JP, 2026-12-20: no moiré), only the dot and its interval.
+                    Hover or focus shows the value, the stance and what the line means. */}
+                <div tabIndex={0} className="group relative h-5 rounded outline-none focus-visible:ring-2 focus-visible:ring-forest">
+                  <span className="sr-only">
+                    {valueText(r)}, {r.stance === "refutes" ? "refutes" : "supports"} the claim
+                  </span>
                   {r.result.ciLow !== null && r.result.ciHigh !== null && (
                     <div
+                      aria-hidden
                       className="absolute top-1/2 h-[2px] -translate-y-1/2 bg-muted-ink/70"
                       style={{ left: x(r.result.ciLow), width: `calc(${x(r.result.ciHigh)} - ${x(r.result.ciLow)})` }}
                     />
                   )}
                   <div
+                    aria-hidden
                     className={`absolute top-1/2 h-2.5 w-2.5 -translate-x-1/2 -translate-y-1/2 rounded-full ${
                       r.stance === "refutes" ? "border-2 border-ink bg-paper" : "bg-ink"
                     }`}
                     style={{ left: x(r.result.value) }}
                   />
+                  <div
+                    aria-hidden
+                    className="pointer-events-none absolute bottom-full z-20 mb-1 hidden -translate-x-1/2 whitespace-nowrap rounded-md border border-border bg-card px-2 py-1 text-xs text-ink shadow-sm group-hover:block group-focus-visible:block"
+                    style={{ left: x(r.result.value) }}
+                  >
+                    <span className="font-semibold tabular-nums">{valueText(r)}</span>
+                    <span className="text-muted-ink">
+                      {" "}· {r.stance === "refutes" ? "○ refutes" : "● supports"} the claim
+                      {r.result.ciLow !== null ? " · line: 95% CI" : ""}
+                    </span>
+                  </div>
                 </div>
               </td>
             </tr>
           ))}
           <tr aria-hidden>
-            <td />
             <td />
             <td className="relative h-5">
               {ticks.map((t) => (
@@ -123,7 +141,7 @@ export default function ClaimResultsPlot({ rows }: { rows: ClaimResultRow[] }) {
   }
   const panels = [...byMetric.values()].sort((a, b) => b.length - a.length);
   const single = panels.length === 1;
-  const label = (g: ClaimResultRow[]) => `${g[0].result.metric}${g[0].result.percent ? " (%)" : ""}`;
+  const label = (g: ClaimResultRow[]) => `${metricName(g[0].result.metric)}${g[0].result.percent ? " (%)" : ""}`;
 
   return (
     <section className="mt-6 max-w-3xl" aria-labelledby="claim-results-heading">
@@ -133,7 +151,6 @@ export default function ClaimResultsPlot({ rows }: { rows: ClaimResultRow[] }) {
       {panels.map((g) => (
         <Panel key={label(g)} rows={g} heading={single ? null : label(g)} />
       ))}
-      <p className="mt-1 text-xs text-muted-ink">● supports · ○ refutes · lines: 95% CI</p>
     </section>
   );
 }

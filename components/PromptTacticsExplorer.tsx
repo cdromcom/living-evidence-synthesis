@@ -11,9 +11,25 @@ import {
 
 const SHOT: PromptDimension[] = ["zero", "one", "few"];
 
-/** A tactic used by fewer than a quarter of the corpus is worth marking. */
-function isRare(n: number, total: number) {
-  return n <= Math.floor(total / 4);
+/** A paper outline, shaded when the source uses the tactic (JP, 2026-12-20: paper icons, not squares). */
+function PaperIcon({ used, lit }: { used: boolean; lit: boolean }) {
+  return (
+    <svg
+      width="18"
+      height="22"
+      viewBox="0 0 18 22"
+      aria-hidden
+      className={`block transition-opacity ${lit ? "opacity-100" : "opacity-90"}`}
+    >
+      <path
+        d="M2.5 1.5h8.5l4.5 4.5v14.5h-13z"
+        className={used ? "fill-forest stroke-forest" : "fill-none stroke-muted-ink/60"}
+        strokeWidth="1.4"
+        strokeLinejoin="round"
+      />
+      <path d="M11 1.5v4.5h4.5" className={used ? "fill-none stroke-paper/70" : "fill-none stroke-muted-ink/60"} strokeWidth="1.2" strokeLinejoin="round" />
+    </svg>
+  );
 }
 
 function Mark({ row, dim }: { row: PromptTactics; dim: PromptDimension }) {
@@ -30,6 +46,11 @@ function Mark({ row, dim }: { row: PromptTactics; dim: PromptDimension }) {
 export default function PromptTacticsExplorer({ rows }: { rows: PromptTactics[] }) {
   const [active, setActive] = useState<PromptDimension[]>([]);
   const [open, setOpen] = useState<string | null>(null);
+  const [hover, setHover] = useState<string | null>(null);
+  // Every row lists the sources in the same order, most tactics first, so a source sits in the same
+  // place in every row and pointing at it lights it up across all rows.
+  const order = useMemo(() => [...rows].sort((a, b) => b.tactics.length - a.tactics.length || a.author.localeCompare(b.author)), [rows]);
+  const hovered = hover ? rows.find((r) => r.srcId === hover) ?? null : null;
 
   const counts = useMemo(
     () =>
@@ -52,41 +73,54 @@ export default function PromptTacticsExplorer({ rows }: { rows: PromptTactics[] 
     <>
       <section className="mt-8">
         <h2 className="type-h2 font-semibold">Almost everyone prompts zero-shot, once</h2>
-        <p className="mt-1 max-w-[36em] text-sm text-muted-ink">
-          Every square is one of the {rows.length} sources that uses the tactic, ranked most to
-          least. Hollow squares mark the tactics fewer than a quarter of the corpus uses: the corners of
-          the design space that remain unexplored.
+        <p className="mt-1 max-w-[40em] text-sm text-muted-ink">
+          Each paper is one source, shaded where it uses the tactic. Point at a paper to see which one it is.
         </p>
 
-        <div className="mt-4 grid max-w-2xl gap-[7px]">
-          {counts.map((c) => {
-            const rare = isRare(c.n, rows.length);
-            return (
-              // The label sits above the squares on phones and beside them from 640 px; the squares
-              // wrap rather than run off the screen (design review fix 10, 2026-12-20).
-              <div key={c.key} className="grid grid-cols-[minmax(0,1fr)_2.75rem] items-center gap-x-3 gap-y-1 sm:grid-cols-[12.5rem_minmax(0,1fr)_2.75rem]">
-                <div className="col-span-2 text-xs lowercase text-ink sm:col-span-1">{c.label}</div>
-                <div
-                  className="flex flex-wrap gap-[2px]"
-                  role="img"
-                  aria-label={`${c.n} of ${rows.length} sources use ${c.label}`}
-                >
-                  {Array.from({ length: c.n }, (_, i) => (
+        <div className="mt-4 grid gap-2.5" onMouseLeave={() => setHover(null)}>
+          {counts.map((c) => (
+            // The label sits above the papers on phones and beside them from 640 px.
+            <div key={c.key} className="grid grid-cols-[minmax(0,1fr)_3rem] items-center gap-x-3 gap-y-1 sm:grid-cols-[13rem_minmax(0,1fr)_3rem]">
+              <div className="col-span-2 text-sm text-ink sm:col-span-1">{c.label}</div>
+              <div className="flex flex-wrap gap-[3px]" role="img" aria-label={`${c.n} of ${rows.length} sources use ${c.label}`}>
+                {order.map((r) => {
+                  const used = (r.tactics as string[]).includes(c.key);
+                  const lit = hover === r.srcId;
+                  return (
                     <span
-                      key={i}
-                      // Rare tactics are hollow, not amber: amber is the question colour (one colour, one meaning; fix 11).
-                      className={`h-[15px] w-[13px] rounded-[1.5px] ${rare ? "border-[1.5px] border-forest bg-transparent" : "bg-forest"}`}
-                    />
-                  ))}
-                </div>
-                <div className="text-right font-mono text-xs tabular-nums text-muted-ink">
-                  {c.n}
-                  <span className="text-border">/{rows.length}</span>
-                </div>
+                      key={r.srcId}
+                      onMouseEnter={() => setHover(r.srcId)}
+                      onClick={() => setOpen(open === r.srcId ? null : r.srcId)}
+                      className={`cursor-pointer rounded-[3px] p-px ${lit ? "bg-forest/15 ring-1 ring-forest" : ""}`}
+                    >
+                      <PaperIcon used={used} lit={lit} />
+                    </span>
+                  );
+                })}
               </div>
-            );
-          })}
+              <div className="text-right text-sm tabular-nums text-muted-ink">
+                {c.n}
+                <span className="text-xs">/{rows.length}</span>
+              </div>
+            </div>
+          ))}
         </div>
+        <p className="mt-3 min-h-[1.5rem] text-sm text-muted-ink" aria-live="polite">
+          {hovered ? (
+            <>
+              <span className="font-semibold text-ink">
+                {hovered.author} {hovered.year ?? "n.d."}
+              </span>{" "}
+              uses {hovered.tactics.length} of {PROMPT_DIMENSIONS.length} tactics
+              {hovered.tactics.length > 0
+                ? `: ${PROMPT_DIMENSIONS.filter((d) => (hovered.tactics as string[]).includes(d.key)).map((d) => d.label.toLowerCase()).join(", ")}`
+                : ""}
+              . Click to open it in the grid.
+            </>
+          ) : (
+            "Point at a paper to see its source and tactics."
+          )}
+        </p>
       </section>
 
       <section className="mt-10">

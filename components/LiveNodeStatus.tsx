@@ -7,7 +7,7 @@ import { useAuth } from "@/lib/useAuth";
 
 /**
  * A node's live review status beside its vault status badge (design review fix 3, 2026-12-20).
- * The vault badge ("Initial AI draft") is frozen at the last export; this pill counts the
+ * The vault badge ("AI draft") is frozen at the last export; this pill counts the
  * verdicts reviewers have saved for the node since, so the node page and /review agree.
  * Reviews are readable only when signed in, so signed-out visitors see nothing extra.
  */

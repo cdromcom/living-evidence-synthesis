@@ -145,7 +145,7 @@ export function getAboutData() {
     evidenceWithScreenshot: evidence.filter((n) => n.bodyMarkdown.includes("[!grounding]")).length,
     signals,
     signalKinds: signalKinds.size,
-    notReviewed: ALL_NODES.filter((n) => n.curationStatus !== "Reviewed").length,
+    notReviewed: ALL_NODES.filter((n) => n.curationStatus !== "Human validated").length,
     statuses: Array.from(statusCounts.entries()).sort((a, b) => b[1] - a[1]),
     example: getExample(c2q),
   };

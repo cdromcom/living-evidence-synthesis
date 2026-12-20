@@ -86,7 +86,7 @@ function Marker({ n, note, className = "" }: { n: number; note: React.ReactNode;
 export function AnnotatedPage({ ex }: { ex: AboutData["example"] }) {
   const ev = ex.evidence;
   const notes: React.ReactNode[] = [
-    <>Evidence pages start as Initial AI draft until a person reviews them.</>,
+    <>Evidence pages start as AI draft until a person reviews them.</>,
     <>
       Show Quality Signals <Kbd>Q</Kbd> rates the paper, not the single finding.
     </>,
@@ -109,7 +109,7 @@ export function AnnotatedPage({ ex }: { ex: AboutData["example"] }) {
               <div className="relative flex flex-wrap items-center gap-2">
                 <Marker n={1} note={notes[0]} className="-left-3 -top-3 sm:-left-4" />
                 <NodeTypeBadge type="EVD" id={ev.id} />
-                <span className="rounded-full border border-border px-2 py-0.5 text-xs font-semibold text-muted-ink">Initial AI draft</span>
+                <span className="rounded-full border border-border px-2 py-0.5 text-xs font-semibold text-muted-ink">AI draft</span>
               </div>
               <p className="mt-4 font-heading text-[25px] font-semibold leading-snug">{ev.title}</p>
               <div className="relative mt-3 inline-flex items-center gap-1.5 rounded-full border border-border py-1 pl-3 pr-1.5 text-sm">

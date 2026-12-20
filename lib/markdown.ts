@@ -839,6 +839,29 @@ function simplifyCaveatMarkdown(md: string): string {
  * also drop the Other Notes section (a table of numbers that adds nothing for readers). Grounding screenshots on
  * every node page drop their "Caption:" line. The vault files are not changed; write_nodes.py no longer writes the reasons.
  */
+/**
+ * One list entry per linked node within a section (JP, 2026-12-20). Two local questions that were
+ * merged into one QUE page used to show twice under "Refutes Question(s)" on CLM-096. A later item
+ * that links a node already linked in the same section is dropped.
+ */
+export function dedupeNodeLinks(md: string): string {
+  let seen = new Set<string>();
+  return md
+    .split("\n")
+    .filter((line) => {
+      if (/^#{1,6}\s/.test(line)) {
+        seen = new Set();
+        return true;
+      }
+      const m = /^\s*- \[[^\]\n]*\]\(\/nodes\/((?:QUE|CLM|EVD|CVT|SRC)-\d+)/.exec(line);
+      if (!m) return true;
+      if (seen.has(m[1])) return false;
+      seen.add(m[1]);
+      return true;
+    })
+    .join("\n");
+}
+
 function linksOnly(md: string): string {
   return md.replace(/^(\s*- \[[^\]\n]*\]\(\/nodes\/(?:QUE|CLM|EVD|CVT)-\d+(?: "[^"\n]*")?\)).*$/gm, "$1");
 }
@@ -1174,6 +1197,7 @@ export function renderMarkdownUnsanitized(
   atAGlanceBlock = "",
   title = ""
 ): RenderedNode {
+  if (policy !== "open") md = dedupeNodeLinks(md);
   if (policy === "QUE") md = simplifyQuestionMarkdown(md);
   if (policy === "CVT") md = simplifyCaveatMarkdown(md);
   if (policy === "EVD" || policy === "CLM" || policy === "CVT") md = linksOnly(md);
