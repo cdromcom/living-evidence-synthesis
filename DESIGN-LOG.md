@@ -34,7 +34,7 @@ the Synthesis canvas follows dark mode; sources only from 2023 onward; a hover c
 | Quality and Prompts in the main menu; Pipeline linked from About and the footer | Review fix 8 | `components/Header.tsx`, `components/NavIcon.tsx`, `components/about/shared.tsx`, `components/Footer.tsx` |
 | Home chart: bars from 2023, zero bars for empty years, and a hover or focus card per bar listing that year's sources with links to their SRC pages; Escape closes it, a click pins it | JP's request; Tufte, even axis | `components/home/SourceYearsChart.tsx`, `components/home/home-data.ts` |
 | Quality table: level marks (○ ◐ ● –) beside the rating words, and a light wash of the accent purple that deepens with concern (none, 8%, 18%), with a legend | JP: no traffic-light colours in the 410 rows; explore subtle shades from the main palette | `components/EvidenceQualityTable.tsx` |
-| Synthesis canvas gets the site theme (`?theme=` and a `lives:theme` message on every switch) | JP: inherit dark mode. The canvas is a separate app (dg-tldraw-web-view) that forces light mode; it shows dark only once that app reads the theme (see the PR on the canvas repository) | `components/SynthesisCanvas.tsx` |
+| Synthesis canvas gets the site theme (`?theme=` and a `lives:theme` message on every switch) | JP: inherit dark mode. The canvas is a separate app (dg-tldraw-web-view) that forces light mode; it shows dark once that app reads the theme: cdromcom/dg-tldraw-web-view#1 adds that, the LIVES type colours and a 2023-onward node store, and takes effect where the canvas is deployed from it | `components/SynthesisCanvas.tsx` |
 | Prompts unit chart wraps on phones, label above the squares; rare tactics are hollow squares instead of amber (the question colour); the methods note is no longer set in mono | Review fixes 10 and 11 | `components/PromptTacticsExplorer.tsx`, `app/prompts/page.tsx` |
 | Help button moves above the graph's zoom controls and the Synthesis panel, and is a little smaller on phones | Review fix 10; JP: move it as needed | `app/globals.css` |
 | Signed-in header shows initials, not the full email | The address pushed the search hint onto two lines | `components/AuthStatus.tsx` |
@@ -49,3 +49,25 @@ the Synthesis canvas follows dark mode; sources only from 2023 onward; a hover c
 - Turning Contribute into a guided checklist (fix 14, 1 to 2 days) and the graph's first-view labels (fix 12, beyond warm-up).
 - Re-grading old verdicts, and rebuilding the Narratives essays and the Prompts audit from the current corpus.
 - The badge-noise change ("Initial AI draft" on every node), which needs JP's call on what to show instead.
+
+### Suggested next: keyboard shortcuts
+
+- **Go to pages:** `g` then a letter, as in Linear and GitHub: `g h` home, `g g` graph, `g l` list, `g s` synthesis, `g q` quality, `g p` prompts, `g r` review.
+- **Move through a claim's evidence:** `j` and `k` (or `[` and `]`) for the next and previous evidence item of the same claim, from any evidence page.
+- **Open the paper:** `o` on an evidence or source page opens the source's DOI or PDF.
+- **Filter in place:** `/` focuses the filter box on List and Quality, `x` exports the Quality table.
+- **Review faster:** with the review form open, `Enter` saves and `n` goes to the next unchecked node of the same paper.
+- **Settings:** `t` switches light and dark, `u` switches link underlines.
+- **Charts:** arrow keys move between bars on the home chart, Escape closes the card (Escape already works).
+- **Command menu (Ctrl K):** add the guide's five commands: jump to node, filter by type, toggle AI-drafted, open paper, show my reviews.
+
+### Suggested next: accessibility for different readers
+
+- **Text size:** an A− / A+ control in the footer that scales the type tokens (one variable now), for low-vision readers.
+- **Reduced motion:** stop the graph's physics and the hover transitions when the system asks for reduced motion.
+- **Reading comfort:** an option for wider letter, word and line spacing (WCAG 1.4.12), which helps many dyslexic readers.
+- **A text view of the graph:** a "same nodes as a list" link on /graph for screen-reader and keyboard users.
+- **Plain-language glossary:** tooltips for PIRD-OT, RoB 2, kappa and the verdict names, for readers outside evidence synthesis.
+- **High contrast:** test Windows high-contrast (forced colours) mode, where the type colours disappear and only the icons remain.
+- **Screenshots in dark mode:** dim the white PDF crops slightly so they don't glare.
+- **Touch:** check every control reaches 44 px on phones; the review form's verdict pills already do.
