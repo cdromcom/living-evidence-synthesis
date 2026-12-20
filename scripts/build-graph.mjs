@@ -100,12 +100,11 @@ function humanize(v) {
     .replace(/^./, (c) => c.toUpperCase());
 }
 
+// Two statuses a reader can tell apart (JP, 2026-12-20): "AI draft" until a person has checked the
+// page, then "Human validated". The vault's draft and "test, not validated" both mean AI draft.
 function mapCurationStatus(nodeFormality, fallbackStatus) {
-  if (nodeFormality === "draft") return "Initial AI draft";
-  if (nodeFormality === "ReadyForInternal") return "Reviewed";
-  if (nodeFormality) return humanize(nodeFormality);
-  if (fallbackStatus) return humanize(fallbackStatus);
-  return "Unknown";
+  if (nodeFormality === "ReadyForInternal" || /^(reviewed|validated|human[- ]validated)$/i.test(String(fallbackStatus ?? ""))) return "Human validated";
+  return "AI draft";
 }
 
 // ---- Pass 1: load all files, assign IDs, build filename -> id lookup ----
@@ -540,6 +539,26 @@ const nodes = rawNodes.map((n) => {
 });
 
 const edges = Array.from(edgeSet.values());
+
+// The same node listed twice in one section (two local questions merged into one QUE page; CLM-096
+// showed "Refutes Question(s)" twice, JP 2026-12-20). The site drops the repeat; name the pages so the
+// pipeline (write_nodes.py, uniq_links) can be checked.
+{
+  let dupPages = 0;
+  for (const n of nodes) {
+    let seen = new Set();
+    let dup = 0;
+    for (const line of n.bodyMarkdown.split("\n")) {
+      if (/^#{1,6}\s/.test(line)) { seen = new Set(); continue; }
+      const m = /^\s*- \[[^\]\n]*\]\(\/nodes\/((?:QUE|CLM|EVD|CVT|SRC)-\d+)/.exec(line);
+      if (!m) continue;
+      if (seen.has(m[1])) dup++;
+      seen.add(m[1]);
+    }
+    if (dup) dupPages++;
+  }
+  if (dupPages) console.warn(`WARNING: ${dupPages} page(s) list the same node twice in one section; the site shows it once.`);
+}
 
 // ---- Sanity checks ----
 

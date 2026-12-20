@@ -22,24 +22,15 @@ export default function PromptTacticsPage() {
       <h1 className="type-title max-w-[22ch] font-semibold">
         Prompt tactics across {PROMPT_TACTICS.length} reviews
       </h1>
-      <p className="mt-3 max-w-[36em] text-sm leading-relaxed text-muted-ink">
-        Every source in the corpus asks an LLM to appraise a paper. Almost none of them treat{" "}
-        <strong className="text-ink">how they ask</strong> as a variable. This grid pulls the
-        prompting method out of all {PROMPT_TACTICS.length} sources and sorts it along eleven
-        dimensions, so the design space the literature has actually explored, and the parts it has
-        left untouched, are visible at once.
+      {/* Two short lines in place of three paragraphs (JP, 2026-12-20). */}
+      <p className="mt-3 max-w-[40em] leading-relaxed text-muted-ink">
+        How {PROMPT_TACTICS.length} studies prompted their LLMs, coded on eleven tactics. Most ask once, zero-shot, and few
+        treat how they ask as something to test.
       </p>
-      <p className="mt-4 max-w-[36em] border-t border-border pt-3 text-sm leading-relaxed text-muted-ink">
-        Coded by hand from each source’s TRIPOD-LLM item 9a (prompt design), 6c (inference
-        settings) and 6d (output), cross-checked against its Methods section. Quotes are verbatim.
-        Coding is conservative: a tactic is marked only where the source states it, so &ldquo;not
-        used&rdquo; and &ldquo;not reported&rdquo; collapse into the same mark. Click any source for
-        the evidence behind its row.
-      </p>
-      <p role="note" className="mt-3 max-w-[36em] text-sm leading-relaxed text-muted-ink">
-        This audit covers the {PROMPT_TACTICS.length} sources of the first corpus. {inGraph} of them are in the current
-        graph of {totalSources} sources; the others were retired when the corpus was extracted again, and their links open a
-        short page about the retired source. The audit will be redone on the current sources.
+      <p role="note" className="mt-2 max-w-[40em] text-sm text-muted-ink">
+        Coded by hand from TRIPOD-LLM items 9a, 6c and 6d; a tactic counts only where the paper states it. {inGraph} of
+        these {PROMPT_TACTICS.length} sources are in the current graph of {totalSources}, and the audit will be redone on
+        the current sources.
       </p>
 
       <PromptTacticsExplorer rows={PROMPT_TACTICS} />

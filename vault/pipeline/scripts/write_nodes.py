@@ -23,6 +23,16 @@ MARK = 'status: "test, not validated"'
 def q(s): return json.dumps(str(s), ensure_ascii=False)
 
 
+def uniq_links(links):
+    """One entry per target page (JP, 2026-12-20): two local questions merged into one QUE page used to be listed twice
+    under Refutes Question(s) on CLM-096. Keeps the first link to each page."""
+    seen, out = set(), []
+    for x in links:
+        key = x.split('|', 1)[0].lower()
+        if key not in seen: seen.add(key); out.append(x)
+    return out
+
+
 def link(n, notes):
     t = n['type']; nt = notes.get(n['id']) or {}
     if t == 'EVD' and nt.get('headline'): return f"[[sysrev/dgraph/{FOLDER[t]}/{N.node_stem(n)}|{t} {n['id']} · {nt['headline']}]]"
@@ -128,7 +138,7 @@ def build(n, nodes, notes, ck, short, pic, pdf, pdir, run_id, nid, today, dry, c
     sp = item.get('span') or ((item.get('spans') or [{}])[0] if t == 'EVD' else {})
     pg = pg or str(item.get('printed_page') or sp.get('printed_page') or sp.get('pdf_page') or item.get('pdf_page') or ''); sec = item.get('section') or ''
     f = next((x for x in (pic or {}).get('findings', []) if x['id'] == sid), None) if t == 'EVD' else None
-    ids = lambda lst: [link(nodes[x], notes) for x in lst if x in nodes]
+    ids = lambda lst: uniq_links([link(nodes[x], notes) for x in lst if x in nodes])
     def why(a_, b_):   # the one-line reason of the link between two nodes, from whichever node holds it (JP, 2026-11-30)
         for x_, y_ in ((a_, b_), (b_, a_)):
             r_ = ((nodes.get(x_) or {}).get('link_reasons') or {}).get(y_)
@@ -136,7 +146,7 @@ def build(n, nodes, notes, ck, short, pic, pdf, pdir, run_id, nid, today, dry, c
         return ''
     def stance(clm_id, target):   # JP link model 2026-12-05: the stance of a link is stored on the claim (CLM to QUE, EVD to CLM); no stance recorded counts as supports
         return (((nodes.get(clm_id) or {}).get('link_stance') or {}).get(target) or {}).get('stance') or 'supports'
-    ids2 = lambda lst, other: [link(nodes[x], notes) for x in lst if x in nodes]   # link only (JP, 2026-12-14): the one-line reason after a link repeated the node and is no longer written; why() stays for the link stance checks
+    ids2 = lambda lst, other: uniq_links([link(nodes[x], notes) for x in lst if x in nodes])   # link only (JP, 2026-12-14): the one-line reason after a link repeated the node and is no longer written; why() stays for the link stance checks
     fm = ['---', 'NodeFormality: draft', 'human_reviewed: no', 'status: "test, not validated"']
     if t == 'CLM': fm += ['TruthValue:', 'TruthValueRatedBy:']   # empty until a person rates the claim; the site shows "Not rated yet" (design review fix 5, 2026-12-20; was TruthValue: 0.5, which read as a real score)
     fm += ['aliases:', f'  - {q(full)}'] + [f'  - {q("QUE - " + N.node_title(m))}' for m in also]   # a merged question keeps every wording as an alias
