@@ -107,3 +107,11 @@ the Synthesis canvas follows dark mode; sources only from 2023 onward; a hover c
 | Linked nodes rail | The relation words became a small icon at the end of each statement (check for supports, cross for refutes, and so on), named for screen readers. | `components/LinkedNodes.tsx` |
 | Statuses | Two labels sitewide: "AI draft" and "Human validated". All 876 nodes are AI drafts today: 843 were "Initial AI draft" and the 33 sources were "Test, not validated". None is human validated yet. The All nodes menu reads All statuses, AI draft, Human validated, which keeps it narrow so the toolbar fits on one row. | `scripts/build-graph.mjs`, `lib/ui.ts`, `components/NodesExplorer.tsx`, About and help text |
 | Prompts page | Two short lines replace three paragraphs. The tactic chart uses larger paper outlines, shaded where a source uses the tactic, in the same order in every row; pointing at a paper lights that source in every row and names it with its tactics, and a click opens it in the grid. | `app/prompts/page.tsx`, `components/PromptTacticsExplorer.tsx` |
+
+## Follow-up, 2026-12-20 late night: full labels, toolbar, Prompts
+
+| What | Change | Files |
+| --- | --- | --- |
+| Forest-and-trees plot labels | Each row shows the full evidence statement on one line (only the Primary/Secondary tier is dropped). The plot uses the full page width and scrolls sideways on a narrow screen rather than cut a label. The hover card opens below the dot so the scroll box doesn't clip it. | `components/ClaimResultsPlot.tsx` |
+| Cards/Table toggle | Moved, with the sort menu, onto the search row, so the filter row can't push it onto a line of its own. "Sort: Connections" is now "Sort: Links". The search box is the same height as the controls. | `components/NodesExplorer.tsx` |
+| Prompts page | Retitled "Prompting across sources". The grid note is about half as long. A plan to code every included paper is in `docs/plans/prompting-across-sources.md`, waiting for JP. | `app/prompts/page.tsx`, `components/PromptTacticsExplorer.tsx` |

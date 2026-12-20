@@ -24,17 +24,9 @@ function niceTicks(lo: number, hi: number): number[] {
   return out;
 }
 
-/** Row labels without the tier and without the words every row in the panel shares. */
-function shortLabels(rows: ClaimResultRow[]): Map<string, string> {
-  const words = rows.map((r) => splitTier(r.title).text.split(/\s+/));
-  const shared =
-    rows.length > 1 ? new Set(words[0].filter((w) => words.every((ws) => ws.includes(w)))) : new Set<string>();
-  return new Map(
-    rows.map((r, i) => {
-      const kept = words[i].filter((w) => !shared.has(w)).join(" ");
-      return [r.id, kept || words[i].join(" ")];
-    })
-  );
+/** Row labels: the full evidence statement without its Primary/Secondary tier (JP, 2026-12-20: no shortened labels). */
+function fullLabels(rows: ClaimResultRow[]): Map<string, string> {
+  return new Map(rows.map((r) => [r.id, splitTier(r.title).text]));
 }
 
 function Panel({ rows, heading }: { rows: ClaimResultRow[]; heading: string | null }) {
@@ -46,7 +38,7 @@ function Panel({ rows, heading }: { rows: ClaimResultRow[]; heading: string | nu
   const a = ticks[0];
   const b = ticks[ticks.length - 1];
   const x = (v: number) => `${((v - a) / (b - a)) * 100}%`;
-  const labels = shortLabels(rows);
+  const labels = fullLabels(rows);
   const sorted = [...rows].sort((p, q) => (labels.get(p.id) ?? "").localeCompare(labels.get(q.id) ?? ""));
   const metric = `${metricName(rows[0].result.metric)}${percent ? " (%)" : ""}`;
 
@@ -57,7 +49,9 @@ function Panel({ rows, heading }: { rows: ClaimResultRow[]; heading: string | nu
           {heading} · k = {rows.length}
         </p>
       )}
-      <table className="mt-1 w-full border-collapse text-sm">
+      {/* Each statement on one line, in full; the table scrolls sideways on a narrow screen rather than cut it. */}
+      <div className="mt-1 overflow-x-auto pb-6">
+      <table className="w-full border-collapse text-sm">
         <caption className="sr-only">{metric} for each evidence item, with 95% intervals where reported</caption>
         <thead className="sr-only">
           <tr>
@@ -68,12 +62,12 @@ function Panel({ rows, heading }: { rows: ClaimResultRow[]; heading: string | nu
         <tbody>
           {sorted.map((r) => (
             <tr key={r.id} className="border-t border-border/60">
-              <th scope="row" className="w-[42%] py-1.5 pr-4 text-left align-middle font-normal leading-snug">
+              <th scope="row" className="whitespace-nowrap py-1.5 pr-4 text-left align-middle font-normal">
                 <Link href={`/nodes/${r.id}`} className="link-quiet">
                   {labels.get(r.id)}
                 </Link>
               </th>
-              <td className="py-1.5 align-middle">
+              <td className="w-full min-w-[14rem] py-1.5 align-middle">
                 {/* No line across the row (JP, 2026-12-20: no moiré), only the dot and its interval.
                     Hover or focus shows the value, the stance and what the line means. */}
                 <div tabIndex={0} className="group relative h-5 rounded outline-none focus-visible:ring-2 focus-visible:ring-forest">
@@ -96,7 +90,7 @@ function Panel({ rows, heading }: { rows: ClaimResultRow[]; heading: string | nu
                   />
                   <div
                     aria-hidden
-                    className="pointer-events-none absolute bottom-full z-20 mb-1 hidden -translate-x-1/2 whitespace-nowrap rounded-md border border-border bg-card px-2 py-1 text-xs text-ink shadow-sm group-hover:block group-focus-visible:block"
+                    className="pointer-events-none absolute top-full z-20 mt-1 hidden -translate-x-1/2 whitespace-nowrap rounded-md border border-border bg-card px-2 py-1 text-xs text-ink shadow-sm group-hover:block group-focus-visible:block"
                     style={{ left: x(r.result.value) }}
                   >
                     <span className="font-semibold tabular-nums">{valueText(r)}</span>
@@ -121,6 +115,7 @@ function Panel({ rows, heading }: { rows: ClaimResultRow[]; heading: string | nu
           </tr>
         </tbody>
       </table>
+      </div>
     </div>
   );
 }
@@ -144,7 +139,7 @@ export default function ClaimResultsPlot({ rows }: { rows: ClaimResultRow[] }) {
   const label = (g: ClaimResultRow[]) => `${metricName(g[0].result.metric)}${g[0].result.percent ? " (%)" : ""}`;
 
   return (
-    <section className="mt-6 max-w-3xl" aria-labelledby="claim-results-heading">
+    <section className="mt-6" aria-labelledby="claim-results-heading">
       <h2 id="claim-results-heading" className="text-sm font-semibold">
         Forest-and-trees plot (k = {rows.length} EVDs, {single ? label(panels[0]) : `${panels.length} metrics`})
       </h2>

@@ -82,6 +82,8 @@ passes do not undo them. Where a rule and older notes disagree, this file wins; 
 
 - Controls in one toolbar share a height and a shape: pills of `h-9` (chips, menus, segmented toggles such as
   Cards/Table). A segmented toggle is a pill with pill segments inside, never a square box (JP, 2026-12-20).
+- View and sort controls sit on the search row, never at the end of a wrapping filter row. Keep menu labels short
+  ("Sort: Links").
 
 ## The pipeline page
 
@@ -102,6 +104,7 @@ passes do not undo them. Where a rule and older notes disagree, this file wins; 
 - No divider line directly under a section heading.
 - A claim's results are a forest-and-trees plot (`ClaimResultsPlot`, the only plot of its kind): one dot and
   interval per evidence item, one panel per metric, no pooled estimate. Title "Forest-and-trees plot (k = N EVDs,
-  metric)" with the metric in lower case. Labels wrap, never cut off. No value column, no footer, no line across a
+  metric)" with the metric in lower case. Labels are the full statement on one line, never shortened or cut off; the plot
+  scrolls sideways on a narrow screen instead. No value column, no footer, no line across a
   row; the value, stance and interval meaning show on hover or focus of the dot.
 - Icon arrays use paper outlines, shaded or not, in a fixed order across rows, with hover that names the item.

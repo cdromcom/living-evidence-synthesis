@@ -3,7 +3,7 @@ import { PROMPT_TACTICS } from "@/lib/promptTactics";
 import { ALL_NODES } from "@/lib/data";
 
 export const metadata = {
-  title: "Prompt Tactics | Living Evidence Synthesis",
+  title: "Prompting across sources | Living Evidence Synthesis",
   description:
     "How the 27 source papers actually prompted their LLMs, coded across eleven dimensions with the prompt each paper reports.",
 };
@@ -20,7 +20,7 @@ export default function PromptTacticsPage() {
         Methods audit
       </p>
       <h1 className="type-title max-w-[22ch] font-semibold">
-        Prompt tactics across {PROMPT_TACTICS.length} reviews
+        Prompting across sources
       </h1>
       {/* Two short lines in place of three paragraphs (JP, 2026-12-20). */}
       <p className="mt-3 max-w-[40em] leading-relaxed text-muted-ink">

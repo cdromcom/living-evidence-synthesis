@@ -126,11 +126,9 @@ export default function PromptTacticsExplorer({ rows }: { rows: PromptTactics[] 
       <section className="mt-10">
         <h2 className="type-h2 font-semibold">The grid</h2>
         <p className="mt-1 max-w-[36em] text-sm text-muted-ink">
-          A source with more than one shot column filled is one that <em>varied</em> shot count as
-          an experimental condition rather than fixing it. Three sources do this. The last three
-          columns describe the run rather than the prompt. Across all eleven, the {rows.length}{" "}
-          sources produce <strong className="text-ink">23 distinct combinations</strong>: only three
-          papers share a bundle with anyone else, so there is no house style to speak of.
+          More than one shot column filled means the source varied shot count as a condition (three do). The last three
+          columns describe the run. The {rows.length} sources make <strong className="text-ink">23 distinct combinations</strong>, so
+          there is no house style.
         </p>
 
         <div className="mt-4 flex flex-wrap items-center gap-1.5">
