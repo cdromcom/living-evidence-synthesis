@@ -87,3 +87,12 @@ the Synthesis canvas follows dark mode; sources only from 2023 onward; a hover c
 | Cards/Table toggle | The toggle was a square box, taller than and out of line with the Sort menu. Type chips, the status and sort menus and the toggle are now all pills of one height (`h-9`). | `components/NodesExplorer.tsx` |
 | "Underline links" switch | Removed from the footer and everywhere else at JP's request ("I don't want it anywhere"). Links stay quiet: body colour, purple and underline on hover or focus. | `components/Footer.tsx`, `app/layout.tsx`, `app/globals.css`; `components/LinkStyleToggle.tsx` deleted |
 | Data pipeline page | The long Welcome.md section and its Mermaid diagram are replaced by three headline numbers and six stages to step through (click, or arrow keys). Each stage lists its steps with an icon for model, script or person, the tools named, and any loop back. Module Q sits below. Works in light and dark and on phones. | `app/pipeline/page.tsx`, `components/PipelineExplorer.tsx`, `lib/pipeline-stages.ts` |
+
+## Follow-up, 2026-12-20 night: quieter reading
+
+| What | Change | Files |
+| --- | --- | --- |
+| Headline effect size on evidence pages | Removed at JP's request ("awful and unneeded"). The number stays in the Evidence text and in the claim's plot. | `app/nodes/[id]/page.tsx`; `components/KeyResultStat.tsx` deleted |
+| Line under "Methods" | The divider above a section's first sub-section (the line between "Methods" and "What?") is gone, with a little more room below the heading. | `app/globals.css` |
+| Node link labels | Links show only the node's words. The ID, pipeline key and Primary/Secondary tier (for example "EVD-490 · E-F1 · Primary") show in a small tooltip on hover or keyboard focus, and stay readable for screen readers. Applies to links in page text, the "Primary: …" bold items, and the linked-nodes rail. | `lib/dgLabel.ts`, `lib/markdown.ts`, `components/LinkedNodes.tsx`, `app/globals.css` |
+| Results at a glance | Now a **forest-and-trees plot**: "Forest-and-trees plot (k = N EVDs, metric)". One panel per metric when the evidence reports different ones, each on its own axis, and never a pooled estimate (not a meta-analysis). Row labels drop the tier and the words every row shares, in a narrower column. The footer is one line. | `components/ClaimResultsPlot.tsx` |

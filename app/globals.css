@@ -1915,3 +1915,40 @@ body:has(main .synthesis-board) .lives-help {
   .lives-help { right: 0.75rem; bottom: 0.75rem; }
   .lives-help > button { width: 2.5rem; height: 2.5rem; }
 }
+
+/* Quiet node labels (JP, 2026-12-20): a node link shows only its words. The ID, pipeline key and
+   Primary/Secondary tier stay in the DOM for screen readers (.dg-prefix, visually hidden) and show
+   in a small tooltip on hover or keyboard focus (data-dg, set by lib/dgLabel.ts). */
+.dg-prefix {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.dg-link { position: relative; }
+.dg-link:is(:hover, :focus-visible)::after {
+  content: attr(data-dg);
+  position: absolute;
+  left: 0;
+  bottom: calc(100% + 4px);
+  z-index: 30;
+  padding: 0.15rem 0.45rem;
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  background: var(--color-card);
+  color: var(--color-muted-ink);
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 0.8125rem;
+  font-weight: 400;
+  line-height: 1.4;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+/* No divider between "Methods" (or any section heading) and its first sub-section (JP, 2026-12-20). */
+.prose-node .accordion-body > .accordion-section:first-child {
+  border-top: 0;
+  padding-top: var(--space-2);
+}
