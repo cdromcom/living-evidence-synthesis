@@ -108,3 +108,8 @@ passes do not undo them. Where a rule and older notes disagree, this file wins; 
   scrolls sideways on a narrow screen instead. No value column, no footer, no line across a
   row; the value, stance and interval meaning show on hover or focus of the dot.
 - Icon arrays use paper outlines, shaded or not, in a fixed order across rows, with hover that names the item.
+
+## Media buttons
+
+- Every table, screenshot and plot has the same buttons, in this order: Copy, Download, Full screen. Icons only, each
+  with an `aria-label` and a `title` naming it (`components/media-tools.ts`; plots use `PlotMedia`).

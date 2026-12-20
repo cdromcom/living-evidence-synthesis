@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { KeyResult } from "@/lib/keyResult";
 import { splitTier } from "@/lib/dgLabel";
+import PlotMedia from "./PlotMedia";
 
 export type ClaimResultRow = { id: string; title: string; stance: "supports" | "refutes"; result: KeyResult };
 
@@ -143,9 +144,12 @@ export default function ClaimResultsPlot({ rows }: { rows: ClaimResultRow[] }) {
       <h2 id="claim-results-heading" className="text-sm font-semibold">
         Forest-and-trees plot (k = {rows.length} EVDs, {single ? label(panels[0]) : `${panels.length} metrics`})
       </h2>
-      {panels.map((g) => (
-        <Panel key={label(g)} rows={g} heading={single ? null : label(g)} />
-      ))}
+      {/* Copy, Download and Full screen, icons only, as on the page's tables and screenshots (JP, 2026-12-20). */}
+      <PlotMedia>
+        {panels.map((g) => (
+          <Panel key={label(g)} rows={g} heading={single ? null : label(g)} />
+        ))}
+      </PlotMedia>
     </section>
   );
 }
