@@ -10,8 +10,7 @@ later design change.
 Source: the LIVES design review of 2026-12-20, checked against the Design and UI study guide, and JP's decisions on it
 the same day. JP's decisions override the review where they differ: no change to the 1 to 5 keyboard hints on the
 type chips; keyboard hints stay at every width; links stay quiet rather than purple; type, chips and buttons scale up;
-the Synthesis canvas follows dark mode; sources only from 2023 onward; a hover card on the home bar chart; no
-traffic-light colours in the Quality table; fix the pipeline files so later runs do not repeat the errors.
+the Synthesis canvas follows dark mode; sources only from 2023 onward; a hover card on the home bar chart; subtle shades from the main palette, not traffic-light colours, in the Quality table; fix the pipeline files so later runs do not repeat the errors.
 
 ### Data and trust
 
@@ -34,7 +33,7 @@ traffic-light colours in the Quality table; fix the pipeline files so later runs
 | Quiet links everywhere (`link-quiet`, `.prose-node a`): body colour, purple and underline on hover or focus; an "Underline links" switch in the footer for readers who want a visible cue | JP: underlined, coloured links look cluttered. The switch keeps links findable without hover (WCAG 1.4.1) | `app/globals.css`, `components/LinkStyleToggle.tsx`, `app/layout.tsx`, `components/Footer.tsx`, link classes across components |
 | Quality and Prompts in the main menu; Pipeline linked from About and the footer | Review fix 8 | `components/Header.tsx`, `components/NavIcon.tsx`, `components/about/shared.tsx`, `components/Footer.tsx` |
 | Home chart: bars from 2023, zero bars for empty years, and a hover or focus card per bar listing that year's sources with links to their SRC pages; Escape closes it, a click pins it | JP's request; Tufte, even axis | `components/home/SourceYearsChart.tsx`, `components/home/home-data.ts` |
-| Quality table: level marks (○ ◐ ● –) beside the rating words, no colours, with a legend | JP: no traffic-light colours in the 410 rows | `components/EvidenceQualityTable.tsx` |
+| Quality table: level marks (○ ◐ ● –) beside the rating words, and a light wash of the accent purple that deepens with concern (none, 8%, 18%), with a legend | JP: no traffic-light colours in the 410 rows; explore subtle shades from the main palette | `components/EvidenceQualityTable.tsx` |
 | Synthesis canvas gets the site theme (`?theme=` and a `lives:theme` message on every switch) | JP: inherit dark mode. The canvas is a separate app (dg-tldraw-web-view) that forces light mode; it shows dark only once that app reads the theme (see the PR on the canvas repository) | `components/SynthesisCanvas.tsx` |
 | Prompts unit chart wraps on phones, label above the squares; rare tactics are hollow squares instead of amber (the question colour); the methods note is no longer set in mono | Review fixes 10 and 11 | `components/PromptTacticsExplorer.tsx`, `app/prompts/page.tsx` |
 | Help button moves above the graph's zoom controls and the Synthesis panel, and is a little smaller on phones | Review fix 10; JP: move it as needed | `app/globals.css` |

@@ -20,14 +20,25 @@ function cellText(cell: Cell): string {
   return cell ? cell.text : "—";
 }
 
-// A colour-free level mark before each rating (JP, 2026-12-20: no traffic-light colours in the
-// 410 rows). More fill means more concern, so a column's pattern shows at a glance in light and
-// dark mode, for colour-blind readers, and in print. Screen readers get the text only.
+// Ratings without traffic-light colours (JP, 2026-12-20: "explore subtle shades from the main
+// palette"). Each cell gets a level mark (more fill, more concern) and a light wash of the one
+// accent, the purple of links and focus, that deepens with concern: none for low concern, about
+// 8% for some, 18% for high. The pattern across a column shows at a glance in light and dark mode,
+// the marks carry it for colour-blind readers and in print, and screen readers get the words.
 const TONE_MARK: Record<Tone, string> = { green: "○", gold: "◐", red: "●", gray: "–" };
+export const TONE_WASH: Record<Tone, string | undefined> = {
+  green: undefined,
+  gold: "color-mix(in srgb, var(--color-forest) 8%, transparent)",
+  red: "color-mix(in srgb, var(--color-forest) 18%, transparent)",
+  gray: undefined,
+};
 function RatingCell({ cell }: { cell: Cell }) {
   if (!cell) return <span className="text-muted-ink">—</span>;
   return (
-    <span className="inline-flex items-baseline gap-1.5">
+    <span
+      className="-mx-1.5 -my-0.5 inline-flex items-baseline gap-1.5 rounded px-1.5 py-0.5"
+      style={{ background: TONE_WASH[cell.tone] }}
+    >
       <span aria-hidden className="w-3 shrink-0 text-center text-muted-ink">
         {TONE_MARK[cell.tone]}
       </span>
@@ -274,8 +285,8 @@ export default function EvidenceQualityTable({
 
       <p className="mt-4 flex flex-wrap gap-x-5 gap-y-1 text-xs text-muted-ink" aria-hidden>
         <span>○ low concern</span>
-        <span>◐ some concern</span>
-        <span>● high concern</span>
+        <span className="rounded px-1" style={{ background: TONE_WASH.gold }}>◐ some concern</span>
+        <span className="rounded px-1" style={{ background: TONE_WASH.red }}>● high concern</span>
         <span>– not addressed or not applicable</span>
       </p>
       <div className="mt-2 overflow-x-auto" tabIndex={0} role="region" aria-label="Evidence quality table">

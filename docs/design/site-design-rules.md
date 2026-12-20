@@ -17,8 +17,9 @@ passes do not undo them. Where a rule and older notes disagree, this file wins; 
 - **The one accent is the purple `--color-forest`.** It marks focus, the active state, the primary button and a link
   under the pointer. Nothing else is purple.
 - **Ratings carry no traffic-light colours in tables.** The Quality table's 410 rows use a level mark (○ low
-  concern, ◐ some concern, ● high concern, – not addressed or not applicable) beside the words, in muted ink. If a
-  tint is ever wanted, use steps of the accent wash (`--color-accent-wash`), never green, amber and red.
+  concern, ◐ some concern, ● high concern, – not addressed or not applicable) beside the words, and a light wash of
+  the accent purple that deepens with concern (none, 8%, 18%; `TONE_WASH` in `EvidenceQualityTable.tsx`). Never green,
+  amber and red.
 - **Dark mode is not optional.** Every new surface uses the tokens (`bg-paper`, `bg-card`, `text-ink`,
   `text-muted-ink`, `border-border`), not hex values. Embedded apps get the theme too: the Synthesis canvas is sent
   `?theme=` and a `lives:theme` message (`components/SynthesisCanvas.tsx`).
