@@ -17,7 +17,8 @@ export default function SourceYearsChart({ rows, undated }: { rows: YearRow[]; u
   const wrapRef = useRef<HTMLDivElement>(null);
   const uid = useId();
   const max = Math.max(1, ...rows.map((r) => r.sources));
-  const total = rows.reduce((a, r) => a + r.sources, 0);
+  // Every source counts in the total, with or without a year, so it matches the stacked chart above it.
+  const total = rows.reduce((a, r) => a + r.sources, 0) + undated.length;
 
   const show = (year: string) => {
     if (closeTimer.current) window.clearTimeout(closeTimer.current);

@@ -144,7 +144,8 @@ function MiniCard({
 
 /** Altmetric, current status, PubPeer, and open-peer-review preview cards for a source node. */
 export default function SourceCredibility({ node }: { node: GraphNode }) {
-  const doi = node.extras.doi as string | undefined;
+  // Only a real DOI ("10.…"); the extraction wrote "Not reported" for some (design review, 2026-12-20).
+  const doi = [node.extras.doi as string | undefined].find((d) => d && /^10\./.test(String(d).trim()));
   const sourceUrl = node.extras.sourceUrl as string | undefined;
   const critiqueStatus = node.extras.critiqueStatus as CritiqueStatus | undefined;
   const pubpeerCommentCount = node.extras.pubpeerCommentCount as number | undefined;

@@ -591,6 +591,10 @@ fs.mkdirSync(path.dirname(OUT), { recursive: true });
 // vault/sysrev/dgraph/archive/pre-2023/ (see DESIGN-LOG.md, 2026-12-20, for the first such move).
 const REVIEW_START_YEAR = 2023;
 const preStart = nodes.filter((n) => n.type === "SRC" && /^\d{4}/.test(String(n.extras.apaYear ?? "")) && parseInt(String(n.extras.apaYear), 10) < REVIEW_START_YEAR);
+// A source with no year drops out of the home page's year chart, so its count disagrees with the other
+// charts (SRC-058 said "Not reported", JP, 2026-12-20). Name it so someone fills in apaYear.
+const undatedSrc = nodes.filter((n) => n.type === "SRC" && !/^\d{4}/.test(String(n.extras.apaYear ?? "")));
+for (const n of undatedSrc) console.warn(`WARNING: ${n.id} has no publication year (apaYear: ${JSON.stringify(n.extras.apaYear ?? null)}); set it in ${n.filename}`);
 if (preStart.length && !process.env.ALLOW_PRE_2023) {
   console.error(`ERROR: ${preStart.length} source(s) published before ${REVIEW_START_YEAR}, outside the review:`);
   for (const n of preStart) console.error(`  ${n.id}  ${n.extras.apaYear}  ${n.filename}`);
