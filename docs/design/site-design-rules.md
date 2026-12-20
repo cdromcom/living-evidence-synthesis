@@ -88,3 +88,14 @@ passes do not undo them. Where a rule and older notes disagree, this file wins; 
 - `/pipeline` is built from `lib/pipeline-stages.ts`, not from `vault/Welcome.md`. No Mermaid diagrams and no long
   prose on the site (JP, 2026-12-20: "elegant, modern, interactive, condensed"). When the pipeline in
   `vault/pipeline/skills/Skill.md` changes, update `lib/pipeline-stages.ts` in the same pull request.
+
+## Reading pages
+
+- No headline effect-size box on evidence pages (JP, 2026-12-20). Numbers live in the Evidence text and in the
+  claim's forest-and-trees plot.
+- Node links show only the node's words. IDs, pipeline keys (E-F1, C-C2a) and Primary/Secondary tiers are hidden
+  and shown on hover or focus through `.dg-link` and `data-dg` (`lib/dgLabel.ts`). Any new list of node links uses
+  `splitTier()` and the same classes.
+- No divider line directly under a section heading.
+- A claim's results are a forest-and-trees plot: one dot and interval per evidence item, one panel per metric, no
+  pooled estimate. Title "Forest-and-trees plot (k = N EVDs, metric)"; labels and footer kept short.

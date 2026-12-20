@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { GraphEdge } from "@/lib/data";
 import { EDGE_TYPE_LABELS, NODE_TYPE_ORDER, getNodeById } from "@/lib/data";
 import NodeTypeBadge from "./NodeTypeBadge";
+import { splitTier } from "@/lib/dgLabel";
 
 /**
  * One compact box in the right rail: a row per linked node type with its count;
@@ -43,14 +44,19 @@ export default function LinkedNodes({ nodeId, inbound, outbound }: { nodeId: str
                     <NodeTypeBadge type={type} plural shortcut={String(NODE_TYPE_ORDER.indexOf(type) + 1)} />
                   </summary>
                   <ul className="mb-2 ml-6 mt-1 space-y-1.5">
-                    {ofType.map((n) => (
+                    {ofType.map((n) => {
+                      // The ID and the Primary/Secondary tier show on hover or focus only (JP, 2026-12-20).
+                      const { tier, text } = splitTier(n.title);
+                      return (
                       <li key={n.id}>
-                        <Link href={`/nodes/${n.id}`} title={n.title} className="block text-sm leading-snug text-ink/85 hover:text-forest">
-                          <span className="mono text-muted-ink">{n.id}</span> {n.title}
+                        <Link href={`/nodes/${n.id}`} title={n.title} data-dg={[n.id, tier].filter(Boolean).join(" · ")} className="dg-link block text-sm leading-snug text-ink/85 hover:text-forest">
+                          <span className="dg-prefix">{n.id} {tier ? `${tier}: ` : ""}</span>
+                          {text}
                         </Link>
                         {relations.get(n.id)!.size > 0 && <span className="text-sm text-muted-ink">{[...relations.get(n.id)!].join(", ")}</span>}
                       </li>
-                    ))}
+                      );
+                    })}
                   </ul>
                 </details>
               </li>

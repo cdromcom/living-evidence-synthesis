@@ -13,7 +13,6 @@ import NodeLayout from "@/components/NodeLayout";
 import NodeTypeBadge from "@/components/NodeTypeBadge";
 import StatusBadge from "@/components/StatusBadge";
 import LiveNodeStatus from "@/components/LiveNodeStatus";
-import KeyResultStat from "@/components/KeyResultStat";
 import ClaimResultsPlot, { type ClaimResultRow } from "@/components/ClaimResultsPlot";
 import { extractKeyResult } from "@/lib/keyResult";
 import LinkedNodes from "@/components/LinkedNodes";
@@ -92,7 +91,6 @@ export default async function NodeDetailPage({
   const inbound = getInboundEdges(node.id);
   // Headline numbers (design review fix 6, 2026-12-20): an evidence page's own result, and on a
   // claim page every supporting or refuting evidence item's result on one axis.
-  const keyResult = node.type === "EVD" ? extractKeyResult(node.bodyMarkdown) : null;
   const claimRows: ClaimResultRow[] =
     node.type === "CLM"
       ? inbound
@@ -253,7 +251,6 @@ export default async function NodeDetailPage({
           />
         </div>
       )}
-      {keyResult && <KeyResultStat result={keyResult} />}
       {claimRows.length > 0 && <ClaimResultsPlot rows={claimRows} />}
       <CaveatMeta severity={caveatSeverity} caveatType={caveatType} />
 

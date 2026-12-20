@@ -3,6 +3,7 @@ import EVD_QUOTE_BLOCKS_JSON from "./evd-quote-blocks.json";
 import { ROW_LABEL_TO_ID } from "./qualityLabels";
 import katex from "katex";
 import { sanitizeRenderedHtml } from "./sanitize";
+import { quietNodeLabels } from "./dgLabel";
 import { openSync, readSync, closeSync } from "node:fs";
 import { join } from "node:path";
 
@@ -1201,7 +1202,7 @@ export function renderMarkdownUnsanitized(
     insertAfterProcedure(collapseNestedEvidence(collapseLongQuotes(html)), procedureBlock),
     atAGlanceBlock
   );
-  const tagged = tagTripodRows(tagAppraisalRows(withQuotes));
+  const tagged = tagTripodRows(tagAppraisalRows(policy === "open" ? withQuotes : quietNodeLabels(withQuotes)));
   const sectioned =
     policy === "open"
       ? tagged

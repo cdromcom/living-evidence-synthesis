@@ -1,43 +1,57 @@
 import Link from "next/link";
 import type { KeyResult } from "@/lib/keyResult";
+import { splitTier } from "@/lib/dgLabel";
 
 export type ClaimResultRow = { id: string; title: string; stance: "supports" | "refutes"; result: KeyResult };
 
 const fmt = (n: number) => String(n).replace("-", "−");
 
-/**
- * The claim's evidence as one dot plot (design review fix 6, 2026-12-20): CLM-096 listed 18 kappa
- * values (3 prompts × 6 bias domains) as bullets, a grid read as a list. Rows that share the most
- * common metric are drawn on one axis, with 95% intervals where the evidence reports them, so the
- * claim's case shows at a glance. Shown only when three or more rows share a metric.
- */
-export default function ClaimResultsPlot({ rows }: { rows: ClaimResultRow[] }) {
-  const byMetric = new Map<string, ClaimResultRow[]>();
-  for (const r of rows) {
-    const key = `${r.result.metric.toLowerCase()}|${r.result.percent}`;
-    byMetric.set(key, [...(byMetric.get(key) ?? []), r]);
-  }
-  const shared = [...byMetric.values()].sort((a, b) => b.length - a.length)[0];
-  if (!shared || shared.length < 3) return null;
-  const percent = shared[0].result.percent;
-  const values = shared.flatMap((r) => [r.result.value, r.result.ciLow ?? r.result.value, r.result.ciHigh ?? r.result.value]);
-  const lo = percent ? 0 : Math.min(0, Math.floor(Math.min(...values) * 10) / 10);
-  const hi = percent ? 100 : Math.max(1, Math.ceil(Math.max(...values) * 10) / 10);
-  const x = (v: number) => `${((v - lo) / (hi - lo)) * 100}%`;
-  const ticks = percent ? [0, 25, 50, 75, 100] : Array.from({ length: Math.round((hi - lo) / 0.25) + 1 }, (_, i) => +(lo + i * 0.25).toFixed(2));
-  const sorted = [...shared].sort((a, b) => a.title.localeCompare(b.title));
-  const others = rows.length - shared.length;
+/** About five or six round ticks between lo and hi. */
+function niceTicks(lo: number, hi: number): number[] {
+  const raw = (hi - lo) / 5 || 1;
+  const mag = 10 ** Math.floor(Math.log10(raw));
+  const step = [1, 2, 2.5, 5, 10].map((m) => m * mag).find((s) => s >= raw) ?? raw;
+  const out: number[] = [];
+  for (let t = Math.floor(lo / step) * step; t <= hi + step * 1e-6; t += step) out.push(+t.toFixed(6));
+  if (out[out.length - 1] < hi) out.push(+(out[out.length - 1] + step).toFixed(6));
+  return out;
+}
+
+/** Row labels without the tier and without the words every row in the panel shares. */
+function shortLabels(rows: ClaimResultRow[]): Map<string, string> {
+  const words = rows.map((r) => splitTier(r.title).text.split(/\s+/));
+  const shared =
+    rows.length > 1 ? new Set(words[0].filter((w) => words.every((ws) => ws.includes(w)))) : new Set<string>();
+  return new Map(
+    rows.map((r, i) => {
+      const kept = words[i].filter((w) => !shared.has(w)).join(" ");
+      return [r.id, kept || words[i].join(" ")];
+    })
+  );
+}
+
+function Panel({ rows, heading }: { rows: ClaimResultRow[]; heading: string | null }) {
+  const percent = rows[0].result.percent;
+  const values = rows.flatMap((r) => [r.result.value, r.result.ciLow ?? r.result.value, r.result.ciHigh ?? r.result.value]);
+  const lo = percent ? 0 : Math.min(0, ...values);
+  const hi = percent ? 100 : Math.max(...values) <= 1 ? 1 : Math.max(...values);
+  const ticks = niceTicks(lo, hi);
+  const a = ticks[0];
+  const b = ticks[ticks.length - 1];
+  const x = (v: number) => `${((v - a) / (b - a)) * 100}%`;
+  const labels = shortLabels(rows);
+  const sorted = [...rows].sort((p, q) => (labels.get(p.id) ?? "").localeCompare(labels.get(q.id) ?? ""));
+  const metric = `${rows[0].result.metric}${percent ? " (%)" : ""}`;
 
   return (
-    <section className="mt-6 max-w-3xl" aria-labelledby="claim-results-heading">
-      <h2 id="claim-results-heading" className="text-sm font-semibold">
-        Results at a glance: {shared[0].result.metric}
-        {percent ? " (%)" : ""}, {shared.length} evidence items
-      </h2>
-      <table className="mt-2 w-full border-collapse text-sm">
-        <caption className="sr-only">
-          {shared[0].result.metric} reported by each evidence item for this claim, with 95% intervals where reported
-        </caption>
+    <div className="mt-3">
+      {heading && (
+        <p className="text-xs font-semibold text-muted-ink">
+          {heading} · k = {rows.length}
+        </p>
+      )}
+      <table className="mt-1 w-full border-collapse text-sm">
+        <caption className="sr-only">{metric} for each evidence item, with 95% intervals where reported</caption>
         <thead className="sr-only">
           <tr>
             <th scope="col">Evidence</th>
@@ -48,16 +62,16 @@ export default function ClaimResultsPlot({ rows }: { rows: ClaimResultRow[] }) {
         <tbody>
           {sorted.map((r) => (
             <tr key={r.id} className="border-t border-border/60">
-              <th scope="row" className="w-[45%] py-1.5 pr-3 text-left font-normal">
+              <th scope="row" className="w-[28%] py-1 pr-3 text-left font-normal">
                 <Link href={`/nodes/${r.id}`} className="link-quiet line-clamp-1" title={r.title}>
-                  {r.title}
+                  {labels.get(r.id)}
                 </Link>
               </th>
-              <td className="w-16 py-1.5 pr-3 text-right tabular-nums">
+              <td className="w-14 py-1 pr-3 text-right tabular-nums">
                 {r.result.display}
                 {r.stance === "refutes" && <span className="sr-only"> (refutes)</span>}
               </td>
-              <td className="py-1.5" aria-hidden>
+              <td className="py-1" aria-hidden>
                 <div className="relative h-4">
                   <div className="absolute inset-x-0 top-1/2 h-px bg-border" />
                   {r.result.ciLow !== null && r.result.ciHigh !== null && (
@@ -89,10 +103,37 @@ export default function ClaimResultsPlot({ rows }: { rows: ClaimResultRow[] }) {
           </tr>
         </tbody>
       </table>
-      <p className="mt-2 text-xs text-muted-ink">
-        Filled dots support the claim, hollow dots refute it; lines are 95% intervals where the paper reports them.
-        {others > 0 ? ` ${others} other evidence ${others === 1 ? "item reports" : "items report"} a different measure and ${others === 1 ? "is" : "are"} listed below.` : ""}
-      </p>
+    </div>
+  );
+}
+
+/**
+ * Forest-and-trees plot (JP, 2026-12-20): every evidence item's own result for the claim, one dot
+ * each, so a reader sees the trees (each study's number and interval) and the forest (where they
+ * fall together). Deliberately no pooled estimate: this is not a meta-analysis. Items that report
+ * different metrics get one panel per metric on its own axis. Shown when three or more evidence
+ * items report a number.
+ */
+export default function ClaimResultsPlot({ rows }: { rows: ClaimResultRow[] }) {
+  if (rows.length < 3) return null;
+  const byMetric = new Map<string, ClaimResultRow[]>();
+  for (const r of rows) {
+    const key = `${r.result.metric.toLowerCase()}|${r.result.percent}`;
+    byMetric.set(key, [...(byMetric.get(key) ?? []), r]);
+  }
+  const panels = [...byMetric.values()].sort((a, b) => b.length - a.length);
+  const single = panels.length === 1;
+  const label = (g: ClaimResultRow[]) => `${g[0].result.metric}${g[0].result.percent ? " (%)" : ""}`;
+
+  return (
+    <section className="mt-6 max-w-3xl" aria-labelledby="claim-results-heading">
+      <h2 id="claim-results-heading" className="text-sm font-semibold">
+        Forest-and-trees plot (k = {rows.length} EVDs, {single ? label(panels[0]) : `${panels.length} metrics`})
+      </h2>
+      {panels.map((g) => (
+        <Panel key={label(g)} rows={g} heading={single ? null : label(g)} />
+      ))}
+      <p className="mt-1 text-xs text-muted-ink">● supports · ○ refutes · lines: 95% CI</p>
     </section>
   );
 }
