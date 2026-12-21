@@ -72,8 +72,8 @@ function Panel({ rows }: { rows: ClaimResultRow[] }) {
   // (JP, 2026-12-21: "brief, legible (non-italicized) titles in lowercase indicating the grouping rule/type").
   const named = groups.filter((g) => g.name);
   const lastWords = new Set(named.map((g) => g.name.trim().split(/\s+/).pop()!.toLowerCase()));
-  const rule = named.length === 0 ? "one row per finding" : lastWords.size === 1 ? `grouped by ${[...lastWords][0]}` : "grouped by condition";
-  const title = `${metric}, ${rule}`.toLowerCase();
+  const rule = named.length === 0 ? "" : lastWords.size === 1 ? `grouped by ${[...lastWords][0]}` : "grouped by condition";
+  const title = (rule ? `${metric}, ${rule}` : metric).toLowerCase();
 
   return (
     <div className="mt-4">

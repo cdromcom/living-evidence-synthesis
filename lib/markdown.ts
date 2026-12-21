@@ -1246,7 +1246,7 @@ export function renderMarkdown(
 
 /** The renderer without the sanitising step; exported only for scripts/check-sanitize.ts. */
 /**
- * Section names as readers see them (JP, 2026-12-21: "Papers Claiming", "Refute Questions", and the same pattern
+ * Section names as readers see them (JP, 2026-12-21: "Papers Claiming", "Refutes Questions", and the same pattern
  * for the rest). The vault keeps its own headings, because build-graph.mjs, reverse_links.py, check_links.py and
  * vault_to_gsheet.py find sections by those names; only the page text changes. Heading ids stay as they were.
  */
@@ -1254,7 +1254,7 @@ export const SECTION_DISPLAY_NAMES: [RegExp, string][] = [
   [/^(?:Key )?Papers Making This Claim$/i, "Papers Claiming"],
   [/^(?:Key )?Papers Asking (?:this )?Question$/i, "Papers Asking"],
   [/^Supports Question\(s\)$/i, "Support Questions"],
-  [/^Refutes Question\(s\)$/i, "Refute Questions"],
+  [/^Refutes Question\(s\)$/i, "Refutes Questions"],
   [/^Answers Question\(s\)$/i, "Answers Questions"],
   [/^Supports Claim\(s\)$/i, "Supports Claims"],
   [/^Refutes Claim\(s\)$/i, "Refute Claims"],
@@ -1294,7 +1294,8 @@ export function renderMarkdownUnsanitized(
         return tiles ? head + tiles + "\n\n" : whole;
       }
     );
-  if (policy === "EVD")
+  // Caveat pages keep their "Source" heading, with the same tiles (JP, 2026-12-21).
+  if (policy === "EVD" || policy === "CVT")
     md = md.replace(/^(## Source\n\n)((?:\[[^\]\n]+\]\(\/nodes\/SRC-\d+(?: "[^"\n]*")?\)[ \t]*\n?)+)/m, (whole: string, head: string, body: string) => {
       const tiles = paperTiles(body);
       return tiles ? head + tiles + "\n\n" : whole;

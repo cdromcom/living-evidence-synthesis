@@ -112,8 +112,8 @@ passes do not undo them. Where a rule and older notes disagree, this file wins; 
 - A claim's results are a synthesis plot (`ClaimResultsPlot`, the only plot of its kind): one dot and
   interval per evidence item, one panel per metric, no pooled estimate. Title "Synthesis plot: k = N EVDs, metric"
   with the metric in lower case, for screen readers only. Each panel has a **short visible title in lower case, never
-  italic**, naming the metric and the grouping rule ("weighted kappa, grouped by prompt", "cohen's kappa, one row per
-  finding") (JP, 2026-12-21). No "Figure" label, no note, no axis-label footer: the metric is in the title and in each
+  italic**, naming the metric and the grouping rule ("weighted kappa, grouped by prompt"); a panel with no groups names
+  only the metric ("cohen's kappa") (JP, 2026-12-21). No "Figure" label, no note, no axis-label footer: the metric is in the title and in each
   dot's hover note, which stacks value, interval, metric and stance on separate lines. A rule above the rows and one
   below, none between rows; the tick labels sit below the bottom rule. Type follows Butterick's Practical Typography:
   true minus signs, an en dash for ranges, tabular figures.
@@ -128,8 +128,8 @@ passes do not undo them. Where a rule and older notes disagree, this file wins; 
 
 ## Section names
 
-- Readers see "Papers Claiming", "Papers Asking", "Support Questions", "Refute Questions", "Answers Questions",
-  "Supports Claims" and "Refute Claims" (JP, 2026-12-21); an EVD page's "Source" reads "Paper Showing". The vault
+- Readers see "Papers Claiming", "Papers Asking", "Support Questions", "Refutes Questions", "Answers Questions",
+  "Supports Claims" and "Refute Claims" (JP, 2026-12-21); an EVD page's "Source" reads "Paper Showing"; a caveat page keeps "Source". The vault
   headings stay as they are.
 - A citation inside quoted text stays as the authors wrote it, in brackets; only citations outside quotations become
   superscripts (JP, 2026-12-21).
@@ -156,7 +156,7 @@ passes do not undo them. Where a rule and older notes disagree, this file wins; 
   and Full screen squares, just above the top rule.
 - Body tables follow APA 7th edition: no vertical lines or cell borders, no shaded header, a heavier rule above the
   header and under the last row, a light rule under the header.
-- Papers Claiming, Papers Asking and Paper Showing show one tile per paper in a grid (design B, JP 2026-12-21): the
+- Papers Claiming, Papers Asking, Paper Showing and a caveat page's Source show one tile per paper in a grid (design B, JP 2026-12-21): the
   year, the title, the author and year, and the venue, all from the source node, with no other words.
 - A node with no screenshot shows a drawn "missing screenshot" placeholder (a torn photo, drawn for LIVES), in larger
   text, not a line of small grey text.
