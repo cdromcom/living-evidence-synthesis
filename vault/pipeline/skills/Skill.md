@@ -41,6 +41,7 @@ Site design rules (colours, links, type scale, charts, keyboard and accessibilit
 7. **The site's pipeline page is data.** `/pipeline` reads `lib/pipeline-stages.ts`. When a stage, model or human check here changes, change that file in the same pull request, so the page never drifts from this skill. Keep each step to one line.
 8. **One entry per linked node.** A section such as Refutes Question(s) lists each node once, even when two local questions were merged into one page (`uniq_links` in `write_nodes.py`; the site and `build-graph.mjs` also drop and report repeats). CLM-096 listed QUE-032 twice before this rule.
 9. **Two statuses.** Every page is "AI draft" until a person has checked it, then "Human validated". The vault's `draft` and `test, not validated` both map to AI draft in `build-graph.mjs`; do not invent other status labels.
+10. **No scrolling in Weighted Evidence (JP, 2026-12-21: "never ever").** Weighted Evidence tables and plots never scroll, vertically or horizontally, at any screen size. Fit them to the page: full statements wrap or stack, the plot column shrinks. Applies to anything a run adds to a claim page.
 
 ## Vault structure (summary)
 

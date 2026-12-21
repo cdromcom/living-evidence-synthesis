@@ -1250,6 +1250,10 @@ details.provenance-quiet table { font-size: var(--fs-caption); }
 /* Table and figure toolbar and full-screen view */
 .media-fig { margin: var(--space-5) 0; }
 .media-scroll { overflow-x: auto; }
+/* Weighted Evidence plots never scroll, in either direction (JP, 2026-12-20: "never ever"). The plot fits its
+   container instead: labels wrap, the plot column shrinks, and phones stack each row (ClaimResultsPlot.tsx). */
+.plot-media .media-scroll { overflow: visible; }
+.plot-media .media-fig { margin: var(--space-2) 0 0; }
 .media-clickable { cursor: zoom-in; }
 .media-toolbar {
   display: flex;
@@ -1274,6 +1278,8 @@ details.provenance-quiet table { font-size: var(--fs-caption); }
   list-style: none;
 }
 .media-btn:hover { border-color: var(--color-forest); color: var(--color-ink); }
+/* Copy, Download and Full screen are icons only (JP, 2026-12-20): square buttons of one size. */
+.media-btn:not(:has(span)) { padding: 0.4em; line-height: 0; }
 /* Table toolbars show on hover or when a control inside the table has keyboard
    focus; Tab still reaches them. Touch screens, which cannot hover, keep them. */
 @media (hover: hover) {
@@ -1316,27 +1322,7 @@ body.media-overlay-open { overflow: hidden; }
 .media-overlay-stage img { max-width: 100%; height: auto; display: block; margin: auto; }
 .media-overlay-grounding { max-width: 1100px; margin: 0 auto; }
 
-/* Node links with a summary: a tooltip that appears at once */
-a[data-tip] { position: relative; }
-a[data-tip]:hover::after, a[data-tip]:focus-visible::after {
-  content: attr(data-tip);
-  position: absolute;
-  left: 0;
-  top: calc(100% + 4px);
-  z-index: 50;
-  width: max-content;
-  max-width: min(26rem, 80vw);
-  padding: 0.5em 0.7em;
-  font-size: var(--fs-caption);
-  font-weight: 400;
-  line-height: 1.4;
-  white-space: normal;
-  color: var(--color-ink, #1c1917);
-  background: var(--color-card);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-md, 6px);
-  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
-}
+/* Node links show no tooltip (JP, 2026-12-20). */
 
 /* Dark mode: callouts drop the tinted fill (a left rule in the callout's
    colour marks the type, as GitHub's Markdown alerts do), and the accents are

@@ -1,11 +1,12 @@
 /**
  * Tables and figures on a node page (JP, 2026-11-28): every table and every grounding screenshot gets a small toolbar,
  * and clicking the table or figure itself opens a near full-screen view that closes when clicked again or on Escape.
- *   Full screen   enlarge the table or figure (click it again, or press Escape, to leave)
  *   Copy          as Markdown (tables), PNG or JPG (a browser that cannot copy a JPG to the clipboard gets a PNG and a note)
  *   Download      as .md (tables), .png or .jpg
+ *   Full screen   enlarge the table or figure (click it again, or press Escape, to leave)
+ *   The three are icons only, in that order (JP, 2026-12-20).
  *   Grounding     (camera icon) opens the grounding screenshot of the table or figure with its caption and citation, in the page and in full screen
- * Node links with a summary show it as a tooltip. No dependency: the PNG and JPG are drawn from the table through an SVG foreignObject
+ * Node links show no tooltip. No dependency: the PNG and JPG are drawn from the table through an SVG foreignObject
  * (styles inlined) or straight from the image, both same-origin.
  */
 
@@ -162,7 +163,9 @@ function menu(label: string, mode: "copy" | "download", s: Subject, host: HTMLEl
   d.className = "media-menu";
   const sum = document.createElement("summary");
   sum.className = "media-btn";
-  sum.innerHTML = `${mode === "copy" ? COPY : DOWNLOAD}<span>${label}</span>`;
+  sum.innerHTML = mode === "copy" ? COPY : DOWNLOAD;
+  sum.setAttribute("aria-label", label);
+  sum.title = label;
   sum.addEventListener("click", (e) => e.stopPropagation());
   const list = document.createElement("div");
   list.className = "media-menu-list";
@@ -191,8 +194,9 @@ function groundingAfter(node: Element): HTMLElement | null {
 function toolbar(s: Subject, host: HTMLElement, opts: { overlay?: boolean; onGround?: () => void; onClose?: () => void }): HTMLElement {
   const bar = document.createElement("div");
   bar.className = "media-toolbar";
-  if (!opts.overlay) bar.append(button("Full screen", `${EXPAND}<span>Full screen</span>`, () => openOverlay(s)));
+  // Copy, Download, Full screen, icons only (JP, 2026-12-20); each keeps its name for screen readers and as a tooltip.
   bar.append(menu("Copy", "copy", s, host), menu("Download", "download", s, host));
+  if (!opts.overlay) bar.append(button("Full screen", EXPAND, () => openOverlay(s)));
   if (s.grounding) {
     bar.append(
       button("Grounding screenshot (the table or figure as printed in the paper)", `${CAMERA}<span>Grounding</span>`, () => {
@@ -301,10 +305,8 @@ function wrapSubject(el: HTMLElement, kind: "table" | "image", name: string) {
 
 /** Adds the toolbars and the tooltips inside one rendered article; returns the cleanup. */
 export function enhanceMedia(root: HTMLElement): () => void {
-  for (const a of Array.from(root.querySelectorAll<HTMLAnchorElement>('a[href^="/nodes/"][title]'))) {
-    a.dataset.tip = a.title; // a styled tooltip (see globals.css) instead of the slow native one
-    a.removeAttribute("title");
-  }
+  // Node links show no preview (JP, 2026-12-20), so a leftover title on one is dropped rather than turned into a tooltip.
+  for (const a of Array.from(root.querySelectorAll<HTMLAnchorElement>('a[href^="/nodes/"][title]'))) a.removeAttribute("title");
   const tables = Array.from(root.querySelectorAll<HTMLTableElement>("table")).filter(
     (t) => !t.closest("details.provenance-quiet") && !t.closest(".media-fig")
   );

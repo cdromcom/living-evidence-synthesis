@@ -82,6 +82,11 @@ passes do not undo them. Where a rule and older notes disagree, this file wins; 
 
 - Controls in one toolbar share a height and a shape: pills of `h-9` (chips, menus, segmented toggles such as
   Cards/Table). A segmented toggle is a pill with pill segments inside, never a square box (JP, 2026-12-20).
+- On All nodes, the Cards/Table toggle and the sort menu sit at the right end of the filter row, flush with the
+  chips. There is no Clear filters button (JP, 2026-12-21). Below `lg` the toggle is icon-only so the row fits. Keep
+  menu labels short ("Sort: Links").
+- Details about one item on a chart open in a hover card beside that item, not in a line under the chart
+  (JP, 2026-12-21). Node links in text stay the exception: no previews.
 
 ## The pipeline page
 
@@ -102,6 +107,14 @@ passes do not undo them. Where a rule and older notes disagree, this file wins; 
 - No divider line directly under a section heading.
 - A claim's results are a forest-and-trees plot (`ClaimResultsPlot`, the only plot of its kind): one dot and
   interval per evidence item, one panel per metric, no pooled estimate. Title "Forest-and-trees plot (k = N EVDs,
-  metric)" with the metric in lower case. Labels wrap, never cut off. No value column, no footer, no line across a
+  metric)" with the metric in lower case. Labels are the full statement, never shortened or cut off: one line where there
+  is room, wrapped where there isn't, stacked above the dot on a phone.
+- **No scrolling inside Weighted Evidence tables or plots, ever** (JP, 2026-12-21), neither vertical nor horizontal,
+  at any screen size. No `overflow` scroll container and no `max-height` on them; fit the content to the container. No value column, no footer, no line across a
   row; the value, stance and interval meaning show on hover or focus of the dot.
 - Icon arrays use paper outlines, shaded or not, in a fixed order across rows, with hover that names the item.
+
+## Media buttons
+
+- Every table, screenshot and plot has the same buttons, in this order: Copy, Download, Full screen. Icons only, each
+  with an `aria-label` and a `title` naming it (`components/media-tools.ts`; plots use `PlotMedia`).
