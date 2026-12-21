@@ -96,6 +96,14 @@ Dependencies: `fitz` (PyMuPDF), `pdftoppm` (poppler-utils, optional).
 - `lives_run.py` recheck (since 2026-12-12): prompt `prompts/recheck-v4.md`; each finding is sent with Neon's statement, its metrics and its numbers list (`recheck_line`), not the metrics alone. The stage log records `tokens_in`, `tokens_out` and `cached_tokens` (prompt-cache hits the API reports).
 - `run_to_gsheet.py`: tab 'Numbers for JP (EVD)' (2026-12-12): image-checked numbers not confirmed and statement numbers Liquid did not see, with the crop (picture, or an 'open screenshot' link with `--link-images` and `--link-map`), and JP's columns 'JP: number correct?' (dropdown, choices on the Lists tab) and 'JP: note'. Column notes: `config/column_notes.json` by_sheet 'Numbers for JP*'.
 
+## Added 2026-12-21 (prompting tactics)
+
+- `prompt_tactics.py`: codes the 11 prompting tactics for every current source from TRIPOD 9a, 6c, 6d and the Methods.
+  Gemini 4 Neon and Opus 5.5 rate; GPT-6.2 Sol settles disagreements; a "used" needs a quote found in the PDF (or the
+  page's own quotes). `--estimate`, `--pilot` (5 papers, compared with the hand coding), `--all`; `--batch` for half
+  price; `--cap` (default USD 10) stops the run and writes nothing. Output: `lib/promptTactics.generated.json` and
+  `pipeline/runs/prompt-tactics/<run>/spot-check.csv` (three papers per batch for JP).
+
 ## Setup
 Read `pipeline/SETUP.md` first: folder layout, accounts, API keys, browser settings. Scripts fail partway without it.
 - `tidy_new_papers.py` (2026-12-04): Word files in the report folders become PDFs (Microsoft Word, Mac only; the Word file moves to `word-originals/`), every PDF gets the name `Author - Year - Title.pdf` from its DOI and OpenAlex, duplicates go to the Trash; `find_supp_mat.py scan` runs it first. Log: `~/.cache/lives-bench/screening/tidy_log.jsonl`.

@@ -1,6 +1,11 @@
 # Plan: Prompting across sources, for every included paper
 
-Status: proposal for JP (2026-12-20). Nothing is built yet.
+Status (2026-12-21): JP approved the run on the 33 current sources only, within about USD 5 to 10. The script is
+`vault/pipeline/scripts/prompt_tactics.py`; it needs the model keys in `~/.config/lives-ai-raters/.env`, so it runs on
+JP's machine. `--estimate` gave about USD 2.80 at list prices for all 33 (inputs are about 3,600 tokens per paper, far
+under the 15,000 to 25,000 first assumed). The run stops, writing nothing, if it passes `--cap` (USD 10).
+The Prompts page switches from the hand coding to `lib/promptTactics.generated.json` once that file covers every
+current source.
 
 ## Where it stands
 

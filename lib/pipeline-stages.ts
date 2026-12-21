@@ -49,6 +49,7 @@ export const PIPELINE_STAGES: PipelineStage[] = [
       { kind: "tool", title: "Spotlight the quote", detail: "The exact quote is found and highlighted on the page; a quote not found is a flag.", by: ["PyMuPDF"] },
       { kind: "model", title: "Check every finding", detail: "Relevancy, fidelity, quote and table grounding, and a look at each crop.", by: ["Decision models", "Sol", "Sonnet 5.5"] },
       { kind: "person", title: "Spot check A", detail: "Three PICOST cards per paper; one error stops the batch.", by: ["JP"] },
+      { kind: "model", title: "Prompting tactics", detail: "Two models code 11 prompting tactics, each backed by a quote; a third settles disagreements. Three papers per batch are spot-checked.", by: ["Gemini 4 Neon", "Opus 5.5", "Sol", "prompt_tactics.py", "JP"] },
     ],
     loop: "An error in spot check A means the prompt is fixed and the batch reruns.",
   },
