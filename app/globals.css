@@ -1295,12 +1295,14 @@ details.provenance-quiet table { font-size: var(--fs-caption); }
 .media-btn:hover { border-color: var(--color-forest); color: var(--color-ink); }
 /* Copy, Download and Full screen are icons only (JP, 2026-12-20): square buttons of one size. */
 .media-btn:not(:has(span)) { padding: 0.4em; line-height: 0; }
-/* Table toolbars show on hover or when a control inside the table has keyboard
-   focus; Tab still reaches them. Touch screens, which cannot hover, keep them. */
+/* Copy, Download and Full screen show only while the pointer is over the table, plot or screenshot, or a control
+   inside it has keyboard focus (JP, 2026-12-21), everywhere on the site. Tab still reaches them, and touch screens,
+   which cannot hover, keep them. A plot's short title stays. */
 @media (hover: hover) {
-  .prose-node .media-table > .media-toolbar { opacity: 0; transition: opacity 0.12s; }
-  .prose-node .media-table:hover > .media-toolbar,
-  .prose-node .media-table:focus-within > .media-toolbar { opacity: 1; }
+  .media-fig > .media-toolbar > :not(.plot-title-bar) { opacity: 0; transition: opacity 0.12s; }
+  .media-fig:hover > .media-toolbar > :not(.plot-title-bar),
+  .media-fig:focus-within > .media-toolbar > :not(.plot-title-bar),
+  .media-fig:has(details.media-menu[open]) > .media-toolbar > :not(.plot-title-bar) { opacity: 1; }
 }
 details.media-menu { position: relative; }
 details.media-menu > summary::-webkit-details-marker { display: none; }
@@ -1971,12 +1973,8 @@ body:has(main .synthesis-board) .lives-help {
    and Full screen squares, just above the top rule (JP, 2026-12-21). PlotMedia.tsx puts a copy of the title there. */
 .plot-media .media-toolbar { align-items: flex-end; margin-bottom: 0.3rem; }
 .plot-media .plot-title-bar { margin: 0 auto 0 0; line-height: 1.1; padding-bottom: 0.05rem; }
-@media (hover: hover) {
-  .prose-node .plot-media .media-table > .media-toolbar { opacity: 1; }
-  .prose-node .plot-media .media-table > .media-toolbar > :not(.plot-title-bar) { opacity: 0; transition: opacity 0.12s; }
-  .prose-node .plot-media .media-table:hover > .media-toolbar > :not(.plot-title-bar),
-  .prose-node .plot-media .media-table:focus-within > .media-toolbar > :not(.plot-title-bar) { opacity: 1; }
-}
+.plot-media .media-toolbar { flex-wrap: nowrap; }
+.plot-media .plot-title-bar { flex: 1 1 auto; min-width: 0; }
 
 /* Body tables follow APA 7th edition (JP, 2026-12-21): no vertical lines, no cell borders and no shaded header; a
    heavier rule above the header, a light rule under it, and a heavier rule under the last row. The synthesis plot

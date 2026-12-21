@@ -3,24 +3,14 @@ import type { GraphEdge } from "@/lib/data";
 import { EDGE_TYPE_LABELS, NODE_TYPE_ORDER, getNodeById } from "@/lib/data";
 import NodeTypeBadge from "./NodeTypeBadge";
 import { splitTier } from "@/lib/dgLabel";
-import { Check, CircleHelp, CornerDownRight, Link2, Shapes, SlidersHorizontal, X, type LucideIcon } from "lucide-react";
-
-/** A small icon per relation, at the end of the linked node's statement (JP, 2026-12-20), in place of the words. */
-const RELATION_ICON: Record<string, LucideIcon> = {
-  Supports: Check,
-  Refutes: X,
-  Addresses: CircleHelp,
-  Qualifies: SlidersHorizontal,
-  "Relates to": Link2,
-  "Derived from": CornerDownRight,
-  Instantiates: Shapes,
-};
+/** Relations in the order their groups show (JP, 2026-12-21, design A: no mark per line, a muted label per group). */
+const RELATION_ORDER = ["Supports", "Refutes", "Addresses", "Qualifies", "Relates to", "Derived from", "Instantiates"];
 
 /**
  * One compact box in the right rail: a row per linked node type with its count;
  * each row opens (native <details>, so Tab and Enter work) to list its nodes.
- * Inbound and outbound links are merged; each link ends with a small icon for its relation
- * (JP, 2026-12-20), except "Mentions", which says nothing a reader can use (JP, 2026-12-13).
+ * Inbound and outbound links are merged and grouped by relation under small muted labels (JP, 2026-12-21, design A),
+ * except "Mentions", which says nothing a reader can use (JP, 2026-12-13).
  */
 export default function LinkedNodes({ nodeId, inbound, outbound }: { nodeId: string; inbound: GraphEdge[]; outbound: GraphEdge[] }) {
   // Each linked node with the relation(s) it has to this one, e.g. "Supports".
@@ -55,37 +45,42 @@ export default function LinkedNodes({ nodeId, inbound, outbound }: { nodeId: str
                     </svg>
                     <NodeTypeBadge type={type} plural shortcut={String(NODE_TYPE_ORDER.indexOf(type) + 1)} />
                   </summary>
-                  <ul className="mb-2 ml-6 mt-1 space-y-1.5">
-                    {ofType.map((n) => {
-                      // The ID and the Primary/Secondary tier are for screen readers only, with no hover preview (JP, 2026-12-20).
-                      const { tier, text } = splitTier(n.title);
-                      // The relation icon rides on the statement's last word, so it never drops onto a line of its own (JP, 2026-12-21).
-                      const cut = text.trimEnd().lastIndexOf(" ");
-                      const head = cut > 0 ? text.slice(0, cut + 1) : "";
-                      const tail = cut > 0 ? text.trimEnd().slice(cut + 1) : text;
-                      return (
-                      <li key={n.id}>
-                        <Link href={`/nodes/${n.id}`} className="block text-sm leading-snug text-ink/85 hover:text-forest">
-                          <span className="dg-prefix">{n.id} {tier ? `${tier}: ` : ""}</span>
-                          {head}
-                          <span className="whitespace-nowrap">
-                          {tail}
-                          {[...relations.get(n.id)!].map((rel) => {
-                            const Icon = RELATION_ICON[rel];
-                            return Icon ? (
-                              <span key={rel} role="img" aria-label={rel} title={rel} className="ml-1 inline-block whitespace-nowrap align-[-2px] text-muted-ink">
-                                <Icon size={13} strokeWidth={2.25} aria-hidden />
-                              </span>
-                            ) : (
-                              <span key={rel} className="ml-1 text-xs text-muted-ink">{rel}</span>
-                            );
-                          })}
-                          </span>
-                        </Link>
-                      </li>
-                      );
-                    })}
-                  </ul>
+                  <div className="mb-2 ml-6 mt-1 space-y-2">
+                    {(() => {
+                      // One group per relation, in RELATION_ORDER; a node with several relations shows under the first.
+                      // Nodes linked only by a mention come last, with no label.
+                      const groups = new Map<string, typeof ofType>();
+                      for (const n of ofType) {
+                        const rels = [...relations.get(n.id)!];
+                        const key = RELATION_ORDER.find((r) => rels.includes(r)) ?? rels[0] ?? "";
+                        if (!groups.has(key)) groups.set(key, []);
+                        groups.get(key)!.push(n);
+                      }
+                      const keys = [...groups.keys()].sort((x, y) => {
+                        const i = (k: string) => (k === "" ? 99 : RELATION_ORDER.indexOf(k) === -1 ? 50 : RELATION_ORDER.indexOf(k));
+                        return i(x) - i(y);
+                      });
+                      return keys.map((rel) => (
+                        <div key={rel || "none"}>
+                          {rel && <p className="group-label mb-1">{rel}</p>}
+                          <ul className="space-y-1.5">
+                            {groups.get(rel)!.map((n) => {
+                              // The ID and the Primary/Secondary tier are for screen readers only, with no hover preview (JP, 2026-12-20).
+                              const { tier, text } = splitTier(n.title);
+                              return (
+                                <li key={n.id}>
+                                  <Link href={`/nodes/${n.id}`} className="block text-sm leading-snug text-ink/85 hover:text-forest">
+                                    <span className="dg-prefix">{n.id} {tier ? `${tier}: ` : ""}</span>
+                                    {text}
+                                  </Link>
+                                </li>
+                              );
+                            })}
+                          </ul>
+                        </div>
+                      ));
+                    })()}
+                  </div>
                 </details>
               </li>
             );

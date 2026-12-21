@@ -122,7 +122,8 @@ if (!/\.plot-media \.media-scroll \{ overflow: visible; \}/.test(css)) fail("No 
 if (!/\.prose-node \.cite \{[^}]*color: inherit;/s.test(css)) fail("Superscript colour", "the .cite superscript markers are no longer the colour of the text around them");
 if (!/\.media-overlay \{[^}]*background: var\(--color-paper\)/s.test(css)) fail("Solid full screen", ".media-overlay background is not var(--color-paper)");
 if (!/layout"\) \?\? "none"/.test(code("components/NodeArticle.tsx"))) fail("One column", "NodeArticle.tsx no longer defaults to one column");
-if (!/whitespace-nowrap/.test(code("components/LinkedNodes.tsx"))) fail("Rail icons", "LinkedNodes.tsx no longer joins the relation icon to the last word");
+const linked = code("components/LinkedNodes.tsx");
+if (!/className="group-label/.test(linked) || /lucide-react/.test(linked)) fail("Linked nodes", "the rail groups linked nodes by relation under muted labels, with no mark on each line (design A)");
 if (!/<Network\b/.test(code("components/Footer.tsx"))) fail("Footer icon", "Footer.tsx lost the icon before Discourse graph");
 if (/What is a discourse graph\?/.test(code("components/Footer.tsx"))) fail("Footer", 'the footer link is called "About"');
 const explorer = code("components/NodesExplorer.tsx");
@@ -144,6 +145,9 @@ if (!/EVD: \[\[\/\^Source\$\/i, "Paper Showing"\]\]/.test(mdLib)) fail("Section 
 if (!/"Refutes Questions"\]/.test(mdLib)) fail("Section names", 'a claim page\'s "Refutes Question(s)" section reads "Refutes Questions"');
 if (!/policy === "EVD" \|\| policy === "CVT"\)\s*\n\s*md = md\.replace\(\/\^\(## Source/.test(mdLib)) fail("Paper tiles", "a caveat page's Source papers show as tiles too");
 if (/one row per finding/.test(plot)) fail("Plot titles", 'an ungrouped synthesis plot\'s title names only the metric (no ", one row per finding")');
+if (!/@media \(hover: hover\) \{\s*\.media-fig > \.media-toolbar > :not\(\.plot-title-bar\) \{ opacity: 0/.test(css2))
+  fail("Hover-only icons", "Copy, Download and Full screen show only on hover or keyboard focus, on every table, plot and screenshot");
+if (!/gap-x-30/.test(code("components/NodeLayout.tsx"))) fail("Sidebar gap", "the gap between the reading column and the sidebar is 7.5rem (gap-x-30)");
 if (!/function paperTiles/.test(mdLib) || (mdLib.match(/paperTiles\(body\)/g) || []).length < 2)
   fail("Paper tiles", "Papers Claiming, Papers Asking and Paper Showing show one tile per paper (design B)");
 if (!/md = superscriptCitations\(/.test(mdLib)) fail("Superscript citations", "lib/markdown.ts no longer turns bracketed citations into superscript markers");
