@@ -140,9 +140,10 @@ if (!/table:not\(\.plot-table\) thead th \{[^}]*border-top: 1\.5px/s.test(css2))
 const mdLib = code("lib/markdown.ts");
 if (!/MISSING_SHOT_SVG/.test(mdLib) || /none\("screenshot"\)/.test(mdLib)) fail("Missing screenshot", 'a node with no screenshot shows the drawn "missing screenshot" placeholder');
 if (!/EVD: \[\[\/\^Source\$\/i, "Paper Showing"\]\]/.test(mdLib)) fail("Section names", 'an EVD page\'s "Source" section reads "Paper Showing"');
-if (/links\.length === 1 \? links\[0\]/.test(mdLib)) fail("Bare paper links", "Papers Claiming and Papers Asking are always a bulleted list, even with one paper");
+if (!/function paperTiles/.test(mdLib) || (mdLib.match(/paperTiles\(body\)/g) || []).length < 2)
+  fail("Paper tiles", "Papers Claiming, Papers Asking and Paper Showing show one tile per paper (design B)");
 if (!/md = superscriptCitations\(/.test(mdLib)) fail("Superscript citations", "lib/markdown.ts no longer turns bracketed citations into superscript markers");
-if (!/Papers \(\?:Making This Claim/.test(mdLib)) fail("Bare paper links", "lib/markdown.ts no longer takes the Papers Claiming links out of their Info box");
+if (!/Papers \(\?:Making This Claim/.test(mdLib)) fail("Paper tiles", "lib/markdown.ts no longer takes the Papers Claiming links out of their Info box");
 if (!/details\.media-menu\[open\]/.test(code("components/media-tools.ts"))) fail("One menu at a time", "media-tools.ts no longer closes other open format menus");
 const siteFiles = ["components", "app", "lib"].flatMap((d) =>
   readdirSync(join(ROOT, d), { recursive: true }).filter((f) => /\.(tsx?|css)$/.test(f)).map((f) => join(d, f))

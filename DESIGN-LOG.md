@@ -219,3 +219,4 @@ QUE, CLM and SRC pages) stayed in brackets. It also skipped table rows that star
 | --- | --- | --- |
 | Quotes | Checked all 876 pages: no citation inside quoted text became a superscript. The design check now fails if one does. | `scripts/check-design-rules.mjs`, `vault/pipeline/skills/Skill.md` |
 | Section name | An EVD page's "Source" reads "Paper Showing". The vault heading stays "Source". | `lib/markdown.ts` |
+| Paper tiles | Papers Claiming, Papers Asking and Paper Showing show one tile per paper (design B): year, title, author and year, venue, all from the source node. | `lib/markdown.ts`, `app/globals.css` |

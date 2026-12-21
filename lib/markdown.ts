@@ -5,6 +5,7 @@ import katex from "katex";
 import { sanitizeRenderedHtml } from "./sanitize";
 import { quietNodeLabels } from "./dgLabel";
 import { superscriptCitations } from "./citations";
+import { getNodeById } from "./data";
 export { superscriptCitations };
 import { openSync, readSync, closeSync } from "node:fs";
 import { join } from "node:path";
@@ -710,6 +711,41 @@ const MISSING_SHOT_SVG =
   '<g transform="translate(4 2) rotate(5 46 32)"><path d="M31 14h27v36H30l3-7-4-8 5-7-5-6z"/><path d="M33 45l9-11 12 14"/></g>' +
   "</svg>";
 
+const PAPER_ICON =
+  '<svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true">' +
+  '<path d="M3.5 1.75h6l3 3v9.5h-9z"/><path d="M6 7.5h4.5M6 10h4.5M6 12.5h3"/></svg>';
+
+/** The journal or server name without volume, issue and page numbers ("Journal of Clinical Epidemiology 175 (2024)"). */
+function venueName(container: string): string {
+  return container.replace(/,?\s*(?:Vol\.|Volume)\s.*$/, "").replace(/\s+\d+\s*\(\d{4}\).*$/, "").trim();
+}
+
+/**
+ * Paper tiles (JP, 2026-12-21, design B): each linked SRC becomes a tile with the paper's year, its title, the link's
+ * own words (author and year) and the venue, all from the source node; no other words are added. Returns "" when
+ * the text holds no source link.
+ */
+function paperTiles(text: string): string {
+  const links = [...text.matchAll(/\[([^\]\n]+)\]\(\/nodes\/(SRC-\d+)(?: "[^"\n]*")?\)/g)];
+  if (!links.length) return "";
+  const tiles = links.map(([, label, id]) => {
+    const src = getNodeById(id);
+    const ex = (src?.extras ?? {}) as Record<string, unknown>;
+    const title = String(ex.apaTitle || src?.title || label);
+    const year = String(ex.apaYear ?? "").trim();
+    const venue = venueName(String(ex.apaContainer ?? ""));
+    return (
+      `<a class="paper-tile" href="/nodes/${id}">` +
+      `<span class="paper-tile-top"><span class="paper-tile-icon">${PAPER_ICON}</span>${year ? `<span class="paper-tile-year">${escapeHtml(year)}</span>` : ""}</span>` +
+      `<span class="paper-tile-title">${escapeHtml(title)}</span>` +
+      `<span class="paper-tile-cite">${escapeHtml(label)}</span>` +
+      (venue ? `<span class="paper-tile-venue">${escapeHtml(venue)}</span>` : "") +
+      `</a>`
+    );
+  });
+  return `<div class="paper-tiles">${tiles.join("")}</div>`;
+}
+
 function switchPanel(name: string, inner: string): string {
   return `<div class="evd-panel" data-evd-tab="${name}">${inner}</div>`;
 }
@@ -1248,16 +1284,21 @@ export function renderMarkdownUnsanitized(
   title = ""
 ): RenderedNode {
   if (policy !== "open") md = superscriptCitations(dedupeNodeLinks(md));
-  // Papers Claiming and Papers Asking: the paper links themselves, with no Info box around them (JP, 2026-12-21).
+  // Papers Claiming, Papers Asking and Paper Showing: one tile per paper, in a grid (JP, 2026-12-21, design B), with
+  // no Info box around them.
   if (policy === "CLM" || policy === "QUE")
     md = md.replace(
       /^(#{2,3} (?:Key )?Papers (?:Making This Claim|Asking (?:this )?Question)[^\n]*\n\n?)> ?\[!info\] Papers[^\n]*\n((?:>[^\n]*(?:\n|$))+)/gim,
       (whole: string, head: string, body: string) => {
-        const links = body.match(/\[[^\]\n]+\]\(\/nodes\/SRC-\d+(?: "[^"\n]*")?\)/g);
-        if (!links) return whole;
-        return head + links.map((l) => `- ${l}`).join("\n") + "\n\n";
+        const tiles = paperTiles(body);
+        return tiles ? head + tiles + "\n\n" : whole;
       }
     );
+  if (policy === "EVD")
+    md = md.replace(/^(## Source\n\n)((?:\[[^\]\n]+\]\(\/nodes\/SRC-\d+(?: "[^"\n]*")?\)[ \t]*\n?)+)/m, (whole: string, head: string, body: string) => {
+      const tiles = paperTiles(body);
+      return tiles ? head + tiles + "\n\n" : whole;
+    });
   // Source pages: no horizontal rule after the Caveats section (JP, 2026-12-21: "IT'S UGLY!").
   if (policy === "SRC") md = md.replace(/(^#{2,3} [^\n]*Caveats[^\n]*\n(?:(?!^#{1,2} )[\s\S])*?)^---[ \t]*\n/m, "$1");
   if (policy === "QUE") md = simplifyQuestionMarkdown(md);
