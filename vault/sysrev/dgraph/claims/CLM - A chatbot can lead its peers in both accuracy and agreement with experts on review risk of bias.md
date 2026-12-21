@@ -91,7 +91,6 @@ A chatbot can lead its peers in both accuracy and agreement with experts on revi
 ### Supports Question(s)
 
 - [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q1 - How accurately can LLMs judge the methodological rigor of systematic reviews]]: The comparison shows how the leading chatbot performs when judging risk of bias
-- [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q2 - How accurately can LLMs judge the methodological rigor of systematic reviews]]: The comparison shows how the leading chatbot performs when judging risk of bias
 
 ### Caveats
 

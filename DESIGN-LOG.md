@@ -131,3 +131,11 @@ the Synthesis canvas follows dark mode; sources only from 2023 onward; a hover c
 | Synthesis plot | Renamed "Synthesis plot: k = N EVDs, metric". Rows that share a condition such as "Maximal prompt" sit under a small group heading, and each row drops that prefix (screen readers still hear it). | `components/ClaimResultsPlot.tsx` |
 | Paraphrased quotes | Audit of every question page: 4 of 48 have "Also stated as" wordings, 5 in all. The Paraphrased Quote tab now shows the question once; each other wording stays as the label of its own quote in the Original Quote tab. One wording only repeated the question (novelty question): its heading is removed from the vault and the generator no longer writes such headings. | `lib/markdown.ts`, `vault/pipeline/scripts/write_nodes.py`, the novelty question page |
 | One column | Source pages lay out Methods and every section after it in one column (the grid layout B was the default). Key Papers Asking Question lists one paper per line. | `components/NodeArticle.tsx`, `app/globals.css` |
+
+## Follow-up, 2026-12-21: making the rules stick
+
+| What | Change | Files |
+| --- | --- | --- |
+| Design-rule check | `npm run check:design` fails on data a run writes that breaks a rule (pre-2023 source, missing year, "Not reported" in citation fields or citations, page below 1, duplicate link in a section, repeated question wording, a status other than the two) and on site code that drops a rule. It runs in the "Regenerate graph data" workflow after every vault change, and Skill.md rule 13 has a run do it before a pull request. | `scripts/check-design-rules.mjs`, `package.json`, `.github/workflows/regenerate-graph.yml`, `vault/pipeline/skills/Skill.md` |
+| Vault clean-up the check found | 100 duplicate question links on 79 claim pages (each wording of a merged question had its own line), 2 more "Also stated as" headings that repeat the page's question, 10 source DOIs stored as "Not reported" (now empty), and 23 pages citing "Zhang et al. Not reported" (now 2026, the year fixed on 2026-12-20). | `vault/sysrev/dgraph/**` |
+| Still open | The 23 pages from Zhang et al. 2026 (SRC-058) show page numbers below 1 ("p. -22"): the printed-page map for that PDF is off. Rerunning `pdf_pages.py` on that PDF fixes it; until then the check stays red. | |

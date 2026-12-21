@@ -36,7 +36,7 @@ tags:
   - "rigor/prompt-engineering/addressed"
   - "top/code-quality-fair/3"
   - "tripod-llm/compliance/high"
-doi: "Not reported"
+doi: ""
 license: "not available"
 license_source: "not available"
 oa_status: "not available"
@@ -70,7 +70,7 @@ apaContainer: "arXiv"
 apaYear: 2025
 apaVolume: "not available"
 apaArticleNumber: "not available"
-apaLandingUrl: "https://doi.org/Not reported"
+apaLandingUrl: ""
 apaAuthors:
   - given: "Yuki"
     family: "Kataoka"

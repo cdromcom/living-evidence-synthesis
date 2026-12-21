@@ -94,7 +94,7 @@ How accurately can LLMs evaluate research reports' methodological rigor?
 > [[sysrev/dgraph/source/okekeComparativePerformanceLarge2026|Okeke et al. 2026]]
 > [[sysrev/dgraph/source/pitreChatGPTAssessingRisk2023|Pitre et al. 2023]]
 > [[sysrev/dgraph/source/shereefdeenPilotStudyGenerative2025|Shereefdeen et al. 2025]]
-> [[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. Not reported]]
+> [[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. 2026]]
 
 ### Snippet: Quote(s) & Screenshots
 
@@ -516,18 +516,18 @@ None recorded.
     - [[sysrev/dgraph/evidence/EVD - JBI agreement also varied across items|EVD E-F2 · JBI agreement also varied across items]] (supports): Variable agreement on JBI also cautions against standalone use
     - [[sysrev/dgraph/evidence/EVD - Full checklist notes changed ratings little|EVD E-F44 · Full checklist notes changed ratings little]] (supports): More detailed checklist guidance did not resolve the inconsistency
 
-### Also asked in Zhang et al. Not reported
+### Also asked in Zhang et al. 2026
 
 > [!info] Quotes
 >
-> "Here, using causal mediation analysis as a representative methodological domain, we benchmarked state-of-the-art LLMs against expert human reviewers across 180 full-text scientific articles." (Zhang et al. Not reported, p. -27, Abstract)
+> "Here, using causal mediation analysis as a representative methodological domain, we benchmarked state-of-the-art LLMs against expert human reviewers across 180 full-text scientific articles." (Zhang et al. 2026, p. -27, Abstract)
 
 > [!grounding]- Grounding screenshot: quote, p. -27
-> **Caption:** The quote from Zhang et al. Not reported, p. -27, Abstract, highlighted on the page.
+> **Caption:** The quote from Zhang et al. 2026, p. -27, Abstract, highlighted on the page.
 >
 > ![[zhangLargeLanguageModels2026-que-Q-Q1-quote.png]]
 
-#### Supported By (Zhang et al. Not reported)
+#### Supported By (Zhang et al. 2026)
 
 - [[sysrev/dgraph/claims/CLM - LLMs can match average human reviewers at extracting straightforward details about research methods|CLM C-C1 - LLMs can match average human reviewers at extracting straightforward details about research methods.]]: The claim identifies where LLMs can reach the average human reviewer’s performance
     - [[sysrev/dgraph/evidence/EVD - Overall scores depended on the metric|EVD E-F1 · Overall scores depended on the metric]] (supports): The overall comparison sets the human baseline for interpreting performance on simpler criteria
@@ -539,7 +539,7 @@ None recorded.
     - [[sysrev/dgraph/evidence/EVD - Interaction checks favored the top reviewer|EVD E-F9 · Interaction checks favored the top reviewer]] (refutes): Performance on harder judgments shows why parity on simple extraction does not imply parity across the appraisal
     - [[sysrev/dgraph/evidence/EVD - Assumption and sensitivity checks remained difficult|EVD E-F11 · Assumption and sensitivity checks remained difficult]] (refutes): Criterion-level errors help distinguish simple extraction from assessments that still challenge models
 
-#### Refuted By (Zhang et al. Not reported)
+#### Refuted By (Zhang et al. 2026)
 
 - [[sysrev/dgraph/claims/CLM - Even advanced LLMs fall short of the best human reviewers at appraising research methods|CLM C-C2 - Even advanced LLMs fall short of the best human reviewers at appraising research methods.]]: The claim answers whether the tested models reach the strongest human performance
     - [[sysrev/dgraph/evidence/EVD - Overall scores depended on the metric|EVD E-F1 · Overall scores depended on the metric]] (refutes): The overall benchmark compares model performance with the human reviewer baseline

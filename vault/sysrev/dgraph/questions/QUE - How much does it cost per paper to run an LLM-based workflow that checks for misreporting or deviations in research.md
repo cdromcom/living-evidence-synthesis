@@ -88,8 +88,6 @@ How much does it cost per research report to check clinical trial outcomes with 
 > ![[cumminsAutomatingClinicalTrial2026-que-Q-Q5-quote.png]]
 
 
-#### Also stated as: How much does it cost per research report to check clinical trial outcomes with LLMs?
-
 > [!info] Quotes
 >
 > "how much it cost to run per paper"<span class="cite" data-cite="Cummins et al., 2026, p. 120, Introduction">2</span>

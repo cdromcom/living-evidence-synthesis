@@ -92,7 +92,6 @@ LLM workflows can sometimes judge trial outcome misreporting more accurately tha
 ### Supports Question(s)
 
 - [[sysrev/dgraph/questions/QUE - How accurately can LLMs detect misreporting or deviations in research reports|QUE Q-Q4 - How accurately can LLMs detect outcome misreporting in clinical trial reports]]: The claim compares automated and human judgments about trial outcome misreporting
-- [[sysrev/dgraph/questions/QUE - How accurately can LLMs detect misreporting or deviations in research reports|QUE Q-Q9 - How accurately can LLMs detect outcome misreporting in clinical trial reports]]: The claim says automated judgments can be more accurate in individual cases
 
 ### Caveats
 

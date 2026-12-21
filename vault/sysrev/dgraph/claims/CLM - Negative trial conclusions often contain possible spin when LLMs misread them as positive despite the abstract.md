@@ -93,7 +93,6 @@ Negative trial conclusions often contain possible spin when LLMs misread them as
 ### Supports Question(s)
 
 - [[sysrev/dgraph/questions/QUE - How well can LLMs flag spin in research conclusions|QUE Q-Q2 - How well can LLMs flag spin in research conclusions]]: The claim identifies a model error that can point to possible spin in trial conclusions
-- [[sysrev/dgraph/questions/QUE - How well can LLMs flag spin in research conclusions|QUE Q-Q3 - How well can LLMs flag spin in research conclusions]]: The claim explains why a shift from negative to positive may signal spin
 
 ### Caveats
 

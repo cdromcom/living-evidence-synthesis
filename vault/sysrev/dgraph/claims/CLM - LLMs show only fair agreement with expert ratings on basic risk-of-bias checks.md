@@ -93,7 +93,6 @@ LLMs show only fair agreement with expert ratings on basic risk-of-bias checks.
 ### Refutes Question(s)
 
 - [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q1 - How accurately can LLMs evaluate research reports' methodological rigor]]: Fair agreement describes how well model ratings serve as a basic bias screen
-- [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q2 - How accurately can LLMs judge the risk of bias in published trial reports]]: The claim characterizes the closeness of basic model ratings to the published reference
 
 ### Caveats
 

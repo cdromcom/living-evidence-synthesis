@@ -15,7 +15,7 @@ nodeID: 01a24d62-590e-7fea-96fc-fa546bcdf1f1
 draftID: E-F4
 title: "Reasoning models did better on timing"
 summary: "Reasoning models did better on timing. For exposure-before-mediator and mediator-before-outcome checks, GPT-5 and GPT-o3 scored 0.85–0.88 in F1, versus 0.61–0.76 for GPT-4o (Performance by Methodological Domain, p. -20). The top reviewer scored 0.97–0.98 in F1 on those checks (Figure 4, p. -15)."
-source: "[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. Not reported]]"
+source: "[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. 2026]]"
 citekey: zhangLargeLanguageModels2026
 run_id: 2026-12-05_o6-h2b
 tags:
@@ -66,22 +66,22 @@ taskType: "Risk-of-bias and critical appraisal"
 
 ## Source
 
-[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. Not reported]]
+[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. 2026]]
 
 ## Evidence
 
 GPT-5 and GPT-o3 checked whether exposures, mediators, and outcomes occurred in the expected order in psychiatry and psychology research reports, beating GPT-4o but trailing the best human reviewer (F1 score: 0.85-0.88 vs. 0.61-0.76 vs. 0.97-0.98).
 
-> "Reasoning-based models (GPT-5 and GPT-o3) performed strongly here, achieving high accuracy (0.86–0.93) and consistent F1 scores (0.85–0.88)." (Zhang et al. Not reported, p. 8, Results)
+> "Reasoning-based models (GPT-5 and GPT-o3) performed strongly here, achieving high accuracy (0.86–0.93) and consistent F1 scores (0.85–0.88)." (Zhang et al. 2026, p. 8, Results)
 
 > [!grounding]- Grounding screenshot: quote, p. 8
-> **Caption:** The quote from Zhang et al. Not reported, p. 8, Results, highlighted on the page.
+> **Caption:** The quote from Zhang et al. 2026, p. 8, Results, highlighted on the page.
 >
 > ![[zhangLargeLanguageModels2026-evd-E-F4-quote.png]]
 
 
 > [!grounding]- Grounding screenshot: Figure 4, p. 13
-> **Caption:** Figure 4 of Zhang et al. Not reported, the table that the numbers come from.
+> **Caption:** Figure 4 of Zhang et al. 2026, the table that the numbers come from.
 >
 > ![[zhangLargeLanguageModels2026-src-figure4-p13.png]]
 
@@ -179,7 +179,7 @@ GPT-5 and GPT-o3 checked whether exposures, mediators, and outcomes occurred in 
 | `draftID` | E-F4 |
 | `title` | Reasoning models did better on timing |
 | `summary` | Reasoning models did better on timing. For exposure-before-mediator and mediator-before-outcome checks, GPT-5 and GPT-o3 scored 0.85–0.88 in F1, versus 0.61–0.76 for GPT-4o (Performance by Methodological Domain, p. -20). The top reviewer scored 0.97–0.98 in F1 on those checks (Figure 4, p. -15). |
-| `source` | [[sysrev/dgraph/source/zhangLargeLanguageModels2026/Zhang et al. Not reported]] |
+| `source` | [[sysrev/dgraph/source/zhangLargeLanguageModels2026/Zhang et al. 2026]] |
 | `citekey` | zhangLargeLanguageModels2026 |
 | `run_id` | 2026-12-05_o6-h2b |
 | `tags` | dg/evd; paper/zhangLargeLanguageModels2026; appraisal/construct-validity/some-concerns; appraisal/internal-validity/some-concerns; appraisal/external-validity/some-concerns; appraisal/statistical-rigor/some-concerns; trust/reproducibility/some-concerns; rigor/baseline-adequacy/partial; rigor/human-baseline/addressed; rigor/train-dev-test/not-addressed; rigor/ablation-experiments/addressed; rigor/confidence-intervals/partial; rigor/chance-corrected-metrics/not-addressed; rigor/multiple-comparisons/not-addressed; rigor/data-leakage/not-addressed; rigor/statistical-power/justified; rigor/study-type/exploratory; transparency/effect-size/partial; transparency/exact-p-values/partial; integrity/spin/partial; task/risk-of-bias-and-critical-appraisal |

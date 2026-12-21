@@ -14,7 +14,7 @@ nodeID: 01a24d62-7cb9-7a3e-9c8c-6feccd34ee73
 draftID: C-C4
 title: "Accuracy alone can hide how poorly LLMs detect rare features when appraising research methods."
 summary: "Accuracy alone can hide weak detection of rare methods features, as the linearity check illustrates. Precision and recall show whether a model finds the positive cases and how often its positive calls are right."
-source: "[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. Not reported]]"
+source: "[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. 2026]]"
 citekey: zhangLargeLanguageModels2026
 run_id: 2026-12-05_o6-h2b
 tags:
@@ -68,16 +68,16 @@ Accuracy alone can hide how poorly LLMs detect rare features when appraising res
 
 > [!info] Papers
 >
-> [[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. Not reported]]
+> [[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. 2026]]
 
 ### Snippet: Quote(s) & Screenshots
 
 > [!info] Quotes
 >
-> "To mitigate this, we recommend complementary metrics less sensitive to class imbalance, such as F1 scores and PR-AUC, which provide better discriminatory power when benchmarking models against human reviewers." (Zhang et al. Not reported, p. -18, Discussion)
+> "To mitigate this, we recommend complementary metrics less sensitive to class imbalance, such as F1 scores and PR-AUC, which provide better discriminatory power when benchmarking models against human reviewers." (Zhang et al. 2026, p. -18, Discussion)
 
 > [!grounding]- Grounding screenshot: quote, p. -18
-> **Caption:** The quote from Zhang et al. Not reported, p. -18, Discussion, highlighted on the page.
+> **Caption:** The quote from Zhang et al. 2026, p. -18, Discussion, highlighted on the page.
 >
 > ![[zhangLargeLanguageModels2026-clm-C-C4-quote.png]]
 
@@ -143,7 +143,7 @@ Accuracy alone can hide how poorly LLMs detect rare features when appraising res
 | `draftID` | C-C4 |
 | `title` | Accuracy alone can hide how poorly LLMs detect rare features when appraising research methods. |
 | `summary` | Accuracy alone can hide weak detection of rare methods features, as the linearity check illustrates. Precision and recall show whether a model finds the positive cases and how often its positive calls are right. |
-| `source` | [[sysrev/dgraph/source/zhangLargeLanguageModels2026/Zhang et al. Not reported]] |
+| `source` | [[sysrev/dgraph/source/zhangLargeLanguageModels2026/Zhang et al. 2026]] |
 | `citekey` | zhangLargeLanguageModels2026 |
 | `run_id` | 2026-12-05_o6-h2b |
 | `tags` | dg/clm; paper/zhangLargeLanguageModels2026; appraisal/construct-validity/some-concerns; appraisal/internal-validity/some-concerns; appraisal/external-validity/some-concerns; appraisal/statistical-rigor/some-concerns; trust/reproducibility/some-concerns; rigor/baseline-adequacy/partial; rigor/human-baseline/addressed; rigor/train-dev-test/not-addressed; rigor/ablation-experiments/addressed; rigor/confidence-intervals/partial; rigor/chance-corrected-metrics/not-addressed; rigor/multiple-comparisons/not-addressed; rigor/data-leakage/not-addressed; rigor/statistical-power/justified; rigor/study-type/exploratory; transparency/effect-size/partial; transparency/exact-p-values/partial; integrity/spin/partial |

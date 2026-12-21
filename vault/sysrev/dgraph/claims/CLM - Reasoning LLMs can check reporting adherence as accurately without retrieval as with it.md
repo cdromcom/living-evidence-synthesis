@@ -91,7 +91,6 @@ Reasoning LLMs can check reporting adherence as accurately without retrieval as 
 ### Supports Question(s)
 
 - [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' alignment with reporting guidelines|QUE Q-Q1 - How accurately can LLMs evaluate research reports' alignment with reporting guidelines]]: The claim identifies a setup that can preserve the accuracy of reporting checks without retrieval
-- [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' alignment with reporting guidelines|QUE Q-Q2 - How accurately can LLMs evaluate research reports' alignment with reporting guidelines]]: The claim says that retrieval need not improve the accuracy of manuscript reporting checks
 
 ### Caveats
 

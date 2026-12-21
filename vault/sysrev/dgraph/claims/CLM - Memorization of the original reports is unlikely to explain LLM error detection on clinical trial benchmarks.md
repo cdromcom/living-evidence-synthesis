@@ -96,7 +96,6 @@ Memorization of the original reports is unlikely to explain LLM error detection 
 ### Supports Question(s)
 
 - [[sysrev/dgraph/questions/QUE - How well can LLMs identify errors in research reports|QUE Q-Q1 - How well can LLMs identify errors in research reports]]: The claim addresses whether benchmark detection reflects recall of the original reports
-- [[sysrev/dgraph/questions/QUE - How well can LLMs identify errors in research reports|QUE Q-Q2 - How well can LLMs identify methodological errors in research reports]]: The claim addresses whether detection of methods errors carries over beyond familiar reports
 
 ### Caveats
 

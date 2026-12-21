@@ -17,7 +17,7 @@ nodeID: 01a24d62-5d1b-7540-b50b-d87e856e553f
 draftID: E-F7
 title: "Models overcalled adjustment for post-exposure variables"
 summary: "Models overcalled adjustment for post-exposure variables. , with figure-derived ranges not yet confirmed by a human. The extracted figures put the main models at 0.74–0.93 accuracy versus 0.99 for the top reviewer on this check (Figure 3, p. -16). Model F1 was 0.23–0.37 versus 0.89 for the top reviewer (Figure 4, p. -15). The results text gives a narrower account of model accuracy on this check ..."
-source: "[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. Not reported]]"
+source: "[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. 2026]]"
 citekey: zhangLargeLanguageModels2026
 run_id: 2026-12-05_o6-h2b
 tags:
@@ -68,28 +68,28 @@ taskType: "Risk-of-bias and critical appraisal"
 
 ## Source
 
-[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. Not reported]]
+[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. 2026]]
 
 ## Evidence
 
 GPT-4o-mini, GPT-4o, GPT-o3, and GPT-5 checked psychiatry and psychology research reports for post-exposure controls and trailed the best human reviewer (F1 score: 0.23-0.37 vs. 0.89; accuracy: 0.74-0.93 vs. 0.99).
 
-> "Identifying whether the model included post-exposure controls proved particularly challenging: despite high accuracy (>0.86), F1 scores were low (<0.37) due to poor precision (LLMs: 0.15–0.30 vs. the best human reviewer: 0.89)." (Zhang et al. Not reported, p. 8, Results)
+> "Identifying whether the model included post-exposure controls proved particularly challenging: despite high accuracy (>0.86), F1 scores were low (<0.37) due to poor precision (LLMs: 0.15–0.30 vs. the best human reviewer: 0.89)." (Zhang et al. 2026, p. 8, Results)
 
 > [!grounding]- Grounding screenshot: quote, p. 8
-> **Caption:** The quote from Zhang et al. Not reported, p. 8, Results, highlighted on the page.
+> **Caption:** The quote from Zhang et al. 2026, p. 8, Results, highlighted on the page.
 >
 > ![[zhangLargeLanguageModels2026-evd-E-F7-quote.png]]
 
 
 > [!grounding]- Grounding screenshot: Figure 3, p. 12
-> **Caption:** Figure 3 of Zhang et al. Not reported, the table that the numbers come from.
+> **Caption:** Figure 3 of Zhang et al. 2026, the table that the numbers come from.
 >
 > ![[zhangLargeLanguageModels2026-src-figure3-p12.png]]
 
 
 > [!grounding]- Grounding screenshot: Figure 4, p. 13
-> **Caption:** Figure 4 of Zhang et al. Not reported, the table that the numbers come from.
+> **Caption:** Figure 4 of Zhang et al. 2026, the table that the numbers come from.
 >
 > ![[zhangLargeLanguageModels2026-src-figure4-p13.png]]
 
@@ -195,7 +195,7 @@ GPT-4o-mini, GPT-4o, GPT-o3, and GPT-5 checked psychiatry and psychology researc
 | `draftID` | E-F7 |
 | `title` | Models overcalled adjustment for post-exposure variables |
 | `summary` | Models overcalled adjustment for post-exposure variables. , with figure-derived ranges not yet confirmed by a human. The extracted figures put the main models at 0.74–0.93 accuracy versus 0.99 for the top reviewer on this check (Figure 3, p. -16). Model F1 was 0.23–0.37 versus 0.89 for the top reviewer (Figure 4, p. -15). The results text gives a narrower account of model accuracy on this check ... |
-| `source` | [[sysrev/dgraph/source/zhangLargeLanguageModels2026/Zhang et al. Not reported]] |
+| `source` | [[sysrev/dgraph/source/zhangLargeLanguageModels2026/Zhang et al. 2026]] |
 | `citekey` | zhangLargeLanguageModels2026 |
 | `run_id` | 2026-12-05_o6-h2b |
 | `tags` | dg/evd; paper/zhangLargeLanguageModels2026; appraisal/construct-validity/some-concerns; appraisal/internal-validity/some-concerns; appraisal/external-validity/some-concerns; appraisal/statistical-rigor/some-concerns; trust/reproducibility/some-concerns; rigor/baseline-adequacy/partial; rigor/human-baseline/addressed; rigor/train-dev-test/not-addressed; rigor/ablation-experiments/addressed; rigor/confidence-intervals/partial; rigor/chance-corrected-metrics/not-addressed; rigor/multiple-comparisons/not-addressed; rigor/data-leakage/not-addressed; rigor/statistical-power/justified; rigor/study-type/exploratory; transparency/effect-size/partial; transparency/exact-p-values/partial; integrity/spin/partial; task/risk-of-bias-and-critical-appraisal |

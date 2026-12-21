@@ -98,7 +98,6 @@ On contextual bias assessments, the best LLM agreement approaches levels reporte
 ### Supports Question(s)
 
 - [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q1 - How accurately can LLMs evaluate research reports' methodological rigor]]: The claim puts screening agreement on the more contextual tool in perspective
-- [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q2 - How accurately can LLMs judge the risk of bias in published trial reports]]: The claim uses typical human agreement to put model agreement with the reference in context
 
 ### Caveats
 

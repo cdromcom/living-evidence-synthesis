@@ -36,7 +36,7 @@ tags:
   - "rigor/prompt-engineering/addressed"
   - "top/code-quality-fair/2"
   - "tripod-llm/compliance/moderate"
-doi: "Not reported"
+doi: ""
 license: "not available"
 license_source: "not available"
 oa_status: "not available"
@@ -63,7 +63,7 @@ apaContainer: "Findings of the Association for Computational Linguistics: EMNLP 
 apaYear: 2026
 apaVolume: "not available"
 apaArticleNumber: "not available"
-apaLandingUrl: "https://doi.org/Not reported"
+apaLandingUrl: ""
 apaAuthors:
   - given: "Young Soo"
     family: "Ko"

@@ -95,7 +95,6 @@ Leading LLMs can find nearly all tested methodological errors that are visible i
 ### Supports Question(s)
 
 - [[sysrev/dgraph/questions/QUE - How well can LLMs identify errors in research reports|QUE Q-Q1 - How well can LLMs identify errors in research reports]]: The claim gives the level of detection leading models can reach on visible errors
-- [[sysrev/dgraph/questions/QUE - How well can LLMs identify errors in research reports|QUE Q-Q2 - How well can LLMs identify methodological errors in research reports]]: The claim bounds strong detection to the methodological errors tested in the trial text
 - [[sysrev/dgraph/questions/QUE - How well can LLMs identify methodological errors in research reports|QUE Q-Q3 - How well can LLMs identify methodological errors in research reports]]: The claim addresses detection of inserted errors, not how often models flag unmodified reports
 
 ### Caveats

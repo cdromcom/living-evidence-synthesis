@@ -91,7 +91,6 @@ General-purpose LLMs should not replace human reviewers when assessing trial ris
 ### Refutes Question(s)
 
 - [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q1 - How well can LLMs judge the risk of bias in randomized trials]]: The claim interprets the measured agreement as insufficient to replace human reviewers
-- [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q2 - How well can LLMs judge the risk of bias in randomized trials]]: The claim states what the model's trial appraisal performance means for replacing reviewers
 
 ### Caveats
 

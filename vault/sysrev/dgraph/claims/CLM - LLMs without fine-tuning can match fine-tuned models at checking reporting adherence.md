@@ -92,7 +92,6 @@ LLMs without fine-tuning can match fine-tuned models at checking reporting adher
 ### Supports Question(s)
 
 - [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' alignment with reporting guidelines|QUE Q-Q1 - How accurately can LLMs evaluate research reports' alignment with reporting guidelines]]: The claim compares reporting assessment performance with that of a fine-tuned model
-- [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' alignment with reporting guidelines|QUE Q-Q2 - How accurately can LLMs evaluate research reports' alignment with reporting guidelines]]: The claim says LLMs can match a fine-tuned model at assessing manuscript reporting
 
 ### Caveats
 

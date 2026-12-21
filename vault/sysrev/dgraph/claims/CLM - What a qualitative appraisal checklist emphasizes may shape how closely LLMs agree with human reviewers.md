@@ -95,8 +95,6 @@ What a qualitative appraisal checklist emphasizes may shape how closely LLMs agr
 ### Supports Question(s)
 
 - [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q1 - How accurately can LLMs appraise the quality of qualitative research reports]]: The claim qualifies appraisal accuracy against reviewers as dependent on what the checklist asks
-- [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q2 - Which aspects of qualitative research quality can LLMs appraise reliably]]: The claim links reliability to the kinds of judgments a checklist emphasizes
-- [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q4 - How closely do LLM and human assessments of qualitative research quality agree]]: The claim offers a possible explanation for different agreement ranges across checklists
 
 ### Caveats
 

@@ -95,7 +95,6 @@ Reviewer-oriented LLM frameworks like Novelty Reviewer outperform baseline LLMs 
 ### Supports Question(s)
 
 - [[sysrev/dgraph/questions/QUE - How well can LLMs evaluate the novelty of research reports|QUE Q-Q1 - How well can LLMs evaluate the novelty of research reports]]: The claim summarizes how the system's novelty assessments compare with those of other models
-- [[sysrev/dgraph/questions/QUE - How well can LLMs evaluate the novelty of research reports|QUE Q-Q3 - How well can LLMs evaluate the novelty of research reports]]: The claim describes the reviewer-oriented system's performance against competing models
 
 ### Caveats
 

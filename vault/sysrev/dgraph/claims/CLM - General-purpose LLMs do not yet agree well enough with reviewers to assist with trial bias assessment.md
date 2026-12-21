@@ -102,7 +102,6 @@ General-purpose LLMs do not yet agree well enough with reviewers to assist with 
 ### Refutes Question(s)
 
 - [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q1 - How well can LLMs judge the risk of bias in randomized trials]]: The claim answers the study aim by saying that agreement with reviewers is too low to assist with appraisal
-- [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q2 - How well can LLMs judge the risk of bias in randomized trials]]: The claim interprets performance on the risk-of-bias tool as inadequate for assisting reviewers
 
 ### Caveats
 

@@ -83,8 +83,6 @@ How accurately can LLMs detect outcome misreporting in clinical trial reports?
 > "RQ3 assessed accuracy of misreporting detection relative to COMPare, with additional manual adjudication of discrepancies between RegCheck and COMPare."<span class="cite" data-cite="Cummins et al., 2026, p. 23, Abstract">1</span>
 
 
-#### Also stated as: How accurately can LLMs detect outcome misreporting in clinical trial reports?
-
 > [!info] Quotes
 >
 > "how accurately it detected misreporting"<span class="cite" data-cite="Cummins et al., 2026, p. 120, Introduction">2</span>

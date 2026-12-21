@@ -44,6 +44,7 @@ Site design rules (colours, links, type scale, charts, keyboard and accessibilit
 10. **No scrolling in Weighted Evidence (JP, 2026-12-21: "never ever").** Weighted Evidence tables and plots never scroll, vertically or horizontally, at any screen size. Fit them to the page: full statements wrap or stack, the plot column shrinks. Applies to anything a run adds to a claim page.
 11. **One wording per question in its paraphrase (JP, 2026-12-21).** Write an "Also stated as" heading only when the wording differs from the question; a wording that repeats it adds its quote under the question with no heading (`write_nodes.py`). The site shows other wordings only as quote labels.
 12. **One column (JP, 2026-12-21).** Node pages never lay sections out in several columns; anything a run adds to a page, from Methods down, reads top to bottom.
+13. **Check before a pull request (JP, 2026-12-21).** Run `npm run check:design` after `build-graph.mjs` and fix what it lists before opening a pull request. It fails on a source before 2023 or without a year, "Not reported" in a source's citation fields or in a citation, a page number below 1, a node listed twice in one section, an "Also stated as" that repeats the question, two statuses only, and on site code that drops a design rule (no scrolling in Weighted Evidence, one column, solid full screen, one menu at a time, rail icons, footer icon, no Underline links, no Clear filters). The same check runs in the "Regenerate graph data" workflow.
 
 ## Vault structure (summary)
 

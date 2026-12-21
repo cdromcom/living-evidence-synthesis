@@ -15,7 +15,7 @@ nodeID: 01a24d62-786c-71f9-9441-dbe32c63a44c
 draftID: C-C1
 title: "LLMs can match average human reviewers at extracting straightforward details about research methods."
 summary: "On this benchmark, models came close to human reviewers on straightforward extraction, especially identifying whether the exposure was randomized. The comparison does not establish equal performance across methods checks."
-source: "[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. Not reported]]"
+source: "[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. 2026]]"
 citekey: zhangLargeLanguageModels2026
 run_id: 2026-12-05_o6-h2b
 tags:
@@ -69,16 +69,16 @@ LLMs can match average human reviewers at extracting straightforward details abo
 
 > [!info] Papers
 >
-> [[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. Not reported]]
+> [[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. 2026]]
 
 ### Snippet: Quote(s) & Screenshots
 
 > [!info] Quotes
 >
-> "Our study demonstrates that as of September 2025, state-of-the-art LLMs can match average human reviewers in extracting straightforward methodological information from systematic reviews." (Zhang et al. Not reported, p. -17, Conclusions)
+> "Our study demonstrates that as of September 2025, state-of-the-art LLMs can match average human reviewers in extracting straightforward methodological information from systematic reviews." (Zhang et al. 2026, p. -17, Conclusions)
 
 > [!grounding]- Grounding screenshot: quote, p. -17
-> **Caption:** The quote from Zhang et al. Not reported, p. -17, Conclusions, highlighted on the page.
+> **Caption:** The quote from Zhang et al. 2026, p. -17, Conclusions, highlighted on the page.
 >
 > ![[zhangLargeLanguageModels2026-clm-C-C1-quote.png]]
 
@@ -103,7 +103,6 @@ LLMs can match average human reviewers at extracting straightforward details abo
 ### Supports Question(s)
 
 - [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q1 - How accurately can LLMs evaluate research reports' methodological rigor]]: The claim identifies where LLMs can reach the average human reviewer’s performance
-- [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q2 - How accurately can LLMs evaluate research reports' methodological rigor]]: The claim limits human-level performance to straightforward details about methods
 
 ### Caveats
 
@@ -158,7 +157,7 @@ LLMs can match average human reviewers at extracting straightforward details abo
 | `draftID` | C-C1 |
 | `title` | LLMs can match average human reviewers at extracting straightforward details about research methods. |
 | `summary` | On this benchmark, models came close to human reviewers on straightforward extraction, especially identifying whether the exposure was randomized. The comparison does not establish equal performance across methods checks. |
-| `source` | [[sysrev/dgraph/source/zhangLargeLanguageModels2026/Zhang et al. Not reported]] |
+| `source` | [[sysrev/dgraph/source/zhangLargeLanguageModels2026/Zhang et al. 2026]] |
 | `citekey` | zhangLargeLanguageModels2026 |
 | `run_id` | 2026-12-05_o6-h2b |
 | `tags` | dg/clm; paper/zhangLargeLanguageModels2026; appraisal/construct-validity/some-concerns; appraisal/internal-validity/some-concerns; appraisal/external-validity/some-concerns; appraisal/statistical-rigor/some-concerns; trust/reproducibility/some-concerns; rigor/baseline-adequacy/partial; rigor/human-baseline/addressed; rigor/train-dev-test/not-addressed; rigor/ablation-experiments/addressed; rigor/confidence-intervals/partial; rigor/chance-corrected-metrics/not-addressed; rigor/multiple-comparisons/not-addressed; rigor/data-leakage/not-addressed; rigor/statistical-power/justified; rigor/study-type/exploratory; transparency/effect-size/partial; transparency/exact-p-values/partial; integrity/spin/partial |

@@ -3,7 +3,7 @@ dg_type: "Source"
 status: "test, not validated"
 cssclasses:
   - "src-page"
-displayTitle: "Zhang et al. Not reported - Large Language Models"
+displayTitle: "Zhang et al. 2026 - Large Language Models"
 keywords: "not available"
 rating: "not rated"
 tags:
@@ -215,7 +215,7 @@ cvtNodes:
 > [!grounding]- Grounding screenshot: Table 1, p. -23
 > **Caption:** Mediation Analysis Quality Assessment Criteria.
 >
-> **Source:** Zhang et al. Not reported, Table 1, p. -23.
+> **Source:** Zhang et al. 2026, Table 1, p. -23.
 >
 > ![[zhangLargeLanguageModels2026-src-table1-p5.png]]
 
@@ -228,7 +228,7 @@ cvtNodes:
 > [!grounding]- Grounding screenshot: Figure 2, p. -21
 > **Caption:** Average human reviewer performance versus advanced reasoning LLMs (GPT-5 and GPT-o3), measured by accuracy (left) and F1 (right).
 >
-> **Source:** Zhang et al. Not reported, Figure 2, p. -21.
+> **Source:** Zhang et al. 2026, Figure 2, p. -21.
 >
 > ![[zhangLargeLanguageModels2026-src-figure2-p7.png]]
 
@@ -239,7 +239,7 @@ cvtNodes:
 >
 > **Cited by:** E-F3, E-F5, E-F7, E-F8
 >
-> **Source:** Zhang et al. Not reported, Figure 3, p. -16.
+> **Source:** Zhang et al. 2026, Figure 3, p. -16.
 >
 > ![[zhangLargeLanguageModels2026-src-figure3-p12.png]]
 
@@ -250,7 +250,7 @@ cvtNodes:
 >
 > **Cited by:** E-F4, E-F7, E-F8, E-F9, E-F11
 >
-> **Source:** Zhang et al. Not reported, Figure 4, p. -15.
+> **Source:** Zhang et al. 2026, Figure 4, p. -15.
 >
 > ![[zhangLargeLanguageModels2026-src-figure4-p13.png]]
 
@@ -511,7 +511,7 @@ cvtNodes:
 | `dg_type` | Source | template |
 | `status` | test, not validated | write_src.py |
 | `cssclasses` | src-page |  |
-| `displayTitle` | Zhang et al. Not reported - Large Language Models |  |
+| `displayTitle` | Zhang et al. 2026 - Large Language Models |  |
 | `keywords` | not available | not extracted by the pipeline yet |
 | `rating` | not rated | set by JP after review |
 | `tags` | dg/source; appraisal/construct-validity/some-concerns; appraisal/internal-validity/some-concerns; appraisal/external-validity/some-concerns; appraisal/statistical-rigor/some-concerns; trust/reproducibility/some-concerns; rigor/baseline-adequacy/partial; rigor/human-baseline/addressed; rigor/train-dev-test/not-addressed; rigor/ablation-experiments/addressed; rigor/confidence-intervals/partial; rigor/chance-corrected-metrics/not-addressed; rigor/multiple-comparisons/not-addressed; rigor/data-leakage/not-addressed; rigor/statistical-power/justified; rigor/study-type/exploratory; transparency/effect-size/partial; transparency/exact-p-values/partial; integrity/spin/partial | quality-signals export (signal tag plus rating) |

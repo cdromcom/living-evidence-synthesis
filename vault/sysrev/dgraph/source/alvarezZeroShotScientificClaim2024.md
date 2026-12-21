@@ -37,7 +37,7 @@ tags:
   - "top/code-quality-fair/1"
   - "integrity/ai-writing-check/addressed"
   - "tripod-llm/compliance/moderate"
-doi: "Not reported"
+doi: ""
 license: "not available"
 license_source: "not available"
 oa_status: "not available"
@@ -64,7 +64,7 @@ apaContainer: "Proceedings of the Fourth Workshop on Scholarly Document Processi
 apaYear: 2024
 apaVolume: "not available"
 apaArticleNumber: "not available"
-apaLandingUrl: "https://doi.org/Not reported"
+apaLandingUrl: ""
 apaAuthors:
   - given: "Carlos"
     family: "Alvarez"

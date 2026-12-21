@@ -103,7 +103,6 @@ AI-assisted methodological checks can complement human peer review of clinical t
 ### Supports Question(s)
 
 - [[sysrev/dgraph/questions/QUE - How well can LLMs identify errors in research reports|QUE Q-Q1 - How well can LLMs identify errors in research reports]]: The claim places model error detection alongside human review rather than in its place
-- [[sysrev/dgraph/questions/QUE - How well can LLMs identify errors in research reports|QUE Q-Q2 - How well can LLMs identify methodological errors in research reports]]: The claim identifies a supporting role for model checks of trial methods
 - [[sysrev/dgraph/questions/QUE - How well can LLMs identify methodological errors in research reports|QUE Q-Q3 - How well can LLMs identify methodological errors in research reports]]: The claim frames model flags as a check for human review, not a stand-alone verdict
 
 ### Caveats

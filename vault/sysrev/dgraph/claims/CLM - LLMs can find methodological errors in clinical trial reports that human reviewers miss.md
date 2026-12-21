@@ -95,7 +95,6 @@ LLMs can find methodological errors in clinical trial reports that human reviewe
 ### Supports Question(s)
 
 - [[sysrev/dgraph/questions/QUE - How well can LLMs identify errors in research reports|QUE Q-Q1 - How well can LLMs identify errors in research reports]]: The claim identifies a kind of research report error that models can detect
-- [[sysrev/dgraph/questions/QUE - How well can LLMs identify errors in research reports|QUE Q-Q2 - How well can LLMs identify methodological errors in research reports]]: The claim describes what models can add to human detection of trial methods errors
 
 ### Caveats
 

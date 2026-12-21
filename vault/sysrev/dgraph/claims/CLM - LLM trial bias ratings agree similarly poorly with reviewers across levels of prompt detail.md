@@ -102,7 +102,6 @@ LLM trial bias ratings agree similarly poorly with reviewers across levels of pr
 ### Refutes Question(s)
 
 - [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q1 - How well can LLMs judge the risk of bias in randomized trials]]: The claim says how agreement with reviewers changes when the model receives different prompts
-- [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q2 - How well can LLMs judge the risk of bias in randomized trials]]: The claim says that varying the instructions for the appraisal tool does not materially improve performance
 
 ### Caveats
 

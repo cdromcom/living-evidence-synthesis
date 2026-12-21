@@ -93,7 +93,6 @@ LLMs are not yet reliable enough to replace human reviewers in qualitative quali
 ### Refutes Question(s)
 
 - [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q1 - How accurately can LLMs appraise the quality of qualitative research reports]]: The claim sets a limit on using appraisals that do not consistently match human judgments
-- [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q2 - Which aspects of qualitative research quality can LLMs appraise reliably]]: The claim distinguishes reliability on some items from readiness to conduct appraisal alone
 
 ### Caveats
 

@@ -90,7 +90,6 @@ Some chatbots may favor middle ratings over more definite judgments when apprais
 ### Refutes Question(s)
 
 - [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q1 - How accurately can LLMs judge the methodological rigor of systematic reviews]]: A preference for middle ratings could explain a pattern of errors in review appraisal
-- [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q2 - How accurately can LLMs judge the methodological rigor of systematic reviews]]: A preference for middle ratings could explain a pattern of errors in review appraisal
 
 ### Caveats
 

@@ -41,3 +41,7 @@ jobs:
           git add lib/graph-data.generated.json lib/node-ids.json lib/quality-signal-detail.generated.json lib/quality-labels.generated.json
           git commit -m "chore: regenerate graph data from vault"
           git push
+      # Winter-break design rules (DESIGN-LOG.md): fails, after the commit above, when a run writes a pre-2023
+      # source, a missing year, "Not reported", a duplicated link, a repeated question wording or a page below 1.
+      - name: Check design rules
+        run: node scripts/check-design-rules.mjs

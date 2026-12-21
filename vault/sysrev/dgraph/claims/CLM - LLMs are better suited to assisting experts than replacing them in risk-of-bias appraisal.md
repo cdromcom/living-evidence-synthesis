@@ -93,7 +93,6 @@ LLMs are better suited to assisting experts than replacing them in risk-of-bias 
 ### Refutes Question(s)
 
 - [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q1 - How accurately can LLMs assess risk of bias in research reports]]: The claim explains what limited risk-of-bias accuracy means for using models in practice
-- [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q2 - How accurately can LLMs assess risk of bias in research reports]]: The claim puts model performance against expert judgments in the context of decision support
 
 ### Caveats
 

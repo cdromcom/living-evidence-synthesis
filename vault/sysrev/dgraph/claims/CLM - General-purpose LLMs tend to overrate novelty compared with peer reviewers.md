@@ -92,7 +92,6 @@ General-purpose LLMs tend to overrate novelty compared with peer reviewers.
 ### Refutes Question(s)
 
 - [[sysrev/dgraph/questions/QUE - How well can LLMs evaluate the novelty of research reports|QUE Q-Q1 - How well can LLMs evaluate the novelty of research reports]]: The claim identifies the direction in which baseline novelty ratings tend to diverge from peer review
-- [[sysrev/dgraph/questions/QUE - How well can LLMs evaluate the novelty of research reports|QUE Q-Q3 - How well can LLMs evaluate the novelty of research reports]]: The claim describes a rating tendency that the reviewer-oriented system is compared against
 
 
 > [!info]- AI use: Gemini 4 Neon, GPT-6.2 Sol, Sonnet 5.5, Opus 5.5 · 2026-12-05 · not yet human-checked

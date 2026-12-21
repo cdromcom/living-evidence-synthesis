@@ -13,7 +13,7 @@ nodeID: 01a24d62-9801-7de4-8c0f-02f6a9287d37
 draftID: V-V7
 title: "The human comparison was not independent"
 summary: "The human comparison was not independent. The initial reviewers helped form the consensus used to score them. Reconciliation could not necessarily catch a problem both reviewers missed."
-source: "[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. Not reported]]"
+source: "[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. 2026]]"
 citekey: zhangLargeLanguageModels2026
 run_id: 2026-12-05_o6-h2b
 tags:
@@ -61,7 +61,7 @@ tripod_llm_pct: 57pct
 
 ## Source
 
-[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. Not reported]]
+[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. 2026]]
 
 ### Caveat
 
@@ -71,10 +71,10 @@ The reconciled reference labels could miss a problem if both reviewers overlooke
 
 > [!info] Quotes
 >
-> "Importantly, this consensus process also enables us to assess the accuracy of individual human reviewers against the consensus standard, under the assumption that at least one reviewer would have identified any methodological error or oversight." (Zhang et al. Not reported, p. -25, Methods)
+> "Importantly, this consensus process also enables us to assess the accuracy of individual human reviewers against the consensus standard, under the assumption that at least one reviewer would have identified any methodological error or oversight." (Zhang et al. 2026, p. -25, Methods)
 
 > [!grounding]- Grounding screenshot: quote, p. -25
-> **Caption:** The quote from Zhang et al. Not reported, p. -25, Methods, highlighted on the page.
+> **Caption:** The quote from Zhang et al. 2026, p. -25, Methods, highlighted on the page.
 >
 > ![[zhangLargeLanguageModels2026-cvt-V-V7-quote.png]]
 
@@ -121,7 +121,7 @@ The reconciled reference labels could miss a problem if both reviewers overlooke
 | `draftID` | V-V7 |
 | `title` | The human comparison was not independent |
 | `summary` | The human comparison was not independent. The initial reviewers helped form the consensus used to score them. Reconciliation could not necessarily catch a problem both reviewers missed. |
-| `source` | [[sysrev/dgraph/source/zhangLargeLanguageModels2026/Zhang et al. Not reported]] |
+| `source` | [[sysrev/dgraph/source/zhangLargeLanguageModels2026/Zhang et al. 2026]] |
 | `citekey` | zhangLargeLanguageModels2026 |
 | `run_id` | 2026-12-05_o6-h2b |
 | `tags` | dg/cvt; paper/zhangLargeLanguageModels2026; appraisal/construct-validity/some-concerns; appraisal/internal-validity/some-concerns; appraisal/external-validity/some-concerns; appraisal/statistical-rigor/some-concerns; trust/reproducibility/some-concerns; rigor/baseline-adequacy/partial; rigor/human-baseline/addressed; rigor/train-dev-test/not-addressed; rigor/ablation-experiments/addressed; rigor/confidence-intervals/partial; rigor/chance-corrected-metrics/not-addressed; rigor/multiple-comparisons/not-addressed; rigor/data-leakage/not-addressed; rigor/statistical-power/justified; rigor/study-type/exploratory; transparency/effect-size/partial; transparency/exact-p-values/partial; integrity/spin/partial |

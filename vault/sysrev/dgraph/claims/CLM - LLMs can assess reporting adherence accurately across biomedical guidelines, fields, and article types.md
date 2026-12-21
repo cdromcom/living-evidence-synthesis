@@ -97,7 +97,6 @@ LLMs can assess reporting adherence accurately across biomedical guidelines, fie
 ### Supports Question(s)
 
 - [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' alignment with reporting guidelines|QUE Q-Q1 - How accurately can LLMs evaluate research reports' alignment with reporting guidelines]]: The claim says that accurate reporting checks can extend beyond a single guideline or article type
-- [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' alignment with reporting guidelines|QUE Q-Q2 - How accurately can LLMs evaluate research reports' alignment with reporting guidelines]]: The claim describes how broadly LLMs can assess manuscript reporting in biomedical literature
 
 ### Caveats
 

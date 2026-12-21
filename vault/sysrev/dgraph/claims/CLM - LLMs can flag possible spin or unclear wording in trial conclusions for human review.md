@@ -93,7 +93,6 @@ LLMs can flag possible spin or unclear wording in trial conclusions for human re
 ### Supports Question(s)
 
 - [[sysrev/dgraph/questions/QUE - How well can LLMs flag spin in research conclusions|QUE Q-Q2 - How well can LLMs flag spin in research conclusions]]: The claim frames spin flags as prompts for human review rather than definitive judgments
-- [[sysrev/dgraph/questions/QUE - How well can LLMs flag spin in research conclusions|QUE Q-Q3 - How well can LLMs flag spin in research conclusions]]: The claim explains how a mismatch can help reviewers decide which conclusions to check
 
 ### Caveats
 

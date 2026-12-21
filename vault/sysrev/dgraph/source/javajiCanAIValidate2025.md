@@ -36,7 +36,7 @@ tags:
   - "rigor/prompt-engineering/partial"
   - "top/code-quality-fair/1"
   - "tripod-llm/compliance/moderate"
-doi: "Not reported"
+doi: ""
 license: "not available"
 license_source: "not available"
 oa_status: "not available"
@@ -66,7 +66,7 @@ apaContainer: "Proceedings of the 14th International Joint Conference on Natural
 apaYear: 2025
 apaVolume: "not available"
 apaArticleNumber: "not available"
-apaLandingUrl: "https://doi.org/Not reported"
+apaLandingUrl: ""
 apaAuthors:
   - given: "Shashidhar Reddy"
     family: "Javaji"

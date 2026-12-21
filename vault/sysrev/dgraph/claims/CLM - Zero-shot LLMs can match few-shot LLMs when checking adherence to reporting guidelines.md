@@ -92,7 +92,6 @@ Zero-shot LLMs can match few-shot LLMs when checking adherence to reporting guid
 ### Supports Question(s)
 
 - [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' alignment with reporting guidelines|QUE Q-Q1 - How accurately can LLMs evaluate research reports' alignment with reporting guidelines]]: The claim says that examples in the prompt need not improve the accuracy of reporting checks
-- [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' alignment with reporting guidelines|QUE Q-Q2 - How accurately can LLMs evaluate research reports' alignment with reporting guidelines]]: The claim says that LLMs can assess manuscript reporting just as well without examples in the prompt
 
 ### Caveats
 

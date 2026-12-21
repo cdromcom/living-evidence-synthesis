@@ -93,7 +93,6 @@ LLMs can flag possible spin in cancer trials when judgments from conclusions and
 ### Supports Question(s)
 
 - [[sysrev/dgraph/questions/QUE - How well can LLMs flag spin in research conclusions|QUE Q-Q2 - How well can LLMs flag spin in research conclusions]]: The claim explains how LLM judgments can flag possible spin in cancer trial reporting
-- [[sysrev/dgraph/questions/QUE - How well can LLMs flag spin in research conclusions|QUE Q-Q3 - How well can LLMs flag spin in research conclusions]]: The claim identifies disagreement between conclusion and abstract judgments as the signal
 
 ### Caveats
 

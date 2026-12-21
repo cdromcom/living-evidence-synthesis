@@ -93,7 +93,6 @@ LLMs judge individual trial reporting details reasonably well with or without a 
 ### Supports Question(s)
 
 - [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' alignment with reporting guidelines|QUE Q-Q2 - How accurately can LLMs evaluate research reports' alignment with reporting guidelines]]: The claim describes how accurately models assess reporting guidelines with and without an example
-- [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' alignment with reporting guidelines|QUE Q-Q4 - How accurately can LLMs judge whether randomized trial reports include the details their guidelines require]]: The models answered questions about individual reporting details rather than whole checklist items
 
 ### Caveats
 

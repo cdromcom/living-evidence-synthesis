@@ -93,7 +93,6 @@ LLMs can check individual trial reporting details, but they need to be more reli
 ### Supports Question(s)
 
 - [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' alignment with reporting guidelines|QUE Q-Q2 - How accurately can LLMs evaluate research reports' alignment with reporting guidelines]]: It distinguishes demonstrated guideline assessment from the reliability needed in practice
-- [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' alignment with reporting guidelines|QUE Q-Q4 - How accurately can LLMs judge whether randomized trial reports include the details their guidelines require]]: It summarizes what the models can do on individual trial reporting checks and where they still fall short
 
 ### Caveats
 

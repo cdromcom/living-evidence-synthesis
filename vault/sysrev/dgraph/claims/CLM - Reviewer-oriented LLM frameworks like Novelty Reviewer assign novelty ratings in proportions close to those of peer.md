@@ -92,7 +92,6 @@ Reviewer-oriented LLM frameworks like Novelty Reviewer assign novelty ratings in
 ### Supports Question(s)
 
 - [[sysrev/dgraph/questions/QUE - How well can LLMs evaluate the novelty of research reports|QUE Q-Q1 - How well can LLMs evaluate the novelty of research reports]]: The claim addresses how closely the model's rating distribution matches peer reviewers' judgments
-- [[sysrev/dgraph/questions/QUE - How well can LLMs evaluate the novelty of research reports|QUE Q-Q3 - How well can LLMs evaluate the novelty of research reports]]: The claim describes how the reviewer-oriented system aligns with peer reviewers' rating patterns
 
 
 > [!info]- AI use: Gemini 4 Neon, GPT-6.2 Sol, Sonnet 5.5, Opus 5.5 · 2026-12-05 · not yet human-checked
