@@ -1948,7 +1948,8 @@ body:has(main .synthesis-board) .lives-help {
 .prose-node td.num-col, .prose-node th.num-col { text-align: center; font-variant-numeric: tabular-nums; }
 
 /* A Provenance tab with no screenshot shows a drawn "missing screenshot" placeholder, not a line of small text
-   (JP, 2026-12-21). The picture is drawn in lib/markdown.ts (MISSING_SHOT_SVG). */
+   (JP, 2026-12-21). The picture is drawn in lib/markdown.ts (MISSING_SHOT_SVG).
+   A question with no claim uses the same box with an empty claim card (NO_CLAIM_SVG, JP 2026-12-21, option D). */
 .prose-node .evd-missing-shot {
   display: flex;
   flex-direction: column;
@@ -1966,6 +1967,8 @@ body:has(main .synthesis-board) .lives-help {
   letter-spacing: 0.01em;
 }
 .prose-node .evd-missing-shot svg { width: 4rem; height: 4rem; }
+/* The dashed back card is set here, because the page's HTML sanitizer drops stroke-dasharray from the SVG. */
+.prose-node .que-no-claim svg rect:first-child { stroke-dasharray: 4 4; }
 
 /* The synthesis plot's short title sits in the toolbar row, its foot level with the bottom edge of the Copy, Download
    and Full screen squares, just above the top rule (JP, 2026-12-21). PlotMedia.tsx puts a copy of the title there. */

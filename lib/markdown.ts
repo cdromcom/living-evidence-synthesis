@@ -711,6 +711,14 @@ const MISSING_SHOT_SVG =
   '<g transform="translate(4 2) rotate(5 46 32)"><path d="M31 14h27v36H30l3-7-4-8 5-7-5-6z"/><path d="M33 45l9-11 12 14"/></g>' +
   "</svg>";
 
+/** A question with no claim shows an empty claim card with a dashed card behind it, in the same line style as the
+ * missing screenshot (JP, 2026-12-21, option D; drawn for LIVES, no license needed). */
+const NO_CLAIM_SVG =
+  '<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">' +
+  '<rect x="18" y="6" width="36" height="44" rx="3" transform="rotate(7 36 28)"/>' +
+  '<rect x="10" y="13" width="36" height="44" rx="3" fill="var(--color-card)"/>' +
+  '<path d="M22.5 29a5.5 5.5 0 1 1 7.8 5c-1.5.7-2.3 1.9-2.3 3.4V39"/><path d="M28 45.5v.1"/></svg>';
+
 const PAPER_ICON =
   '<svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true">' +
   '<path d="M3.5 1.75h6l3 3v9.5h-9z"/><path d="M6 7.5h4.5M6 10h4.5M6 12.5h3"/></svg>';
@@ -1343,6 +1351,9 @@ export function renderMarkdownUnsanitized(
               // Key Papers Asking Question: the papers in columns (JP, 2026-12-14).
               /(<span>Info: Papers<\/span><\/div><div class="callout-body">\s*)<ul>/g,
               '$1<ul class="key-papers">'
+            ).replace(
+              /<p>No claim answers this question yet\.<\/p>/g,
+              `<div class="evd-missing-shot que-no-claim" role="img" aria-label="No claim answers this question yet">${NO_CLAIM_SVG}<span aria-hidden="true">No claim answers this question yet</span></div>`
             )
           : policy === "CLM"
             ? claimSwitches(promoteSectionH3s(tagged), title)
