@@ -98,23 +98,21 @@ None recorded.
 
 > [!info] Claims that refute this question, with the evidence under each claim (drafted from the paper; verify before citing)
 
+#### Recall-precision tradeoff
+
 - [[sysrev/dgraph/claims/CLM - LLMs that find more evidence also propose plausible links that do not support the claim|CLM C-C1a - LLMs that find more evidence also propose plausible links that do not support the claim.]]: Plausible but incorrect links show that a convincing match need not reflect sound reasoning
     - [[sysrev/dgraph/evidence/EVD - Evidence matched human annotations less well|EVD E-F2 · Evidence matched human annotations less well]] (supports): The evidence extraction results show how broader coverage can come with more incorrect matches
     - [[sysrev/dgraph/evidence/EVD - Higher recall often came with lower precision|EVD E-F3 · Higher recall often came with lower precision]] (supports): The link reasoning results bear directly on whether the proposed links are valid
-
-- [[sysrev/dgraph/claims/CLM - Smaller LLMs and single-pass prompts can miss evidence far from the claims it supports|CLM C-C1b - Smaller LLMs and single-pass prompts can miss evidence far from the claims it supports.]]: Missing distant context limits a model's ability to follow an argument across a report
-    - [[sysrev/dgraph/evidence/EVD - Some model links spanned long distances|EVD E-F4 · Some model links spanned long distances]] (supports): The distance analysis shows how far models reach to find supporting evidence
-    - [[sysrev/dgraph/evidence/EVD - One-by-One produced more pairs than Single-Pass|EVD E-F5 · One-by-One produced more pairs than Single-Pass]] (supports): The prompting comparison bears on whether a single pass can recover distant support
-
-- [[sysrev/dgraph/claims/CLM - LLMs identify clearly stated claims more precisely than they identify supporting evidence|CLM C-C2a - LLMs identify clearly stated claims more precisely than they identify supporting evidence.]]: The contrast shows that models are stronger at finding explicit statements than supporting passages
-    - [[sysrev/dgraph/evidence/EVD - Claude had the highest claim F1|EVD E-F1 · Claude had the highest claim F1]] (supports): The claim extraction results show how precisely models identify explicit claims
-    - [[sysrev/dgraph/evidence/EVD - Evidence matched human annotations less well|EVD E-F2 · Evidence matched human annotations less well]] (supports): The evidence extraction results supply the comparison with finding supporting passages
 
 - [[sysrev/dgraph/claims/CLM - LLMs make more incorrect selections when they try to retrieve more scattered evidence|CLM C-C2b - LLMs make more incorrect selections when they try to retrieve more scattered evidence.]]: The trade-off shows that finding more candidate passages does not ensure sound reasoning
     - [[sysrev/dgraph/evidence/EVD - Evidence matched human annotations less well|EVD E-F2 · Evidence matched human annotations less well]] (supports): The evidence extraction results show the trade-off between coverage and correct selections
     - [[sysrev/dgraph/evidence/EVD - Some model links spanned long distances|EVD E-F4 · Some model links spanned long distances]] (supports): Sentence gaps show how far models reach when selecting supporting passages
 
-- [[sysrev/dgraph/claims/CLM - LLMs can pull isolated facts from research reports|CLM C-C4a - LLMs can pull isolated facts from research reports.]]: Finding isolated facts establishes a basic capability but does not demonstrate deeper reasoning
+#### Missed evidence links
+
+- [[sysrev/dgraph/claims/CLM - Smaller LLMs and single-pass prompts can miss evidence far from the claims it supports|CLM C-C1b - Smaller LLMs and single-pass prompts can miss evidence far from the claims it supports.]]: Missing distant context limits a model's ability to follow an argument across a report
+    - [[sysrev/dgraph/evidence/EVD - Some model links spanned long distances|EVD E-F4 · Some model links spanned long distances]] (supports): The distance analysis shows how far models reach to find supporting evidence
+    - [[sysrev/dgraph/evidence/EVD - One-by-One produced more pairs than Single-Pass|EVD E-F5 · One-by-One produced more pairs than Single-Pass]] (supports): The prompting comparison bears on whether a single pass can recover distant support
 
 - [[sysrev/dgraph/claims/CLM - LLMs struggle to connect reported data to the conclusions that authors draw from them|CLM C-C4b - LLMs struggle to connect reported data to the conclusions that authors draw from them.]]: Connecting data to a conclusion requires more than recognizing matching words
     - [[sysrev/dgraph/evidence/EVD - Models selected less of the authors’ interpretation|EVD E-F8 · Models selected less of the authors’ interpretation]] (supports): The comparison shows that models identify expert evidence less often than human annotators do
@@ -139,6 +137,14 @@ None recorded.
 >
 > **Role:** extracted and drafted this node from the PDF · **Sections:** all · **Checked by:** not yet human-checked
 > Run 2026-12-05_o2-e4a (`pipeline/runs/<run>/`: `calls.jsonl`, `responses/`) · [[pipeline/provenance/AI-disclosure|full AI disclosure (GAMER)]]
+
+#### Explicit content strengths
+
+- [[sysrev/dgraph/claims/CLM - LLMs identify clearly stated claims more precisely than they identify supporting evidence|CLM C-C2a - LLMs identify clearly stated claims more precisely than they identify supporting evidence.]]: The contrast shows that models are stronger at finding explicit statements than supporting passages
+    - [[sysrev/dgraph/evidence/EVD - Claude had the highest claim F1|EVD E-F1 · Claude had the highest claim F1]] (supports): The claim extraction results show how precisely models identify explicit claims
+    - [[sysrev/dgraph/evidence/EVD - Evidence matched human annotations less well|EVD E-F2 · Evidence matched human annotations less well]] (supports): The evidence extraction results supply the comparison with finding supporting passages
+
+- [[sysrev/dgraph/claims/CLM - LLMs can pull isolated facts from research reports|CLM C-C4a - LLMs can pull isolated facts from research reports.]]: Finding isolated facts establishes a basic capability but does not demonstrate deeper reasoning
 
 <!-- properties-table -->
 <details class="provenance-quiet">

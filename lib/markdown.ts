@@ -813,8 +813,10 @@ function takeQuoteCallouts(html: string, quotes: string[]): string {
 function dropEmptyStanceSections(md: string): string {
   // Each paper on a shared question page has its own pair: "## Supported By" / "## Refuted By" for
   // the first paper and "#### Supported By (Author 2025)" / "#### Refuted By (Author 2025)" for the
-  // papers under "### Also asked in". A block runs to the next heading of any level or the AI-use note.
-  const re = /^(##|####) (Supported|Refuted) By( \([^)\n]*\))?[ \t]*\n([\s\S]*?)(?=^#{1,6} |^> \[!info\]- AI use|$(?![\s\S]))/gm;
+  // papers under "### Also asked in". A block runs to the next H1 to H3, the next paper's Supported By or Refuted By,
+  // or the AI-use note: the small "#### Label" group headings group_lists.py puts inside a long list stay in the
+  // block (JP, 2026-12-21), so a grouped list is not taken for an empty one.
+  const re = /^(##|####) (Supported|Refuted) By( \([^)\n]*\))?[ \t]*\n([\s\S]*?)(?=^#{1,3} |^#### (?:Supported|Refuted) By|^#### Also stated as|^> \[!info\]- AI use|$(?![\s\S]))/gm;
   type Block = { full: string; kind: string; level: string; suffix: string; has: boolean };
   const pairs = new Map<string, Block[]>();
   for (const m of md.matchAll(re)) {
@@ -1348,11 +1350,15 @@ export function renderMarkdownUnsanitized(
               ? caveatSwitches(promoteSectionH3s(tagged))
               : promoteSectionH3s(tagged);
   // Group headings that group_lists.py puts inside long lists (JP, 2026-12-21) get their own small style.
+  // On a question page the other papers' "Supported By (Author 2025)" and "Refuted By" H4s keep the heading style.
   const grouped =
-    policy === "open" || policy === "QUE"
+    policy === "open"
       ? sectioned
       : sectioned.replace(/<h4([^>]*)>((?:(?!<\/h4>)[\s\S])*)<\/h4>(?=\s*<ul>\s*<li>\s*(?:<p>\s*)?(?:<a [^>]*href="\/nodes\/|<strong>))/g,
-          (_m, attrs: string, inner: string) => `<h4${attrs} class="list-group">${inner}</h4>`);
+          (m, attrs: string, inner: string) =>
+            policy === "QUE" && /^\s*(?:Supported By|Refuted By|Also stated as)/.test(inner)
+              ? m
+              : `<h4${attrs} class="list-group">${inner}</h4>`);
   const wrapped = displaySectionNames(wrapAccordionSections(grouped, openPredicate(policy), {
   }), policy);
   return {

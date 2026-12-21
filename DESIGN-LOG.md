@@ -242,3 +242,11 @@ QUE, CLM and SRC pages) stayed in brackets. It also skipped table rows that star
 | Plot titles | A plot with no groups is titled with its metric only; ", one row per finding" is gone. | `components/ClaimResultsPlot.tsx` |
 | Section name | A claim page's "Refutes Question(s)" reads "Refutes Questions". | `lib/markdown.ts` |
 | Checks | The design check covers all three. | `scripts/check-design-rules.mjs`, `vault/pipeline/skills/Skill.md`, `docs/design/site-design-rules.md` |
+
+## Follow-up, 2026-12-21: question groups, slower theme fade
+
+| What | Change | Files |
+| --- | --- | --- |
+| Question groups | `group_lists.py` now also groups a question's `## Supported By` and `## Refuted By` lists of 6 or more items; on a question page the list ends at the next heading of any level. Opus 5.5 (effort medium, batch API) grouped all 7 such lists, for example QUE-034 Supported By into "Paper claims", "Benchmark performance" and "Component ablations". The other papers' lists under "Also asked in" (QUE-046 "Supported By (Tu et al. 2026)") are not grouped yet. | `vault/pipeline/scripts/group_lists.py`, 7 pages in `vault/sysrev/dgraph/questions` |
+| Question rendering | A `#### Label` group heading no longer ends a Supported By block, so a grouped list is not shown as "No claim answers this question yet"; question pages get the small group-heading style, except the other papers' "Supported By (Author Year)" and "Refuted By" headings. | `lib/markdown.ts` |
+| Theme fade | The light and dark cross-fade takes 900 ms instead of 300 ms (JP: "3X slower"). | `app/globals.css` |

@@ -1937,10 +1937,10 @@ body:has(main .synthesis-board) .lives-help {
 }
 
 /* Theme switches (the toggle, or the L and D keys) cross-fade the whole page
-   over 300 ms (JP, 2026-12-20); components/ThemeToggle.tsx starts the transition. */
+   over 900 ms (JP, 2026-12-20; slowed from 300 ms, 2026-12-21); components/ThemeToggle.tsx starts the transition. */
 ::view-transition-old(root),
 ::view-transition-new(root) {
-  animation-duration: 300ms;
+  animation-duration: 900ms;
   animation-timing-function: ease-in-out;
 }
 
