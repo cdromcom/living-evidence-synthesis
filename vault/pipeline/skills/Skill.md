@@ -50,6 +50,7 @@ Site design rules (colours, links, type scale, charts, keyboard and accessibilit
 16. **Plots and tables (JP, 2026-12-21).** Each synthesis plot panel has a short title in lower case, never italic, naming the metric and the grouping rule ("weighted kappa, grouped by prompt"). No "Figure" labels, notes, footers or axis-label lines; the metric and the interval go in each dot's hover note, one fact per line. Tick labels go below the bottom rule. Never italicize a title or heading. Follow Butterick's Practical Typography (true minus, en dash for ranges, tabular figures).
 17. **Citations are superscripts (JP, 2026-12-21).** Write citations as `<span class="cite" data-cite="Author et al. YYYY, p. N, Section">k</span>` after the words they support, never "(Author et al. YYYY, p. N)" or "(Table 2, p. 4)" in running text. The site converts any bracketed citation it finds, but runs should write the superscript form.
 18. **Source page layout (JP, 2026-12-21).** No horizontal rule after Caveats (`write_src.py`, `T - Source.md`). Papers Claiming and Papers Asking show the paper links bare, without an Info box.
+19. **Tables (JP, 2026-12-21).** Columns fit their contents; a column of only small numbers (counts, percentages, effect sizes) is centred. The site centres such columns itself, so write numbers as plain digits ("12", "0.43", "18%") with no words in the cell, and put units in the header.
 
 ## Vault structure (summary)
 

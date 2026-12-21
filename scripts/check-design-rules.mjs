@@ -85,6 +85,13 @@ if (!/layout"\) \?\? "none"/.test(code("components/NodeArticle.tsx"))) fail("One
 if (!/whitespace-nowrap/.test(code("components/LinkedNodes.tsx"))) fail("Rail icons", "LinkedNodes.tsx no longer joins the relation icon to the last word");
 if (!/<Network\b/.test(code("components/Footer.tsx"))) fail("Footer icon", "Footer.tsx lost the icon before Discourse graph");
 if (/What is a discourse graph\?/.test(code("components/Footer.tsx"))) fail("Footer", 'the footer link is called "About"');
+const explorer = code("components/NodesExplorer.tsx");
+if (!/w-px whitespace-nowrap p-3 text-center">Links/.test(explorer)) fail("Table columns", "the node list's narrow columns no longer fit their contents, or the Links column is not centred");
+if (!/function centreNumberColumns/.test(code("components/media-tools.ts"))) fail("Table columns", "media-tools.ts no longer centres columns of small numbers");
+if (!/numericCols/.test(code("components/EvidenceQualityTable.tsx"))) fail("Table columns", "the Quality table no longer centres columns of small numbers");
+const quality = code("app/quality/page.tsx");
+if (!/>Quality<\/h1>/.test(quality)) fail("Quality page", 'the Quality page title is "Quality"');
+if (!/aria-label="Key to the concern marks"/.test(code("components/EvidenceQualityTable.tsx"))) fail("Quality page", "the concern key is no longer a vertical list beside the table");
 const mdLib = code("lib/markdown.ts");
 if (!/md = superscriptCitations\(/.test(mdLib)) fail("Superscript citations", "lib/markdown.ts no longer turns bracketed citations into superscript markers");
 if (!/Papers \(\?:Making This Claim/.test(mdLib)) fail("Bare paper links", "lib/markdown.ts no longer takes the Papers Claiming links out of their Info box");

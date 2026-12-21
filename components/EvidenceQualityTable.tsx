@@ -32,6 +32,8 @@ export const TONE_WASH: Record<Tone, string | undefined> = {
   red: "color-mix(in srgb, var(--color-forest) 18%, transparent)",
   gray: undefined,
 };
+const NUMERIC = /^[−-]?\d[\d.,]*\s?%?$/;
+
 function RatingCell({ cell }: { cell: Cell }) {
   if (!cell) return <span className="text-muted-ink">—</span>;
   return (
@@ -97,6 +99,11 @@ export default function EvidenceQualityTable({
   const [sort, setSort] = useState<SortState>(null);
 
   const columns = useMemo(() => allColumns.filter((c) => visible.has(c.id)), [allColumns, visible]);
+  // A column whose cells are all small numbers (like a percentage) is centred (JP, 2026-12-21).
+  const numericCols = useMemo(
+    () => new Set(columns.filter((c) => rows.some((r) => r.values[c.id]) && rows.every((r) => !r.values[c.id] || NUMERIC.test(r.values[c.id]!.text))).map((c) => c.id)),
+    [columns, rows]
+  );
   const columnGroups = useMemo(() => Array.from(new Set(allColumns.map((c) => c.group))), [allColumns]);
 
   function toggleColumn(id: string) {
@@ -183,7 +190,7 @@ export default function EvidenceQualityTable({
     const XLSX = await import("xlsx");
     const worksheet = XLSX.utils.aoa_to_sheet([headerLabels(), ...buildRows()]);
     const workbook = XLSX.utils.book_new();
-    XLSX.utils.book_append_sheet(workbook, worksheet, "Evidence Quality");
+    XLSX.utils.book_append_sheet(workbook, worksheet, "Quality");
     XLSX.writeFile(workbook, "evidence-quality.xlsx");
     setExportMenuOpen(false);
   }
@@ -283,13 +290,21 @@ export default function EvidenceQualityTable({
         </div>
       )}
 
-      <p className="mt-4 flex flex-wrap gap-x-5 gap-y-1 text-xs text-muted-ink" aria-hidden>
-        <span>○ low concern</span>
-        <span className="rounded px-1" style={{ background: TONE_WASH.gold }}>◐ some concern</span>
-        <span className="rounded px-1" style={{ background: TONE_WASH.red }}>● high concern</span>
-        <span>– not addressed or not applicable</span>
-      </p>
-      <div className="mt-2 overflow-x-auto" tabIndex={0} role="region" aria-label="Evidence quality table">
+      {/* The key is a vertical list in the left margin, beside the table, not a line above it (JP, 2026-12-21).
+          Below the lg breakpoint there is no margin to spare, so it sits above the table, still one level per line. */}
+      <div className="mt-4 lg:grid lg:grid-cols-[10rem_minmax(0,1fr)] lg:gap-6">
+      <aside aria-label="Key to the concern marks" className="mb-4 lg:mb-0">
+        <div className="lg:sticky lg:top-24">
+          <p className="text-sm font-semibold text-ink">Key</p>
+          <ul className="mt-2 space-y-1.5 text-sm text-muted-ink">
+            <li className="flex items-baseline gap-2"><span aria-hidden className="w-4 text-center">○</span>low concern</li>
+            <li className="flex items-baseline gap-2"><span aria-hidden className="w-4 rounded text-center" style={{ background: TONE_WASH.gold }}>◐</span>some concern</li>
+            <li className="flex items-baseline gap-2"><span aria-hidden className="w-4 rounded text-center" style={{ background: TONE_WASH.red }}>●</span>high concern</li>
+            <li className="flex items-baseline gap-2"><span aria-hidden className="w-4 text-center">–</span>not addressed or not applicable</li>
+          </ul>
+        </div>
+      </aside>
+      <div className="min-w-0 overflow-x-auto" tabIndex={0} role="region" aria-label="Evidence quality table">
         <table className="w-full min-w-[720px] border-collapse text-sm">
           <caption className="sr-only">Evidence quality signals by evidence node</caption>
           <thead>
@@ -317,7 +332,7 @@ export default function EvidenceQualityTable({
                 </th>
               )}
               {columns.map((c) => (
-                <th scope="col" key={c.id} aria-sort={ariaSort(c.id)} className="py-2 pr-4 align-bottom text-left">
+                <th scope="col" key={c.id} aria-sort={ariaSort(c.id)} className={`py-2 pr-4 align-bottom ${numericCols.has(c.id) ? "text-center" : "text-left"}`}>
                   <button
                     type="button"
                     onClick={() => toggleSort(c.id)}
@@ -350,7 +365,7 @@ export default function EvidenceQualityTable({
                   </td>
                 )}
                 {columns.map((c) => (
-                  <td key={c.id} className="py-2 pr-4 text-ink/90">
+                  <td key={c.id} className={`py-2 pr-4 text-ink/90 ${numericCols.has(c.id) ? "text-center tabular-nums" : ""}`}>
                     <RatingCell cell={row.values[c.id]} />
                   </td>
                 ))}
@@ -358,6 +373,7 @@ export default function EvidenceQualityTable({
             ))}
           </tbody>
         </table>
+      </div>
       </div>
     </div>
   );

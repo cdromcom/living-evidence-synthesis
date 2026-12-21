@@ -140,6 +140,12 @@ passes do not undo them. Where a rule and older notes disagree, this file wins; 
 
 ## Layout
 
+- Table columns fit their contents: narrow columns (type, ID, status, counts) shrink to their widest cell and never
+  wrap a badge; the title column takes the rest. A column holding only small numbers is centred, header included, in
+  the node list, the Quality table and every table figure (JP, 2026-12-21).
+- The Quality page is titled "Quality". Its concern key is a vertical list, at body size, in the left margin beside the
+  table (above it on narrow screens), never a line across the top.
+
 - Source pages have no horizontal rule after Caveats. Papers Claiming and Papers Asking list the paper links bare, with
   no Info box.
 
