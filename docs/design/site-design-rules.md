@@ -185,3 +185,5 @@ passes do not undo them. Where a rule and older notes disagree, this file wins; 
 
 - Every table, screenshot and plot has the same buttons, in this order: Copy, Download, Full screen. Icons only, each
   with an `aria-label` and a `title` naming it (`components/media-tools.ts`; plots use `PlotMedia`).
+- Copy, Download and Full screen show only on hover or keyboard focus, on every table, plot and screenshot (JP, 2026-12-21).
+- The gap between the reading column and the sidebar is 7.5rem (JP, 2026-12-21).
