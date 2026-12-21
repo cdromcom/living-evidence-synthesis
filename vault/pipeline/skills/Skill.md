@@ -53,6 +53,7 @@ Site design rules (colours, links, type scale, charts, keyboard and accessibilit
 19. **Tables (JP, 2026-12-21).** Columns fit their contents; a column of only small numbers (counts, percentages, effect sizes) is centred. The site centres such columns itself, so write numbers as plain digits ("12", "0.43", "18%") with no words in the cell, and put units in the header.
 20. **Body tables and labels (JP, 2026-12-21).** Tables in node text follow APA 7th edition (the site draws the rules: no vertical lines, rules above and below the header and under the last row), so write plain GFM tables with no bold header cells and no decoration. Group headings written by group_lists.py are short sentence-case phrases; the site sets them in small caps. Papers Claiming and Papers Asking list one paper link per bullet.
 21. **Every page type (JP, 2026-12-21).** A rule Jay gives for one page applies to every node type (QUE, CLM, EVD, CVT, SRC) and every list page unless Jay says otherwise. Before a pull request, run `npm run check:design`, which checks all 876 pages, not a sample.
+22. **No new copy without approval (JP, 2026-12-21).** Add no new sentence or paragraph to any LIVES page, template or site text without Jay's approval; propose the exact words and wait. Citations carry a page number whenever the source gives one ("Table 1, p. 5", not "Table 1").
 
 ## Vault structure (summary)
 

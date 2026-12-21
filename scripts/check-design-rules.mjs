@@ -119,8 +119,8 @@ const quality = code("app/quality/page.tsx");
 if (!/>Quality<\/h1>/.test(quality)) fail("Quality page", 'the Quality page title is "Quality"');
 if (!/aria-label="Key to the concern marks"/.test(code("components/EvidenceQualityTable.tsx"))) fail("Quality page", "the concern key is no longer a vertical list beside the table");
 const css2 = code("app/globals.css");
-if (!/\.group-label \{[^}]*font-variant-caps: small-caps/s.test(css2) || !/\.group-label \{[^}]*font-size: var\(--text-xs\)/s.test(css2))
-  fail("Group labels", "group labels are small caps at the size of the ID chip (--text-xs), in the body and the plot");
+if (!/\.group-label \{[^}]*font-variant-caps: normal/s.test(css2) || !/\.group-label \{[^}]*color: var\(--color-muted-ink\)/s.test(css2) || !/\.group-label \{[^}]*font-size: var\(--text-xs\)/s.test(css2))
+  fail("Group labels", "group labels are sentence case in a muted colour, no small caps, at the ID chip's size (--text-xs)");
 if (!/className="group-label/.test(plot)) fail("Group labels", "the synthesis plot's group headings no longer use .group-label");
 if (!/plot-title-bar/.test(code("components/PlotMedia.tsx"))) fail("Plot titles", "the plot title no longer sits in the toolbar row above the top rule");
 if (!/table:not\(\.plot-table\) thead th \{[^}]*border-top: 1\.5px/s.test(css2)) fail("APA tables", "body tables lost their APA rules (heavier rule above the header and under the last row, no cell borders)");

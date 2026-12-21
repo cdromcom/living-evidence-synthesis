@@ -368,17 +368,18 @@ h6 {
   margin-top: var(--space-3);
 }
 /* Group headings inside a long list (group_lists.py, JP 2026-12-21): a small bold label, never italic. */
-/* Group labels, in body lists (group_lists.py) and in the synthesis plot: small caps at the size of the ID chip
-   (--text-xs), upright, letterspaced a little as Practical Typography asks of small caps (JP, 2026-12-21). */
+/* Group labels, in body lists (group_lists.py) and in the synthesis plot: sentence case in a muted colour, at the
+   size of the ID chip (--text-xs), upright; no small caps (JP, 2026-12-21). */
 .prose-node h4.list-group,
 .group-label {
   font-size: var(--text-xs);
   line-height: 1.4;
   font-weight: 600;
   font-style: normal;
-  font-variant-caps: small-caps;
-  letter-spacing: 0.06em;
-  color: var(--color-ink);
+  font-variant-caps: normal;
+  text-transform: none;
+  letter-spacing: normal;
+  color: var(--color-muted-ink);
 }
 .prose-node h4.list-group { margin: var(--space-4) 0 var(--space-1); }
 

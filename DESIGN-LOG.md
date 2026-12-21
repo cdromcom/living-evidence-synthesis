@@ -194,3 +194,13 @@ QUE, CLM and SRC pages) stayed in brackets. It also skipped table rows that star
 | Missing screenshot | A drawn torn-photo placeholder with "missing screenshot" in larger text. The drawing is LIVES's own. | `lib/markdown.ts`, `app/globals.css` |
 | Body tables | APA 7th edition rules: no vertical lines or cell borders, no shaded header, heavier rules above the header and under the last row. | `app/globals.css` |
 | Rules | Skill.md rules 20 and 21; design rules; the design check now runs the citation conversion on all 876 pages and tests every rule above. | `vault/pipeline/skills/Skill.md`, `docs/design/site-design-rules.md`, `scripts/check-design-rules.mjs` |
+
+## Follow-up, 2026-12-21 late night: labels, homepage
+
+| What | Change | Files |
+| --- | --- | --- |
+| Group labels | Sentence case, muted colour, no small caps. | `app/globals.css` |
+| Homepage | Removed the line under "What we know now" and the sources-by-year chart; the node-count bar is a treemap. | `components/home/HomeCharts.tsx` |
+| Section name | "Answers Questions" (was "Answer Questions"). | `lib/markdown.ts` |
+| Page numbers | 3,106 of 3,122 citations now carry a page, after adding two. Of the other 16, 14 cite another paper and 2 have no clear page in the data. | vault EVD pages |
+| Rules | Skill.md rule 22: no new copy without Jay's approval; page numbers whenever known. | `vault/pipeline/skills/Skill.md`, `docs/design/site-design-rules.md` |

@@ -1219,7 +1219,7 @@ export const SECTION_DISPLAY_NAMES: [RegExp, string][] = [
   [/^(?:Key )?Papers Asking (?:this )?Question$/i, "Papers Asking"],
   [/^Supports Question\(s\)$/i, "Support Questions"],
   [/^Refutes Question\(s\)$/i, "Refute Questions"],
-  [/^Answers Question\(s\)$/i, "Answer Questions"],
+  [/^Answers Question\(s\)$/i, "Answers Questions"],
   [/^Supports Claim\(s\)$/i, "Support Claims"],
   [/^Refutes Claim\(s\)$/i, "Refute Claims"],
 ];

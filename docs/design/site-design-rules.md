@@ -128,7 +128,7 @@ passes do not undo them. Where a rule and older notes disagree, this file wins; 
 
 ## Section names
 
-- Readers see "Papers Claiming", "Papers Asking", "Support Questions", "Refute Questions", "Answer Questions",
+- Readers see "Papers Claiming", "Papers Asking", "Support Questions", "Refute Questions", "Answers Questions",
   "Support Claims" and "Refute Claims" (JP, 2026-12-21). The vault headings stay as they are.
 
 ## Citations
@@ -144,8 +144,11 @@ passes do not undo them. Where a rule and older notes disagree, this file wins; 
 
 ## Layout
 
-- Group labels (the `#### ` headings from group_lists.py, and the synthesis plot's group rows) are small caps at the
-  size of the ID chip (`--text-xs`), upright and letterspaced 6% (JP, 2026-12-21).
+- Group labels (the `#### ` headings from group_lists.py, and the synthesis plot's group rows) are sentence case in a
+  muted colour at the size of the ID chip (`--text-xs`), upright, no small caps (JP, 2026-12-21).
+- No new sentences or paragraphs on the site without Jay's approval: propose the exact words and wait (JP,
+  2026-12-21). The homepage has no line under "What we know now" and no sources-by-year chart; the node counts are a
+  treemap.
 - The synthesis plot's short title sits in the toolbar row, its foot level with the bottom edge of the Copy, Download
   and Full screen squares, just above the top rule.
 - Body tables follow APA 7th edition: no vertical lines or cell borders, no shaded header, a heavier rule above the

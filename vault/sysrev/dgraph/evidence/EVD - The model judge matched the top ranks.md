@@ -106,7 +106,7 @@ GPT-4 Turbo judging reviews of 150 OpenReview research reports ranked itself abo
 
 ### How?
 
-> **Comparison:** Human evaluator Bradley-Terry rankings (Table 1) and Human peer reviews.
+> **Comparison:** Human evaluator Bradley-Terry rankings (Table 1, p. 5) and Human peer reviews.
 
 ### When?
 

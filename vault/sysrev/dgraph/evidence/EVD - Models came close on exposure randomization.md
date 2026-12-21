@@ -120,7 +120,7 @@ GPT-4o-mini, GPT-4o, GPT-o3, and GPT-5 checked psychiatry and psychology researc
 | LLM accuracy range | 0.95–0.97 | proportion | 8 |
 | Best human reviewer accuracy | 0.98 | proportion | 12 |
 | LLM F1 range | 0.91–0.94 | proportion | 8 |
-| Best human reviewer F1 (Figure 4) | 0.96 | proportion | 18 |
+| Best human reviewer F1 (Figure 4, p. 18) | 0.96 | proportion | 18 |
 
 ## Caveats
 
