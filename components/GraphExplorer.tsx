@@ -8,6 +8,7 @@ import { useMemo, useRef, useState, useCallback, useEffect } from "react";
 import type { ForceGraphMethods, ForceGraphProps } from "react-force-graph-2d";
 import type { GraphNode, GraphEdge, NodeType, ReproducibilityRisk, EvaluativeTask } from "@/lib/data";
 import NodeTypeBadge from "./NodeTypeBadge";
+import { PAREN_CITE } from "@/lib/citations";
 import NodeTypeIcon from "./NodeTypeIcon";
 import Kbd, { shouldIgnoreShortcut } from "./Kbd";
 import { forceCollide } from "d3-force";
@@ -181,6 +182,8 @@ function stripMarkdown(raw: string): string {
     .replace(/\[([^\]]+)\]\([^)]*\)/g, "$1") // links
     .replace(/>\s*\[!\w+\]\s*[^\n]*/g, "") // Obsidian callout markers, e.g. "> [!info] Quotes"
     .replace(/\(@\w+\d{4}[^)]*\)/g, "") // inline citation keys like (@leeSomething2024)
+    .replace(/<span class="cite"[^>]*>\d+<\/span>/g, "") // superscript markers have no place in a plain preview
+    .replace(PAREN_CITE, "") // nor do bracketed citations such as "(Table 3, p. 12)" (JP, 2026-12-21: superscripts only)
     .replace(/[#>*_`~]/g, " ")
     .replace(/\s+/g, " ")
     .trim();

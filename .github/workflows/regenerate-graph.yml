@@ -44,4 +44,4 @@ jobs:
       # Winter-break design rules (DESIGN-LOG.md): fails, after the commit above, when a run writes a pre-2023
       # source, a missing year, "Not reported", a duplicated link, a repeated question wording or a page below 1.
       - name: Check design rules
-        run: node scripts/check-design-rules.mjs
+        run: node --experimental-strip-types --no-warnings scripts/check-design-rules.mjs

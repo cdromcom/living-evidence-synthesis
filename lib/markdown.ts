@@ -4,6 +4,8 @@ import { ROW_LABEL_TO_ID } from "./qualityLabels";
 import katex from "katex";
 import { sanitizeRenderedHtml } from "./sanitize";
 import { quietNodeLabels } from "./dgLabel";
+import { superscriptCitations } from "./citations";
+export { superscriptCitations };
 import { openSync, readSync, closeSync } from "node:fs";
 import { join } from "node:path";
 
@@ -700,6 +702,14 @@ function evidenceSwitch(html: string): string {
   return html.replace(full, () => provenanceSection(statement, quotes, shots));
 }
 
+/** A torn photograph, drawn for LIVES (no outside artwork): two halves of a picture frame, a sun and hills, split by a
+ *  jagged tear. It takes the text colour, so it works in light and dark mode. */
+const MISSING_SHOT_SVG =
+  '<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">' +
+  '<g transform="rotate(-6 18 32)"><path d="M6 14h22l-4 8 5 6-5 7 4 8-3 7H6z"/><circle cx="14" cy="23" r="3"/><path d="M8 44l7-9 6 6"/></g>' +
+  '<g transform="translate(4 2) rotate(5 46 32)"><path d="M31 14h27v36H30l3-7-4-8 5-7-5-6z"/><path d="M33 45l9-11 12 14"/></g>' +
+  "</svg>";
+
 function switchPanel(name: string, inner: string): string {
   return `<div class="evd-panel" data-evd-tab="${name}">${inner}</div>`;
 }
@@ -710,11 +720,13 @@ function switchPanel(name: string, inner: string): string {
  */
 function provenanceSection(paraphrase: string, quotes: string[], shots: string[], heading = "Provenance", id = "provenance"): string {
   const none = (what: string) => `<p class="evd-empty">No ${what} recorded for this node.</p>`;
+  // A missing screenshot gets a drawn placeholder, larger than the other empty notes (JP, 2026-12-21).
+  const noShot = `<div class="evd-missing-shot" role="img" aria-label="Missing screenshot">${MISSING_SHOT_SVG}<span aria-hidden="true">missing screenshot</span></div>`;
   return (
     `<h2 id="${id}">${heading}</h2><div class="evd-switch">` +
     switchPanel("Paraphrased Quote", paraphrase.trim() || none("paraphrase")) +
     switchPanel("Original Quote", quotes.join("") || none("quote")) +
-    switchPanel("Original Screenshot", shots.join("") || none("screenshot")) +
+    switchPanel("Original Screenshot", shots.join("") || noShot) +
     `</div>`
   );
 }
@@ -1220,43 +1232,6 @@ function displaySectionNames(html: string): string {
   });
 }
 
-/**
- * Citations are superscript numbers with the citation on hover, never "(Author et al. 2026, p. 5)" in the text
- * (JP, 2026-12-21). The vault often writes them in brackets, after a quote or after a framework name; this turns each
- * bracketed author-year citation outside headings, and outside the words of a quote, into the same <span class="cite">
- * the extraction writes, numbered after the page's own markers.
- */
-const CIT_NAME = String.raw`(?!(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec|January|February|March|April|June|July|August|September|October|November|December|Spring|Summer|Fall|Autumn|Winter)\b)(?:[A-Z][A-Za-z'’\-]+|[A-Z]{2,})`;
-// "Smith, 2020", "Smith et al. 2020", "Smith & Lee, 2020": a bare "MIDL 2026" or "Jul 2026" is a venue or a date, not a citation.
-const CIT = String.raw`(?:${CIT_NAME}(?: et al\.| (?:&|and) ${CIT_NAME}),?|${CIT_NAME},) (?:19|20)\d{2}[a-z]?(?:, [^()\n;]{1,80})?`;
-// A locator in brackets is a citation too: "(Table 2, p. 4)", "(Section 3.1, p. 5)", "(p. 8)", "(Appendix E)".
-const LOC = String.raw`(?:(?:Tables?|Figures?|Fig\.|Sections?|Sec\.|Appendix|Box|Supplementary (?:Table|Figure|Material|Appendix))\s[^()\n]{1,40}?|pp?\. \d+(?:[–-]\d+)?)`;
-const PAREN_CITE = new RegExp(String.raw`\s?\(((?:${CIT}|${LOC})(?:; (?:${CIT}|${LOC}))*)\)`, "g");
-// A node link whose words end in a locator: the locator leaves the link and becomes a marker after it.
-const LINK_LOC = new RegExp(String.raw`\[([^\]\n]*?)\s\((${LOC})\)\](\(\/nodes\/[A-Z]{3}-\d+(?: "[^"\n]*")?\))`, "g");
-
-export function superscriptCitations(md: string): string {
-  let n = Math.max(0, ...[...md.matchAll(/class="cite"[^>]*>(\d+)<\/span>/g)].map((m) => Number(m[1])));
-  return md
-    .split("\n")
-    .map((line) => {
-      if (/^\s*#/.test(line) || /^\s*\|?\s*`/.test(line)) return line;
-      line = line.replace(LINK_LOC, (_m: string, words: string, loc: string, target: string) => {
-        n += 1;
-        return `[${words}]${target}<span class="cite" data-cite="${loc.replace(/"/g, "&quot;")}">${n}</span>`;
-      });
-      return line.replace(PAREN_CITE, (m: string, inner: string, at: number) => {
-        // Inside a quote's own words (an odd number of quote marks before it), the brackets are the paper's text.
-        const before = line.slice(0, at).replace(/data-cite="[^"]*"/g, "");
-        const quotes = (before.match(/["“”]/g) || []).length;
-        if (quotes % 2 === 1) return m;
-        n += 1;
-        return `<span class="cite" data-cite="${inner.replace(/"/g, "&quot;")}">${n}</span>`;
-      });
-    })
-    .join("\n");
-}
-
 export function renderMarkdownUnsanitized(
   md: string,
   policy: AccordionPolicy = "open",
@@ -1274,7 +1249,7 @@ export function renderMarkdownUnsanitized(
       (whole: string, head: string, body: string) => {
         const links = body.match(/\[[^\]\n]+\]\(\/nodes\/SRC-\d+(?: "[^"\n]*")?\)/g);
         if (!links) return whole;
-        return head + (links.length === 1 ? links[0] : links.map((l) => `- ${l}`).join("\n")) + "\n\n";
+        return head + links.map((l) => `- ${l}`).join("\n") + "\n\n";
       }
     );
   // Source pages: no horizontal rule after the Caveats section (JP, 2026-12-21: "IT'S UGLY!").
