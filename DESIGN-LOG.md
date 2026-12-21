@@ -155,3 +155,16 @@ the Synthesis canvas follows dark mode; sources only from 2023 onward; a hover c
 | Synthesis plot | JP: remove the titles and footers, never italicize titles, axis labels below the bottommost line. The "Figure 1" line and the italic title are gone (the name stays for screen readers only), so is the per-panel heading; group headings are bold, not italic; the tick labels and the axis label now sit below the bottom rule, in their own table body. Supersedes the APA 7th edition styling earlier the same day. | `components/ClaimResultsPlot.tsx` |
 | No italic titles | Group headings in long lists are bold, not italic. The design-rule check now fails on any heading, caption or group heading set in italics, on a visible plot title or "Figure" label, and on a plot scale above the bottom rule. Skill.md rule 16. | `app/globals.css`, `scripts/check-design-rules.mjs`, `vault/pipeline/skills/Skill.md` |
 | Grouping as a human-AI step | JP approved the sample groupings and ran `group_lists.py --apply`. Skill.md rule 14 and the pipeline page now name it as a step where a model proposes and a person approves before anything is written. | `vault/pipeline/skills/Skill.md`, `lib/pipeline-stages.ts` |
+
+## Follow-up, 2026-12-21 late night: footnotes, plot titles, source layout
+
+| What | Change | Files |
+| --- | --- | --- |
+| Superscript citations | Bracketed author-year citations and locators such as "(Table 1, p. 5)" outside quotes and headings now render as superscript markers with the citation on hover, numbered after the page's own markers; a node link whose words end in a locator moves it to a marker after the link. About 50 markers on 41 pages today. | `lib/markdown.ts` |
+| Plot titles | Replaces the no-title rule: each synthesis plot panel has a short lowercase title naming the metric and grouping rule ("weighted kappa, grouped by prompt"). The axis-label footer is gone; each dot's hover note stacks value, 95% CI (en dash), metric and stance on separate lines. | `components/ClaimResultsPlot.tsx` |
+| Evidence Quality page | The long paragraph under the title is now a tooltip of two short paragraphs. | `app/quality/page.tsx` |
+| No rule after Caveats | Removed from 26 source pages, the source template and `write_src.py`. `group_lists.py` no longer pulls a rule or other trailing lines into a group. | `vault/sysrev/dgraph/source/*.md`, `vault/pipeline/templates/T - Source.md`, `vault/pipeline/scripts/write_src.py`, `vault/pipeline/scripts/group_lists.py` |
+| Papers Claiming | The paper links show bare, with no Info box (Papers Asking the same). | `lib/markdown.ts` |
+| Footer | "What is a discourse graph?" is now "About". | `components/Footer.tsx` |
+| Page numbers | The 23 Zhang et al. 2026 pages cited pages below 1 because the page map read stray digits as page numbers (28 too low). All 233 references now use the PDF page, and `pdf_pages.py` falls back to PDF positions whenever a page number would be below 1. | `vault/sysrev/dgraph/**`, `vault/pipeline/scripts/pdf_pages.py` |
+| Rules | Skill.md rules 16 (rewritten), 17 and 18; the design-rule check tests plot titles, the footer, the citation conversion, bare paper links and the rule after Caveats. | `vault/pipeline/skills/Skill.md`, `scripts/check-design-rules.mjs`, `docs/design/site-design-rules.md` |

@@ -30,7 +30,7 @@ export default function Footer() {
 
         <nav aria-label="Footer" className="grid grid-flow-col grid-rows-3 gap-x-10 gap-y-1.5">
           <Link href="/about" className="transition-colors hover:text-ink">
-            What is a discourse graph?
+            About
           </Link>
           <Link href="/pipeline" className="transition-colors hover:text-ink">
             Data pipeline

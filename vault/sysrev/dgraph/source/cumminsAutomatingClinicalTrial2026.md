@@ -260,7 +260,6 @@ cvtNodes:
 
 - [[sysrev/dgraph/caveats/CVT - The developer reviewed disagreements first|CVT V-V11 - The developer of the workflow conducted the initial review of misreporting disagreements.]]
 
----
 
 ## Quality signals
 

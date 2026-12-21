@@ -72,10 +72,10 @@ Reviewers gave no continuous confidence scores, so their judgments could not be 
 
 > [!info] Quotes
 >
-> "Note that we did not compute AUC and PR-AUC for the human benchmark, as these metrics require continuous confidence scores, which were not provided by reviewers in the initial study." (Zhang et al. 2026, p. -22, Methods)
+> "Note that we did not compute AUC and PR-AUC for the human benchmark, as these metrics require continuous confidence scores, which were not provided by reviewers in the initial study." (Zhang et al. 2026, p. 6, Methods)
 
-> [!grounding]- Grounding screenshot: quote, p. -22
-> **Caption:** The quote from Zhang et al. 2026, p. -22, Methods, highlighted on the page.
+> [!grounding]- Grounding screenshot: quote, p. 6
+> **Caption:** The quote from Zhang et al. 2026, p. 6, Methods, highlighted on the page.
 >
 > ![[zhangLargeLanguageModels2026-cvt-V-V6-quote.png]]
 

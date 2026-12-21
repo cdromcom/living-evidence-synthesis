@@ -68,14 +68,21 @@ function Panel({ rows }: { rows: ClaimResultRow[] }) {
   const labels = fullLabels(rows);
   const groups = groupRows(rows, labels);
   const metric = `${metricName(rows[0].result.metric)}${percent ? " (%)" : ""}`;
+  // A short title above each plot, in lower case and upright, that names the metric and how rows are grouped
+  // (JP, 2026-12-21: "brief, legible (non-italicized) titles in lowercase indicating the grouping rule/type").
+  const named = groups.filter((g) => g.name);
+  const lastWords = new Set(named.map((g) => g.name.trim().split(/\s+/).pop()!.toLowerCase()));
+  const rule = named.length === 0 ? "one row per finding" : lastWords.size === 1 ? `grouped by ${[...lastWords][0]}` : "grouped by condition";
+  const title = `${metric}, ${rule}`.toLowerCase();
 
   return (
-    <div className="mt-3">
+    <div className="mt-4">
+      <p data-plot-title className="text-sm font-medium text-ink">{title}</p>
       {/* Never a scroll bar (JP, 2026-12-20): the full statement stays on one line where there is room (lg),
           wraps where there isn't, and on a phone each row stacks the statement above its dot and interval. */}
       <div className="mt-1 pb-6">
-      {/* A rule above the rows and one below them, no lines between rows; the scale and the axis label sit under the
-          bottom rule (JP, 2026-12-21). No title, no note: the axis label says what the numbers are. */}
+      {/* A rule above the rows and one below them, no lines between rows; the scale sits under the bottom rule. No
+          note or axis-label footer: the metric is in the title and in each dot's hover note (JP, 2026-12-21). */}
       <table className="w-full border-collapse text-sm">
         <caption className="sr-only">{metric} for each evidence item, with 95% intervals where reported</caption>
         <thead className="sr-only">
@@ -124,14 +131,19 @@ function Panel({ rows }: { rows: ClaimResultRow[] }) {
                   />
                   <div
                     aria-hidden
-                    className="pointer-events-none absolute top-full z-20 mt-1 hidden -translate-x-1/2 whitespace-nowrap rounded-md border border-border bg-card px-2 py-1 text-xs text-ink shadow-sm group-hover:block group-focus-visible:block"
+                    className="pointer-events-none absolute top-full z-20 mt-1 hidden -translate-x-1/2 whitespace-nowrap rounded-md border border-border bg-card px-2.5 py-1.5 text-xs leading-snug text-ink shadow-sm group-hover:block group-focus-visible:block"
                     style={{ left: x(r.result.value) }}
                   >
-                    <span className="font-semibold tabular-nums">{valueText(r)}</span>
-                    <span className="text-muted-ink">
-                      {" "}· {r.stance === "refutes" ? "○ refutes" : "● supports"} the claim
-                      {r.result.ciLow !== null ? " · line: 95% CI" : ""}
-                    </span>
+                    {/* One fact per line (JP, 2026-12-21: stacked, not side by side). Practical Typography: true minus
+                        signs, an en dash for the interval, tabular figures. */}
+                    <span className="block font-semibold tabular-nums">{r.result.display.replace(/-/g, "−")}</span>
+                    {r.result.ciLow !== null && r.result.ciHigh !== null && (
+                      <span className="block tabular-nums text-muted-ink">
+                        95% CI {fmt(r.result.ciLow)}–{fmt(r.result.ciHigh)}
+                      </span>
+                    )}
+                    <span className="block text-muted-ink">{metric.charAt(0).toUpperCase() + metric.slice(1)}</span>
+                    <span className="block text-muted-ink">{r.stance === "refutes" ? "○ Refutes" : "● Supports"} the claim</span>
                   </div>
                 </div>
               </td>
@@ -152,10 +164,6 @@ function Panel({ rows }: { rows: ClaimResultRow[] }) {
           </tr>
         </tbody>
       </table>
-      {/* The axis label, under the scale, below the bottom rule. */}
-      <p aria-hidden className="mt-5 text-right text-xs text-muted-ink">
-        {metric.charAt(0).toUpperCase() + metric.slice(1)}, with 95% CI
-      </p>
       </div>
     </div>
   );
@@ -181,8 +189,8 @@ export default function ClaimResultsPlot({ rows }: { rows: ClaimResultRow[] }) {
 
   return (
     <section className="mt-6" aria-labelledby="claim-results-heading">
-      {/* No visible title or note (JP, 2026-12-21: "Remove the titles and footers"). The name stays for screen
-          readers only, as "Synthesis plot: k = N EVDs, metric". Each panel's axis label names its metric. */}
+      {/* No long heading, "Figure" label or note. The full name stays for screen readers only, as "Synthesis plot:
+          k = N EVDs, metric"; each panel shows its own short lowercase title (JP, 2026-12-21). */}
       <h2 id="claim-results-heading" className="sr-only">
         Synthesis plot: k = {rows.length} EVDs, {single ? label(panels[0]) : `${panels.length} metrics`}
       </h2>

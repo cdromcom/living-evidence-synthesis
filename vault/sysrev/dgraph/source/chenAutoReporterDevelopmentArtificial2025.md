@@ -259,7 +259,6 @@ cvtNodes:
 
 - [[sysrev/dgraph/caveats/CVT - A quote does not verify a judgment|CVT V-V3 - Quoting supporting text does not verify the reasoning behind each reporting judgment.]]
 
----
 
 ## Quality signals
 

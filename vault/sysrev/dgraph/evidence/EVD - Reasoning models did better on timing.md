@@ -14,7 +14,7 @@ updated: 2026-12-06
 nodeID: 01a24d62-590e-7fea-96fc-fa546bcdf1f1
 draftID: E-F4
 title: "Reasoning models did better on timing"
-summary: "Reasoning models did better on timing. For exposure-before-mediator and mediator-before-outcome checks, GPT-5 and GPT-o3 scored 0.85–0.88 in F1, versus 0.61–0.76 for GPT-4o (Performance by Methodological Domain, p. -20). The top reviewer scored 0.97–0.98 in F1 on those checks (Figure 4, p. -15)."
+summary: "Reasoning models did better on timing. For exposure-before-mediator and mediator-before-outcome checks, GPT-5 and GPT-o3 scored 0.85–0.88 in F1, versus 0.61–0.76 for GPT-4o (Performance by Methodological Domain, p. 8). The top reviewer scored 0.97–0.98 in F1 on those checks (Figure 4, p. 13)."
 source: "[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. 2026]]"
 citekey: zhangLargeLanguageModels2026
 run_id: 2026-12-05_o6-h2b
@@ -178,7 +178,7 @@ GPT-5 and GPT-o3 checked whether exposures, mediators, and outcomes occurred in 
 | `nodeID` | 01a24d62-590e-7fea-96fc-fa546bcdf1f1 |
 | `draftID` | E-F4 |
 | `title` | Reasoning models did better on timing |
-| `summary` | Reasoning models did better on timing. For exposure-before-mediator and mediator-before-outcome checks, GPT-5 and GPT-o3 scored 0.85–0.88 in F1, versus 0.61–0.76 for GPT-4o (Performance by Methodological Domain, p. -20). The top reviewer scored 0.97–0.98 in F1 on those checks (Figure 4, p. -15). |
+| `summary` | Reasoning models did better on timing. For exposure-before-mediator and mediator-before-outcome checks, GPT-5 and GPT-o3 scored 0.85–0.88 in F1, versus 0.61–0.76 for GPT-4o (Performance by Methodological Domain, p. 8). The top reviewer scored 0.97–0.98 in F1 on those checks (Figure 4, p. 13). |
 | `source` | [[sysrev/dgraph/source/zhangLargeLanguageModels2026/Zhang et al. 2026]] |
 | `citekey` | zhangLargeLanguageModels2026 |
 | `run_id` | 2026-12-05_o6-h2b |

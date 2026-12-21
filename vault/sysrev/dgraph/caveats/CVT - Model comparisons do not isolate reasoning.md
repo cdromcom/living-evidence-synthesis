@@ -72,10 +72,10 @@ The benchmark did not isolate whether reasoning architecture itself improved met
 
 > [!info] Quotes
 >
-> "future studies could systematically investigate whether reasoning models inherently outperform others on such tasks as well as exploring fine-tuning of open-weight models." (Zhang et al. 2026, p. -17, Discussion)
+> "future studies could systematically investigate whether reasoning models inherently outperform others on such tasks as well as exploring fine-tuning of open-weight models." (Zhang et al. 2026, p. 11, Discussion)
 
-> [!grounding]- Grounding screenshot: quote, p. -17
-> **Caption:** The quote from Zhang et al. 2026, p. -17, Discussion, highlighted on the page.
+> [!grounding]- Grounding screenshot: quote, p. 11
+> **Caption:** The quote from Zhang et al. 2026, p. 11, Discussion, highlighted on the page.
 >
 > ![[zhangLargeLanguageModels2026-cvt-V-V8-quote.png]]
 

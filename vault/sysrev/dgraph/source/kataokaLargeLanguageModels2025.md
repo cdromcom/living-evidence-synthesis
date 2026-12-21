@@ -311,7 +311,6 @@ cvtNodes:
 
 - [[sysrev/dgraph/caveats/CVT - The full workflow requires technical skills|CVT V-V6 - Running the benchmark workflow can be difficult for users without API or coding experience.]]
 
----
 
 ## Quality signals
 

@@ -1220,6 +1220,43 @@ function displaySectionNames(html: string): string {
   });
 }
 
+/**
+ * Citations are superscript numbers with the citation on hover, never "(Author et al. 2026, p. 5)" in the text
+ * (JP, 2026-12-21). The vault often writes them in brackets, after a quote or after a framework name; this turns each
+ * bracketed author-year citation outside headings, and outside the words of a quote, into the same <span class="cite">
+ * the extraction writes, numbered after the page's own markers.
+ */
+const CIT_NAME = String.raw`(?!(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec|January|February|March|April|June|July|August|September|October|November|December|Spring|Summer|Fall|Autumn|Winter)\b)(?:[A-Z][A-Za-z'’\-]+|[A-Z]{2,})`;
+// "Smith, 2020", "Smith et al. 2020", "Smith & Lee, 2020": a bare "MIDL 2026" or "Jul 2026" is a venue or a date, not a citation.
+const CIT = String.raw`(?:${CIT_NAME}(?: et al\.| (?:&|and) ${CIT_NAME}),?|${CIT_NAME},) (?:19|20)\d{2}[a-z]?(?:, [^()\n;]{1,80})?`;
+// A locator in brackets is a citation too: "(Table 2, p. 4)", "(Section 3.1, p. 5)", "(p. 8)", "(Appendix E)".
+const LOC = String.raw`(?:(?:Tables?|Figures?|Fig\.|Sections?|Sec\.|Appendix|Box|Supplementary (?:Table|Figure|Material|Appendix))\s[^()\n]{1,40}?|pp?\. \d+(?:[–-]\d+)?)`;
+const PAREN_CITE = new RegExp(String.raw`\s?\(((?:${CIT}|${LOC})(?:; (?:${CIT}|${LOC}))*)\)`, "g");
+// A node link whose words end in a locator: the locator leaves the link and becomes a marker after it.
+const LINK_LOC = new RegExp(String.raw`\[([^\]\n]*?)\s\((${LOC})\)\](\(\/nodes\/[A-Z]{3}-\d+(?: "[^"\n]*")?\))`, "g");
+
+export function superscriptCitations(md: string): string {
+  let n = Math.max(0, ...[...md.matchAll(/class="cite"[^>]*>(\d+)<\/span>/g)].map((m) => Number(m[1])));
+  return md
+    .split("\n")
+    .map((line) => {
+      if (/^\s*#/.test(line) || /^\s*\|?\s*`/.test(line)) return line;
+      line = line.replace(LINK_LOC, (_m: string, words: string, loc: string, target: string) => {
+        n += 1;
+        return `[${words}]${target}<span class="cite" data-cite="${loc.replace(/"/g, "&quot;")}">${n}</span>`;
+      });
+      return line.replace(PAREN_CITE, (m: string, inner: string, at: number) => {
+        // Inside a quote's own words (an odd number of quote marks before it), the brackets are the paper's text.
+        const before = line.slice(0, at).replace(/data-cite="[^"]*"/g, "");
+        const quotes = (before.match(/["“”]/g) || []).length;
+        if (quotes % 2 === 1) return m;
+        n += 1;
+        return `<span class="cite" data-cite="${inner.replace(/"/g, "&quot;")}">${n}</span>`;
+      });
+    })
+    .join("\n");
+}
+
 export function renderMarkdownUnsanitized(
   md: string,
   policy: AccordionPolicy = "open",
@@ -1229,7 +1266,19 @@ export function renderMarkdownUnsanitized(
   atAGlanceBlock = "",
   title = ""
 ): RenderedNode {
-  if (policy !== "open") md = dedupeNodeLinks(md);
+  if (policy !== "open") md = superscriptCitations(dedupeNodeLinks(md));
+  // Papers Claiming and Papers Asking: the paper links themselves, with no Info box around them (JP, 2026-12-21).
+  if (policy === "CLM" || policy === "QUE")
+    md = md.replace(
+      /^(#{2,3} (?:Key )?Papers (?:Making This Claim|Asking (?:this )?Question)[^\n]*\n\n?)> ?\[!info\] Papers[^\n]*\n((?:>[^\n]*(?:\n|$))+)/gim,
+      (whole: string, head: string, body: string) => {
+        const links = body.match(/\[[^\]\n]+\]\(\/nodes\/SRC-\d+(?: "[^"\n]*")?\)/g);
+        if (!links) return whole;
+        return head + (links.length === 1 ? links[0] : links.map((l) => `- ${l}`).join("\n")) + "\n\n";
+      }
+    );
+  // Source pages: no horizontal rule after the Caveats section (JP, 2026-12-21: "IT'S UGLY!").
+  if (policy === "SRC") md = md.replace(/(^#{2,3} [^\n]*Caveats[^\n]*\n(?:(?!^#{1,2} )[\s\S])*?)^---[ \t]*\n/m, "$1");
   if (policy === "QUE") md = simplifyQuestionMarkdown(md);
   if (policy === "CVT") md = simplifyCaveatMarkdown(md);
   if (policy === "EVD" || policy === "CLM" || policy === "CVT") md = linksOnly(md);

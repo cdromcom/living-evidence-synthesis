@@ -683,7 +683,7 @@ def assemble_page(citekey, inp, body_resolved, run_id, usd, doc, att_dir, out_di
     props = X.properties_table(rows)
     nflags = len(flags) + len(extra)
     parts = [fm, '', body_text]   # no test-page banner (JP, 2026-12-05); the flags are in the audit file
-    if paper: parts += ['', '---', '', qsig, '', hide_table(qa, 'Quality appraisal table'), '', hide_table(tr, 'TRIPOD-LLM table')]   # Quality signals first (most prominent); the other two tables open on a click (JP, 2026-11-28)
+    if paper: parts += ['', qsig, '', hide_table(qa, 'Quality appraisal table'), '', hide_table(tr, 'TRIPOD-LLM table')]   # Quality signals first (most prominent); the other two tables open on a click (JP, 2026-11-28)
     parts += ['', '---', '', prov, '', props, '', ai]
     page = '\n'.join(parts)
     res = K.embeds_resolve(page, [att_dir, out_dir]); info['embeds_resolved'] = [{'embed': n, 'found': f} for n, f in res]

@@ -137,7 +137,7 @@ cvtNodes:
 
 - [[sysrev/dgraph/caveats/CVT - <headline>|CVT <draftID> - <complete caveat>]]
 
----
+<!-- No horizontal rule after Caveats (JP, 2026-12-21). -->
 
 ## Quality signals
 

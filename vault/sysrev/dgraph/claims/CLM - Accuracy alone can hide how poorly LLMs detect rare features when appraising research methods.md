@@ -74,10 +74,10 @@ Accuracy alone can hide how poorly LLMs detect rare features when appraising res
 
 > [!info] Quotes
 >
-> "To mitigate this, we recommend complementary metrics less sensitive to class imbalance, such as F1 scores and PR-AUC, which provide better discriminatory power when benchmarking models against human reviewers." (Zhang et al. 2026, p. -18, Discussion)
+> "To mitigate this, we recommend complementary metrics less sensitive to class imbalance, such as F1 scores and PR-AUC, which provide better discriminatory power when benchmarking models against human reviewers." (Zhang et al. 2026, p. 10, Discussion)
 
-> [!grounding]- Grounding screenshot: quote, p. -18
-> **Caption:** The quote from Zhang et al. 2026, p. -18, Discussion, highlighted on the page.
+> [!grounding]- Grounding screenshot: quote, p. 10
+> **Caption:** The quote from Zhang et al. 2026, p. 10, Discussion, highlighted on the page.
 >
 > ![[zhangLargeLanguageModels2026-clm-C-C4-quote.png]]
 

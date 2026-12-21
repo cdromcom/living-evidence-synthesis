@@ -14,7 +14,7 @@ updated: 2026-12-06
 nodeID: 01a24d62-5cf5-7d08-910e-c05bb7d04e1a
 draftID: E-F5
 title: "Baseline adjustment was easier to identify"
-summary: "Baseline adjustment was easier to identify. For baseline mediator and outcome adjustment, GPT-5 and GPT-o3 reached 0.94–0.97 accuracy versus 0.98–0.99 for the top reviewer (Figure 3, p. -16). On the same checks, GPT-4o reached 0.89–0.93 and GPT-4o-mini reached 0.73–0.78 (Figure 3, p. -16)."
+summary: "Baseline adjustment was easier to identify. For baseline mediator and outcome adjustment, GPT-5 and GPT-o3 reached 0.94–0.97 accuracy versus 0.98–0.99 for the top reviewer (Figure 3, p. 12). On the same checks, GPT-4o reached 0.89–0.93 and GPT-4o-mini reached 0.73–0.78 (Figure 3, p. 12)."
 source: "[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. 2026]]"
 citekey: zhangLargeLanguageModels2026
 run_id: 2026-12-05_o6-h2b
@@ -174,7 +174,7 @@ GPT-5 and GPT-o3 checked psychiatry and psychology research reports for baseline
 | `nodeID` | 01a24d62-5cf5-7d08-910e-c05bb7d04e1a |
 | `draftID` | E-F5 |
 | `title` | Baseline adjustment was easier to identify |
-| `summary` | Baseline adjustment was easier to identify. For baseline mediator and outcome adjustment, GPT-5 and GPT-o3 reached 0.94–0.97 accuracy versus 0.98–0.99 for the top reviewer (Figure 3, p. -16). On the same checks, GPT-4o reached 0.89–0.93 and GPT-4o-mini reached 0.73–0.78 (Figure 3, p. -16). |
+| `summary` | Baseline adjustment was easier to identify. For baseline mediator and outcome adjustment, GPT-5 and GPT-o3 reached 0.94–0.97 accuracy versus 0.98–0.99 for the top reviewer (Figure 3, p. 12). On the same checks, GPT-4o reached 0.89–0.93 and GPT-4o-mini reached 0.73–0.78 (Figure 3, p. 12). |
 | `source` | [[sysrev/dgraph/source/zhangLargeLanguageModels2026/Zhang et al. 2026]] |
 | `citekey` | zhangLargeLanguageModels2026 |
 | `run_id` | 2026-12-05_o6-h2b |

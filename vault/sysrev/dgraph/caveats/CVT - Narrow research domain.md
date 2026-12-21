@@ -77,10 +77,10 @@ The benchmark covered mediation analysis in psychiatry and psychology, so the re
 
 > [!info] Quotes
 >
-> "First, it specifically focuses on synthesizing methodological details of mediation analysis; thus, our findings might not translate directly to other methodological domains." (Zhang et al. 2026, p. -18, Discussion)
+> "First, it specifically focuses on synthesizing methodological details of mediation analysis; thus, our findings might not translate directly to other methodological domains." (Zhang et al. 2026, p. 10, Discussion)
 
-> [!grounding]- Grounding screenshot: quote, p. -18
-> **Caption:** The quote from Zhang et al. 2026, p. -18, Discussion, highlighted on the page.
+> [!grounding]- Grounding screenshot: quote, p. 10
+> **Caption:** The quote from Zhang et al. 2026, p. 10, Discussion, highlighted on the page.
 >
 > ![[zhangLargeLanguageModels2026-cvt-V-V1-quote.png]]
 

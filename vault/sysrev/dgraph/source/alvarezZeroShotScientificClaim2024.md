@@ -270,7 +270,6 @@ cvtNodes:
 
 - [[sysrev/dgraph/caveats/CVT - The supervised baseline saw different inputs at training|CVT V-V7 - MultiVerS was trained on single claims paired with abstracts but tested on citation sentences in SCitance.]]
 
----
 
 ## Quality signals
 

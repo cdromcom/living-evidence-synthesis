@@ -77,10 +77,10 @@ GPT-5 results came from single runs rather than averages across repeated runs li
 
 > [!info] Quotes
 >
-> "Results for GPT-4o, GPT-4o-mini, and GPT-o3 are all averaged over 5 runs; GPT-5 used single runs due to preview access limitations." (Zhang et al. 2026, p. -22, Methods)
+> "Results for GPT-4o, GPT-4o-mini, and GPT-o3 are all averaged over 5 runs; GPT-5 used single runs due to preview access limitations." (Zhang et al. 2026, p. 6, Methods)
 
-> [!grounding]- Grounding screenshot: quote, p. -22
-> **Caption:** The quote from Zhang et al. 2026, p. -22, Methods, highlighted on the page.
+> [!grounding]- Grounding screenshot: quote, p. 6
+> **Caption:** The quote from Zhang et al. 2026, p. 6, Methods, highlighted on the page.
 >
 > ![[zhangLargeLanguageModels2026-cvt-V-V5-quote.png]]
 

@@ -351,7 +351,6 @@ cvtNodes:
 
 - [[sysrev/dgraph/caveats/CVT - The study did not test a fully supervised pipeline|CVT V-V7 - The study did not test a supervised pipeline that both extracted conclusions and classified them.]]
 
----
 
 ## Quality signals
 

@@ -53,6 +53,11 @@ def page_map(doc) -> list:
         for r in out: r['printed'] = str(r['pdf']); r['source'] = 'pdf-position'
     if offs:
         off = max(set(offs), key=offs.count)
+        # A page number below 1 means the "printed" numbers were stray digits, not page numbers (Zhang et al. 2026 got
+        # "p. -22"; JP, 2026-12-21): use the PDF position for every page instead.
+        if any(r['pdf'] + off < 1 for r in out) or any(r['printed'] and r['printed'].isdigit() and int(r['printed']) < 1 for r in out):
+            for r in out: r['printed'] = str(r['pdf']); r['source'] = 'pdf-position'
+            return out
         for r in out:
             if r['printed'] is None and offs.count(off) >= 3:
                 r['printed'] = str(r['pdf'] + off); r['source'] = 'offset'

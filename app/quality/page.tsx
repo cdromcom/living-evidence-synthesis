@@ -1,6 +1,7 @@
 import { getNodesByType, getParentSource } from "@/lib/data";
 import { QUALITY_COLUMNS } from "@/lib/qualityColumns";
 import EvidenceQualityTable, { type QualityRow } from "@/components/EvidenceQualityTable";
+import InfoTip from "@/components/InfoTip";
 
 export const metadata = {
   title: "Evidence Quality | Living Evidence Synthesis",
@@ -23,15 +24,20 @@ export default function EvidenceQualityPage() {
 
   return (
     <main id="main-content" tabIndex={-1} className="mx-auto max-w-6xl px-4 py-10 sm:px-6">
-      <h1 className="type-title font-semibold">Evidence Quality</h1>
-      <p className="mt-1 max-w-[36em] text-sm text-muted-ink">
-        One row per Evidence node ({evds.length} total). Transparency and the four
-        Validity domains are judged per finding; every other column is a signal about
-        the source paper as a whole, inherited from its parent Source. Sort any column
-        by clicking its header, filter with the search box, add or remove columns, and
-        export the current view. Click any Evidence, Source, or Evidence Pattern cell
-        to open its full page.
-      </p>
+      {/* The explanation sits in a tooltip, in two short paragraphs, not under the title (JP, 2026-12-21). */}
+      <div className="flex items-center gap-2">
+        <h1 className="type-title font-semibold">Evidence Quality</h1>
+        <InfoTip label="About this table" width="24rem">
+          <span className="block">
+            One row per Evidence node ({evds.length} total). Transparency and the four Validity domains are judged per
+            finding; every other column is a signal about the source paper as a whole, inherited from its parent Source.
+          </span>
+          <span className="mt-2 block">
+            Sort any column by clicking its header, filter with the search box, add or remove columns, and export the
+            current view. Click any Evidence, Source, or Evidence Pattern cell to open its full page.
+          </span>
+        </InfoTip>
+      </div>
 
       <EvidenceQualityTable rows={rows} allColumns={allColumns} />
     </main>

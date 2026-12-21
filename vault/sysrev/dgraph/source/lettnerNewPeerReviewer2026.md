@@ -283,7 +283,6 @@ cvtNodes:
 
 - **The abstract and supplement complicate interpretation.** The abstract’s model–expert agreement percentages appear to express correlations as exact agreement. The supplement also lists an extra trial and labels some checklist items differently from the main text.
 
----
 
 ## Quality signals
 

@@ -15,7 +15,7 @@ updated: 2026-12-06
 nodeID: 01a24d62-6500-70ba-a8dc-dc278bb297bc
 draftID: E-F11
 title: "Assumption and sensitivity checks remained difficult"
-summary: "Assumption and sensitivity checks remained difficult. For detecting discussion of mediation assumptions, the main models scored 0.44–0.54 in F1 versus 0.98 for the top reviewer (Figure 4, p. -15). For sensitivity analyses that addressed mediation assumptions, model F1 was 0.08–0.41 versus 0.89 for the top reviewer (Figure 4, p. -15). Detailed prompting generally did little to close these gaps."
+summary: "Assumption and sensitivity checks remained difficult. For detecting discussion of mediation assumptions, the main models scored 0.44–0.54 in F1 versus 0.98 for the top reviewer (Figure 4, p. 13). For sensitivity analyses that addressed mediation assumptions, model F1 was 0.08–0.41 versus 0.89 for the top reviewer (Figure 4, p. 13). Detailed prompting generally did little to close these gaps."
 source: "[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. 2026]]"
 citekey: zhangLargeLanguageModels2026
 run_id: 2026-12-05_o6-h2b
@@ -186,7 +186,7 @@ GPT-4o-mini, GPT-4o, GPT-o3, and GPT-5 checked psychiatry and psychology researc
 | `nodeID` | 01a24d62-6500-70ba-a8dc-dc278bb297bc |
 | `draftID` | E-F11 |
 | `title` | Assumption and sensitivity checks remained difficult |
-| `summary` | Assumption and sensitivity checks remained difficult. For detecting discussion of mediation assumptions, the main models scored 0.44–0.54 in F1 versus 0.98 for the top reviewer (Figure 4, p. -15). For sensitivity analyses that addressed mediation assumptions, model F1 was 0.08–0.41 versus 0.89 for the top reviewer (Figure 4, p. -15). Detailed prompting generally did little to close these gaps. |
+| `summary` | Assumption and sensitivity checks remained difficult. For detecting discussion of mediation assumptions, the main models scored 0.44–0.54 in F1 versus 0.98 for the top reviewer (Figure 4, p. 13). For sensitivity analyses that addressed mediation assumptions, model F1 was 0.08–0.41 versus 0.89 for the top reviewer (Figure 4, p. 13). Detailed prompting generally did little to close these gaps. |
 | `source` | [[sysrev/dgraph/source/zhangLargeLanguageModels2026/Zhang et al. 2026]] |
 | `citekey` | zhangLargeLanguageModels2026 |
 | `run_id` | 2026-12-05_o6-h2b |

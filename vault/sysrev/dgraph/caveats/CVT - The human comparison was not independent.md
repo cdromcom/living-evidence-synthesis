@@ -71,10 +71,10 @@ The reconciled reference labels could miss a problem if both reviewers overlooke
 
 > [!info] Quotes
 >
-> "Importantly, this consensus process also enables us to assess the accuracy of individual human reviewers against the consensus standard, under the assumption that at least one reviewer would have identified any methodological error or oversight." (Zhang et al. 2026, p. -25, Methods)
+> "Importantly, this consensus process also enables us to assess the accuracy of individual human reviewers against the consensus standard, under the assumption that at least one reviewer would have identified any methodological error or oversight." (Zhang et al. 2026, p. 3, Methods)
 
-> [!grounding]- Grounding screenshot: quote, p. -25
-> **Caption:** The quote from Zhang et al. 2026, p. -25, Methods, highlighted on the page.
+> [!grounding]- Grounding screenshot: quote, p. 3
+> **Caption:** The quote from Zhang et al. 2026, p. 3, Methods, highlighted on the page.
 >
 > ![[zhangLargeLanguageModels2026-cvt-V-V7-quote.png]]
 

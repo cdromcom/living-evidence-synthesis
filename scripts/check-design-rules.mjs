@@ -54,6 +54,11 @@ for (const rel of pages) {
     break;
   }
   if (/\bpp?\. -\d+/.test(md)) fail("Page numbers", `${rel} has a page number below 1 (printed-page map is off)`);
+  // No horizontal rule between a source's Caveats and the next section (JP, 2026-12-21).
+  if (rel.startsWith("source/")) {
+    const cav = md.match(/^### 🛑 Caveats[\s\S]*?(?=^## |$(?![\s\S]))/m);
+    if (cav && /^---[ \t]*$/m.test(cav[0])) fail("No rule after Caveats", `${rel} has a horizontal rule in or after its Caveats section`);
+  }
   // A wording that repeats the question gets no "Also stated as" heading (Skill.md rule 11).
   if (rel.startsWith("questions/")) {
     const title = (md.match(/^## Question\s*\n+([^\n]+)/m) ?? [])[1] ?? rel.replace(/^questions\/QUE - |\.md$/g, "");
@@ -67,8 +72,10 @@ for (const rel of pages) {
 const code = (p) => (existsSync(join(ROOT, p)) ? read(p) : "");
 const plot = code("components/ClaimResultsPlot.tsx");
 if (/overflow-(x|y)?-?(auto|scroll)|max-h-/.test(plot)) fail("No scrolling in Weighted Evidence", "ClaimResultsPlot.tsx has a scroll container or max-height");
-if (!/<h2 id="claim-results-heading" className="sr-only">/.test(plot)) fail("No plot title", "the synthesis plot shows a visible title; its name is for screen readers only");
-if (/Figure \d/.test(plot)) fail("No plot title", 'the synthesis plot shows a "Figure" label');
+if (!/<h2 id="claim-results-heading" className="sr-only">/.test(plot)) fail("Plot titles", "the synthesis plot shows a long visible heading; only the short per-panel title is visible");
+if (/Figure \d/.test(plot)) fail("Plot titles", 'the synthesis plot shows a "Figure" label');
+if (!/data-plot-title/.test(plot) || !/\.toLowerCase\(\)/.test(plot)) fail("Plot titles", "each synthesis plot needs a short lowercase title naming the metric and the grouping rule");
+if (/with 95% CI\s*<\/p>/.test(plot)) fail("No plot footer", "the synthesis plot has an axis-label footer; the metric belongs in the title and the hover note");
 if (/\bitalic\b/.test(plot) || /<i>/.test(plot)) fail("No italic titles", "ClaimResultsPlot.tsx uses italics");
 if (!/<tbody aria-hidden>/.test(plot)) fail("Axis below the rule", "the synthesis plot's scale is no longer in its own body under the bottom rule");
 const css = code("app/globals.css");
@@ -77,6 +84,10 @@ if (!/\.media-overlay \{[^}]*background: var\(--color-paper\)/s.test(css)) fail(
 if (!/layout"\) \?\? "none"/.test(code("components/NodeArticle.tsx"))) fail("One column", "NodeArticle.tsx no longer defaults to one column");
 if (!/whitespace-nowrap/.test(code("components/LinkedNodes.tsx"))) fail("Rail icons", "LinkedNodes.tsx no longer joins the relation icon to the last word");
 if (!/<Network\b/.test(code("components/Footer.tsx"))) fail("Footer icon", "Footer.tsx lost the icon before Discourse graph");
+if (/What is a discourse graph\?/.test(code("components/Footer.tsx"))) fail("Footer", 'the footer link is called "About"');
+const mdLib = code("lib/markdown.ts");
+if (!/md = superscriptCitations\(/.test(mdLib)) fail("Superscript citations", "lib/markdown.ts no longer turns bracketed citations into superscript markers");
+if (!/Papers \(\?:Making This Claim/.test(mdLib)) fail("Bare paper links", "lib/markdown.ts no longer takes the Papers Claiming links out of their Info box");
 if (!/details\.media-menu\[open\]/.test(code("components/media-tools.ts"))) fail("One menu at a time", "media-tools.ts no longer closes other open format menus");
 const siteFiles = ["components", "app", "lib"].flatMap((d) =>
   readdirSync(join(ROOT, d), { recursive: true }).filter((f) => /\.(tsx?|css)$/.test(f)).map((f) => join(d, f))

@@ -14,7 +14,7 @@ updated: 2026-12-06
 nodeID: 01a24d62-68dd-7780-b746-590a943f7319
 draftID: E-F14
 title: "Human performance varied across assigned reports"
-summary: "Human performance varied across assigned reports. The top reviewer averaged 97.7% accuracy and 89.3% F1 across mediation checks, versus 88.8% accuracy and 57.1% F1 for individual reviewers on average (Results, p. -21). Reviewers assessed different sets and numbers of reports."
+summary: "Human performance varied across assigned reports. The top reviewer averaged 97.7% accuracy and 89.3% F1 across mediation checks, versus 88.8% accuracy and 57.1% F1 for individual reviewers on average (Results, p. 7). Reviewers assessed different sets and numbers of reports."
 source: "[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. 2026]]"
 citekey: zhangLargeLanguageModels2026
 run_id: 2026-12-05_o6-h2b
@@ -167,7 +167,7 @@ Seven human reviewers varied in appraising mediation research reports against ex
 | `nodeID` | 01a24d62-68dd-7780-b746-590a943f7319 |
 | `draftID` | E-F14 |
 | `title` | Human performance varied across assigned reports |
-| `summary` | Human performance varied across assigned reports. The top reviewer averaged 97.7% accuracy and 89.3% F1 across mediation checks, versus 88.8% accuracy and 57.1% F1 for individual reviewers on average (Results, p. -21). Reviewers assessed different sets and numbers of reports. |
+| `summary` | Human performance varied across assigned reports. The top reviewer averaged 97.7% accuracy and 89.3% F1 across mediation checks, versus 88.8% accuracy and 57.1% F1 for individual reviewers on average (Results, p. 7). Reviewers assessed different sets and numbers of reports. |
 | `source` | [[sysrev/dgraph/source/zhangLargeLanguageModels2026/Zhang et al. 2026]] |
 | `citekey` | zhangLargeLanguageModels2026 |
 | `run_id` | 2026-12-05_o6-h2b |

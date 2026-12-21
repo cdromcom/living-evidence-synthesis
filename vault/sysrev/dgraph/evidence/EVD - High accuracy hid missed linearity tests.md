@@ -16,7 +16,7 @@ updated: 2026-12-06
 nodeID: 01a24d62-6100-79c2-8a7e-1ae0e64b453b
 draftID: E-F8
 title: "High accuracy hid missed linearity tests"
-summary: "High accuracy hid missed linearity tests. , with the exact figure-derived F1 range not yet confirmed by a human. On mediator–outcome linearity checks, GPT-5 and GPT-o3 reached 0.91–0.92 accuracy versus 0.93 for the top reviewer (Figure 3, p. -16). Their F1 was 0.00–0.03 versus 0.17 for that reviewer, so both struggled to detect the rare tests (Figure 4, p. -15)."
+summary: "High accuracy hid missed linearity tests. , with the exact figure-derived F1 range not yet confirmed by a human. On mediator–outcome linearity checks, GPT-5 and GPT-o3 reached 0.91–0.92 accuracy versus 0.93 for the top reviewer (Figure 3, p. 12). Their F1 was 0.00–0.03 versus 0.17 for that reviewer, so both struggled to detect the rare tests (Figure 4, p. 13)."
 source: "[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. 2026]]"
 citekey: zhangLargeLanguageModels2026
 run_id: 2026-12-05_o6-h2b
@@ -193,7 +193,7 @@ GPT-5 and GPT-o3 checked psychiatry and psychology research reports for mediator
 | `nodeID` | 01a24d62-6100-79c2-8a7e-1ae0e64b453b |
 | `draftID` | E-F8 |
 | `title` | High accuracy hid missed linearity tests |
-| `summary` | High accuracy hid missed linearity tests. , with the exact figure-derived F1 range not yet confirmed by a human. On mediator–outcome linearity checks, GPT-5 and GPT-o3 reached 0.91–0.92 accuracy versus 0.93 for the top reviewer (Figure 3, p. -16). Their F1 was 0.00–0.03 versus 0.17 for that reviewer, so both struggled to detect the rare tests (Figure 4, p. -15). |
+| `summary` | High accuracy hid missed linearity tests. , with the exact figure-derived F1 range not yet confirmed by a human. On mediator–outcome linearity checks, GPT-5 and GPT-o3 reached 0.91–0.92 accuracy versus 0.93 for the top reviewer (Figure 3, p. 12). Their F1 was 0.00–0.03 versus 0.17 for that reviewer, so both struggled to detect the rare tests (Figure 4, p. 13). |
 | `source` | [[sysrev/dgraph/source/zhangLargeLanguageModels2026/Zhang et al. 2026]] |
 | `citekey` | zhangLargeLanguageModels2026 |
 | `run_id` | 2026-12-05_o6-h2b |

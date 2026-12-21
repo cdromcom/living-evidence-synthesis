@@ -77,10 +77,10 @@ The benchmark scored yes-or-no labels and did not test open-ended methods apprai
 
 > [!info] Quotes
 >
-> "Second, our evaluation relied on binary labels, whereas more nuanced, open-ended assessments could enhance the applicability of our findings to broader methodological synthesis." (Zhang et al. 2026, p. -18, Discussion)
+> "Second, our evaluation relied on binary labels, whereas more nuanced, open-ended assessments could enhance the applicability of our findings to broader methodological synthesis." (Zhang et al. 2026, p. 10, Discussion)
 
-> [!grounding]- Grounding screenshot: quote, p. -18
-> **Caption:** The quote from Zhang et al. 2026, p. -18, Discussion, highlighted on the page.
+> [!grounding]- Grounding screenshot: quote, p. 10
+> **Caption:** The quote from Zhang et al. 2026, p. 10, Discussion, highlighted on the page.
 >
 > ![[zhangLargeLanguageModels2026-cvt-V-V2-quote.png]]
 

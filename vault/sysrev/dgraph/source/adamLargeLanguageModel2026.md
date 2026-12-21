@@ -344,7 +344,6 @@ cvtNodes:
 
 - [[sysrev/dgraph/caveats/CVT - Reconsideration covered only directional disagreements|CVT V-V7 - Expert re-adjudication covered only directional disagreements, so it could not produce an updated benchmark for all ratings.]]
 
----
 
 ## Quality signals
 

@@ -328,7 +328,6 @@ cvtNodes:
 
 - **No separate score for support judgments.** The prompts asked whether the evidence justified each conclusion, but the paper did not report how often those judgments were correct.
 
----
 
 ## Quality signals
 

@@ -367,7 +367,6 @@ cvtNodes:
 
 - [[sysrev/dgraph/caveats/CVT - Results apply to the tested releases|CVT V-V8 - Rapid model updates limit how long these performance estimates apply.]]
 
----
 
 ## Quality signals
 

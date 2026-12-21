@@ -296,7 +296,6 @@ cvtNodes:
 
 - [[sysrev/dgraph/caveats/CVT - Scores do not explain missed errors|CVT V-V6 - The study counts missed errors without examining which reasoning failures caused the misses.]]
 
----
 
 ## Quality signals
 

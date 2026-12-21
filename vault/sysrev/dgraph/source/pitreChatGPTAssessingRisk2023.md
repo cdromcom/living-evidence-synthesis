@@ -348,7 +348,6 @@ cvtNodes:
 > ![[pitreChatGPTAssessingRisk2023-src-figure2-p18.png]]
 
 
----
 
 ## Quality signals
 

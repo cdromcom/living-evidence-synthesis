@@ -75,10 +75,10 @@ Rare positive cases can make accuracy look high even when models miss most of th
 
 > [!info] Quotes
 >
-> "As in many LLM benchmarks, class imbalance is a serious concern in our dataset: depending on the distribution of positives and negatives, a naïve classifier that always predicts one class could achieve deceptively high accuracy." (Zhang et al. 2026, p. -18, Discussion)
+> "As in many LLM benchmarks, class imbalance is a serious concern in our dataset: depending on the distribution of positives and negatives, a naïve classifier that always predicts one class could achieve deceptively high accuracy." (Zhang et al. 2026, p. 10, Discussion)
 
-> [!grounding]- Grounding screenshot: quote, p. -18
-> **Caption:** The quote from Zhang et al. 2026, p. -18, Discussion, highlighted on the page.
+> [!grounding]- Grounding screenshot: quote, p. 10
+> **Caption:** The quote from Zhang et al. 2026, p. 10, Discussion, highlighted on the page.
 >
 > ![[zhangLargeLanguageModels2026-cvt-V-V4-quote.png]]
 
