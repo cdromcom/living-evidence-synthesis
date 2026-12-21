@@ -111,9 +111,10 @@ passes do not undo them. Where a rule and older notes disagree, this file wins; 
 - No divider line directly under a section heading.
 - A claim's results are a synthesis plot (`ClaimResultsPlot`, the only plot of its kind): one dot and
   interval per evidence item, one panel per metric, no pooled estimate. Title "Synthesis plot: k = N EVDs, metric"
-  with the metric in lower case (JP, 2026-12-21). APA 7th edition: a bold "Figure 1" line, the title in italics on its
-  own line at heading size, a rule above and below the plot body and none between rows, group headings in italics,
-  and the axis label under the scale. Rows that share a condition prefix ("Maximal prompt: ...") are
+  with the metric in lower case, for screen readers only (JP, 2026-12-21): **no visible title, no "Figure" label and no
+  note or footer** on any plot or table. A rule above the rows and one below them, none between rows; the tick labels
+  and the axis label ("Weighted kappa, with 95% CI") sit **below the bottom rule**. Group headings are bold.
+- **Never italicize a title or heading** anywhere on LIVES (JP, 2026-12-21). Italics are for quotes only. Rows that share a condition prefix ("Maximal prompt: ...") are
   grouped under a small heading and drop the prefix. Labels are the full statement, never shortened or cut off: one line where there
   is room, wrapped where there isn't, stacked above the dot on a phone.
 - **No scrolling inside Weighted Evidence tables or plots, ever** (JP, 2026-12-21), neither vertical nor horizontal,

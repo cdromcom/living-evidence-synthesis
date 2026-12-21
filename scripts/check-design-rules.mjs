@@ -67,7 +67,10 @@ for (const rel of pages) {
 const code = (p) => (existsSync(join(ROOT, p)) ? read(p) : "");
 const plot = code("components/ClaimResultsPlot.tsx");
 if (/overflow-(x|y)?-?(auto|scroll)|max-h-/.test(plot)) fail("No scrolling in Weighted Evidence", "ClaimResultsPlot.tsx has a scroll container or max-height");
-if (!/Synthesis plot: (<i>)?k(<\/i>)? = /.test(plot)) fail("Synthesis plot title", 'ClaimResultsPlot.tsx no longer titles the plot "Synthesis plot: k = N EVDs, metric"');
+if (!/<h2 id="claim-results-heading" className="sr-only">/.test(plot)) fail("No plot title", "the synthesis plot shows a visible title; its name is for screen readers only");
+if (/Figure \d/.test(plot)) fail("No plot title", 'the synthesis plot shows a "Figure" label');
+if (/\bitalic\b/.test(plot) || /<i>/.test(plot)) fail("No italic titles", "ClaimResultsPlot.tsx uses italics");
+if (!/<tbody aria-hidden>/.test(plot)) fail("Axis below the rule", "the synthesis plot's scale is no longer in its own body under the bottom rule");
 const css = code("app/globals.css");
 if (!/\.plot-media \.media-scroll \{ overflow: visible; \}/.test(css)) fail("No scrolling in Weighted Evidence", "globals.css lost `.plot-media .media-scroll { overflow: visible; }`");
 if (!/\.media-overlay \{[^}]*background: var\(--color-paper\)/s.test(css)) fail("Solid full screen", ".media-overlay background is not var(--color-paper)");
@@ -78,8 +81,11 @@ if (!/details\.media-menu\[open\]/.test(code("components/media-tools.ts"))) fail
 const siteFiles = ["components", "app", "lib"].flatMap((d) =>
   readdirSync(join(ROOT, d), { recursive: true }).filter((f) => /\.(tsx?|css)$/.test(f)).map((f) => join(d, f))
 );
+if (/h4\.list-group \{[^}]*font-style: italic/s.test(css)) fail("No italic titles", "group headings (h4.list-group) are italic");
 for (const f of siteFiles) {
   const t = read(f);
+  if (/<(h[1-6]|caption)\b[^>]*className="[^"]*\bitalic\b/.test(t) || /scope="colgroup"[^>]*\bitalic\b/.test(t))
+    fail("No italic titles", `${f} sets a heading, caption or group heading in italics`);
   if (/Underline links/.test(t) && !/no "Underline links"/i.test(t)) fail("Subtle links", `${f} brings back the "Underline links" option`);
   if (/>\s*Clear filters\s*</.test(t)) fail("No Clear filters", `${f} brings back the Clear filters button`);
 }
