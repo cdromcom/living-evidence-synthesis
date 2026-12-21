@@ -133,13 +133,26 @@ o3 and GPT-4o mini appraised 10 pharmacoepidemiology research reports with APPRA
 
 > [!info] Caveats applying to this evidence
 
+#### Sample and reference standard
+
 - [[sysrev/dgraph/caveats/CVT - Small, selected sample|CVT V-V1 - The 10 handpicked studies may not represent the range of pharmacoepidemiology research.]]: The selected studies may not reflect how often these judgments occur elsewhere
+
 - [[sysrev/dgraph/caveats/CVT - Judgment-based reference|CVT V-V2 - The reference ratings still involve expert judgment after independent review and third-party adjudication.]]: The interpretation of classification errors depends on the expert-assigned labels
+
+#### Input and model constraints
+
 - [[sysrev/dgraph/caveats/CVT - Limited report text|CVT V-V3 - The 50,000-character input limit may have hidden relevant methods from models appraising longer reports.]]: A missing passage may have contained evidence needed to distinguish the ratings
+
 - [[sysrev/dgraph/caveats/CVT - Model versions change|CVT V-V4 - The benchmark applies to the model versions tested, which developers may update or replace.]]: The reported comparison applies to the versions tested
+
+#### Evaluation scope and scoring
+
 - [[sysrev/dgraph/caveats/CVT - Explanations were not checked|CVT V-V5 - The benchmark checked final bias ratings, not whether the models' explanations were valid or coherent.]]: The scores cannot distinguish sound reasoning from a correct guess
+
 - [[sysrev/dgraph/caveats/CVT - Repeatability is unknown|CVT V-V6 - The benchmark did not test whether models gave the same answers when run again with identical prompts.]]: It is unknown whether another run would produce the same errors
+
 - [[sysrev/dgraph/caveats/CVT - All mismatches counted equally|CVT V-V7 - Scoring penalized every mismatch equally, even when one rating was closer to the expert judgment than another.]]: Equal penalties can hide differences in the kinds of errors models make
+
 - [[sysrev/dgraph/caveats/CVT - Prompt effects were not isolated|CVT V-V8 - The benchmark did not test what changed when parts of the three-layer prompt were altered or removed.]]: Different instructions might change the observed pattern of errors
 
 ## Refutes Claim(s)

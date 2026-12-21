@@ -256,6 +256,8 @@ cvtNodes:
 
 ### 📊 Evidence
 
+#### RoB 1 agreement
+
 - [[sysrev/dgraph/evidence/EVD - ChatGPT o3 agreement on RoB 1 (Table 2, p. 4)|EVD E-F1 · ChatGPT o3 agreement on RoB 1 (Table 2, p. 4)]]
 
 > [!grounding]- Grounding screenshot: Table 3, p. 6
@@ -282,6 +284,8 @@ cvtNodes:
 
 - [[sysrev/dgraph/evidence/EVD - Grok 3 agreement on RoB 1 (Table 2, p. 4)|EVD E-F4 · Grok 3 agreement on RoB 1 (Table 2, p. 4)]]
 
+#### RoB 2 agreement
+
 - [[sysrev/dgraph/evidence/EVD - ChatGPT o3 agreement on overall RoB 2 (Table 2, p. 4)|EVD E-F5 · ChatGPT o3 agreement on overall RoB 2 (Table 2, p. 4)]]
 
 > [!grounding]- Grounding screenshot: Table 4, p. 6
@@ -299,9 +303,7 @@ cvtNodes:
 
 - [[sysrev/dgraph/evidence/EVD - Grok 3 agreement on overall RoB 2 (Table 2, p. 4)|EVD E-F8 · Grok 3 agreement on overall RoB 2 (Table 2, p. 4)]]
 
-- **Repeat ratings on the original tool.** Primary evidence on consistency. On RoB 1, each model’s repeat ratings agreed more closely with its first ratings than its first ratings agreed with published human ratings<span class="cite" data-cite="Table 2, p. 4; Table 3, p. 6">1</span>. Repeat kappa ranged from 0.47 for Gemini Flash 2.0 to 0.71 for Grok 3<span class="cite" data-cite="Table 3, p. 6">2</span>.
-
-- **Repeat ratings on the revised tool.** Primary evidence on consistency. On overall RoB 2, repeat kappa ranged from 0.34 for DeepSeek v3 to 0.52 for Gemini Flash 2.0 and Grok 3<span class="cite" data-cite="Table 4, p. 6">3</span>. The tie at the highest reported value is not yet confirmed by a human.
+#### RoB 1 classification
 
 - [[sysrev/dgraph/evidence/EVD - ChatGPT o3 trial classification on RoB 1 (Table 3, p. 6)|EVD E-F17 · ChatGPT o3 trial classification on RoB 1 (Table 3, p. 6)]]
 
@@ -311,6 +313,8 @@ cvtNodes:
 
 - [[sysrev/dgraph/evidence/EVD - Grok 3 trial classification on RoB 1 (Table 3, p. 6)|EVD E-F20 · Grok 3 trial classification on RoB 1 (Table 3, p. 6)]]
 
+#### RoB 2 classification
+
 - [[sysrev/dgraph/evidence/EVD - ChatGPT o3 trial classification on overall RoB 2 (Table 4, p. 6)|EVD E-F21 · ChatGPT o3 trial classification on overall RoB 2 (Table 4, p. 6)]]
 
 - [[sysrev/dgraph/evidence/EVD - Gemini Flash 2.0 trial classification on overall RoB 2 (Table 4, p. 6)|EVD E-F22 · Gemini Flash 2.0 trial classification on overall RoB 2 (Table 4, p. 6)]]
@@ -319,39 +323,61 @@ cvtNodes:
 
 - [[sysrev/dgraph/evidence/EVD - Grok 3 trial classification on overall RoB 2 (Table 4, p. 6)|EVD E-F24 · Grok 3 trial classification on overall RoB 2 (Table 4, p. 6)]]
 
-- **Predictive values on the revised tool.** Primary evidence. Positive predictive value is the share of high-risk calls that experts also rated high. Negative predictive value is the share of low-risk calls that experts also rated low. On overall RoB 2, positive predictive values ranged from 0.31 to 0.50 and negative predictive values from 0.48 to 0.61 (Secondary outcomes, p. 4).
-
-- **Accounting for trials from the same review.** Secondary evidence. Confidence intervals that accounted for clustering within source reviews did not change the interpretation of model agreement with published human ratings.
+#### Model versus expert patterns
 
 - [[sysrev/dgraph/evidence/EVD - Models flagged concerns more often than experts|EVD E-F26 · Models flagged concerns more often than experts]]
 
 - [[sysrev/dgraph/evidence/EVD - Where pooled model and expert ratings differed|EVD E-F27 · Where pooled model and expert ratings differed]]
 
+#### Expert substitution analysis
+
 - [[sysrev/dgraph/evidence/EVD - Overall agreement stayed low after substitution|EVD E-F28 · Overall agreement stayed low after substitution]]
 
 - [[sysrev/dgraph/evidence/EVD - Selective-reporting agreement rose after substituting expert ratings|EVD E-F29 · Selective-reporting agreement rose after substituting expert ratings]]
+
+#### More findings
+
+- **Repeat ratings on the original tool.** Primary evidence on consistency. On RoB 1, each model’s repeat ratings agreed more closely with its first ratings than its first ratings agreed with published human ratings<span class="cite" data-cite="Table 2, p. 4; Table 3, p. 6">1</span>. Repeat kappa ranged from 0.47 for Gemini Flash 2.0 to 0.71 for Grok 3<span class="cite" data-cite="Table 3, p. 6">2</span>.
+
+- **Repeat ratings on the revised tool.** Primary evidence on consistency. On overall RoB 2, repeat kappa ranged from 0.34 for DeepSeek v3 to 0.52 for Gemini Flash 2.0 and Grok 3<span class="cite" data-cite="Table 4, p. 6">3</span>. The tie at the highest reported value is not yet confirmed by a human.
+
+- **Predictive values on the revised tool.** Primary evidence. Positive predictive value is the share of high-risk calls that experts also rated high. Negative predictive value is the share of low-risk calls that experts also rated low. On overall RoB 2, positive predictive values ranged from 0.31 to 0.50 and negative predictive values from 0.48 to 0.61 (Secondary outcomes, p. 4).
+
+- **Accounting for trials from the same review.** Secondary evidence. Confidence intervals that accounted for clustering within source reviews did not change the interpretation of model agreement with published human ratings.
 
 - **Low-risk ratings predominated across the models.** Tertiary evidence. Low-risk ratings were the most common overall, although their frequency varied by model.
 
 ### 💡 Claims
 
+#### Reliability and use
+
 - [[sysrev/dgraph/claims/CLM - LLMs are not yet reliable enough to judge trial risk of bias without human oversight|CLM C-C1 - LLMs are not yet reliable enough to judge trial risk of bias without human oversight.]]
+
+- [[sysrev/dgraph/claims/CLM - LLMs may help screen trials for bias or provide a second assessment under human oversight|CLM C-C7 - LLMs may help screen trials for bias or provide a second assessment under human oversight.]]
+
+#### Agreement by assessment type
 
 - [[sysrev/dgraph/claims/CLM - LLMs show only fair agreement with expert ratings on basic risk-of-bias checks|CLM C-C2 - LLMs show only fair agreement with expert ratings on basic risk-of-bias checks.]]
 
 - [[sysrev/dgraph/claims/CLM - On contextual bias assessments, the best LLM agreement approaches levels reported for trained reviewers|CLM C-C3 - On contextual bias assessments, the best LLM agreement approaches levels reported for trained reviewers.]]
 
+- [[sysrev/dgraph/claims/CLM - LLMs distinguish trial bias levels better on simple categorical checks than on contextual assessments|CLM C-C6 - LLMs distinguish trial bias levels better on simple categorical checks than on contextual assessments.]]
+
+#### Error drivers and models
+
 - [[sysrev/dgraph/claims/CLM - Overly strict LLM ratings appear to drive trial bias disagreements more than missing protocols do|CLM C-C4 - Overly strict LLM ratings appear to drive trial bias disagreements more than missing protocols do.]]
 
 - [[sysrev/dgraph/claims/CLM - Non-reasoning LLMs can match or outperform reasoning LLMs at judging trial risk of bias|CLM C-C5 - Non-reasoning LLMs can match or outperform reasoning LLMs at judging trial risk of bias.]]
 
-- [[sysrev/dgraph/claims/CLM - LLMs distinguish trial bias levels better on simple categorical checks than on contextual assessments|CLM C-C6 - LLMs distinguish trial bias levels better on simple categorical checks than on contextual assessments.]]
-
-- [[sysrev/dgraph/claims/CLM - LLMs may help screen trials for bias or provide a second assessment under human oversight|CLM C-C7 - LLMs may help screen trials for bias or provide a second assessment under human oversight.]]
-
 ### 🛑 Caveats
 
+#### Reference standard issues
+
 - [[sysrev/dgraph/caveats/CVT - Published ratings are not error-free|CVT V-V1 - Published expert ratings may contain errors, so disagreement with them does not always mean the model is wrong.]]
+
+- [[sysrev/dgraph/caveats/CVT - Category imbalance affects kappa|CVT V-V5 - When one rating dominates, kappa can make disagreement on contextual bias assessments look worse than it is.]]
+
+#### Sample selection limits
 
 - [[sysrev/dgraph/caveats/CVT - Trials were not randomly selected|CVT V-V2 - Selecting trials alphabetically and chronologically rather than at random may limit how well the results generalize.]]
 
@@ -359,14 +385,13 @@ cvtNodes:
 
 - [[sysrev/dgraph/caveats/CVT - Ratings may cluster by review|CVT V-V4 - Trials came from few reviews, so expert ratings for trials in the same review may be correlated.]]
 
-- [[sysrev/dgraph/caveats/CVT - Category imbalance affects kappa|CVT V-V5 - When one rating dominates, kappa can make disagreement on contextual bias assessments look worse than it is.]]
+#### Model-specific limitations
 
 - [[sysrev/dgraph/caveats/CVT - Possible training exposure|CVT V-V6 - The models may have seen the published reference meta-analyses during training, so the benchmark may not test unseen material.]]
 
 - [[sysrev/dgraph/caveats/CVT - Models did not retrieve public protocols|CVT V-V7 - The tested models failed to retrieve public trial protocols even when prompted and given the correct registration numbers by their own search.]]
 
 - [[sysrev/dgraph/caveats/CVT - Results apply to the tested releases|CVT V-V8 - Rapid model updates limit how long these performance estimates apply.]]
-
 
 ## Quality signals
 

@@ -100,16 +100,20 @@ LLM workflows can help screen whether published trial outcomes match what was re
 
 > [!info] Caveats that apply to the evidence under this claim
 
+#### Evaluation and review
+
 - [[sysrev/dgraph/caveats/CVT - Provisional results|CVT V-V1 - The results come from an unreviewed working paper and may change.]]
-- [[sysrev/dgraph/caveats/CVT - Human review remains necessary|CVT V-V10 - The benchmark does not establish that automated outcome checks can replace human judgment in editorial review.]]
-- [[sysrev/dgraph/caveats/CVT - The developer reviewed disagreements first|CVT V-V11 - The developer of the workflow conducted the initial review of misreporting disagreements.]]
+
 - [[sysrev/dgraph/caveats/CVT - Only disagreements were audited|CVT V-V2 - The authors audited only disagreements, which could inflate the unregistered post-adjudication accuracy estimate.]]
+
 - [[sysrev/dgraph/caveats/CVT - Not an end-to-end accuracy score|CVT V-V3 - Downstream accuracy benchmarks excluded outcomes that had already failed an earlier workflow step.]]
+
+- [[sysrev/dgraph/caveats/CVT - The developer reviewed disagreements first|CVT V-V11 - The developer of the workflow conducted the initial review of misreporting disagreements.]]
+
+#### Workflow limitations
+
 - [[sysrev/dgraph/caveats/CVT - Document parsing was uneven|CVT V-V4 - The workflow did not reliably read some trial protocols and could not read one Letter-format report.]]
-- [[sysrev/dgraph/caveats/CVT - Older trials|CVT V-V5 - The benchmark used decade-old trials that may not reflect current reporting practices.]]
-- [[sysrev/dgraph/caveats/CVT - Earlier reporting guidance|CVT V-V6 - The benchmark used CONSORT 2010 rather than the current reporting guidance.]]
-- [[sysrev/dgraph/caveats/CVT - Narrow journal sample|CVT V-V7 - Trials from a small set of high-impact general medical journals may not represent the wider trial literature.]]
-- [[sysrev/dgraph/caveats/CVT - Specific model setup|CVT V-V8 - The findings apply to the tested GPT-5.1 workflow at high reasoning effort, not to other setups.]]
+
 - [[sysrev/dgraph/caveats/CVT - Pooled running cost|CVT V-V9 - Without a per-report cost breakdown, the average obscures the higher cost of checking trials against protocols.]]
 
 
@@ -131,6 +135,20 @@ LLM workflows can help screen whether published trial outcomes match what was re
 >
 > **Role:** extracted and drafted this node from the PDF · **Sections:** all · **Checked by:** not yet human-checked
 > Run 2026-12-05_o3-e4b-h1a (`pipeline/runs/<run>/`: `calls.jsonl`, `responses/`) · [[pipeline/provenance/AI-disclosure|full AI disclosure (GAMER)]]
+
+#### Benchmark representativeness
+
+- [[sysrev/dgraph/caveats/CVT - Older trials|CVT V-V5 - The benchmark used decade-old trials that may not reflect current reporting practices.]]
+
+- [[sysrev/dgraph/caveats/CVT - Earlier reporting guidance|CVT V-V6 - The benchmark used CONSORT 2010 rather than the current reporting guidance.]]
+
+- [[sysrev/dgraph/caveats/CVT - Narrow journal sample|CVT V-V7 - Trials from a small set of high-impact general medical journals may not represent the wider trial literature.]]
+
+#### Scope of conclusions
+
+- [[sysrev/dgraph/caveats/CVT - Specific model setup|CVT V-V8 - The findings apply to the tested GPT-5.1 workflow at high reasoning effort, not to other setups.]]
+
+- [[sysrev/dgraph/caveats/CVT - Human review remains necessary|CVT V-V10 - The benchmark does not establish that automated outcome checks can replace human judgment in editorial review.]]
 
 <!-- properties-table -->
 <details class="provenance-quiet">

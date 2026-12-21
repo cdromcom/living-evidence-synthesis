@@ -138,12 +138,24 @@ gpt-5.1-2025-11-13 in bespoke RegCheck checked 999 correctly classified clinical
 
 > [!info] Caveats applying to this evidence
 
+#### Study status and method
+
 - [[sysrev/dgraph/caveats/CVT - Provisional results|CVT V-V1 - The results come from an unreviewed working paper and may change.]]: The original misreporting accuracy estimate is provisional
+
 - [[sysrev/dgraph/caveats/CVT - Not an end-to-end accuracy score|CVT V-V3 - Downstream accuracy benchmarks excluded outcomes that had already failed an earlier workflow step.]]: The detection benchmark excludes outcomes that failed extraction or classification
+
+#### Benchmark representativeness
+
 - [[sysrev/dgraph/caveats/CVT - Older trials|CVT V-V5 - The benchmark used decade-old trials that may not reflect current reporting practices.]]: Detection accuracy on older reports may not carry over to current reports
+
 - [[sysrev/dgraph/caveats/CVT - Earlier reporting guidance|CVT V-V6 - The benchmark used CONSORT 2010 rather than the current reporting guidance.]]: The original detection benchmark does not establish accuracy under current guidance
+
 - [[sysrev/dgraph/caveats/CVT - Narrow journal sample|CVT V-V7 - Trials from a small set of high-impact general medical journals may not represent the wider trial literature.]]: The original detection estimate may not generalize beyond the sampled journals
+
+#### Limits of applicability
+
 - [[sysrev/dgraph/caveats/CVT - Specific model setup|CVT V-V8 - The findings apply to the tested GPT-5.1 workflow at high reasoning effort, not to other setups.]]: The original detection benchmark applies to the tested workflow settings
+
 - [[sysrev/dgraph/caveats/CVT - Human review remains necessary|CVT V-V10 - The benchmark does not establish that automated outcome checks can replace human judgment in editorial review.]]: Agreement with human judgments is not evidence that editorial review can be automated without oversight
 
 ## Supports Claim(s)

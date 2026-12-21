@@ -1539,7 +1539,8 @@ body:has(main.graph-page) > footer { display: none; }
   font-size: max(12px, 0.7em);
   line-height: 0;
   margin-left: 0.08em;
-  color: var(--color-muted-ink);
+  /* Same colour as the words it follows (JP, 2026-12-20: gray next to white text). */
+  color: inherit;
   cursor: help;
 }
 .prose-node .cite:hover::after {
@@ -1933,6 +1934,14 @@ body:has(main .synthesis-board) .lives-help {
 .prose-node .accordion-body > .accordion-section:first-child {
   border-top: 0;
   padding-top: var(--space-2);
+}
+
+/* Theme switches (the toggle, or the L and D keys) cross-fade the whole page
+   over 300 ms (JP, 2026-12-20); components/ThemeToggle.tsx starts the transition. */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 300ms;
+  animation-timing-function: ease-in-out;
 }
 
 /* Columns of small numbers are centred, in table figures (JP, 2026-12-21). Set by centreNumberColumns() in media-tools. */

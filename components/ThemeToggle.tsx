@@ -1,6 +1,7 @@
 "use client";
 
-import { useSyncExternalStore } from "react";
+import { useEffect, useSyncExternalStore } from "react";
+import { shouldIgnoreShortcut } from "./Kbd";
 
 type Theme = "light" | "dark";
 
@@ -38,15 +39,39 @@ function subscribe(callback: () => void) {
   };
 }
 
-function setTheme(next: Theme) {
+function applyTheme(next: Theme) {
   currentTheme = next;
   document.documentElement.setAttribute("data-theme", next);
   window.localStorage.setItem("theme", next);
   for (const listener of listeners) listener();
 }
 
+// Every switch cross-fades the old page into the new one (JP, 2026-12-20),
+// through the View Transitions API where the browser has it; without it, or
+// with reduced motion asked for, the theme changes at once.
+function setTheme(next: Theme) {
+  if (next === currentTheme) return;
+  const doc = document as Document & { startViewTransition?: (cb: () => void) => unknown };
+  if (doc.startViewTransition && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    doc.startViewTransition(() => applyTheme(next));
+  } else applyTheme(next);
+}
+
 export default function ThemeToggle() {
   const theme = useSyncExternalStore(subscribe, getSnapshot, getServerSnapshot);
+
+  // L for light mode, D for dark mode, on every page; no key-cap hints (JP, 2026-12-20).
+  useEffect(() => {
+    function onKey(e: KeyboardEvent) {
+      if (shouldIgnoreShortcut(e) || e.shiftKey) return;
+      const key = e.key.toLowerCase();
+      if (key !== "l" && key !== "d") return;
+      e.preventDefault();
+      setTheme(key === "l" ? "light" : "dark");
+    }
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, []);
 
   function toggle() {
     setTheme(theme === "dark" ? "light" : "dark");

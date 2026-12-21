@@ -85,17 +85,36 @@ LLMs can accurately judge whether cancer trials meet their primary endpoints fro
 
 > [!info] EVDs from the cited paper (drafted from the paper; verify before citing)
 
+#### Conclusion only
+
 - [[sysrev/dgraph/evidence/EVD - GPT-3.5 Turbo using the conclusion alone|EVD E-F1 · GPT-3.5 Turbo using the conclusion alone]]: The benchmark checks model judgments of primary endpoint achievement against human labels
+
 - [[sysrev/dgraph/evidence/EVD - GPT-4o using the conclusion alone|EVD E-F2 · GPT-4o using the conclusion alone]]: The benchmark checks model judgments of primary endpoint achievement against human labels
+
 - [[sysrev/dgraph/evidence/EVD - o1 led with the conclusion alone|EVD E-F3 · o1 led with the conclusion alone]]: The conclusion-only result shows how well the model judged trial outcomes with less context
+
+#### Methods and conclusion
+
 - [[sysrev/dgraph/evidence/EVD - GPT-3.5 Turbo using methods and conclusion|EVD E-F4 · GPT-3.5 Turbo using methods and conclusion]]: The benchmark checks model judgments of primary endpoint achievement against human labels
+
 - [[sysrev/dgraph/evidence/EVD - GPT-4o using methods and conclusion|EVD E-F5 · GPT-4o using methods and conclusion]]: The benchmark checks model judgments of primary endpoint achievement against human labels
+
 - [[sysrev/dgraph/evidence/EVD - o1 using methods and conclusion|EVD E-F6 · o1 using methods and conclusion]]: The benchmark checks model judgments of primary endpoint achievement against human labels
+
+#### Methods, results, conclusion
+
 - [[sysrev/dgraph/evidence/EVD - GPT-3.5 Turbo using methods, results, and conclusion|EVD E-F7 · GPT-3.5 Turbo using methods, results, and conclusion]]: The benchmark checks model judgments of primary endpoint achievement against human labels
+
 - [[sysrev/dgraph/evidence/EVD - GPT-4o using methods, results, and conclusion|EVD E-F8 · GPT-4o using methods, results, and conclusion]]: The benchmark checks model judgments of primary endpoint achievement against human labels
+
 - [[sysrev/dgraph/evidence/EVD - o1 reached its highest F1 with results|EVD E-F9 · o1 reached its highest F1 with results]]: The benchmark checks model judgments of primary endpoint achievement against human labels
+
+#### Title and abstract
+
 - [[sysrev/dgraph/evidence/EVD - GPT-3.5 Turbo using title and full abstract|EVD E-F10 · GPT-3.5 Turbo using title and full abstract]]: The benchmark checks model judgments of primary endpoint achievement against human labels
+
 - [[sysrev/dgraph/evidence/EVD - GPT-4o using title and full abstract|EVD E-F11 · GPT-4o using title and full abstract]]: The benchmark checks model judgments of primary endpoint achievement against human labels
+
 - [[sysrev/dgraph/evidence/EVD - o1 using title and full abstract|EVD E-F12 · o1 using title and full abstract]]: The classification results show how model judgments of trial outcomes depend on the text provided
 
 ### Supports Question(s)

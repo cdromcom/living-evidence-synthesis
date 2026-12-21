@@ -97,12 +97,24 @@ LLMs can assist with reporting checklist scoring but are not reliable enough to 
 
 > [!info] Caveats that apply to the evidence under this claim
 
+#### Sample and data
+
 - [[sysrev/dgraph/caveats/CVT - Convenience sample|CVT V-V1 - The benchmark used a convenience sample of open-access medical prediction model reports from a prior systematic review.]]
+
 - [[sysrev/dgraph/caveats/CVT - Possible prior exposure|CVT V-V2 - The open-access reports may have been in the models' pretraining data.]]
-- [[sysrev/dgraph/caveats/CVT - Older checklist|CVT V-V3 - The benchmark used the 2015 TRIPOD checklist rather than TRIPOD+AI because reference scores were only available for the older version.]]
+
 - [[sysrev/dgraph/caveats/CVT - Few reference quotes|CVT V-V4 - Reference quotes were available for only 7 reports.]]
+
+#### Checklist and inputs
+
+- [[sysrev/dgraph/caveats/CVT - Older checklist|CVT V-V3 - The benchmark used the 2015 TRIPOD checklist rather than TRIPOD+AI because reference scores were only available for the older version.]]
+
 - [[sysrev/dgraph/caveats/CVT - Incomplete access to reporting details|CVT V-V5 - The models could not read tables, figures, or supplementary files that might contain relevant reporting details.]]
+
+#### Evaluation design
+
 - [[sysrev/dgraph/caveats/CVT - No preset standard for acceptable scores|CVT V-V6 - The study did not set a threshold for acceptable LLM performance before the benchmark.]]
+
 - [[sysrev/dgraph/caveats/CVT - Prompt not optimized|CVT V-V7 - The benchmark used an unoptimized prompt with brief TRIPOD item descriptions.]]
 
 

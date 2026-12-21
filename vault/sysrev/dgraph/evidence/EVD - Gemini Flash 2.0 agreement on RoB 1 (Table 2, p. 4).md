@@ -135,11 +135,22 @@ Google Gemini Flash 2.0 appraised 100 medical trials from Cochrane reviews with 
 
 > [!info] Caveats applying to this evidence
 
+#### Reference rating issues
+
 - [[sysrev/dgraph/caveats/CVT - Published ratings are not error-free|CVT V-V1 - Published expert ratings may contain errors, so disagreement with them does not always mean the model is wrong.]]: A mismatch with the published basic-tool reference is not necessarily a model error
-- [[sysrev/dgraph/caveats/CVT - Trials were not randomly selected|CVT V-V2 - Selecting trials alphabetically and chronologically rather than at random may limit how well the results generalize.]]: A nonrandom trial sample may shift the model's estimated agreement on basic ratings
-- [[sysrev/dgraph/caveats/CVT - No specialty or publication-date comparisons|CVT V-V3 - Too few trials per subgroup prevented comparisons by clinical specialty or publication date.]]: The basic-tool result cannot establish whether this model agrees better in particular specialties
+
 - [[sysrev/dgraph/caveats/CVT - Ratings may cluster by review|CVT V-V4 - Trials came from few reviews, so expert ratings for trials in the same review may be correlated.]]: Correlated ratings within reviews can affect uncertainty around the basic-tool estimate
+
+#### Trial sampling limits
+
+- [[sysrev/dgraph/caveats/CVT - Trials were not randomly selected|CVT V-V2 - Selecting trials alphabetically and chronologically rather than at random may limit how well the results generalize.]]: A nonrandom trial sample may shift the model's estimated agreement on basic ratings
+
+- [[sysrev/dgraph/caveats/CVT - No specialty or publication-date comparisons|CVT V-V3 - Too few trials per subgroup prevented comparisons by clinical specialty or publication date.]]: The basic-tool result cannot establish whether this model agrees better in particular specialties
+
+#### Model-related issues
+
 - [[sysrev/dgraph/caveats/CVT - Possible training exposure|CVT V-V6 - The models may have seen the published reference meta-analyses during training, so the benchmark may not test unseen material.]]: Agreement could partly reflect familiarity with the published reference material
+
 - [[sysrev/dgraph/caveats/CVT - Results apply to the tested releases|CVT V-V8 - Rapid model updates limit how long these performance estimates apply.]]: This basic-tool agreement estimate applies to the tested release
 
 ## Supports Claim(s)

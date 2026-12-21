@@ -136,11 +136,22 @@ GPT-6.1 Sol and Haiku 4.5 reviewed 58 clinical trial research reports for insert
 
 > [!info] Caveats applying to this evidence
 
+#### Limited evaluation scope
+
 - [[sysrev/dgraph/caveats/CVT - Report text only|CVT V-V1 - Models saw only the trial reports, so they could not check underlying data, analysis code or undisclosed protocol deviations.]]: Measured sensitivity applies only to errors that can be identified from the report text
+
 - [[sysrev/dgraph/caveats/CVT - A narrow benchmark|CVT V-V3 - The benchmark tested predefined errors in randomized trial reports, not other study designs or other aspects of peer review.]]: The sensitivity estimates apply to predefined errors in randomized trial reports
+
+#### Scoring validation gaps
+
 - [[sysrev/dgraph/caveats/CVT - Historical comparison, no independent human validation|CVT V-V4 - Human reviews were historical, with no independent human check of the modified reports or model scores.]]: Sensitivity on the recent trials was not measured against newly recruited human reviewers
-- [[sysrev/dgraph/caveats/CVT - Uneven model coverage|CVT V-V5 - The additional trial reports were prepared and checked by language-model agents, and only a subset of models reviewed them, once each.]]: Sensitivity on the additional reports rests on one review per participating model
+
 - [[sysrev/dgraph/caveats/CVT - Agreement does not rule out shared bias|CVT V-V6 - Model judges can agree while sharing biases, such as favoring reviews that resemble their own.]]: Sensitivity estimates depend on model judges that may share scoring biases
+
+#### Test data concerns
+
+- [[sysrev/dgraph/caveats/CVT - Uneven model coverage|CVT V-V5 - The additional trial reports were prepared and checked by language-model agents, and only a subset of models reviewed them, once each.]]: Sensitivity on the additional reports rests on one review per participating model
+
 - [[sysrev/dgraph/caveats/CVT - Prior exposure remains possible|CVT V-V7 - Earlier summaries could expose models to trial findings even when the full reports appeared after their stated training cutoffs.]]: The expanded recent set may still include trials whose findings circulated before publication
 
 ## Supports Claim(s)

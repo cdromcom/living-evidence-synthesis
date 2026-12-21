@@ -87,14 +87,26 @@ Reviewer-oriented LLM frameworks like Novelty Reviewer outperform baseline LLMs 
 
 > [!info] EVDs from the cited paper (drafted from the paper; verify before citing)
 
+#### Proposed model variants
+
 - [[sysrev/dgraph/evidence/EVD - Primary Retrieval led at the unseen venue|EVD E-F10 · Primary: Retrieval led at the unseen venue]]: This finding gives a Novelty Reviewer result at the unseen venue
+
 - [[sysrev/dgraph/evidence/EVD - Primary Fine-tuning alone also transferred to MIDL|EVD E-F11 · Primary: Fine-tuning alone also transferred to MIDL]]: This finding gives a Novelty Reviewer result at the unseen venue
-- [[sysrev/dgraph/evidence/EVD - Primary Best baseline for MIDL rating accuracy|EVD E-F12 · Primary: Best baseline for MIDL rating accuracy]]: This finding gives a baseline result at the unseen venue
+
 - [[sysrev/dgraph/evidence/EVD - Primary The base model trailed on MIDL|EVD E-F13 · Primary: The base model trailed on MIDL]]: This finding gives a baseline result at the unseen venue
+
+#### Baseline model results
+
+- [[sysrev/dgraph/evidence/EVD - Primary Best baseline for MIDL rating accuracy|EVD E-F12 · Primary: Best baseline for MIDL rating accuracy]]: This finding gives a baseline result at the unseen venue
+
 - [[sysrev/dgraph/evidence/EVD - Primary Mistral rarely matched MIDL ratings|EVD E-F14 · Primary: Mistral rarely matched MIDL ratings]]: This finding gives a baseline result at the unseen venue
+
 - [[sysrev/dgraph/evidence/EVD - Primary Qwen rarely matched MIDL ratings|EVD E-F15 · Primary: Qwen rarely matched MIDL ratings]]: This finding gives a baseline result at the unseen venue
+
 - [[sysrev/dgraph/evidence/EVD - Primary SciLlama rarely matched MIDL ratings|EVD E-F16 · Primary: SciLlama rarely matched MIDL ratings]]: This finding gives a baseline result at the unseen venue
+
 - [[sysrev/dgraph/evidence/EVD - Primary Paper Reviewer trailed on MIDL reports|EVD E-F17 · Primary: Paper Reviewer trailed on MIDL reports]]: This finding gives a baseline result at the unseen venue
+
 - [[sysrev/dgraph/evidence/EVD - Primary OpenReviewer rarely matched MIDL ratings|EVD E-F18 · Primary: OpenReviewer rarely matched MIDL ratings]]: This finding gives a baseline result at the unseen venue
 
 ### Supports Question(s)

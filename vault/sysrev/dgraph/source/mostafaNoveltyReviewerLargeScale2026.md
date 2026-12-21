@@ -281,6 +281,8 @@ cvtNodes:
 
 ### 📊 Evidence
 
+#### Held-out benchmark ratings
+
 - [[sysrev/dgraph/evidence/EVD - Primary Retrieval led the held-out benchmark|EVD E-F1 · Primary: Retrieval led the held-out benchmark]]
 
 > [!grounding]- Grounding screenshot: Table 2, p. 11
@@ -308,6 +310,8 @@ cvtNodes:
 
 - [[sysrev/dgraph/evidence/EVD - Primary OpenReviewer rarely matched held-out ratings|EVD E-F9 · Primary: OpenReviewer rarely matched held-out ratings]]
 
+#### Unseen venue transfer
+
 - [[sysrev/dgraph/evidence/EVD - Primary Retrieval led at the unseen venue|EVD E-F10 · Primary: Retrieval led at the unseen venue]]
 
 - [[sysrev/dgraph/evidence/EVD - Primary Fine-tuning alone also transferred to MIDL|EVD E-F11 · Primary: Fine-tuning alone also transferred to MIDL]]
@@ -325,6 +329,8 @@ cvtNodes:
 - [[sysrev/dgraph/evidence/EVD - Primary Paper Reviewer trailed on MIDL reports|EVD E-F17 · Primary: Paper Reviewer trailed on MIDL reports]]
 
 - [[sysrev/dgraph/evidence/EVD - Primary OpenReviewer rarely matched MIDL ratings|EVD E-F18 · Primary: OpenReviewer rarely matched MIDL ratings]]
+
+#### Known source detection
 
 - [[sysrev/dgraph/evidence/EVD - Primary Novelty Reviewer found most known sources|EVD E-F19 · Primary: Novelty Reviewer found most known sources]]
 
@@ -353,6 +359,8 @@ cvtNodes:
 >
 > ![[mostafaNoveltyReviewerLargeScale2026-src-figure4-p11.png]]
 
+#### More findings
+
 - **Secondary: Summaries preserved reviewer comments.** Across 500 sampled reports, summary sentences averaged 0.78 cosine similarity to their closest review sentences<span class="cite" data-cite="Section 3.4, p. 1">45</span>. The summary comparison with source reviews yielded an E–C NLI score of 0.79<span class="cite" data-cite="Section 3.4, p. 1">46</span>.
 
 - **Secondary: An expert checked the aggregate labels.** On a separate sample of 500 reports, the LLM’s novelty label matched the expert’s label in 83% of cases<span class="cite" data-cite="Section 3.4, p. 1">47</span>. Both assessed the same reviews rather than independently judging the manuscripts.
@@ -363,23 +371,31 @@ cvtNodes:
 
 ### 💡 Claims
 
+#### Agreement with reviewers
+
 - [[sysrev/dgraph/claims/CLM - Reviewer-oriented LLM frameworks like Novelty Reviewer assign novelty ratings in proportions close to those of peer|CLM C-C1a - Reviewer-oriented LLM frameworks like Novelty Reviewer assign novelty ratings in proportions close to those of peer reviewers.]]
 
-- [[sysrev/dgraph/claims/CLM - Reviewer-oriented LLM frameworks like Novelty Reviewer produce novelty assessments that readers can interpret|CLM C-C1b - Reviewer-oriented LLM frameworks like Novelty Reviewer produce novelty assessments that readers can interpret.]]
+- [[sysrev/dgraph/claims/CLM - General-purpose LLMs tend to overrate novelty compared with peer reviewers|CLM C-C4 - General-purpose LLMs tend to overrate novelty compared with peer reviewers.]]
+
+#### Outperforming baselines
 
 - [[sysrev/dgraph/claims/CLM - Reviewer-oriented LLM frameworks like Novelty Reviewer outperform baseline LLMs at assessing the novelty of research|CLM C-C1c - Reviewer-oriented LLM frameworks like Novelty Reviewer outperform baseline LLMs at assessing the novelty of research reports.]]
-
-- [[sysrev/dgraph/claims/CLM - Reviewer-oriented LLM frameworks like Novelty Reviewer detect conceptual plagiarism in research reports|CLM C-C1d - Reviewer-oriented LLM frameworks like Novelty Reviewer detect conceptual plagiarism in research reports.]]
-
-- [[sysrev/dgraph/claims/CLM - Reviewer-oriented LLM frameworks like Novelty Reviewer assess novelty at venues they do not see during training|CLM C-C1e - Reviewer-oriented LLM frameworks like Novelty Reviewer assess novelty at venues they do not see during training.]]
 
 - [[sysrev/dgraph/claims/CLM - Reviewer-oriented LLM frameworks like Novelty Reviewer outperform baseline LLMs at novelty assessment with or without|CLM C-C2a - Reviewer-oriented LLM frameworks like Novelty Reviewer outperform baseline LLMs at novelty assessment with or without retrieval.]]
 
 - [[sysrev/dgraph/claims/CLM - Reviewer-oriented LLM frameworks like Novelty Reviewer assess novelty better when they retrieve relevant prior work|CLM C-C2b - Reviewer-oriented LLM frameworks like Novelty Reviewer assess novelty better when they retrieve relevant prior work.]]
 
+#### Unseen venue generalization
+
+- [[sysrev/dgraph/claims/CLM - Reviewer-oriented LLM frameworks like Novelty Reviewer assess novelty at venues they do not see during training|CLM C-C1e - Reviewer-oriented LLM frameworks like Novelty Reviewer assess novelty at venues they do not see during training.]]
+
 - [[sysrev/dgraph/claims/CLM - Reviewer-oriented LLM frameworks like Novelty Reviewer outperform baseline LLMs at novelty assessment at unseen medical|CLM C-C3 - Reviewer-oriented LLM frameworks like Novelty Reviewer outperform baseline LLMs at novelty assessment at unseen medical imaging venues.]]
 
-- [[sysrev/dgraph/claims/CLM - General-purpose LLMs tend to overrate novelty compared with peer reviewers|CLM C-C4 - General-purpose LLMs tend to overrate novelty compared with peer reviewers.]]
+#### Additional capabilities
+
+- [[sysrev/dgraph/claims/CLM - Reviewer-oriented LLM frameworks like Novelty Reviewer produce novelty assessments that readers can interpret|CLM C-C1b - Reviewer-oriented LLM frameworks like Novelty Reviewer produce novelty assessments that readers can interpret.]]
+
+- [[sysrev/dgraph/claims/CLM - Reviewer-oriented LLM frameworks like Novelty Reviewer detect conceptual plagiarism in research reports|CLM C-C1d - Reviewer-oriented LLM frameworks like Novelty Reviewer detect conceptual plagiarism in research reports.]]
 
 ### 🛑 Caveats
 

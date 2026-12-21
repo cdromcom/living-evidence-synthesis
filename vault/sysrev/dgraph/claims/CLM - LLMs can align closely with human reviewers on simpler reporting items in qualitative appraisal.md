@@ -87,17 +87,36 @@ LLMs can align closely with human reviewers on simpler reporting items in qualit
 
 > [!info] EVDs from the cited paper (drafted from the paper; verify before citing)
 
+#### Agreement across items
+
 - [[sysrev/dgraph/evidence/EVD - CASP agreement varied widely across items|EVD E-F1 · CASP agreement varied widely across items]]: The CASP results give context for the relative strength on descriptive items
+
 - [[sysrev/dgraph/evidence/EVD - JBI agreement also varied across items|EVD E-F2 · JBI agreement also varied across items]]: The JBI results give context for the relative strength on descriptive items
+
+#### Aims and value
+
 - [[sysrev/dgraph/evidence/EVD - High agreement on aims reflected uniform ratings|EVD E-F3 · High agreement on aims reflected uniform ratings]]: The study aims result tests a simple reporting judgment
-- [[sysrev/dgraph/evidence/EVD - CASP ethics ratings showed moderate adjusted agreement|EVD E-F9 · CASP ethics ratings showed moderate adjusted agreement]]: The ethics result tests alignment on a reporting-related item
+
 - [[sysrev/dgraph/evidence/EVD - Both sides agreed on research value|EVD E-F12 · Both sides agreed on research value]]: The research value result shows alignment on a descriptive item
-- [[sysrev/dgraph/evidence/EVD - Participant voice ratings showed close agreement|EVD E-F20 · Participant voice ratings showed close agreement]]: The participant voices result tests whether the model and reviewers recognized the same reporting feature
+
 - [[sysrev/dgraph/evidence/EVD - ChatGPT marked every study aim clear|EVD E-F24 · ChatGPT marked every study aim clear]]: The model and human reviewers nearly always marked study aims yes
-- [[sysrev/dgraph/evidence/EVD - Equal ethics totals hid differences in ratings|EVD E-F30 · Equal ethics totals hid differences in ratings]]: Both sides used yes equally often for ethics, though their other ratings differed
+
 - [[sysrev/dgraph/evidence/EVD - Both sides marked every report valuable|EVD E-F33 · Both sides marked every report valuable]]: Both sides rated research value yes for every report
-- [[sysrev/dgraph/evidence/EVD - Participant voice ratings had equal positive totals|EVD E-F41 · Participant voice ratings had equal positive totals]]: Both sides marked participant voices yes equally often, though the other category totals differed
+
+#### Ethics ratings
+
+- [[sysrev/dgraph/evidence/EVD - CASP ethics ratings showed moderate adjusted agreement|EVD E-F9 · CASP ethics ratings showed moderate adjusted agreement]]: The ethics result tests alignment on a reporting-related item
+
+- [[sysrev/dgraph/evidence/EVD - Equal ethics totals hid differences in ratings|EVD E-F30 · Equal ethics totals hid differences in ratings]]: Both sides used yes equally often for ethics, though their other ratings differed
+
 - [[sysrev/dgraph/evidence/EVD - ChatGPT more often marked ethical approval present|EVD E-F42 · ChatGPT more often marked ethical approval present]]: Both sides mostly rated ethical approval yes
+
+#### Voice and conclusions
+
+- [[sysrev/dgraph/evidence/EVD - Participant voice ratings showed close agreement|EVD E-F20 · Participant voice ratings showed close agreement]]: The participant voices result tests whether the model and reviewers recognized the same reporting feature
+
+- [[sysrev/dgraph/evidence/EVD - Participant voice ratings had equal positive totals|EVD E-F41 · Participant voice ratings had equal positive totals]]: Both sides marked participant voices yes equally often, though the other category totals differed
+
 - [[sysrev/dgraph/evidence/EVD - Conclusion ratings nearly matched without adjusted agreement|EVD E-F43 · Conclusion ratings nearly matched without adjusted agreement]]: The model differed from the unanimous human ratings on only one conclusion item
 
 ### Refuting Evidence

@@ -145,13 +145,28 @@ o3 and GPT-4o mini appraised 10 pharmacoepidemiology research reports on APPRAIS
 
 > [!info] Caveats applying to this evidence
 
+#### Sample and reference standard
+
 - [[sysrev/dgraph/caveats/CVT - Small, selected sample|CVT V-V1 - The 10 handpicked studies may not represent the range of pharmacoepidemiology research.]]: F1 scores may change if other studies have a different mix of bias judgments
+
 - [[sysrev/dgraph/caveats/CVT - Judgment-based reference|CVT V-V2 - The reference ratings still involve expert judgment after independent review and third-party adjudication.]]: F1 scores depend on the bias classifications the experts assigned
+
+#### Input and model versions
+
 - [[sysrev/dgraph/caveats/CVT - Limited report text|CVT V-V3 - The 50,000-character input limit may have hidden relevant methods from models appraising longer reports.]]: Missing details may have changed which bias categories models could identify
+
 - [[sysrev/dgraph/caveats/CVT - Model versions change|CVT V-V4 - The benchmark applies to the model versions tested, which developers may update or replace.]]: Later versions may handle the bias categories differently
+
+#### Scoring scope
+
 - [[sysrev/dgraph/caveats/CVT - Explanations were not checked|CVT V-V5 - The benchmark checked final bias ratings, not whether the models' explanations were valid or coherent.]]: The F1 score reflects label performance, not the quality of the explanations
-- [[sysrev/dgraph/caveats/CVT - Repeatability is unknown|CVT V-V6 - The benchmark did not test whether models gave the same answers when run again with identical prompts.]]: F1 scores may change if models assign different labels on reruns
+
 - [[sysrev/dgraph/caveats/CVT - All mismatches counted equally|CVT V-V7 - Scoring penalized every mismatch equally, even when one rating was closer to the expert judgment than another.]]: F1 scores do not separate minor disagreements from more consequential ones
+
+#### Untested robustness
+
+- [[sysrev/dgraph/caveats/CVT - Repeatability is unknown|CVT V-V6 - The benchmark did not test whether models gave the same answers when run again with identical prompts.]]: F1 scores may change if models assign different labels on reruns
+
 - [[sysrev/dgraph/caveats/CVT - Prompt effects were not isolated|CVT V-V8 - The benchmark did not test what changed when parts of the three-layer prompt were altered or removed.]]: Other prompts might change how well models handle different bias categories
 
 ## Supports Claim(s)

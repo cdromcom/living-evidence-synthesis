@@ -129,11 +129,20 @@ GPT-5 zero-shot evaluated reporting completeness in 40 randomized trial research
 
 > [!info] Caveats applying to this evidence
 
+#### Data and coverage
+
 - [[sysrev/dgraph/caveats/CVT - Few distinct reports|CVT V-V1 - The corpus drew many judgments from relatively few trial reports, which may limit the variety of reporting patterns it represents.]]: GPT-5's scores may not generalize to reporting patterns absent from the test reports
-- [[sysrev/dgraph/caveats/CVT - Routine use remains untested|CVT V-V2 - The benchmark does not establish that the automated reporting checks are reliable enough for routine use.]]: The default GPT-5 result does not establish that the pipeline is ready for routine use
-- [[sysrev/dgraph/caveats/CVT - Computing demands|CVT V-V3 - Checking each report through many separate questions can make inference computationally demanding.]]: The default GPT-5 setup needs to answer separate questions for each report it checks
+
 - [[sysrev/dgraph/caveats/CVT - Older checklist versions|CVT V-V4 - The benchmark uses older reporting guidelines and does not fully cover the updated checklists.]]: GPT-5's benchmark scores do not demonstrate performance on all current checklist requirements
+
 - [[sysrev/dgraph/caveats/CVT - Figures and tables were not assessed|CVT V-V6 - The automated assessment does not read figures or tables, where trial results may be reported.]]: The default model may miss evidence that appears only in a figure or table
+
+#### Practical deployment
+
+- [[sysrev/dgraph/caveats/CVT - Routine use remains untested|CVT V-V2 - The benchmark does not establish that the automated reporting checks are reliable enough for routine use.]]: The default GPT-5 result does not establish that the pipeline is ready for routine use
+
+- [[sysrev/dgraph/caveats/CVT - Computing demands|CVT V-V3 - Checking each report through many separate questions can make inference computationally demanding.]]: The default GPT-5 setup needs to answer separate questions for each report it checks
+
 - [[sysrev/dgraph/caveats/CVT - Small gains from extra prompting|CVT V-V7 - Chain-of-thought prompting adds time and cost for little improvement in reporting judgments.]]: The default prompt incurred the time and cost of asking for explicit reasoning
 
 ## Supports Claim(s)

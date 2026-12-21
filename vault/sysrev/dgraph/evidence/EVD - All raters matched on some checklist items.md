@@ -134,12 +134,21 @@ ChatGPT-4 and DeepSeek-R1 appraised 13 orthopedic trials from KSSTA and the Jour
 
 > [!info] Caveats applying to this evidence
 
+#### Model behavior and setup
+
 - [[sysrev/dgraph/caveats/CVT - Whole-trial ratings can miss outcome differences|CVT V-V1 - Both models tended to judge risk of bias for whole trials rather than for individual outcomes as the revised checklist required.]]: Strong performance on some criteria does not establish correct outcome-level appraisal
-- [[sysrev/dgraph/caveats/CVT - The sample was narrow|CVT V-V5 - The small sample of orthopedic randomized trials limits how well the results generalize to other medical fields.]]: Criteria that were easy to appraise in orthopedic reports may not be as easy in other fields
+
 - [[sysrev/dgraph/caveats/CVT - The reasoning setup is unclear|CVT V-V6 - The study's deep-reasoning setup may not reflect how the models perform in other configurations.]]: Performance on predictable criteria may differ under another reasoning setup
-- [[sysrev/dgraph/caveats/CVT - The study did not measure workflow effects|CVT V-V8 - The study did not measure workflow outcomes such as appraisal time, resource use or user satisfaction.]]: Good performance on objective criteria does not establish time or resource savings
+
 - [[sysrev/dgraph/caveats/CVT - The results apply to the versions tested|CVT V-V9 - The findings reflect the model versions tested and may not hold as AI systems change.]]: Other versions may perform differently on predictable criteria
+
 - [[sysrev/dgraph/caveats/CVT - The study did not test repeatability|CVT V-V10 - Each model rated each report only once, so the study could not assess run-to-run reproducibility.]]: Strong agreement on some criteria does not show whether it would recur on another run
+
+#### Study scope limits
+
+- [[sysrev/dgraph/caveats/CVT - The sample was narrow|CVT V-V5 - The small sample of orthopedic randomized trials limits how well the results generalize to other medical fields.]]: Criteria that were easy to appraise in orthopedic reports may not be as easy in other fields
+
+- [[sysrev/dgraph/caveats/CVT - The study did not measure workflow effects|CVT V-V8 - The study did not measure workflow outcomes such as appraisal time, resource use or user satisfaction.]]: Good performance on objective criteria does not establish time or resource savings
 
 ## Supports Claim(s)
 

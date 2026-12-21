@@ -130,12 +130,24 @@ PubMedBERT and a structured abstract rule checked whole PubMed Central trial res
 
 > [!info] Caveats applying to this evidence
 
+#### Corpus scope
+
 - [[sysrev/dgraph/caveats/CVT - Source coverage|CVT V-V1 - PubMed Central trial publications may not represent all randomized trial publications.]]: The article benchmark may not generalize to trial publications outside PubMed Central
-- [[sysrev/dgraph/caveats/CVT - Rare checklist items|CVT V-V2 - Rarely reported checklist items had few examples in the corpus, which can limit model performance on those labels.]]: The article-level score may hide weak performance on labels with few examples
-- [[sysrev/dgraph/caveats/CVT - Presence, not adherence|CVT V-V3 - The corpus marks text related to reporting checklist items but does not judge whether reports follow the recommendations.]]: Detecting an item in a report does not establish that it meets the guideline recommendation
+
 - [[sysrev/dgraph/caveats/CVT - Trial design|CVT V-V4 - The corpus covers parallel-group intervention effectiveness trials, not trial designs that need reporting guideline extensions.]]: The article benchmark does not establish performance on trial designs that need guideline extensions
+
+#### Model evaluation limits
+
+- [[sysrev/dgraph/caveats/CVT - Rare checklist items|CVT V-V2 - Rarely reported checklist items had few examples in the corpus, which can limit model performance on those labels.]]: The article-level score may hide weak performance on labels with few examples
+
 - [[sysrev/dgraph/caveats/CVT - No external validation|CVT V-V5 - The authors tested the models only on their own curated test set, without external validation.]]: The article-level result has not been checked on an external test set
+
+#### Annotation limitations
+
+- [[sysrev/dgraph/caveats/CVT - Presence, not adherence|CVT V-V3 - The corpus marks text related to reporting checklist items but does not judge whether reports follow the recommendations.]]: Detecting an item in a report does not establish that it meets the guideline recommendation
+
 - [[sysrev/dgraph/caveats/CVT - Single annotation after reconciliation|CVT V-V7 - After the initial double annotation, only one expert labeled each remaining protocol and results pair.]]: Some reference article labels came from a single expert without a duplicate check
+
 - [[sysrev/dgraph/caveats/CVT - Selected checklist items|CVT V-V8 - The annotations omitted some broad, subjective, or rarely reported guideline items.]]: The article benchmark covers selected checklist items rather than the full guidelines
 
 ## Supports Claim(s)

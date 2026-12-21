@@ -86,21 +86,44 @@ LLMs distinguish trial bias levels better on simple categorical checks than on c
 
 > [!info] EVDs from the cited paper (drafted from the paper; verify before citing)
 
+#### RoB 1 agreement
+
 - [[sysrev/dgraph/evidence/EVD - ChatGPT o3 agreement on RoB 1 (Table 2, p. 4)|EVD E-F1 · ChatGPT o3 agreement on RoB 1 (Table 2, p. 4)]]: This agreement result provides a basic-tool baseline for the comparison
+
 - [[sysrev/dgraph/evidence/EVD - Gemini Flash 2.0 agreement on RoB 1 (Table 2, p. 4)|EVD E-F2 · Gemini Flash 2.0 agreement on RoB 1 (Table 2, p. 4)]]: This model's agreement on the basic tool helps establish the cross-tool contrast
+
 - [[sysrev/dgraph/evidence/EVD - DeepSeek v3 agreement on RoB 1 (Table 2, p. 4)|EVD E-F3 · DeepSeek v3 agreement on RoB 1 (Table 2, p. 4)]]: This finding anchors the comparison at the stronger end of basic-tool agreement
+
 - [[sysrev/dgraph/evidence/EVD - Grok 3 agreement on RoB 1 (Table 2, p. 4)|EVD E-F4 · Grok 3 agreement on RoB 1 (Table 2, p. 4)]]: This finding adds another model's basic-tool agreement to the comparison
+
+#### RoB 2 agreement
+
 - [[sysrev/dgraph/evidence/EVD - ChatGPT o3 agreement on overall RoB 2 (Table 2, p. 4)|EVD E-F5 · ChatGPT o3 agreement on overall RoB 2 (Table 2, p. 4)]]: This finding shows limited model agreement on the more contextual tool
+
 - [[sysrev/dgraph/evidence/EVD - Gemini Flash 2.0 agreement on overall RoB 2 (Table 2, p. 4)|EVD E-F6 · Gemini Flash 2.0 agreement on overall RoB 2 (Table 2, p. 4)]]: This finding shows that even the highest kappa on the contextual tool was low
+
 - [[sysrev/dgraph/evidence/EVD - DeepSeek v3 agreement on overall RoB 2 (Table 2, p. 4)|EVD E-F7 · DeepSeek v3 agreement on overall RoB 2 (Table 2, p. 4)]]: This contextual-tool agreement result can be compared with the same model's basic-tool result
+
 - [[sysrev/dgraph/evidence/EVD - Grok 3 agreement on overall RoB 2 (Table 2, p. 4)|EVD E-F8 · Grok 3 agreement on overall RoB 2 (Table 2, p. 4)]]: This finding adds another model's contextual-tool agreement to the comparison
+
+#### RoB 1 trial classification
+
 - [[sysrev/dgraph/evidence/EVD - ChatGPT o3 trial classification on RoB 1 (Table 3, p. 6)|EVD E-F17 · ChatGPT o3 trial classification on RoB 1 (Table 3, p. 6)]]: This finding measures how well the model distinguished bias levels on the basic tool
+
 - [[sysrev/dgraph/evidence/EVD - Gemini Flash 2.0 trial classification on RoB 1 (Table 3, p. 6)|EVD E-F18 · Gemini Flash 2.0 trial classification on RoB 1 (Table 3, p. 6)]]: This finding contributes another model's diagnostic results on the basic tool
+
 - [[sysrev/dgraph/evidence/EVD - DeepSeek v3 trial classification on RoB 1 (Table 3, p. 6)|EVD E-F19 · DeepSeek v3 trial classification on RoB 1 (Table 3, p. 6)]]: This finding measures the non-reasoning model's ability to separate bias levels on the basic tool
+
 - [[sysrev/dgraph/evidence/EVD - Grok 3 trial classification on RoB 1 (Table 3, p. 6)|EVD E-F20 · Grok 3 trial classification on RoB 1 (Table 3, p. 6)]]: This finding provides basic-tool diagnostic results for the cross-tool comparison
+
+#### RoB 2 trial classification
+
 - [[sysrev/dgraph/evidence/EVD - ChatGPT o3 trial classification on overall RoB 2 (Table 4, p. 6)|EVD E-F21 · ChatGPT o3 trial classification on overall RoB 2 (Table 4, p. 6)]]: This finding measures how well the model distinguished bias levels on the contextual tool
+
 - [[sysrev/dgraph/evidence/EVD - Gemini Flash 2.0 trial classification on overall RoB 2 (Table 4, p. 6)|EVD E-F22 · Gemini Flash 2.0 trial classification on overall RoB 2 (Table 4, p. 6)]]: This finding adds another model's contextual-tool diagnostic results to the comparison
+
 - [[sysrev/dgraph/evidence/EVD - DeepSeek v3 trial classification on overall RoB 2 (Table 4, p. 6)|EVD E-F23 · DeepSeek v3 trial classification on overall RoB 2 (Table 4, p. 6)]]: This finding measures the non-reasoning model's ability to separate bias levels on the contextual tool
+
 - [[sysrev/dgraph/evidence/EVD - Grok 3 trial classification on overall RoB 2 (Table 4, p. 6)|EVD E-F24 · Grok 3 trial classification on overall RoB 2 (Table 4, p. 6)]]: This finding provides contextual-tool diagnostic results for the cross-tool comparison
 
 ### Refutes Question(s)
@@ -111,13 +134,26 @@ LLMs distinguish trial bias levels better on simple categorical checks than on c
 
 > [!info] Caveats that apply to the evidence under this claim
 
+#### Reference standard and metrics
+
 - [[sysrev/dgraph/caveats/CVT - Published ratings are not error-free|CVT V-V1 - Published expert ratings may contain errors, so disagreement with them does not always mean the model is wrong.]]
-- [[sysrev/dgraph/caveats/CVT - Trials were not randomly selected|CVT V-V2 - Selecting trials alphabetically and chronologically rather than at random may limit how well the results generalize.]]
-- [[sysrev/dgraph/caveats/CVT - No specialty or publication-date comparisons|CVT V-V3 - Too few trials per subgroup prevented comparisons by clinical specialty or publication date.]]
-- [[sysrev/dgraph/caveats/CVT - Ratings may cluster by review|CVT V-V4 - Trials came from few reviews, so expert ratings for trials in the same review may be correlated.]]
+
 - [[sysrev/dgraph/caveats/CVT - Category imbalance affects kappa|CVT V-V5 - When one rating dominates, kappa can make disagreement on contextual bias assessments look worse than it is.]]
+
+#### Trial sample limitations
+
+- [[sysrev/dgraph/caveats/CVT - Trials were not randomly selected|CVT V-V2 - Selecting trials alphabetically and chronologically rather than at random may limit how well the results generalize.]]
+
+- [[sysrev/dgraph/caveats/CVT - No specialty or publication-date comparisons|CVT V-V3 - Too few trials per subgroup prevented comparisons by clinical specialty or publication date.]]
+
+- [[sysrev/dgraph/caveats/CVT - Ratings may cluster by review|CVT V-V4 - Trials came from few reviews, so expert ratings for trials in the same review may be correlated.]]
+
+#### Model-specific issues
+
 - [[sysrev/dgraph/caveats/CVT - Possible training exposure|CVT V-V6 - The models may have seen the published reference meta-analyses during training, so the benchmark may not test unseen material.]]
+
 - [[sysrev/dgraph/caveats/CVT - Models did not retrieve public protocols|CVT V-V7 - The tested models failed to retrieve public trial protocols even when prompted and given the correct registration numbers by their own search.]]
+
 - [[sysrev/dgraph/caveats/CVT - Results apply to the tested releases|CVT V-V8 - Rapid model updates limit how long these performance estimates apply.]]
 
 

@@ -59,7 +59,7 @@ export const PIPELINE_STAGES: PipelineStage[] = [
     output: "Draft EVD, QUE, CLM and CVT nodes with verified crops",
     steps: [
       { kind: "model", title: "Draft the nodes", detail: "One model drafts; another checks details. A model never checks its own work.", by: ["Sol", "Gemini 4 Neon"] },
-      { kind: "person", title: "Group long lists", detail: "A model proposes two to six subtype headings for each list of six or more linked nodes; a person approves them before they are applied. Nothing is reworded or dropped.", by: ["Sonnet 5.5", "group_lists.py", "JP"] },
+      { kind: "person", title: "Group long lists", detail: "A model proposes two to six subtype headings for each list of six or more linked nodes; a person approves them before they are applied. Nothing is reworded or dropped.", by: ["Opus 5.5", "group_lists.py", "JP"] },
       { kind: "tool", title: "Crop the source", detail: "The whole quote, table or figure with its caption, highlighted by node type.", by: ["PyMuPDF", "pdftoppm"] },
       { kind: "model", title: "Crop QA", detail: "Every crop is checked; a failed crop is redone up to twice, then flagged.", by: ["Sol", "Sonnet 5.5"] },
       { kind: "tool", title: "Automatic audits", detail: "Quotes verbatim, numbers on the PICOST card, printed page map, links.", by: ["verbatim_audit.py", "check_links.py", "pdf_pages.py"] },

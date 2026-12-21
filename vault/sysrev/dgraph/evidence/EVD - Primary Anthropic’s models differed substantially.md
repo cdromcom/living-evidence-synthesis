@@ -129,13 +129,28 @@ Claude-sonnet-4.6 and Claude-haiku-4.5 appraised 10 pharmacoepidemiology researc
 
 > [!info] Caveats applying to this evidence
 
+#### Study sample and reference
+
 - [[sysrev/dgraph/caveats/CVT - Small, selected sample|CVT V-V1 - The 10 handpicked studies may not represent the range of pharmacoepidemiology research.]]: The sampled reports may not cover the full range of appraisal cases
+
 - [[sysrev/dgraph/caveats/CVT - Judgment-based reference|CVT V-V2 - The reference ratings still involve expert judgment after independent review and third-party adjudication.]]: Some apparent model errors may reflect a debatable reference rating
+
+#### Model and input constraints
+
 - [[sysrev/dgraph/caveats/CVT - Limited report text|CVT V-V3 - The 50,000-character input limit may have hidden relevant methods from models appraising longer reports.]]: Some classification errors may reflect methods details the model never saw
+
 - [[sysrev/dgraph/caveats/CVT - Model versions change|CVT V-V4 - The benchmark applies to the model versions tested, which developers may update or replace.]]: A later model version may make different classification errors
+
+#### Scoring scope
+
 - [[sysrev/dgraph/caveats/CVT - Explanations were not checked|CVT V-V5 - The benchmark checked final bias ratings, not whether the models' explanations were valid or coherent.]]: The classification results do not show whether the explanations justify the ratings
-- [[sysrev/dgraph/caveats/CVT - Repeatability is unknown|CVT V-V6 - The benchmark did not test whether models gave the same answers when run again with identical prompts.]]: The benchmark does not show whether the same classification pattern recurs
+
 - [[sysrev/dgraph/caveats/CVT - All mismatches counted equally|CVT V-V7 - Scoring penalized every mismatch equally, even when one rating was closer to the expert judgment than another.]]: The scoring treats cautious and opposing misclassifications alike
+
+#### Untested robustness
+
+- [[sysrev/dgraph/caveats/CVT - Repeatability is unknown|CVT V-V6 - The benchmark did not test whether models gave the same answers when run again with identical prompts.]]: The benchmark does not show whether the same classification pattern recurs
+
 - [[sysrev/dgraph/caveats/CVT - Prompt effects were not isolated|CVT V-V8 - The benchmark did not test what changed when parts of the three-layer prompt were altered or removed.]]: The result does not show which parts of the prompt affected classifications
 
 ## Refutes Claim(s)

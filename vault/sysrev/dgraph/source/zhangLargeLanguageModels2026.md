@@ -221,16 +221,15 @@ cvtNodes:
 
 ### 📊 Evidence
 
+#### Metric-dependent results
+
 - [[sysrev/dgraph/evidence/EVD - Overall scores depended on the metric|EVD E-F1 · Overall scores depended on the metric]]
 
-- **Model and human scores tracked across criteria.** Primary evidence. The abstract reports a correlation of 0.71 for accuracy and 0.97 for F1 between models and reviewers across mediation criteria (Abstract, p. 1). The extracted figure value for F1 differs from the abstract and is not yet confirmed by a human (Figure 2, p. 7). These correlations compare scores across criteria, not agreement on individual reports.
+- [[sysrev/dgraph/evidence/EVD - High accuracy hid missed linearity tests|EVD E-F8 · High accuracy hid missed linearity tests]]
 
-> [!grounding]- Grounding screenshot: Figure 2, p. 7
-> **Caption:** Average human reviewer performance versus advanced reasoning LLMs (GPT-5 and GPT-o3), measured by accuracy (left) and F1 (right).
->
-> **Source:** Zhang et al. 2026, Figure 2, p. 7.
->
-> ![[zhangLargeLanguageModels2026-src-figure2-p7.png]]
+- [[sysrev/dgraph/evidence/EVD - Confidence rankings lagged binary randomization judgments|EVD E-F18 · Confidence rankings lagged binary randomization judgments]]
+
+#### Design items models handled
 
 - [[sysrev/dgraph/evidence/EVD - Models came close on exposure randomization|EVD E-F3 · Models came close on exposure randomization]]
 
@@ -256,27 +255,38 @@ cvtNodes:
 
 - [[sysrev/dgraph/evidence/EVD - Baseline adjustment was easier to identify|EVD E-F5 · Baseline adjustment was easier to identify]]
 
-- **Covariate checks still showed a gap.** Primary evidence. On covariate inclusion in the exposure–mediator, exposure–outcome, and mediator–outcome models, GPT-5 and GPT-o3 reached 0.77–0.82 accuracy (Figure 3, p. 12). The top reviewer reached 0.95–0.97 accuracy on those same checks (Figure 3, p. 12).
+#### Difficult analysis checks
 
 - [[sysrev/dgraph/evidence/EVD - Models overcalled adjustment for post-exposure variables|EVD E-F7 · Models overcalled adjustment for post-exposure variables]]
 
-- [[sysrev/dgraph/evidence/EVD - High accuracy hid missed linearity tests|EVD E-F8 · High accuracy hid missed linearity tests]]
+- [[sysrev/dgraph/evidence/EVD - Assumption and sensitivity checks remained difficult|EVD E-F11 · Assumption and sensitivity checks remained difficult]]
+
+#### Human reviewer comparison
 
 - [[sysrev/dgraph/evidence/EVD - Interaction checks favored the top reviewer|EVD E-F9 · Interaction checks favored the top reviewer]]
 
-- **Detailed prompts helped identify causal methods.** Primary evidence. For detecting use of formal causal mediation methods, the detailed prompt raised F1 from 0.48 to 0.78 for GPT-5 (Figure 4, p. 13). It raised F1 from 0.19 to 0.54 for GPT-o3 on the same task, versus 1.00 for the top reviewer (Figure 4, p. 13).
+- [[sysrev/dgraph/evidence/EVD - Human performance varied across assigned reports|EVD E-F14 · Human performance varied across assigned reports]]
 
-- [[sysrev/dgraph/evidence/EVD - Assumption and sensitivity checks remained difficult|EVD E-F11 · Assumption and sensitivity checks remained difficult]]
+#### More findings
+
+- **Model and human scores tracked across criteria.** Primary evidence. The abstract reports a correlation of 0.71 for accuracy and 0.97 for F1 between models and reviewers across mediation criteria (Abstract, p. 1). The extracted figure value for F1 differs from the abstract and is not yet confirmed by a human (Figure 2, p. 7). These correlations compare scores across criteria, not agreement on individual reports.
+
+> [!grounding]- Grounding screenshot: Figure 2, p. 7
+> **Caption:** Average human reviewer performance versus advanced reasoning LLMs (GPT-5 and GPT-o3), measured by accuracy (left) and F1 (right).
+>
+> **Source:** Zhang et al. 2026, Figure 2, p. 7.
+>
+> ![[zhangLargeLanguageModels2026-src-figure2-p7.png]]
+
+- **Covariate checks still showed a gap.** Primary evidence. On covariate inclusion in the exposure–mediator, exposure–outcome, and mediator–outcome models, GPT-5 and GPT-o3 reached 0.77–0.82 accuracy (Figure 3, p. 12). The top reviewer reached 0.95–0.97 accuracy on those same checks (Figure 3, p. 12).
+
+- **Detailed prompts helped identify causal methods.** Primary evidence. For detecting use of formal causal mediation methods, the detailed prompt raised F1 from 0.48 to 0.78 for GPT-5 (Figure 4, p. 13). It raised F1 from 0.19 to 0.54 for GPT-o3 on the same task, versus 1.00 for the top reviewer (Figure 4, p. 13).
 
 - **Other model families showed similar patterns.** Primary evidence. Claude Sonnet 4 and Gemini 2.5 showed accuracy close to GPT-5 and GPT-o3 on most mediation checks using the same reports and reference labels (Appendix A3, p. 26).
 
 - **Keywords sometimes outweighed the study design.** Primary evidence from examples. Models credited temporal ordering where a report said the measures were taken together, and credited causal sensitivity analysis where authors only changed subgroup cutoffs. The inspection did not report how often each error occurred.
 
-- [[sysrev/dgraph/evidence/EVD - Human performance varied across assigned reports|EVD E-F14 · Human performance varied across assigned reports]]
-
 - **Longer reports appeared among lower scores.** Secondary evidence. The highest-accuracy fifth averaged 623 words, versus 3,089 words in the lowest-accuracy fifth, with p < 0.001 (Paper Characteristics and Model Error Analysis, p. 9). This comparison shows an association, not that length caused the errors.
-
-- [[sysrev/dgraph/evidence/EVD - Confidence rankings lagged binary randomization judgments|EVD E-F18 · Confidence rankings lagged binary randomization judgments]]
 
 ### 💡 Claims
 
@@ -288,22 +298,29 @@ cvtNodes:
 
 ### 🛑 Caveats
 
+#### Scope and generalizability
+
 - [[sysrev/dgraph/caveats/CVT - Narrow research domain|CVT V-V1 - The benchmark covered mediation analysis in psychiatry and psychology, so the results may not generalize to other methods.]]
 
 - [[sysrev/dgraph/caveats/CVT - Binary labels are not full appraisals|CVT V-V2 - The benchmark scored yes-or-no labels and did not test open-ended methods appraisals.]]
 
+#### Reference label limits
+
 - [[sysrev/dgraph/caveats/CVT - Expert consensus may be hard to obtain|CVT V-V3 - The comparison required expert consensus labels, which are rarely available in routine methods reviews.]]
-
-- [[sysrev/dgraph/caveats/CVT - Rare positives can inflate accuracy|CVT V-V4 - Rare positive cases can make accuracy look high even when models miss most of them.]]
-
-- [[sysrev/dgraph/caveats/CVT - Unequal repetition across models|CVT V-V5 - GPT-5 results came from single runs rather than averages across repeated runs like the other models.]]
-
-- [[sysrev/dgraph/caveats/CVT - No human confidence rankings|CVT V-V6 - Reviewers gave no continuous confidence scores, so their judgments could not be compared with models using AUC or PR-AUC.]]
 
 - [[sysrev/dgraph/caveats/CVT - The human comparison was not independent|CVT V-V7 - The reconciled reference labels could miss a problem if both reviewers overlooked it.]]
 
-- [[sysrev/dgraph/caveats/CVT - Model comparisons do not isolate reasoning|CVT V-V8 - The benchmark did not isolate whether reasoning architecture itself improved methods appraisal.]]
+#### Metric limitations
 
+- [[sysrev/dgraph/caveats/CVT - Rare positives can inflate accuracy|CVT V-V4 - Rare positive cases can make accuracy look high even when models miss most of them.]]
+
+- [[sysrev/dgraph/caveats/CVT - No human confidence rankings|CVT V-V6 - Reviewers gave no continuous confidence scores, so their judgments could not be compared with models using AUC or PR-AUC.]]
+
+#### Model comparison design
+
+- [[sysrev/dgraph/caveats/CVT - Unequal repetition across models|CVT V-V5 - GPT-5 results came from single runs rather than averages across repeated runs like the other models.]]
+
+- [[sysrev/dgraph/caveats/CVT - Model comparisons do not isolate reasoning|CVT V-V8 - The benchmark did not isolate whether reasoning architecture itself improved methods appraisal.]]
 
 ## Quality signals
 

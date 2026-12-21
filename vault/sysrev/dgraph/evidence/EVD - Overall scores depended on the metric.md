@@ -121,12 +121,24 @@ GPT-5 and GPT-o3 appraised 180 mediation research reports from psychiatry and ps
 
 > [!info] Caveats applying to this evidence
 
+#### Scope and generalizability
+
 - [[sysrev/dgraph/caveats/CVT - Narrow research domain|CVT V-V1 - The benchmark covered mediation analysis in psychiatry and psychology, so the results may not generalize to other methods.]]: The overall comparison does not establish performance in other methodological domains
+
 - [[sysrev/dgraph/caveats/CVT - Binary labels are not full appraisals|CVT V-V2 - The benchmark scored yes-or-no labels and did not test open-ended methods appraisals.]]: The overall scores measure label agreement, not the quality of a written appraisal
+
+#### Reference label issues
+
 - [[sysrev/dgraph/caveats/CVT - Expert consensus may be hard to obtain|CVT V-V3 - The comparison required expert consensus labels, which are rarely available in routine methods reviews.]]: Repeating the overall comparison requires a reference standard that routine review may lack
-- [[sysrev/dgraph/caveats/CVT - Rare positives can inflate accuracy|CVT V-V4 - Rare positive cases can make accuracy look high even when models miss most of them.]]: Overall accuracy can be driven by correct predictions of the common class
-- [[sysrev/dgraph/caveats/CVT - Unequal repetition across models|CVT V-V5 - GPT-5 results came from single runs rather than averages across repeated runs like the other models.]]: The models’ overall scores were not based on the same amount of repetition
+
 - [[sysrev/dgraph/caveats/CVT - The human comparison was not independent|CVT V-V7 - The reconciled reference labels could miss a problem if both reviewers overlooked it.]]: Model and human accuracy both depend on the consensus not overlooking problems
+
+#### Evaluation design limits
+
+- [[sysrev/dgraph/caveats/CVT - Rare positives can inflate accuracy|CVT V-V4 - Rare positive cases can make accuracy look high even when models miss most of them.]]: Overall accuracy can be driven by correct predictions of the common class
+
+- [[sysrev/dgraph/caveats/CVT - Unequal repetition across models|CVT V-V5 - GPT-5 results came from single runs rather than averages across repeated runs like the other models.]]: The models’ overall scores were not based on the same amount of repetition
+
 - [[sysrev/dgraph/caveats/CVT - Model comparisons do not isolate reasoning|CVT V-V8 - The benchmark did not isolate whether reasoning architecture itself improved methods appraisal.]]: Overall differences between models cannot be attributed to their reasoning architectures alone
 
 ## Supports Claim(s)

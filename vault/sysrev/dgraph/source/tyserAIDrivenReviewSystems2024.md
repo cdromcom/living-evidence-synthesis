@@ -164,17 +164,21 @@ cvtNodes:
 
 ### ❓ Questions
 
+#### LLMs as reviewers
+
 - [[sysrev/dgraph/questions/QUE - How do LLM-generated peer reviews compare to human-generated peer reviews in quality|QUE Q-Q1 - How do LLM-generated peer reviews compare to human-generated peer reviews in quality]]
-
-- [[sysrev/dgraph/questions/QUE - How closely do LLMs agree with human evaluators when ranking peer reviews|QUE Q-Q2 - How closely do LLMs agree with human evaluators when ranking peer reviews]]
-
-- [[sysrev/dgraph/questions/QUE - How well can LLMs predict which of two LLM-generated reviews people will prefer|QUE Q-Q3 - How well can LLMs predict which of two LLM-generated reviews people will prefer]]
 
 - [[sysrev/dgraph/questions/QUE - How well can LLMs identify errors in research reports|QUE Q-Q4 - How well can LLMs identify errors in research reports]]
 
 - [[sysrev/dgraph/questions/QUE - How closely do LLM review scores match human review scores|QUE Q-Q5 - How closely do LLM review scores match human review scores]]
 
 - [[sysrev/dgraph/questions/QUE - How well can LLMs review research reports|QUE Q-Q6 - How well can LLMs review research reports]]
+
+#### LLMs evaluating reviews
+
+- [[sysrev/dgraph/questions/QUE - How closely do LLMs agree with human evaluators when ranking peer reviews|QUE Q-Q2 - How closely do LLMs agree with human evaluators when ranking peer reviews]]
+
+- [[sysrev/dgraph/questions/QUE - How well can LLMs predict which of two LLM-generated reviews people will prefer|QUE Q-Q3 - How well can LLMs predict which of two LLM-generated reviews people will prefer]]
 
 ### 🔬 Methods
 
@@ -264,6 +268,8 @@ cvtNodes:
 
 ### 📊 Evidence
 
+#### Rankings and preferences
+
 - [[sysrev/dgraph/evidence/EVD - Experts ranked GPT-4 Turbo first overall|EVD E-F1 · Experts ranked GPT-4 Turbo first overall]]
 
 > [!grounding]- Grounding screenshot: Table 1, p. 5
@@ -299,6 +305,8 @@ cvtNodes:
 >
 > ![[tyserAIDrivenReviewSystems2024-src-figure5-p5.png]]
 
+#### Scores and confidence
+
 - [[sysrev/dgraph/evidence/EVD - Venue documents moved scores toward human ratings|EVD E-F5 · Venue documents moved scores toward human ratings]]
 
 > [!grounding]- Grounding screenshot: Figure 14, p. 13
@@ -321,6 +329,23 @@ cvtNodes:
 >
 > ![[tyserAIDrivenReviewSystems2024-src-figure31-p36.png]]
 
+- [[sysrev/dgraph/evidence/EVD - Model scores disagreed more often toward rejection|EVD E-F12 · Model scores disagreed more often toward rejection]]
+
+- [[sysrev/dgraph/evidence/EVD - Prompt changes did not remove higher model confidence|EVD E-F6 · Prompt changes did not remove higher model confidence]]
+
+- [[sysrev/dgraph/evidence/EVD - The fully prompted model rated novelty higher|EVD E-F8 · The fully prompted model rated novelty higher]]
+
+> [!grounding]- Grounding screenshot: Figure 30, p. 36
+> **Caption:** Comparison of score distributions of human reviews and GPT-4 with all documents (P5) for correctness, technical and empirical novelty, and significance.
+>
+> **Cited by:** E-F8
+>
+> **Source:** Tyser et al. 2024, Figure 30, p. 36.
+>
+> ![[tyserAIDrivenReviewSystems2024-src-figure30-p36.png]]
+
+#### Review quality dimensions
+
 - [[sysrev/dgraph/evidence/EVD - Judges differed on which reviews explained scores better|EVD E-F9 · Judges differed on which reviews explained scores better]]
 
 > [!grounding]- Grounding screenshot: Table 5, p. 14
@@ -336,24 +361,11 @@ cvtNodes:
 
 - [[sysrev/dgraph/evidence/EVD - Judges differed on which reviews were more specific|EVD E-F11 · Judges differed on which reviews were more specific]]
 
-- [[sysrev/dgraph/evidence/EVD - Model scores disagreed more often toward rejection|EVD E-F12 · Model scores disagreed more often toward rejection]]
+#### Content overlap and errors
 
 - [[sysrev/dgraph/evidence/EVD - Overclaiming drew larger penalties than technical errors|EVD E-F13 · Overclaiming drew larger penalties than technical errors]]
 
 - [[sysrev/dgraph/evidence/EVD - The model found more shared points with humans|EVD E-F15 · The model found more shared points with humans]]
-
-- [[sysrev/dgraph/evidence/EVD - Prompt changes did not remove higher model confidence|EVD E-F6 · Prompt changes did not remove higher model confidence]]
-
-- [[sysrev/dgraph/evidence/EVD - The fully prompted model rated novelty higher|EVD E-F8 · The fully prompted model rated novelty higher]]
-
-> [!grounding]- Grounding screenshot: Figure 30, p. 36
-> **Caption:** Comparison of score distributions of human reviews and GPT-4 with all documents (P5) for correctness, technical and empirical novelty, and significance.
->
-> **Cited by:** E-F8
->
-> **Source:** Tyser et al. 2024, Figure 30, p. 36.
->
-> ![[tyserAIDrivenReviewSystems2024-src-figure30-p36.png]]
 
 - [[sysrev/dgraph/evidence/EVD - The model spotted a flipped inequality|EVD E-F14 · The model spotted a flipped inequality]]
 
@@ -371,17 +383,23 @@ cvtNodes:
 
 ### 🛑 Caveats
 
+#### Generalization and upkeep
+
 - [[sysrev/dgraph/caveats/CVT - Venue guidance needs upkeep|CVT V-V1 - The venue documents used to bring LLM review scores closer to human scores need yearly updates.]]
 
 - [[sysrev/dgraph/caveats/CVT - Preferences depend on the judge|CVT V-V2 - Predictions of which review people will prefer may not generalize because different people can prefer different reviews.]]
 
+#### LLM evaluator biases
+
 - [[sysrev/dgraph/caveats/CVT - Order and length can sway judges|CVT V-V3 - LLM evaluators can favor the first option or a longer review regardless of quality.]]
+
+- [[sysrev/dgraph/caveats/CVT - Model-only review introduces further risks|CVT V-V7 - Relying on LLMs alone for peer review risks bias against some user groups, favoritism toward outputs from similar models, and false or fabricated information.]]
+
+#### GPT-4 review shortcomings
 
 - [[sysrev/dgraph/caveats/CVT - Error detection varied by report|CVT V-V4 - GPT-4 often gave high confidence scores despite uneven error detection across papers and a tendency to miss ethical concerns and technical errors.]]
 
 - [[sysrev/dgraph/caveats/CVT - Calibration did not fix confidence|CVT V-V5 - Even with all venue documents, GPT-4 gave higher confidence ratings more often than human reviewers did.]]
-
-- [[sysrev/dgraph/caveats/CVT - Model-only review introduces further risks|CVT V-V7 - Relying on LLMs alone for peer review risks bias against some user groups, favoritism toward outputs from similar models, and false or fabricated information.]]
 
 - [[sysrev/dgraph/caveats/CVT - Missing research norms were harder to spot|CVT V-V8 - GPT-4 struggled to identify when authors had not followed expected scientific norms.]]
 

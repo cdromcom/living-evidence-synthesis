@@ -119,6 +119,7 @@ if (/\bitalic\b/.test(plot) || /<i>/.test(plot)) fail("No italic titles", "Claim
 if (!/<tbody aria-hidden>/.test(plot)) fail("Axis below the rule", "the synthesis plot's scale is no longer in its own body under the bottom rule");
 const css = code("app/globals.css");
 if (!/\.plot-media \.media-scroll \{ overflow: visible; \}/.test(css)) fail("No scrolling in Weighted Evidence", "globals.css lost `.plot-media .media-scroll { overflow: visible; }`");
+if (!/\.prose-node \.cite \{[^}]*color: inherit;/s.test(css)) fail("Superscript colour", "the .cite superscript markers are no longer the colour of the text around them");
 if (!/\.media-overlay \{[^}]*background: var\(--color-paper\)/s.test(css)) fail("Solid full screen", ".media-overlay background is not var(--color-paper)");
 if (!/layout"\) \?\? "none"/.test(code("components/NodeArticle.tsx"))) fail("One column", "NodeArticle.tsx no longer defaults to one column");
 if (!/whitespace-nowrap/.test(code("components/LinkedNodes.tsx"))) fail("Rail icons", "LinkedNodes.tsx no longer joins the relation icon to the last word");

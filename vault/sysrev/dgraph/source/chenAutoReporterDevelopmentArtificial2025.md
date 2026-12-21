@@ -214,9 +214,17 @@ cvtNodes:
 
 ### 📊 Evidence
 
+#### Reporting guideline checks
+
 - [[sysrev/dgraph/evidence/EVD - Primary CONSORT results depended on the metric|EVD E-F4 · Primary: CONSORT results depended on the metric]]
 
 - [[sysrev/dgraph/evidence/EVD - Primary o3-mini led on SPIRIT protocol checks|EVD E-F6 · Primary: o3-mini led on SPIRIT protocol checks]]
+
+- [[sysrev/dgraph/evidence/EVD - Secondary Retrieval did not improve CONSORT validation|EVD E-F1 · Secondary: Retrieval did not improve CONSORT validation]]
+
+- [[sysrev/dgraph/evidence/EVD - Secondary The paper compares models, not splits|EVD E-F3 · Secondary: The paper compares models, not splits]]
+
+#### BenchReport evaluation
 
 - [[sysrev/dgraph/evidence/EVD - Primary BenchReport ratings largely matched human judgments|EVD E-F8 · Primary: BenchReport ratings largely matched human judgments]]
 
@@ -231,11 +239,9 @@ cvtNodes:
 >
 > ![[chenAutoReporterDevelopmentArtificial2025-src-table2-p14.png]]
 
+#### More findings
+
 - **Primary: The tool scored its own revision pilot.** AutoReporter rated mean PRISMA adherence at 73.10% before revisions and rated all 10 reviews at 100% afterward<span class="cite" data-cite="Section Results, p. 5">14</span>. The paper reports no independent human rating of the revised reports.
-
-- [[sysrev/dgraph/evidence/EVD - Secondary Retrieval did not improve CONSORT validation|EVD E-F1 · Secondary: Retrieval did not improve CONSORT validation]]
-
-- [[sysrev/dgraph/evidence/EVD - Secondary The paper compares models, not splits|EVD E-F3 · Secondary: The paper compares models, not splits]]
 
 - **Secondary: o3-mini cost less than o1.** Per CONSORT report, o3-mini averaged 617.259 seconds and US$0.676, compared with 868.741 seconds and US$5.721 for o1<span class="cite" data-cite="Table 1, p. 12">15</span>. Per SPIRIT protocol, o3-mini averaged 544.512 seconds and US$0.653, compared with 884.151 seconds and US$5.710 for o1<span class="cite" data-cite="Table 1, p. 13">16</span>.
 

@@ -238,6 +238,8 @@ cvtNodes:
 
 ### 📊 Evidence
 
+#### Extraction accuracy
+
 - [[sysrev/dgraph/evidence/EVD - Claude had the highest claim F1|EVD E-F1 · Claude had the highest claim F1]]
 
 - [[sysrev/dgraph/evidence/EVD - Evidence matched human annotations less well|EVD E-F2 · Evidence matched human annotations less well]]
@@ -252,6 +254,8 @@ cvtNodes:
 > **Source:** Javaji et al. 2025, Figure 3, p. 2360.
 >
 > ![[javajiCanAIValidate2025-src-figure3-p6.png]]
+
+#### Model selection behavior
 
 - [[sysrev/dgraph/evidence/EVD - Some model links spanned long distances|EVD E-F4 · Some model links spanned long distances]]
 
@@ -273,12 +277,6 @@ cvtNodes:
 >
 > ![[javajiCanAIValidate2025-src-figure4-p6.png]]
 
-- [[sysrev/dgraph/evidence/EVD - One-by-One produced more pairs than Single-Pass|EVD E-F5 · One-by-One produced more pairs than Single-Pass]]
-
-- [[sysrev/dgraph/evidence/EVD - One-by-One kept recall steadier across lengths|EVD E-F6 · One-by-One kept recall steadier across lengths]]
-
-- **Claude emphasized comparisons more than humans.** Primary result. Comparative claims made up 37.3% of Claude’s Single-Pass selections versus 23.6% of human selections<span class="cite" data-cite="Table 3, p. 2362">42</span>. Methodological claims made up 19.7% of Claude’s selections in that run versus 42.1% of human selections<span class="cite" data-cite="Table 3, p. 2362">43</span>.
-
 - [[sysrev/dgraph/evidence/EVD - Models selected less of the authors’ interpretation|EVD E-F8 · Models selected less of the authors’ interpretation]]
 
 > [!grounding]- Grounding screenshot: Table 5, p. 2377
@@ -290,23 +288,39 @@ cvtNodes:
 >
 > ![[javajiCanAIValidate2025-src-table5-p23.png]]
 
-- **Annotators agreed more on claims than evidence.** Secondary result. On 30 double-annotated reports, agreement between human annotators was 0.66 for claim sentences and 0.30 for evidence sentences, using Cohen’s kappa<span class="cite" data-cite="Appendix B.3, p. 2372">44</span>. Cohen’s kappa measures agreement after accounting for chance.
+#### Prompting strategy comparison
+
+- [[sysrev/dgraph/evidence/EVD - One-by-One produced more pairs than Single-Pass|EVD E-F5 · One-by-One produced more pairs than Single-Pass]]
+
+- [[sysrev/dgraph/evidence/EVD - One-by-One kept recall steadier across lengths|EVD E-F6 · One-by-One kept recall steadier across lengths]]
 
 - [[sysrev/dgraph/evidence/EVD - Single-Pass usually took less time|EVD E-F11 · Single-Pass usually took less time]]
 
+#### More findings
+
+- **Claude emphasized comparisons more than humans.** Primary result. Comparative claims made up 37.3% of Claude’s Single-Pass selections versus 23.6% of human selections<span class="cite" data-cite="Table 3, p. 2362">42</span>. Methodological claims made up 19.7% of Claude’s selections in that run versus 42.1% of human selections<span class="cite" data-cite="Table 3, p. 2362">43</span>.
+
+- **Annotators agreed more on claims than evidence.** Secondary result. On 30 double-annotated reports, agreement between human annotators was 0.66 for claim sentences and 0.30 for evidence sentences, using Cohen’s kappa<span class="cite" data-cite="Appendix B.3, p. 2372">44</span>. Cohen’s kappa measures agreement after accounting for chance.
+
 ### 💡 Claims
+
+#### Recall-precision tradeoff
 
 - [[sysrev/dgraph/claims/CLM - LLMs that find more evidence also propose plausible links that do not support the claim|CLM C-C1a - LLMs that find more evidence also propose plausible links that do not support the claim.]]
 
-- [[sysrev/dgraph/claims/CLM - Smaller LLMs and single-pass prompts can miss evidence far from the claims it supports|CLM C-C1b - Smaller LLMs and single-pass prompts can miss evidence far from the claims it supports.]]
-
-- [[sysrev/dgraph/claims/CLM - LLMs identify clearly stated claims more precisely than they identify supporting evidence|CLM C-C2a - LLMs identify clearly stated claims more precisely than they identify supporting evidence.]]
-
 - [[sysrev/dgraph/claims/CLM - LLMs make more incorrect selections when they try to retrieve more scattered evidence|CLM C-C2b - LLMs make more incorrect selections when they try to retrieve more scattered evidence.]]
+
+#### Model and prompt effects
+
+- [[sysrev/dgraph/claims/CLM - Smaller LLMs and single-pass prompts can miss evidence far from the claims it supports|CLM C-C1b - Smaller LLMs and single-pass prompts can miss evidence far from the claims it supports.]]
 
 - [[sysrev/dgraph/claims/CLM - Prompting strategies trade speed for output quality when LLMs trace claims to evidence|CLM C-C3a - Prompting strategies trade speed for output quality when LLMs trace claims to evidence.]]
 
 - [[sysrev/dgraph/claims/CLM - Proprietary LLMs are generally more consistent than open-source LLMs at tracing claims to evidence|CLM C-C3b - Proprietary LLMs are generally more consistent than open-source LLMs at tracing claims to evidence.]]
+
+#### Task difficulty differences
+
+- [[sysrev/dgraph/claims/CLM - LLMs identify clearly stated claims more precisely than they identify supporting evidence|CLM C-C2a - LLMs identify clearly stated claims more precisely than they identify supporting evidence.]]
 
 - [[sysrev/dgraph/claims/CLM - LLMs can pull isolated facts from research reports|CLM C-C4a - LLMs can pull isolated facts from research reports.]]
 
@@ -314,20 +328,27 @@ cvtNodes:
 
 ### 🛑 Caveats
 
+#### Limited study scope
+
 - [[sysrev/dgraph/caveats/CVT - Narrow selection of reports|CVT V-V1 - The benchmark mainly used recent, short reports in artificial intelligence and machine learning that were not math-intensive, limiting generalizability.]]
 
 - [[sysrev/dgraph/caveats/CVT - No specialized reasoning architectures|CVT V-V2 - The study did not test architectures designed specifically for reasoning across long research reports.]]
+
+#### Annotation and judging bias
 
 - [[sysrev/dgraph/caveats/CVT - Human evidence labels varied|CVT V-V3 - Human raters often marked different supporting sentences, making the evidence reference less reliable.]]
 
 - [[sysrev/dgraph/caveats/CVT - A tested model also categorized outputs|CVT V-V4 - One of the evaluated models, Claude 3.5 Sonnet, also categorized the outputs used in the qualitative comparisons.]]
 
+#### Measurement gaps
+
 - [[sysrev/dgraph/caveats/CVT - Timing includes service delays|CVT V-V5 - Gemini's measured runtime included delays from the API and rate limiting.]]
 
 - [[sysrev/dgraph/caveats/CVT - Incomplete sentence-distance comparison|CVT V-V6 - The sentence distance analysis omitted One-by-One prompting for Gemini and Ministral.]]
 
-- **No separate score for support judgments.** The prompts asked whether the evidence justified each conclusion, but the paper did not report how often those judgments were correct.
+#### More findings
 
+- **No separate score for support judgments.** The prompts asked whether the evidence justified each conclusion, but the paper did not report how often those judgments were correct.
 
 ## Quality signals
 

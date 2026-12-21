@@ -117,12 +117,24 @@ ChatGPT-4 appraised health intervention trials with RoB 2.0 and an optimized pro
 
 > [!info] Caveats applying to this evidence
 
+#### Reference standard reliability
+
 - [[sysrev/dgraph/caveats/CVT - Agreement is not accuracy|CVT V-V1 - Even experienced human reviewers can disagree when applying RoB 2.0, so agreement with the reference is not a pure measure of model accuracy.]]: Human disagreement limits what the model's agreement with the reference tells us about accuracy
-- [[sysrev/dgraph/caveats/CVT - The guidance may have exceeded the model’s memory|CVT V-V2 - The model's limited memory may have prevented it from processing the full RoB 2.0 guidance.]]: The observed agreement may partly reflect incomplete access to the tool's guidance in the tested setup
-- [[sysrev/dgraph/caveats/CVT - The sample covered one trial design and language|CVT V-V4 - The study included only English-language parallel randomized trials, so its results may not generalize to other languages or trial designs.]]: The agreement estimate comes from English-language parallel trials only
+
 - [[sysrev/dgraph/caveats/CVT - The reference ratings can be wrong|CVT V-V5 - Cochrane reviewers can misapply RoB 2.0 guidance, so a disagreement does not necessarily mean the model was wrong.]]: Some mismatches may reflect errors in the reviewer ratings rather than errors by the model
+
+#### Model technical constraints
+
+- [[sysrev/dgraph/caveats/CVT - The guidance may have exceeded the model’s memory|CVT V-V2 - The model's limited memory may have prevented it from processing the full RoB 2.0 guidance.]]: The observed agreement may partly reflect incomplete access to the tool's guidance in the tested setup
+
 - [[sysrev/dgraph/caveats/CVT - Model updates and repeated runs may change results|CVT V-V6 - Model updates and variation between responses may make the observed performance hard to reproduce.]]: The agreement estimate may differ on reruns or with later model versions
+
+#### Study scope and analysis
+
+- [[sysrev/dgraph/caveats/CVT - The sample covered one trial design and language|CVT V-V4 - The study included only English-language parallel randomized trials, so its results may not generalize to other languages or trial designs.]]: The agreement estimate comes from English-language parallel trials only
+
 - [[sysrev/dgraph/caveats/CVT - Other prompts may behave differently|CVT V-V7 - The study tested only the minimal, maximal, and optimized prompts, so other ways of prompting may produce different agreement.]]: The estimate does not establish how well prompting methods outside those tested would work
+
 - [[sysrev/dgraph/caveats/CVT - The authors changed the clustering analysis|CVT V-V11 - Too few trials per review prevented the planned meta-analysis of agreement, so the authors instead adjusted the variance for clustering.]]: The uncertainty around agreement uses a clustering adjustment rather than the planned review-level meta-analysis
 
 ## Supports Claim(s)

@@ -86,11 +86,22 @@ LLMs can assist with trial risk-of-bias appraisal but should not replace human r
 
 > [!info] EVDs from the cited paper (drafted from the paper; verify before citing)
 
+#### DeepSeek-R1 agreement
+
 - [[sysrev/dgraph/evidence/EVD - DeepSeek-R1 matched more binary domain ratings|EVD E-F3 · DeepSeek-R1 matched more binary domain ratings]]: DeepSeek-R1's binary performance shows that it can carry out an initial risk appraisal
-- [[sysrev/dgraph/evidence/EVD - ChatGPT-5 matched more ratings but missed more risks|EVD E-F4 · ChatGPT-5 matched more ratings but missed more risks]]: ChatGPT-5's binary performance shows that it can carry out an initial risk appraisal
+
 - [[sysrev/dgraph/evidence/EVD - DeepSeek-R1 improved across the full rating scale|EVD E-F7 · DeepSeek-R1 improved across the full rating scale]]: DeepSeek-R1's ternary results show useful but imperfect agreement with human ratings
+
+#### ChatGPT-5 agreement
+
+- [[sysrev/dgraph/evidence/EVD - ChatGPT-5 matched more ratings but missed more risks|EVD E-F4 · ChatGPT-5 matched more ratings but missed more risks]]: ChatGPT-5's binary performance shows that it can carry out an initial risk appraisal
+
 - [[sysrev/dgraph/evidence/EVD - ChatGPT-5 improved across the full rating scale|EVD E-F8 · ChatGPT-5 improved across the full rating scale]]: ChatGPT-5's ternary results show useful but imperfect agreement with human ratings
+
+#### Both models overall
+
 - [[sysrev/dgraph/evidence/EVD - Model responses took less time than manual appraisal|EVD E-F10 · Model responses took less time than manual appraisal]]: Shorter processing times make the models practical as appraisal aids
+
 - [[sysrev/dgraph/evidence/EVD - Models matched human low-risk ratings most often|EVD E-F18 · Models matched human low-risk ratings most often]]: Weak performance on high-risk ratings shows why human oversight remains necessary
 
 ### Refutes Question(s)
@@ -102,12 +113,12 @@ LLMs can assist with trial risk-of-bias appraisal but should not replace human r
 
 > [!info] Caveats that apply to the evidence under this claim
 
+#### Model judgment limits
+
 - [[sysrev/dgraph/caveats/CVT - Overall scores mask missed high-risk judgments|CVT V-V1 - Both models struggled to distinguish some concern from high risk, even with post-hoc prompt refinement.]]
-- [[sysrev/dgraph/caveats/CVT - Other appraisal tools remain untested|CVT V-V2 - The study used only Cochrane RoB-2, so performance with other appraisal tools remains untested.]]
-- [[sysrev/dgraph/caveats/CVT - Model updates may change the results|CVT V-V3 - Rapid model updates make it uncertain whether later versions will reproduce the observed ratings.]]
-- [[sysrev/dgraph/caveats/CVT - Published human ratings are an imperfect reference|CVT V-V4 - Possible misreporting in trial reports means the human reference ratings may be imperfect.]]
+
 - [[sysrev/dgraph/caveats/CVT - Complex layouts can hide relevant information|CVT V-V5 - Complex trial report layouts can cause models to miss information needed for risk-of-bias judgments.]]
-- [[sysrev/dgraph/caveats/CVT - Prior exposure may inflate agreement|CVT V-V6 - Training exposure to the published trials or reviews may have inflated agreement with human ratings.]]
+
 - [[sysrev/dgraph/caveats/CVT - Clinical judgment remains necessary|CVT V-V7 - Models lack the clinical judgment to tell when inadequate controls or protocol deviations matter.]]
 
 
@@ -130,6 +141,18 @@ LLMs can assist with trial risk-of-bias appraisal but should not replace human r
 >
 > **Role:** extracted and drafted this node from the PDF · **Sections:** all · **Checked by:** not yet human-checked
 > Run 2026-12-06_o5b-h2a (`pipeline/runs/<run>/`: `calls.jsonl`, `responses/`) · [[pipeline/provenance/AI-disclosure|full AI disclosure (GAMER)]]
+
+#### Limited generalizability
+
+- [[sysrev/dgraph/caveats/CVT - Other appraisal tools remain untested|CVT V-V2 - The study used only Cochrane RoB-2, so performance with other appraisal tools remains untested.]]
+
+- [[sysrev/dgraph/caveats/CVT - Model updates may change the results|CVT V-V3 - Rapid model updates make it uncertain whether later versions will reproduce the observed ratings.]]
+
+#### Reference standard concerns
+
+- [[sysrev/dgraph/caveats/CVT - Published human ratings are an imperfect reference|CVT V-V4 - Possible misreporting in trial reports means the human reference ratings may be imperfect.]]
+
+- [[sysrev/dgraph/caveats/CVT - Prior exposure may inflate agreement|CVT V-V6 - Training exposure to the published trials or reviews may have inflated agreement with human ratings.]]
 
 <!-- properties-table -->
 <details class="provenance-quiet">

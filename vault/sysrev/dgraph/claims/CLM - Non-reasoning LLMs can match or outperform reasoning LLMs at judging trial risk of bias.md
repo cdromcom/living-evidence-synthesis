@@ -84,17 +84,36 @@ Non-reasoning LLMs can match or outperform reasoning LLMs at judging trial risk 
 
 > [!info] EVDs from the cited paper (drafted from the paper; verify before citing)
 
+#### RoB 1 agreement
+
 - [[sysrev/dgraph/evidence/EVD - ChatGPT o3 agreement on RoB 1 (Table 2, p. 4)|EVD E-F1 · ChatGPT o3 agreement on RoB 1 (Table 2, p. 4)]]: This basic-tool agreement result serves as a reasoning-model comparison point
+
 - [[sysrev/dgraph/evidence/EVD - DeepSeek v3 agreement on RoB 1 (Table 2, p. 4)|EVD E-F3 · DeepSeek v3 agreement on RoB 1 (Table 2, p. 4)]]: The non-reasoning model leads the agreement comparison on the basic tool
+
 - [[sysrev/dgraph/evidence/EVD - Grok 3 agreement on RoB 1 (Table 2, p. 4)|EVD E-F4 · Grok 3 agreement on RoB 1 (Table 2, p. 4)]]: This reasoning-model result supplies another basic-tool agreement comparison
+
+#### RoB 2 agreement
+
 - [[sysrev/dgraph/evidence/EVD - ChatGPT o3 agreement on overall RoB 2 (Table 2, p. 4)|EVD E-F5 · ChatGPT o3 agreement on overall RoB 2 (Table 2, p. 4)]]: This reasoning-model result supplies a contextual-tool agreement comparison
+
 - [[sysrev/dgraph/evidence/EVD - DeepSeek v3 agreement on overall RoB 2 (Table 2, p. 4)|EVD E-F7 · DeepSeek v3 agreement on overall RoB 2 (Table 2, p. 4)]]: This result supplies the non-reasoning model's agreement on the contextual tool
+
 - [[sysrev/dgraph/evidence/EVD - Grok 3 agreement on overall RoB 2 (Table 2, p. 4)|EVD E-F8 · Grok 3 agreement on overall RoB 2 (Table 2, p. 4)]]: This result supplies another reasoning-model comparison on the contextual tool
+
+#### RoB 1 trial classification
+
 - [[sysrev/dgraph/evidence/EVD - ChatGPT o3 trial classification on RoB 1 (Table 3, p. 6)|EVD E-F17 · ChatGPT o3 trial classification on RoB 1 (Table 3, p. 6)]]: This finding supplies diagnostic performance for a reasoning model on the basic tool
+
 - [[sysrev/dgraph/evidence/EVD - DeepSeek v3 trial classification on RoB 1 (Table 3, p. 6)|EVD E-F19 · DeepSeek v3 trial classification on RoB 1 (Table 3, p. 6)]]: This finding supplies diagnostic performance for the non-reasoning model on the basic tool
+
 - [[sysrev/dgraph/evidence/EVD - Grok 3 trial classification on RoB 1 (Table 3, p. 6)|EVD E-F20 · Grok 3 trial classification on RoB 1 (Table 3, p. 6)]]: This finding supplies another reasoning-model diagnostic comparison on the basic tool
+
+#### RoB 2 trial classification
+
 - [[sysrev/dgraph/evidence/EVD - ChatGPT o3 trial classification on overall RoB 2 (Table 4, p. 6)|EVD E-F21 · ChatGPT o3 trial classification on overall RoB 2 (Table 4, p. 6)]]: This finding supplies a reasoning-model diagnostic comparison on the contextual tool
+
 - [[sysrev/dgraph/evidence/EVD - DeepSeek v3 trial classification on overall RoB 2 (Table 4, p. 6)|EVD E-F23 · DeepSeek v3 trial classification on overall RoB 2 (Table 4, p. 6)]]: This finding supplies the non-reasoning model's diagnostic results on the contextual tool
+
 - [[sysrev/dgraph/evidence/EVD - Grok 3 trial classification on overall RoB 2 (Table 4, p. 6)|EVD E-F24 · Grok 3 trial classification on overall RoB 2 (Table 4, p. 6)]]: This finding supplies another reasoning-model diagnostic comparison on the contextual tool
 
 ### Supports Question(s)
@@ -105,13 +124,26 @@ Non-reasoning LLMs can match or outperform reasoning LLMs at judging trial risk 
 
 > [!info] Caveats that apply to the evidence under this claim
 
+#### Reference and agreement metrics
+
 - [[sysrev/dgraph/caveats/CVT - Published ratings are not error-free|CVT V-V1 - Published expert ratings may contain errors, so disagreement with them does not always mean the model is wrong.]]
-- [[sysrev/dgraph/caveats/CVT - Trials were not randomly selected|CVT V-V2 - Selecting trials alphabetically and chronologically rather than at random may limit how well the results generalize.]]
-- [[sysrev/dgraph/caveats/CVT - No specialty or publication-date comparisons|CVT V-V3 - Too few trials per subgroup prevented comparisons by clinical specialty or publication date.]]
-- [[sysrev/dgraph/caveats/CVT - Ratings may cluster by review|CVT V-V4 - Trials came from few reviews, so expert ratings for trials in the same review may be correlated.]]
+
 - [[sysrev/dgraph/caveats/CVT - Category imbalance affects kappa|CVT V-V5 - When one rating dominates, kappa can make disagreement on contextual bias assessments look worse than it is.]]
+
+#### Trial sampling
+
+- [[sysrev/dgraph/caveats/CVT - Trials were not randomly selected|CVT V-V2 - Selecting trials alphabetically and chronologically rather than at random may limit how well the results generalize.]]
+
+- [[sysrev/dgraph/caveats/CVT - No specialty or publication-date comparisons|CVT V-V3 - Too few trials per subgroup prevented comparisons by clinical specialty or publication date.]]
+
+- [[sysrev/dgraph/caveats/CVT - Ratings may cluster by review|CVT V-V4 - Trials came from few reviews, so expert ratings for trials in the same review may be correlated.]]
+
+#### Model-specific issues
+
 - [[sysrev/dgraph/caveats/CVT - Possible training exposure|CVT V-V6 - The models may have seen the published reference meta-analyses during training, so the benchmark may not test unseen material.]]
+
 - [[sysrev/dgraph/caveats/CVT - Models did not retrieve public protocols|CVT V-V7 - The tested models failed to retrieve public trial protocols even when prompted and given the correct registration numbers by their own search.]]
+
 - [[sysrev/dgraph/caveats/CVT - Results apply to the tested releases|CVT V-V8 - Rapid model updates limit how long these performance estimates apply.]]
 
 

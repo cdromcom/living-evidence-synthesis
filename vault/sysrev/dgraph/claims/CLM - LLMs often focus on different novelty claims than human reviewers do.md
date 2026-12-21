@@ -87,11 +87,20 @@ LLMs often focus on different novelty claims than human reviewers do.
 
 > [!info] EVDs from the cited paper (drafted from the paper; verify before citing)
 
+#### Leading model rankings
+
 - [[sysrev/dgraph/evidence/EVD - GPT-4o led most zero-shot measures|EVD E-F1 · GPT-4o led most zero-shot measures]]: Zero-shot coverage measures overlap with the novelty points human reviewers raise
-- [[sysrev/dgraph/evidence/EVD - Examples helped coverage more than relevance|EVD E-F2 · Examples helped coverage more than relevance]]: Few-shot coverage tests whether examples help models address the points human reviewers raise
+
 - [[sysrev/dgraph/evidence/EVD - Retrieval changed which general model led|EVD E-F3 · Retrieval changed which general model led]]: Retrieval-based coverage tests whether related material helps models address reviewer priorities
+
 - [[sysrev/dgraph/evidence/EVD - Review-tuned models led on different measures|EVD E-F4 · Review-tuned models led on different measures]]: The model comparison shows whether the coverage gap extends beyond a single model or setup
+
+#### Output behavior patterns
+
+- [[sysrev/dgraph/evidence/EVD - Examples helped coverage more than relevance|EVD E-F2 · Examples helped coverage more than relevance]]: Few-shot coverage tests whether examples help models address the points human reviewers raise
+
 - [[sysrev/dgraph/evidence/EVD - Some review-tuned models struggled with instructions|EVD E-F5 · Some review-tuned models struggled with instructions]]: The specialized reviewer comparison shows whether peer-review training resolves the coverage gap
+
 - [[sysrev/dgraph/evidence/EVD - Models tracked introductions more closely than reviewers|EVD E-F6 · Models tracked introductions more closely than reviewers]]: added after a person approved Opus 5.5's check (weak): LLMs track the introduction's novelty points more closely than reviewers do, which hints at a different focus
 
 ### Refutes Question(s)
@@ -103,11 +112,20 @@ LLMs often focus on different novelty claims than human reviewers do.
 
 > [!info] Caveats that apply to the evidence under this claim
 
+#### Data coverage
+
 - [[sysrev/dgraph/caveats/CVT - Introductions omit evidence|CVT V-V1 - Using only research report introductions can leave out methods and results needed to judge novelty.]]
+
 - [[sysrev/dgraph/caveats/CVT - Reviews mostly cover accepted work|CVT V-V2 - The available COLING and EMNLP peer reviews mostly cover accepted research reports, which can skew the benchmark.]]
+
 - [[sysrev/dgraph/caveats/CVT - The sample comes from NLP venues|CVT V-V3 - A benchmark drawn from a few NLP conferences may not generalize to venues with different review criteria.]]
+
+#### Evaluation design
+
 - [[sysrev/dgraph/caveats/CVT - The prompts were simple|CVT V-V4 - The benchmark tests simple prompts, not advanced prompting or multi-agent review.]]
+
 - [[sysrev/dgraph/caveats/CVT - Main scores do not weight reviewer confidence|CVT V-V5 - The benchmark uses human review comments without accounting for how confident reviewers are in their judgments.]]
+
 - [[sysrev/dgraph/caveats/CVT - Report type is not novelty type|CVT V-V6 - The analysis pools different kinds of novelty, so it cannot show how well models judge methodological novelty on its own.]]
 
 

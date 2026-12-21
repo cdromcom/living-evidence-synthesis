@@ -130,12 +130,23 @@ Bespoke PURE with PubMedBERT improved on baseline PURE at extracting checklist t
 
 > [!info] Caveats applying to this evidence
 
+#### Corpus scope
+
 - [[sysrev/dgraph/caveats/CVT - Source coverage|CVT V-V1 - PubMed Central trial publications may not represent all randomized trial publications.]]: The term extraction benchmark may not generalize to trial publications outside PubMed Central
-- [[sysrev/dgraph/caveats/CVT - Presence, not adherence|CVT V-V3 - The corpus marks text related to reporting checklist items but does not judge whether reports follow the recommendations.]]: Extracting a text span does not establish that the checklist item was reported adequately
+
 - [[sysrev/dgraph/caveats/CVT - Trial design|CVT V-V4 - The corpus covers parallel-group intervention effectiveness trials, not trial designs that need reporting guideline extensions.]]: The term benchmark does not establish performance on trial designs that need guideline extensions
-- [[sysrev/dgraph/caveats/CVT - No external validation|CVT V-V5 - The authors tested the models only on their own curated test set, without external validation.]]: The term extraction result has not been checked on an external test set
-- [[sysrev/dgraph/caveats/CVT - Discontinuous terms|CVT V-V6 - The term extraction benchmark excluded annotations whose words did not form a continuous span.]]: The term extraction score does not show how well the model handles spans split across the text
+
+#### Annotation limits
+
+- [[sysrev/dgraph/caveats/CVT - Presence, not adherence|CVT V-V3 - The corpus marks text related to reporting checklist items but does not judge whether reports follow the recommendations.]]: Extracting a text span does not establish that the checklist item was reported adequately
+
 - [[sysrev/dgraph/caveats/CVT - Single annotation after reconciliation|CVT V-V7 - After the initial double annotation, only one expert labeled each remaining protocol and results pair.]]: Some reference term spans came from a single expert without a duplicate check
+
+#### Evaluation limits
+
+- [[sysrev/dgraph/caveats/CVT - No external validation|CVT V-V5 - The authors tested the models only on their own curated test set, without external validation.]]: The term extraction result has not been checked on an external test set
+
+- [[sysrev/dgraph/caveats/CVT - Discontinuous terms|CVT V-V6 - The term extraction benchmark excluded annotations whose words did not form a continuous span.]]: The term extraction score does not show how well the model handles spans split across the text
 
 ## Supports Claim(s)
 

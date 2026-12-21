@@ -129,11 +129,20 @@ GPT-4o assessed novelty in 1,684 NovBench NLP research reports with few-shot pro
 
 > [!info] Caveats applying to this evidence
 
+#### Dataset coverage
+
 - [[sysrev/dgraph/caveats/CVT - Introductions omit evidence|CVT V-V1 - Using only research report introductions can leave out methods and results needed to judge novelty.]]: Few-shot examples do not supply the omitted methods and results of the target report
+
 - [[sysrev/dgraph/caveats/CVT - Reviews mostly cover accepted work|CVT V-V2 - The available COLING and EMNLP peer reviews mostly cover accepted research reports, which can skew the benchmark.]]: Few-shot results may not generalize to submissions that reviewers judged insufficiently novel
+
 - [[sysrev/dgraph/caveats/CVT - The sample comes from NLP venues|CVT V-V3 - A benchmark drawn from a few NLP conferences may not generalize to venues with different review criteria.]]: The effect of few-shot examples may not carry over to venues with different review formats
+
+#### Evaluation design
+
 - [[sysrev/dgraph/caveats/CVT - The prompts were simple|CVT V-V4 - The benchmark tests simple prompts, not advanced prompting or multi-agent review.]]: The few-shot findings are limited to the example-based setup tested
+
 - [[sysrev/dgraph/caveats/CVT - Main scores do not weight reviewer confidence|CVT V-V5 - The benchmark uses human review comments without accounting for how confident reviewers are in their judgments.]]: Few-shot scores do not show whether models match more confident reviewers more closely
+
 - [[sysrev/dgraph/caveats/CVT - Report type is not novelty type|CVT V-V6 - The analysis pools different kinds of novelty, so it cannot show how well models judge methodological novelty on its own.]]: Few-shot scores do not show which kinds of novelty benefit from examples
 
 ## Supports Claim(s)

@@ -86,11 +86,20 @@ Citation sentences with generated counterexamples can reduce the need for hand-l
 
 > [!info] EVDs from the cited paper (drafted from the paper; verify before citing)
 
+#### Prompting and examples
+
 - [[sysrev/dgraph/evidence/EVD - Primary Zero-shot leads three-way citation verification|EVD E-F1 · Primary: Zero-shot leads three-way citation verification]]: Zero-shot verification shows that the resulting citation pairs support a workable benchmark
+
 - [[sysrev/dgraph/evidence/EVD - Primary Citation examples improve SciFact claim verification|EVD E-F6 · Primary: Citation examples improve SciFact claim verification]]: The claim verification result shows that citation pairs can serve as useful prompt examples
+
 - [[sysrev/dgraph/evidence/EVD - Primary Expert-written examples score slightly higher|EVD E-F7 · Primary: Expert-written examples score slightly higher]]: The comparison with claim examples helps assess whether citation examples can substitute for them
+
+#### Ablation and diagnostics
+
 - [[sysrev/dgraph/evidence/EVD - Secondary Withholding abstracts lowers zero-shot scores|EVD E-F15 · Secondary: Withholding abstracts lowers zero-shot scores]]: The zero-shot score drop without abstracts shows that verification benefited from the evidence text
+
 - [[sysrev/dgraph/evidence/EVD - Secondary Withholding abstracts lowers few-shot scores|EVD E-F16 · Secondary: Withholding abstracts lowers few-shot scores]]: The few-shot score drop without abstracts shows that verification benefited from the evidence text
+
 - [[sysrev/dgraph/evidence/EVD - Secondary Perplexity does not distinguish generated negations|EVD E-F17 · Secondary: Perplexity does not distinguish generated negations]]: The perplexity test did not detect a wording difference between originals and generated negations
 
 ### Refuting Evidence

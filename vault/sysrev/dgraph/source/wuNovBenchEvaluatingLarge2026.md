@@ -243,6 +243,8 @@ cvtNodes:
 
 ### 📊 Evidence
 
+#### General models and prompting
+
 - [[sysrev/dgraph/evidence/EVD - GPT-4o led most zero-shot measures|EVD E-F1 · GPT-4o led most zero-shot measures]]
 
 > [!grounding]- Grounding screenshot: Table 2, p. 6
@@ -258,6 +260,10 @@ cvtNodes:
 
 - [[sysrev/dgraph/evidence/EVD - Retrieval changed which general model led|EVD E-F3 · Retrieval changed which general model led]]
 
+- [[sysrev/dgraph/evidence/EVD - Context helped models find novelty claims|EVD E-F16 · Context helped models find novelty claims]]
+
+#### Review-tuned models
+
 - [[sysrev/dgraph/evidence/EVD - Review-tuned models led on different measures|EVD E-F4 · Review-tuned models led on different measures]]
 
 - [[sysrev/dgraph/evidence/EVD - Some review-tuned models struggled with instructions|EVD E-F5 · Some review-tuned models struggled with instructions]]
@@ -271,6 +277,8 @@ cvtNodes:
 >
 > ![[wuNovBenchEvaluatingLarge2026-src-figure3-p8.png]]
 
+#### Models versus reviewers
+
 - [[sysrev/dgraph/evidence/EVD - Models tracked introductions more closely than reviewers|EVD E-F6 · Models tracked introductions more closely than reviewers]]
 
 - [[sysrev/dgraph/evidence/EVD - Models differed from reviewers in tone|EVD E-F7 · Models differed from reviewers in tone]]
@@ -283,6 +291,8 @@ cvtNodes:
 > **Source:** Wu et al. 2026, Figure 4, p. 8.
 >
 > ![[wuNovBenchEvaluatingLarge2026-src-figure4-p8.png]]
+
+#### More findings
 
 - **Automatic scores often matched expert preferences.** Primary evidence. Four NLP experts compared pairs of model assessments on 100 randomly selected samples<span class="cite" data-cite="Section 4.3, p. 7">39</span>. On that task, automatic scores and expert judgments had a Spearman rank correlation of 0.61, with p < 0.001<span class="cite" data-cite="Section 4.3, p. 7">40</span>. The scores matched the experts’ majority preference in 78% of comparisons that had a strict majority<span class="cite" data-cite="Section 4.3, p. 7; Appendix D, p. 16">41</span>.
 
@@ -300,8 +310,6 @@ cvtNodes:
 
 - **Removing input text reduced reviewer coverage.** Secondary evidence, not yet confirmed by a human. With retrieval, GPT-4o’s Coverage fell from 0.243 with unchanged claims to 0.168 after partial deletion, while Clarity changed from 0.665 to 0.668<span class="cite" data-cite="Table 5, p. 20">50</span>.
 
-- [[sysrev/dgraph/evidence/EVD - Context helped models find novelty claims|EVD E-F16 · Context helped models find novelty claims]]
-
 - **Two models led review comment extraction.** Secondary evidence. Against labeled review sentences, zero-shot GPT-4o-mini and GPT-5 led tested systems at identifying novelty comments, with accuracy and macro F1 both at 0.93<span class="cite" data-cite="Appendix B, p. 15">51</span>.
 
 - **Local inference time varied by model.** Secondary evidence. Across locally run models of different sizes, total inference time for the benchmark ranged from 5 to 70 hours per model<span class="cite" data-cite="Appendix E, p. 17">52</span>.
@@ -310,13 +318,19 @@ cvtNodes:
 
 ### 💡 Claims
 
+#### Retrieval and prompting limits
+
 - [[sysrev/dgraph/claims/CLM - Giving LLMs retrieved material alone does not make them reliable judges of research novelty|CLM C-C1a - Giving LLMs retrieved material alone does not make them reliable judges of research novelty.]]
 
 - [[sysrev/dgraph/claims/CLM - The prompting strategies tested do not by themselves make LLMs reliable judges of research novelty|CLM C-C1b - The prompting strategies tested do not by themselves make LLMs reliable judges of research novelty.]]
 
+#### Novelty understanding gaps
+
 - [[sysrev/dgraph/claims/CLM - LLMs often focus on different novelty claims than human reviewers do|CLM C-C2 - LLMs often focus on different novelty claims than human reviewers do.]]
 
 - [[sysrev/dgraph/claims/CLM - LLMs can clearly restate novelty claims without showing that they understand what makes the work new|CLM C-C3 - LLMs can clearly restate novelty claims without showing that they understand what makes the work new.]]
+
+#### Fine-tuned vs general models
 
 - [[sysrev/dgraph/claims/CLM - General-purpose LLMs tend to give more favorable novelty feedback than LLMs fine-tuned on peer reviews|CLM C-C4a - General-purpose LLMs tend to give more favorable novelty feedback than LLMs fine-tuned on peer reviews.]]
 
@@ -324,11 +338,15 @@ cvtNodes:
 
 ### 🛑 Caveats
 
+#### Data and sampling
+
 - [[sysrev/dgraph/caveats/CVT - Introductions omit evidence|CVT V-V1 - Using only research report introductions can leave out methods and results needed to judge novelty.]]
 
 - [[sysrev/dgraph/caveats/CVT - Reviews mostly cover accepted work|CVT V-V2 - The available COLING and EMNLP peer reviews mostly cover accepted research reports, which can skew the benchmark.]]
 
 - [[sysrev/dgraph/caveats/CVT - The sample comes from NLP venues|CVT V-V3 - A benchmark drawn from a few NLP conferences may not generalize to venues with different review criteria.]]
+
+#### Evaluation design
 
 - [[sysrev/dgraph/caveats/CVT - The prompts were simple|CVT V-V4 - The benchmark tests simple prompts, not advanced prompting or multi-agent review.]]
 

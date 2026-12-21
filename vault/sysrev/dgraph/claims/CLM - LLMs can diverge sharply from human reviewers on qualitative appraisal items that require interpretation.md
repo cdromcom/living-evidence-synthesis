@@ -87,17 +87,34 @@ LLMs can diverge sharply from human reviewers on qualitative appraisal items tha
 
 > [!info] EVDs from the cited paper (drafted from the paper; verify before citing)
 
+#### Overall agreement variability
+
 - [[sysrev/dgraph/evidence/EVD - CASP agreement varied widely across items|EVD E-F1 · CASP agreement varied widely across items]]: The CASP results put the weakest interpretive items in the context of the full checklist
+
 - [[sysrev/dgraph/evidence/EVD - JBI agreement also varied across items|EVD E-F2 · JBI agreement also varied across items]]: The JBI results put the weakest interpretive items in the context of the full checklist
+
+#### Low item agreement
+
 - [[sysrev/dgraph/evidence/EVD - Research design had the lowest CASP match|EVD E-F5 · Research design had the lowest CASP match]]: The research design result tests agreement on an interpretive judgment
+
 - [[sysrev/dgraph/evidence/EVD - Researcher and participant relationships showed low agreement|EVD E-F8 · Researcher and participant relationships showed low agreement]]: The researcher-participant result tests agreement on a context-dependent judgment
+
 - [[sysrev/dgraph/evidence/EVD - Worldview and methodology fit rarely matched|EVD E-F13 · Worldview and methodology fit rarely matched]]: The worldview-methodology result tests agreement on a nuanced question of fit
+
 - [[sysrev/dgraph/evidence/EVD - Design and analysis fit showed limited agreement|EVD E-F16 · Design and analysis fit showed limited agreement]]: The design-analysis result tests how well the model and reviewers aligned on methodological fit
+
 - [[sysrev/dgraph/evidence/EVD - Judgments about researcher influence rarely matched|EVD E-F19 · Judgments about researcher influence rarely matched]]: The researcher influence result tests agreement on a judgment about the research context
+
+#### ChatGPT rating patterns
+
 - [[sysrev/dgraph/evidence/EVD - ChatGPT more often endorsed the study design|EVD E-F26 · ChatGPT more often endorsed the study design]]: The model mostly used yes for research design, while reviewers mostly used unclear
+
 - [[sysrev/dgraph/evidence/EVD - Relationship ratings differed in how they expressed doubt|EVD E-F29 · Relationship ratings differed in how they expressed doubt]]: The model and reviewers favored different categories for researcher-participant ties
+
 - [[sysrev/dgraph/evidence/EVD - Reviewers and ChatGPT used different worldview ratings|EVD E-F34 · Reviewers and ChatGPT used different worldview ratings]]: The model rarely used no for worldview-method fit, although reviewers always did
+
 - [[sysrev/dgraph/evidence/EVD - ChatGPT more often endorsed design and analysis fit|EVD E-F37 · ChatGPT more often endorsed design and analysis fit]]: The model rated design-analysis fit yes much more often than reviewers
+
 - [[sysrev/dgraph/evidence/EVD - ChatGPT more often marked researcher influence unclear|EVD E-F40 · ChatGPT more often marked researcher influence unclear]]: The model and reviewers favored different categories when judging researcher influence
 
 ### Refutes Question(s)

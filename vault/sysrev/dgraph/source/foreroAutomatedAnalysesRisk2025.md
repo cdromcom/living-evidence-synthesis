@@ -194,6 +194,8 @@ cvtNodes:
 
 ### 📊 Evidence
 
+#### ROBIS rating accuracy
+
 - [[sysrev/dgraph/evidence/EVD - Gemini led on overall ROBIS accuracy|EVD E-F1 · Gemini led on overall ROBIS accuracy]]
 
 - [[sysrev/dgraph/evidence/EVD - ChatGPT ranked second on overall ROBIS accuracy|EVD E-F2 · ChatGPT ranked second on overall ROBIS accuracy]]
@@ -201,6 +203,8 @@ cvtNodes:
 - [[sysrev/dgraph/evidence/EVD - DeepSeek tied Gemini on two ROBIS domains|EVD E-F3 · DeepSeek tied Gemini on two ROBIS domains]]
 
 - [[sysrev/dgraph/evidence/EVD - QWEN matched no overall ROBIS ratings|EVD E-F4 · QWEN matched no overall ROBIS ratings]]
+
+#### ROBIS chance-adjusted agreement
 
 - [[sysrev/dgraph/evidence/EVD - Gemini led on chance-adjusted ROBIS agreement|EVD E-F5 · Gemini led on chance-adjusted ROBIS agreement]]
 
@@ -219,6 +223,8 @@ cvtNodes:
 
 - [[sysrev/dgraph/evidence/EVD - QWEN’s ROBIS agreement fell below chance|EVD E-F8 · QWEN’s ROBIS agreement fell below chance]]
 
+#### Confidence rating accuracy
+
 - [[sysrev/dgraph/evidence/EVD - Gemini tied for highest confidence-rating accuracy|EVD E-F9 · Gemini tied for highest confidence-rating accuracy]]
 
 > [!grounding]- Grounding screenshot: Table 2, p. 1473
@@ -235,6 +241,8 @@ cvtNodes:
 - [[sysrev/dgraph/evidence/EVD - ChatGPT trailed both leaders on confidence|EVD E-F11 · ChatGPT trailed both leaders on confidence]]
 
 - [[sysrev/dgraph/evidence/EVD - DeepSeek scored better on individual items|EVD E-F12 · DeepSeek scored better on individual items]]
+
+#### Confidence chance-adjusted agreement
 
 - [[sysrev/dgraph/evidence/EVD - Gemini trailed QWEN after chance adjustment|EVD E-F13 · Gemini trailed QWEN after chance adjustment]]
 
@@ -253,21 +261,31 @@ cvtNodes:
 
 - [[sysrev/dgraph/evidence/EVD - DeepSeek showed low agreement on confidence|EVD E-F16 · DeepSeek showed low agreement on confidence]]
 
-- **Overall expert agreement was higher on confidence.** Primary evidence. Every chatbot matched experts more closely on overall confidence than on overall risk of bias. The comparison used separate review samples.
+#### Direction of errors
 
 - [[sysrev/dgraph/evidence/EVD - Some chatbots understated risk of bias|EVD E-F18 · Some chatbots understated risk of bias]]
 
 - [[sysrev/dgraph/evidence/EVD - Some chatbots overstated confidence in results|EVD E-F19 · Some chatbots overstated confidence in results]]
 
+#### More findings
+
+- **Overall expert agreement was higher on confidence.** Primary evidence. Every chatbot matched experts more closely on overall confidence than on overall risk of bias. The comparison used separate review samples.
+
 ### 💡 Claims
+
+#### Risk of bias performance
 
 - [[sysrev/dgraph/claims/CLM - A chatbot can lead its peers in both accuracy and agreement with experts on review risk of bias|CLM C-C1a - A chatbot can lead its peers in both accuracy and agreement with experts on review risk of bias.]]
 
-- [[sysrev/dgraph/claims/CLM - A chatbot can tie for best accuracy without leading in reliability on review confidence ratings|CLM C-C1b - A chatbot can tie for best accuracy without leading in reliability on review confidence ratings.]]
-
 - [[sysrev/dgraph/claims/CLM - A chatbot can rank just below the leader on both accuracy and expert agreement for review risk of bias|CLM C-C2a - A chatbot can rank just below the leader on both accuracy and expert agreement for review risk of bias.]]
 
+#### Confidence rating performance
+
+- [[sysrev/dgraph/claims/CLM - A chatbot can tie for best accuracy without leading in reliability on review confidence ratings|CLM C-C1b - A chatbot can tie for best accuracy without leading in reliability on review confidence ratings.]]
+
 - [[sysrev/dgraph/claims/CLM - Interrater reliability can distinguish chatbots with equal accuracy on review confidence ratings|CLM C-C2b - Interrater reliability can distinguish chatbots with equal accuracy on review confidence ratings.]]
+
+#### Rating errors and limits
 
 - [[sysrev/dgraph/claims/CLM - Some chatbots judge systematic reviews to be at lower risk of bias than human experts do|CLM C-C3a - Some chatbots judge systematic reviews to be at lower risk of bias than human experts do.]]
 

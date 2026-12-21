@@ -137,13 +137,25 @@ DeepSeek-R1 used a post-hoc RoB-2 prompt to classify bias as low or at risk in 5
 
 > [!info] Caveats applying to this evidence
 
+#### Model judgment limits
+
 - [[sysrev/dgraph/caveats/CVT - Overall scores mask missed high-risk judgments|CVT V-V1 - Both models struggled to distinguish some concern from high risk, even with post-hoc prompt refinement.]]: DeepSeek-R1's binary accuracy does not test whether it can separate some concern from high risk
-- [[sysrev/dgraph/caveats/CVT - Other appraisal tools remain untested|CVT V-V2 - The study used only Cochrane RoB-2, so performance with other appraisal tools remains untested.]]: The revised binary result does not establish accuracy with other appraisal tools
-- [[sysrev/dgraph/caveats/CVT - Model updates may change the results|CVT V-V3 - Rapid model updates make it uncertain whether later versions will reproduce the observed ratings.]]: A later DeepSeek-R1 version may not reproduce the revised binary result
-- [[sysrev/dgraph/caveats/CVT - Published human ratings are an imperfect reference|CVT V-V4 - Possible misreporting in trial reports means the human reference ratings may be imperfect.]]: The revised binary score still depends on the quality of the reference ratings
+
 - [[sysrev/dgraph/caveats/CVT - Complex layouts can hide relevant information|CVT V-V5 - Complex trial report layouts can cause models to miss information needed for risk-of-bias judgments.]]: Revised prompts do not rule out binary errors caused by incomplete parsing
-- [[sysrev/dgraph/caveats/CVT - Prior exposure may inflate agreement|CVT V-V6 - Training exposure to the published trials or reviews may have inflated agreement with human ratings.]]: The revised binary accuracy may partly reflect prior exposure rather than fresh appraisal
+
 - [[sysrev/dgraph/caveats/CVT - Clinical judgment remains necessary|CVT V-V7 - Models lack the clinical judgment to tell when inadequate controls or protocol deviations matter.]]: Strong binary accuracy does not establish that DeepSeek-R1 can judge clinically complex cases
+
+#### Generalizability and reproducibility
+
+- [[sysrev/dgraph/caveats/CVT - Other appraisal tools remain untested|CVT V-V2 - The study used only Cochrane RoB-2, so performance with other appraisal tools remains untested.]]: The revised binary result does not establish accuracy with other appraisal tools
+
+- [[sysrev/dgraph/caveats/CVT - Model updates may change the results|CVT V-V3 - Rapid model updates make it uncertain whether later versions will reproduce the observed ratings.]]: A later DeepSeek-R1 version may not reproduce the revised binary result
+
+#### Reference standard validity
+
+- [[sysrev/dgraph/caveats/CVT - Published human ratings are an imperfect reference|CVT V-V4 - Possible misreporting in trial reports means the human reference ratings may be imperfect.]]: The revised binary score still depends on the quality of the reference ratings
+
+- [[sysrev/dgraph/caveats/CVT - Prior exposure may inflate agreement|CVT V-V6 - Training exposure to the published trials or reviews may have inflated agreement with human ratings.]]: The revised binary accuracy may partly reflect prior exposure rather than fresh appraisal
 
 ## Supports Claim(s)
 

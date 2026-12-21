@@ -129,17 +129,35 @@ ChatGPT-4 and DeepSeek-R1 appraised orthopedic trials with the JBI checklist and
 
 > [!info] Caveats applying to this evidence
 
+#### Model appraisal errors
+
 - [[sysrev/dgraph/caveats/CVT - Whole-trial ratings can miss outcome differences|CVT V-V1 - Both models tended to judge risk of bias for whole trials rather than for individual outcomes as the revised checklist required.]]: Some reversals may reflect models and the expert judging risk at different levels
+
 - [[sysrev/dgraph/caveats/CVT - Evidence scattered across reports was harder to use|CVT V-V2 - The models sometimes missed or misread trial methods described indirectly or scattered across the report.]]: Missing contextual evidence can lead a model to make the opposite judgment from the expert
+
+#### Transparency and oversight
+
 - [[sysrev/dgraph/caveats/CVT - Matching ratings can be hard to audit|CVT V-V3 - The models' underlying reasoning was often inaccessible, making individual risk-of-bias judgments hard to audit.]]: The direction of a reversal does not reveal why the model made it
+
 - [[sysrev/dgraph/caveats/CVT - Reviewers may accept model ratings without checking|CVT V-V4 - Reviewers may accept AI risk-of-bias judgments without checking them against expert judgment.]]: Without checking model outputs, users may accept judgments that reverse the expert's rating
-- [[sysrev/dgraph/caveats/CVT - The sample was narrow|CVT V-V5 - The small sample of orthopedic randomized trials limits how well the results generalize to other medical fields.]]: The frequency of reversed judgments may differ in other trial literature
-- [[sysrev/dgraph/caveats/CVT - The reasoning setup is unclear|CVT V-V6 - The study's deep-reasoning setup may not reflect how the models perform in other configurations.]]: Reversal counts may change with the reasoning setup
-- [[sysrev/dgraph/caveats/CVT - One expert is not a consensus benchmark|CVT V-V7 - The benchmark used a single expert's judgments rather than a consensus or an adjudicated reference.]]: A reversal shows an opposite judgment from one expert, not a confirmed error
-- [[sysrev/dgraph/caveats/CVT - The study did not measure workflow effects|CVT V-V8 - The study did not measure workflow outcomes such as appraisal time, resource use or user satisfaction.]]: The reversal counts do not show the effort required to check and correct those judgments
-- [[sysrev/dgraph/caveats/CVT - The results apply to the versions tested|CVT V-V9 - The findings reflect the model versions tested and may not hold as AI systems change.]]: The reversal pattern may change as models are updated
-- [[sysrev/dgraph/caveats/CVT - The study did not test repeatability|CVT V-V10 - Each model rated each report only once, so the study could not assess run-to-run reproducibility.]]: The study did not test whether the same judgments would reverse on a repeat run
+
 - [[sysrev/dgraph/caveats/CVT - Naming the right checklist is not enough|CVT V-V11 - The models' claims that they used the revised checklist did not verify that they applied it correctly.]]: A claimed use of the checklist does not rule out misapplication as a source of reversals
+
+#### Limited generalizability
+
+- [[sysrev/dgraph/caveats/CVT - The sample was narrow|CVT V-V5 - The small sample of orthopedic randomized trials limits how well the results generalize to other medical fields.]]: The frequency of reversed judgments may differ in other trial literature
+
+- [[sysrev/dgraph/caveats/CVT - The reasoning setup is unclear|CVT V-V6 - The study's deep-reasoning setup may not reflect how the models perform in other configurations.]]: Reversal counts may change with the reasoning setup
+
+- [[sysrev/dgraph/caveats/CVT - The results apply to the versions tested|CVT V-V9 - The findings reflect the model versions tested and may not hold as AI systems change.]]: The reversal pattern may change as models are updated
+
+#### Study design gaps
+
+- [[sysrev/dgraph/caveats/CVT - One expert is not a consensus benchmark|CVT V-V7 - The benchmark used a single expert's judgments rather than a consensus or an adjudicated reference.]]: A reversal shows an opposite judgment from one expert, not a confirmed error
+
+- [[sysrev/dgraph/caveats/CVT - The study did not measure workflow effects|CVT V-V8 - The study did not measure workflow outcomes such as appraisal time, resource use or user satisfaction.]]: The reversal counts do not show the effort required to check and correct those judgments
+
+- [[sysrev/dgraph/caveats/CVT - The study did not test repeatability|CVT V-V10 - Each model rated each report only once, so the study could not assess run-to-run reproducibility.]]: The study did not test whether the same judgments would reverse on a repeat run
 
 ## Supports Claim(s)
 

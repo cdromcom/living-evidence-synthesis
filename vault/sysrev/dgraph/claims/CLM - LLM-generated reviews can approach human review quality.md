@@ -96,12 +96,24 @@ LLM-generated reviews can approach human review quality.
 
 > [!info] Caveats that apply to the evidence under this claim
 
+#### System design limits
+
 - [[sysrev/dgraph/caveats/CVT - Novelty remains hard to judge|CVT V-V1 - GAR struggles to recognize groundbreaking ideas because its novelty module evaluates individual papers rather than the wider research field.]]
-- [[sysrev/dgraph/caveats/CVT - Fairness was not tested directly|CVT V-V2 - Training-data bias can skew GAR evaluations against some research fields or authors.]]
-- [[sysrev/dgraph/caveats/CVT - Prior exposure could affect the results|CVT V-V3 - The LLMs may have seen the benchmark papers during training, which could skew their evaluations.]]
+
 - [[sysrev/dgraph/caveats/CVT - Memory covers a limited set of reports|CVT V-V4 - GAR starts with a limited set of papers in memory, which may restrict the range and depth of references its reviewers can draw on.]]
+
+#### Data and bias
+
+- [[sysrev/dgraph/caveats/CVT - Fairness was not tested directly|CVT V-V2 - Training-data bias can skew GAR evaluations against some research fields or authors.]]
+
+- [[sysrev/dgraph/caveats/CVT - Prior exposure could affect the results|CVT V-V3 - The LLMs may have seen the benchmark papers during training, which could skew their evaluations.]]
+
 - [[sysrev/dgraph/caveats/CVT - Historical reviews vary in depth|CVT V-V5 - Historical human reviews can be superficial because reviewing is time-intensive and usually unpaid, limiting what GAR can learn from them.]]
+
+#### Model and usage limits
+
 - [[sysrev/dgraph/caveats/CVT - Humans still need to oversee reviews|CVT V-V6 - LLM-generated reviews can supplement human feedback but still need human oversight and should not replace reviewers.]]
+
 - [[sysrev/dgraph/caveats/CVT - Backend choice affects performance|CVT V-V7 - The tested open-weight models produced slightly lower-quality reviews than proprietary models such as GPT-4o.]]
 
 

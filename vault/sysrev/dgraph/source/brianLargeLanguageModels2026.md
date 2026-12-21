@@ -248,23 +248,21 @@ cvtNodes:
 
 ### 📊 Evidence
 
+#### Error detection performance
+
 - [[sysrev/dgraph/evidence/EVD - Models outscored humans on original major errors|EVD E-F4 · Models outscored humans on original major errors]]
 
 - [[sysrev/dgraph/evidence/EVD - Models also outscored humans on minor errors|EVD E-F5 · Models also outscored humans on minor errors]]
-
-- [[sysrev/dgraph/evidence/EVD - Major-error scores stayed high on recent reports|EVD E-F10 · Major-error scores stayed high on recent reports]]
 
 - [[sysrev/dgraph/evidence/EVD - Overall detection varied widely across tested models|EVD E-F11 · Overall detection varied widely across tested models]]
 
 - [[sysrev/dgraph/evidence/EVD - Leading models consistently caught errors requiring cross-checks|EVD E-F14 · Leading models consistently caught errors requiring cross-checks]]
 
-- **Missing information was harder to spot consistently.** Primary evidence. Leading models caught the missing sample-size calculation in all or nearly all reviews, compared with scores of 29% to 91% for the other models (Results, p. 9). Across models, scores for missing reasons for non-enrolment ranged from 24% to 100%, versus 3% to 18% for the unreported Hawthorne effect, a change in behavior from being observed (Results, p. 9).
-
 - [[sysrev/dgraph/evidence/EVD - Models also raised concerns on control reports|EVD E-F16 · Models also raised concerns on control reports]]
 
-- **Higher detection went with more control flags.** Secondary evidence. The Spearman rank correlation between sensitivity and specificity was −0.76 across 15 models, versus −0.55 among the 12 tested on every recent trial (Results, p. 10). Models flagged unsupported conclusions in 576 control reviews, whereas text–table discrepancies drew flags in 3 or fewer (Results, p. 10).
+#### Memorization and contamination
 
-- **Model judges usually assigned the same scores.** Secondary evidence. On inserted-error review scoring, judge agreement was 94.4% for the original reports versus 95.3% to 97.9% for the recent trials (Results, p. 4). Cohen’s kappa, which adjusts agreement for chance, was 0.93 for the original reports versus 0.94 to 0.97 for recent trials (Results, p. 4). Alternative judges rescored 405 reviews, and their rankings closely matched the original judges’ rankings, with Spearman correlations of 0.992 to 0.996 (Results, p. 4).
+- [[sysrev/dgraph/evidence/EVD - Major-error scores stayed high on recent reports|EVD E-F10 · Major-error scores stayed high on recent reports]]
 
 - [[sysrev/dgraph/evidence/EVD - Models recalled error types, not answer keys|EVD E-F8 · Models recalled error types, not answer keys]]
 
@@ -272,9 +270,19 @@ cvtNodes:
 
 - [[sysrev/dgraph/evidence/EVD - Most models scored similarly on both sets|EVD E-F13 · Most models scored similarly on both sets]]
 
+#### Time and cost
+
 - [[sysrev/dgraph/evidence/EVD - Model reviews took minutes rather than hours|EVD E-F19 · Model reviews took minutes rather than hours]]
 
 - [[sysrev/dgraph/evidence/EVD - Higher detection sometimes cost more per review|EVD E-F20 · Higher detection sometimes cost more per review]]
+
+#### More findings
+
+- **Missing information was harder to spot consistently.** Primary evidence. Leading models caught the missing sample-size calculation in all or nearly all reviews, compared with scores of 29% to 91% for the other models (Results, p. 9). Across models, scores for missing reasons for non-enrolment ranged from 24% to 100%, versus 3% to 18% for the unreported Hawthorne effect, a change in behavior from being observed (Results, p. 9).
+
+- **Higher detection went with more control flags.** Secondary evidence. The Spearman rank correlation between sensitivity and specificity was −0.76 across 15 models, versus −0.55 among the 12 tested on every recent trial (Results, p. 10). Models flagged unsupported conclusions in 576 control reviews, whereas text–table discrepancies drew flags in 3 or fewer (Results, p. 10).
+
+- **Model judges usually assigned the same scores.** Secondary evidence. On inserted-error review scoring, judge agreement was 94.4% for the original reports versus 95.3% to 97.9% for the recent trials (Results, p. 4). Cohen’s kappa, which adjusts agreement for chance, was 0.93 for the original reports versus 0.94 to 0.97 for recent trials (Results, p. 4). Alternative judges rescored 405 reviews, and their rankings closely matched the original judges’ rankings, with Spearman correlations of 0.992 to 0.996 (Results, p. 4).
 
 ### 💡 Claims
 
@@ -288,20 +296,25 @@ cvtNodes:
 
 ### 🛑 Caveats
 
-- [[sysrev/dgraph/caveats/CVT - Report text only|CVT V-V1 - Models saw only the trial reports, so they could not check underlying data, analysis code or undisclosed protocol deviations.]]
+#### Limited scope
 
-- [[sysrev/dgraph/caveats/CVT - Control flags are not necessarily false alarms|CVT V-V2 - Flags on unmodified reports could identify real limitations, so treating all flags as false positives can understate specificity.]]
+- [[sysrev/dgraph/caveats/CVT - Report text only|CVT V-V1 - Models saw only the trial reports, so they could not check underlying data, analysis code or undisclosed protocol deviations.]]
 
 - [[sysrev/dgraph/caveats/CVT - A narrow benchmark|CVT V-V3 - The benchmark tested predefined errors in randomized trial reports, not other study designs or other aspects of peer review.]]
 
-- [[sysrev/dgraph/caveats/CVT - Historical comparison, no independent human validation|CVT V-V4 - Human reviews were historical, with no independent human check of the modified reports or model scores.]]
+#### Scoring and validation
 
-- [[sysrev/dgraph/caveats/CVT - Uneven model coverage|CVT V-V5 - The additional trial reports were prepared and checked by language-model agents, and only a subset of models reviewed them, once each.]]
+- [[sysrev/dgraph/caveats/CVT - Control flags are not necessarily false alarms|CVT V-V2 - Flags on unmodified reports could identify real limitations, so treating all flags as false positives can understate specificity.]]
+
+- [[sysrev/dgraph/caveats/CVT - Historical comparison, no independent human validation|CVT V-V4 - Human reviews were historical, with no independent human check of the modified reports or model scores.]]
 
 - [[sysrev/dgraph/caveats/CVT - Agreement does not rule out shared bias|CVT V-V6 - Model judges can agree while sharing biases, such as favoring reviews that resemble their own.]]
 
-- [[sysrev/dgraph/caveats/CVT - Prior exposure remains possible|CVT V-V7 - Earlier summaries could expose models to trial findings even when the full reports appeared after their stated training cutoffs.]]
+#### Data preparation and leakage
 
+- [[sysrev/dgraph/caveats/CVT - Uneven model coverage|CVT V-V5 - The additional trial reports were prepared and checked by language-model agents, and only a subset of models reviewed them, once each.]]
+
+- [[sysrev/dgraph/caveats/CVT - Prior exposure remains possible|CVT V-V7 - Earlier summaries could expose models to trial findings even when the full reports appeared after their stated training cutoffs.]]
 
 ## Quality signals
 

@@ -3,13 +3,13 @@
 
 A list of six or more linked nodes in one section (a source's Evidence, Claims, Questions or Caveats; a claim's
 Supporting Evidence, Refuting Evidence or Caveats; an evidence page's Supports Claim(s) or Caveats) gets two to six
-small group headings (#### Label), proposed by Claude Sonnet 5.5 from the items' own titles. Nothing is reworded,
+small group headings (#### Label), proposed by Claude Opus 5.5 (effort medium; JP, 2026-12-20: not Sonnet 5.5) from the items' own titles. Nothing is reworded,
 dropped or added: every item keeps its line and any callout under it, and only moves under a heading.
 
 Runs after reverse_links.py (which rewrites some of these sections) and before build-graph.mjs.
 
   python3 group_lists.py --estimate                  how many lists, tokens and cost; no calls
-  python3 group_lists.py --propose [--pages N]       ask Sonnet 5.5; writes pipeline/runs/group-lists/<run>/proposals.json
+  python3 group_lists.py --propose [--pages N]       ask Opus 5.5 through the batch API; writes pipeline/runs/group-lists/<run>/proposals.json and raw.json
   python3 group_lists.py --apply FILE.json           writes the groups into the vault (only lists still unchanged)
 
 A proposal is applied only if it covers every item exactly once, has 2 to 6 groups of at least 2 items each, and labels
@@ -23,7 +23,7 @@ import signals_common as sc
 VAULT = sc.VAULT
 DG = VAULT / 'sysrev' / 'dgraph'
 RUNS = VAULT / 'pipeline' / 'runs' / 'group-lists'
-MODEL = 'claude-sonnet-5-5'
+MODEL = 'claude-opus-5-5'
 MIN_ITEMS = 6
 SECTIONS = {   # folder -> headings whose lists are grouped
     'source': [r'#{2,3} 📊 Evidence', r'#{2,3} 💡 Claims', r'#{2,3} ❓ Questions', r'#{2,3} 🛑 Caveats'],
@@ -65,6 +65,19 @@ def lists_in(path: Path):
         if first is None: continue
         items, _ = split_blocks(body[first:])
         if len(items) >= MIN_ITEMS: out.append((lines[start], items))
+    return out
+
+
+def last_groups(text):
+    """The groups of the last JSON answer in the reply. A model sometimes writes an answer, notices it broke a rule
+    (a one-item group) and writes a corrected one; matching from the first '{' to the last '}' joined both and failed
+    (60 of 62 Opus failures, 2026-12-20)."""
+    dec, out, i = json.JSONDecoder(), None, 0
+    while (j := text.find('{', i)) != -1:
+        try: o, e = dec.raw_decode(text[j:]); i = j + e
+        except json.JSONDecodeError: i = j + 1; continue
+        g = o.get('groups') if isinstance(o, dict) else None
+        if isinstance(g, list) and all(isinstance(x, dict) and isinstance(x.get('label'), str) and isinstance(x.get('keys'), list) for x in g): out = g
     return out
 
 
@@ -123,7 +136,7 @@ def main():
     if args.estimate:
         import llm_batch as lb
         tin = sum(len(SYSTEM) // 4 + sum(len(t) for _, t, _ in items) // 4 + 40 for _, _, items in todo); tout = 150 * len(todo)
-        print(f'{len(todo)} lists on {len({p for p, _, _ in todo})} pages; about {tin:,} input tokens; about USD {lb.cost(MODEL, tin, tout):.2f} with {MODEL}.'); return
+        print(f'{len(todo)} lists on {len({p for p, _, _ in todo})} pages; about {tin:,} input tokens; about USD {lb.cost(MODEL, tin, tout, batch=True):.2f} with {MODEL} through the batch API, before thinking tokens.'); return
     import llm_batch as lb
     if args.pages:
         keep = []; seen = []
@@ -133,17 +146,22 @@ def main():
                 seen.append(p)
             keep.append((p, h, items))
         todo = keep
-    reqs = [lb.Req(id=f'{i}', model=MODEL, effort='low', max_tokens=1500, system=SYSTEM,
+    reqs = [lb.Req(id=f'{i}', model=MODEL, effort='medium', max_tokens=8000, system=SYSTEM,
                    text=f'Section: {h.lstrip("# ")}\n' + '\n'.join(f'{k}: {t}' for k, t, _ in items)) for i, (p, h, items) in enumerate(todo)]
-    res = lb.run_standard(reqs); props = []
+    run = RUNS / time.strftime('%Y%m%d_%H%M%S'); run.mkdir(parents=True, exist_ok=True)
+    job = lb.submit_batch(reqs); (run / 'job.json').write_text(json.dumps(job), encoding='utf-8')   # batch API only (JP, 2026-12-20)
+    print(time.strftime('%H:%M:%S'), 'submitted batch', job['id'], job['n'], 'requests', flush=True)
+    while (st := lb.poll_batch(job)) == 'running':
+        print(time.strftime('%H:%M:%S'), 'progress', lb.batch_progress(job), flush=True); time.sleep(60)
+    if st == 'failed': sys.exit(f'batch {job["id"]} failed')
+    res = lb.fetch_batch(job); props = []
     for i, (p, h, items) in enumerate(todo):
-        r = res[str(i)]; m = re.search(r'\{.*\}', r.text or '', re.S)
-        try: groups = json.loads(m.group(0))['groups'] if m else None
-        except (json.JSONDecodeError, KeyError): groups = None
+        r = res[str(i)]; groups = last_groups(r.text or '')
         keys = [k for k, _, _ in items]
         props.append({'page': str(p.relative_to(DG)), 'heading': h, 'groups': groups if groups and valid(groups, keys) else None,
                       'items': {k: t for k, t, _ in items}})
-    run = RUNS / time.strftime('%Y%m%d_%H%M%S'); run.mkdir(parents=True, exist_ok=True)
+    (run / 'raw.json').write_text(json.dumps({f'{p.relative_to(DG)} | {h}': res[str(i)].text if res[str(i)].ok else f'ERROR {res[str(i)].err}'
+                                              for i, (p, h, _) in enumerate(todo)}, indent=2, ensure_ascii=False), encoding='utf-8')
     (run / 'proposals.json').write_text(json.dumps([p for p in props if p['groups']], indent=2, ensure_ascii=False), encoding='utf-8')
     bad = [p['page'] for p in props if not p['groups']]
     print(f'{len(props) - len(bad)} of {len(props)} proposals usable; review {run / "proposals.json"}, then --apply it.' + (f' Unusable: {bad}' if bad else ''))
