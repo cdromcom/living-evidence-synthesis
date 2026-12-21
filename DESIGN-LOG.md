@@ -269,3 +269,11 @@ QUE, CLM and SRC pages) stayed in brackets. It also skipped table rows that star
 | Question rendering | A `#### Label` group heading no longer ends a Supported By block, so a grouped list is not shown as "No claim answers this question yet"; question pages get the small group-heading style, except the other papers' "Supported By (Author Year)" and "Refuted By" headings. | `lib/markdown.ts` |
 | Theme fade | The light and dark cross-fade takes 900 ms instead of 300 ms (JP: "3X slower"). | `app/globals.css` |
 | Empty question | "No claim answers this question yet" (only QUE-045 today) is shown in the "missing screenshot" box with an empty claim card and a dashed card behind it, drawn for LIVES in the same line style (JP chose option D of four; the others were Lucide, Tabler and Phosphor icons). The dashes are set in CSS because the page's HTML sanitizer drops `stroke-dasharray`. | `lib/markdown.ts`, `app/globals.css`, `docs/design/site-design-rules.md` |
+
+## Follow-up, 2026-12-21: keeping the style in future runs
+
+| What | Change | Files |
+| --- | --- | --- |
+| Skill.md | Rule 23 lists the site-side style a run must not undo; rules 15 and 20 now match the live section names and the muted group labels. | `vault/pipeline/skills/Skill.md` |
+| Design check | Also checks every section name, no hover previews on node links, and the homepage treemap. | `scripts/check-design-rules.mjs` |
+| CI | A new "Design check" workflow runs on every pull request and on site-code pushes to main, not only after vault changes. | `.github/workflows/design-check.yml` |

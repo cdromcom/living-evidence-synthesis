@@ -1,0 +1,26 @@
+name: Design check
+
+# Winter-break design rules (DESIGN-LOG.md, Skill.md rule 23): runs on every pull request and every push to main
+# that touches the site or the vault, so a change to the site code can't drop a style rule unnoticed.
+on:
+  pull_request:
+  push:
+    branches: [main]
+    paths:
+      - "app/**"
+      - "components/**"
+      - "lib/**"
+      - "scripts/**"
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+      - run: node --experimental-strip-types --no-warnings scripts/check-design-rules.mjs
