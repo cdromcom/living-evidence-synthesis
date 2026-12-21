@@ -1197,6 +1197,29 @@ export function renderMarkdown(
 }
 
 /** The renderer without the sanitising step; exported only for scripts/check-sanitize.ts. */
+/**
+ * Section names as readers see them (JP, 2026-12-21: "Papers Claiming", "Refute Questions", and the same pattern
+ * for the rest). The vault keeps its own headings, because build-graph.mjs, reverse_links.py, check_links.py and
+ * vault_to_gsheet.py find sections by those names; only the page text changes. Heading ids stay as they were.
+ */
+export const SECTION_DISPLAY_NAMES: [RegExp, string][] = [
+  [/^(?:Key )?Papers Making This Claim$/i, "Papers Claiming"],
+  [/^(?:Key )?Papers Asking (?:this )?Question$/i, "Papers Asking"],
+  [/^Supports Question\(s\)$/i, "Support Questions"],
+  [/^Refutes Question\(s\)$/i, "Refute Questions"],
+  [/^Answers Question\(s\)$/i, "Answer Questions"],
+  [/^Supports Claim\(s\)$/i, "Support Claims"],
+  [/^Refutes Claim\(s\)$/i, "Refute Claims"],
+];
+
+function displaySectionNames(html: string): string {
+  return html.replace(/(<h([2-4])(?: [^>]*)?>)([\s\S]*?)(<\/h\2>)/g, (m, open: string, _l: string, inner: string, close: string) => {
+    const text = stripTags(inner).trim();
+    const hit = SECTION_DISPLAY_NAMES.find(([re]) => re.test(text));
+    return hit ? `${open}${hit[1]}${close}` : m;
+  });
+}
+
 export function renderMarkdownUnsanitized(
   md: string,
   policy: AccordionPolicy = "open",
@@ -1252,8 +1275,14 @@ export function renderMarkdownUnsanitized(
             : policy === "CVT"
               ? caveatSwitches(promoteSectionH3s(tagged))
               : promoteSectionH3s(tagged);
-  const wrapped = wrapAccordionSections(sectioned, openPredicate(policy), {
-  });
+  // Group headings that group_lists.py puts inside long lists (JP, 2026-12-21) get their own small style.
+  const grouped =
+    policy === "open" || policy === "QUE"
+      ? sectioned
+      : sectioned.replace(/<h4([^>]*)>((?:(?!<\/h4>)[\s\S])*)<\/h4>(?=\s*<ul>\s*<li>\s*(?:<p>\s*)?(?:<a [^>]*href="\/nodes\/|<strong>))/g,
+          (_m, attrs: string, inner: string) => `<h4${attrs} class="list-group">${inner}</h4>`);
+  const wrapped = displaySectionNames(wrapAccordionSections(grouped, openPredicate(policy), {
+  }));
   return {
     html: wrapped,
     // Node pages read the outline off the final page, after H3 promotion and the dropped Claim section.

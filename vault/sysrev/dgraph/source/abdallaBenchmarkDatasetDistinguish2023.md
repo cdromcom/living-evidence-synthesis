@@ -242,6 +242,8 @@ cvtNodes:
 
 ### 📊 Evidence
 
+#### Logistic regression
+
 - [[sysrev/dgraph/evidence/EVD - Logistic regression struggled with unfamiliar writing|EVD E-F1 · Logistic regression struggled with unfamiliar writing]]
 
 > [!grounding]- Grounding screenshot: Table 3, p. 12
@@ -257,11 +259,15 @@ cvtNodes:
 
 - [[sysrev/dgraph/evidence/EVD - Logistic regression missed most unseen outputs|EVD E-F3 · Logistic regression missed most unseen outputs]]
 
+#### Random forest
+
 - [[sysrev/dgraph/evidence/EVD - Random forest recognized familiar generated reports|EVD E-F4 · Random forest recognized familiar generated reports]]
 
 - [[sysrev/dgraph/evidence/EVD - GPT-3 examples helped random forest unevenly|EVD E-F5 · GPT-3 examples helped random forest unevenly]]
 
 - [[sysrev/dgraph/evidence/EVD - Random forest transferred poorly without ChatGPT examples|EVD E-F6 · Random forest transferred poorly without ChatGPT examples]]
+
+#### Galactica
 
 - [[sysrev/dgraph/evidence/EVD - Galactica performed best on the mixed test|EVD E-F7 · Galactica performed best on the mixed test]]
 
@@ -269,19 +275,27 @@ cvtNodes:
 
 - [[sysrev/dgraph/evidence/EVD - Galactica missed most co-created research reports|EVD E-F9 · Galactica missed most co-created research reports]]
 
+#### RoBERTa
+
 - [[sysrev/dgraph/evidence/EVD - RoBERTa favored ChatGPT detection over human recognition|EVD E-F10 · RoBERTa favored ChatGPT detection over human recognition]]
 
 - [[sysrev/dgraph/evidence/EVD - RoBERTa caught more edits but flagged humans|EVD E-F11 · RoBERTa caught more edits but flagged humans]]
 
 - [[sysrev/dgraph/evidence/EVD - RoBERTa recognized more human reports without ChatGPT examples|EVD E-F12 · RoBERTa recognized more human reports without ChatGPT examples]]
 
+#### Ada and DetectGPT
+
 - [[sysrev/dgraph/evidence/EVD - Fine-tuned Ada did not generalize to Curie|EVD E-F13 · Fine-tuned Ada did not generalize to Curie]]
 
 - [[sysrev/dgraph/evidence/EVD - DetectGPT recognized humans but missed Curie|EVD E-F14 · DetectGPT recognized humans but missed Curie]]
 
+#### Prompting ChatGPT
+
 - [[sysrev/dgraph/evidence/EVD - Direct ChatGPT prompting rarely spotted machine involvement|EVD E-F15 · Direct ChatGPT prompting rarely spotted machine involvement]]
 
 - [[sysrev/dgraph/evidence/EVD - Feature extraction improved on direct prompting|EVD E-F16 · Feature extraction improved on direct prompting]]
+
+#### More findings
 
 - **Word choices differed by authorship label.** Primary: Word-based models associated human reports with more varied vocabulary and more references to earlier work or specific sections. They associated generated reports with more generic terms such as *approach* and *implications*.
 
@@ -305,19 +319,23 @@ cvtNodes:
 
 ### 🛑 Caveats
 
+#### Data
+
 - [[sysrev/dgraph/caveats/CVT - Human labels could contain errors|CVT V-V1 - Some arXiv reports published by November 2022 may have contained machine-generated text despite being labeled human-written.]]
+
+- [[sysrev/dgraph/caveats/CVT - The benchmark did not cover full reports|CVT V-V4 - PDF parsing and computing constraints restricted the benchmark to abstracts, introductions, and conclusions rather than full reports.]]
+
+- [[sysrev/dgraph/caveats/CVT - Benchmark results may not transfer|CVT V-V6 - Potential dataset bias limits how far detection results generalize beyond the benchmark.]]
+
+---
+
+#### Limits on testing
 
 - [[sysrev/dgraph/caveats/CVT - Some training comparisons were unavailable|CVT V-V2 - Limited OpenAI API credits prevented the study from fine-tuning GPT-3 on additional training sets.]]
 
 - [[sysrev/dgraph/caveats/CVT - Prompted and feature-based tests used samples|CVT V-V3 - API limits restricted ChatGPT prompting and its feature-based detector to 100 sampled research reports per test set.]]
 
-- [[sysrev/dgraph/caveats/CVT - The benchmark did not cover full reports|CVT V-V4 - PDF parsing and computing constraints restricted the benchmark to abstracts, introductions, and conclusions rather than full reports.]]
-
 - [[sysrev/dgraph/caveats/CVT - Other zero-shot detectors were not tested at scale|CVT V-V5 - The study could not test other zero-shot detectors such as GPTZero at benchmark scale.]]
-
-- [[sysrev/dgraph/caveats/CVT - Benchmark results may not transfer|CVT V-V6 - Potential dataset bias limits how far detection results generalize beyond the benchmark.]]
-
----
 
 ## Quality signals
 

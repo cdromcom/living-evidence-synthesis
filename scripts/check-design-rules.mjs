@@ -67,7 +67,7 @@ for (const rel of pages) {
 const code = (p) => (existsSync(join(ROOT, p)) ? read(p) : "");
 const plot = code("components/ClaimResultsPlot.tsx");
 if (/overflow-(x|y)?-?(auto|scroll)|max-h-/.test(plot)) fail("No scrolling in Weighted Evidence", "ClaimResultsPlot.tsx has a scroll container or max-height");
-if (!/Synthesis plot: k = /.test(plot)) fail("Synthesis plot title", 'ClaimResultsPlot.tsx no longer titles the plot "Synthesis plot: k = N EVDs, metric"');
+if (!/Synthesis plot: (<i>)?k(<\/i>)? = /.test(plot)) fail("Synthesis plot title", 'ClaimResultsPlot.tsx no longer titles the plot "Synthesis plot: k = N EVDs, metric"');
 const css = code("app/globals.css");
 if (!/\.plot-media \.media-scroll \{ overflow: visible; \}/.test(css)) fail("No scrolling in Weighted Evidence", "globals.css lost `.plot-media .media-scroll { overflow: visible; }`");
 if (!/\.media-overlay \{[^}]*background: var\(--color-paper\)/s.test(css)) fail("Solid full screen", ".media-overlay background is not var(--color-paper)");

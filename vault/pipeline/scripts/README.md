@@ -104,6 +104,12 @@ Dependencies: `fitz` (PyMuPDF), `pdftoppm` (poppler-utils, optional).
   price; `--cap` (default USD 10) stops the run and writes nothing. Output: `lib/promptTactics.generated.json` and
   `pipeline/runs/prompt-tactics/<run>/spot-check.csv` (three papers per batch for JP).
 
+## Added 2026-12-21 (grouped lists)
+
+- `group_lists.py`: after `reverse_links.py`, groups every list of 6 or more linked nodes on source, claim and evidence
+  pages under 2 to 6 `#### Label` headings proposed by Claude Sonnet 5.5. `--estimate`, `--propose [--pages N]`,
+  `--apply proposals.json`. Moves lines only; every item and callout is kept.
+
 ## Setup
 Read `pipeline/SETUP.md` first: folder layout, accounts, API keys, browser settings. Scripts fail partway without it.
 - `tidy_new_papers.py` (2026-12-04): Word files in the report folders become PDFs (Microsoft Word, Mac only; the Word file moves to `word-originals/`), every PDF gets the name `Author - Year - Title.pdf` from its DOI and OpenAlex, duplicates go to the Trash; `find_supp_mat.py scan` runs it first. Log: `~/.cache/lives-bench/screening/tidy_log.jsonl`.
