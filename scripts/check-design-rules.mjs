@@ -141,6 +141,9 @@ if (!/table:not\(\.plot-table\) thead th \{[^}]*border-top: 1\.5px/s.test(css2))
 const mdLib = code("lib/markdown.ts");
 if (!/MISSING_SHOT_SVG/.test(mdLib) || /none\("screenshot"\)/.test(mdLib)) fail("Missing screenshot", 'a node with no screenshot shows the drawn "missing screenshot" placeholder');
 if (!/EVD: \[\[\/\^Source\$\/i, "Paper Showing"\]\]/.test(mdLib)) fail("Section names", 'an EVD page\'s "Source" section reads "Paper Showing"');
+if (!/"Refutes Questions"\]/.test(mdLib)) fail("Section names", 'a claim page\'s "Refutes Question(s)" section reads "Refutes Questions"');
+if (!/policy === "EVD" \|\| policy === "CVT"\)\s*\n\s*md = md\.replace\(\/\^\(## Source/.test(mdLib)) fail("Paper tiles", "a caveat page's Source papers show as tiles too");
+if (/one row per finding/.test(plot)) fail("Plot titles", 'an ungrouped synthesis plot\'s title names only the metric (no ", one row per finding")');
 if (!/function paperTiles/.test(mdLib) || (mdLib.match(/paperTiles\(body\)/g) || []).length < 2)
   fail("Paper tiles", "Papers Claiming, Papers Asking and Paper Showing show one tile per paper (design B)");
 if (!/md = superscriptCitations\(/.test(mdLib)) fail("Superscript citations", "lib/markdown.ts no longer turns bracketed citations into superscript markers");

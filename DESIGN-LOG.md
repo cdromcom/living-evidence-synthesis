@@ -233,3 +233,12 @@ QUE, CLM and SRC pages) stayed in brackets. It also skipped table rows that star
 | Quotes | Checked all 876 pages: no citation inside quoted text became a superscript. The design check now fails if one does. | `scripts/check-design-rules.mjs`, `vault/pipeline/skills/Skill.md` |
 | Section name | An EVD page's "Source" reads "Paper Showing". The vault heading stays "Source". | `lib/markdown.ts` |
 | Paper tiles | Papers Claiming, Papers Asking and Paper Showing show one tile per paper (design B): year, title, author and year, venue, all from the source node. | `lib/markdown.ts`, `app/globals.css` |
+
+## Follow-up, 2026-12-21: caveat tiles, plot titles, Refutes Questions
+
+| What | Change | Files |
+| --- | --- | --- |
+| Paper tiles | A caveat page's Source shows its paper as a tile. The heading stays "Source". | `lib/markdown.ts` |
+| Plot titles | A plot with no groups is titled with its metric only; ", one row per finding" is gone. | `components/ClaimResultsPlot.tsx` |
+| Section name | A claim page's "Refutes Question(s)" reads "Refutes Questions". | `lib/markdown.ts` |
+| Checks | The design check covers all three. | `scripts/check-design-rules.mjs`, `vault/pipeline/skills/Skill.md`, `docs/design/site-design-rules.md` |
