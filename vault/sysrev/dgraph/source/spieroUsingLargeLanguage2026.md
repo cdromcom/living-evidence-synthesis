@@ -315,7 +315,6 @@ cvtNodes:
 
 - [[sysrev/dgraph/caveats/CVT - Prompt not optimized|CVT V-V7 - The benchmark used an unoptimized prompt with brief TRIPOD item descriptions.]]
 
----
 
 ## Quality signals
 

@@ -520,10 +520,10 @@ None recorded.
 
 > [!info] Quotes
 >
-> "Here, using causal mediation analysis as a representative methodological domain, we benchmarked state-of-the-art LLMs against expert human reviewers across 180 full-text scientific articles." (Zhang et al. 2026, p. -27, Abstract)
+> "Here, using causal mediation analysis as a representative methodological domain, we benchmarked state-of-the-art LLMs against expert human reviewers across 180 full-text scientific articles." (Zhang et al. 2026, p. 1, Abstract)
 
-> [!grounding]- Grounding screenshot: quote, p. -27
-> **Caption:** The quote from Zhang et al. 2026, p. -27, Abstract, highlighted on the page.
+> [!grounding]- Grounding screenshot: quote, p. 1
+> **Caption:** The quote from Zhang et al. 2026, p. 1, Abstract, highlighted on the page.
 >
 > ![[zhangLargeLanguageModels2026-que-Q-Q1-quote.png]]
 

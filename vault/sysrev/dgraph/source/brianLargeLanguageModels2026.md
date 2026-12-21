@@ -302,7 +302,6 @@ cvtNodes:
 
 - [[sysrev/dgraph/caveats/CVT - Prior exposure remains possible|CVT V-V7 - Earlier summaries could expose models to trial findings even when the full reports appeared after their stated training cutoffs.]]
 
----
 
 ## Quality signals
 

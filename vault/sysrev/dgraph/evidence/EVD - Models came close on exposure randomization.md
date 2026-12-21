@@ -15,7 +15,7 @@ updated: 2026-12-06
 nodeID: 01a24d62-5527-7e63-99ed-8c9b91128cad
 draftID: E-F3
 title: "Models came close on exposure randomization"
-summary: "Models came close on exposure randomization. Across both prompts, the four main models scored 0.95–0.97 in accuracy on randomized exposure, versus 0.98 for the top reviewer (Figure 3, p. -16). Detailed instructions added little compared with the basic prompt on this check."
+summary: "Models came close on exposure randomization. Across both prompts, the four main models scored 0.95–0.97 in accuracy on randomized exposure, versus 0.98 for the top reviewer (Figure 3, p. 12). Detailed instructions added little compared with the basic prompt on this check."
 source: "[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. 2026]]"
 citekey: zhangLargeLanguageModels2026
 run_id: 2026-12-05_o6-h2b
@@ -182,7 +182,7 @@ GPT-4o-mini, GPT-4o, GPT-o3, and GPT-5 checked psychiatry and psychology researc
 | `nodeID` | 01a24d62-5527-7e63-99ed-8c9b91128cad |
 | `draftID` | E-F3 |
 | `title` | Models came close on exposure randomization |
-| `summary` | Models came close on exposure randomization. Across both prompts, the four main models scored 0.95–0.97 in accuracy on randomized exposure, versus 0.98 for the top reviewer (Figure 3, p. -16). Detailed instructions added little compared with the basic prompt on this check. |
+| `summary` | Models came close on exposure randomization. Across both prompts, the four main models scored 0.95–0.97 in accuracy on randomized exposure, versus 0.98 for the top reviewer (Figure 3, p. 12). Detailed instructions added little compared with the basic prompt on this check. |
 | `source` | [[sysrev/dgraph/source/zhangLargeLanguageModels2026/Zhang et al. 2026]] |
 | `citekey` | zhangLargeLanguageModels2026 |
 | `run_id` | 2026-12-05_o6-h2b |

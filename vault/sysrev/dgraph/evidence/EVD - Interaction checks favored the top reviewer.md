@@ -15,7 +15,7 @@ updated: 2026-12-06
 nodeID: 01a24d62-6126-784b-afae-32361f375c9d
 draftID: E-F9
 title: "Interaction checks favored the top reviewer"
-summary: "Interaction checks favored the top reviewer. For treatment-by-mediator interaction tests on the outcome, GPT-5 and GPT-o3 reached 0.53–0.59 F1 versus 0.89 for the top reviewer (Figure 4, p. -15). On the same task, GPT-4o reached 0.22–0.26 and GPT-4o-mini reached 0.03–0.04 in F1 (Figure 4, p. -15)."
+summary: "Interaction checks favored the top reviewer. For treatment-by-mediator interaction tests on the outcome, GPT-5 and GPT-o3 reached 0.53–0.59 F1 versus 0.89 for the top reviewer (Figure 4, p. 13). On the same task, GPT-4o reached 0.22–0.26 and GPT-4o-mini reached 0.03–0.04 in F1 (Figure 4, p. 13)."
 source: "[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. 2026]]"
 citekey: zhangLargeLanguageModels2026
 run_id: 2026-12-05_o6-h2b
@@ -185,7 +185,7 @@ GPT-5 and GPT-o3 checked psychiatry and psychology research reports for exposure
 | `nodeID` | 01a24d62-6126-784b-afae-32361f375c9d |
 | `draftID` | E-F9 |
 | `title` | Interaction checks favored the top reviewer |
-| `summary` | Interaction checks favored the top reviewer. For treatment-by-mediator interaction tests on the outcome, GPT-5 and GPT-o3 reached 0.53–0.59 F1 versus 0.89 for the top reviewer (Figure 4, p. -15). On the same task, GPT-4o reached 0.22–0.26 and GPT-4o-mini reached 0.03–0.04 in F1 (Figure 4, p. -15). |
+| `summary` | Interaction checks favored the top reviewer. For treatment-by-mediator interaction tests on the outcome, GPT-5 and GPT-o3 reached 0.53–0.59 F1 versus 0.89 for the top reviewer (Figure 4, p. 13). On the same task, GPT-4o reached 0.22–0.26 and GPT-4o-mini reached 0.03–0.04 in F1 (Figure 4, p. 13). |
 | `source` | [[sysrev/dgraph/source/zhangLargeLanguageModels2026/Zhang et al. 2026]] |
 | `citekey` | zhangLargeLanguageModels2026 |
 | `run_id` | 2026-12-05_o6-h2b |

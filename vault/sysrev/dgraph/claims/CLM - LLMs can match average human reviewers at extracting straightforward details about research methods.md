@@ -75,10 +75,10 @@ LLMs can match average human reviewers at extracting straightforward details abo
 
 > [!info] Quotes
 >
-> "Our study demonstrates that as of September 2025, state-of-the-art LLMs can match average human reviewers in extracting straightforward methodological information from systematic reviews." (Zhang et al. 2026, p. -17, Conclusions)
+> "Our study demonstrates that as of September 2025, state-of-the-art LLMs can match average human reviewers in extracting straightforward methodological information from systematic reviews." (Zhang et al. 2026, p. 11, Conclusions)
 
-> [!grounding]- Grounding screenshot: quote, p. -17
-> **Caption:** The quote from Zhang et al. 2026, p. -17, Conclusions, highlighted on the page.
+> [!grounding]- Grounding screenshot: quote, p. 11
+> **Caption:** The quote from Zhang et al. 2026, p. 11, Conclusions, highlighted on the page.
 >
 > ![[zhangLargeLanguageModels2026-clm-C-C1-quote.png]]
 

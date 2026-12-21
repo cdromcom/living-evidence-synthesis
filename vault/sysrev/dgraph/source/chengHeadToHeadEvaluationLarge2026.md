@@ -253,7 +253,6 @@ cvtNodes:
 
 - **Stable pooled findings do not validate the flags.** The supplement lists different sets of persistently high-risk trials for the two models, despite the discussion’s claim of full agreement<span class="cite" data-cite="Table S11, pp. 64–65; Section 4.2, p. 10">15</span>. Similar results after exclusions show stability under that analysis, not that the remaining evidence is less biased.
 
----
 
 ## Quality signals
 

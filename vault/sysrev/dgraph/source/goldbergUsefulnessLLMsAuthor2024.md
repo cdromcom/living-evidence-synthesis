@@ -219,7 +219,6 @@ cvtNodes:
 
 - **Revisions do not establish causation.** The study had no comparison group that went without feedback. Longer justifications do not by themselves show better reporting.
 
----
 
 ## Quality signals
 

@@ -336,7 +336,6 @@ cvtNodes:
 
 - [[sysrev/dgraph/caveats/CVT - Annotation expertise|CVT V-V7 - Graduate students with limited domain knowledge created the contradicted claims used as reference labels.]]
 
----
 
 ## Quality signals
 

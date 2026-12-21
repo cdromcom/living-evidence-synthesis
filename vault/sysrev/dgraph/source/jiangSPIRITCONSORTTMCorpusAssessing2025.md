@@ -311,7 +311,6 @@ cvtNodes:
 
 - [[sysrev/dgraph/caveats/CVT - Selected checklist items|CVT V-V8 - The annotations omitted some broad, subjective, or rarely reported guideline items.]]
 
----
 
 ## Quality signals
 

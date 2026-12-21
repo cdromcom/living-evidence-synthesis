@@ -318,7 +318,6 @@ cvtNodes:
 
 - [[sysrev/dgraph/caveats/CVT - Prompt effects were not isolated|CVT V-V8 - The benchmark did not test what changed when parts of the three-layer prompt were altered or removed.]]
 
----
 
 ## Quality signals
 

@@ -37,6 +37,20 @@ SYSTEM = ('You group a list of findings, claims, questions or caveats from one r
           'Answer with JSON only: {"groups": [{"label": "...", "keys": ["E-F1", ...]}]}.')
 
 
+def split_blocks(body):
+    """Items with the lines that belong to them (blank lines, callouts, indented lines), and the rest: findings with no
+    page of their own, a horizontal rule or any other line, which stay together after the groups."""
+    items, rest, cur = [], [], None
+    for l in body:
+        m = ITEM.match(l)
+        if m:
+            cur = [m.group(1), re.sub(r'^- \[\[[^\]|]+\|', '', l).split(']]')[0], [l]]; items.append(cur); continue
+        if cur is not None and (not l.strip() or l.startswith('>') or l.startswith(' ') or l.startswith('\t')):
+            cur[2].append(l); continue
+        cur = None; rest.append(l)
+    return items, rest
+
+
 def lists_in(path: Path):
     """(heading line, [(key, title, block lines)]) for each groupable section with MIN_ITEMS or more items and no groups yet."""
     folder = path.parent.name; text = path.read_text(encoding='utf-8'); lines = text.split('\n'); out = []
@@ -47,12 +61,9 @@ def lists_in(path: Path):
         end = next((i for i in range(start + 1, len(lines)) if re.match(r'^(#+)\s', lines[i]) and len(re.match(r'^(#+)', lines[i]).group(1)) <= level), len(lines))
         body = lines[start + 1:end]
         if any(l.startswith('#### ') for l in body): continue   # already grouped
-        items, cur = [], None
-        for l in body:
-            m = ITEM.match(l)
-            if m: cur = [m.group(1), re.sub(r'^- \[\[[^\]|]+\|', '', l).split(']]')[0], [l]]; items.append(cur)
-            elif l.startswith('- '): cur = None   # a finding with no page of its own: not grouped (see rest_of)
-            elif cur is not None: cur[2].append(l)
+        first = next((i for i, l in enumerate(body) if ITEM.match(l)), None)
+        if first is None: continue
+        items, _ = split_blocks(body[first:])
         if len(items) >= MIN_ITEMS: out.append((lines[start], items))
     return out
 
@@ -74,12 +85,9 @@ def apply_groups(path: Path, heading: str, groups):
     body = lines[start + 1:end]
     first = next(i for i, l in enumerate(body) if ITEM.match(l))
     lead = body[:first]   # the info callout or blank lines before the list stay where they are
-    # Findings with no page of their own (plain "- **...**" items and what follows them) go last, under their own heading.
-    rest, inside = [], False
-    for l in body[first:]:
-        if ITEM.match(l): inside = False
-        elif l.startswith('- '): inside = True
-        if inside: rest.append(l)
+    # Findings with no page of their own go last, under their own heading; any other line (a rule, a note) stays after them.
+    _, rest = split_blocks(body[first:])
+    plain = [l for l in rest if l.startswith('- ')]
     new = []
     for g in groups:
         new += [f'#### {g["label"].strip()}', '']
@@ -87,9 +95,10 @@ def apply_groups(path: Path, heading: str, groups):
             blk = items[k][:]
             while blk and blk[-1].strip() == '': blk.pop()
             new += blk + ['']
-    if any(l.strip() for l in rest):
-        while rest and rest[-1].strip() == '': rest.pop()
-        new += ['#### More findings', ''] + rest + ['']
+    while rest and not rest[0].strip(): rest.pop(0)
+    while rest and not rest[-1].strip(): rest.pop()
+    if rest:
+        new += (['#### More findings', ''] if plain else []) + rest + ['']
     lines[start + 1:end] = lead + new
     path.write_text('\n'.join(lines), encoding='utf-8')
     return True

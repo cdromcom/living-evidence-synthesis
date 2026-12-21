@@ -301,7 +301,6 @@ cvtNodes:
 
 - [[sysrev/dgraph/caveats/CVT - Direct charges omit infrastructure|CVT V-V9 - The reported cost comparison does not include indirect infrastructure expenses such as server hosting.]]
 
----
 
 ## Quality signals
 

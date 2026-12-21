@@ -15,7 +15,7 @@ updated: 2026-12-06
 nodeID: 01a24d62-512c-7eab-a771-6496c41ff79a
 draftID: E-F1
 title: "Overall scores depended on the metric"
-summary: "Overall scores depended on the metric. Across 14 mediation checks, GPT-5 and GPT-o3 averaged 87.5% accuracy versus 88.8% for individual reviewers before reconciliation (Results, p. -21). On those same checks, model F1 was 64.0% versus 57.1% for the reviewers, with both groups scored against expert consensus (Results, p. -21)."
+summary: "Overall scores depended on the metric. Across 14 mediation checks, GPT-5 and GPT-o3 averaged 87.5% accuracy versus 88.8% for individual reviewers before reconciliation (Results, p. 7). On those same checks, model F1 was 64.0% versus 57.1% for the reviewers, with both groups scored against expert consensus (Results, p. 7)."
 source: "[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. 2026]]"
 citekey: zhangLargeLanguageModels2026
 run_id: 2026-12-05_o6-h2b
@@ -181,7 +181,7 @@ GPT-5 and GPT-o3 appraised 180 mediation research reports from psychiatry and ps
 | `nodeID` | 01a24d62-512c-7eab-a771-6496c41ff79a |
 | `draftID` | E-F1 |
 | `title` | Overall scores depended on the metric |
-| `summary` | Overall scores depended on the metric. Across 14 mediation checks, GPT-5 and GPT-o3 averaged 87.5% accuracy versus 88.8% for individual reviewers before reconciliation (Results, p. -21). On those same checks, model F1 was 64.0% versus 57.1% for the reviewers, with both groups scored against expert consensus (Results, p. -21). |
+| `summary` | Overall scores depended on the metric. Across 14 mediation checks, GPT-5 and GPT-o3 averaged 87.5% accuracy versus 88.8% for individual reviewers before reconciliation (Results, p. 7). On those same checks, model F1 was 64.0% versus 57.1% for the reviewers, with both groups scored against expert consensus (Results, p. 7). |
 | `source` | [[sysrev/dgraph/source/zhangLargeLanguageModels2026/Zhang et al. 2026]] |
 | `citekey` | zhangLargeLanguageModels2026 |
 | `run_id` | 2026-12-05_o6-h2b |

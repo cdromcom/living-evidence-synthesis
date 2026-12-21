@@ -355,7 +355,6 @@ cvtNodes:
 
 - [[sysrev/dgraph/caveats/CVT - Retrieval may expose source information|CVT V-V8 - Scholarly retrieval in Deep mode may have indirectly exposed detectors to information from the original reports.]]
 
----
 
 ## Quality signals
 

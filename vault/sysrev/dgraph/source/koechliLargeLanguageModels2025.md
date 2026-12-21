@@ -272,7 +272,6 @@ cvtNodes:
 
 - [[sysrev/dgraph/caveats/CVT - The benchmark used standard hypothesis testing|CVT V-V5 - The benchmark excluded trials that used approaches other than standard hypothesis testing, such as Bayesian designs.]]
 
----
 
 ## Quality signals
 

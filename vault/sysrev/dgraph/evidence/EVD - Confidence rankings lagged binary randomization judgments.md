@@ -14,7 +14,7 @@ updated: 2026-12-06
 nodeID: 01a24d62-6cbf-7744-a905-5acb567e529f
 draftID: E-F18
 title: "Confidence rankings lagged binary randomization judgments"
-summary: "Confidence rankings lagged binary randomization judgments. AUC measures how well scores rank positives above negatives; PR-AUC summarizes the trade-off between precision and recall across score thresholds. On randomized-exposure checks, model AUC ranged from 0.22–0.62 with basic prompts and 0.33–0.49 with detailed prompts (Appendix A1, p. -11). PR-AUC was 0.19–0.40, while the binary judgments ..."
+summary: "Confidence rankings lagged binary randomization judgments. AUC measures how well scores rank positives above negatives; PR-AUC summarizes the trade-off between precision and recall across score thresholds. On randomized-exposure checks, model AUC ranged from 0.22–0.62 with basic prompts and 0.33–0.49 with detailed prompts (Appendix A1, p. 17). PR-AUC was 0.19–0.40, while the binary judgments ..."
 source: "[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. 2026]]"
 citekey: zhangLargeLanguageModels2026
 run_id: 2026-12-05_o6-h2b
@@ -171,7 +171,7 @@ GPT-4o-mini, GPT-4o, GPT-o3, and GPT-5 appraising mediation research reports sho
 | `nodeID` | 01a24d62-6cbf-7744-a905-5acb567e529f |
 | `draftID` | E-F18 |
 | `title` | Confidence rankings lagged binary randomization judgments |
-| `summary` | Confidence rankings lagged binary randomization judgments. AUC measures how well scores rank positives above negatives; PR-AUC summarizes the trade-off between precision and recall across score thresholds. On randomized-exposure checks, model AUC ranged from 0.22–0.62 with basic prompts and 0.33–0.49 with detailed prompts (Appendix A1, p. -11). PR-AUC was 0.19–0.40, while the binary judgments ... |
+| `summary` | Confidence rankings lagged binary randomization judgments. AUC measures how well scores rank positives above negatives; PR-AUC summarizes the trade-off between precision and recall across score thresholds. On randomized-exposure checks, model AUC ranged from 0.22–0.62 with basic prompts and 0.33–0.49 with detailed prompts (Appendix A1, p. 17). PR-AUC was 0.19–0.40, while the binary judgments ... |
 | `source` | [[sysrev/dgraph/source/zhangLargeLanguageModels2026/Zhang et al. 2026]] |
 | `citekey` | zhangLargeLanguageModels2026 |
 | `run_id` | 2026-12-05_o6-h2b |

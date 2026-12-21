@@ -306,7 +306,6 @@ cvtNodes:
 > ![[foreroAutomatedAnalysesRisk2025-src-figure1-p3.png]]
 
 
----
 
 ## Quality signals
 

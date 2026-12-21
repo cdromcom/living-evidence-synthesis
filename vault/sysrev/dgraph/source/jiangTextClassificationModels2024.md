@@ -291,7 +291,6 @@ cvtNodes:
 
 - [[sysrev/dgraph/caveats/CVT - Some human labels were harder to distinguish|CVT V-V7 - Human annotators agreed less on closely related checklist items, making those labels a less certain reference.]]
 
----
 
 ## Quality signals
 

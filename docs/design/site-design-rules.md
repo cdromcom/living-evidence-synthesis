@@ -111,9 +111,12 @@ passes do not undo them. Where a rule and older notes disagree, this file wins; 
 - No divider line directly under a section heading.
 - A claim's results are a synthesis plot (`ClaimResultsPlot`, the only plot of its kind): one dot and
   interval per evidence item, one panel per metric, no pooled estimate. Title "Synthesis plot: k = N EVDs, metric"
-  with the metric in lower case, for screen readers only (JP, 2026-12-21): **no visible title, no "Figure" label and no
-  note or footer** on any plot or table. A rule above the rows and one below them, none between rows; the tick labels
-  and the axis label ("Weighted kappa, with 95% CI") sit **below the bottom rule**. Group headings are bold.
+  with the metric in lower case, for screen readers only. Each panel has a **short visible title in lower case, never
+  italic**, naming the metric and the grouping rule ("weighted kappa, grouped by prompt", "cohen's kappa, one row per
+  finding") (JP, 2026-12-21). No "Figure" label, no note, no axis-label footer: the metric is in the title and in each
+  dot's hover note, which stacks value, interval, metric and stance on separate lines. A rule above the rows and one
+  below, none between rows; the tick labels sit below the bottom rule. Type follows Butterick's Practical Typography:
+  true minus signs, an en dash for ranges, tabular figures.
 - **Never italicize a title or heading** anywhere on LIVES (JP, 2026-12-21). Italics are for quotes only. Rows that share a condition prefix ("Maximal prompt: ...") are
   grouped under a small heading and drop the prefix. Labels are the full statement, never shortened or cut off: one line where there
   is room, wrapped where there isn't, stacked above the dot on a phone.
@@ -128,7 +131,17 @@ passes do not undo them. Where a rule and older notes disagree, this file wins; 
 - Readers see "Papers Claiming", "Papers Asking", "Support Questions", "Refute Questions", "Answer Questions",
   "Support Claims" and "Refute Claims" (JP, 2026-12-21). The vault headings stay as they are.
 
+## Citations
+
+- Every citation is a superscript number with the citation on hover (`<span class="cite" data-cite="...">`), never
+  "(Author et al. 2026, p. 5)" or "(Table 2, p. 4)" in the text (JP, 2026-12-21). `superscriptCitations()` in
+  `lib/markdown.ts` converts bracketed author-year citations and locators outside quotes and headings, so the vault can
+  keep either form.
+
 ## Layout
+
+- Source pages have no horizontal rule after Caveats. Papers Claiming and Papers Asking list the paper links bare, with
+  no Info box.
 
 - Long lists of linked nodes are grouped by subtype under small italic headings (`group_lists.py`).
 

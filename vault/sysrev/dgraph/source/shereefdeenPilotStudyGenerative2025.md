@@ -340,7 +340,6 @@ cvtNodes:
 
 - **Some archived outputs use the wrong checklist.** Some outputs in the JBI supplement answer CASP questions instead (Supplement, pp. 102–106 and 114–118). The main Methods do not explain how the authors handled those outputs before calculating agreement (Methods, p. 3).
 
----
 
 ## Quality signals
 

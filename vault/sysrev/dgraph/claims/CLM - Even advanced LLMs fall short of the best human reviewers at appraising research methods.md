@@ -75,10 +75,10 @@ Even advanced LLMs fall short of the best human reviewers at appraising research
 
 > [!info] Quotes
 >
-> "Notably, even the most advanced LLM models tested remain outperformed by the best human reviewers, highlighting the importance of criterion-specific deployment strategies." (Zhang et al. 2026, p. -17, Conclusions)
+> "Notably, even the most advanced LLM models tested remain outperformed by the best human reviewers, highlighting the importance of criterion-specific deployment strategies." (Zhang et al. 2026, p. 11, Conclusions)
 
-> [!grounding]- Grounding screenshot: quote, p. -17
-> **Caption:** The quote from Zhang et al. 2026, p. -17, Conclusions, highlighted on the page.
+> [!grounding]- Grounding screenshot: quote, p. 11
+> **Caption:** The quote from Zhang et al. 2026, p. 11, Conclusions, highlighted on the page.
 >
 > ![[zhangLargeLanguageModels2026-clm-C-C2-quote.png]]
 

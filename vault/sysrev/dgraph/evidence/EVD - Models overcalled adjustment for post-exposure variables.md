@@ -16,7 +16,7 @@ updated: 2026-12-06
 nodeID: 01a24d62-5d1b-7540-b50b-d87e856e553f
 draftID: E-F7
 title: "Models overcalled adjustment for post-exposure variables"
-summary: "Models overcalled adjustment for post-exposure variables. , with figure-derived ranges not yet confirmed by a human. The extracted figures put the main models at 0.74–0.93 accuracy versus 0.99 for the top reviewer on this check (Figure 3, p. -16). Model F1 was 0.23–0.37 versus 0.89 for the top reviewer (Figure 4, p. -15). The results text gives a narrower account of model accuracy on this check ..."
+summary: "Models overcalled adjustment for post-exposure variables. , with figure-derived ranges not yet confirmed by a human. The extracted figures put the main models at 0.74–0.93 accuracy versus 0.99 for the top reviewer on this check (Figure 3, p. 12). Model F1 was 0.23–0.37 versus 0.89 for the top reviewer (Figure 4, p. 13). The results text gives a narrower account of model accuracy on this check ..."
 source: "[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. 2026]]"
 citekey: zhangLargeLanguageModels2026
 run_id: 2026-12-05_o6-h2b
@@ -194,7 +194,7 @@ GPT-4o-mini, GPT-4o, GPT-o3, and GPT-5 checked psychiatry and psychology researc
 | `nodeID` | 01a24d62-5d1b-7540-b50b-d87e856e553f |
 | `draftID` | E-F7 |
 | `title` | Models overcalled adjustment for post-exposure variables |
-| `summary` | Models overcalled adjustment for post-exposure variables. , with figure-derived ranges not yet confirmed by a human. The extracted figures put the main models at 0.74–0.93 accuracy versus 0.99 for the top reviewer on this check (Figure 3, p. -16). Model F1 was 0.23–0.37 versus 0.89 for the top reviewer (Figure 4, p. -15). The results text gives a narrower account of model accuracy on this check ... |
+| `summary` | Models overcalled adjustment for post-exposure variables. , with figure-derived ranges not yet confirmed by a human. The extracted figures put the main models at 0.74–0.93 accuracy versus 0.99 for the top reviewer on this check (Figure 3, p. 12). Model F1 was 0.23–0.37 versus 0.89 for the top reviewer (Figure 4, p. 13). The results text gives a narrower account of model accuracy on this check ... |
 | `source` | [[sysrev/dgraph/source/zhangLargeLanguageModels2026/Zhang et al. 2026]] |
 | `citekey` | zhangLargeLanguageModels2026 |
 | `run_id` | 2026-12-05_o6-h2b |

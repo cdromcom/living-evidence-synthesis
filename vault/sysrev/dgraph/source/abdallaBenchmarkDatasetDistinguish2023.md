@@ -327,7 +327,6 @@ cvtNodes:
 
 - [[sysrev/dgraph/caveats/CVT - Benchmark results may not transfer|CVT V-V6 - Potential dataset bias limits how far detection results generalize beyond the benchmark.]]
 
----
 
 #### Limits on testing
 
