@@ -91,36 +91,6 @@ export default function NodesExplorer({
           placeholder="Search by title or tag…"
           className="h-9 w-full max-w-sm rounded-md border border-border bg-card px-3 text-sm focus:border-forest focus:outline-none focus:ring-1 focus:ring-forest"
         />
-        {/* View and sort sit on the search row, so the filter row never wraps them onto a line of their own (JP, 2026-12-20). */}
-        <div className="ml-auto flex items-center gap-2 text-xs">
-          <div role="group" aria-label="View" className="inline-flex h-9 items-center gap-0.5 rounded-full border border-border bg-card p-0.5">
-            {(["cards", "table"] as const).map((v) => (
-              <button
-                key={v}
-                type="button"
-                aria-pressed={view === v}
-                onClick={() => setView(v)}
-                className={`inline-flex h-full items-center gap-1.5 rounded-full px-3 text-xs font-medium ${
-                  view === v ? "bg-forest text-paper" : "text-muted-ink hover:text-ink"
-                }`}
-              >
-                {v === "cards" ? <LayoutGrid size={14} aria-hidden /> : <Rows3 size={14} aria-hidden />}
-                {v === "cards" ? "Cards" : "Table"}
-              </button>
-            ))}
-          </div>
-          <label htmlFor="nodes-sort" className="sr-only">Sort</label>
-          <select
-            id="nodes-sort"
-            value={sortKey}
-            onChange={(e) => setSortKey(e.target.value as SortKey)}
-            className="h-9 rounded-full border border-border bg-card px-3 text-xs"
-          >
-            <option value="degree">Sort: Links</option>
-            <option value="title">Sort: Title</option>
-            <option value="updated">Sort: Updated</option>
-          </select>
-        </div>
       </div>
 
       <div className="mt-4 flex flex-wrap items-center gap-2">
@@ -155,18 +125,37 @@ export default function NodesExplorer({
             </option>
           ))}
         </select>
-        {(typeFilter.size > 0 || statusFilter !== "all" || query) && (
-          <button
-            onClick={() => {
-              setTypeFilter(new Set());
-              setStatusFilter("all");
-              setQuery("");
-            }}
-            className="text-xs text-muted-ink hover:text-forest"
+        {/* View and sort sit on the filter row, flush with the chips; no Clear filters button (JP, 2026-12-21). Below lg the toggle is icon-only so the row fits. */}
+        <div className="ml-auto flex items-center gap-2 text-xs">
+          <div role="group" aria-label="View" className="inline-flex h-9 items-center gap-0.5 rounded-full border border-border bg-card p-0.5">
+            {(["cards", "table"] as const).map((v) => (
+              <button
+                key={v}
+                type="button"
+                aria-pressed={view === v}
+                onClick={() => setView(v)}
+                title={v === "cards" ? "Cards" : "Table"}
+                className={`inline-flex h-full items-center gap-1.5 rounded-full px-3 max-lg:px-2.5 text-xs font-medium ${
+                  view === v ? "bg-forest text-paper" : "text-muted-ink hover:text-ink"
+                }`}
+              >
+                {v === "cards" ? <LayoutGrid size={14} aria-hidden /> : <Rows3 size={14} aria-hidden />}
+                <span className="max-lg:sr-only">{v === "cards" ? "Cards" : "Table"}</span>
+              </button>
+            ))}
+          </div>
+          <label htmlFor="nodes-sort" className="sr-only">Sort</label>
+          <select
+            id="nodes-sort"
+            value={sortKey}
+            onChange={(e) => setSortKey(e.target.value as SortKey)}
+            className="h-9 rounded-full border border-border bg-card px-3 text-xs"
           >
-            Clear filters
-          </button>
-        )}
+            <option value="degree">Sort: Links</option>
+            <option value="title">Sort: Title</option>
+            <option value="updated">Sort: Updated</option>
+          </select>
+        </div>
       </div>
 
       {view === "table" ? (

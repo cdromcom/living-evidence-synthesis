@@ -82,8 +82,11 @@ passes do not undo them. Where a rule and older notes disagree, this file wins; 
 
 - Controls in one toolbar share a height and a shape: pills of `h-9` (chips, menus, segmented toggles such as
   Cards/Table). A segmented toggle is a pill with pill segments inside, never a square box (JP, 2026-12-20).
-- View and sort controls sit on the search row, never at the end of a wrapping filter row. Keep menu labels short
-  ("Sort: Links").
+- On All nodes, the Cards/Table toggle and the sort menu sit at the right end of the filter row, flush with the
+  chips. There is no Clear filters button (JP, 2026-12-21). Below `lg` the toggle is icon-only so the row fits. Keep
+  menu labels short ("Sort: Links").
+- Details about one item on a chart open in a hover card beside that item, not in a line under the chart
+  (JP, 2026-12-21). Node links in text stay the exception: no previews.
 
 ## The pipeline page
 

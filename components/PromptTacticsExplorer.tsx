@@ -47,6 +47,8 @@ export default function PromptTacticsExplorer({ rows }: { rows: PromptTactics[] 
   const [active, setActive] = useState<PromptDimension[]>([]);
   const [open, setOpen] = useState<string | null>(null);
   const [hover, setHover] = useState<string | null>(null);
+  // The row the pointer is on, so the hover card opens beside that one paper (JP, 2026-12-21).
+  const [hoverRow, setHoverRow] = useState<string | null>(null);
   // Every row lists the sources in the same order, most tactics first, so a source sits in the same
   // place in every row and pointing at it lights it up across all rows.
   const order = useMemo(() => [...rows].sort((a, b) => b.tactics.length - a.tactics.length || a.author.localeCompare(b.author)), [rows]);
@@ -77,23 +79,43 @@ export default function PromptTacticsExplorer({ rows }: { rows: PromptTactics[] 
           Each paper is one source, shaded where it uses the tactic. Point at a paper to see which one it is.
         </p>
 
-        <div className="mt-4 grid gap-2.5" onMouseLeave={() => setHover(null)}>
+        <div className="mt-4 grid gap-2.5" onMouseLeave={() => { setHover(null); setHoverRow(null); }}>
           {counts.map((c) => (
             // The label sits above the papers on phones and beside them from 640 px.
             <div key={c.key} className="grid grid-cols-[minmax(0,1fr)_3rem] items-center gap-x-3 gap-y-1 sm:grid-cols-[13rem_minmax(0,1fr)_3rem]">
               <div className="col-span-2 text-sm text-ink sm:col-span-1">{c.label}</div>
               <div className="flex flex-wrap gap-[3px]" role="img" aria-label={`${c.n} of ${rows.length} sources use ${c.label}`}>
-                {order.map((r) => {
+                {order.map((r, i) => {
                   const used = (r.tactics as string[]).includes(c.key);
                   const lit = hover === r.srcId;
+                  const card = lit && hoverRow === c.key;
+                  // Keep the card inside the page: anchor it left on the first half of the row, right on the second.
+                  const side = i < order.length / 2 ? "left-0" : "right-0";
                   return (
                     <span
                       key={r.srcId}
-                      onMouseEnter={() => setHover(r.srcId)}
+                      onMouseEnter={() => { setHover(r.srcId); setHoverRow(c.key); }}
                       onClick={() => setOpen(open === r.srcId ? null : r.srcId)}
-                      className={`cursor-pointer rounded-[3px] p-px ${lit ? "bg-forest/15 ring-1 ring-forest" : ""}`}
+                      className={`relative cursor-pointer rounded-[3px] p-px ${lit ? "bg-forest/15 ring-1 ring-forest" : ""}`}
                     >
                       <PaperIcon used={used} lit={lit} />
+                      {card && (
+                        <span
+                          aria-hidden
+                          className={`pointer-events-none absolute bottom-full ${side} z-30 mb-2 block w-72 max-w-[80vw] rounded-lg border border-border bg-card p-3 text-left text-xs leading-snug text-muted-ink shadow-lg`}
+                        >
+                          <span className="block text-sm font-semibold text-ink">
+                            {r.author} {r.year ?? "n.d."}
+                          </span>
+                          <span className="mt-0.5 block">
+                            {used ? "Uses" : "Doesn't use"} {c.label.toLowerCase()}. {r.tactics.length} of {PROMPT_DIMENSIONS.length} tactics in all
+                            {r.tactics.length > 0
+                              ? `: ${PROMPT_DIMENSIONS.filter((d) => (r.tactics as string[]).includes(d.key)).map((d) => d.label.toLowerCase()).join(", ")}.`
+                              : "."}
+                          </span>
+                          <span className="mt-1 block text-forest">Click to open it in the grid.</span>
+                        </span>
+                      )}
                     </span>
                   );
                 })}
@@ -105,7 +127,8 @@ export default function PromptTacticsExplorer({ rows }: { rows: PromptTactics[] 
             </div>
           ))}
         </div>
-        <p className="mt-3 min-h-[1.5rem] text-sm text-muted-ink" aria-live="polite">
+        {/* The visible card sits beside the paper; this line is for screen readers only. */}
+        <p className="sr-only" aria-live="polite">
           {hovered ? (
             <>
               <span className="font-semibold text-ink">
@@ -118,7 +141,7 @@ export default function PromptTacticsExplorer({ rows }: { rows: PromptTactics[] 
               . Click to open it in the grid.
             </>
           ) : (
-            "Point at a paper to see its source and tactics."
+            ""
           )}
         </p>
       </section>
