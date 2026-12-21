@@ -38,6 +38,7 @@ export function useRail(): RailApi | null {
 }
 
 const MIN = 256; // 16rem
+const START = 288; // 18rem: a little wider by default, so linked statements wrap less (JP, 2026-12-21)
 const READING_MIN = 448; // 28rem left for the reading column
 const STEP = 32;
 const STORE = "lives-rail-width";
@@ -78,8 +79,8 @@ export default function NodeLayout({
   tables: RailTable[];
 }) {
   const [panel, setPanel] = useState<Panel | null>(null);
-  const [width, setWidth] = useState(MIN);
-  const [maxWidth, setMaxWidth] = useState(MIN);
+  const [width, setWidth] = useState(START);
+  const [maxWidth, setMaxWidth] = useState(START);
   const gridRef = useRef<HTMLDivElement>(null);
   const closeRef = useRef<HTMLButtonElement>(null);
   const bodyRef = useRef<HTMLDivElement>(null);

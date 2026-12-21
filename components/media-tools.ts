@@ -179,6 +179,13 @@ function menu(label: string, mode: "copy" | "download", s: Subject, host: HTMLEl
     );
   }
   d.append(sum, list);
+  // One format menu open at a time, page-wide (JP, 2026-12-21): opening one closes any other.
+  d.addEventListener("toggle", () => {
+    if (!d.open) return;
+    document.querySelectorAll<HTMLDetailsElement>("details.media-menu[open]").forEach((o) => {
+      if (o !== d) o.open = false;
+    });
+  });
   return d;
 }
 

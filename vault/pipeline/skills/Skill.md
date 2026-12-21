@@ -42,6 +42,8 @@ Site design rules (colours, links, type scale, charts, keyboard and accessibilit
 8. **One entry per linked node.** A section such as Refutes Question(s) lists each node once, even when two local questions were merged into one page (`uniq_links` in `write_nodes.py`; the site and `build-graph.mjs` also drop and report repeats). CLM-096 listed QUE-032 twice before this rule.
 9. **Two statuses.** Every page is "AI draft" until a person has checked it, then "Human validated". The vault's `draft` and `test, not validated` both map to AI draft in `build-graph.mjs`; do not invent other status labels.
 10. **No scrolling in Weighted Evidence (JP, 2026-12-21: "never ever").** Weighted Evidence tables and plots never scroll, vertically or horizontally, at any screen size. Fit them to the page: full statements wrap or stack, the plot column shrinks. Applies to anything a run adds to a claim page.
+11. **One wording per question in its paraphrase (JP, 2026-12-21).** Write an "Also stated as" heading only when the wording differs from the question; a wording that repeats it adds its quote under the question with no heading (`write_nodes.py`). The site shows other wordings only as quote labels.
+12. **One column (JP, 2026-12-21).** Node pages never lay sections out in several columns; anything a run adds to a page, from Methods down, reads top to bottom.
 
 ## Vault structure (summary)
 

@@ -30,6 +30,32 @@ function fullLabels(rows: ClaimResultRow[]): Map<string, string> {
   return new Map(rows.map((r) => [r.id, splitTier(r.title).text]));
 }
 
+/**
+ * Rows grouped by the condition their statements start with ("Maximal prompt: ...") when two or more
+ * share it (JP, 2026-12-21: group by prompt type to shorten column 1). The shared prefix becomes a small
+ * group heading and each row keeps only the rest. Rows with no shared prefix sit in one unnamed group.
+ */
+function groupRows(rows: ClaimResultRow[], labels: Map<string, string>) {
+  const prefix = (r: ClaimResultRow) => {
+    const t = labels.get(r.id) ?? "";
+    const i = t.indexOf(": ");
+    return i > 0 && i <= 40 ? t.slice(0, i) : "";
+  };
+  const count = new Map<string, number>();
+  for (const r of rows) count.set(prefix(r), (count.get(prefix(r)) ?? 0) + 1);
+  const groups = new Map<string, { row: ClaimResultRow; label: string }[]>();
+  for (const r of rows) {
+    const p = prefix(r);
+    const key = p && (count.get(p) ?? 0) >= 2 ? p : "";
+    const full = labels.get(r.id) ?? "";
+    const label = key ? full.slice(key.length + 2) : full;
+    groups.set(key, [...(groups.get(key) ?? []), { row: r, label: label.charAt(0).toUpperCase() + label.slice(1) }]);
+  }
+  return [...groups.entries()]
+    .sort(([a], [b]) => (a === "" ? 1 : b === "" ? -1 : a.localeCompare(b)))
+    .map(([name, items]) => ({ name, items: items.sort((p, q) => p.label.localeCompare(q.label)) }));
+}
+
 function Panel({ rows, heading }: { rows: ClaimResultRow[]; heading: string | null }) {
   const percent = rows[0].result.percent;
   const values = rows.flatMap((r) => [r.result.value, r.result.ciLow ?? r.result.value, r.result.ciHigh ?? r.result.value]);
@@ -40,7 +66,7 @@ function Panel({ rows, heading }: { rows: ClaimResultRow[]; heading: string | nu
   const b = ticks[ticks.length - 1];
   const x = (v: number) => `${((v - a) / (b - a)) * 100}%`;
   const labels = fullLabels(rows);
-  const sorted = [...rows].sort((p, q) => (labels.get(p.id) ?? "").localeCompare(labels.get(q.id) ?? ""));
+  const groups = groupRows(rows, labels);
   const metric = `${metricName(rows[0].result.metric)}${percent ? " (%)" : ""}`;
 
   return (
@@ -62,11 +88,20 @@ function Panel({ rows, heading }: { rows: ClaimResultRow[]; heading: string | nu
           </tr>
         </thead>
         <tbody>
-          {sorted.map((r) => (
+          {groups.flatMap((g) => [
+            g.name ? (
+              <tr key={`g-${g.name}`} className="border-t border-border">
+                <th scope="colgroup" colSpan={2} className="pb-0.5 pt-2.5 text-left text-xs font-semibold uppercase tracking-wide text-muted-ink">
+                  {g.name}
+                </th>
+              </tr>
+            ) : null,
+            ...g.items.map(({ row: r, label }) => (
             <tr key={r.id} className="border-t border-border/60 max-sm:flex max-sm:flex-col">
               <th scope="row" className="py-1.5 pr-4 text-left align-middle font-normal leading-snug lg:whitespace-nowrap max-sm:block max-sm:pb-0">
                 <Link href={`/nodes/${r.id}`} className="link-quiet">
-                  {labels.get(r.id)}
+                  {g.name ? <span className="sr-only">{g.name}: </span> : null}
+                  {label}
                 </Link>
               </th>
               <td className="w-full min-w-[9rem] py-1.5 align-middle max-sm:block">
@@ -104,7 +139,8 @@ function Panel({ rows, heading }: { rows: ClaimResultRow[]; heading: string | nu
                 </div>
               </td>
             </tr>
-          ))}
+            )),
+          ])}
           <tr aria-hidden className="max-sm:flex max-sm:flex-col">
             <td className="max-sm:hidden" />
             <td className="relative h-5 max-sm:block">
@@ -123,7 +159,7 @@ function Panel({ rows, heading }: { rows: ClaimResultRow[]; heading: string | nu
 }
 
 /**
- * Forest-and-trees plot (JP, 2026-12-20): every evidence item's own result for the claim, one dot
+ * Synthesis plot (named "forest-and-trees" on 2026-12-20, renamed by JP on 2026-12-21): every evidence item's own result for the claim, one dot
  * each, so a reader sees the trees (each study's number and interval) and the forest (where they
  * fall together). Deliberately no pooled estimate: this is not a meta-analysis. Items that report
  * different metrics get one panel per metric on its own axis. Shown when three or more evidence
@@ -143,7 +179,8 @@ export default function ClaimResultsPlot({ rows }: { rows: ClaimResultRow[] }) {
   return (
     <section className="mt-6" aria-labelledby="claim-results-heading">
       <h2 id="claim-results-heading" className="text-sm font-semibold">
-        Forest-and-trees plot (k = {rows.length} EVDs, {single ? label(panels[0]) : `${panels.length} metrics`})
+        {/* "Synthesis plot: k = N EVDs, metric" (JP, 2026-12-21). */}
+        Synthesis plot: k = {rows.length} EVDs, {single ? label(panels[0]) : `${panels.length} metrics`}
       </h2>
       {/* Copy, Download and Full screen, icons only, as on the page's tables and screenshots (JP, 2026-12-20). */}
       <PlotMedia>

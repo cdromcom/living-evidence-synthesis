@@ -94,8 +94,6 @@ How well can LLMs evaluate the novelty of research reports?
 > ![[mostafaNoveltyReviewerLargeScale2026-que-Q-Q1-quote.png]]
 
 
-#### Also stated as: How well can LLMs evaluate the novelty of research reports?
-
 > [!info] Quotes
 >
 > "This paper addresses these challenges by introducing a reviewer-oriented framework for originality assessment, designed to generate human-like evaluative commentary that is explicitly grounded in systematic comparisons to relevant prior work."<span class="cite" data-cite="Mostafa et al., 2026, p. 2, Introduction">2</span>

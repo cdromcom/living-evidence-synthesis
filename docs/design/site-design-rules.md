@@ -97,24 +97,38 @@ passes do not undo them. Where a rule and older notes disagree, this file wins; 
 ## Reading pages
 
 - No headline effect-size box on evidence pages (JP, 2026-12-20). Numbers live in the Evidence text and in the
-  claim's forest-and-trees plot.
+  claim's synthesis plot.
 - Node links show only the node's words. IDs, pipeline keys (E-F1, C-C2a) and Primary/Secondary tiers are hidden
   (`.dg-prefix`, for screen readers only; `lib/dgLabel.ts`). Links show **no hover preview** of any kind, not even a
   `title` (JP, 2026-12-20: "Users can always click the links"). Any new list of node links uses `splitTier()`.
 - A section lists each linked node once (`dedupeNodeLinks`).
-- Relations in the Linked nodes rail are small icons at the end of the statement, not words.
+- Relations in the Linked nodes rail are small icons at the end of the statement, not words, joined to its last word
+  (`whitespace-nowrap`) so an icon never sits alone on a line. The rail starts at 18rem.
+- A question's Paraphrased Quote tab shows the question once. Other wordings ("Also stated as") appear only as the
+  label of their own quote in the Original Quote tab, and a wording that repeats the question gets no label
+  (JP, 2026-12-21).
 - Statuses are "AI draft" and "Human validated", nothing else.
 - No divider line directly under a section heading.
-- A claim's results are a forest-and-trees plot (`ClaimResultsPlot`, the only plot of its kind): one dot and
-  interval per evidence item, one panel per metric, no pooled estimate. Title "Forest-and-trees plot (k = N EVDs,
-  metric)" with the metric in lower case. Labels are the full statement, never shortened or cut off: one line where there
+- A claim's results are a synthesis plot (`ClaimResultsPlot`, the only plot of its kind): one dot and
+  interval per evidence item, one panel per metric, no pooled estimate. Title "Synthesis plot: k = N EVDs, metric"
+  with the metric in lower case (JP, 2026-12-21). Rows that share a condition prefix ("Maximal prompt: ...") are
+  grouped under a small heading and drop the prefix. Labels are the full statement, never shortened or cut off: one line where there
   is room, wrapped where there isn't, stacked above the dot on a phone.
 - **No scrolling inside Weighted Evidence tables or plots, ever** (JP, 2026-12-21), neither vertical nor horizontal,
   at any screen size. No `overflow` scroll container and no `max-height` on them; fit the content to the container. No value column, no footer, no line across a
   row; the value, stance and interval meaning show on hover or focus of the dot.
+- The footer's Discourse graph link has the same network icon as Graph in the menu.
 - Icon arrays use paper outlines, shaded or not, in a fixed order across rows, with hover that names the item.
 
+## Layout
+
+- One column for every section of a node page, from Methods down, and for lists of papers (JP, 2026-12-21: no
+  multi-column sections anywhere). The old `?layout=a|b|c` experiments stay available only by URL for comparison.
+
 ## Media buttons
+
+- Only one Copy or Download format menu is open at a time on a page; opening one closes the others.
+- Full screen has a solid page background (`--color-paper`), never see-through.
 
 - Every table, screenshot and plot has the same buttons, in this order: Copy, Download, Full screen. Icons only, each
   with an `aria-label` and a `title` naming it (`components/media-tools.ts`; plots use `PlotMedia`).

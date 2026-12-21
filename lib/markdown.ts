@@ -905,13 +905,22 @@ function questionSwitches(html: string): string {
     if (id === "question") {
       // A quote under an "Also stated as: ..." wording keeps that wording as its label in the Original Quote tab.
       const parts = body.split(/(?=<h4>)/);
+      // The Paraphrased Quote tab shows the question once (JP, 2026-12-21: "Also stated as" lines were
+      // redundant). Each other wording stays as the label of its own quote in the Original Quote tab, and a
+      // wording that only repeats the question gets no label at all.
+      const firstP = parts[0]?.match(/<p>([\s\S]*?)<\/p>/);
+      const same = (a: string, b: string) => {
+        const n = (t: string) => decodeEntities(stripTags(t)).replace(/^Also stated as:\s*/i, "").replace(/[^a-z0-9]+/gi, " ").trim().toLowerCase();
+        return n(a) === n(b);
+      };
       const question = parts
         .map((part) => {
           const wording = part.match(/^<h4>([\s\S]*?)<\/h4>/);
           const before = quotes.length;
           const rest = takeGroundingShots(takeQuoteCallouts(part, quotes), shots);
-          if (wording && quotes.length > before) quotes[before] = `<div class="evd-shot-label">${wording[1]}</div>${quotes[before]}`;
-          return wording ? rest.replace(wording[0], `<p>${wording[1]}</p>`) : rest;
+          if (wording && quotes.length > before && !(firstP && same(wording[1], firstP[1])))
+            quotes[before] = `<div class="evd-shot-label">${wording[1]}</div>${quotes[before]}`;
+          return wording ? rest.replace(wording[0], "") : rest;
         })
         .join("");
       mainQuestion = question;
