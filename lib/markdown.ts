@@ -1224,10 +1224,16 @@ export const SECTION_DISPLAY_NAMES: [RegExp, string][] = [
   [/^Refutes Claim\(s\)$/i, "Refute Claims"],
 ];
 
-function displaySectionNames(html: string): string {
+/** Names that apply on one node type only: an EVD page's "Source" reads "Paper Showing" (JP, 2026-12-21). */
+const SECTION_DISPLAY_NAMES_BY_TYPE: Partial<Record<AccordionPolicy, [RegExp, string][]>> = {
+  EVD: [[/^Source$/i, "Paper Showing"]],
+};
+
+function displaySectionNames(html: string, policy: AccordionPolicy = "open"): string {
+  const names = [...(SECTION_DISPLAY_NAMES_BY_TYPE[policy] ?? []), ...SECTION_DISPLAY_NAMES];
   return html.replace(/(<h([2-4])(?: [^>]*)?>)([\s\S]*?)(<\/h\2>)/g, (m, open: string, _l: string, inner: string, close: string) => {
     const text = stripTags(inner).trim();
-    const hit = SECTION_DISPLAY_NAMES.find(([re]) => re.test(text));
+    const hit = names.find(([re]) => re.test(text));
     return hit ? `${open}${hit[1]}${close}` : m;
   });
 }
@@ -1306,7 +1312,7 @@ export function renderMarkdownUnsanitized(
       : sectioned.replace(/<h4([^>]*)>((?:(?!<\/h4>)[\s\S])*)<\/h4>(?=\s*<ul>\s*<li>\s*(?:<p>\s*)?(?:<a [^>]*href="\/nodes\/|<strong>))/g,
           (_m, attrs: string, inner: string) => `<h4${attrs} class="list-group">${inner}</h4>`);
   const wrapped = displaySectionNames(wrapAccordionSections(grouped, openPredicate(policy), {
-  }));
+  }), policy);
   return {
     html: wrapped,
     // Node pages read the outline off the final page, after H3 promotion and the dropped Claim section.

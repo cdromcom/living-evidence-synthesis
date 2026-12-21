@@ -34,8 +34,19 @@ for (const n of graph.nodes) {
 const { superscriptCitations } = await import(new URL("../lib/citations.ts", import.meta.url).href);
 const STRICT_CITE = /\((?:[A-Z][\w'’-]+ (?:et al\.|(?:&|and) [A-Z][\w'’-]+),? (?:19|20)\d{2}[a-z]?|[A-Z][\w'’-]+, (?:19|20)\d{2}[a-z]?|(?:Tables?|Figures?|Fig\.|Sections?|Appendix|Supplementary (?:Table|Figure)) [A-Z0-9][\w.]*(?:, pp?\. \d+)?)[^()]{0,40}\)/g;
 const leftovers = {};
+const inQuote = [];
 for (const n of graph.nodes) {
   const out = superscriptCitations(n.bodyMarkdown || "");
+  // Quoted words are the study authors' own text: a bracket inside a quotation stays as written (JP, 2026-12-21).
+  for (const l of out.split("\n")) {
+    for (const m of l.matchAll(/<span class="cite"[^>]*>\d+<\/span>/g)) {
+      const pre = l.slice(0, m.index).replace(/<span class="cite"[^>]*>\d+<\/span>/g, "").replace(/\]\([^)]*\)/g, "]");
+      const post = l.slice(m.index + m[0].length);
+      const straight = (pre.match(/"/g) || []).length % 2 === 1 && /"/.test(post);
+      const curly = (pre.match(/“/g) || []).length > (pre.match(/”/g) || []).length && /”/.test(post);
+      if (straight || curly) inQuote.push(n.id);
+    }
+  }
   const visible = out
     .split("\n")
     .filter((l) => !/^\s*#/.test(l))
@@ -50,6 +61,8 @@ for (const n of graph.nodes) {
   const hits = visible.match(STRICT_CITE) || [];
   if (hits.length) (leftovers[n.type] ||= []).push(`${n.id} ${hits[0]}`);
 }
+if (inQuote.length)
+  fail("Quotes stay as written", `${inQuote.length} citation marker(s) sit inside quoted text, e.g. ${[...new Set(inQuote)].slice(0, 3).join(", ")}`);
 for (const [t, list] of Object.entries(leftovers))
   fail("Superscript citations", `${list.length} ${t} page(s) still show a bracketed citation, e.g. ${list.slice(0, 3).join("; ")}`);
 
@@ -126,6 +139,7 @@ if (!/plot-title-bar/.test(code("components/PlotMedia.tsx"))) fail("Plot titles"
 if (!/table:not\(\.plot-table\) thead th \{[^}]*border-top: 1\.5px/s.test(css2)) fail("APA tables", "body tables lost their APA rules (heavier rule above the header and under the last row, no cell borders)");
 const mdLib = code("lib/markdown.ts");
 if (!/MISSING_SHOT_SVG/.test(mdLib) || /none\("screenshot"\)/.test(mdLib)) fail("Missing screenshot", 'a node with no screenshot shows the drawn "missing screenshot" placeholder');
+if (!/EVD: \[\[\/\^Source\$\/i, "Paper Showing"\]\]/.test(mdLib)) fail("Section names", 'an EVD page\'s "Source" section reads "Paper Showing"');
 if (/links\.length === 1 \? links\[0\]/.test(mdLib)) fail("Bare paper links", "Papers Claiming and Papers Asking are always a bulleted list, even with one paper");
 if (!/md = superscriptCitations\(/.test(mdLib)) fail("Superscript citations", "lib/markdown.ts no longer turns bracketed citations into superscript markers");
 if (!/Papers \(\?:Making This Claim/.test(mdLib)) fail("Bare paper links", "lib/markdown.ts no longer takes the Papers Claiming links out of their Info box");

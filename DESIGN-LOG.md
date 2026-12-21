@@ -212,3 +212,10 @@ QUE, CLM and SRC pages) stayed in brackets. It also skipped table rows that star
 | Citations in the vault | `cite_hover.py` now converts the same citations as the site (author-year without a page, locators, table cells) and leaves quotations, links, code and HTML alone; it runs last before `build-graph.mjs`. | `vault/pipeline/scripts/cite_hover.py`, `vault/pipeline/skills/Skill.md`, `vault/pipeline/skills/Skill-templates.md` |
 | Papers lists | Skill-templates records that the site shows them as a bulleted list (it said two or three columns). | `vault/pipeline/skills/Skill-templates.md` |
 | Section name | "Supports Claims" (was "Support Claims"). The vault heading stays "Supports Claim(s)". | `lib/markdown.ts` |
+
+## Follow-up, 2026-12-21: quotes, Paper Showing
+
+| What | Change | Files |
+| --- | --- | --- |
+| Quotes | Checked all 876 pages: no citation inside quoted text became a superscript. The design check now fails if one does. | `scripts/check-design-rules.mjs`, `vault/pipeline/skills/Skill.md` |
+| Section name | An EVD page's "Source" reads "Paper Showing". The vault heading stays "Source". | `lib/markdown.ts` |
