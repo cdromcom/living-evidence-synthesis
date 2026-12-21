@@ -138,11 +138,14 @@ if (!/\.group-label \{[^}]*font-variant-caps: normal/s.test(css2) || !/\.group-l
   fail("Group labels", "group labels are sentence case in a muted colour, no small caps, at the ID chip's size (--text-xs)");
 if (!/className="group-label/.test(plot)) fail("Group labels", "the synthesis plot's group headings no longer use .group-label");
 if (!/plot-title-bar/.test(code("components/PlotMedia.tsx"))) fail("Plot titles", "the plot title no longer sits in the toolbar row above the top rule");
-if (!/table:not\(\.plot-table\) thead th \{[^}]*border-top: 1\.5px/s.test(css2)) fail("APA tables", "body tables lost their APA rules (heavier rule above the header and under the last row, no cell borders)");
+if (!/table:not\(\.plot-table\) thead th \{[^}]*border-top: 1px solid var\(--apa-rule\)/s.test(css2)) fail("APA tables", "body tables lost their APA rules (thin subtle rules above and under the header and under the last row, no cell borders)");
 const mdLib = code("lib/markdown.ts");
 if (!/MISSING_SHOT_SVG/.test(mdLib) || /none\("screenshot"\)/.test(mdLib)) fail("Missing screenshot", 'a node with no screenshot shows the drawn "missing screenshot" placeholder');
 if (!/EVD: \[\[\/\^Source\$\/i, "Paper Showing"\]\]/.test(mdLib)) fail("Section names", 'an EVD page\'s "Source" section reads "Paper Showing"');
-if (!/"Refutes Questions"\]/.test(mdLib)) fail("Section names", 'a claim page\'s "Refutes Question(s)" section reads "Refutes Questions"');
+if (!/CLM: \[\[\/\^Refutes Question\\\(s\\\)\$\/i, "Answers Questions"\]\]/.test(mdLib)) fail("Section names", 'a claim page\'s "Refutes Question(s)" section reads "Answers Questions"');
+if (!/1px solid var\(--apa-rule\)/.test(css2) || /1\.5px solid var\(--color-ink\)/.test(css2)) fail("APA tables", "every table rule is thin and in the same subtle colour (--apa-rule)");
+if (!/function collapseLongTable/.test(code("components/media-tools.ts"))) fail("Long tables", "body tables over 8 rows show the first 8 until opened");
+if (/\.toLowerCase\(\);\s*$/m.test(plot.split("const title")[1]?.split("\n")[0] ?? "")) fail("Plot titles", "plot titles keep names and abbreviations capitalised (Cohen's kappa, F1 score)");
 if (!/policy === "EVD" \|\| policy === "CVT"\)\s*\n\s*md = md\.replace\(\/\^\(## Source/.test(mdLib)) fail("Paper tiles", "a caveat page's Source papers show as tiles too");
 if (/one row per finding/.test(plot)) fail("Plot titles", 'an ungrouped synthesis plot\'s title names only the metric (no ", one row per finding")');
 if (!/@media \(hover: hover\) \{\s*\.media-fig > \.media-toolbar > :not\(\.plot-title-bar\) \{ opacity: 0/.test(css2))
