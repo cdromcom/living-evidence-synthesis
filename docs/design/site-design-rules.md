@@ -129,7 +129,10 @@ passes do not undo them. Where a rule and older notes disagree, this file wins; 
 ## Section names
 
 - Readers see "Papers Claiming", "Papers Asking", "Support Questions", "Refute Questions", "Answers Questions",
-  "Supports Claims" and "Refute Claims" (JP, 2026-12-21). The vault headings stay as they are.
+  "Supports Claims" and "Refute Claims" (JP, 2026-12-21); an EVD page's "Source" reads "Paper Showing". The vault
+  headings stay as they are.
+- A citation inside quoted text stays as the authors wrote it, in brackets; only citations outside quotations become
+  superscripts (JP, 2026-12-21).
 
 ## Citations
 
@@ -153,7 +156,8 @@ passes do not undo them. Where a rule and older notes disagree, this file wins; 
   and Full screen squares, just above the top rule.
 - Body tables follow APA 7th edition: no vertical lines or cell borders, no shaded header, a heavier rule above the
   header and under the last row, a light rule under the header.
-- Papers Claiming and Papers Asking are always a bulleted list of bare links, even with one paper.
+- Papers Claiming, Papers Asking and Paper Showing show one tile per paper in a grid (design B, JP 2026-12-21): the
+  year, the title, the author and year, and the venue, all from the source node, with no other words.
 - A node with no screenshot shows a drawn "missing screenshot" placeholder (a torn photo, drawn for LIVES), in larger
   text, not a line of small grey text.
 

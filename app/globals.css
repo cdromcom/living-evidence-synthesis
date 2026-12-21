@@ -1982,3 +1982,53 @@ body:has(main .synthesis-board) .lives-help {
 }
 .prose-node table:not(.plot-table) tbody tr:last-child > * { border-bottom: 1.5px solid var(--color-ink); }
 .prose-node table:not(.plot-table):not(:has(thead)) tbody tr:first-child > * { border-top: 1.5px solid var(--color-ink); }
+
+/* Paper tiles under Papers Claiming, Papers Asking and Paper Showing (JP, 2026-12-21, design B): three across on wide
+   screens, two on tablets, one on phones; title first, then author and year, then the venue. */
+.prose-node .paper-tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr));
+  gap: var(--space-3);
+  margin: var(--space-3) 0 var(--space-4);
+}
+.prose-node a.paper-tile {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-4);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg, 10px);
+  background: var(--color-muted-surface);
+  color: var(--color-ink);
+  text-decoration: none;
+  transition: border-color 0.12s;
+}
+.prose-node a.paper-tile:hover,
+.prose-node a.paper-tile:focus-visible { border-color: var(--color-forest); }
+.prose-node .paper-tile-top { display: flex; align-items: center; justify-content: space-between; }
+.prose-node .paper-tile-icon { display: inline-flex; color: var(--color-node-source-fg); }
+.prose-node .paper-tile-year {
+  font-family: var(--font-mono);
+  font-size: var(--fs-caption);
+  color: var(--color-muted-ink);
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  padding: 0.05rem 0.5rem;
+  font-variant-numeric: tabular-nums;
+}
+.prose-node .paper-tile-title {
+  font-weight: 500;
+  line-height: var(--lh-snug);
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.prose-node .paper-tile-cite { margin-top: auto; padding-top: var(--space-2); font-weight: 600; font-size: var(--fs-secondary); }
+.prose-node .paper-tile-venue {
+  font-size: var(--fs-caption);
+  color: var(--color-muted-ink);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
