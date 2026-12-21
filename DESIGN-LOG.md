@@ -250,3 +250,4 @@ QUE, CLM and SRC pages) stayed in brackets. It also skipped table rows that star
 | Hover-only icons | Copy, Download and Full screen show only on hover or keyboard focus, on every table, synthesis plot and Provenance screenshot. They stay while a format menu is open. Touch screens keep them. | `app/globals.css` |
 | Sidebar gap | The gap between the reading column and the sidebar is 7.5rem, 2.5 times the old 3rem. | `components/NodeLayout.tsx` |
 | Checks | The design check covers both. | `scripts/check-design-rules.mjs`, `docs/design/site-design-rules.md` |
+| Linked nodes | The check marks and crosses are gone. Each type's nodes are grouped by relation under small muted labels (design A). | `components/LinkedNodes.tsx` |

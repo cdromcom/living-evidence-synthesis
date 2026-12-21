@@ -122,7 +122,8 @@ if (!/\.plot-media \.media-scroll \{ overflow: visible; \}/.test(css)) fail("No 
 if (!/\.prose-node \.cite \{[^}]*color: inherit;/s.test(css)) fail("Superscript colour", "the .cite superscript markers are no longer the colour of the text around them");
 if (!/\.media-overlay \{[^}]*background: var\(--color-paper\)/s.test(css)) fail("Solid full screen", ".media-overlay background is not var(--color-paper)");
 if (!/layout"\) \?\? "none"/.test(code("components/NodeArticle.tsx"))) fail("One column", "NodeArticle.tsx no longer defaults to one column");
-if (!/whitespace-nowrap/.test(code("components/LinkedNodes.tsx"))) fail("Rail icons", "LinkedNodes.tsx no longer joins the relation icon to the last word");
+const linked = code("components/LinkedNodes.tsx");
+if (!/className="group-label/.test(linked) || /lucide-react/.test(linked)) fail("Linked nodes", "the rail groups linked nodes by relation under muted labels, with no mark on each line (design A)");
 if (!/<Network\b/.test(code("components/Footer.tsx"))) fail("Footer icon", "Footer.tsx lost the icon before Discourse graph");
 if (/What is a discourse graph\?/.test(code("components/Footer.tsx"))) fail("Footer", 'the footer link is called "About"');
 const explorer = code("components/NodesExplorer.tsx");

@@ -102,8 +102,8 @@ passes do not undo them. Where a rule and older notes disagree, this file wins; 
   (`.dg-prefix`, for screen readers only; `lib/dgLabel.ts`). Links show **no hover preview** of any kind, not even a
   `title` (JP, 2026-12-20: "Users can always click the links"). Any new list of node links uses `splitTier()`.
 - A section lists each linked node once (`dedupeNodeLinks`).
-- Relations in the Linked nodes rail are small icons at the end of the statement, not words, joined to its last word
-  (`whitespace-nowrap`) so an icon never sits alone on a line. The rail starts at 18rem.
+- Linked nodes in the rail are grouped by relation under small muted labels ("Supports", "Refutes"), with no mark
+  on each line (JP, 2026-12-21, design A). Nodes linked only by a mention come last, with no label.
 - A question's Paraphrased Quote tab shows the question once. Other wordings ("Also stated as") appear only as the
   label of their own quote in the Original Quote tab, and a wording that repeats the question gets no label
   (JP, 2026-12-21).
