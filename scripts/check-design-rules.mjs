@@ -151,6 +151,11 @@ if (/one row per finding/.test(plot)) fail("Plot titles", 'an ungrouped synthesi
 if (!/@media \(hover: hover\) \{\s*\.media-fig > \.media-toolbar > :not\(\.plot-title-bar\) \{ opacity: 0/.test(css2))
   fail("Hover-only icons", "Copy, Download and Full screen show only on hover or keyboard focus, on every table, plot and screenshot");
 if (!/gap-x-30/.test(code("components/NodeLayout.tsx"))) fail("Sidebar gap", "the gap between the reading column and the sidebar is 7.5rem (gap-x-30)");
+if (!/removeAttribute\("title"\)/.test(code("components/media-tools.ts"))) fail("No link previews", "node links show no hover preview (media-tools.ts strips their title)");
+const home = code("components/home/HomeCharts.tsx");
+if (!/[Tt]reemap/.test(home) || existsSync(join(ROOT, "components/home/SourceYearsChart.tsx"))) fail("Homepage", "the homepage shows the node-count treemap and no sources-by-year chart");
+for (const [vault, shown] of [["Papers Making This Claim", "Papers Claiming"], ["Asking (?:this )?Question", "Papers Asking"], ["Supports Question", "Support Questions"], ["Answers Question", "Answers Questions"], ["Supports Claim", "Supports Claims"], ["Refutes Claim", "Refute Claims"]])
+  if (!mdLib.includes(`"${shown}"]`)) fail("Section names", `the site shows "${shown}"`);
 if (!/function paperTiles/.test(mdLib) || (mdLib.match(/paperTiles\(body\)/g) || []).length < 2)
   fail("Paper tiles", "Papers Claiming, Papers Asking and Paper Showing show one tile per paper (design B)");
 if (!/md = superscriptCitations\(/.test(mdLib)) fail("Superscript citations", "lib/markdown.ts no longer turns bracketed citations into superscript markers");
