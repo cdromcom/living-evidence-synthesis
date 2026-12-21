@@ -1273,6 +1273,8 @@ export const SECTION_DISPLAY_NAMES: [RegExp, string][] = [
 /** Names that apply on one node type only: an EVD page's "Source" reads "Paper Showing" (JP, 2026-12-21). */
 const SECTION_DISPLAY_NAMES_BY_TYPE: Partial<Record<AccordionPolicy, [RegExp, string][]>> = {
   EVD: [[/^Source$/i, "Paper Showing"]],
+  // A claim page's "Refutes Question(s)" reads "Answers Questions" (JP, 2026-12-21).
+  CLM: [[/^Refutes Question\(s\)$/i, "Answers Questions"]],
 };
 
 function displaySectionNames(html: string, policy: AccordionPolicy = "open"): string {

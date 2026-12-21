@@ -243,6 +243,24 @@ QUE, CLM and SRC pages) stayed in brackets. It also skipped table rows that star
 | Section name | A claim page's "Refutes Question(s)" reads "Refutes Questions". | `lib/markdown.ts` |
 | Checks | The design check covers all three. | `scripts/check-design-rules.mjs`, `vault/pipeline/skills/Skill.md`, `docs/design/site-design-rules.md` |
 
+## Follow-up, 2026-12-21: hover-only icons, sidebar gap
+
+| What | Change | Files |
+| --- | --- | --- |
+| Hover-only icons | Copy, Download and Full screen show only on hover or keyboard focus, on every table, synthesis plot and Provenance screenshot. They stay while a format menu is open. Touch screens keep them. | `app/globals.css` |
+| Sidebar gap | The gap between the reading column and the sidebar is 7.5rem, 2.5 times the old 3rem. | `components/NodeLayout.tsx` |
+| Checks | The design check covers both. | `scripts/check-design-rules.mjs`, `docs/design/site-design-rules.md` |
+| Linked nodes | The check marks and crosses are gone. Each type's nodes are grouped by relation under small muted labels (design A). | `components/LinkedNodes.tsx` |
+
+## Follow-up, 2026-12-21: table rules, long tables, Answers Questions
+
+| What | Change | Files |
+| --- | --- | --- |
+| Table rules | All three APA rules are thin and in one subtle colour, like the old rule under the header. The synthesis plot's rules match. | `app/globals.css`, `components/ClaimResultsPlot.tsx` |
+| Long tables | A body table over 8 rows shows its first 8; a chevron under it opens the rest. Full screen, Copy and Download use every row. The synthesis plot is not collapsed. | `components/media-tools.ts`, `app/globals.css` |
+| Section name | A claim page's "Refutes Question(s)" reads "Answers Questions". | `lib/markdown.ts` |
+| Plot titles | Names and abbreviations keep their capitals: "Cohen's kappa", "F1 score". | `components/ClaimResultsPlot.tsx` |
+
 ## Follow-up, 2026-12-21: question groups, slower theme fade
 
 | What | Change | Files |

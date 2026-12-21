@@ -40,6 +40,7 @@ export function useRail(): RailApi | null {
 const MIN = 256; // 16rem
 const START = 288; // 18rem: a little wider by default, so linked statements wrap less (JP, 2026-12-21)
 const READING_MIN = 448; // 28rem left for the reading column
+const GAP = 120; // gap-x-30, 7.5rem between the reading column and the sidebar (JP, 2026-12-21: 2.5 times the old 3rem)
 const STEP = 32;
 const STORE = "lives-rail-width";
 const NARROW = "(max-width: 63.99rem)"; // below Tailwind lg
@@ -94,7 +95,7 @@ export default function NodeLayout({
     let first = true;
     // ResizeObserver calls this once on observe, then on every resize.
     const ro = new ResizeObserver(() => {
-      setMaxWidth(Math.max(MIN, grid.clientWidth - READING_MIN - 48));
+      setMaxWidth(Math.max(MIN, grid.clientWidth - READING_MIN - GAP));
       if (first) {
         first = false;
         const saved = Number(localStorage.getItem(STORE));
@@ -295,7 +296,7 @@ export default function NodeLayout({
       <div
         ref={gridRef}
         style={{ "--rail-w": `${shown}px` } as React.CSSProperties}
-        className="grid grid-cols-[minmax(0,1fr)] gap-x-12 gap-y-10 lg:grid-cols-[minmax(0,1fr)_var(--rail-w)] lg:items-start"
+        className="grid grid-cols-[minmax(0,1fr)] gap-x-30 gap-y-10 lg:grid-cols-[minmax(0,1fr)_var(--rail-w)] lg:items-start"
       >
         {/* The reading column takes all the width the sidebar leaves (was a
             fixed 44rem): tables and figures use it, while running text keeps

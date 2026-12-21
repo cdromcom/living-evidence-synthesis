@@ -122,7 +122,8 @@ if (!/\.plot-media \.media-scroll \{ overflow: visible; \}/.test(css)) fail("No 
 if (!/\.prose-node \.cite \{[^}]*color: inherit;/s.test(css)) fail("Superscript colour", "the .cite superscript markers are no longer the colour of the text around them");
 if (!/\.media-overlay \{[^}]*background: var\(--color-paper\)/s.test(css)) fail("Solid full screen", ".media-overlay background is not var(--color-paper)");
 if (!/layout"\) \?\? "none"/.test(code("components/NodeArticle.tsx"))) fail("One column", "NodeArticle.tsx no longer defaults to one column");
-if (!/whitespace-nowrap/.test(code("components/LinkedNodes.tsx"))) fail("Rail icons", "LinkedNodes.tsx no longer joins the relation icon to the last word");
+const linked = code("components/LinkedNodes.tsx");
+if (!/className="group-label/.test(linked) || /lucide-react/.test(linked)) fail("Linked nodes", "the rail groups linked nodes by relation under muted labels, with no mark on each line (design A)");
 if (!/<Network\b/.test(code("components/Footer.tsx"))) fail("Footer icon", "Footer.tsx lost the icon before Discourse graph");
 if (/What is a discourse graph\?/.test(code("components/Footer.tsx"))) fail("Footer", 'the footer link is called "About"');
 const explorer = code("components/NodesExplorer.tsx");
@@ -137,13 +138,19 @@ if (!/\.group-label \{[^}]*font-variant-caps: normal/s.test(css2) || !/\.group-l
   fail("Group labels", "group labels are sentence case in a muted colour, no small caps, at the ID chip's size (--text-xs)");
 if (!/className="group-label/.test(plot)) fail("Group labels", "the synthesis plot's group headings no longer use .group-label");
 if (!/plot-title-bar/.test(code("components/PlotMedia.tsx"))) fail("Plot titles", "the plot title no longer sits in the toolbar row above the top rule");
-if (!/table:not\(\.plot-table\) thead th \{[^}]*border-top: 1\.5px/s.test(css2)) fail("APA tables", "body tables lost their APA rules (heavier rule above the header and under the last row, no cell borders)");
+if (!/table:not\(\.plot-table\) thead th \{[^}]*border-top: 1px solid var\(--apa-rule\)/s.test(css2)) fail("APA tables", "body tables lost their APA rules (thin subtle rules above and under the header and under the last row, no cell borders)");
 const mdLib = code("lib/markdown.ts");
 if (!/MISSING_SHOT_SVG/.test(mdLib) || /none\("screenshot"\)/.test(mdLib)) fail("Missing screenshot", 'a node with no screenshot shows the drawn "missing screenshot" placeholder');
 if (!/EVD: \[\[\/\^Source\$\/i, "Paper Showing"\]\]/.test(mdLib)) fail("Section names", 'an EVD page\'s "Source" section reads "Paper Showing"');
-if (!/"Refutes Questions"\]/.test(mdLib)) fail("Section names", 'a claim page\'s "Refutes Question(s)" section reads "Refutes Questions"');
+if (!/CLM: \[\[\/\^Refutes Question\\\(s\\\)\$\/i, "Answers Questions"\]\]/.test(mdLib)) fail("Section names", 'a claim page\'s "Refutes Question(s)" section reads "Answers Questions"');
+if (!/1px solid var\(--apa-rule\)/.test(css2) || /1\.5px solid var\(--color-ink\)/.test(css2)) fail("APA tables", "every table rule is thin and in the same subtle colour (--apa-rule)");
+if (!/function collapseLongTable/.test(code("components/media-tools.ts"))) fail("Long tables", "body tables over 8 rows show the first 8 until opened");
+if (/\.toLowerCase\(\);\s*$/m.test(plot.split("const title")[1]?.split("\n")[0] ?? "")) fail("Plot titles", "plot titles keep names and abbreviations capitalised (Cohen's kappa, F1 score)");
 if (!/policy === "EVD" \|\| policy === "CVT"\)\s*\n\s*md = md\.replace\(\/\^\(## Source/.test(mdLib)) fail("Paper tiles", "a caveat page's Source papers show as tiles too");
 if (/one row per finding/.test(plot)) fail("Plot titles", 'an ungrouped synthesis plot\'s title names only the metric (no ", one row per finding")');
+if (!/@media \(hover: hover\) \{\s*\.media-fig > \.media-toolbar > :not\(\.plot-title-bar\) \{ opacity: 0/.test(css2))
+  fail("Hover-only icons", "Copy, Download and Full screen show only on hover or keyboard focus, on every table, plot and screenshot");
+if (!/gap-x-30/.test(code("components/NodeLayout.tsx"))) fail("Sidebar gap", "the gap between the reading column and the sidebar is 7.5rem (gap-x-30)");
 if (!/function paperTiles/.test(mdLib) || (mdLib.match(/paperTiles\(body\)/g) || []).length < 2)
   fail("Paper tiles", "Papers Claiming, Papers Asking and Paper Showing show one tile per paper (design B)");
 if (!/md = superscriptCitations\(/.test(mdLib)) fail("Superscript citations", "lib/markdown.ts no longer turns bracketed citations into superscript markers");
