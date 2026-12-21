@@ -107,20 +107,20 @@ How well can LLMs evaluate the novelty of research reports?
 
 > [!info] Claims that support this question, with the evidence under each claim (drafted from the paper; verify before citing)
 
+#### Rating alignment and interpretability
+
 - [[sysrev/dgraph/claims/CLM - Reviewer-oriented LLM frameworks like Novelty Reviewer assign novelty ratings in proportions close to those of peer|CLM C-C1a - Reviewer-oriented LLM frameworks like Novelty Reviewer assign novelty ratings in proportions close to those of peer reviewers.]]: The claim addresses how closely the model's rating distribution matches peer reviewers' judgments
     - [[sysrev/dgraph/evidence/EVD - Secondary Baselines gave more high ratings|EVD E-F27 · Secondary: Baselines gave more high ratings]] (supports): The plotted rating distribution tracks the proportions in the peer-review annotations
 
 - [[sysrev/dgraph/claims/CLM - Reviewer-oriented LLM frameworks like Novelty Reviewer produce novelty assessments that readers can interpret|CLM C-C1b - Reviewer-oriented LLM frameworks like Novelty Reviewer produce novelty assessments that readers can interpret.]]: Interpretability addresses the aim of producing useful evaluative commentary on novelty
+
+#### Baselines and retrieval
 
 - [[sysrev/dgraph/claims/CLM - Reviewer-oriented LLM frameworks like Novelty Reviewer outperform baseline LLMs at assessing the novelty of research|CLM C-C1c - Reviewer-oriented LLM frameworks like Novelty Reviewer outperform baseline LLMs at assessing the novelty of research reports.]]: The claim summarizes how the system's novelty assessments compare with those of other models
     - [[sysrev/dgraph/evidence/EVD - Primary Retrieval led the held-out benchmark|EVD E-F1 · Primary: Retrieval led the held-out benchmark]] (supports): This result contributes benchmark evidence for the system's advantage over the baselines
     - [[sysrev/dgraph/evidence/EVD - Primary Fine-tuning alone beat the baselines|EVD E-F2 · Primary: Fine-tuning alone beat the baselines]] (supports): This result contributes benchmark evidence for the system's advantage over the baselines
     - [[sysrev/dgraph/evidence/EVD - Primary Retrieval led at the unseen venue|EVD E-F10 · Primary: Retrieval led at the unseen venue]] (supports): This result contributes evidence of the system's advantage at the unseen venue
     - [[sysrev/dgraph/evidence/EVD - Primary Fine-tuning alone also transferred to MIDL|EVD E-F11 · Primary: Fine-tuning alone also transferred to MIDL]] (supports): This result contributes evidence of the system's advantage at the unseen venue
-
-- [[sysrev/dgraph/claims/CLM - Reviewer-oriented LLM frameworks like Novelty Reviewer assess novelty at venues they do not see during training|CLM C-C1e - Reviewer-oriented LLM frameworks like Novelty Reviewer assess novelty at venues they do not see during training.]]: The claim addresses whether the model can assess novelty outside its training venues
-    - [[sysrev/dgraph/evidence/EVD - Primary Retrieval led at the unseen venue|EVD E-F10 · Primary: Retrieval led at the unseen venue]] (supports): This finding tests novelty assessment on submissions from a venue absent from training
-    - [[sysrev/dgraph/evidence/EVD - Primary Fine-tuning alone also transferred to MIDL|EVD E-F11 · Primary: Fine-tuning alone also transferred to MIDL]] (supports): This finding tests novelty assessment on submissions from a venue absent from training
 
 - [[sysrev/dgraph/claims/CLM - Reviewer-oriented LLM frameworks like Novelty Reviewer outperform baseline LLMs at novelty assessment with or without|CLM C-C2a - Reviewer-oriented LLM frameworks like Novelty Reviewer outperform baseline LLMs at novelty assessment with or without retrieval.]]: The claim summarizes how the model ranks against alternatives on novelty assessment
     - [[sysrev/dgraph/evidence/EVD - Primary Retrieval led the held-out benchmark|EVD E-F1 · Primary: Retrieval led the held-out benchmark]] (supports): This finding gives a benchmark result for one version of Novelty Reviewer
@@ -136,6 +136,12 @@ How well can LLMs evaluate the novelty of research reports?
 - [[sysrev/dgraph/claims/CLM - Reviewer-oriented LLM frameworks like Novelty Reviewer assess novelty better when they retrieve relevant prior work|CLM C-C2b - Reviewer-oriented LLM frameworks like Novelty Reviewer assess novelty better when they retrieve relevant prior work.]]: The claim identifies which version performs better at assessing novelty
     - [[sysrev/dgraph/evidence/EVD - Primary Retrieval led the held-out benchmark|EVD E-F1 · Primary: Retrieval led the held-out benchmark]] (supports): This finding contributes the benchmark result for the comparison between versions
     - [[sysrev/dgraph/evidence/EVD - Primary Fine-tuning alone beat the baselines|EVD E-F2 · Primary: Fine-tuning alone beat the baselines]] (supports): This finding contributes the benchmark result for the comparison between versions
+
+#### Unseen venue generalization
+
+- [[sysrev/dgraph/claims/CLM - Reviewer-oriented LLM frameworks like Novelty Reviewer assess novelty at venues they do not see during training|CLM C-C1e - Reviewer-oriented LLM frameworks like Novelty Reviewer assess novelty at venues they do not see during training.]]: The claim addresses whether the model can assess novelty outside its training venues
+    - [[sysrev/dgraph/evidence/EVD - Primary Retrieval led at the unseen venue|EVD E-F10 · Primary: Retrieval led at the unseen venue]] (supports): This finding tests novelty assessment on submissions from a venue absent from training
+    - [[sysrev/dgraph/evidence/EVD - Primary Fine-tuning alone also transferred to MIDL|EVD E-F11 · Primary: Fine-tuning alone also transferred to MIDL]] (supports): This finding tests novelty assessment on submissions from a venue absent from training
 
 - [[sysrev/dgraph/claims/CLM - Reviewer-oriented LLM frameworks like Novelty Reviewer outperform baseline LLMs at novelty assessment at unseen medical|CLM C-C3 - Reviewer-oriented LLM frameworks like Novelty Reviewer outperform baseline LLMs at novelty assessment at unseen medical imaging venues.]]: The claim compares novelty assessment performance outside the model's training venues
     - [[sysrev/dgraph/evidence/EVD - Primary Retrieval led at the unseen venue|EVD E-F10 · Primary: Retrieval led at the unseen venue]] (supports): This finding gives a Novelty Reviewer result at the unseen venue

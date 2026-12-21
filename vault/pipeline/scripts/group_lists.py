@@ -2,7 +2,8 @@
 """Group long link lists on node pages by subtype (JP, 2026-12-21).
 
 A list of six or more linked nodes in one section (a source's Evidence, Claims, Questions or Caveats; a claim's
-Supporting Evidence, Refuting Evidence or Caveats; an evidence page's Supports Claim(s) or Caveats) gets two to six
+Supporting Evidence, Refuting Evidence or Caveats; an evidence page's Supports Claim(s) or Caveats; a question's
+Supported By or Refuted By) gets two to six
 small group headings (#### Label), proposed by Claude Opus 5.5 (effort medium; JP, 2026-12-20: not Sonnet 5.5) from the items' own titles. Nothing is reworded,
 dropped or added: every item keeps its line and any callout under it, and only moves under a heading.
 
@@ -29,6 +30,7 @@ SECTIONS = {   # folder -> headings whose lists are grouped
     'source': [r'#{2,3} 📊 Evidence', r'#{2,3} 💡 Claims', r'#{2,3} ❓ Questions', r'#{2,3} 🛑 Caveats'],
     'claims': [r'### Supporting Evidence', r'### Refuting Evidence', r'### Caveats'],
     'evidence': [r'## Supports Claim\(s\)', r'## Refutes Claim\(s\)', r'## Caveats'],
+    'questions': [r'## Supported By', r'## Refuted By'],   # a question's claims and evidence (JP, 2026-12-21)
 }
 ITEM = re.compile(r'^- \[\[[^\]|]+\|(?:[A-Z]{3} )?([A-Z]-[A-Z]?\d+[a-z]?)[^\]]*\]\]')
 SYSTEM = ('You group a list of findings, claims, questions or caveats from one research paper into 2 to 6 groups by '
@@ -51,14 +53,21 @@ def split_blocks(body):
     return items, rest
 
 
+def section_end(lines, start, folder):
+    """Where a section's list stops: at the next heading of the same or a higher level, or on a question page at the
+    next heading of any level, because "### Also asked in" and the other papers' "#### Supported By (Author 2025)"
+    follow the first paper's list."""
+    level = 6 if folder == 'questions' else len(lines[start]) - len(lines[start].lstrip('#'))
+    return next((i for i in range(start + 1, len(lines)) if re.match(r'^(#+)\s', lines[i]) and len(re.match(r'^(#+)', lines[i]).group(1)) <= level), len(lines))
+
+
 def lists_in(path: Path):
     """(heading line, [(key, title, block lines)]) for each groupable section with MIN_ITEMS or more items and no groups yet."""
     folder = path.parent.name; text = path.read_text(encoding='utf-8'); lines = text.split('\n'); out = []
     for pat in SECTIONS.get(folder, []):
         start = next((i for i, l in enumerate(lines) if re.fullmatch(pat + r'\s*', l)), None)
         if start is None: continue
-        level = len(lines[start]) - len(lines[start].lstrip('#'))
-        end = next((i for i in range(start + 1, len(lines)) if re.match(r'^(#+)\s', lines[i]) and len(re.match(r'^(#+)', lines[i]).group(1)) <= level), len(lines))
+        end = section_end(lines, start, folder)
         body = lines[start + 1:end]
         if any(l.startswith('#### ') for l in body): continue   # already grouped
         first = next((i for i, l in enumerate(body) if ITEM.match(l)), None)
@@ -93,8 +102,7 @@ def apply_groups(path: Path, heading: str, groups):
     if not sec: return False
     items = {k: blk for k, _, blk in sec[1]}
     if not valid(groups, list(items)): return False
-    start = lines.index(heading); level = len(heading) - len(heading.lstrip('#'))
-    end = next((i for i in range(start + 1, len(lines)) if re.match(r'^(#+)\s', lines[i]) and len(re.match(r'^(#+)', lines[i]).group(1)) <= level), len(lines))
+    start = lines.index(heading); end = section_end(lines, start, path.parent.name)
     body = lines[start + 1:end]
     first = next(i for i, l in enumerate(body) if ITEM.match(l))
     lead = body[:first]   # the info callout or blank lines before the list stay where they are

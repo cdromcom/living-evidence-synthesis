@@ -92,6 +92,8 @@ How accurately can LLMs predict whether conferences will accept research reports
 
 > [!info] Claims that answer this question, with the evidence under each claim (drafted from the paper; verify before citing)
 
+#### Paper claims
+
 - [[sysrev/dgraph/claims/CLM - LLM agents can give human-like review feedback|CLM C-C1a - LLM agents can give human-like review feedback.]]
     - [[sysrev/dgraph/evidence/EVD - The model judge ranked GAR first|EVD E-F1 · The model judge ranked GAR first]]
     - [[sysrev/dgraph/evidence/EVD - GAR led in head-to-head model judgments|EVD E-F2 · GAR led in head-to-head model judgments]]
@@ -115,13 +117,23 @@ How accurately can LLMs predict whether conferences will accept research reports
     - [[sysrev/dgraph/evidence/EVD - The cutoff hurt the strongest backend|EVD E-F18 · The cutoff hurt the strongest backend]]
     - [[sysrev/dgraph/evidence/EVD - Only one backend had reported timing|EVD E-F19 · Only one backend had reported timing]]
 
+#### Benchmark performance
+
 - [[sysrev/dgraph/evidence/EVD - The NeurIPS result depended on the metric|EVD E-F5 · The NeurIPS result depended on the metric]]
+
 - [[sysrev/dgraph/evidence/EVD - Cutoff GAR led on both ICLR metrics|EVD E-F6 · Cutoff GAR led on both ICLR metrics]]
+
 - [[sysrev/dgraph/evidence/EVD - The cutoff raised ICLR acceptance scores|EVD E-F7 · The cutoff raised ICLR acceptance scores]]
-- [[sysrev/dgraph/evidence/EVD - Learned personas usually beat random selection|EVD E-F8 · Learned personas usually beat random selection]]
-- [[sysrev/dgraph/evidence/EVD - Removing memory reduced acceptance prediction performance|EVD E-F9 · Removing memory reduced acceptance prediction performance]]
-- [[sysrev/dgraph/evidence/EVD - Graph summaries beat both alternative inputs|EVD E-F10 · Graph summaries beat both alternative inputs]]
+
 - [[sysrev/dgraph/evidence/EVD - GAR used more of the rating scale|EVD E-F11 · GAR used more of the rating scale]]
+
+#### Component ablations
+
+- [[sysrev/dgraph/evidence/EVD - Learned personas usually beat random selection|EVD E-F8 · Learned personas usually beat random selection]]
+
+- [[sysrev/dgraph/evidence/EVD - Removing memory reduced acceptance prediction performance|EVD E-F9 · Removing memory reduced acceptance prediction performance]]
+
+- [[sysrev/dgraph/evidence/EVD - Graph summaries beat both alternative inputs|EVD E-F10 · Graph summaries beat both alternative inputs]]
 
 ## Refuted By
 

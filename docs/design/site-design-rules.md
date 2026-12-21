@@ -172,6 +172,7 @@ passes do not undo them. Where a rule and older notes disagree, this file wins; 
   no Info box.
 
 - Long lists of linked nodes are grouped by subtype under small italic headings (`group_lists.py`).
+- A question with no claim shows the "missing screenshot" box with an empty claim card drawn for LIVES (`NO_CLAIM_SVG` in `lib/markdown.ts`) and the words "No claim answers this question yet".
 - **Methods tables need no title** unless a table and its title are copied from the source PDF or the notes
   (JP, 2026-12-20).
 - **Superscript citation markers take the text colour** around them, never a muted gray (JP, 2026-12-20).

@@ -99,6 +99,8 @@ None recorded.
 
 > [!info] Claims that refute this question, with the evidence under each claim (drafted from the paper; verify before citing)
 
+#### Method limitations
+
 - [[sysrev/dgraph/claims/CLM - Giving LLMs retrieved material alone does not make them reliable judges of research novelty|CLM C-C1a - Giving LLMs retrieved material alone does not make them reliable judges of research novelty.]]: The claim explains why retrieval alone does not close the gap with human novelty judgments
     - [[sysrev/dgraph/evidence/EVD - GPT-4o led most zero-shot measures|EVD E-F1 · GPT-4o led most zero-shot measures]] (supports): Zero-shot results provide a baseline for judging whether retrieval resolves the gaps in novelty assessment
     - [[sysrev/dgraph/evidence/EVD - Retrieval changed which general model led|EVD E-F3 · Retrieval changed which general model led]] (supports): The retrieval results directly test whether access to related material resolves weaknesses in novelty assessment
@@ -107,6 +109,8 @@ None recorded.
     - [[sysrev/dgraph/evidence/EVD - GPT-4o led most zero-shot measures|EVD E-F1 · GPT-4o led most zero-shot measures]] (supports): Zero-shot performance shows the starting point for comparing changes to the prompt
     - [[sysrev/dgraph/evidence/EVD - Examples helped coverage more than relevance|EVD E-F2 · Examples helped coverage more than relevance]] (supports): Few-shot performance tests whether examples in the prompt overcome weaknesses in novelty judgment
     - [[sysrev/dgraph/evidence/EVD - Retrieval changed which general model led|EVD E-F3 · Retrieval changed which general model led]] (supports): The retrieval condition tests another way of changing what the model sees in the prompt
+
+#### Novelty understanding gaps
 
 - [[sysrev/dgraph/claims/CLM - LLMs often focus on different novelty claims than human reviewers do|CLM C-C2 - LLMs often focus on different novelty claims than human reviewers do.]]: The claim describes a specific difference between model-written and human novelty evaluations
     - [[sysrev/dgraph/evidence/EVD - GPT-4o led most zero-shot measures|EVD E-F1 · GPT-4o led most zero-shot measures]] (supports): Zero-shot coverage measures overlap with the novelty points human reviewers raise
@@ -122,6 +126,8 @@ None recorded.
     - [[sysrev/dgraph/evidence/EVD - Retrieval changed which general model led|EVD E-F3 · Retrieval changed which general model led]] (supports): The retrieval results let clarity be compared with coverage and correctness under added context
     - [[sysrev/dgraph/evidence/EVD - Review-tuned models led on different measures|EVD E-F4 · Review-tuned models led on different measures]] (supports): The broader model comparison helps distinguish clear writing from substantive novelty assessment
     - [[sysrev/dgraph/evidence/EVD - Context helped models find novelty claims|EVD E-F16 · Context helped models find novelty claims]] (supports): added after a person approved Opus 5.5's check (weak): Shows strong claim extraction, the restating half of the claim, but says nothing about understanding
+
+#### Model type differences
 
 - [[sysrev/dgraph/claims/CLM - General-purpose LLMs tend to give more favorable novelty feedback than LLMs fine-tuned on peer reviews|CLM C-C4a - General-purpose LLMs tend to give more favorable novelty feedback than LLMs fine-tuned on peer reviews.]]: The claim distinguishes the tone of novelty assessments from general-purpose and specialized models
     - [[sysrev/dgraph/evidence/EVD - Models differed from reviewers in tone|EVD E-F7 · Models differed from reviewers in tone]] (supports): The comparison of feedback tone underlies the contrast between general-purpose and specialized models

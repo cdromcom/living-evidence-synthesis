@@ -94,8 +94,14 @@ How well can LLMs review research reports?
 
 > [!info] Claims that answer this question, with the evidence under each claim (drafted from the paper; verify before citing)
 
+#### Human expert evaluation
+
 - [[sysrev/dgraph/claims/CLM - LLM reviews align well with human reviews in blind human evaluation|CLM C-C1a - LLM reviews align well with human reviews in blind human evaluation.]]: Concludes LLMs can review research reports well, judged by humans
     - [[sysrev/dgraph/evidence/EVD - Experts ranked GPT-4 Turbo first overall|EVD E-F1 · Experts ranked GPT-4 Turbo first overall]]: Experts ranking GPT-4 Turbo above humans in blind comparisons supports the alignment claim
+
+- [[sysrev/dgraph/evidence/EVD - Experts preferred human reviews head-to-head|EVD E-F2 · Experts preferred human reviews head-to-head]]: The 27% vs 73% loss to humans qualifies how well the LLM reviews papers
+
+#### Automated LLM judging
 
 - [[sysrev/dgraph/claims/CLM - LLM reviews align well with human reviews in automated LLM comparison|CLM C-C1b - LLM reviews align well with human reviews in automated LLM comparison.]]: Concludes LLMs can review research reports well per automated evaluation
     - [[sysrev/dgraph/evidence/EVD - The model judge matched the top ranks|EVD E-F3 · The model judge matched the top ranks]]: GPT-4 Turbo's ranking of reviews underlies the automated comparison claim
@@ -104,12 +110,14 @@ How well can LLMs review research reports?
     - [[sysrev/dgraph/evidence/EVD - Judges differed on which reviews were more specific|EVD E-F11 · Judges differed on which reviews were more specific]]: Paper-specificity ratings provide a further quality comparison
     - [[sysrev/dgraph/evidence/EVD - The model found more shared points with humans|EVD E-F15 · The model found more shared points with humans]]: Higher overlap with human reviewers supports alignment claim
 
+- [[sysrev/dgraph/evidence/EVD - The model judge also preferred human reviews head-to-head|EVD E-F4 · The model judge also preferred human reviews head-to-head]]: GPT-4 Turbo preferring human reviews over its own bears on how good LLM reviews are
+
+#### Review content overlap
+
 - [[sysrev/dgraph/claims/CLM - LLM reviewers detect some problems, such as overclaiming, better than others|CLM C-C3 - LLM reviewers detect some problems, such as overclaiming, better than others.]]: Concludes review ability is strong for some issues and weak for others
     - [[sysrev/dgraph/evidence/EVD - Overclaiming drew larger penalties than technical errors|EVD E-F13 · Overclaiming drew larger penalties than technical errors]]: Different penalties by edit type show overclaiming detected more than technical errors
     - [[sysrev/dgraph/evidence/EVD - The model spotted a flipped inequality|EVD E-F14 · The model spotted a flipped inequality]]: The worked example shows detection of overclaiming and other edits
 
-- [[sysrev/dgraph/evidence/EVD - Experts preferred human reviews head-to-head|EVD E-F2 · Experts preferred human reviews head-to-head]]: The 27% vs 73% loss to humans qualifies how well the LLM reviews papers
-- [[sysrev/dgraph/evidence/EVD - The model judge also preferred human reviews head-to-head|EVD E-F4 · The model judge also preferred human reviews head-to-head]]: GPT-4 Turbo preferring human reviews over its own bears on how good LLM reviews are
 - [[sysrev/dgraph/evidence/EVD - Review overlap sets had limited similarity|EVD E-F16 · Review overlap sets had limited similarity]]: Similarity of LLM reviews to human reviews indicates how well LLMs cover the same issues
 
 ## Refuted By
