@@ -1,13 +1,11 @@
-// Homepage (Option B, JP 2026-12-13): the node counts as one proportional bar,
-// then sources by publication year as a small bar chart. Charts are HTML boxes, not scaled SVG, so their text stays
-// at its set size on phones.
+// Homepage (Option B, JP 2026-12-13): the node counts as a treemap above their figures (JP, 2026-12-21: the stacked
+// bar became a treemap and the sources-by-year chart came off the page). Boxes are HTML, not scaled SVG.
 import Link from "next/link";
 import NodeTypeIcon from "@/components/NodeTypeIcon";
 import { NODE_TYPE_PLURAL } from "@/lib/ui";
 import type { NodeType } from "@/lib/data-shared";
 import { OVERARCHING_RQ, fmt, type HomeData } from "./home-data";
 import { HeroButtons, QuestionText } from "./shared";
-import SourceYearsChart from "./SourceYearsChart";
 
 const TYPES: NodeType[] = ["QUE", "CLM", "EVD", "CVT", "SRC"];
 // Marks use the darker -fg colours in light mode so thin bars reach 3:1 on the page.
@@ -26,12 +24,53 @@ const FILL: Record<NodeType, string> = {
   SRC: "var(--color-node-source)",
 };
 
+type Tile = { t: NodeType; x: number; y: number; w: number; h: number };
+
+/** Squarified treemap (Bruls, Huizing and van Wijk) of the node counts, in percent of a box `aspect` times as wide as tall. */
+function treemap(counts: HomeData["counts"], aspect: number): Tile[] {
+  const items = TYPES.map((t) => ({ t, v: counts[t] })).filter((i) => i.v > 0).sort((a, b) => b.v - a.v);
+  const total = items.reduce((s, i) => s + i.v, 0);
+  const out: Tile[] = [];
+  let x = 0, y = 0, w = aspect, h = 1; // work in units where the box is aspect × 1
+  let rest = items.map((i) => ({ ...i, a: (i.v / total) * aspect }));
+  const worst = (row: { a: number }[], side: number) => {
+    const s = row.reduce((n, r) => n + r.a, 0);
+    const mx = Math.max(...row.map((r) => r.a)), mn = Math.min(...row.map((r) => r.a));
+    return Math.max((side * side * mx) / (s * s), (s * s) / (side * side * mn));
+  };
+  while (rest.length) {
+    const side = Math.min(w, h);
+    let row = [rest[0]];
+    let k = 1;
+    while (k < rest.length && worst([...row, rest[k]], side) <= worst(row, side)) row = [...row, rest[k++]];
+    rest = rest.slice(k);
+    const s = row.reduce((n, r) => n + r.a, 0);
+    if (w >= h) {
+      const cw = s / h; let cy = y;
+      for (const r of row) { const ch = r.a / cw; out.push({ t: r.t, x, y: cy, w: cw, h: ch }); cy += ch; }
+      x += cw; w -= cw;
+    } else {
+      const ch = s / w; let cx = x;
+      for (const r of row) { const cw = r.a / ch; out.push({ t: r.t, x: cx, y, w: cw, h: ch }); cx += cw; }
+      y += ch; h -= ch;
+    }
+  }
+  return out.map((o) => ({ ...o, x: (o.x / aspect) * 100, w: (o.w / aspect) * 100, y: o.y * 100, h: o.h * 100 }));
+}
+
 function Composition({ counts }: { counts: HomeData["counts"] }) {
+  const tiles = treemap(counts, 2.5);
   return (
     <div>
-      <div className="flex h-4 w-full gap-[3px] overflow-hidden rounded-[3px]" aria-hidden>
-        {TYPES.map((t) => (
-          <div key={t} style={{ flexGrow: counts[t], background: FILL[t] }} />
+      <div className="relative w-full overflow-hidden rounded-[3px]" style={{ aspectRatio: "5 / 2" }} aria-hidden>
+        {tiles.map(({ t, x, y, w, h }) => (
+          <Link
+            key={t}
+            href={`/nodes?type=${t}`}
+            tabIndex={-1}
+            className="absolute border-[1.5px] border-paper transition-opacity hover:opacity-80"
+            style={{ left: `${x}%`, top: `${y}%`, width: `${w}%`, height: `${h}%`, background: FILL[t] }}
+          />
         ))}
       </div>
       <ul className="mt-5 grid grid-cols-2 gap-x-6 gap-y-5 sm:grid-cols-5">
@@ -67,16 +106,9 @@ export default function HomePageContent({ data }: { data: HomeData }) {
         <h2 id="corpus-b" className="type-h2 font-semibold">
           What we know now
         </h2>
-        <p className="mt-1 max-w-[40rem] text-sm text-muted-ink">
-          Evidence backs claims, claims answer questions, and caveats qualify evidence.
-        </p>
         <div className="mt-6">
           <Composition counts={data.counts} />
         </div>
-      </section>
-
-      <section className="mt-12" aria-label="Charts">
-        <SourceYearsChart rows={data.sourcesByYear.rows} undated={data.sourcesByYear.undated} />
       </section>
 
       <section className="mt-14" aria-labelledby="claims-b">
