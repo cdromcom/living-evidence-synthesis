@@ -59,11 +59,17 @@ export default function LinkedNodes({ nodeId, inbound, outbound }: { nodeId: str
                     {ofType.map((n) => {
                       // The ID and the Primary/Secondary tier are for screen readers only, with no hover preview (JP, 2026-12-20).
                       const { tier, text } = splitTier(n.title);
+                      // The relation icon rides on the statement's last word, so it never drops onto a line of its own (JP, 2026-12-21).
+                      const cut = text.trimEnd().lastIndexOf(" ");
+                      const head = cut > 0 ? text.slice(0, cut + 1) : "";
+                      const tail = cut > 0 ? text.trimEnd().slice(cut + 1) : text;
                       return (
                       <li key={n.id}>
                         <Link href={`/nodes/${n.id}`} className="block text-sm leading-snug text-ink/85 hover:text-forest">
                           <span className="dg-prefix">{n.id} {tier ? `${tier}: ` : ""}</span>
-                          {text}
+                          {head}
+                          <span className="whitespace-nowrap">
+                          {tail}
                           {[...relations.get(n.id)!].map((rel) => {
                             const Icon = RELATION_ICON[rel];
                             return Icon ? (
@@ -74,6 +80,7 @@ export default function LinkedNodes({ nodeId, inbound, outbound }: { nodeId: str
                               <span key={rel} className="ml-1 text-xs text-muted-ink">{rel}</span>
                             );
                           })}
+                          </span>
                         </Link>
                       </li>
                       );

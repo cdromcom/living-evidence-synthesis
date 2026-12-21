@@ -211,7 +211,8 @@ def build(n, nodes, notes, ck, short, pic, pdf, pdir, run_id, nid, today, dry, c
         for m in also:   # the other wordings of the same question in this paper
             mq = m.get('original_wording'); mi = next((x for x in (pic or {}).get('questions', []) if x['id'] == m.get('source_id')), {}); mpg = str(mi.get('printed_page') or mi.get('pdf_page') or ''); msec = mi.get('section') or ''
             mshot = crop(pdf, mq, 'QUE', f'{ck}-que-{m["id"]}-quote.png', dry) if mq else None
-            out += ['', f'#### Also stated as: {N.node_title(m)}', '', '> [!info] Quotes', '>', '> ' + f'"{mq.strip()}" {cite(short, mpg, msec)}'] + (grounding(f'quote{", p. " + mpg if mpg else ""}', f'The quote from {cite(short, mpg, msec)[1:-1]}, highlighted on the page.', mshot) if mshot else [''])
+            same = re.sub(r'\W+', ' ', N.node_title(m)).strip().lower() == re.sub(r'\W+', ' ', N.node_title(n)).strip().lower()   # a wording that repeats the question gets no heading (JP, 2026-12-21)
+            out += ([''] if same else ['', f'#### Also stated as: {N.node_title(m)}', '']) + ['> [!info] Quotes', '>', '> ' + f'"{mq.strip()}" {cite(short, mpg, msec)}'] + (grounding(f'quote{", p. " + mpg if mpg else ""}', f'The quote from {cite(short, mpg, msec)[1:-1]}, highlighted on the page.', mshot) if mshot else [''])
         # Supported By and Refuted By carry the relations: claims by stance, with the evidence under each claim and its own stance (JP link model, 2026-12-05)
         def claim_block(c, k_):
             kids = [e for e in (nodes[c].get('supports') or []) if e in nodes]

@@ -119,3 +119,15 @@ the Synthesis canvas follows dark mode; sources only from 2023 onward; a hover c
 | Filter row (2026-12-21) | The Clear filters button is gone. The Cards/Table toggle and the sort menu moved down to the right end of the filter row, flush with the chips; below 1024 px the toggle shows icons only so everything fits. Supersedes the search-row placement above. | `components/NodesExplorer.tsx` |
 | Prompting across sources, every current source (2026-12-21) | JP approved coding the 33 current sources (not the 23 retired ones), about USD 5 to 10. New `prompt_tactics.py`: Gemini 4 Neon and Opus 5.5 code the 11 tactics from TRIPOD 9a, 6c, 6d and the Methods; Sol settles disagreements; every "used" needs a quote found in the PDF or the page's own quotes; `--pilot` compares 5 papers with the hand coding; `--cap` stops the run above USD 10; three papers per batch go to `spot-check.csv`. The page switches to the model coding once it covers every current source. The pipeline page lists the step. | `vault/pipeline/scripts/prompt_tactics.py`, `lib/promptTactics.generated.json`, `app/prompts/page.tsx`, `lib/pipeline-stages.ts`, `docs/plans/prompting-across-sources.md` |
 | Prompts hover card (2026-12-21) | Pointing at a paper opens a card beside it with the source, whether it uses that row's tactic, and all its tactics. The line under the chart is now for screen readers only. | `components/PromptTacticsExplorer.tsx` |
+
+## Follow-up, 2026-12-21: menus, icons, synthesis plot, quotes, one column
+
+| What | Change | Files |
+| --- | --- | --- |
+| Format menus | Opening a Copy or Download menu closes any other open one on the page, so only one set of options shows. | `components/media-tools.ts` |
+| Full screen | Solid page background in both themes, not a see-through card colour. | `app/globals.css` |
+| Footer | The network icon (as Graph in the menu) before "Discourse graph". | `components/Footer.tsx` |
+| Linked nodes rail | The relation icon is joined to the statement's last word, so it can't wrap onto a line of its own. The rail starts at 18rem instead of 16rem. | `components/LinkedNodes.tsx`, `components/NodeLayout.tsx` |
+| Synthesis plot | Renamed "Synthesis plot: k = N EVDs, metric". Rows that share a condition such as "Maximal prompt" sit under a small group heading, and each row drops that prefix (screen readers still hear it). | `components/ClaimResultsPlot.tsx` |
+| Paraphrased quotes | Audit of every question page: 4 of 48 have "Also stated as" wordings, 5 in all. The Paraphrased Quote tab now shows the question once; each other wording stays as the label of its own quote in the Original Quote tab. One wording only repeated the question (novelty question): its heading is removed from the vault and the generator no longer writes such headings. | `lib/markdown.ts`, `vault/pipeline/scripts/write_nodes.py`, the novelty question page |
+| One column | Source pages lay out Methods and every section after it in one column (the grid layout B was the default). Key Papers Asking Question lists one paper per line. | `components/NodeArticle.tsx`, `app/globals.css` |

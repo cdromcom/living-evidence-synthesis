@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Network } from "lucide-react";
 
 const METHOD_SOURCE_URL =
   "https://github.com/oasisresearchlab/language-and-health-open-synthesis/tree/review-app-prototype/discourse-extraction";
@@ -38,7 +39,9 @@ export default function Footer() {
             Browse all nodes
           </Link>
           {/* No prefetch: /graph loads the whole graph (about 4 MB), which every page would otherwise download in the background. */}
-          <Link href="/graph" prefetch={false} className="transition-colors hover:text-ink">
+          <Link href="/graph" prefetch={false} className="inline-flex items-center gap-1.5 transition-colors hover:text-ink">
+            {/* The same network icon as Graph in the menu (JP, 2026-12-21). */}
+            <Network className="h-3.5 w-3.5" aria-hidden />
             Discourse graph
           </Link>
           <a
