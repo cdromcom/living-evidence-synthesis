@@ -144,6 +144,11 @@ passes do not undo them. Where a rule and older notes disagree, this file wins; 
   no Info box.
 
 - Long lists of linked nodes are grouped by subtype under small italic headings (`group_lists.py`).
+- **Methods tables follow APA 7th edition style by default** (JP, 2026-12-20): in a source's Methods and an evidence
+  page's Methods Context, every table has three horizontal rules (above and below the column headings, below the last
+  row), no vertical lines or row lines, no header shading, and plain column headings centered except the first. No table titles, unless a
+  table and its title are copied from the source PDF or the notes.
+- **Superscript citation markers take the text colour** around them, never a muted gray (JP, 2026-12-20).
 
 - One column for every section of a node page, from Methods down, and for lists of papers (JP, 2026-12-21: no
   multi-column sections anywhere). The old `?layout=a|b|c` experiments stay available only by URL for comparison.
