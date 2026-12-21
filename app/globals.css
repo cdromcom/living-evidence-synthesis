@@ -1977,18 +1977,29 @@ body:has(main .synthesis-board) .lives-help {
 .plot-media .plot-title-bar { flex: 1 1 auto; min-width: 0; }
 
 /* Body tables follow APA 7th edition (JP, 2026-12-21): no vertical lines, no cell borders and no shaded header; a
-   heavier rule above the header, a light rule under it, and a heavier rule under the last row. The synthesis plot
-   keeps its own two rules (ClaimResultsPlot.tsx, .plot-table). */
+   rule above the header, one under it and one under the last row, all thin and in the same subtle colour (JP,
+   2026-12-21: "use the color and line thickness of the second horizontal line"). The synthesis plot's two rules match. */
 .prose-node table:not(.plot-table) th,
 .prose-node table:not(.plot-table) td { border: 0; }
 .prose-node table:not(.plot-table) thead th {
   background: none;
-  border-top: 1.5px solid var(--color-ink);
-  border-bottom: 1px solid color-mix(in srgb, var(--color-ink) 55%, transparent);
+  border-top: 1px solid var(--apa-rule);
+  border-bottom: 1px solid var(--apa-rule);
   vertical-align: bottom;
 }
-.prose-node table:not(.plot-table) tbody tr:last-child > * { border-bottom: 1.5px solid var(--color-ink); }
-.prose-node table:not(.plot-table):not(:has(thead)) tbody tr:first-child > * { border-top: 1.5px solid var(--color-ink); }
+.prose-node table:not(.plot-table) tbody tr:last-child > * { border-bottom: 1px solid var(--apa-rule); }
+.prose-node table:not(.plot-table):not(:has(thead)) tbody tr:first-child > * { border-top: 1px solid var(--apa-rule); }
+:root { --apa-rule: color-mix(in srgb, var(--color-ink) 55%, transparent); }
+/* Tables over 8 rows show the first 8 until opened (media-tools.ts, collapseLongTable). */
+.prose-node table.rows-collapsed tbody tr:nth-child(n + 9) { display: none; }
+.prose-node table.rows-collapsed tbody tr:nth-child(8) > * { border-bottom: 1px solid var(--apa-rule); }
+.prose-node .rows-toggle {
+  display: flex; margin: 0.25rem auto 0; padding: 0.2rem 0.6rem; border-radius: 0.375rem;
+  color: var(--color-muted-ink); background: none; border: 0; cursor: pointer;
+}
+.prose-node .rows-toggle:hover { color: var(--color-ink); background: color-mix(in srgb, var(--color-ink) 6%, transparent); }
+.prose-node .rows-toggle:focus-visible { outline: 2px solid var(--color-forest); outline-offset: 2px; }
+.prose-node .rows-toggle[aria-expanded="true"] svg { transform: rotate(180deg); }
 
 /* Paper tiles under Papers Claiming, Papers Asking and Paper Showing (JP, 2026-12-21, design B): three across on wide
    screens, two on tablets, one on phones; title first, then author and year, then the venue. */

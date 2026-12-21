@@ -310,6 +310,35 @@ function wrapSubject(el: HTMLElement, kind: "table" | "image", name: string) {
   el.classList.add("media-clickable");
 }
 
+/** A body table with more than 8 rows shows its first 8 until the reader opens the rest (JP, 2026-12-21). The control
+ *  is an icon only; its name is for screen readers. Full screen, Copy and Download always use every row. The synthesis
+ *  plot is not collapsed. */
+const ROWS_SHOWN = 8;
+const CHEVRON = `<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>`;
+function collapseLongTable(t: HTMLTableElement) {
+  if (t.classList.contains("plot-table") || !t.closest(".prose-node")) return;
+  const n = Array.from(t.tBodies).reduce((k, b) => k + b.rows.length, 0);
+  if (t.tBodies.length !== 1 || n <= ROWS_SHOWN) return;
+  const fig = t.closest(".media-fig");
+  if (!fig || fig.querySelector(":scope > .rows-toggle")) return;
+  t.classList.add("rows-collapsed");
+  const btn = document.createElement("button");
+  btn.type = "button";
+  btn.className = "rows-toggle";
+  btn.innerHTML = CHEVRON;
+  const sync = () => {
+    const open = !t.classList.contains("rows-collapsed");
+    btn.setAttribute("aria-expanded", String(open));
+    btn.setAttribute("aria-label", open ? `Show the first ${ROWS_SHOWN} rows` : `Show all ${n} rows`);
+  };
+  btn.addEventListener("click", () => {
+    t.classList.toggle("rows-collapsed");
+    sync();
+  });
+  sync();
+  fig.append(btn);
+}
+
 /** A column whose body cells are all small numbers (counts, percentages, effect sizes) is centred, header included
  *  (JP, 2026-12-21: "center-aligned small numbers in cols if the col contains only numbers"). */
 const SMALL_NUMBER = /^[−–-]?\d[\d.,]*\s?%?$/;
@@ -338,6 +367,7 @@ export function enhanceMedia(root: HTMLElement): () => void {
     centreNumberColumns(t);
     const before = t.previousElementSibling?.textContent || "";
     wrapSubject(t, "table", slug(before.slice(0, 50) || "table"));
+    collapseLongTable(t);
   }
   for (const img of Array.from(root.querySelectorAll<HTMLImageElement>(".callout-grounding img")).filter((i) => !i.closest(".media-fig"))) {
     const name = slug((img.getAttribute("alt") || img.getAttribute("src") || "grounding").replace(/\.[a-z]+$/i, "").slice(0, 50));

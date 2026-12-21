@@ -8,7 +8,10 @@ export type ClaimResultRow = { id: string; title: string; stance: "supports" | "
 const fmt = (n: number) => String(n).replace("-", "−");
 
 /** "Weighted kappa" -> "weighted kappa", "Accuracy" -> "accuracy"; names and acronyms keep their case (Cohen's kappa, F1, AUROC). */
-const metricName = (m: string) => (/^[A-Z][a-z]/.test(m) && !/^(Cohen|Fleiss|Spearman|Pearson)/.test(m) ? m[0].toLowerCase() + m.slice(1) : m);
+const metricName = (m: string) =>
+  (/^[A-Z][a-z]/.test(m) && !/^(Cohen|Fleiss|Spearman|Pearson|Krippendorff|Gwet|Kendall|Matthews)/.test(m) ? m[0].toLowerCase() + m.slice(1) : m)
+    .replace(/\b(Kappa|Score|Accuracy|Agreement)\b/g, (w) => w.toLowerCase())
+    .replace(/^f1\b/, "F1");
 
 /** The value with its interval, for the hover card and screen readers. */
 const valueText = (r: ClaimResultRow) =>
@@ -73,7 +76,8 @@ function Panel({ rows }: { rows: ClaimResultRow[] }) {
   const named = groups.filter((g) => g.name);
   const lastWords = new Set(named.map((g) => g.name.trim().split(/\s+/).pop()!.toLowerCase()));
   const rule = named.length === 0 ? "" : lastWords.size === 1 ? `grouped by ${[...lastWords][0]}` : "grouped by condition";
-  const title = (rule ? `${metric}, ${rule}` : metric).toLowerCase();
+  // Lower case except names and abbreviations: "Cohen's kappa", "F1 score", "weighted kappa" (JP, 2026-12-21).
+  const title = rule ? `${metric}, ${rule}` : metric;
 
   return (
     <div className="mt-4">
@@ -92,7 +96,7 @@ function Panel({ rows }: { rows: ClaimResultRow[] }) {
             <th scope="col">Result</th>
           </tr>
         </thead>
-        <tbody className="border-y border-ink/60">
+        <tbody className="border-y border-[var(--apa-rule)]">
           {groups.flatMap((g) => [
             g.name ? (
               <tr key={`g-${g.name}`}>

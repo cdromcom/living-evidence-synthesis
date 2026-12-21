@@ -111,7 +111,7 @@ passes do not undo them. Where a rule and older notes disagree, this file wins; 
 - No divider line directly under a section heading.
 - A claim's results are a synthesis plot (`ClaimResultsPlot`, the only plot of its kind): one dot and
   interval per evidence item, one panel per metric, no pooled estimate. Title "Synthesis plot: k = N EVDs, metric"
-  with the metric in lower case, for screen readers only. Each panel has a **short visible title in lower case, never
+  with the metric in lower case, for screen readers only. Each panel has a **short visible title in lower case except names and abbreviations ("Cohen's kappa", "F1 score"), never
   italic**, naming the metric and the grouping rule ("weighted kappa, grouped by prompt"); a panel with no groups names
   only the metric ("cohen's kappa") (JP, 2026-12-21). No "Figure" label, no note, no axis-label footer: the metric is in the title and in each
   dot's hover note, which stacks value, interval, metric and stance on separate lines. A rule above the rows and one
@@ -128,7 +128,7 @@ passes do not undo them. Where a rule and older notes disagree, this file wins; 
 
 ## Section names
 
-- Readers see "Papers Claiming", "Papers Asking", "Support Questions", "Refutes Questions", "Answers Questions",
+- Readers see "Papers Claiming", "Papers Asking", "Support Questions", "Answers Questions" (a claim page's Refutes Question(s), JP 2026-12-21),
   "Supports Claims" and "Refute Claims" (JP, 2026-12-21); an EVD page's "Source" reads "Paper Showing"; a caveat page keeps "Source". The vault
   headings stay as they are.
 - A citation inside quoted text stays as the authors wrote it, in brackets; only citations outside quotations become
@@ -154,8 +154,9 @@ passes do not undo them. Where a rule and older notes disagree, this file wins; 
   treemap.
 - The synthesis plot's short title sits in the toolbar row, its foot level with the bottom edge of the Copy, Download
   and Full screen squares, just above the top rule.
-- Body tables follow APA 7th edition: no vertical lines or cell borders, no shaded header, a heavier rule above the
-  header and under the last row, a light rule under the header.
+- Body tables follow APA 7th edition: no vertical lines or cell borders, no shaded header, and three thin rules in one
+  subtle colour (`--apa-rule`): above the header, under it, and under the last row (JP, 2026-12-21). The synthesis
+  plot's rules match. A body table over 8 rows shows its first 8 until the reader opens it with the chevron under it.
 - Papers Claiming, Papers Asking, Paper Showing and a caveat page's Source show one tile per paper in a grid (design B, JP 2026-12-21): the
   year, the title, the author and year, and the venue, all from the source node, with no other words.
 - A node with no screenshot shows a drawn "missing screenshot" placeholder (a torn photo, drawn for LIVES), in larger
