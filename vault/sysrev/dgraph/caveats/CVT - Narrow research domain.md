@@ -19,7 +19,7 @@ nodeID: 01a24d62-80af-73a3-b6c7-e349c9454f88
 draftID: V-V1
 title: "Narrow research domain"
 summary: "Narrow research domain. The corpus covered mediation analysis in high-impact psychiatry and psychology journals, not a broad sample of methods reviews."
-source: "[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. Not reported]]"
+source: "[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. 2026]]"
 citekey: zhangLargeLanguageModels2026
 run_id: 2026-12-05_o6-h2b
 tags:
@@ -67,7 +67,7 @@ tripod_llm_pct: 57pct
 
 ## Source
 
-[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. Not reported]]
+[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. 2026]]
 
 ### Caveat
 
@@ -77,10 +77,10 @@ The benchmark covered mediation analysis in psychiatry and psychology, so the re
 
 > [!info] Quotes
 >
-> "First, it specifically focuses on synthesizing methodological details of mediation analysis; thus, our findings might not translate directly to other methodological domains." (Zhang et al. Not reported, p. -18, Discussion)
+> "First, it specifically focuses on synthesizing methodological details of mediation analysis; thus, our findings might not translate directly to other methodological domains." (Zhang et al. 2026, p. -18, Discussion)
 
 > [!grounding]- Grounding screenshot: quote, p. -18
-> **Caption:** The quote from Zhang et al. Not reported, p. -18, Discussion, highlighted on the page.
+> **Caption:** The quote from Zhang et al. 2026, p. -18, Discussion, highlighted on the page.
 >
 > ![[zhangLargeLanguageModels2026-cvt-V-V1-quote.png]]
 
@@ -133,7 +133,7 @@ The benchmark covered mediation analysis in psychiatry and psychology, so the re
 | `draftID` | V-V1 |
 | `title` | Narrow research domain |
 | `summary` | Narrow research domain. The corpus covered mediation analysis in high-impact psychiatry and psychology journals, not a broad sample of methods reviews. |
-| `source` | [[sysrev/dgraph/source/zhangLargeLanguageModels2026/Zhang et al. Not reported]] |
+| `source` | [[sysrev/dgraph/source/zhangLargeLanguageModels2026/Zhang et al. 2026]] |
 | `citekey` | zhangLargeLanguageModels2026 |
 | `run_id` | 2026-12-05_o6-h2b |
 | `tags` | dg/cvt; paper/zhangLargeLanguageModels2026; appraisal/construct-validity/some-concerns; appraisal/internal-validity/some-concerns; appraisal/external-validity/some-concerns; appraisal/statistical-rigor/some-concerns; trust/reproducibility/some-concerns; rigor/baseline-adequacy/partial; rigor/human-baseline/addressed; rigor/train-dev-test/not-addressed; rigor/ablation-experiments/addressed; rigor/confidence-intervals/partial; rigor/chance-corrected-metrics/not-addressed; rigor/multiple-comparisons/not-addressed; rigor/data-leakage/not-addressed; rigor/statistical-power/justified; rigor/study-type/exploratory; transparency/effect-size/partial; transparency/exact-p-values/partial; integrity/spin/partial |

@@ -93,7 +93,6 @@ Majority voting across runs of the same LLM does not improve risk-of-bias rating
 ### Refutes Question(s)
 
 - [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q1 - How accurately can LLMs assess risk of bias in environmental health research reports]]: The claim addresses whether combining repeated judgments improves appraisal accuracy
-- [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q2 - How well can LLMs reproduce expert risk-of-bias judgments for environmental health research reports]]: The claim addresses whether a majority vote reproduces expert ratings better than a single run
 
 ### Caveats
 

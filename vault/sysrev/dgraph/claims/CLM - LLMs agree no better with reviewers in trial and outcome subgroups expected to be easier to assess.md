@@ -85,7 +85,6 @@ LLMs agree no better with reviewers in trial and outcome subgroups expected to b
 ### Refutes Question(s)
 
 - [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q1 - How well can LLMs judge the risk of bias in randomized trials]]: The claim says whether the model judges bias more reliably in subgroups chosen as easier cases
-- [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q2 - How well can LLMs judge the risk of bias in randomized trials]]: The claim addresses whether selected trial or outcome characteristics improve appraisal performance
 
 
 > [!info]- AI use: Gemini 4 Neon, GPT-6.2 Sol, Sonnet 5.5, Opus 5.5 · 2026-12-06 · not yet human-checked

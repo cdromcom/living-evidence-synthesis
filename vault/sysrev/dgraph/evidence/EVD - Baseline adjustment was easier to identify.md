@@ -15,7 +15,7 @@ nodeID: 01a24d62-5cf5-7d08-910e-c05bb7d04e1a
 draftID: E-F5
 title: "Baseline adjustment was easier to identify"
 summary: "Baseline adjustment was easier to identify. For baseline mediator and outcome adjustment, GPT-5 and GPT-o3 reached 0.94–0.97 accuracy versus 0.98–0.99 for the top reviewer (Figure 3, p. -16). On the same checks, GPT-4o reached 0.89–0.93 and GPT-4o-mini reached 0.73–0.78 (Figure 3, p. -16)."
-source: "[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. Not reported]]"
+source: "[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. 2026]]"
 citekey: zhangLargeLanguageModels2026
 run_id: 2026-12-05_o6-h2b
 tags:
@@ -66,22 +66,22 @@ taskType: "Risk-of-bias and critical appraisal"
 
 ## Source
 
-[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. Not reported]]
+[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. 2026]]
 
 ## Evidence
 
 GPT-5 and GPT-o3 checked psychiatry and psychology research reports for baseline mediator and outcome adjustment, trailing the best human reviewer but beating GPT-4o and GPT-4o-mini (accuracy: 0.94-0.97 vs. 0.98-0.99 vs. 0.89-0.93 vs. 0.73-0.78).
 
-> "Determining whether the model adjusted for baseline measures of the mediator or outcome generally showed high but model-dependent performance: GPT-5 and GPT-o3 closely approaching human accuracy (0.94–0.97), while GPT-4o-mini consistently performed more poorly." (Zhang et al. Not reported, p. 8, Results)
+> "Determining whether the model adjusted for baseline measures of the mediator or outcome generally showed high but model-dependent performance: GPT-5 and GPT-o3 closely approaching human accuracy (0.94–0.97), while GPT-4o-mini consistently performed more poorly." (Zhang et al. 2026, p. 8, Results)
 
 > [!grounding]- Grounding screenshot: quote, p. 8
-> **Caption:** The quote from Zhang et al. Not reported, p. 8, Results, highlighted on the page.
+> **Caption:** The quote from Zhang et al. 2026, p. 8, Results, highlighted on the page.
 >
 > ![[zhangLargeLanguageModels2026-evd-E-F5-quote.png]]
 
 
 > [!grounding]- Grounding screenshot: Figure 3, p. 12
-> **Caption:** Figure 3 of Zhang et al. Not reported, the table that the numbers come from.
+> **Caption:** Figure 3 of Zhang et al. 2026, the table that the numbers come from.
 >
 > ![[zhangLargeLanguageModels2026-src-figure3-p12.png]]
 
@@ -175,7 +175,7 @@ GPT-5 and GPT-o3 checked psychiatry and psychology research reports for baseline
 | `draftID` | E-F5 |
 | `title` | Baseline adjustment was easier to identify |
 | `summary` | Baseline adjustment was easier to identify. For baseline mediator and outcome adjustment, GPT-5 and GPT-o3 reached 0.94–0.97 accuracy versus 0.98–0.99 for the top reviewer (Figure 3, p. -16). On the same checks, GPT-4o reached 0.89–0.93 and GPT-4o-mini reached 0.73–0.78 (Figure 3, p. -16). |
-| `source` | [[sysrev/dgraph/source/zhangLargeLanguageModels2026/Zhang et al. Not reported]] |
+| `source` | [[sysrev/dgraph/source/zhangLargeLanguageModels2026/Zhang et al. 2026]] |
 | `citekey` | zhangLargeLanguageModels2026 |
 | `run_id` | 2026-12-05_o6-h2b |
 | `tags` | dg/evd; paper/zhangLargeLanguageModels2026; appraisal/construct-validity/some-concerns; appraisal/internal-validity/some-concerns; appraisal/external-validity/some-concerns; appraisal/statistical-rigor/some-concerns; trust/reproducibility/some-concerns; rigor/baseline-adequacy/partial; rigor/human-baseline/addressed; rigor/train-dev-test/not-addressed; rigor/ablation-experiments/addressed; rigor/confidence-intervals/partial; rigor/chance-corrected-metrics/not-addressed; rigor/multiple-comparisons/not-addressed; rigor/data-leakage/not-addressed; rigor/statistical-power/justified; rigor/study-type/exploratory; transparency/effect-size/partial; transparency/exact-p-values/partial; integrity/spin/partial; task/risk-of-bias-and-critical-appraisal |

@@ -13,7 +13,7 @@ nodeID: 01a24d62-8855-7257-9405-9eeffbce9b2f
 draftID: V-V3
 title: "Expert consensus may be hard to obtain"
 summary: "Expert consensus may be hard to obtain. A review team may not have reconciled labels to check whether benchmark results hold in its own field."
-source: "[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. Not reported]]"
+source: "[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. 2026]]"
 citekey: zhangLargeLanguageModels2026
 run_id: 2026-12-05_o6-h2b
 tags:
@@ -61,7 +61,7 @@ tripod_llm_pct: 57pct
 
 ## Source
 
-[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. Not reported]]
+[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. 2026]]
 
 ### Caveat
 
@@ -71,10 +71,10 @@ The comparison required expert consensus labels, which are rarely available in r
 
 > [!info] Quotes
 >
-> "Additionally, comparative evaluations of this nature depend heavily on gold-standard reference labels, which are seldom accessible in practice." (Zhang et al. Not reported, p. -18, Discussion)
+> "Additionally, comparative evaluations of this nature depend heavily on gold-standard reference labels, which are seldom accessible in practice." (Zhang et al. 2026, p. -18, Discussion)
 
 > [!grounding]- Grounding screenshot: quote, p. -18
-> **Caption:** The quote from Zhang et al. Not reported, p. -18, Discussion, highlighted on the page.
+> **Caption:** The quote from Zhang et al. 2026, p. -18, Discussion, highlighted on the page.
 >
 > ![[zhangLargeLanguageModels2026-cvt-V-V3-quote.png]]
 
@@ -121,7 +121,7 @@ The comparison required expert consensus labels, which are rarely available in r
 | `draftID` | V-V3 |
 | `title` | Expert consensus may be hard to obtain |
 | `summary` | Expert consensus may be hard to obtain. A review team may not have reconciled labels to check whether benchmark results hold in its own field. |
-| `source` | [[sysrev/dgraph/source/zhangLargeLanguageModels2026/Zhang et al. Not reported]] |
+| `source` | [[sysrev/dgraph/source/zhangLargeLanguageModels2026/Zhang et al. 2026]] |
 | `citekey` | zhangLargeLanguageModels2026 |
 | `run_id` | 2026-12-05_o6-h2b |
 | `tags` | dg/cvt; paper/zhangLargeLanguageModels2026; appraisal/construct-validity/some-concerns; appraisal/internal-validity/some-concerns; appraisal/external-validity/some-concerns; appraisal/statistical-rigor/some-concerns; trust/reproducibility/some-concerns; rigor/baseline-adequacy/partial; rigor/human-baseline/addressed; rigor/train-dev-test/not-addressed; rigor/ablation-experiments/addressed; rigor/confidence-intervals/partial; rigor/chance-corrected-metrics/not-addressed; rigor/multiple-comparisons/not-addressed; rigor/data-leakage/not-addressed; rigor/statistical-power/justified; rigor/study-type/exploratory; transparency/effect-size/partial; transparency/exact-p-values/partial; integrity/spin/partial |

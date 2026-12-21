@@ -16,7 +16,7 @@ nodeID: 01a24d62-6500-70ba-a8dc-dc278bb297bc
 draftID: E-F11
 title: "Assumption and sensitivity checks remained difficult"
 summary: "Assumption and sensitivity checks remained difficult. For detecting discussion of mediation assumptions, the main models scored 0.44–0.54 in F1 versus 0.98 for the top reviewer (Figure 4, p. -15). For sensitivity analyses that addressed mediation assumptions, model F1 was 0.08–0.41 versus 0.89 for the top reviewer (Figure 4, p. -15). Detailed prompting generally did little to close these gaps."
-source: "[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. Not reported]]"
+source: "[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. 2026]]"
 citekey: zhangLargeLanguageModels2026
 run_id: 2026-12-05_o6-h2b
 tags:
@@ -67,22 +67,22 @@ taskType: "Risk-of-bias and critical appraisal"
 
 ## Source
 
-[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. Not reported]]
+[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. 2026]]
 
 ## Evidence
 
 GPT-4o-mini, GPT-4o, GPT-o3, and GPT-5 checked psychiatry and psychology research reports and trailed the best human reviewer (F1 score for assumption discussion: 0.44-0.54 vs. 0.98; for sensitivity analysis: 0.08-0.41 vs. 0.89).
 
-> "However, detailed prompts had minimal impact on whether studies discussed underlying assumptions or performed sensitivity analyses, with only GPT-o3 showing modest improvement (+0.10 F1)." (Zhang et al. Not reported, p. 8, Results)
+> "However, detailed prompts had minimal impact on whether studies discussed underlying assumptions or performed sensitivity analyses, with only GPT-o3 showing modest improvement (+0.10 F1)." (Zhang et al. 2026, p. 8, Results)
 
 > [!grounding]- Grounding screenshot: quote, p. 8
-> **Caption:** The quote from Zhang et al. Not reported, p. 8, Results, highlighted on the page.
+> **Caption:** The quote from Zhang et al. 2026, p. 8, Results, highlighted on the page.
 >
 > ![[zhangLargeLanguageModels2026-evd-E-F11-quote.png]]
 
 
 > [!grounding]- Grounding screenshot: Figure 4, p. 13
-> **Caption:** Figure 4 of Zhang et al. Not reported, the table that the numbers come from.
+> **Caption:** Figure 4 of Zhang et al. 2026, the table that the numbers come from.
 >
 > ![[zhangLargeLanguageModels2026-src-figure4-p13.png]]
 
@@ -187,7 +187,7 @@ GPT-4o-mini, GPT-4o, GPT-o3, and GPT-5 checked psychiatry and psychology researc
 | `draftID` | E-F11 |
 | `title` | Assumption and sensitivity checks remained difficult |
 | `summary` | Assumption and sensitivity checks remained difficult. For detecting discussion of mediation assumptions, the main models scored 0.44–0.54 in F1 versus 0.98 for the top reviewer (Figure 4, p. -15). For sensitivity analyses that addressed mediation assumptions, model F1 was 0.08–0.41 versus 0.89 for the top reviewer (Figure 4, p. -15). Detailed prompting generally did little to close these gaps. |
-| `source` | [[sysrev/dgraph/source/zhangLargeLanguageModels2026/Zhang et al. Not reported]] |
+| `source` | [[sysrev/dgraph/source/zhangLargeLanguageModels2026/Zhang et al. 2026]] |
 | `citekey` | zhangLargeLanguageModels2026 |
 | `run_id` | 2026-12-05_o6-h2b |
 | `tags` | dg/evd; paper/zhangLargeLanguageModels2026; appraisal/construct-validity/some-concerns; appraisal/internal-validity/some-concerns; appraisal/external-validity/some-concerns; appraisal/statistical-rigor/some-concerns; trust/reproducibility/some-concerns; rigor/baseline-adequacy/partial; rigor/human-baseline/addressed; rigor/train-dev-test/not-addressed; rigor/ablation-experiments/addressed; rigor/confidence-intervals/partial; rigor/chance-corrected-metrics/not-addressed; rigor/multiple-comparisons/not-addressed; rigor/data-leakage/not-addressed; rigor/statistical-power/justified; rigor/study-type/exploratory; transparency/effect-size/partial; transparency/exact-p-values/partial; integrity/spin/partial; task/risk-of-bias-and-critical-appraisal |

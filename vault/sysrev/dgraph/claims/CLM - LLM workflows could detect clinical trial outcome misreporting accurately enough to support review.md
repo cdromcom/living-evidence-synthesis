@@ -97,7 +97,6 @@ LLM workflows could detect clinical trial outcome misreporting accurately enough
 - [[sysrev/dgraph/questions/QUE - How practical are LLMs for checking outcome reporting in clinical trials|QUE Q-Q1 - How practical are LLMs for checking outcome reporting in clinical trials]]: The claim identifies review support as a possible practical use
 - [[sysrev/dgraph/questions/QUE - How accurately can LLMs detect misreporting or deviations in research reports|QUE Q-Q4 - How accurately can LLMs detect outcome misreporting in clinical trial reports]]: The claim addresses the potential accuracy of automated misreporting detection
 - [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' alignment with reporting guidelines|QUE Q-Q6 - How accurately can LLMs evaluate whether clinical trial outcome reporting follows reporting guidelines]]: Flagging misreported outcomes helps reviewers check adherence to outcome reporting guidance
-- [[sysrev/dgraph/questions/QUE - How accurately can LLMs detect misreporting or deviations in research reports|QUE Q-Q9 - How accurately can LLMs detect outcome misreporting in clinical trial reports]]: The claim describes how accurate misreporting detection might become
 
 ### Caveats
 

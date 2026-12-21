@@ -36,7 +36,7 @@ tags:
   - "rigor/prompt-engineering/partial"
   - "integrity/ai-writing-check/partial"
   - "tripod-llm/compliance/moderate"
-doi: "Not reported"
+doi: ""
 license: "not available"
 license_source: "not available"
 oa_status: "not available"
@@ -66,7 +66,7 @@ apaContainer: "Journal of Managed Care & Specialty Pharmacy (J Manag Care Spec P
 apaYear: 2026
 apaVolume: "not available"
 apaArticleNumber: "not available"
-apaLandingUrl: "https://doi.org/Not reported"
+apaLandingUrl: ""
 apaAuthors:
   - given: "Chijioke M."
     family: "Okeke"

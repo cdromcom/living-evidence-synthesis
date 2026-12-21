@@ -367,6 +367,14 @@ h6 {
 .prose-node .accordion-body > :is(h2, h3, h4):first-child {
   margin-top: var(--space-3);
 }
+/* Group headings inside a long list (group_lists.py, JP 2026-12-21): a small bold label, never italic. */
+.prose-node h4.list-group {
+  font-size: var(--fs-secondary);
+  font-weight: 600;
+  font-style: normal;
+  color: var(--color-muted-ink);
+  margin: var(--space-4) 0 var(--space-1);
+}
 
 /* The same kind of section looks the same on every node type: lib/markdown.ts
    turns the H3s that are whole sections (Source pages' Questions, Methods...;

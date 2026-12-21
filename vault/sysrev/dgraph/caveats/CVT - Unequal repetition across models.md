@@ -19,7 +19,7 @@ nodeID: 01a24d62-9037-7926-88e3-5c923ededd78
 draftID: V-V5
 title: "Unequal repetition across models"
 summary: "Unequal repetition across models. A single run does not show whether a model’s scores or prompt gains would recur."
-source: "[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. Not reported]]"
+source: "[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. 2026]]"
 citekey: zhangLargeLanguageModels2026
 run_id: 2026-12-05_o6-h2b
 tags:
@@ -67,7 +67,7 @@ tripod_llm_pct: 57pct
 
 ## Source
 
-[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. Not reported]]
+[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. 2026]]
 
 ### Caveat
 
@@ -77,10 +77,10 @@ GPT-5 results came from single runs rather than averages across repeated runs li
 
 > [!info] Quotes
 >
-> "Results for GPT-4o, GPT-4o-mini, and GPT-o3 are all averaged over 5 runs; GPT-5 used single runs due to preview access limitations." (Zhang et al. Not reported, p. -22, Methods)
+> "Results for GPT-4o, GPT-4o-mini, and GPT-o3 are all averaged over 5 runs; GPT-5 used single runs due to preview access limitations." (Zhang et al. 2026, p. -22, Methods)
 
 > [!grounding]- Grounding screenshot: quote, p. -22
-> **Caption:** The quote from Zhang et al. Not reported, p. -22, Methods, highlighted on the page.
+> **Caption:** The quote from Zhang et al. 2026, p. -22, Methods, highlighted on the page.
 >
 > ![[zhangLargeLanguageModels2026-cvt-V-V5-quote.png]]
 
@@ -133,7 +133,7 @@ GPT-5 results came from single runs rather than averages across repeated runs li
 | `draftID` | V-V5 |
 | `title` | Unequal repetition across models |
 | `summary` | Unequal repetition across models. A single run does not show whether a model’s scores or prompt gains would recur. |
-| `source` | [[sysrev/dgraph/source/zhangLargeLanguageModels2026/Zhang et al. Not reported]] |
+| `source` | [[sysrev/dgraph/source/zhangLargeLanguageModels2026/Zhang et al. 2026]] |
 | `citekey` | zhangLargeLanguageModels2026 |
 | `run_id` | 2026-12-05_o6-h2b |
 | `tags` | dg/cvt; paper/zhangLargeLanguageModels2026; appraisal/construct-validity/some-concerns; appraisal/internal-validity/some-concerns; appraisal/external-validity/some-concerns; appraisal/statistical-rigor/some-concerns; trust/reproducibility/some-concerns; rigor/baseline-adequacy/partial; rigor/human-baseline/addressed; rigor/train-dev-test/not-addressed; rigor/ablation-experiments/addressed; rigor/confidence-intervals/partial; rigor/chance-corrected-metrics/not-addressed; rigor/multiple-comparisons/not-addressed; rigor/data-leakage/not-addressed; rigor/statistical-power/justified; rigor/study-type/exploratory; transparency/effect-size/partial; transparency/exact-p-values/partial; integrity/spin/partial |

@@ -96,8 +96,6 @@ LLMs can reverse expert judgments, casting doubt on standalone appraisal of risk
 ### Refutes Question(s)
 
 - [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q1 - How accurately can LLMs assess the methodological rigor of randomized trial reports]]: Reversing an expert judgment limits the validity of an appraisal
-- [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q2 - How well can LLMs match expert reviewers' judgments about risk of bias in randomized trials]]: Opposite judgments show where LLMs fail to match the expert
-- [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q3 - How accurately can LLMs assess the methodological rigor of randomized trial reports]]: The claim identifies a consequential kind of appraisal error
 - [[sysrev/dgraph/questions/QUE - On which risk-of-bias criteria do LLMs agree or disagree with expert reviewers of randomized trials|QUE Q-Q4 - On which risk-of-bias criteria do LLMs agree or disagree with expert reviewers of randomized trials]]: The claim explains why disagreement on criteria that require interpretation matters
 
 ### Caveats

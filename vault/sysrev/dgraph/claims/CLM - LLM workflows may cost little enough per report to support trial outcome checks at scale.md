@@ -92,7 +92,6 @@ LLM workflows may cost little enough per report to support trial outcome checks 
 
 - [[sysrev/dgraph/questions/QUE - How practical are LLMs for checking outcome reporting in clinical trials|QUE Q-Q1 - How practical are LLMs for checking outcome reporting in clinical trials]]: The claim addresses whether running costs make automated outcome checks practical at scale
 - [[sysrev/dgraph/questions/QUE - How much does it cost per paper to run an LLM-based workflow that checks for misreporting or deviations in research|QUE Q-Q5 - How much does it cost per research report to check clinical trial outcomes with LLMs]]: The claim interprets the measured per-report cost in terms of scalability
-- [[sysrev/dgraph/questions/QUE - How much does it cost per paper to run an LLM-based workflow that checks for misreporting or deviations in research|QUE Q-Q10 - How much does it cost per research report to check clinical trial outcomes with LLMs]]: The claim addresses whether per-report running costs might allow wider use
 
 ### Caveats
 

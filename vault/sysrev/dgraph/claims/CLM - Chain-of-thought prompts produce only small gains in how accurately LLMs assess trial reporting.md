@@ -91,7 +91,6 @@ Chain-of-thought prompts produce only small gains in how accurately LLMs assess 
 ### Refutes Question(s)
 
 - [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' alignment with reporting guidelines|QUE Q-Q2 - How accurately can LLMs evaluate research reports' alignment with reporting guidelines]]: It explains how much an explicit reasoning prompt improved alignment judgments
-- [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' alignment with reporting guidelines|QUE Q-Q4 - How accurately can LLMs judge whether randomized trial reports include the details their guidelines require]]: It qualifies the accuracy gain from prompting the model to explain its trial reporting judgments
 
 ### Caveats
 

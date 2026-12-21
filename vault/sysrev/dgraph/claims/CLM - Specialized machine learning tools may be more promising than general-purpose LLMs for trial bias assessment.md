@@ -87,7 +87,6 @@ Specialized machine learning tools may be more promising than general-purpose LL
 ### Refutes Question(s)
 
 - [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q1 - How well can LLMs judge the risk of bias in randomized trials]]: The claim identifies a specialized approach worth testing given the general-purpose model's weak agreement
-- [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q2 - How well can LLMs judge the risk of bias in randomized trials]]: The claim frames specialized tools as a possible alternative for this appraisal task, not as a tested winner
 
 ### Caveats
 

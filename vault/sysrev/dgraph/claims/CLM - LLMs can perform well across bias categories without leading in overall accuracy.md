@@ -100,7 +100,6 @@ LLMs can perform well across bias categories without leading in overall accuracy
 ### Supports Question(s)
 
 - [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q1 - How accurately can LLMs assess risk of bias in research reports]]: The claim distinguishes appraisal across bias categories from accuracy averaged over all items
-- [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q2 - How accurately can LLMs assess risk of bias in research reports]]: The claim explains why the choice of metric matters when comparing models with expert judgments
 
 ### Caveats
 

@@ -93,7 +93,6 @@ LLMs vary in how accurately they assess risk of bias in research reports.
 ### Refutes Question(s)
 
 - [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q1 - How accurately can LLMs assess risk of bias in research reports]]: The claim says that accuracy in assessing risk of bias depends on the model
-- [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q2 - How accurately can LLMs assess risk of bias in research reports]]: The claim explains why agreement with expert bias judgments differs across models
 
 ### Caveats
 

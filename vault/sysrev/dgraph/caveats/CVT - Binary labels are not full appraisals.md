@@ -19,7 +19,7 @@ nodeID: 01a24d62-847d-7b85-9dd6-dbb57f3be294
 draftID: V-V2
 title: "Binary labels are not full appraisals"
 summary: "Binary labels are not full appraisals. A matching label does not show whether a model can justify its decision, handle ambiguity, or write a useful critique."
-source: "[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. Not reported]]"
+source: "[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. 2026]]"
 citekey: zhangLargeLanguageModels2026
 run_id: 2026-12-05_o6-h2b
 tags:
@@ -67,7 +67,7 @@ tripod_llm_pct: 57pct
 
 ## Source
 
-[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. Not reported]]
+[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. 2026]]
 
 ### Caveat
 
@@ -77,10 +77,10 @@ The benchmark scored yes-or-no labels and did not test open-ended methods apprai
 
 > [!info] Quotes
 >
-> "Second, our evaluation relied on binary labels, whereas more nuanced, open-ended assessments could enhance the applicability of our findings to broader methodological synthesis." (Zhang et al. Not reported, p. -18, Discussion)
+> "Second, our evaluation relied on binary labels, whereas more nuanced, open-ended assessments could enhance the applicability of our findings to broader methodological synthesis." (Zhang et al. 2026, p. -18, Discussion)
 
 > [!grounding]- Grounding screenshot: quote, p. -18
-> **Caption:** The quote from Zhang et al. Not reported, p. -18, Discussion, highlighted on the page.
+> **Caption:** The quote from Zhang et al. 2026, p. -18, Discussion, highlighted on the page.
 >
 > ![[zhangLargeLanguageModels2026-cvt-V-V2-quote.png]]
 
@@ -133,7 +133,7 @@ The benchmark scored yes-or-no labels and did not test open-ended methods apprai
 | `draftID` | V-V2 |
 | `title` | Binary labels are not full appraisals |
 | `summary` | Binary labels are not full appraisals. A matching label does not show whether a model can justify its decision, handle ambiguity, or write a useful critique. |
-| `source` | [[sysrev/dgraph/source/zhangLargeLanguageModels2026/Zhang et al. Not reported]] |
+| `source` | [[sysrev/dgraph/source/zhangLargeLanguageModels2026/Zhang et al. 2026]] |
 | `citekey` | zhangLargeLanguageModels2026 |
 | `run_id` | 2026-12-05_o6-h2b |
 | `tags` | dg/cvt; paper/zhangLargeLanguageModels2026; appraisal/construct-validity/some-concerns; appraisal/internal-validity/some-concerns; appraisal/external-validity/some-concerns; appraisal/statistical-rigor/some-concerns; trust/reproducibility/some-concerns; rigor/baseline-adequacy/partial; rigor/human-baseline/addressed; rigor/train-dev-test/not-addressed; rigor/ablation-experiments/addressed; rigor/confidence-intervals/partial; rigor/chance-corrected-metrics/not-addressed; rigor/multiple-comparisons/not-addressed; rigor/data-leakage/not-addressed; rigor/statistical-power/justified; rigor/study-type/exploratory; transparency/effect-size/partial; transparency/exact-p-values/partial; integrity/spin/partial |

@@ -93,7 +93,6 @@ Reviewer-oriented LLM frameworks like Novelty Reviewer assess novelty at venues 
 ### Supports Question(s)
 
 - [[sysrev/dgraph/questions/QUE - How well can LLMs evaluate the novelty of research reports|QUE Q-Q1 - How well can LLMs evaluate the novelty of research reports]]: The claim addresses whether the model can assess novelty outside its training venues
-- [[sysrev/dgraph/questions/QUE - How well can LLMs evaluate the novelty of research reports|QUE Q-Q3 - How well can LLMs evaluate the novelty of research reports]]: The claim describes how the reviewer-oriented system transfers to another venue
 
 ### Caveats
 

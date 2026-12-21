@@ -90,7 +90,6 @@ Some chatbots rate confidence in systematic review results higher than human exp
 ### Refutes Question(s)
 
 - [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q1 - How accurately can LLMs judge the methodological rigor of systematic reviews]]: Overstating confidence is one way a chatbot's appraisal can differ from an expert's
-- [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q2 - How accurately can LLMs judge the methodological rigor of systematic reviews]]: Overstating confidence is one way a chatbot's appraisal can differ from an expert's
 
 ### Caveats
 

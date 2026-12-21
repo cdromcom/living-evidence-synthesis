@@ -56,7 +56,7 @@ function groupRows(rows: ClaimResultRow[], labels: Map<string, string>) {
     .map(([name, items]) => ({ name, items: items.sort((p, q) => p.label.localeCompare(q.label)) }));
 }
 
-function Panel({ rows, heading }: { rows: ClaimResultRow[]; heading: string | null }) {
+function Panel({ rows }: { rows: ClaimResultRow[] }) {
   const percent = rows[0].result.percent;
   const values = rows.flatMap((r) => [r.result.value, r.result.ciLow ?? r.result.value, r.result.ciHigh ?? r.result.value]);
   const lo = percent ? 0 : Math.min(0, ...values);
@@ -71,14 +71,11 @@ function Panel({ rows, heading }: { rows: ClaimResultRow[]; heading: string | nu
 
   return (
     <div className="mt-3">
-      {heading && (
-        <p className="text-xs font-semibold text-muted-ink">
-          {heading} · k = {rows.length}
-        </p>
-      )}
       {/* Never a scroll bar (JP, 2026-12-20): the full statement stays on one line where there is room (lg),
           wraps where there isn't, and on a phone each row stacks the statement above its dot and interval. */}
       <div className="mt-1 pb-6">
+      {/* A rule above the rows and one below them, no lines between rows; the scale and the axis label sit under the
+          bottom rule (JP, 2026-12-21). No title, no note: the axis label says what the numbers are. */}
       <table className="w-full border-collapse text-sm">
         <caption className="sr-only">{metric} for each evidence item, with 95% intervals where reported</caption>
         <thead className="sr-only">
@@ -87,17 +84,17 @@ function Panel({ rows, heading }: { rows: ClaimResultRow[]; heading: string | nu
             <th scope="col">Result</th>
           </tr>
         </thead>
-        <tbody>
+        <tbody className="border-y border-ink/60">
           {groups.flatMap((g) => [
             g.name ? (
-              <tr key={`g-${g.name}`} className="border-t border-border">
-                <th scope="colgroup" colSpan={2} className="pb-0.5 pt-2.5 text-left text-xs font-semibold uppercase tracking-wide text-muted-ink">
+              <tr key={`g-${g.name}`}>
+                <th scope="colgroup" colSpan={2} className="pb-0.5 pt-3 text-left text-sm font-semibold text-ink">
                   {g.name}
                 </th>
               </tr>
             ) : null,
             ...g.items.map(({ row: r, label }) => (
-            <tr key={r.id} className="border-t border-border/60 max-sm:flex max-sm:flex-col">
+            <tr key={r.id} className="max-sm:flex max-sm:flex-col">
               <th scope="row" className="py-1.5 pr-4 text-left align-middle font-normal leading-snug lg:whitespace-nowrap max-sm:block max-sm:pb-0">
                 <Link href={`/nodes/${r.id}`} className="link-quiet">
                   {g.name ? <span className="sr-only">{g.name}: </span> : null}
@@ -141,7 +138,9 @@ function Panel({ rows, heading }: { rows: ClaimResultRow[]; heading: string | nu
             </tr>
             )),
           ])}
-          <tr aria-hidden className="max-sm:flex max-sm:flex-col">
+        </tbody>
+        <tbody aria-hidden>
+          <tr className="max-sm:flex max-sm:flex-col">
             <td className="max-sm:hidden" />
             <td className="relative h-5 max-sm:block">
               {ticks.map((t) => (
@@ -153,6 +152,10 @@ function Panel({ rows, heading }: { rows: ClaimResultRow[]; heading: string | nu
           </tr>
         </tbody>
       </table>
+      {/* The axis label, under the scale, below the bottom rule. */}
+      <p aria-hidden className="mt-5 text-right text-xs text-muted-ink">
+        {metric.charAt(0).toUpperCase() + metric.slice(1)}, with 95% CI
+      </p>
       </div>
     </div>
   );
@@ -178,14 +181,15 @@ export default function ClaimResultsPlot({ rows }: { rows: ClaimResultRow[] }) {
 
   return (
     <section className="mt-6" aria-labelledby="claim-results-heading">
-      <h2 id="claim-results-heading" className="text-sm font-semibold">
-        {/* "Synthesis plot: k = N EVDs, metric" (JP, 2026-12-21). */}
+      {/* No visible title or note (JP, 2026-12-21: "Remove the titles and footers"). The name stays for screen
+          readers only, as "Synthesis plot: k = N EVDs, metric". Each panel's axis label names its metric. */}
+      <h2 id="claim-results-heading" className="sr-only">
         Synthesis plot: k = {rows.length} EVDs, {single ? label(panels[0]) : `${panels.length} metrics`}
       </h2>
       {/* Copy, Download and Full screen, icons only, as on the page's tables and screenshots (JP, 2026-12-20). */}
       <PlotMedia>
         {panels.map((g) => (
-          <Panel key={label(g)} rows={g} heading={single ? null : label(g)} />
+          <Panel key={label(g)} rows={g} />
         ))}
       </PlotMedia>
     </section>

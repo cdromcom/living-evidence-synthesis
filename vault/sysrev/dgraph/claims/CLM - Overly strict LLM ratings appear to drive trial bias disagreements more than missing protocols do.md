@@ -92,7 +92,6 @@ Overly strict LLM ratings appear to drive trial bias disagreements more than mis
 
 ### Refutes Question(s)
 
-- [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q2 - How accurately can LLMs judge the risk of bias in published trial reports]]: The claim identifies a likely reason why model ratings differ from the expert reference
 - [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q4 - How accurately can LLMs evaluate research reports' methodological rigor]]: The claim explains why access to trial protocols alone may not make model ratings dependable
 
 ### Caveats

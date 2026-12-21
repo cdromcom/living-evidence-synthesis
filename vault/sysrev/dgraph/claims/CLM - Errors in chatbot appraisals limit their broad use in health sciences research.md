@@ -103,7 +103,6 @@ Errors in chatbot appraisals limit their broad use in health sciences research.
 ### Refutes Question(s)
 
 - [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q1 - How accurately can LLMs judge the methodological rigor of systematic reviews]]: The claim explains why appraisal errors matter for relying on chatbots in research
-- [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q2 - How accurately can LLMs judge the methodological rigor of systematic reviews]]: The claim explains why appraisal errors matter for relying on chatbots in research
 
 ### Caveats
 

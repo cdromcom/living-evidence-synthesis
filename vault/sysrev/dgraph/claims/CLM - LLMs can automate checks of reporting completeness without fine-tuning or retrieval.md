@@ -93,7 +93,6 @@ LLMs can automate checks of reporting completeness without fine-tuning or retrie
 ### Supports Question(s)
 
 - [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' alignment with reporting guidelines|QUE Q-Q1 - How accurately can LLMs evaluate research reports' alignment with reporting guidelines]]: The claim identifies a setup that can assess guideline adherence without fine-tuning or retrieval
-- [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' alignment with reporting guidelines|QUE Q-Q2 - How accurately can LLMs evaluate research reports' alignment with reporting guidelines]]: The claim describes how LLMs can screen manuscripts for missing reporting items
 
 ### Caveats
 

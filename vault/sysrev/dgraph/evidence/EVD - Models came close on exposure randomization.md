@@ -16,7 +16,7 @@ nodeID: 01a24d62-5527-7e63-99ed-8c9b91128cad
 draftID: E-F3
 title: "Models came close on exposure randomization"
 summary: "Models came close on exposure randomization. Across both prompts, the four main models scored 0.95–0.97 in accuracy on randomized exposure, versus 0.98 for the top reviewer (Figure 3, p. -16). Detailed instructions added little compared with the basic prompt on this check."
-source: "[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. Not reported]]"
+source: "[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. 2026]]"
 citekey: zhangLargeLanguageModels2026
 run_id: 2026-12-05_o6-h2b
 tags:
@@ -67,22 +67,22 @@ taskType: "Risk-of-bias and critical appraisal"
 
 ## Source
 
-[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. Not reported]]
+[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. 2026]]
 
 ## Evidence
 
 GPT-4o-mini, GPT-4o, GPT-o3, and GPT-5 checked psychiatry and psychology research reports for randomized exposure and nearly matched the best human reviewer (accuracy: 0.95-0.97 vs. 0.98; F1 score: 0.91-0.94 vs. 0.96).
 
-> "All models achieved near-human accuracy (0.95–0.97) on identifying whether the exposure was randomized, with minimal benefit from detailed prompting." (Zhang et al. Not reported, p. 8, Results)
+> "All models achieved near-human accuracy (0.95–0.97) on identifying whether the exposure was randomized, with minimal benefit from detailed prompting." (Zhang et al. 2026, p. 8, Results)
 
 > [!grounding]- Grounding screenshot: quote, p. 8
-> **Caption:** The quote from Zhang et al. Not reported, p. 8, Results, highlighted on the page.
+> **Caption:** The quote from Zhang et al. 2026, p. 8, Results, highlighted on the page.
 >
 > ![[zhangLargeLanguageModels2026-evd-E-F3-quote.png]]
 
 
 > [!grounding]- Grounding screenshot: Figure 3, p. 12
-> **Caption:** Figure 3 of Zhang et al. Not reported, the table that the numbers come from.
+> **Caption:** Figure 3 of Zhang et al. 2026, the table that the numbers come from.
 >
 > ![[zhangLargeLanguageModels2026-src-figure3-p12.png]]
 
@@ -183,7 +183,7 @@ GPT-4o-mini, GPT-4o, GPT-o3, and GPT-5 checked psychiatry and psychology researc
 | `draftID` | E-F3 |
 | `title` | Models came close on exposure randomization |
 | `summary` | Models came close on exposure randomization. Across both prompts, the four main models scored 0.95–0.97 in accuracy on randomized exposure, versus 0.98 for the top reviewer (Figure 3, p. -16). Detailed instructions added little compared with the basic prompt on this check. |
-| `source` | [[sysrev/dgraph/source/zhangLargeLanguageModels2026/Zhang et al. Not reported]] |
+| `source` | [[sysrev/dgraph/source/zhangLargeLanguageModels2026/Zhang et al. 2026]] |
 | `citekey` | zhangLargeLanguageModels2026 |
 | `run_id` | 2026-12-05_o6-h2b |
 | `tags` | dg/evd; paper/zhangLargeLanguageModels2026; appraisal/construct-validity/some-concerns; appraisal/internal-validity/some-concerns; appraisal/external-validity/some-concerns; appraisal/statistical-rigor/some-concerns; trust/reproducibility/some-concerns; rigor/baseline-adequacy/partial; rigor/human-baseline/addressed; rigor/train-dev-test/not-addressed; rigor/ablation-experiments/addressed; rigor/confidence-intervals/partial; rigor/chance-corrected-metrics/not-addressed; rigor/multiple-comparisons/not-addressed; rigor/data-leakage/not-addressed; rigor/statistical-power/justified; rigor/study-type/exploratory; transparency/effect-size/partial; transparency/exact-p-values/partial; integrity/spin/partial; task/risk-of-bias-and-critical-appraisal |

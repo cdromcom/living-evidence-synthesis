@@ -90,7 +90,6 @@ Some chatbots judge systematic reviews to be at lower risk of bias than human ex
 ### Refutes Question(s)
 
 - [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q1 - How accurately can LLMs judge the methodological rigor of systematic reviews]]: Underestimating risk of bias is one way a chatbot's appraisal can differ from an expert's
-- [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q2 - How accurately can LLMs judge the methodological rigor of systematic reviews]]: Underestimating risk of bias is one way a chatbot's appraisal can differ from an expert's
 
 ### Caveats
 

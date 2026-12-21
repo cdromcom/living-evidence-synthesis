@@ -15,7 +15,7 @@ nodeID: 01a24d62-7ca0-7714-a599-571f4daf9be5
 draftID: C-C2
 title: "Even advanced LLMs fall short of the best human reviewers at appraising research methods."
 summary: "Even the strongest tested models trailed the top reviewer on nuanced checks, including interaction tests and sensitivity analyses. These judgments are better candidates for expert review than for unattended extraction."
-source: "[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. Not reported]]"
+source: "[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. 2026]]"
 citekey: zhangLargeLanguageModels2026
 run_id: 2026-12-05_o6-h2b
 tags:
@@ -69,16 +69,16 @@ Even advanced LLMs fall short of the best human reviewers at appraising research
 
 > [!info] Papers
 >
-> [[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. Not reported]]
+> [[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. 2026]]
 
 ### Snippet: Quote(s) & Screenshots
 
 > [!info] Quotes
 >
-> "Notably, even the most advanced LLM models tested remain outperformed by the best human reviewers, highlighting the importance of criterion-specific deployment strategies." (Zhang et al. Not reported, p. -17, Conclusions)
+> "Notably, even the most advanced LLM models tested remain outperformed by the best human reviewers, highlighting the importance of criterion-specific deployment strategies." (Zhang et al. 2026, p. -17, Conclusions)
 
 > [!grounding]- Grounding screenshot: quote, p. -17
-> **Caption:** The quote from Zhang et al. Not reported, p. -17, Conclusions, highlighted on the page.
+> **Caption:** The quote from Zhang et al. 2026, p. -17, Conclusions, highlighted on the page.
 >
 > ![[zhangLargeLanguageModels2026-clm-C-C2-quote.png]]
 
@@ -102,7 +102,6 @@ Even advanced LLMs fall short of the best human reviewers at appraising research
 ### Refutes Question(s)
 
 - [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q1 - How accurately can LLMs evaluate research reports' methodological rigor]]: The claim answers whether the tested models reach the strongest human performance
-- [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q2 - How accurately can LLMs evaluate research reports' methodological rigor]]: The claim sets a limit on the accuracy of automated methods appraisal
 
 ### Caveats
 
@@ -157,7 +156,7 @@ Even advanced LLMs fall short of the best human reviewers at appraising research
 | `draftID` | C-C2 |
 | `title` | Even advanced LLMs fall short of the best human reviewers at appraising research methods. |
 | `summary` | Even the strongest tested models trailed the top reviewer on nuanced checks, including interaction tests and sensitivity analyses. These judgments are better candidates for expert review than for unattended extraction. |
-| `source` | [[sysrev/dgraph/source/zhangLargeLanguageModels2026/Zhang et al. Not reported]] |
+| `source` | [[sysrev/dgraph/source/zhangLargeLanguageModels2026/Zhang et al. 2026]] |
 | `citekey` | zhangLargeLanguageModels2026 |
 | `run_id` | 2026-12-05_o6-h2b |
 | `tags` | dg/clm; paper/zhangLargeLanguageModels2026; appraisal/construct-validity/some-concerns; appraisal/internal-validity/some-concerns; appraisal/external-validity/some-concerns; appraisal/statistical-rigor/some-concerns; trust/reproducibility/some-concerns; rigor/baseline-adequacy/partial; rigor/human-baseline/addressed; rigor/train-dev-test/not-addressed; rigor/ablation-experiments/addressed; rigor/confidence-intervals/partial; rigor/chance-corrected-metrics/not-addressed; rigor/multiple-comparisons/not-addressed; rigor/data-leakage/not-addressed; rigor/statistical-power/justified; rigor/study-type/exploratory; transparency/effect-size/partial; transparency/exact-p-values/partial; integrity/spin/partial |

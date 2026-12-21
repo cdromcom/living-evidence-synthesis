@@ -103,8 +103,6 @@ LLMs can diverge sharply from human reviewers on qualitative appraisal items tha
 ### Refutes Question(s)
 
 - [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q1 - How accurately can LLMs appraise the quality of qualitative research reports]]: The claim identifies interpretive appraisal as a weak point against the human reference
-- [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q2 - Which aspects of qualitative research quality can LLMs appraise reliably]]: The claim identifies judgments requiring interpretation as less dependable
-- [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q4 - How closely do LLM and human assessments of qualitative research quality agree]]: The claim identifies where model and human appraisals can diverge sharply
 
 ### Caveats
 

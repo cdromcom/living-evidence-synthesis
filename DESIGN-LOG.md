@@ -131,3 +131,27 @@ the Synthesis canvas follows dark mode; sources only from 2023 onward; a hover c
 | Synthesis plot | Renamed "Synthesis plot: k = N EVDs, metric". Rows that share a condition such as "Maximal prompt" sit under a small group heading, and each row drops that prefix (screen readers still hear it). | `components/ClaimResultsPlot.tsx` |
 | Paraphrased quotes | Audit of every question page: 4 of 48 have "Also stated as" wordings, 5 in all. The Paraphrased Quote tab now shows the question once; each other wording stays as the label of its own quote in the Original Quote tab. One wording only repeated the question (novelty question): its heading is removed from the vault and the generator no longer writes such headings. | `lib/markdown.ts`, `vault/pipeline/scripts/write_nodes.py`, the novelty question page |
 | One column | Source pages lay out Methods and every section after it in one column (the grid layout B was the default). Key Papers Asking Question lists one paper per line. | `components/NodeArticle.tsx`, `app/globals.css` |
+
+## Follow-up, 2026-12-21: making the rules stick
+
+| What | Change | Files |
+| --- | --- | --- |
+| Design-rule check | `npm run check:design` fails on data a run writes that breaks a rule (pre-2023 source, missing year, "Not reported" in citation fields or citations, page below 1, duplicate link in a section, repeated question wording, a status other than the two) and on site code that drops a rule. It runs in the "Regenerate graph data" workflow after every vault change, and Skill.md rule 13 has a run do it before a pull request. | `scripts/check-design-rules.mjs`, `package.json`, `.github/workflows/regenerate-graph.yml`, `vault/pipeline/skills/Skill.md` |
+| Vault clean-up the check found | 100 duplicate question links on 79 claim pages (each wording of a merged question had its own line), 2 more "Also stated as" headings that repeat the page's question, 10 source DOIs stored as "Not reported" (now empty), and 23 pages citing "Zhang et al. Not reported" (now 2026, the year fixed on 2026-12-20). | `vault/sysrev/dgraph/**` |
+| Still open | The 23 pages from Zhang et al. 2026 (SRC-058) show page numbers below 1 ("p. -22"): the printed-page map for that PDF is off. Rerunning `pdf_pages.py` on that PDF fixes it; until then the check stays red. | |
+
+## Follow-up, 2026-12-21: section names, APA plot, grouped lists
+
+| What | Change | Files |
+| --- | --- | --- |
+| Section names | On the site: "Papers Claiming" (was Key Papers Making This Claim), "Papers Asking" (Key Papers Asking Question), "Support Questions", "Refute Questions", "Answer Questions", "Support Claims", "Refute Claims". The vault keeps its headings, because build-graph.mjs, reverse_links.py, check_links.py and vault_to_gsheet.py find sections by them. | `lib/markdown.ts` |
+| Synthesis plot, APA 7th edition | Bold "Figure 1", then the title in italics at heading size; a rule above and below the plot body, no lines between rows; group headings in italics; the axis label ("Weighted kappa, with 95% CI") under the scale. | `components/ClaimResultsPlot.tsx` |
+| Grouped lists | New `group_lists.py` (Sonnet 5.5 proposes, a person reviews, `--apply` writes): lists of 6 or more linked nodes get 2 to 6 subtype headings. 236 lists on 180 pages qualify; about USD 0.52. Samples, drafted by Claude rather than Sonnet, are applied to two pages for JP to judge: Abdalla et al. 2023 (Evidence by detector, Caveats by kind) and CLM-096 (Supporting Evidence by bias domain, Caveats by kind). | `vault/pipeline/scripts/group_lists.py`, `docs/plans/grouping-samples.json`, templates, Skill.md rules 14 and 15, `lib/pipeline-stages.ts`, `app/globals.css` |
+
+## Follow-up, 2026-12-21 night: plots without titles
+
+| What | Change | Files |
+| --- | --- | --- |
+| Synthesis plot | JP: remove the titles and footers, never italicize titles, axis labels below the bottommost line. The "Figure 1" line and the italic title are gone (the name stays for screen readers only), so is the per-panel heading; group headings are bold, not italic; the tick labels and the axis label now sit below the bottom rule, in their own table body. Supersedes the APA 7th edition styling earlier the same day. | `components/ClaimResultsPlot.tsx` |
+| No italic titles | Group headings in long lists are bold, not italic. The design-rule check now fails on any heading, caption or group heading set in italics, on a visible plot title or "Figure" label, and on a plot scale above the bottom rule. Skill.md rule 16. | `app/globals.css`, `scripts/check-design-rules.mjs`, `vault/pipeline/skills/Skill.md` |
+| Grouping as a human-AI step | JP approved the sample groupings and ran `group_lists.py --apply`. Skill.md rule 14 and the pipeline page now name it as a step where a model proposes and a person approves before anything is written. | `vault/pipeline/skills/Skill.md`, `lib/pipeline-stages.ts` |

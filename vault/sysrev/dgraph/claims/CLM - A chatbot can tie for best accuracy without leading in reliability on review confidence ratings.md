@@ -93,7 +93,6 @@ A chatbot can tie for best accuracy without leading in reliability on review con
 ### Supports Question(s)
 
 - [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q1 - How accurately can LLMs judge the methodological rigor of systematic reviews]]: The comparison shows why the most accurate chatbot need not have the strongest agreement with experts
-- [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q2 - How accurately can LLMs judge the methodological rigor of systematic reviews]]: The comparison shows why the most accurate chatbot need not have the strongest agreement with experts
 
 ### Caveats
 

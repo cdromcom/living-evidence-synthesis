@@ -14,7 +14,7 @@ nodeID: 01a24d62-9411-73c1-94c8-c146d23c46bc
 draftID: V-V6
 title: "No human confidence rankings"
 summary: "No human confidence rankings. The paper could not compare how humans and models ranked cases by confidence."
-source: "[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. Not reported]]"
+source: "[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. 2026]]"
 citekey: zhangLargeLanguageModels2026
 run_id: 2026-12-05_o6-h2b
 tags:
@@ -62,7 +62,7 @@ tripod_llm_pct: 57pct
 
 ## Source
 
-[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. Not reported]]
+[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. 2026]]
 
 ### Caveat
 
@@ -72,10 +72,10 @@ Reviewers gave no continuous confidence scores, so their judgments could not be 
 
 > [!info] Quotes
 >
-> "Note that we did not compute AUC and PR-AUC for the human benchmark, as these metrics require continuous confidence scores, which were not provided by reviewers in the initial study." (Zhang et al. Not reported, p. -22, Methods)
+> "Note that we did not compute AUC and PR-AUC for the human benchmark, as these metrics require continuous confidence scores, which were not provided by reviewers in the initial study." (Zhang et al. 2026, p. -22, Methods)
 
 > [!grounding]- Grounding screenshot: quote, p. -22
-> **Caption:** The quote from Zhang et al. Not reported, p. -22, Methods, highlighted on the page.
+> **Caption:** The quote from Zhang et al. 2026, p. -22, Methods, highlighted on the page.
 >
 > ![[zhangLargeLanguageModels2026-cvt-V-V6-quote.png]]
 
@@ -123,7 +123,7 @@ Reviewers gave no continuous confidence scores, so their judgments could not be 
 | `draftID` | V-V6 |
 | `title` | No human confidence rankings |
 | `summary` | No human confidence rankings. The paper could not compare how humans and models ranked cases by confidence. |
-| `source` | [[sysrev/dgraph/source/zhangLargeLanguageModels2026/Zhang et al. Not reported]] |
+| `source` | [[sysrev/dgraph/source/zhangLargeLanguageModels2026/Zhang et al. 2026]] |
 | `citekey` | zhangLargeLanguageModels2026 |
 | `run_id` | 2026-12-05_o6-h2b |
 | `tags` | dg/cvt; paper/zhangLargeLanguageModels2026; appraisal/construct-validity/some-concerns; appraisal/internal-validity/some-concerns; appraisal/external-validity/some-concerns; appraisal/statistical-rigor/some-concerns; trust/reproducibility/some-concerns; rigor/baseline-adequacy/partial; rigor/human-baseline/addressed; rigor/train-dev-test/not-addressed; rigor/ablation-experiments/addressed; rigor/confidence-intervals/partial; rigor/chance-corrected-metrics/not-addressed; rigor/multiple-comparisons/not-addressed; rigor/data-leakage/not-addressed; rigor/statistical-power/justified; rigor/study-type/exploratory; transparency/effect-size/partial; transparency/exact-p-values/partial; integrity/spin/partial |

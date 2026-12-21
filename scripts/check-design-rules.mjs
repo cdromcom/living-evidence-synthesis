@@ -1,0 +1,97 @@
+#!/usr/bin/env node
+// Fails (exit 1) when the vault, the generated graph or the site code breaks a rule JP set during the
+// winter-break design rounds (DESIGN-LOG.md, docs/design/site-design-rules.md, Skill.md rules 7 to 12).
+// Run: npm run check:design   (also runs in the "Regenerate graph data" workflow after every vault change)
+// Data rules are checked on what a pipeline run writes, so a new LIVES-DP batch that breaks one turns the check red.
+import { readFileSync, readdirSync, existsSync } from "node:fs";
+import { join } from "node:path";
+
+const ROOT = new URL("..", import.meta.url).pathname;
+const read = (p) => readFileSync(join(ROOT, p), "utf8");
+const errors = [];
+const fail = (rule, msg) => errors.push(`${rule}: ${msg}`);
+
+// ---------- data: the generated graph ----------
+const graph = JSON.parse(read("lib/graph-data.generated.json"));
+const srcs = graph.nodes.filter((n) => n.type === "SRC");
+for (const n of srcs) {
+  const ex = n.extras ?? {};
+  const year = Number(String(ex.apaYear ?? "").trim());
+  if (!Number.isInteger(year) || year < 1900) fail("Source year", `${n.id} (${n.filename}) has no publication year`);
+  else if (year < 2023) fail("2023 onward", `${n.id} (${n.filename}) is from ${year}; sources must be from 2023 on`);
+  for (const k of ["apaYear", "doi", "apaContainer", "apaLandingUrl", "apaVolume"]) {
+    if (/not reported/i.test(String(ex[k] ?? ""))) fail("No 'Not reported' values", `${n.id} has ${k} = "${ex[k]}"`);
+  }
+}
+for (const n of graph.nodes) {
+  if (!["AI draft", "Human validated"].includes(n.curationStatus)) fail("Two statuses", `${n.id} has status "${n.curationStatus}"`);
+}
+
+// ---------- data: the vault pages a run writes ----------
+const DG = join(ROOT, "vault/sysrev/dgraph");
+const pages = [];
+for (const dir of readdirSync(DG, { withFileTypes: true })) {
+  if (!dir.isDirectory() || dir.name === "archive") continue;
+  for (const f of readdirSync(join(DG, dir.name))) if (f.endsWith(".md")) pages.push(join(dir.name, f));
+}
+const norm = (s) => s.replace(/[^a-z0-9]+/gi, " ").trim().toLowerCase();
+for (const rel of pages) {
+  const md = readFileSync(join(DG, rel), "utf8");
+  // One entry per linked node in each section (Skill.md rule 8).
+  for (const sec of md.split(/^#{2,3} /m).slice(1)) {
+    const head = sec.split("\n")[0].trim();
+    if (/^(Provenance|Snippet|Quality|TRIPOD|AI use|Node properties)/i.test(head)) continue;
+    const links = [...sec.matchAll(/^-\s+\[\[([^\]|#]+)/gm)].map((m) => m[1].trim());   // top-level items only: an evidence item may sit under two claims
+    const seen = new Set();
+    for (const l of links) {
+      if (seen.has(l)) { fail("One entry per linked node", `${rel}, section "${head}", lists "${l}" twice`); break; }
+      seen.add(l);
+    }
+  }
+  // A citation with no year, or a page number below 1 (a broken printed-page map), is a pipeline error.
+  for (const m of md.matchAll(/([A-Z][\w'’-]+(?: et al\.| & [A-Z][\w'’-]+)?) Not reported/g)) {
+    fail("Citation year", `${rel} cites "${m[0]}"`);
+    break;
+  }
+  if (/\bpp?\. -\d+/.test(md)) fail("Page numbers", `${rel} has a page number below 1 (printed-page map is off)`);
+  // A wording that repeats the question gets no "Also stated as" heading (Skill.md rule 11).
+  if (rel.startsWith("questions/")) {
+    const title = (md.match(/^## Question\s*\n+([^\n]+)/m) ?? [])[1] ?? rel.replace(/^questions\/QUE - |\.md$/g, "");
+    for (const m of md.matchAll(/^#### Also stated as:\s*(.+)$/gm)) {
+      if (norm(m[1]) === norm(title)) fail("No repeated wording", `${rel} has an "Also stated as" that repeats the question`);
+    }
+  }
+}
+
+// ---------- site code: rules that live in components ----------
+const code = (p) => (existsSync(join(ROOT, p)) ? read(p) : "");
+const plot = code("components/ClaimResultsPlot.tsx");
+if (/overflow-(x|y)?-?(auto|scroll)|max-h-/.test(plot)) fail("No scrolling in Weighted Evidence", "ClaimResultsPlot.tsx has a scroll container or max-height");
+if (!/<h2 id="claim-results-heading" className="sr-only">/.test(plot)) fail("No plot title", "the synthesis plot shows a visible title; its name is for screen readers only");
+if (/Figure \d/.test(plot)) fail("No plot title", 'the synthesis plot shows a "Figure" label');
+if (/\bitalic\b/.test(plot) || /<i>/.test(plot)) fail("No italic titles", "ClaimResultsPlot.tsx uses italics");
+if (!/<tbody aria-hidden>/.test(plot)) fail("Axis below the rule", "the synthesis plot's scale is no longer in its own body under the bottom rule");
+const css = code("app/globals.css");
+if (!/\.plot-media \.media-scroll \{ overflow: visible; \}/.test(css)) fail("No scrolling in Weighted Evidence", "globals.css lost `.plot-media .media-scroll { overflow: visible; }`");
+if (!/\.media-overlay \{[^}]*background: var\(--color-paper\)/s.test(css)) fail("Solid full screen", ".media-overlay background is not var(--color-paper)");
+if (!/layout"\) \?\? "none"/.test(code("components/NodeArticle.tsx"))) fail("One column", "NodeArticle.tsx no longer defaults to one column");
+if (!/whitespace-nowrap/.test(code("components/LinkedNodes.tsx"))) fail("Rail icons", "LinkedNodes.tsx no longer joins the relation icon to the last word");
+if (!/<Network\b/.test(code("components/Footer.tsx"))) fail("Footer icon", "Footer.tsx lost the icon before Discourse graph");
+if (!/details\.media-menu\[open\]/.test(code("components/media-tools.ts"))) fail("One menu at a time", "media-tools.ts no longer closes other open format menus");
+const siteFiles = ["components", "app", "lib"].flatMap((d) =>
+  readdirSync(join(ROOT, d), { recursive: true }).filter((f) => /\.(tsx?|css)$/.test(f)).map((f) => join(d, f))
+);
+if (/h4\.list-group \{[^}]*font-style: italic/s.test(css)) fail("No italic titles", "group headings (h4.list-group) are italic");
+for (const f of siteFiles) {
+  const t = read(f);
+  if (/<(h[1-6]|caption)\b[^>]*className="[^"]*\bitalic\b/.test(t) || /scope="colgroup"[^>]*\bitalic\b/.test(t))
+    fail("No italic titles", `${f} sets a heading, caption or group heading in italics`);
+  if (/Underline links/.test(t) && !/no "Underline links"/i.test(t)) fail("Subtle links", `${f} brings back the "Underline links" option`);
+  if (/>\s*Clear filters\s*</.test(t)) fail("No Clear filters", `${f} brings back the Clear filters button`);
+}
+
+if (errors.length) {
+  console.error(`Design rules: ${errors.length} problem(s)\n` + errors.map((e) => `  - ${e}`).join("\n"));
+  process.exit(1);
+}
+console.log(`Design rules: all checks pass (${srcs.length} sources, ${pages.length} vault pages, ${graph.nodes.length} nodes).`);

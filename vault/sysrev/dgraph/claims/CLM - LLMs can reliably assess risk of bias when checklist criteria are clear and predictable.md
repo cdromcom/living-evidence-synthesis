@@ -95,8 +95,6 @@ LLMs can reliably assess risk of bias when checklist criteria are clear and pred
 ### Supports Question(s)
 
 - [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q1 - How accurately can LLMs assess the methodological rigor of randomized trial reports]]: The claim identifies when LLMs can assess trial methods reliably
-- [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q2 - How well can LLMs match expert reviewers' judgments about risk of bias in randomized trials]]: The claim identifies clear criteria as a condition for matching expert judgments
-- [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q3 - How accurately can LLMs assess the methodological rigor of randomized trial reports]]: The claim limits reliable appraisal to clear and predictable criteria
 - [[sysrev/dgraph/questions/QUE - On which risk-of-bias criteria do LLMs agree or disagree with expert reviewers of randomized trials|QUE Q-Q4 - On which risk-of-bias criteria do LLMs agree or disagree with expert reviewers of randomized trials]]: The claim points to predictable criteria as areas of stronger agreement
 
 ### Caveats

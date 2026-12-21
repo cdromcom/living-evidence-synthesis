@@ -15,7 +15,7 @@ nodeID: 01a24d62-6cbf-7744-a905-5acb567e529f
 draftID: E-F18
 title: "Confidence rankings lagged binary randomization judgments"
 summary: "Confidence rankings lagged binary randomization judgments. AUC measures how well scores rank positives above negatives; PR-AUC summarizes the trade-off between precision and recall across score thresholds. On randomized-exposure checks, model AUC ranged from 0.22–0.62 with basic prompts and 0.33–0.49 with detailed prompts (Appendix A1, p. -11). PR-AUC was 0.19–0.40, while the binary judgments ..."
-source: "[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. Not reported]]"
+source: "[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. 2026]]"
 citekey: zhangLargeLanguageModels2026
 run_id: 2026-12-05_o6-h2b
 tags:
@@ -66,16 +66,16 @@ taskType: "Risk-of-bias and critical appraisal"
 
 ## Source
 
-[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. Not reported]]
+[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. 2026]]
 
 ## Evidence
 
 GPT-4o-mini, GPT-4o, GPT-o3, and GPT-5 appraising mediation research reports showed weak confidence-score discrimination for randomization with both basic and detailed prompts (AUC: 0.22-0.62 vs. 0.33-0.49; PR-AUC: 0.19-0.40).
 
-> "PR-AUC values were modest across models (0.19–0.40), consistent with <20% prevalence for this criterion and score-calibration differences; despite this, operating-point precision and recall remained high." (Zhang et al. Not reported, p. 17, Appendix A1)
+> "PR-AUC values were modest across models (0.19–0.40), consistent with <20% prevalence for this criterion and score-calibration differences; despite this, operating-point precision and recall remained high." (Zhang et al. 2026, p. 17, Appendix A1)
 
 > [!grounding]- Grounding screenshot: quote, p. 17
-> **Caption:** The quote from Zhang et al. Not reported, p. 17, Appendix A1, highlighted on the page.
+> **Caption:** The quote from Zhang et al. 2026, p. 17, Appendix A1, highlighted on the page.
 >
 > ![[zhangLargeLanguageModels2026-evd-E-F18-quote.png]]
 
@@ -172,7 +172,7 @@ GPT-4o-mini, GPT-4o, GPT-o3, and GPT-5 appraising mediation research reports sho
 | `draftID` | E-F18 |
 | `title` | Confidence rankings lagged binary randomization judgments |
 | `summary` | Confidence rankings lagged binary randomization judgments. AUC measures how well scores rank positives above negatives; PR-AUC summarizes the trade-off between precision and recall across score thresholds. On randomized-exposure checks, model AUC ranged from 0.22–0.62 with basic prompts and 0.33–0.49 with detailed prompts (Appendix A1, p. -11). PR-AUC was 0.19–0.40, while the binary judgments ... |
-| `source` | [[sysrev/dgraph/source/zhangLargeLanguageModels2026/Zhang et al. Not reported]] |
+| `source` | [[sysrev/dgraph/source/zhangLargeLanguageModels2026/Zhang et al. 2026]] |
 | `citekey` | zhangLargeLanguageModels2026 |
 | `run_id` | 2026-12-05_o6-h2b |
 | `tags` | dg/evd; paper/zhangLargeLanguageModels2026; appraisal/construct-validity/some-concerns; appraisal/internal-validity/some-concerns; appraisal/external-validity/some-concerns; appraisal/statistical-rigor/some-concerns; trust/reproducibility/some-concerns; rigor/baseline-adequacy/partial; rigor/human-baseline/addressed; rigor/train-dev-test/not-addressed; rigor/ablation-experiments/addressed; rigor/confidence-intervals/partial; rigor/chance-corrected-metrics/not-addressed; rigor/multiple-comparisons/not-addressed; rigor/data-leakage/not-addressed; rigor/statistical-power/justified; rigor/study-type/exploratory; transparency/effect-size/partial; transparency/exact-p-values/partial; integrity/spin/partial; task/risk-of-bias-and-critical-appraisal |

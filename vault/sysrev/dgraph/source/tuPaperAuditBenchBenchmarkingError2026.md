@@ -36,7 +36,7 @@ tags:
   - "rigor/prompt-engineering/partial"
   - "top/code-quality-fair/1"
   - "tripod-llm/compliance/moderate"
-doi: "Not reported"
+doi: ""
 license: "not available"
 license_source: "not available"
 oa_status: "not available"
@@ -69,7 +69,7 @@ apaContainer: "arXiv"
 apaYear: 2026
 apaVolume: "not available"
 apaArticleNumber: "not available"
-apaLandingUrl: "https://doi.org/Not reported"
+apaLandingUrl: ""
 apaAuthors:
   - given: "Songjun"
     family: "Tu"

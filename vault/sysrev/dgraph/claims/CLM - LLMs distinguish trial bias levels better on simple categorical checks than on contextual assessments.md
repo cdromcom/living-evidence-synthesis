@@ -106,8 +106,6 @@ LLMs distinguish trial bias levels better on simple categorical checks than on c
 ### Refutes Question(s)
 
 - [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q1 - How accurately can LLMs evaluate research reports' methodological rigor]]: The claim identifies which kind of bias check the models handle better
-- [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q2 - How accurately can LLMs judge the risk of bias in published trial reports]]: The claim compares how well models separate risk categories across the two appraisal tools
-- [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q4 - How accurately can LLMs evaluate research reports' methodological rigor]]: The claim identifies contextual judgment as a hurdle for using LLMs in systematic reviews
 
 ### Caveats
 

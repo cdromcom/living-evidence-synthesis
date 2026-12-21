@@ -102,8 +102,6 @@ LLMs are not yet reliable enough to judge trial risk of bias without human overs
 ### Refutes Question(s)
 
 - [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q1 - How accurately can LLMs evaluate research reports' methodological rigor]]: The claim sets a limit on using LLMs alone to screen trials for bias
-- [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q2 - How accurately can LLMs judge the risk of bias in published trial reports]]: The claim concludes that the models' ratings do not match expert ratings well enough for independent use
-- [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q4 - How accurately can LLMs evaluate research reports' methodological rigor]]: The claim rules out independent assessment in systematic reviews for the tested models
 
 ### Caveats
 

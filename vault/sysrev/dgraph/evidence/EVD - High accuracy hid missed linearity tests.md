@@ -17,7 +17,7 @@ nodeID: 01a24d62-6100-79c2-8a7e-1ae0e64b453b
 draftID: E-F8
 title: "High accuracy hid missed linearity tests"
 summary: "High accuracy hid missed linearity tests. , with the exact figure-derived F1 range not yet confirmed by a human. On mediator–outcome linearity checks, GPT-5 and GPT-o3 reached 0.91–0.92 accuracy versus 0.93 for the top reviewer (Figure 3, p. -16). Their F1 was 0.00–0.03 versus 0.17 for that reviewer, so both struggled to detect the rare tests (Figure 4, p. -15)."
-source: "[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. Not reported]]"
+source: "[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. 2026]]"
 citekey: zhangLargeLanguageModels2026
 run_id: 2026-12-05_o6-h2b
 tags:
@@ -68,28 +68,28 @@ taskType: "Risk-of-bias and critical appraisal"
 
 ## Source
 
-[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. Not reported]]
+[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. 2026]]
 
 ## Evidence
 
 GPT-5 and GPT-o3 checked psychiatry and psychology research reports for mediator-outcome linearity tests, nearly matching the best human reviewer on accuracy but not F1 (accuracy: 0.91-0.92 vs. 0.93; F1 score: 0.00-0.03 vs. 0.17).
 
-> "Severe class imbalance, characterized by the rarity of explicit linearity and interaction assessments in original studies, led to extremely low F1 scores (<0.10 for LLMs, 0.17 for humans) despite high accuracy (0.91–0.92)." (Zhang et al. Not reported, p. 8, Results)
+> "Severe class imbalance, characterized by the rarity of explicit linearity and interaction assessments in original studies, led to extremely low F1 scores (<0.10 for LLMs, 0.17 for humans) despite high accuracy (0.91–0.92)." (Zhang et al. 2026, p. 8, Results)
 
 > [!grounding]- Grounding screenshot: quote, p. 8
-> **Caption:** The quote from Zhang et al. Not reported, p. 8, Results, highlighted on the page.
+> **Caption:** The quote from Zhang et al. 2026, p. 8, Results, highlighted on the page.
 >
 > ![[zhangLargeLanguageModels2026-evd-E-F8-quote.png]]
 
 
 > [!grounding]- Grounding screenshot: Figure 3, p. 12
-> **Caption:** Figure 3 of Zhang et al. Not reported, the table that the numbers come from.
+> **Caption:** Figure 3 of Zhang et al. 2026, the table that the numbers come from.
 >
 > ![[zhangLargeLanguageModels2026-src-figure3-p12.png]]
 
 
 > [!grounding]- Grounding screenshot: Figure 4, p. 13
-> **Caption:** Figure 4 of Zhang et al. Not reported, the table that the numbers come from.
+> **Caption:** Figure 4 of Zhang et al. 2026, the table that the numbers come from.
 >
 > ![[zhangLargeLanguageModels2026-src-figure4-p13.png]]
 
@@ -194,7 +194,7 @@ GPT-5 and GPT-o3 checked psychiatry and psychology research reports for mediator
 | `draftID` | E-F8 |
 | `title` | High accuracy hid missed linearity tests |
 | `summary` | High accuracy hid missed linearity tests. , with the exact figure-derived F1 range not yet confirmed by a human. On mediator–outcome linearity checks, GPT-5 and GPT-o3 reached 0.91–0.92 accuracy versus 0.93 for the top reviewer (Figure 3, p. -16). Their F1 was 0.00–0.03 versus 0.17 for that reviewer, so both struggled to detect the rare tests (Figure 4, p. -15). |
-| `source` | [[sysrev/dgraph/source/zhangLargeLanguageModels2026/Zhang et al. Not reported]] |
+| `source` | [[sysrev/dgraph/source/zhangLargeLanguageModels2026/Zhang et al. 2026]] |
 | `citekey` | zhangLargeLanguageModels2026 |
 | `run_id` | 2026-12-05_o6-h2b |
 | `tags` | dg/evd; paper/zhangLargeLanguageModels2026; appraisal/construct-validity/some-concerns; appraisal/internal-validity/some-concerns; appraisal/external-validity/some-concerns; appraisal/statistical-rigor/some-concerns; trust/reproducibility/some-concerns; rigor/baseline-adequacy/partial; rigor/human-baseline/addressed; rigor/train-dev-test/not-addressed; rigor/ablation-experiments/addressed; rigor/confidence-intervals/partial; rigor/chance-corrected-metrics/not-addressed; rigor/multiple-comparisons/not-addressed; rigor/data-leakage/not-addressed; rigor/statistical-power/justified; rigor/study-type/exploratory; transparency/effect-size/partial; transparency/exact-p-values/partial; integrity/spin/partial; task/risk-of-bias-and-critical-appraisal |

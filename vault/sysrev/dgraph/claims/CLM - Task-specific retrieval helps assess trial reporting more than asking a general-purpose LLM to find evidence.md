@@ -93,7 +93,6 @@ Task-specific retrieval helps assess trial reporting more than asking a general-
 ### Supports Question(s)
 
 - [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' alignment with reporting guidelines|QUE Q-Q2 - How accurately can LLMs evaluate research reports' alignment with reporting guidelines]]: It identifies evidence retrieval as one factor in the accuracy of reporting assessments
-- [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' alignment with reporting guidelines|QUE Q-Q4 - How accurately can LLMs judge whether randomized trial reports include the details their guidelines require]]: It explains why how the model finds trial-report passages matters to its judgments
 
 ### Caveats
 

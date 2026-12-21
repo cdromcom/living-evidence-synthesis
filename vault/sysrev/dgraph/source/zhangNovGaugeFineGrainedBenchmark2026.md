@@ -37,7 +37,7 @@ tags:
   - "top/code-quality-fair/2"
   - "integrity/ai-writing-check/unresolved"
   - "tripod-llm/compliance/high"
-doi: "Not reported"
+doi: ""
 license: "not available"
 license_source: "not available"
 oa_status: "not available"
@@ -76,7 +76,7 @@ apaContainer: "arXiv"
 apaYear: 2026
 apaVolume: "not available"
 apaArticleNumber: "not available"
-apaLandingUrl: "https://doi.org/Not reported"
+apaLandingUrl: ""
 apaAuthors:
   - given: "Guoqiang"
     family: "Zhang"

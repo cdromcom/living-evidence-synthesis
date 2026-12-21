@@ -1,0 +1,144 @@
+#!/usr/bin/env python3
+"""Group long link lists on node pages by subtype (JP, 2026-12-21).
+
+A list of six or more linked nodes in one section (a source's Evidence, Claims, Questions or Caveats; a claim's
+Supporting Evidence, Refuting Evidence or Caveats; an evidence page's Supports Claim(s) or Caveats) gets two to six
+small group headings (#### Label), proposed by Claude Sonnet 5.5 from the items' own titles. Nothing is reworded,
+dropped or added: every item keeps its line and any callout under it, and only moves under a heading.
+
+Runs after reverse_links.py (which rewrites some of these sections) and before build-graph.mjs.
+
+  python3 group_lists.py --estimate                  how many lists, tokens and cost; no calls
+  python3 group_lists.py --propose [--pages N]       ask Sonnet 5.5; writes pipeline/runs/group-lists/<run>/proposals.json
+  python3 group_lists.py --apply FILE.json           writes the groups into the vault (only lists still unchanged)
+
+A proposal is applied only if it covers every item exactly once, has 2 to 6 groups of at least 2 items each, and labels
+of at most 4 words. Keys come from ~/.config/lives-ai-raters/.env through llm_batch; they are never printed."""
+import argparse, json, re, sys, time
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import signals_common as sc
+
+VAULT = sc.VAULT
+DG = VAULT / 'sysrev' / 'dgraph'
+RUNS = VAULT / 'pipeline' / 'runs' / 'group-lists'
+MODEL = 'claude-sonnet-5-5'
+MIN_ITEMS = 6
+SECTIONS = {   # folder -> headings whose lists are grouped
+    'source': [r'#{2,3} 📊 Evidence', r'#{2,3} 💡 Claims', r'#{2,3} ❓ Questions', r'#{2,3} 🛑 Caveats'],
+    'claims': [r'### Supporting Evidence', r'### Refuting Evidence', r'### Caveats'],
+    'evidence': [r'## Supports Claim\(s\)', r'## Refutes Claim\(s\)', r'## Caveats'],
+}
+ITEM = re.compile(r'^- \[\[[^\]|]+\|(?:[A-Z]{3} )?([A-Z]-[A-Z]?\d+[a-z]?)[^\]]*\]\]')
+SYSTEM = ('You group a list of findings, claims, questions or caveats from one research paper into 2 to 6 groups by '
+          'subtype (for example by model, task, outcome, bias domain, or kind of limitation). Each group needs at least 2 items. '
+          'Labels are 1 to 4 plain words in sentence case. Use every key exactly once and keep the original order inside a group. '
+          'Answer with JSON only: {"groups": [{"label": "...", "keys": ["E-F1", ...]}]}.')
+
+
+def lists_in(path: Path):
+    """(heading line, [(key, title, block lines)]) for each groupable section with MIN_ITEMS or more items and no groups yet."""
+    folder = path.parent.name; text = path.read_text(encoding='utf-8'); lines = text.split('\n'); out = []
+    for pat in SECTIONS.get(folder, []):
+        start = next((i for i, l in enumerate(lines) if re.fullmatch(pat + r'\s*', l)), None)
+        if start is None: continue
+        level = len(lines[start]) - len(lines[start].lstrip('#'))
+        end = next((i for i in range(start + 1, len(lines)) if re.match(r'^(#+)\s', lines[i]) and len(re.match(r'^(#+)', lines[i]).group(1)) <= level), len(lines))
+        body = lines[start + 1:end]
+        if any(l.startswith('#### ') for l in body): continue   # already grouped
+        items, cur = [], None
+        for l in body:
+            m = ITEM.match(l)
+            if m: cur = [m.group(1), re.sub(r'^- \[\[[^\]|]+\|', '', l).split(']]')[0], [l]]; items.append(cur)
+            elif l.startswith('- '): cur = None   # a finding with no page of its own: not grouped (see rest_of)
+            elif cur is not None: cur[2].append(l)
+        if len(items) >= MIN_ITEMS: out.append((lines[start], items))
+    return out
+
+
+def valid(groups, keys):
+    flat = [k for g in groups for k in g['keys']]
+    return (2 <= len(groups) <= 6 and sorted(flat) == sorted(keys) and len(flat) == len(set(flat))
+            and all(len(g['keys']) >= 2 and 1 <= len(g['label'].split()) <= 4 for g in groups))
+
+
+def apply_groups(path: Path, heading: str, groups):
+    text = path.read_text(encoding='utf-8'); lines = text.split('\n')
+    sec = next((s for s in lists_in(path) if s[0] == heading), None)
+    if not sec: return False
+    items = {k: blk for k, _, blk in sec[1]}
+    if not valid(groups, list(items)): return False
+    start = lines.index(heading); level = len(heading) - len(heading.lstrip('#'))
+    end = next((i for i in range(start + 1, len(lines)) if re.match(r'^(#+)\s', lines[i]) and len(re.match(r'^(#+)', lines[i]).group(1)) <= level), len(lines))
+    body = lines[start + 1:end]
+    first = next(i for i, l in enumerate(body) if ITEM.match(l))
+    lead = body[:first]   # the info callout or blank lines before the list stay where they are
+    # Findings with no page of their own (plain "- **...**" items and what follows them) go last, under their own heading.
+    rest, inside = [], False
+    for l in body[first:]:
+        if ITEM.match(l): inside = False
+        elif l.startswith('- '): inside = True
+        if inside: rest.append(l)
+    new = []
+    for g in groups:
+        new += [f'#### {g["label"].strip()}', '']
+        for k in g['keys']:
+            blk = items[k][:]
+            while blk and blk[-1].strip() == '': blk.pop()
+            new += blk + ['']
+    if any(l.strip() for l in rest):
+        while rest and rest[-1].strip() == '': rest.pop()
+        new += ['#### More findings', ''] + rest + ['']
+    lines[start + 1:end] = lead + new
+    path.write_text('\n'.join(lines), encoding='utf-8')
+    return True
+
+
+def pages():
+    return sorted(p for f in SECTIONS for p in (DG / f).glob('*.md'))
+
+
+def main():
+    ap = argparse.ArgumentParser(); g = ap.add_mutually_exclusive_group(required=True)
+    g.add_argument('--estimate', action='store_true'); g.add_argument('--propose', action='store_true'); g.add_argument('--apply')
+    ap.add_argument('--pages', type=int, default=0, help='with --propose: only the first N pages that have a list to group')
+    args = ap.parse_args()
+    if args.apply:
+        props = json.loads(Path(args.apply).read_text(encoding='utf-8')); n = 0
+        for p in props:
+            ok = apply_groups(DG / p['page'], p['heading'], p['groups']); n += ok
+            print(('applied ' if ok else 'skipped ') + f'{p["page"]} · {p["heading"]}')
+        print(f'{n} of {len(props)} lists grouped.'); return
+    todo = [(p, h, items) for p in pages() for h, items in lists_in(p)]
+    if args.estimate:
+        import llm_batch as lb
+        tin = sum(len(SYSTEM) // 4 + sum(len(t) for _, t, _ in items) // 4 + 40 for _, _, items in todo); tout = 150 * len(todo)
+        print(f'{len(todo)} lists on {len({p for p, _, _ in todo})} pages; about {tin:,} input tokens; about USD {lb.cost(MODEL, tin, tout):.2f} with {MODEL}.'); return
+    import llm_batch as lb
+    if args.pages:
+        keep = []; seen = []
+        for p, h, items in todo:
+            if p not in seen:
+                if len(seen) >= args.pages: break
+                seen.append(p)
+            keep.append((p, h, items))
+        todo = keep
+    reqs = [lb.Req(id=f'{i}', model=MODEL, effort='low', max_tokens=1500, system=SYSTEM,
+                   text=f'Section: {h.lstrip("# ")}\n' + '\n'.join(f'{k}: {t}' for k, t, _ in items)) for i, (p, h, items) in enumerate(todo)]
+    res = lb.run_standard(reqs); props = []
+    for i, (p, h, items) in enumerate(todo):
+        r = res[str(i)]; m = re.search(r'\{.*\}', r.text or '', re.S)
+        try: groups = json.loads(m.group(0))['groups'] if m else None
+        except (json.JSONDecodeError, KeyError): groups = None
+        keys = [k for k, _, _ in items]
+        props.append({'page': str(p.relative_to(DG)), 'heading': h, 'groups': groups if groups and valid(groups, keys) else None,
+                      'items': {k: t for k, t, _ in items}})
+    run = RUNS / time.strftime('%Y%m%d_%H%M%S'); run.mkdir(parents=True, exist_ok=True)
+    (run / 'proposals.json').write_text(json.dumps([p for p in props if p['groups']], indent=2, ensure_ascii=False), encoding='utf-8')
+    bad = [p['page'] for p in props if not p['groups']]
+    print(f'{len(props) - len(bad)} of {len(props)} proposals usable; review {run / "proposals.json"}, then --apply it.' + (f' Unusable: {bad}' if bad else ''))
+
+
+if __name__ == '__main__':
+    main()

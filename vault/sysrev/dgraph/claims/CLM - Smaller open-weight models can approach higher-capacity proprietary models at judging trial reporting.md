@@ -92,7 +92,6 @@ Smaller open-weight models can approach higher-capacity proprietary models at ju
 ### Supports Question(s)
 
 - [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' alignment with reporting guidelines|QUE Q-Q2 - How accurately can LLMs evaluate research reports' alignment with reporting guidelines]]: It describes how closely different classes of model can match each other on guideline assessment
-- [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' alignment with reporting guidelines|QUE Q-Q4 - How accurately can LLMs judge whether randomized trial reports include the details their guidelines require]]: It compares model performance on the same set of trial reporting questions
 
 ### Caveats
 

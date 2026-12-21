@@ -93,7 +93,6 @@ Interrater reliability can distinguish chatbots with equal accuracy on review co
 ### Supports Question(s)
 
 - [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q1 - How accurately can LLMs judge the methodological rigor of systematic reviews]]: The comparison shows that an accuracy tie can mask differences in agreement with experts
-- [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q2 - How accurately can LLMs judge the methodological rigor of systematic reviews]]: The comparison shows that an accuracy tie can mask differences in agreement with experts
 
 ### Caveats
 

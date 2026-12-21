@@ -15,7 +15,7 @@ nodeID: 01a24d62-68dd-7780-b746-590a943f7319
 draftID: E-F14
 title: "Human performance varied across assigned reports"
 summary: "Human performance varied across assigned reports. The top reviewer averaged 97.7% accuracy and 89.3% F1 across mediation checks, versus 88.8% accuracy and 57.1% F1 for individual reviewers on average (Results, p. -21). Reviewers assessed different sets and numbers of reports."
-source: "[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. Not reported]]"
+source: "[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. 2026]]"
 citekey: zhangLargeLanguageModels2026
 run_id: 2026-12-05_o6-h2b
 tags:
@@ -66,16 +66,16 @@ taskType: "Risk-of-bias and critical appraisal"
 
 ## Source
 
-[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. Not reported]]
+[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. 2026]]
 
 ## Evidence
 
 Seven human reviewers varied in appraising mediation research reports against expert consensus, and the best reviewer did worse on linearity tests (average accuracy 97.7%; average F1 score 89.3% vs. 0.17 for linearity).
 
-> "Moreover, human performance also varied substantially across reviewers: the top-performing reviewer achieved near-perfect performance on almost all criteria, with an average accuracy of 97.7% and F1 of 89.3%, except for linearity tests, where the F1 fell to 0.17." (Zhang et al. Not reported, p. 7, Results)
+> "Moreover, human performance also varied substantially across reviewers: the top-performing reviewer achieved near-perfect performance on almost all criteria, with an average accuracy of 97.7% and F1 of 89.3%, except for linearity tests, where the F1 fell to 0.17." (Zhang et al. 2026, p. 7, Results)
 
 > [!grounding]- Grounding screenshot: quote, p. 7
-> **Caption:** The quote from Zhang et al. Not reported, p. 7, Results, highlighted on the page.
+> **Caption:** The quote from Zhang et al. 2026, p. 7, Results, highlighted on the page.
 >
 > ![[zhangLargeLanguageModels2026-evd-E-F14-quote.png]]
 
@@ -168,7 +168,7 @@ Seven human reviewers varied in appraising mediation research reports against ex
 | `draftID` | E-F14 |
 | `title` | Human performance varied across assigned reports |
 | `summary` | Human performance varied across assigned reports. The top reviewer averaged 97.7% accuracy and 89.3% F1 across mediation checks, versus 88.8% accuracy and 57.1% F1 for individual reviewers on average (Results, p. -21). Reviewers assessed different sets and numbers of reports. |
-| `source` | [[sysrev/dgraph/source/zhangLargeLanguageModels2026/Zhang et al. Not reported]] |
+| `source` | [[sysrev/dgraph/source/zhangLargeLanguageModels2026/Zhang et al. 2026]] |
 | `citekey` | zhangLargeLanguageModels2026 |
 | `run_id` | 2026-12-05_o6-h2b |
 | `tags` | dg/evd; paper/zhangLargeLanguageModels2026; appraisal/construct-validity/some-concerns; appraisal/internal-validity/some-concerns; appraisal/external-validity/some-concerns; appraisal/statistical-rigor/some-concerns; trust/reproducibility/some-concerns; rigor/baseline-adequacy/partial; rigor/human-baseline/addressed; rigor/train-dev-test/not-addressed; rigor/ablation-experiments/addressed; rigor/confidence-intervals/partial; rigor/chance-corrected-metrics/not-addressed; rigor/multiple-comparisons/not-addressed; rigor/data-leakage/not-addressed; rigor/statistical-power/justified; rigor/study-type/exploratory; transparency/effect-size/partial; transparency/exact-p-values/partial; integrity/spin/partial; task/risk-of-bias-and-critical-appraisal |

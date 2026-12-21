@@ -98,8 +98,6 @@ Moderately trained human reviewers may outperform LLMs when risk-of-bias judgmen
 ### Refutes Question(s)
 
 - [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q1 - How accurately can LLMs assess the methodological rigor of randomized trial reports]]: The claim compares appraisal performance when the criteria require interpretation
-- [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q2 - How well can LLMs match expert reviewers' judgments about risk of bias in randomized trials]]: The claim identifies where a human reviewer may match the expert better than an LLM
-- [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q3 - How accurately can LLMs assess the methodological rigor of randomized trial reports]]: The claim distinguishes interpretive appraisal from simpler judgments
 
 ### Caveats
 

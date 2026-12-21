@@ -152,3 +152,5 @@ cvtNodes:
 <The paper-level TRIPOD-LLM table (items 1 to 18), each row with a quote, a page, and an S-key. Written by the pipeline.>
 
 <!-- Keep a blank line before **Sample** and **Tools**: the site finds the Tools table by a paragraph that reads "Tools" and adds the paper's prompts to it as a "Prompts" row. Keep the three H2 names above exactly as written and without emoji: the site cuts these sections out of the article and opens them in the right sidebar, and the quality tags are read from them. The pipeline adds the Evidence provenance, AI use, and Properties blocks last. -->
+
+<!-- Long lists (6 or more linked nodes) get 2 to 6 group headings, "#### Label", added by group_lists.py after reverse_links.py (JP, 2026-12-21). Write the list flat; do not add the headings by hand. -->

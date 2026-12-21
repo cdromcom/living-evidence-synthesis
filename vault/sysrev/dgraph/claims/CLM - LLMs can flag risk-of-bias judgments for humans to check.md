@@ -91,7 +91,6 @@ LLMs can flag risk-of-bias judgments for humans to check.
 ### Supports Question(s)
 
 - [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q1 - How accurately can LLMs assess risk of bias in environmental health research reports]]: The claim identifies a supervised use for risk-of-bias judgments that are not reliably exact
-- [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q2 - How well can LLMs reproduce expert risk-of-bias judgments for environmental health research reports]]: A mismatch with expert judgment can flag a case for human review
 
 
 > [!info]- AI use: Gemini 4 Neon, GPT-6.2 Sol, Sonnet 5.5, Opus 5.5 · 2026-12-06 · not yet human-checked

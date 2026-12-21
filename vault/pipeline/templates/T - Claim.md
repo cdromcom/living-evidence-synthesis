@@ -56,6 +56,8 @@ tripod_llm_pct: # written by node_props.py
 
 ### Supporting Evidence
 
+<!-- Long lists (6 or more linked nodes) get 2 to 6 group headings, "#### Label", added by group_lists.py after reverse_links.py (JP, 2026-12-21). Write the list flat; do not add the headings by hand. -->
+
 > [!info] EVDs from the cited paper (drafted from the paper; verify before citing)
 
 - [[sysrev/dgraph/evidence/EVD - <headline>|EVD <draftID> · <headline>]]: <one-line reason>

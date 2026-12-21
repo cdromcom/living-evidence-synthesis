@@ -14,7 +14,7 @@ nodeID: 01a24d62-981a-70f7-8782-fdbe57d59118
 draftID: V-V8
 title: "Model comparisons do not isolate reasoning"
 summary: "Model comparisons do not isolate reasoning. The stronger results for reasoning models do not show which differences between models account for the gap."
-source: "[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. Not reported]]"
+source: "[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. 2026]]"
 citekey: zhangLargeLanguageModels2026
 run_id: 2026-12-05_o6-h2b
 tags:
@@ -62,7 +62,7 @@ tripod_llm_pct: 57pct
 
 ## Source
 
-[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. Not reported]]
+[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. 2026]]
 
 ### Caveat
 
@@ -72,10 +72,10 @@ The benchmark did not isolate whether reasoning architecture itself improved met
 
 > [!info] Quotes
 >
-> "future studies could systematically investigate whether reasoning models inherently outperform others on such tasks as well as exploring fine-tuning of open-weight models." (Zhang et al. Not reported, p. -17, Discussion)
+> "future studies could systematically investigate whether reasoning models inherently outperform others on such tasks as well as exploring fine-tuning of open-weight models." (Zhang et al. 2026, p. -17, Discussion)
 
 > [!grounding]- Grounding screenshot: quote, p. -17
-> **Caption:** The quote from Zhang et al. Not reported, p. -17, Discussion, highlighted on the page.
+> **Caption:** The quote from Zhang et al. 2026, p. -17, Discussion, highlighted on the page.
 >
 > ![[zhangLargeLanguageModels2026-cvt-V-V8-quote.png]]
 
@@ -123,7 +123,7 @@ The benchmark did not isolate whether reasoning architecture itself improved met
 | `draftID` | V-V8 |
 | `title` | Model comparisons do not isolate reasoning |
 | `summary` | Model comparisons do not isolate reasoning. The stronger results for reasoning models do not show which differences between models account for the gap. |
-| `source` | [[sysrev/dgraph/source/zhangLargeLanguageModels2026/Zhang et al. Not reported]] |
+| `source` | [[sysrev/dgraph/source/zhangLargeLanguageModels2026/Zhang et al. 2026]] |
 | `citekey` | zhangLargeLanguageModels2026 |
 | `run_id` | 2026-12-05_o6-h2b |
 | `tags` | dg/cvt; paper/zhangLargeLanguageModels2026; appraisal/construct-validity/some-concerns; appraisal/internal-validity/some-concerns; appraisal/external-validity/some-concerns; appraisal/statistical-rigor/some-concerns; trust/reproducibility/some-concerns; rigor/baseline-adequacy/partial; rigor/human-baseline/addressed; rigor/train-dev-test/not-addressed; rigor/ablation-experiments/addressed; rigor/confidence-intervals/partial; rigor/chance-corrected-metrics/not-addressed; rigor/multiple-comparisons/not-addressed; rigor/data-leakage/not-addressed; rigor/statistical-power/justified; rigor/study-type/exploratory; transparency/effect-size/partial; transparency/exact-p-values/partial; integrity/spin/partial |

@@ -16,7 +16,7 @@ nodeID: 01a24d62-512c-7eab-a771-6496c41ff79a
 draftID: E-F1
 title: "Overall scores depended on the metric"
 summary: "Overall scores depended on the metric. Across 14 mediation checks, GPT-5 and GPT-o3 averaged 87.5% accuracy versus 88.8% for individual reviewers before reconciliation (Results, p. -21). On those same checks, model F1 was 64.0% versus 57.1% for the reviewers, with both groups scored against expert consensus (Results, p. -21)."
-source: "[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. Not reported]]"
+source: "[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. 2026]]"
 citekey: zhangLargeLanguageModels2026
 run_id: 2026-12-05_o6-h2b
 tags:
@@ -67,16 +67,16 @@ taskType: "Risk-of-bias and critical appraisal"
 
 ## Source
 
-[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. Not reported]]
+[[sysrev/dgraph/source/zhangLargeLanguageModels2026|Zhang et al. 2026]]
 
 ## Evidence
 
 GPT-5 and GPT-o3 appraised 180 mediation research reports from psychiatry and psychology journals on 14 criteria, scoring higher on F1 but lower on accuracy than individual human reviewers (F1 score: 64.0% vs. 57.1%; accuracy: 87.5% vs. 88.8%).
 
-> "Advanced reasoning LLMs (GPT-5 and GPT-o3) achieved comparable performances, which achieved 87.5% accuracy and 64.0% F1." (Zhang et al. Not reported, p. 7, Results)
+> "Advanced reasoning LLMs (GPT-5 and GPT-o3) achieved comparable performances, which achieved 87.5% accuracy and 64.0% F1." (Zhang et al. 2026, p. 7, Results)
 
 > [!grounding]- Grounding screenshot: quote, p. 7
-> **Caption:** The quote from Zhang et al. Not reported, p. 7, Results, highlighted on the page.
+> **Caption:** The quote from Zhang et al. 2026, p. 7, Results, highlighted on the page.
 >
 > ![[zhangLargeLanguageModels2026-evd-E-F1-quote.png]]
 
@@ -182,7 +182,7 @@ GPT-5 and GPT-o3 appraised 180 mediation research reports from psychiatry and ps
 | `draftID` | E-F1 |
 | `title` | Overall scores depended on the metric |
 | `summary` | Overall scores depended on the metric. Across 14 mediation checks, GPT-5 and GPT-o3 averaged 87.5% accuracy versus 88.8% for individual reviewers before reconciliation (Results, p. -21). On those same checks, model F1 was 64.0% versus 57.1% for the reviewers, with both groups scored against expert consensus (Results, p. -21). |
-| `source` | [[sysrev/dgraph/source/zhangLargeLanguageModels2026/Zhang et al. Not reported]] |
+| `source` | [[sysrev/dgraph/source/zhangLargeLanguageModels2026/Zhang et al. 2026]] |
 | `citekey` | zhangLargeLanguageModels2026 |
 | `run_id` | 2026-12-05_o6-h2b |
 | `tags` | dg/evd; paper/zhangLargeLanguageModels2026; appraisal/construct-validity/some-concerns; appraisal/internal-validity/some-concerns; appraisal/external-validity/some-concerns; appraisal/statistical-rigor/some-concerns; trust/reproducibility/some-concerns; rigor/baseline-adequacy/partial; rigor/human-baseline/addressed; rigor/train-dev-test/not-addressed; rigor/ablation-experiments/addressed; rigor/confidence-intervals/partial; rigor/chance-corrected-metrics/not-addressed; rigor/multiple-comparisons/not-addressed; rigor/data-leakage/not-addressed; rigor/statistical-power/justified; rigor/study-type/exploratory; transparency/effect-size/partial; transparency/exact-p-values/partial; integrity/spin/partial; task/risk-of-bias-and-critical-appraisal |

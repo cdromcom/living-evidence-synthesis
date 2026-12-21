@@ -91,7 +91,6 @@ With refinement, LLMs could help human assessors check how completely trials are
 ### Supports Question(s)
 
 - [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' alignment with reporting guidelines|QUE Q-Q2 - How accurately can LLMs evaluate research reports' alignment with reporting guidelines]]: It interprets model accuracy in terms of a possible supporting role for guideline checks
-- [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' alignment with reporting guidelines|QUE Q-Q4 - How accurately can LLMs judge whether randomized trial reports include the details their guidelines require]]: It considers what the agreement with trial-report experts means for using a model as a second assessor
 
 ### Caveats
 

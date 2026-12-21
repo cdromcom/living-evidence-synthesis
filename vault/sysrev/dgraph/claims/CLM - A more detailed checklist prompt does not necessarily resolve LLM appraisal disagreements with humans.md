@@ -91,7 +91,6 @@ A more detailed checklist prompt does not necessarily resolve LLM appraisal disa
 ### Refutes Question(s)
 
 - [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q2 - Which aspects of qualitative research quality can LLMs appraise reliably]]: The claim qualifies reliability even when the model receives fuller appraisal guidance
-- [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q4 - How closely do LLM and human assessments of qualitative research quality agree]]: The claim notes that disagreements can persist with a more detailed prompt
 
 ### Caveats
 

@@ -91,7 +91,6 @@ Even the best-performing LLMs have limited accuracy on structured risk-of-bias a
 ### Refutes Question(s)
 
 - [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q1 - How accurately can LLMs assess risk of bias in research reports]]: The claim describes how limited overall model accuracy is on structured bias appraisal
-- [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q2 - How accurately can LLMs assess risk of bias in research reports]]: The claim addresses how closely models match adjudicated risk-of-bias judgments
 
 ### Caveats
 

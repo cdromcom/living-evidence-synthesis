@@ -85,7 +85,6 @@ LLMs may judge trial bias more reliably if trained to distinguish low- from high
 ### Refutes Question(s)
 
 - [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q1 - How well can LLMs judge the risk of bias in randomized trials]]: The claim identifies a possible way to improve the reliability of trial bias judgments
-- [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q2 - How well can LLMs judge the risk of bias in randomized trials]]: The claim identifies recognition of bias-related trial features as a possible target for improving appraisal
 
 ### Caveats
 

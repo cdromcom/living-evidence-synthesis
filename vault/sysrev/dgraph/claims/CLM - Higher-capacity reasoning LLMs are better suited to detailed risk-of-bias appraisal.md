@@ -92,7 +92,6 @@ Higher-capacity reasoning LLMs are better suited to detailed risk-of-bias apprai
 ### Supports Question(s)
 
 - [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q1 - How accurately can LLMs assess risk of bias in research reports]]: The claim identifies which kinds of models may be better suited to detailed bias appraisal
-- [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q2 - How accurately can LLMs assess risk of bias in research reports]]: The claim draws on comparisons with the expert reference to distinguish models for detailed appraisal
 
 ### Caveats
 
