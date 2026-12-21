@@ -77,13 +77,14 @@ function Panel({ rows }: { rows: ClaimResultRow[] }) {
 
   return (
     <div className="mt-4">
-      <p data-plot-title className="text-sm font-medium text-ink">{title}</p>
+      {/* PlotMedia shows a copy of this title in the toolbar row, level with the icons; this one stays for screen readers. */}
+      <p data-plot-title className="sr-only">{title}</p>
       {/* Never a scroll bar (JP, 2026-12-20): the full statement stays on one line where there is room (lg),
           wraps where there isn't, and on a phone each row stacks the statement above its dot and interval. */}
       <div className="mt-1 pb-6">
       {/* A rule above the rows and one below them, no lines between rows; the scale sits under the bottom rule. No
           note or axis-label footer: the metric is in the title and in each dot's hover note (JP, 2026-12-21). */}
-      <table className="w-full border-collapse text-sm">
+      <table className="plot-table w-full border-collapse text-sm">
         <caption className="sr-only">{metric} for each evidence item, with 95% intervals where reported</caption>
         <thead className="sr-only">
           <tr>
@@ -95,7 +96,7 @@ function Panel({ rows }: { rows: ClaimResultRow[] }) {
           {groups.flatMap((g) => [
             g.name ? (
               <tr key={`g-${g.name}`}>
-                <th scope="colgroup" colSpan={2} className="pb-0.5 pt-3 text-left text-sm font-semibold text-ink">
+                <th scope="colgroup" colSpan={2} className="group-label pb-0.5 pt-3 text-left">
                   {g.name}
                 </th>
               </tr>

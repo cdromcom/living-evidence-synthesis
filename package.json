@@ -12,7 +12,7 @@
     "start": "next start",
     "lint": "eslint",
     "check:sanitize": "tsx --conditions=react-server scripts/check-sanitize.ts",
-    "check:design": "node scripts/check-design-rules.mjs"
+    "check:design": "node --experimental-strip-types --no-warnings scripts/check-design-rules.mjs"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.112.3",

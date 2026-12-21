@@ -177,3 +177,20 @@ the Synthesis canvas follows dark mode; sources only from 2023 onward; a hover c
 | Number columns everywhere | A column of only small numbers is centred, header included: in the Quality table and in every table figure on node pages. | `components/EvidenceQualityTable.tsx`, `components/media-tools.ts`, `app/globals.css` |
 | Quality page | Title is "Quality". The concern key is a vertical list at body size in the left margin, beside the table (above it on narrow screens). The page is a little wider to make room. | `app/quality/page.tsx`, `components/EvidenceQualityTable.tsx` |
 | Rules | Skill.md rule 19; design rules; the design check tests all of the above. | `vault/pipeline/skills/Skill.md`, `docs/design/site-design-rules.md`, `scripts/check-design-rules.mjs` |
+
+## Follow-up, 2026-12-21 night: site-wide audit
+
+Jay still saw bracketed citations on source pages. The audit found the cause: the converter added on 2026-12-21 ran on
+every page type but skipped most citations. It counted quote marks to tell a quote from running text, and the quote
+marks in link titles threw the count off, so about 800 citations on 390 pages (mostly EVD and CVT pages, and some on
+QUE, CLM and SRC pages) stayed in brackets. It also skipped table rows that start with a code cell.
+
+| What | Change | Files |
+| --- | --- | --- |
+| Citations | The converter now protects link targets and titles, code, HTML and quotations by position, not by counting quote marks, and numbers every marker on a page in reading order. It lives in `lib/citations.ts`, which the design check imports and runs on every node; the graph preview strips citations from its plain summaries. | `lib/citations.ts`, `lib/markdown.ts`, `components/GraphExplorer.tsx`, `scripts/check-design-rules.mjs` |
+| Papers Claiming | Always a bulleted list, even with one paper (225 lists on CLM and QUE pages). | `lib/markdown.ts` |
+| Group labels | Small caps at the ID chip's size, upright, in body lists and in the synthesis plot. | `app/globals.css`, `components/ClaimResultsPlot.tsx` |
+| Plot title | Sits in the toolbar row, its foot level with the icons' bottom edge, just above the top rule; the toolbar icons still fade in on hover, the title stays. | `components/PlotMedia.tsx`, `components/ClaimResultsPlot.tsx`, `app/globals.css` |
+| Missing screenshot | A drawn torn-photo placeholder with "missing screenshot" in larger text. The drawing is LIVES's own. | `lib/markdown.ts`, `app/globals.css` |
+| Body tables | APA 7th edition rules: no vertical lines or cell borders, no shaded header, heavier rules above the header and under the last row. | `app/globals.css` |
+| Rules | Skill.md rules 20 and 21; design rules; the design check now runs the citation conversion on all 876 pages and tests every rule above. | `vault/pipeline/skills/Skill.md`, `docs/design/site-design-rules.md`, `scripts/check-design-rules.mjs` |

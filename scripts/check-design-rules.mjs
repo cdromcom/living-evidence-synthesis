@@ -27,6 +27,32 @@ for (const n of graph.nodes) {
   if (!["AI draft", "Human validated"].includes(n.curationStatus)) fail("Two statuses", `${n.id} has status "${n.curationStatus}"`);
 }
 
+// ---------- every node page: citations are superscripts (JP, 2026-12-21) ----------
+// Runs the same conversion the pages use (lib/citations.ts) on every node of every type, then looks for a bracketed
+// citation still showing in running text (outside link targets and titles, quotes, tags and code). Needs Node's
+// --experimental-strip-types (npm run check:design passes it).
+const { superscriptCitations } = await import(new URL("../lib/citations.ts", import.meta.url).href);
+const STRICT_CITE = /\((?:[A-Z][\w'’-]+ (?:et al\.|(?:&|and) [A-Z][\w'’-]+),? (?:19|20)\d{2}[a-z]?|[A-Z][\w'’-]+, (?:19|20)\d{2}[a-z]?|(?:Tables?|Figures?|Fig\.|Sections?|Appendix|Supplementary (?:Table|Figure)) [A-Z0-9][\w.]*(?:, pp?\. \d+)?)[^()]{0,40}\)/g;
+const leftovers = {};
+for (const n of graph.nodes) {
+  const out = superscriptCitations(n.bodyMarkdown || "");
+  const visible = out
+    .split("\n")
+    .filter((l) => !/^\s*#/.test(l))
+    .map((l) => l
+      .replace(/\]\(\/nodes\/[A-Z]{3}-\d+ "(?:[^"\\]|\\.)*"\)/g, "]")
+      .replace(/\]\([^)\n]*\)/g, "]")
+      .replace(/“[^”]*”/g, "")
+      .replace(/(^|[\s(\[*_>:])"[^"\n]{3,}?"(?=$|[\s).,;:!?\]*_<])/g, "$1")
+      .replace(/<[^>]*>/g, "")
+      .replace(/`[^`]*`/g, ""))
+    .join("\n");
+  const hits = visible.match(STRICT_CITE) || [];
+  if (hits.length) (leftovers[n.type] ||= []).push(`${n.id} ${hits[0]}`);
+}
+for (const [t, list] of Object.entries(leftovers))
+  fail("Superscript citations", `${list.length} ${t} page(s) still show a bracketed citation, e.g. ${list.slice(0, 3).join("; ")}`);
+
 // ---------- data: the vault pages a run writes ----------
 const DG = join(ROOT, "vault/sysrev/dgraph");
 const pages = [];
@@ -92,7 +118,15 @@ if (!/numericCols/.test(code("components/EvidenceQualityTable.tsx"))) fail("Tabl
 const quality = code("app/quality/page.tsx");
 if (!/>Quality<\/h1>/.test(quality)) fail("Quality page", 'the Quality page title is "Quality"');
 if (!/aria-label="Key to the concern marks"/.test(code("components/EvidenceQualityTable.tsx"))) fail("Quality page", "the concern key is no longer a vertical list beside the table");
+const css2 = code("app/globals.css");
+if (!/\.group-label \{[^}]*font-variant-caps: small-caps/s.test(css2) || !/\.group-label \{[^}]*font-size: var\(--text-xs\)/s.test(css2))
+  fail("Group labels", "group labels are small caps at the size of the ID chip (--text-xs), in the body and the plot");
+if (!/className="group-label/.test(plot)) fail("Group labels", "the synthesis plot's group headings no longer use .group-label");
+if (!/plot-title-bar/.test(code("components/PlotMedia.tsx"))) fail("Plot titles", "the plot title no longer sits in the toolbar row above the top rule");
+if (!/table:not\(\.plot-table\) thead th \{[^}]*border-top: 1\.5px/s.test(css2)) fail("APA tables", "body tables lost their APA rules (heavier rule above the header and under the last row, no cell borders)");
 const mdLib = code("lib/markdown.ts");
+if (!/MISSING_SHOT_SVG/.test(mdLib) || /none\("screenshot"\)/.test(mdLib)) fail("Missing screenshot", 'a node with no screenshot shows the drawn "missing screenshot" placeholder');
+if (/links\.length === 1 \? links\[0\]/.test(mdLib)) fail("Bare paper links", "Papers Claiming and Papers Asking are always a bulleted list, even with one paper");
 if (!/md = superscriptCitations\(/.test(mdLib)) fail("Superscript citations", "lib/markdown.ts no longer turns bracketed citations into superscript markers");
 if (!/Papers \(\?:Making This Claim/.test(mdLib)) fail("Bare paper links", "lib/markdown.ts no longer takes the Papers Claiming links out of their Info box");
 if (!/details\.media-menu\[open\]/.test(code("components/media-tools.ts"))) fail("One menu at a time", "media-tools.ts no longer closes other open format menus");

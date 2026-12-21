@@ -51,6 +51,8 @@ Site design rules (colours, links, type scale, charts, keyboard and accessibilit
 17. **Citations are superscripts (JP, 2026-12-21).** Write citations as `<span class="cite" data-cite="Author et al. YYYY, p. N, Section">k</span>` after the words they support, never "(Author et al. YYYY, p. N)" or "(Table 2, p. 4)" in running text. The site converts any bracketed citation it finds, but runs should write the superscript form.
 18. **Source page layout (JP, 2026-12-21).** No horizontal rule after Caveats (`write_src.py`, `T - Source.md`). Papers Claiming and Papers Asking show the paper links bare, without an Info box.
 19. **Tables (JP, 2026-12-21).** Columns fit their contents; a column of only small numbers (counts, percentages, effect sizes) is centred. The site centres such columns itself, so write numbers as plain digits ("12", "0.43", "18%") with no words in the cell, and put units in the header.
+20. **Body tables and labels (JP, 2026-12-21).** Tables in node text follow APA 7th edition (the site draws the rules: no vertical lines, rules above and below the header and under the last row), so write plain GFM tables with no bold header cells and no decoration. Group headings written by group_lists.py are short sentence-case phrases; the site sets them in small caps. Papers Claiming and Papers Asking list one paper link per bullet.
+21. **Every page type (JP, 2026-12-21).** A rule Jay gives for one page applies to every node type (QUE, CLM, EVD, CVT, SRC) and every list page unless Jay says otherwise. Before a pull request, run `npm run check:design`, which checks all 876 pages, not a sample.
 
 ## Vault structure (summary)
 
