@@ -368,13 +368,20 @@ h6 {
   margin-top: var(--space-3);
 }
 /* Group headings inside a long list (group_lists.py, JP 2026-12-21): a small bold label, never italic. */
-.prose-node h4.list-group {
-  font-size: var(--fs-secondary);
+/* Group labels, in body lists (group_lists.py) and in the synthesis plot: sentence case in a muted colour, at the
+   size of the ID chip (--text-xs), upright; no small caps (JP, 2026-12-21). */
+.prose-node h4.list-group,
+.group-label {
+  font-size: var(--text-xs);
+  line-height: 1.4;
   font-weight: 600;
   font-style: normal;
+  font-variant-caps: normal;
+  text-transform: none;
+  letter-spacing: normal;
   color: var(--color-muted-ink);
-  margin: var(--space-4) 0 var(--space-1);
 }
+.prose-node h4.list-group { margin: var(--space-4) 0 var(--space-1); }
 
 /* The same kind of section looks the same on every node type: lib/markdown.ts
    turns the H3s that are whole sections (Source pages' Questions, Methods...;
@@ -1643,31 +1650,6 @@ body:has(main.graph-page) > footer { display: none; }
   font-size: var(--fs-secondary);
   line-height: var(--lh-snug);
 }
-/* Methods tables in APA 7th edition style, by default on every Methods table
-   (JP, 2026-12-20; source Methods and evidence Methods Context, every
-   subsection): three horizontal rules (above the column headings, below
-   them, and below the last row), no vertical lines, no lines between rows,
-   no header shading; column headings centered except the first (stub)
-   column, which stays left like the body cells. */
-.prose-node .accordion-section:has(> summary > :is([id="methods"], [id="methods-context"])) table :is(th, td) {
-  border: 0;
-  background: none;
-  padding: var(--space-2) var(--space-3);
-}
-.prose-node .accordion-section:has(> summary > :is([id="methods"], [id="methods-context"])) table :is(th, td):first-child { padding-left: 0; }
-.prose-node .accordion-section:has(> summary > :is([id="methods"], [id="methods-context"])) table :is(th, td):last-child { padding-right: 0; }
-.prose-node .accordion-section:has(> summary > :is([id="methods"], [id="methods-context"])) table thead th {
-  border-top: 1px solid var(--color-ink);
-  border-bottom: 1px solid var(--color-ink);
-  font-weight: 400;
-  font-size: var(--fs-secondary);
-  text-align: center;
-}
-.prose-node .accordion-section:has(> summary > :is([id="methods"], [id="methods-context"])) table thead th:first-child { text-align: left; }
-.prose-node .accordion-section:has(> summary > :is([id="methods"], [id="methods-context"])) table tbody tr:last-child > * {
-  border-bottom: 1px solid var(--color-ink);
-}
-
 /* A table label after a field list starts a new block, 24 px down. */
 .prose-node .accordion-section:has(> summary > [id="methods"]) > .accordion-body > ul + p {
   margin-top: var(--space-5);
@@ -1961,3 +1943,51 @@ body:has(main .synthesis-board) .lives-help {
   animation-duration: 300ms;
   animation-timing-function: ease-in-out;
 }
+
+/* Columns of small numbers are centred, in table figures (JP, 2026-12-21). Set by centreNumberColumns() in media-tools. */
+.prose-node td.num-col, .prose-node th.num-col { text-align: center; font-variant-numeric: tabular-nums; }
+
+/* A Provenance tab with no screenshot shows a drawn "missing screenshot" placeholder, not a line of small text
+   (JP, 2026-12-21). The picture is drawn in lib/markdown.ts (MISSING_SHOT_SVG). */
+.prose-node .evd-missing-shot {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  margin: var(--space-2) 0;
+  padding: var(--space-6, 2rem) var(--space-4);
+  border: 1px dashed var(--color-border);
+  border-radius: var(--radius-md, 6px);
+  background: var(--color-card);
+  color: var(--color-muted-ink);
+  font-size: 1.25rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+.prose-node .evd-missing-shot svg { width: 4rem; height: 4rem; }
+
+/* The synthesis plot's short title sits in the toolbar row, its foot level with the bottom edge of the Copy, Download
+   and Full screen squares, just above the top rule (JP, 2026-12-21). PlotMedia.tsx puts a copy of the title there. */
+.plot-media .media-toolbar { align-items: flex-end; margin-bottom: 0.3rem; }
+.plot-media .plot-title-bar { margin: 0 auto 0 0; line-height: 1.1; padding-bottom: 0.05rem; }
+@media (hover: hover) {
+  .prose-node .plot-media .media-table > .media-toolbar { opacity: 1; }
+  .prose-node .plot-media .media-table > .media-toolbar > :not(.plot-title-bar) { opacity: 0; transition: opacity 0.12s; }
+  .prose-node .plot-media .media-table:hover > .media-toolbar > :not(.plot-title-bar),
+  .prose-node .plot-media .media-table:focus-within > .media-toolbar > :not(.plot-title-bar) { opacity: 1; }
+}
+
+/* Body tables follow APA 7th edition (JP, 2026-12-21): no vertical lines, no cell borders and no shaded header; a
+   heavier rule above the header, a light rule under it, and a heavier rule under the last row. The synthesis plot
+   keeps its own two rules (ClaimResultsPlot.tsx, .plot-table). */
+.prose-node table:not(.plot-table) th,
+.prose-node table:not(.plot-table) td { border: 0; }
+.prose-node table:not(.plot-table) thead th {
+  background: none;
+  border-top: 1.5px solid var(--color-ink);
+  border-bottom: 1px solid color-mix(in srgb, var(--color-ink) 55%, transparent);
+  vertical-align: bottom;
+}
+.prose-node table:not(.plot-table) tbody tr:last-child > * { border-bottom: 1.5px solid var(--color-ink); }
+.prose-node table:not(.plot-table):not(:has(thead)) tbody tr:first-child > * { border-top: 1.5px solid var(--color-ink); }

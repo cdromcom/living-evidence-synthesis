@@ -178,6 +178,50 @@ the Synthesis canvas follows dark mode; sources only from 2023 onward; a hover c
 | Batch API | `--propose` now submits one batch, saves `job.json` in the run folder and polls each minute (JP: batch API only). The Opus run applied below still used standard calls; the batch path has not run yet. `--estimate` uses the batch price and says it leaves out thinking tokens. | `vault/pipeline/scripts/group_lists.py` |
 | Grouped lists | Opus 5.5 (effort medium) proposed groups for all 232 lists; `--apply` wrote all 232 onto 178 pages. Apart from the `#### Label` headings, no line was lost, added or reworded; 26 lists end with "More findings" for findings without a page; in 5 lists Opus changed the item order inside a group. Run: `vault/pipeline/runs/group-lists/20261220_215908/`. | `vault/sysrev/dgraph/**`, `lib/graph-data.generated.json` |
 | Superscript colour | Citation markers were muted gray (`--color-muted-ink`) beside white text in the dark theme; they now take the colour of the text around them in both themes (JP, 2026-12-20). | `app/globals.css`, `scripts/check-design-rules.mjs` |
-| APA Methods tables | Every table in a source's Methods and an evidence page's Methods Context, in any subsection, now uses APA 7th edition style by default: rules above and below the column headings and below the last row, no vertical or row lines, no header shading, plain headings centered except the first (JP, 2026-12-20). Checked in the browser: 114 Methods tables on 33 source pages, all in the new style; no evidence page has a Methods Context table yet. Skill.md rule 19 and a design check keep it for future runs. | `app/globals.css`, `vault/pipeline/skills/Skill.md`, `docs/design/site-design-rules.md`, `scripts/check-design-rules.mjs` |
+| APA Methods tables | Every table in a source's Methods and an evidence page's Methods Context got APA 7th edition rules (JP, 2026-12-20). On merging main, this gave way to the site-wide APA rule for all body tables from the 2026-12-21 audit, which also covers Methods tables, so there is one table style. | `app/globals.css` |
 | Theme keys | L switches to light mode and D to dark mode on every page, with no key-cap hints; every theme switch, from the keys or the toggle, cross-fades over 300 ms through the View Transitions API, and changes at once when reduced motion is asked for (JP, 2026-12-20). | `components/ThemeToggle.tsx`, `app/globals.css` |
 | Methods table titles | Methods tables carry no title unless the table and its title are copied from the source PDF or the notes (JP, 2026-12-20). | `vault/pipeline/skills/Skill.md`, `docs/design/site-design-rules.md` |
+
+## Follow-up, 2026-12-21 night: table columns, Quality key
+
+| What | Change | Files |
+| --- | --- | --- |
+| Node list columns | Type, ID, Status and Links shrink to their contents (status badges no longer wrap) and Title takes the rest. The number column, renamed "Links" to match Sort, is centred. | `components/NodesExplorer.tsx`, `components/StatusBadge.tsx` |
+| Number columns everywhere | A column of only small numbers is centred, header included: in the Quality table and in every table figure on node pages. | `components/EvidenceQualityTable.tsx`, `components/media-tools.ts`, `app/globals.css` |
+| Quality page | Title is "Quality". The concern key is a vertical list at body size in the left margin, beside the table (above it on narrow screens). The page is a little wider to make room. | `app/quality/page.tsx`, `components/EvidenceQualityTable.tsx` |
+| Rules | Skill.md rule 19; design rules; the design check tests all of the above. | `vault/pipeline/skills/Skill.md`, `docs/design/site-design-rules.md`, `scripts/check-design-rules.mjs` |
+
+## Follow-up, 2026-12-21 night: site-wide audit
+
+Jay still saw bracketed citations on source pages. The audit found the cause: the converter added on 2026-12-21 ran on
+every page type but skipped most citations. It counted quote marks to tell a quote from running text, and the quote
+marks in link titles threw the count off, so about 800 citations on 390 pages (mostly EVD and CVT pages, and some on
+QUE, CLM and SRC pages) stayed in brackets. It also skipped table rows that start with a code cell.
+
+| What | Change | Files |
+| --- | --- | --- |
+| Citations | The converter now protects link targets and titles, code, HTML and quotations by position, not by counting quote marks, and numbers every marker on a page in reading order. It lives in `lib/citations.ts`, which the design check imports and runs on every node; the graph preview strips citations from its plain summaries. | `lib/citations.ts`, `lib/markdown.ts`, `components/GraphExplorer.tsx`, `scripts/check-design-rules.mjs` |
+| Papers Claiming | Always a bulleted list, even with one paper (225 lists on CLM and QUE pages). | `lib/markdown.ts` |
+| Group labels | Small caps at the ID chip's size, upright, in body lists and in the synthesis plot. | `app/globals.css`, `components/ClaimResultsPlot.tsx` |
+| Plot title | Sits in the toolbar row, its foot level with the icons' bottom edge, just above the top rule; the toolbar icons still fade in on hover, the title stays. | `components/PlotMedia.tsx`, `components/ClaimResultsPlot.tsx`, `app/globals.css` |
+| Missing screenshot | A drawn torn-photo placeholder with "missing screenshot" in larger text. The drawing is LIVES's own. | `lib/markdown.ts`, `app/globals.css` |
+| Body tables | APA 7th edition rules: no vertical lines or cell borders, no shaded header, heavier rules above the header and under the last row. | `app/globals.css` |
+| Rules | Skill.md rules 20 and 21; design rules; the design check now runs the citation conversion on all 876 pages and tests every rule above. | `vault/pipeline/skills/Skill.md`, `docs/design/site-design-rules.md`, `scripts/check-design-rules.mjs` |
+
+## Follow-up, 2026-12-21 late night: labels, homepage
+
+| What | Change | Files |
+| --- | --- | --- |
+| Group labels | Sentence case, muted colour, no small caps. | `app/globals.css` |
+| Homepage | Removed the line under "What we know now" and the sources-by-year chart; the node-count bar is a treemap. | `components/home/HomeCharts.tsx` |
+| Section name | "Answers Questions" (was "Answer Questions"). | `lib/markdown.ts` |
+| Page numbers | 3,106 of 3,122 citations now carry a page, after adding two. Of the other 16, 14 cite another paper and 2 have no clear page in the data. | vault EVD pages |
+| Rules | Skill.md rule 22: no new copy without Jay's approval; page numbers whenever known. | `vault/pipeline/skills/Skill.md`, `docs/design/site-design-rules.md` |
+
+## Follow-up, 2026-12-21: LIVES-DP wiring
+
+| What | Change | Files |
+| --- | --- | --- |
+| Citations in the vault | `cite_hover.py` now converts the same citations as the site (author-year without a page, locators, table cells) and leaves quotations, links, code and HTML alone; it runs last before `build-graph.mjs`. | `vault/pipeline/scripts/cite_hover.py`, `vault/pipeline/skills/Skill.md`, `vault/pipeline/skills/Skill-templates.md` |
+| Papers lists | Skill-templates records that the site shows them as a bulleted list (it said two or three columns). | `vault/pipeline/skills/Skill-templates.md` |
+| Section name | "Supports Claims" (was "Support Claims"). The vault heading stays "Supports Claim(s)". | `lib/markdown.ts` |

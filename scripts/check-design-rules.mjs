@@ -27,6 +27,32 @@ for (const n of graph.nodes) {
   if (!["AI draft", "Human validated"].includes(n.curationStatus)) fail("Two statuses", `${n.id} has status "${n.curationStatus}"`);
 }
 
+// ---------- every node page: citations are superscripts (JP, 2026-12-21) ----------
+// Runs the same conversion the pages use (lib/citations.ts) on every node of every type, then looks for a bracketed
+// citation still showing in running text (outside link targets and titles, quotes, tags and code). Needs Node's
+// --experimental-strip-types (npm run check:design passes it).
+const { superscriptCitations } = await import(new URL("../lib/citations.ts", import.meta.url).href);
+const STRICT_CITE = /\((?:[A-Z][\w'’-]+ (?:et al\.|(?:&|and) [A-Z][\w'’-]+),? (?:19|20)\d{2}[a-z]?|[A-Z][\w'’-]+, (?:19|20)\d{2}[a-z]?|(?:Tables?|Figures?|Fig\.|Sections?|Appendix|Supplementary (?:Table|Figure)) [A-Z0-9][\w.]*(?:, pp?\. \d+)?)[^()]{0,40}\)/g;
+const leftovers = {};
+for (const n of graph.nodes) {
+  const out = superscriptCitations(n.bodyMarkdown || "");
+  const visible = out
+    .split("\n")
+    .filter((l) => !/^\s*#/.test(l))
+    .map((l) => l
+      .replace(/\]\(\/nodes\/[A-Z]{3}-\d+ "(?:[^"\\]|\\.)*"\)/g, "]")
+      .replace(/\]\([^)\n]*\)/g, "]")
+      .replace(/“[^”]*”/g, "")
+      .replace(/(^|[\s(\[*_>:])"[^"\n]{3,}?"(?=$|[\s).,;:!?\]*_<])/g, "$1")
+      .replace(/<[^>]*>/g, "")
+      .replace(/`[^`]*`/g, ""))
+    .join("\n");
+  const hits = visible.match(STRICT_CITE) || [];
+  if (hits.length) (leftovers[n.type] ||= []).push(`${n.id} ${hits[0]}`);
+}
+for (const [t, list] of Object.entries(leftovers))
+  fail("Superscript citations", `${list.length} ${t} page(s) still show a bracketed citation, e.g. ${list.slice(0, 3).join("; ")}`);
+
 // ---------- data: the vault pages a run writes ----------
 const DG = join(ROOT, "vault/sysrev/dgraph");
 const pages = [];
@@ -80,16 +106,28 @@ if (/\bitalic\b/.test(plot) || /<i>/.test(plot)) fail("No italic titles", "Claim
 if (!/<tbody aria-hidden>/.test(plot)) fail("Axis below the rule", "the synthesis plot's scale is no longer in its own body under the bottom rule");
 const css = code("app/globals.css");
 if (!/\.plot-media \.media-scroll \{ overflow: visible; \}/.test(css)) fail("No scrolling in Weighted Evidence", "globals.css lost `.plot-media .media-scroll { overflow: visible; }`");
-if (!/methods-context"\]\)\) table thead th \{[^}]*border-top: 1px solid var\(--color-ink\)[^}]*border-bottom: 1px solid var\(--color-ink\)/s.test(css)
-  || !/methods-context"\]\)\) table tbody tr:last-child > \* \{[^}]*border-bottom: 1px solid/s.test(css))
-  fail("APA Methods tables", "globals.css no longer gives Methods and Methods Context tables the three APA 7th edition rules");
 if (!/\.prose-node \.cite \{[^}]*color: inherit;/s.test(css)) fail("Superscript colour", "the .cite superscript markers are no longer the colour of the text around them");
 if (!/\.media-overlay \{[^}]*background: var\(--color-paper\)/s.test(css)) fail("Solid full screen", ".media-overlay background is not var(--color-paper)");
 if (!/layout"\) \?\? "none"/.test(code("components/NodeArticle.tsx"))) fail("One column", "NodeArticle.tsx no longer defaults to one column");
 if (!/whitespace-nowrap/.test(code("components/LinkedNodes.tsx"))) fail("Rail icons", "LinkedNodes.tsx no longer joins the relation icon to the last word");
 if (!/<Network\b/.test(code("components/Footer.tsx"))) fail("Footer icon", "Footer.tsx lost the icon before Discourse graph");
 if (/What is a discourse graph\?/.test(code("components/Footer.tsx"))) fail("Footer", 'the footer link is called "About"');
+const explorer = code("components/NodesExplorer.tsx");
+if (!/w-px whitespace-nowrap p-3 text-center">Links/.test(explorer)) fail("Table columns", "the node list's narrow columns no longer fit their contents, or the Links column is not centred");
+if (!/function centreNumberColumns/.test(code("components/media-tools.ts"))) fail("Table columns", "media-tools.ts no longer centres columns of small numbers");
+if (!/numericCols/.test(code("components/EvidenceQualityTable.tsx"))) fail("Table columns", "the Quality table no longer centres columns of small numbers");
+const quality = code("app/quality/page.tsx");
+if (!/>Quality<\/h1>/.test(quality)) fail("Quality page", 'the Quality page title is "Quality"');
+if (!/aria-label="Key to the concern marks"/.test(code("components/EvidenceQualityTable.tsx"))) fail("Quality page", "the concern key is no longer a vertical list beside the table");
+const css2 = code("app/globals.css");
+if (!/\.group-label \{[^}]*font-variant-caps: normal/s.test(css2) || !/\.group-label \{[^}]*color: var\(--color-muted-ink\)/s.test(css2) || !/\.group-label \{[^}]*font-size: var\(--text-xs\)/s.test(css2))
+  fail("Group labels", "group labels are sentence case in a muted colour, no small caps, at the ID chip's size (--text-xs)");
+if (!/className="group-label/.test(plot)) fail("Group labels", "the synthesis plot's group headings no longer use .group-label");
+if (!/plot-title-bar/.test(code("components/PlotMedia.tsx"))) fail("Plot titles", "the plot title no longer sits in the toolbar row above the top rule");
+if (!/table:not\(\.plot-table\) thead th \{[^}]*border-top: 1\.5px/s.test(css2)) fail("APA tables", "body tables lost their APA rules (heavier rule above the header and under the last row, no cell borders)");
 const mdLib = code("lib/markdown.ts");
+if (!/MISSING_SHOT_SVG/.test(mdLib) || /none\("screenshot"\)/.test(mdLib)) fail("Missing screenshot", 'a node with no screenshot shows the drawn "missing screenshot" placeholder');
+if (/links\.length === 1 \? links\[0\]/.test(mdLib)) fail("Bare paper links", "Papers Claiming and Papers Asking are always a bulleted list, even with one paper");
 if (!/md = superscriptCitations\(/.test(mdLib)) fail("Superscript citations", "lib/markdown.ts no longer turns bracketed citations into superscript markers");
 if (!/Papers \(\?:Making This Claim/.test(mdLib)) fail("Bare paper links", "lib/markdown.ts no longer takes the Papers Claiming links out of their Info box");
 if (!/details\.media-menu\[open\]/.test(code("components/media-tools.ts"))) fail("One menu at a time", "media-tools.ts no longer closes other open format menus");

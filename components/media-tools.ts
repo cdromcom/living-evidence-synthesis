@@ -310,6 +310,23 @@ function wrapSubject(el: HTMLElement, kind: "table" | "image", name: string) {
   el.classList.add("media-clickable");
 }
 
+/** A column whose body cells are all small numbers (counts, percentages, effect sizes) is centred, header included
+ *  (JP, 2026-12-21: "center-aligned small numbers in cols if the col contains only numbers"). */
+const SMALL_NUMBER = /^[−–-]?\d[\d.,]*\s?%?$/;
+function centreNumberColumns(t: HTMLTableElement) {
+  const body = Array.from(t.tBodies).flatMap((b) => Array.from(b.rows));
+  if (!body.length) return;
+  const width = Math.max(...body.map((r) => r.cells.length));
+  for (let i = 0; i < width; i++) {
+    const cells = body.map((r) => r.cells[i]).filter(Boolean);
+    const texts = cells.map((c) => (c.textContent || "").trim()).filter((x) => x && x !== "—" && x !== "–");
+    if (!texts.length || !texts.every((x) => SMALL_NUMBER.test(x) && x.length <= 8)) continue;
+    for (const c of cells) { c.classList.add("num-col"); c.style.textAlign = "center"; }
+    const head = t.tHead?.rows[t.tHead.rows.length - 1]?.cells[i];
+    if (head) { head.classList.add("num-col"); head.style.textAlign = "center"; }
+  }
+}
+
 /** Adds the toolbars and the tooltips inside one rendered article; returns the cleanup. */
 export function enhanceMedia(root: HTMLElement): () => void {
   // Node links show no preview (JP, 2026-12-20), so a leftover title on one is dropped rather than turned into a tooltip.
@@ -318,6 +335,7 @@ export function enhanceMedia(root: HTMLElement): () => void {
     (t) => !t.closest("details.provenance-quiet") && !t.closest(".media-fig")
   );
   for (const t of tables) {
+    centreNumberColumns(t);
     const before = t.previousElementSibling?.textContent || "";
     wrapSubject(t, "table", slug(before.slice(0, 50) || "table"));
   }

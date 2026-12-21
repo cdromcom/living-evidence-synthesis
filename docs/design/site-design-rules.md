@@ -128,10 +128,14 @@ passes do not undo them. Where a rule and older notes disagree, this file wins; 
 
 ## Section names
 
-- Readers see "Papers Claiming", "Papers Asking", "Support Questions", "Refute Questions", "Answer Questions",
-  "Support Claims" and "Refute Claims" (JP, 2026-12-21). The vault headings stay as they are.
+- Readers see "Papers Claiming", "Papers Asking", "Support Questions", "Refute Questions", "Answers Questions",
+  "Supports Claims" and "Refute Claims" (JP, 2026-12-21). The vault headings stay as they are.
 
 ## Citations
+
+- The conversion runs on every node page of every type (QUE, CLM, EVD, CVT, SRC) and leaves alone only link targets
+  and titles, inline code, HTML and the words inside a quotation. `npm run check:design` runs the same conversion on
+  every node and fails if a bracketed citation still shows in running text.
 
 - Every citation is a superscript number with the citation on hover (`<span class="cite" data-cite="...">`), never
   "(Author et al. 2026, p. 5)" or "(Table 2, p. 4)" in the text (JP, 2026-12-21). `superscriptCitations()` in
@@ -140,14 +144,31 @@ passes do not undo them. Where a rule and older notes disagree, this file wins; 
 
 ## Layout
 
+- Group labels (the `#### ` headings from group_lists.py, and the synthesis plot's group rows) are sentence case in a
+  muted colour at the size of the ID chip (`--text-xs`), upright, no small caps (JP, 2026-12-21).
+- No new sentences or paragraphs on the site without Jay's approval: propose the exact words and wait (JP,
+  2026-12-21). The homepage has no line under "What we know now" and no sources-by-year chart; the node counts are a
+  treemap.
+- The synthesis plot's short title sits in the toolbar row, its foot level with the bottom edge of the Copy, Download
+  and Full screen squares, just above the top rule.
+- Body tables follow APA 7th edition: no vertical lines or cell borders, no shaded header, a heavier rule above the
+  header and under the last row, a light rule under the header.
+- Papers Claiming and Papers Asking are always a bulleted list of bare links, even with one paper.
+- A node with no screenshot shows a drawn "missing screenshot" placeholder (a torn photo, drawn for LIVES), in larger
+  text, not a line of small grey text.
+
+- Table columns fit their contents: narrow columns (type, ID, status, counts) shrink to their widest cell and never
+  wrap a badge; the title column takes the rest. A column holding only small numbers is centred, header included, in
+  the node list, the Quality table and every table figure (JP, 2026-12-21).
+- The Quality page is titled "Quality". Its concern key is a vertical list, at body size, in the left margin beside the
+  table (above it on narrow screens), never a line across the top.
+
 - Source pages have no horizontal rule after Caveats. Papers Claiming and Papers Asking list the paper links bare, with
   no Info box.
 
 - Long lists of linked nodes are grouped by subtype under small italic headings (`group_lists.py`).
-- **Methods tables follow APA 7th edition style by default** (JP, 2026-12-20): in a source's Methods and an evidence
-  page's Methods Context, every table has three horizontal rules (above and below the column headings, below the last
-  row), no vertical lines or row lines, no header shading, and plain column headings centered except the first. No table titles, unless a
-  table and its title are copied from the source PDF or the notes.
+- **Methods tables need no title** unless a table and its title are copied from the source PDF or the notes
+  (JP, 2026-12-20).
 - **Superscript citation markers take the text colour** around them, never a muted gray (JP, 2026-12-20).
 
 - One column for every section of a node page, from Methods down, and for lists of papers (JP, 2026-12-21: no

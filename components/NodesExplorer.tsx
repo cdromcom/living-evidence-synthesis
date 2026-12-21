@@ -164,23 +164,25 @@ export default function NodesExplorer({
             <caption className="sr-only">Nodes matching the filters</caption>
             <thead>
               <tr className="bg-muted-surface text-left text-xs font-semibold text-muted-ink">
-                <th scope="col" className="p-3">Type</th>
-                <th scope="col" className="p-3">ID</th>
+                {/* Narrow columns shrink to their contents (w-px + nowrap) and the title takes the rest; a column
+                    of small numbers is centred (JP, 2026-12-21). */}
+                <th scope="col" className="w-px whitespace-nowrap p-3">Type</th>
+                <th scope="col" className="w-px whitespace-nowrap p-3">ID</th>
                 <th scope="col" className="p-3">Title</th>
-                <th scope="col" className="p-3">Status</th>
-                <th scope="col" className="p-3 text-right">Connections</th>
+                <th scope="col" className="w-px whitespace-nowrap p-3">Status</th>
+                <th scope="col" className="w-px whitespace-nowrap p-3 text-center">Links</th>
               </tr>
             </thead>
             <tbody>
               {filtered.map((n) => (
                 <tr key={n.id} className="border-t border-border hover:bg-ink/[0.03]">
-                  <td className="p-3 align-top"><NodeTypeBadge type={n.type} /></td>
+                  <td className="w-px whitespace-nowrap p-3 align-top"><NodeTypeBadge type={n.type} /></td>
                   <td className="mono p-3 align-top text-xs text-muted-ink whitespace-nowrap">{n.id}</td>
                   <td className="p-3 align-top">
                     <Link href={`/nodes/${n.id}`} className="line-clamp-2 hover:text-forest" title={n.title}>{n.title}</Link>
                   </td>
-                  <td className="p-3 align-top"><StatusBadge status={n.curationStatus} /></td>
-                  <td className="mono p-3 text-right align-top text-xs">{degrees[n.id]}</td>
+                  <td className="w-px whitespace-nowrap p-3 align-top"><StatusBadge status={n.curationStatus} /></td>
+                  <td className="mono w-px whitespace-nowrap p-3 text-center align-top text-xs tabular-nums">{degrees[n.id]}</td>
                 </tr>
               ))}
             </tbody>
