@@ -4,7 +4,7 @@ import EvidenceQualityTable, { type QualityRow } from "@/components/EvidenceQual
 import InfoTip from "@/components/InfoTip";
 
 export const metadata = {
-  title: "Evidence Quality | Living Evidence Synthesis",
+  title: "Quality | Living Evidence Synthesis",
   description:
     "Quality and trust signals for each evidence node, side by side.",
 };
@@ -23,10 +23,10 @@ export default function EvidenceQualityPage() {
   const allColumns = QUALITY_COLUMNS.map(({ id, label, group, defaultVisible }) => ({ id, label, group, defaultVisible }));
 
   return (
-    <main id="main-content" tabIndex={-1} className="mx-auto max-w-6xl px-4 py-10 sm:px-6">
+    <main id="main-content" tabIndex={-1} className="mx-auto max-w-6xl px-4 py-10 sm:px-6 lg:max-w-7xl">
       {/* The explanation sits in a tooltip, in two short paragraphs, not under the title (JP, 2026-12-21). */}
       <div className="flex items-center gap-2">
-        <h1 className="type-title font-semibold">Evidence Quality</h1>
+        <h1 className="type-title font-semibold">Quality</h1>
         <InfoTip label="About this table" width="24rem">
           <span className="block">
             One row per Evidence node ({evds.length} total). Transparency and the four Validity domains are judged per

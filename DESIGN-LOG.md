@@ -168,3 +168,12 @@ the Synthesis canvas follows dark mode; sources only from 2023 onward; a hover c
 | Footer | "What is a discourse graph?" is now "About". | `components/Footer.tsx` |
 | Page numbers | The 23 Zhang et al. 2026 pages cited pages below 1 because the page map read stray digits as page numbers (28 too low). All 233 references now use the PDF page, and `pdf_pages.py` falls back to PDF positions whenever a page number would be below 1. | `vault/sysrev/dgraph/**`, `vault/pipeline/scripts/pdf_pages.py` |
 | Rules | Skill.md rules 16 (rewritten), 17 and 18; the design-rule check tests plot titles, the footer, the citation conversion, bare paper links and the rule after Caveats. | `vault/pipeline/skills/Skill.md`, `scripts/check-design-rules.mjs`, `docs/design/site-design-rules.md` |
+
+## Follow-up, 2026-12-21 night: table columns, Quality key
+
+| What | Change | Files |
+| --- | --- | --- |
+| Node list columns | Type, ID, Status and Links shrink to their contents (status badges no longer wrap) and Title takes the rest. The number column, renamed "Links" to match Sort, is centred. | `components/NodesExplorer.tsx`, `components/StatusBadge.tsx` |
+| Number columns everywhere | A column of only small numbers is centred, header included: in the Quality table and in every table figure on node pages. | `components/EvidenceQualityTable.tsx`, `components/media-tools.ts`, `app/globals.css` |
+| Quality page | Title is "Quality". The concern key is a vertical list at body size in the left margin, beside the table (above it on narrow screens). The page is a little wider to make room. | `app/quality/page.tsx`, `components/EvidenceQualityTable.tsx` |
+| Rules | Skill.md rule 19; design rules; the design check tests all of the above. | `vault/pipeline/skills/Skill.md`, `docs/design/site-design-rules.md`, `scripts/check-design-rules.mjs` |

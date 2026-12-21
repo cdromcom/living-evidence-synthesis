@@ -1927,3 +1927,6 @@ body:has(main .synthesis-board) .lives-help {
   border-top: 0;
   padding-top: var(--space-2);
 }
+
+/* Columns of small numbers are centred, in table figures (JP, 2026-12-21). Set by centreNumberColumns() in media-tools. */
+.prose-node td.num-col, .prose-node th.num-col { text-align: center; font-variant-numeric: tabular-nums; }
