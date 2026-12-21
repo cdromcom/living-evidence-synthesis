@@ -86,13 +86,26 @@ Reviewer-oriented LLM frameworks like Novelty Reviewer detect conceptual plagiar
 
 > [!info] EVDs from the cited paper (drafted from the paper; verify before citing)
 
+#### Most or fewer sources
+
 - [[sysrev/dgraph/evidence/EVD - Primary Novelty Reviewer found most known sources|EVD E-F19 · Primary: Novelty Reviewer found most known sources]]: This finding reports the model's performance on the conceptual plagiarism task
+
 - [[sysrev/dgraph/evidence/EVD - Primary GPT found fewer known sources|EVD E-F20 · Primary: GPT found fewer known sources]]: added after a person approved Opus 5.5's check (weak): Baseline catches fewer plagiarism cases than Novelty Reviewer; supports the claim only by contrast
+
 - [[sysrev/dgraph/evidence/EVD - Primary Qwen found fewer known sources|EVD E-F21 · Primary: Qwen found fewer known sources]]: added after a person approved Opus 5.5's check (weak): Baseline lags Novelty Reviewer at plagiarism detection; indirect, comparative support
+
 - [[sysrev/dgraph/evidence/EVD - Primary OpenReviewer found fewer known sources|EVD E-F22 · Primary: OpenReviewer found fewer known sources]]: added after a person approved Opus 5.5's check (weak): OpenReviewer detects fewer cases than Novelty Reviewer; indirect support for detection
+
+#### Single source found
+
 - [[sysrev/dgraph/evidence/EVD - Primary The base model found one source|EVD E-F23 · Primary: The base model found one source]]: added after a person approved Opus 5.5's check (weak): Llama detects only 1 case vs Novelty Reviewer; comparative, indirect support
+
 - [[sysrev/dgraph/evidence/EVD - Primary Paper Reviewer found one source|EVD E-F24 · Primary: Paper Reviewer found one source]]: added after a person approved Opus 5.5's check (weak): Paper Reviewer detects fewer cases than Novelty Reviewer; indirect support
+
+#### Ineffective detection
+
 - [[sysrev/dgraph/evidence/EVD - Primary SciLlama found but did not penalize|EVD E-F25 · Primary: SciLlama found but did not penalize]]: added after a person approved Opus 5.5's check (weak): SciLlama detects and penalizes fewer cases; indirect support by contrast
+
 - [[sysrev/dgraph/evidence/EVD - Primary Mistral found no known sources|EVD E-F26 · Primary: Mistral found no known sources]]: added after a person approved Opus 5.5's check (weak): Mistral detects none while Novelty Reviewer does; indirect support
 
 ### Supports Question(s)

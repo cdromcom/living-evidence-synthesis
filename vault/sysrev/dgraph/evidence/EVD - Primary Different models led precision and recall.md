@@ -131,13 +131,28 @@ Gemini-3.1-pro-preview and GROK-4 appraised 10 pharmacoepidemiology research rep
 
 > [!info] Caveats applying to this evidence
 
+#### Sample and reference standard
+
 - [[sysrev/dgraph/caveats/CVT - Small, selected sample|CVT V-V1 - The 10 handpicked studies may not represent the range of pharmacoepidemiology research.]]: Agreement with the reference may change on other types of studies
+
 - [[sysrev/dgraph/caveats/CVT - Judgment-based reference|CVT V-V2 - The reference ratings still involve expert judgment after independent review and third-party adjudication.]]: The model comparison inherits uncertainty in the reference judgments
+
+#### Model and input constraints
+
 - [[sysrev/dgraph/caveats/CVT - Limited report text|CVT V-V3 - The 50,000-character input limit may have hidden relevant methods from models appraising longer reports.]]: Limited access to the report may account for some disagreement with reviewers
+
 - [[sysrev/dgraph/caveats/CVT - Model versions change|CVT V-V4 - The benchmark applies to the model versions tested, which developers may update or replace.]]: Agreement with expert judgments may not persist across versions
+
+#### Scoring scope
+
 - [[sysrev/dgraph/caveats/CVT - Explanations were not checked|CVT V-V5 - The benchmark checked final bias ratings, not whether the models' explanations were valid or coherent.]]: Agreement with the reference does not establish agreement in reasoning
-- [[sysrev/dgraph/caveats/CVT - Repeatability is unknown|CVT V-V6 - The benchmark did not test whether models gave the same answers when run again with identical prompts.]]: Agreement with human judgments does not measure agreement across model runs
+
 - [[sysrev/dgraph/caveats/CVT - All mismatches counted equally|CVT V-V7 - Scoring penalized every mismatch equally, even when one rating was closer to the expert judgment than another.]]: The comparison does not show how far a model's ratings depart from expert judgments
+
+#### Untested robustness
+
+- [[sysrev/dgraph/caveats/CVT - Repeatability is unknown|CVT V-V6 - The benchmark did not test whether models gave the same answers when run again with identical prompts.]]: Agreement with human judgments does not measure agreement across model runs
+
 - [[sysrev/dgraph/caveats/CVT - Prompt effects were not isolated|CVT V-V8 - The benchmark did not test what changed when parts of the three-layer prompt were altered or removed.]]: Agreement with the reference may shift if the instructions change
 
 ## Supports Claim(s)

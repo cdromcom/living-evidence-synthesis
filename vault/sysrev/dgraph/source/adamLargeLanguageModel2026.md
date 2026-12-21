@@ -252,6 +252,8 @@ cvtNodes:
 
 - **Selection bias was hardest to match.** Primary result: GPT-5-mini’s exact NavGuide agreement with human consensus ranged from 28.1% for selection bias to 90.5% for outcome assessment (Performance by Domain, p. 5). Its directional agreement with consensus ranged from 75.6% for selection bias to 99.2% for exposure assessment (Performance by Domain, p. 5).
 
+#### Human reviewer agreement
+
 - [[sysrev/dgraph/evidence/EVD - The first reviewer matched consensus more often|EVD E-F8 · The first reviewer matched consensus more often]]
 
 > [!grounding]- Grounding screenshot: Table 3, p. 4
@@ -274,11 +276,9 @@ cvtNodes:
 
 - [[sysrev/dgraph/evidence/EVD - The second reviewer also matched more often|EVD E-F9 · The second reviewer also matched more often]]
 
-- **The human reviewers often agreed independently.** Secondary benchmark: The reviewers exactly matched each other on 81.2% of NavGuide ratings across 1,006 report-domain pairs<span class="cite" data-cite="Table 2, p. 4">11</span>. They agreed with each other on NavGuide risk direction in 97.5% of cases<span class="cite" data-cite="Table 3, p. 5">12</span>.
+#### Model consistency and voting
 
 - [[sysrev/dgraph/evidence/EVD - GPT-5-mini usually rated mismatches more strictly|EVD E-F14 · GPT-5-mini usually rated mismatches more strictly]]
-
-- **Agreement dropped for less common ratings.** Secondary result: GPT-5-mini matched human consensus on NavGuide risk direction in 93.6% of low-risk cases and 72.4% of probably low-risk cases (Performance by Human RoB Assessment, p. 5). It matched the consensus direction in 60% of probably high-risk cases (Performance by Human RoB Assessment, p. 5).
 
 - [[sysrev/dgraph/evidence/EVD - GPT-5-mini varied across repeated assessments|EVD E-F18 · GPT-5-mini varied across repeated assessments]]
 
@@ -297,11 +297,13 @@ cvtNodes:
 
 - [[sysrev/dgraph/evidence/EVD - Voting gave Gemini-3 little benefit|EVD E-F21 · Voting gave Gemini-3 little benefit]]
 
-- **Model retrieval found some similar evidence.** Secondary result: The median best-match cosine similarity between GPT-5-mini and human-selected passages was 0.92 on the NavGuide evidence retrieval task (Secondary Analysis: Full-Text Assessment, p. 6). Cosine similarity here compares passage meaning, and the best-match score does not show whether the model found all relevant evidence.
+#### Passage retrieval effects
 
 - [[sysrev/dgraph/evidence/EVD - Model-selected passages yielded higher exact agreement|EVD E-F23 · Model-selected passages yielded higher exact agreement]]
 
 - [[sysrev/dgraph/evidence/EVD - Directional agreement changed little after retrieval|EVD E-F24 · Directional agreement changed little after retrieval]]
+
+#### Disagreement explanations
 
 - [[sysrev/dgraph/evidence/EVD - Expert reconsideration sometimes favored the model|EVD E-F25 · Expert reconsideration sometimes favored the model]]
 
@@ -315,6 +317,14 @@ cvtNodes:
 > ![[adamLargeLanguageModel2026-src-table5-p7.png]]
 
 - [[sysrev/dgraph/evidence/EVD - Missing details often prompted higher ratings|EVD E-F26 · Missing details often prompted higher ratings]]
+
+#### More findings
+
+- **The human reviewers often agreed independently.** Secondary benchmark: The reviewers exactly matched each other on 81.2% of NavGuide ratings across 1,006 report-domain pairs<span class="cite" data-cite="Table 2, p. 4">11</span>. They agreed with each other on NavGuide risk direction in 97.5% of cases<span class="cite" data-cite="Table 3, p. 5">12</span>.
+
+- **Agreement dropped for less common ratings.** Secondary result: GPT-5-mini matched human consensus on NavGuide risk direction in 93.6% of low-risk cases and 72.4% of probably low-risk cases (Performance by Human RoB Assessment, p. 5). It matched the consensus direction in 60% of probably high-risk cases (Performance by Human RoB Assessment, p. 5).
+
+- **Model retrieval found some similar evidence.** Secondary result: The median best-match cosine similarity between GPT-5-mini and human-selected passages was 0.92 on the NavGuide evidence retrieval task (Secondary Analysis: Full-Text Assessment, p. 6). Cosine similarity here compares passage meaning, and the best-match score does not show whether the model found all relevant evidence.
 
 - **Estimated API costs differed by model.** Secondary result: The authors estimated NavGuide assessment costs of US $0.25 per report for GPT-5-mini and US $0.011 for Gemini-3 Flash (Citations Assessed and Estimated Costs, p. 4). These estimates do not show whether model assistance saves reviewer time.
 
@@ -332,18 +342,21 @@ cvtNodes:
 
 ### 🛑 Caveats
 
+#### Scope and benchmark limits
+
 - [[sysrev/dgraph/caveats/CVT - Narrow study sample|CVT V-V1 - A single systematic review of observational PFAS studies limits generalization to other topics and study designs.]]
 
 - [[sysrev/dgraph/caveats/CVT - Few higher-risk cases|CVT V-V3 - The benchmark was dominated by low-risk ratings and included no high-risk ratings, limiting what agreement scores show about harder cases.]]
+
+- [[sysrev/dgraph/caveats/CVT - Reconsideration covered only directional disagreements|CVT V-V7 - Expert re-adjudication covered only directional disagreements, so it could not produce an updated benchmark for all ratings.]]
+
+#### Model evaluation gaps
 
 - [[sysrev/dgraph/caveats/CVT - Possible training overlap|CVT V-V4 - The study could not rule out GPT-5-mini reproducing ratings from its training data.]]
 
 - [[sysrev/dgraph/caveats/CVT - Not a model ranking|CVT V-V5 - Gemini-3 served as a sensitivity check rather than as a model in a formal head-to-head comparison.]]
 
 - [[sysrev/dgraph/caveats/CVT - Justifications cannot establish causes|CVT V-V6 - Model-generated justifications were not validated as evidence of why the model assigned its ratings.]]
-
-- [[sysrev/dgraph/caveats/CVT - Reconsideration covered only directional disagreements|CVT V-V7 - Expert re-adjudication covered only directional disagreements, so it could not produce an updated benchmark for all ratings.]]
-
 
 ## Quality signals
 

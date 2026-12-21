@@ -98,12 +98,24 @@ LLMs judge individual trial reporting details reasonably well with or without a 
 
 > [!info] Caveats that apply to the evidence under this claim
 
+#### Generalizability and reliability
+
 - [[sysrev/dgraph/caveats/CVT - Few distinct reports|CVT V-V1 - The corpus drew many judgments from relatively few trial reports, which may limit the variety of reporting patterns it represents.]]
+
 - [[sysrev/dgraph/caveats/CVT - Routine use remains untested|CVT V-V2 - The benchmark does not establish that the automated reporting checks are reliable enough for routine use.]]
-- [[sysrev/dgraph/caveats/CVT - Computing demands|CVT V-V3 - Checking each report through many separate questions can make inference computationally demanding.]]
+
+#### Incomplete coverage
+
 - [[sysrev/dgraph/caveats/CVT - Older checklist versions|CVT V-V4 - The benchmark uses older reporting guidelines and does not fully cover the updated checklists.]]
+
 - [[sysrev/dgraph/caveats/CVT - Figures and tables were not assessed|CVT V-V6 - The automated assessment does not read figures or tables, where trial results may be reported.]]
+
+#### Cost and efficiency
+
+- [[sysrev/dgraph/caveats/CVT - Computing demands|CVT V-V3 - Checking each report through many separate questions can make inference computationally demanding.]]
+
 - [[sysrev/dgraph/caveats/CVT - Small gains from extra prompting|CVT V-V7 - Chain-of-thought prompting adds time and cost for little improvement in reporting judgments.]]
+
 - [[sysrev/dgraph/caveats/CVT - Direct charges omit infrastructure|CVT V-V9 - The reported cost comparison does not include indirect infrastructure expenses such as server hosting.]]
 
 

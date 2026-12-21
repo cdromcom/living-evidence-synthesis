@@ -241,41 +241,19 @@ cvtNodes:
 
 ### 📊 Evidence
 
+#### Optimized prompt results
+
 - [[sysrev/dgraph/evidence/EVD - Optimized prompt slight agreement on overall bias|EVD E-F1 · Optimized prompt: slight agreement on overall bias]]
-
-- [[sysrev/dgraph/evidence/EVD - Minimal prompt slight agreement on overall bias|EVD E-F2 · Minimal prompt: slight agreement on overall bias]]
-
-- [[sysrev/dgraph/evidence/EVD - Maximal prompt slight agreement on overall bias|EVD E-F3 · Maximal prompt: slight agreement on overall bias]]
 
 - [[sysrev/dgraph/evidence/EVD - Optimized prompt fair agreement on randomization|EVD E-F4 · Optimized prompt: fair agreement on randomization]]
 
-- [[sysrev/dgraph/evidence/EVD - Minimal prompt slight agreement on randomization|EVD E-F5 · Minimal prompt: slight agreement on randomization]]
-
-- [[sysrev/dgraph/evidence/EVD - Maximal prompt slight agreement on randomization|EVD E-F6 · Maximal prompt: slight agreement on randomization]]
-
 - [[sysrev/dgraph/evidence/EVD - Optimized prompt weakest agreement on intervention deviations|EVD E-F7 · Optimized prompt: weakest agreement on intervention deviations]]
-
-- [[sysrev/dgraph/evidence/EVD - Minimal prompt slight agreement on intervention deviations|EVD E-F8 · Minimal prompt: slight agreement on intervention deviations]]
-
-- [[sysrev/dgraph/evidence/EVD - Maximal prompt slight agreement on intervention deviations|EVD E-F9 · Maximal prompt: slight agreement on intervention deviations]]
 
 - [[sysrev/dgraph/evidence/EVD - Optimized prompt best agreement on missing data|EVD E-F10 · Optimized prompt: best agreement on missing data]]
 
-- [[sysrev/dgraph/evidence/EVD - Minimal prompt fair agreement on missing data|EVD E-F11 · Minimal prompt: fair agreement on missing data]]
-
-- [[sysrev/dgraph/evidence/EVD - Maximal prompt slight agreement on missing data|EVD E-F12 · Maximal prompt: slight agreement on missing data]]
-
 - [[sysrev/dgraph/evidence/EVD - Optimized prompt slight agreement on outcome measurement|EVD E-F13 · Optimized prompt: slight agreement on outcome measurement]]
 
-- [[sysrev/dgraph/evidence/EVD - Minimal prompt slight agreement on outcome measurement|EVD E-F14 · Minimal prompt: slight agreement on outcome measurement]]
-
-- [[sysrev/dgraph/evidence/EVD - Maximal prompt slight agreement on outcome measurement|EVD E-F15 · Maximal prompt: slight agreement on outcome measurement]]
-
 - [[sysrev/dgraph/evidence/EVD - Optimized prompt slight agreement on selective reporting|EVD E-F16 · Optimized prompt: slight agreement on selective reporting]]
-
-- [[sysrev/dgraph/evidence/EVD - Minimal prompt fair agreement on selective reporting|EVD E-F17 · Minimal prompt: fair agreement on selective reporting]]
-
-- [[sysrev/dgraph/evidence/EVD - Maximal prompt fair agreement on selective reporting|EVD E-F18 · Maximal prompt: fair agreement on selective reporting]]
 
 - [[sysrev/dgraph/evidence/EVD - Optimized prompt pulled ratings toward the middle|EVD E-F19 · Optimized prompt pulled ratings toward the middle]]
 
@@ -288,15 +266,47 @@ cvtNodes:
 >
 > ![[pitreChatGPTAssessingRisk2023-src-table2-p15.png]]
 
+#### Minimal prompt results
+
+- [[sysrev/dgraph/evidence/EVD - Minimal prompt slight agreement on overall bias|EVD E-F2 · Minimal prompt: slight agreement on overall bias]]
+
+- [[sysrev/dgraph/evidence/EVD - Minimal prompt slight agreement on randomization|EVD E-F5 · Minimal prompt: slight agreement on randomization]]
+
+- [[sysrev/dgraph/evidence/EVD - Minimal prompt slight agreement on intervention deviations|EVD E-F8 · Minimal prompt: slight agreement on intervention deviations]]
+
+- [[sysrev/dgraph/evidence/EVD - Minimal prompt fair agreement on missing data|EVD E-F11 · Minimal prompt: fair agreement on missing data]]
+
+- [[sysrev/dgraph/evidence/EVD - Minimal prompt slight agreement on outcome measurement|EVD E-F14 · Minimal prompt: slight agreement on outcome measurement]]
+
+- [[sysrev/dgraph/evidence/EVD - Minimal prompt fair agreement on selective reporting|EVD E-F17 · Minimal prompt: fair agreement on selective reporting]]
+
 - [[sysrev/dgraph/evidence/EVD - Minimal prompt also favored the middle|EVD E-F20 · Minimal prompt also favored the middle]]
+
+#### Maximal prompt results
+
+- [[sysrev/dgraph/evidence/EVD - Maximal prompt slight agreement on overall bias|EVD E-F3 · Maximal prompt: slight agreement on overall bias]]
+
+- [[sysrev/dgraph/evidence/EVD - Maximal prompt slight agreement on randomization|EVD E-F6 · Maximal prompt: slight agreement on randomization]]
+
+- [[sysrev/dgraph/evidence/EVD - Maximal prompt slight agreement on intervention deviations|EVD E-F9 · Maximal prompt: slight agreement on intervention deviations]]
+
+- [[sysrev/dgraph/evidence/EVD - Maximal prompt slight agreement on missing data|EVD E-F12 · Maximal prompt: slight agreement on missing data]]
+
+- [[sysrev/dgraph/evidence/EVD - Maximal prompt slight agreement on outcome measurement|EVD E-F15 · Maximal prompt: slight agreement on outcome measurement]]
+
+- [[sysrev/dgraph/evidence/EVD - Maximal prompt fair agreement on selective reporting|EVD E-F18 · Maximal prompt: fair agreement on selective reporting]]
 
 - [[sysrev/dgraph/evidence/EVD - Maximal prompt showed the same rating shift|EVD E-F21 · Maximal prompt showed the same rating shift]]
 
+#### Error and difficulty analyses
+
 - [[sysrev/dgraph/evidence/EVD - Expected easier cases showed no clear gain|EVD E-F22 · Expected easier cases showed no clear gain]]
 
-- **Combining rating categories did not improve agreement clearly.** Secondary result. Agreement with Cochrane reviewers remained slight to fair after the authors combined “some concerns” and “high risk.”
-
 - [[sysrev/dgraph/evidence/EVD - Model explanations revealed concrete judgment errors|EVD E-F24 · Model explanations revealed concrete judgment errors]]
+
+#### More findings
+
+- **Combining rating categories did not improve agreement clearly.** Secondary result. Agreement with Cochrane reviewers remained slight to fair after the authors combined “some concerns” and “high risk.”
 
 - **Assessment time was estimated, not measured.** Secondary result. The authors estimated no more than 15 minutes per trial with ChatGPT, below published averages for a human assessment and consensus meeting (Strengths and limitation, p. 12).
 
@@ -306,11 +316,15 @@ cvtNodes:
 
 ### 💡 Claims
 
+#### Poor reviewer agreement
+
 - [[sysrev/dgraph/claims/CLM - General-purpose LLMs do not yet agree well enough with reviewers to assist with trial bias assessment|CLM C-C1 - General-purpose LLMs do not yet agree well enough with reviewers to assist with trial bias assessment.]]
 
 - [[sysrev/dgraph/claims/CLM - LLM trial bias ratings agree similarly poorly with reviewers across levels of prompt detail|CLM C-C2 - LLM trial bias ratings agree similarly poorly with reviewers across levels of prompt detail.]]
 
 - [[sysrev/dgraph/claims/CLM - LLMs agree no better with reviewers in trial and outcome subgroups expected to be easier to assess|CLM C-C3 - LLMs agree no better with reviewers in trial and outcome subgroups expected to be easier to assess.]]
+
+#### Recommendations and alternatives
 
 - [[sysrev/dgraph/claims/CLM - LLMs may judge trial bias more reliably if trained to distinguish low- from high-risk trial features|CLM C-C4 - LLMs may judge trial bias more reliably if trained to distinguish low- from high-risk trial features.]]
 
@@ -320,23 +334,31 @@ cvtNodes:
 
 ### 🛑 Caveats
 
+#### Reference standard reliability
+
 - [[sysrev/dgraph/caveats/CVT - Agreement is not accuracy|CVT V-V1 - Even experienced human reviewers can disagree when applying RoB 2.0, so agreement with the reference is not a pure measure of model accuracy.]]
 
+- [[sysrev/dgraph/caveats/CVT - The reference ratings can be wrong|CVT V-V5 - Cochrane reviewers can misapply RoB 2.0 guidance, so a disagreement does not necessarily mean the model was wrong.]]
+
+#### Model limitations
+
 - [[sysrev/dgraph/caveats/CVT - The guidance may have exceeded the model’s memory|CVT V-V2 - The model's limited memory may have prevented it from processing the full RoB 2.0 guidance.]]
+
+- [[sysrev/dgraph/caveats/CVT - Model updates and repeated runs may change results|CVT V-V6 - Model updates and variation between responses may make the observed performance hard to reproduce.]]
+
+- [[sysrev/dgraph/caveats/CVT - Little is known about the model’s internals|CVT V-V10 - Limited information about the model's architecture and training data makes its appraisal performance harder to interpret.]]
+
+#### Limited study scope
 
 - [[sysrev/dgraph/caveats/CVT - Downstream effects remain unknown|CVT V-V3 - The study did not test whether rating disagreements would change systematic review conclusions or judgments about the certainty of evidence.]]
 
 - [[sysrev/dgraph/caveats/CVT - The sample covered one trial design and language|CVT V-V4 - The study included only English-language parallel randomized trials, so its results may not generalize to other languages or trial designs.]]
 
-- [[sysrev/dgraph/caveats/CVT - The reference ratings can be wrong|CVT V-V5 - Cochrane reviewers can misapply RoB 2.0 guidance, so a disagreement does not necessarily mean the model was wrong.]]
-
-- [[sysrev/dgraph/caveats/CVT - Model updates and repeated runs may change results|CVT V-V6 - Model updates and variation between responses may make the observed performance hard to reproduce.]]
-
 - [[sysrev/dgraph/caveats/CVT - Other prompts may behave differently|CVT V-V7 - The study tested only the minimal, maximal, and optimized prompts, so other ways of prompting may produce different agreement.]]
 
-- [[sysrev/dgraph/caveats/CVT - The error review was informal|CVT V-V8 - The authors identified error types through an informal review of explanations for disagreements, not a formal qualitative analysis.]]
+#### Analysis method weaknesses
 
-- [[sysrev/dgraph/caveats/CVT - Little is known about the model’s internals|CVT V-V10 - Limited information about the model's architecture and training data makes its appraisal performance harder to interpret.]]
+- [[sysrev/dgraph/caveats/CVT - The error review was informal|CVT V-V8 - The authors identified error types through an informal review of explanations for disagreements, not a formal qualitative analysis.]]
 
 - [[sysrev/dgraph/caveats/CVT - The authors changed the clustering analysis|CVT V-V11 - Too few trials per review prevented the planned meta-analysis of agreement, so the authors instead adjusted the variance for clustering.]]
 
@@ -346,8 +368,6 @@ cvtNodes:
 > **Source:** Pitre et al. 2023, Figure 2, p. 18.
 >
 > ![[pitreChatGPTAssessingRisk2023-src-figure2-p18.png]]
-
-
 
 ## Quality signals
 

@@ -160,19 +160,25 @@ Undo
 
 ### ❓ Questions
 
+#### Overall LLM performance
+
 - [[sysrev/dgraph/questions/QUE - How closely do LLM appraisals of research reports match human consensus|QUE Q-Q1 - How closely do LLM appraisals of research reports match human consensus]]
 
+- [[sysrev/dgraph/questions/QUE - Does combining multiple LLMs improve accuracy in evidence appraisal|QUE Q-Q7 - Does combining multiple LLMs improve accuracy in evidence appraisal]]
+
+#### Human-AI collaboration
+
 - [[sysrev/dgraph/questions/QUE - For which evidence appraisal tasks could human–AI collaboration reduce the work of reaching human consensus|QUE Q-Q2 - For which evidence appraisal tasks could human–AI collaboration reduce the work of reaching human consensus]]
+
+- [[sysrev/dgraph/questions/QUE - Can pairing a human rater with an LLM make evidence appraisal more efficient than using two human raters|QUE Q-Q8 - Can pairing a human rater with an LLM make evidence appraisal more efficient than using two human raters]]
+
+#### Task-specific accuracy
 
 - [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' alignment with reporting guidelines|QUE Q-Q3 - How accurately can LLMs evaluate research reports' alignment with reporting guidelines]]
 
 - [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q4 - How accurately can LLMs evaluate research reports' methodological rigor]]
 
 - [[sysrev/dgraph/questions/QUE - How accurately can LLMs judge how closely clinical trial designs reflect routine care|QUE Q-Q5 - How accurately can LLMs judge how closely clinical trial designs reflect routine care]]
-
-- [[sysrev/dgraph/questions/QUE - Does combining multiple LLMs improve accuracy in evidence appraisal|QUE Q-Q7 - Does combining multiple LLMs improve accuracy in evidence appraisal]]
-
-- [[sysrev/dgraph/questions/QUE - Can pairing a human rater with an LLM make evidence appraisal more efficient than using two human raters|QUE Q-Q8 - Can pairing a human rater with an LLM make evidence appraisal more efficient than using two human raters]]
 
 ### 🔬 Methods
 
@@ -291,6 +297,8 @@ Undo
 
 ### 📊 Evidence
 
+#### Model versus human accuracy
+
 - [[sysrev/dgraph/evidence/EVD - Models trailed humans on reporting checks|EVD E-F1 · Models trailed humans on reporting checks]]
 
 > [!grounding]- Grounding screenshot: Table 2, p. 5
@@ -307,6 +315,8 @@ Undo
 - [[sysrev/dgraph/evidence/EVD - Models struggled most with trial pragmatism|EVD E-F3 · Models struggled most with trial pragmatism]]
 
 - [[sysrev/dgraph/evidence/EVD - Claude led on average, not everywhere|EVD E-F4 · Claude led on average, not everywhere]]
+
+#### Agreement-based filtering
 
 - [[sysrev/dgraph/evidence/EVD - Stricter model agreement improved reporting ratings|EVD E-F5 · Stricter model agreement improved reporting ratings]]
 
@@ -329,15 +339,21 @@ Undo
 
 - [[sysrev/dgraph/evidence/EVD - Most trial pragmatism ratings still needed review|EVD E-F10 · Most trial pragmatism ratings still needed review]]
 
+#### Human reviewer agreement
+
 - [[sysrev/dgraph/evidence/EVD - Both humans matched consensus least on pragmatism|EVD E-F11 · Both humans matched consensus least on pragmatism]]
 
 - [[sysrev/dgraph/evidence/EVD - Humans agreed least with each other on pragmatism|EVD E-F12 · Humans agreed least with each other on pragmatism]]
+
+#### Model repeatability
 
 - [[sysrev/dgraph/evidence/EVD - Repeatability varied across models on reporting|EVD E-F13 · Repeatability varied across models on reporting]]
 
 - [[sysrev/dgraph/evidence/EVD - Claude repeated methods ratings most consistently|EVD E-F14 · Claude repeated methods ratings most consistently]]
 
 - [[sysrev/dgraph/evidence/EVD - Repeatable pragmatism ratings could still miss consensus|EVD E-F15 · Repeatable pragmatism ratings could still miss consensus]]
+
+#### Practical performance
 
 - [[sysrev/dgraph/evidence/EVD - Model costs and response times differed|EVD E-F16 · Model costs and response times differed]]
 
@@ -349,13 +365,21 @@ Undo
 
 ### 💡 Claims
 
+#### LLM-only accuracy
+
 - [[sysrev/dgraph/claims/CLM - LLMs alone appraise reporting quality less accurately than human raters|CLM C-C1a - LLMs alone appraise reporting quality less accurately than human raters.]]
 
 - [[sysrev/dgraph/claims/CLM - LLMs alone appraise review methodology less accurately than human raters|CLM C-C1b - LLMs alone appraise review methodology less accurately than human raters.]]
 
 - [[sysrev/dgraph/claims/CLM - LLMs alone are too inaccurate to appraise trial pragmatism|CLM C-C1c - LLMs alone are too inaccurate to appraise trial pragmatism.]]
 
+#### Model and input factors
+
 - [[sysrev/dgraph/claims/CLM - Newer and larger LLMs do not always appraise evidence more accurately than older or smaller models|CLM C-C2 - Newer and larger LLMs do not always appraise evidence more accurately than older or smaller models.]]
+
+- [[sysrev/dgraph/claims/CLM - Page-image input gives LLMs only a modest advantage in evidence appraisal|CLM C-C5 - Page-image input gives LLMs only a modest advantage in evidence appraisal.]]
+
+#### Human-LLM collaboration
 
 - [[sysrev/dgraph/claims/CLM - Combined LLM ratings match human accuracy only when most items are deferred to humans|CLM C-C3 - Combined LLM ratings match human accuracy only when most items are deferred to humans.]]
 
@@ -365,13 +389,17 @@ Undo
 
 - [[sysrev/dgraph/claims/CLM - A human-LLM pair does not reduce workload for trial pragmatism appraisal|CLM C-C4c - A human-LLM pair does not reduce workload for trial pragmatism appraisal.]]
 
-- [[sysrev/dgraph/claims/CLM - Page-image input gives LLMs only a modest advantage in evidence appraisal|CLM C-C5 - Page-image input gives LLMs only a modest advantage in evidence appraisal.]]
-
 ### 🛑 Caveats
+
+#### Model and prompt differences
 
 - [[sysrev/dgraph/caveats/CVT - Prompts differed by model|CVT V-V1 - Different prompts make it hard to compare the models directly.]]
 
-- [[sysrev/dgraph/caveats/CVT - Fewer ratings may not mean less reading|CVT V-V2 - Workload savings may be small if the second rater still needs to read items not assigned to them to understand the items they must assess.]]
+- [[sysrev/dgraph/caveats/CVT - Most models could not see images|CVT V-V6 - Only Claude 3 Opus could process images, so the other models could miss evidence in flowcharts or tables presented as images.]]
+
+- [[sysrev/dgraph/caveats/CVT - The results apply to the tested setup|CVT V-V9 - The standalone accuracy results apply to the tested prompts and may differ with other prompts or fine-tuned models.]]
+
+#### Dataset and reference standard
 
 - [[sysrev/dgraph/caveats/CVT - Public ratings could have entered training data|CVT V-V3 - Because the consensus ratings were public, the authors could not rule out their presence in training data without retesting on new datasets.]]
 
@@ -379,13 +407,13 @@ Undo
 
 - [[sysrev/dgraph/caveats/CVT - The reporting and methods tools have changed|CVT V-V5 - Results from older versions of the tools may only partly apply to PRISMA 2020 and AMSTAR-2.]]
 
-- [[sysrev/dgraph/caveats/CVT - Most models could not see images|CVT V-V6 - Only Claude 3 Opus could process images, so the other models could miss evidence in flowcharts or tables presented as images.]]
-
 - [[sysrev/dgraph/caveats/CVT - Consensus was not ground truth|CVT V-V7 - The reference standard was consensus between only two experts per dataset, not a definitive ground truth.]]
 
-- [[sysrev/dgraph/caveats/CVT - The study did not time human work|CVT V-V8 - Without measurements of the time humans spent appraising items and reaching consensus, the study could not quantify time savings.]]
+#### Workload savings uncertainty
 
-- [[sysrev/dgraph/caveats/CVT - The results apply to the tested setup|CVT V-V9 - The standalone accuracy results apply to the tested prompts and may differ with other prompts or fine-tuned models.]]
+- [[sysrev/dgraph/caveats/CVT - Fewer ratings may not mean less reading|CVT V-V2 - Workload savings may be small if the second rater still needs to read items not assigned to them to understand the items they must assess.]]
+
+- [[sysrev/dgraph/caveats/CVT - The study did not time human work|CVT V-V8 - Without measurements of the time humans spent appraising items and reaching consensus, the study could not quantify time savings.]]
 
 ## Quality signals
 

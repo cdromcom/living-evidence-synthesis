@@ -133,12 +133,23 @@ Gemini-2.5-Pro and GPT-5 led Grok-4 at detecting injected errors in 46 NeurIPS A
 
 > [!info] Caveats applying to this evidence
 
+#### Data coverage
+
 - [[sysrev/dgraph/caveats/CVT - Narrow field and language scope|CVT V-V1 - The benchmark covers only English-language AI and machine learning research reports.]]: Fast-mode performance may not transfer to reports in other fields or languages
+
 - [[sysrev/dgraph/caveats/CVT - Incomplete error labels|CVT V-V2 - Neither the injected labels nor the PubPeer annotations cover all naturally occurring scientific errors.]]: Performance on injected errors does not establish coverage of naturally occurring errors
+
+#### Experimental design
+
 - [[sysrev/dgraph/caveats/CVT - Fixed experimental settings|CVT V-V3 - The experiments used fixed prompts, model settings, and evaluation protocols.]]: Fast-mode results may change with different prompts or settings
-- [[sysrev/dgraph/caveats/CVT - Embedded instructions remain a risk|CVT V-V4 - Documents can still inject instructions into the audit workflow despite structured outputs and evidence anchors.]]: Fast-mode benchmark performance does not show that reports cannot steer the detector
-- [[sysrev/dgraph/caveats/CVT - Unmatched does not mean wrong|CVT V-V5 - A detector finding that does not match an injected error may still identify a real problem.]]: An unmatched Fast-mode finding is not necessarily a detector mistake
+
 - [[sysrev/dgraph/caveats/CVT - Generator effects may influence detection|CVT V-V6 - Error detectability may depend on whether the same model injected and checked the errors.]]: Fast-mode results may partly reflect the pairing of synthesis and detector models
+
+#### Audit validity risks
+
+- [[sysrev/dgraph/caveats/CVT - Embedded instructions remain a risk|CVT V-V4 - Documents can still inject instructions into the audit workflow despite structured outputs and evidence anchors.]]: Fast-mode benchmark performance does not show that reports cannot steer the detector
+
+- [[sysrev/dgraph/caveats/CVT - Unmatched does not mean wrong|CVT V-V5 - A detector finding that does not match an injected error may still identify a real problem.]]: An unmatched Fast-mode finding is not necessarily a detector mistake
 
 ## Supports Claim(s)
 

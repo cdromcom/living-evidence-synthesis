@@ -272,6 +272,8 @@ cvtNodes:
 
 ### 📊 Evidence
 
+#### Effects of evidence checks
+
 - [[sysrev/dgraph/evidence/EVD - Primary Evidence checks sharply reduce pairwise scores|EVD E-F1 · Primary: Evidence checks sharply reduce pairwise scores]]
 
 - [[sysrev/dgraph/evidence/EVD - Primary The lead changes after evidence checks|EVD E-F2 · Primary: The lead changes after evidence checks]]
@@ -287,10 +289,6 @@ cvtNodes:
 
 - [[sysrev/dgraph/evidence/EVD - Primary Review-tuned models score lower after verification|EVD E-F3 · Primary: Review-tuned models score lower after verification]]
 
-- [[sysrev/dgraph/evidence/EVD - Primary Method overlap is harder to substantiate|EVD E-F4 · Primary: Method overlap is harder to substantiate]]
-
-- [[sysrev/dgraph/evidence/EVD - Primary Models miss overlap more than they overcall it|EVD E-F5 · Primary: Models miss overlap more than they overcall it]]
-
 - [[sysrev/dgraph/evidence/EVD - Primary More text usually lowers verified scores|EVD E-F7 · Primary: More text usually lowers verified scores]]
 
 > [!grounding]- Grounding screenshot: Table 12, p. 19
@@ -301,6 +299,14 @@ cvtNodes:
 > **Source:** Zhang et al. 2026, Table 12, p. 19.
 >
 > ![[zhangNovGaugeFineGrainedBenchmark2026-src-table12-p19.png]]
+
+#### Method overlap detection
+
+- [[sysrev/dgraph/evidence/EVD - Primary Method overlap is harder to substantiate|EVD E-F4 · Primary: Method overlap is harder to substantiate]]
+
+- [[sysrev/dgraph/evidence/EVD - Primary Models miss overlap more than they overcall it|EVD E-F5 · Primary: Models miss overlap more than they overcall it]]
+
+#### Grouping task results
 
 - [[sysrev/dgraph/evidence/EVD - Primary Grouping scores trail scores for pairs|EVD E-F9 · Primary: Grouping scores trail scores for pairs]]
 
@@ -322,15 +328,21 @@ cvtNodes:
 
 ### 🛑 Caveats
 
+#### Limited task scope
+
 - [[sysrev/dgraph/caveats/CVT - Computing only|CVT V-V1 - NovGauge draws only on ICLR and computer science arXiv surveys, leaving performance in other disciplines untested.]]
+
+- [[sysrev/dgraph/caveats/CVT - No search test|CVT V-V5 - NovGauge tests novelty judgments once candidate reports are supplied, not whether models can find relevant prior work.]]
+
+#### Scoring reliability
 
 - [[sysrev/dgraph/caveats/CVT - Scores depend on the judge|CVT V-V2 - Verified novelty scores depend on GPT-5.2 and Gemini-3.1-Pro, so scores from a substitute judge may not be comparable.]]
 
 - [[sysrev/dgraph/caveats/CVT - Few negative problem examples|CVT V-V3 - Uneven counts of negative cases make F1 estimates less stable for the problem dimension, which has only 33 negatives.]]
 
-- [[sysrev/dgraph/caveats/CVT - Possible model assistance in reviews|CVT V-V4 - Some ICLR 2025-2026 reviews used to identify overlap may have been drafted with LLM assistance.]]
+#### Source data biases
 
-- [[sysrev/dgraph/caveats/CVT - No search test|CVT V-V5 - NovGauge tests novelty judgments once candidate reports are supplied, not whether models can find relevant prior work.]]
+- [[sysrev/dgraph/caveats/CVT - Possible model assistance in reviews|CVT V-V4 - Some ICLR 2025-2026 reviews used to identify overlap may have been drafted with LLM assistance.]]
 
 - [[sysrev/dgraph/caveats/CVT - Survey sources are concentrated|CVT V-V6 - The ten most-used surveys supply more than half of the verified survey sentences.]]
 

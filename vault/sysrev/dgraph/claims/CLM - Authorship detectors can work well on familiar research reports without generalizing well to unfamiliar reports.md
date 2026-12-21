@@ -86,21 +86,48 @@ Authorship detectors can work well on familiar research reports without generali
 
 > [!info] EVDs from the cited paper (drafted from the paper; verify before citing)
 
+#### Logistic regression
+
 - [[sysrev/dgraph/evidence/EVD - Logistic regression struggled with unfamiliar writing|EVD E-F1 · Logistic regression struggled with unfamiliar writing]]: Base logistic regression shows that high in-domain accuracy need not transfer to unseen generated reports
+
 - [[sysrev/dgraph/evidence/EVD - GPT-3 examples improved logistic regression detection|EVD E-F2 · GPT-3 examples improved logistic regression detection]]: Augmented logistic regression shows that exposure to one generator need not solve co-created detection
+
 - [[sysrev/dgraph/evidence/EVD - Logistic regression missed most unseen outputs|EVD E-F3 · Logistic regression missed most unseen outputs]]: Removing ChatGPT examples tests how well logistic regression transfers to reports from an unseen generator
+
+#### Random forest
+
 - [[sysrev/dgraph/evidence/EVD - Random forest recognized familiar generated reports|EVD E-F4 · Random forest recognized familiar generated reports]]: The base random forest compares a strong in-domain result with weaker out-of-domain results
+
 - [[sysrev/dgraph/evidence/EVD - GPT-3 examples helped random forest unevenly|EVD E-F5 · GPT-3 examples helped random forest unevenly]]: The augmented random forest shows that strong performance on some generated sets does not carry over to all sets
+
 - [[sysrev/dgraph/evidence/EVD - Random forest transferred poorly without ChatGPT examples|EVD E-F6 · Random forest transferred poorly without ChatGPT examples]]: The random forest without ChatGPT examples tests transfer to generated reports absent from training
+
+#### Galactica
+
 - [[sysrev/dgraph/evidence/EVD - Galactica performed best on the mixed test|EVD E-F7 · Galactica performed best on the mixed test]]: The base Galactica model contributes an in-domain and out-of-domain comparison
+
 - [[sysrev/dgraph/evidence/EVD - Adding GPT-3 examples helped Galactica detect them|EVD E-F8 · Adding GPT-3 examples helped Galactica detect them]]: The augmented Galactica a result tests whether training on more generated text improves transfer across sets
+
 - [[sysrev/dgraph/evidence/EVD - Galactica missed most co-created research reports|EVD E-F9 · Galactica missed most co-created research reports]]: The Galactica run without ChatGPT examples tests sensitivity to changes in training coverage
+
+#### RoBERTa
+
 - [[sysrev/dgraph/evidence/EVD - RoBERTa favored ChatGPT detection over human recognition|EVD E-F10 · RoBERTa favored ChatGPT detection over human recognition]]: The base RoBERTa result compares matched reports with reports from unfamiliar sources
+
 - [[sysrev/dgraph/evidence/EVD - RoBERTa caught more edits but flagged humans|EVD E-F11 · RoBERTa caught more edits but flagged humans]]: The augmented RoBERTa model's strong generated-set results coexist with weak human-only accuracy
+
 - [[sysrev/dgraph/evidence/EVD - RoBERTa recognized more human reports without ChatGPT examples|EVD E-F12 · RoBERTa recognized more human reports without ChatGPT examples]]: The RoBERTa run without ChatGPT examples adds a comparison under narrower training coverage
+
+#### Ada and DetectGPT
+
 - [[sysrev/dgraph/evidence/EVD - Fine-tuned Ada did not generalize to Curie|EVD E-F13 · Fine-tuned Ada did not generalize to Curie]]: The fine-tuned GPT-3 model extends the comparison of matched and unfamiliar reports to another detector
+
 - [[sysrev/dgraph/evidence/EVD - DetectGPT recognized humans but missed Curie|EVD E-F14 · DetectGPT recognized humans but missed Curie]]: DetectGPT contributes a zero-shot comparison across test sets
+
+#### ChatGPT-based detection
+
 - [[sysrev/dgraph/evidence/EVD - Direct ChatGPT prompting rarely spotted machine involvement|EVD E-F15 · Direct ChatGPT prompting rarely spotted machine involvement]]: Direct ChatGPT detection varies substantially across test sets
+
 - [[sysrev/dgraph/evidence/EVD - Feature extraction improved on direct prompting|EVD E-F16 · Feature extraction improved on direct prompting]]: Feature-based detection improves some test results without making performance uniform across sets
 
 ### Supports Question(s)
@@ -111,11 +138,10 @@ Authorship detectors can work well on familiar research reports without generali
 
 > [!info] Caveats that apply to the evidence under this claim
 
+#### Dataset quality and bias
+
 - [[sysrev/dgraph/caveats/CVT - Human labels could contain errors|CVT V-V1 - Some arXiv reports published by November 2022 may have contained machine-generated text despite being labeled human-written.]]
-- [[sysrev/dgraph/caveats/CVT - Some training comparisons were unavailable|CVT V-V2 - Limited OpenAI API credits prevented the study from fine-tuning GPT-3 on additional training sets.]]
-- [[sysrev/dgraph/caveats/CVT - Prompted and feature-based tests used samples|CVT V-V3 - API limits restricted ChatGPT prompting and its feature-based detector to 100 sampled research reports per test set.]]
-- [[sysrev/dgraph/caveats/CVT - The benchmark did not cover full reports|CVT V-V4 - PDF parsing and computing constraints restricted the benchmark to abstracts, introductions, and conclusions rather than full reports.]]
-- [[sysrev/dgraph/caveats/CVT - Other zero-shot detectors were not tested at scale|CVT V-V5 - The study could not test other zero-shot detectors such as GPTZero at benchmark scale.]]
+
 - [[sysrev/dgraph/caveats/CVT - Benchmark results may not transfer|CVT V-V6 - Potential dataset bias limits how far detection results generalize beyond the benchmark.]]
 
 
@@ -137,6 +163,16 @@ Authorship detectors can work well on familiar research reports without generali
 >
 > **Role:** extracted and drafted this node from the PDF · **Sections:** all · **Checked by:** not yet human-checked
 > Run 2026-12-05_o1b-m3 (`pipeline/runs/<run>/`: `calls.jsonl`, `responses/`) · [[pipeline/provenance/AI-disclosure|full AI disclosure (GAMER)]]
+
+#### Resource and scope limits
+
+- [[sysrev/dgraph/caveats/CVT - Some training comparisons were unavailable|CVT V-V2 - Limited OpenAI API credits prevented the study from fine-tuning GPT-3 on additional training sets.]]
+
+- [[sysrev/dgraph/caveats/CVT - Prompted and feature-based tests used samples|CVT V-V3 - API limits restricted ChatGPT prompting and its feature-based detector to 100 sampled research reports per test set.]]
+
+- [[sysrev/dgraph/caveats/CVT - The benchmark did not cover full reports|CVT V-V4 - PDF parsing and computing constraints restricted the benchmark to abstracts, introductions, and conclusions rather than full reports.]]
+
+- [[sysrev/dgraph/caveats/CVT - Other zero-shot detectors were not tested at scale|CVT V-V5 - The study could not test other zero-shot detectors such as GPTZero at benchmark scale.]]
 
 <!-- properties-table -->
 <details class="provenance-quiet">

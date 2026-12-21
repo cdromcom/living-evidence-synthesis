@@ -244,6 +244,8 @@ cvtNodes:
 
 ### 📊 Evidence
 
+#### Planted error detection
+
 - [[sysrev/dgraph/evidence/EVD - Fast scans missed many planted errors|EVD E-F1 · Fast scans missed many planted errors]]
 
 > [!grounding]- Grounding screenshot: Figure 5, p. 6
@@ -258,6 +260,12 @@ cvtNodes:
 - [[sysrev/dgraph/evidence/EVD - Standard coverage varied by detector and generator|EVD E-F3 · Standard coverage varied by detector and generator]]
 
 - [[sysrev/dgraph/evidence/EVD - Deeper audits found more planted errors|EVD E-F4 · Deeper audits found more planted errors]]
+
+- [[sysrev/dgraph/evidence/EVD - Post-training improved detection on held-out sections|EVD E-F14 · Post-training improved detection on held-out sections]]
+
+- [[sysrev/dgraph/evidence/EVD - Shared memory helped find cross-section errors|EVD E-F5 · Shared memory helped find cross-section errors]]
+
+#### Agreement with human judgments
 
 - [[sysrev/dgraph/evidence/EVD - Combined audits matched more PubPeer issues|EVD E-F9 · Combined audits matched more PubPeer issues]]
 
@@ -274,13 +282,15 @@ cvtNodes:
 
 - [[sysrev/dgraph/evidence/EVD - Reviews covered more human-identified weaknesses|EVD E-F11 · Reviews covered more human-identified weaknesses]]
 
+#### Corrupted report scoring
+
 - [[sysrev/dgraph/evidence/EVD - Corrupted reports received lower review scores|EVD E-F12 · Corrupted reports received lower review scores]]
 
-- [[sysrev/dgraph/evidence/EVD - Post-training improved detection on held-out sections|EVD E-F14 · Post-training improved detection on held-out sections]]
+- [[sysrev/dgraph/evidence/EVD - Score drops varied by error type|EVD E-F13 · Score drops varied by error type]]
+
+#### More findings
 
 - **Fast evaluation used more input than output.** Secondary. The grid used an estimated 100–135 million input tokens compared with 12–20 million output tokens<span class="cite" data-cite="Section 5.1, p. 7">29</span>. The authors estimated USD 250–400 for detection and judging together at public prices, before provider discounts<span class="cite" data-cite="Section 5.1, p. 7">30</span>.
-
-- [[sysrev/dgraph/evidence/EVD - Shared memory helped find cross-section errors|EVD E-F5 · Shared memory helped find cross-section errors]]
 
 - **Some planted error types were harder.** Secondary. In Deep mode on its own edits, GPT-5 covered 62.0% of claim distortions and 63.8% of rhetoric bias edits, compared with 93.1% of reference fabrications<span class="cite" data-cite="Table 8, p. 16">31</span>.
 
@@ -294,8 +304,6 @@ cvtNodes:
 > ![[tuPaperAuditBenchBenchmarkingError2026-src-table2-p7.png]]
 
 - **Changing judges shifted detection scores.** Secondary. For Gemini-2.5-Pro’s Fast detection, Macro-F1 was 41.4% with GPT-5.1 as judge, compared with 59.5% with Claude-Sonnet-4.5 as judge<span class="cite" data-cite="Table 6, p. 14">33</span>. The same detectors occupied the top group under each judge, but their exact order changed. The full comparison is not yet confirmed by a human.
-
-- [[sysrev/dgraph/evidence/EVD - Score drops varied by error type|EVD E-F13 · Score drops varied by error type]]
 
 - **Small-detector scores varied little across rewards.** Secondary. With different reward weights, post-trained Qwen3-1.7B scored 30.13%–31.77% F1 at Detection@all and 29.53%–30.67% at Detection@1<span class="cite" data-cite="Table 13, p. 22">34</span>. The full comparison is not yet confirmed by a human.
 
@@ -319,13 +327,23 @@ cvtNodes:
 
 ### 💡 Claims
 
+#### Error detection
+
 - [[sysrev/dgraph/claims/CLM - LLMs struggle to find errors scattered throughout research reports|CLM C-C1a - LLMs struggle to find errors scattered throughout research reports.]]
 
 - [[sysrev/dgraph/claims/CLM - Structured error checks help LLMs find scientific errors in research reports|CLM C-C1b - Structured error checks help LLMs find scientific errors in research reports.]]
 
 - [[sysrev/dgraph/claims/CLM - Document-wide context helps LLMs find inconsistencies across sections of research reports|CLM C-C1c - Document-wide context helps LLMs find inconsistencies across sections of research reports.]]
 
+- [[sysrev/dgraph/claims/CLM - LLM error checks can help authors audit their research reports before submission|CLM C-C4 - LLM error checks can help authors audit their research reports before submission.]]
+
+#### Compact model post-training
+
 - [[sysrev/dgraph/claims/CLM - Post-training helps compact LLMs find scientific errors using evidence from research reports|CLM C-C1d - Post-training helps compact LLMs find scientific errors using evidence from research reports.]]
+
+- [[sysrev/dgraph/claims/CLM - Post-training helps compact LLMs match or surpass larger general-purpose models at finding scientific errors|CLM C-C3 - Post-training helps compact LLMs match or surpass larger general-purpose models at finding scientific errors.]]
+
+#### Evidence-grounded review scoring
 
 - [[sysrev/dgraph/claims/CLM - LLMs give more conservative review scores when they use evidence of errors from the report|CLM C-C2a - LLMs give more conservative review scores when they use evidence of errors from the report.]]
 
@@ -333,28 +351,31 @@ cvtNodes:
 
 - [[sysrev/dgraph/claims/CLM - LLM reviews grounded in manuscript errors align more closely with human reviews than baseline automated reviews|CLM C-C2c - LLM reviews grounded in manuscript errors align more closely with human reviews than baseline automated reviews.]]
 
-- [[sysrev/dgraph/claims/CLM - Post-training helps compact LLMs match or surpass larger general-purpose models at finding scientific errors|CLM C-C3 - Post-training helps compact LLMs match or surpass larger general-purpose models at finding scientific errors.]]
-
-- [[sysrev/dgraph/claims/CLM - LLM error checks can help authors audit their research reports before submission|CLM C-C4 - LLM error checks can help authors audit their research reports before submission.]]
-
 ### 🛑 Caveats
+
+#### Benchmark coverage
 
 - [[sysrev/dgraph/caveats/CVT - Narrow field and language scope|CVT V-V1 - The benchmark covers only English-language AI and machine learning research reports.]]
 
 - [[sysrev/dgraph/caveats/CVT - Incomplete error labels|CVT V-V2 - Neither the injected labels nor the PubPeer annotations cover all naturally occurring scientific errors.]]
 
+#### Experimental setup
+
 - [[sysrev/dgraph/caveats/CVT - Fixed experimental settings|CVT V-V3 - The experiments used fixed prompts, model settings, and evaluation protocols.]]
-
-- [[sysrev/dgraph/caveats/CVT - Embedded instructions remain a risk|CVT V-V4 - Documents can still inject instructions into the audit workflow despite structured outputs and evidence anchors.]]
-
-- [[sysrev/dgraph/caveats/CVT - Unmatched does not mean wrong|CVT V-V5 - A detector finding that does not match an injected error may still identify a real problem.]]
 
 - [[sysrev/dgraph/caveats/CVT - Generator effects may influence detection|CVT V-V6 - Error detectability may depend on whether the same model injected and checked the errors.]]
 
-- [[sysrev/dgraph/caveats/CVT - Human agreement remains limited|CVT V-V7 - AI-generated reviews still align only modestly with human reviews of ICLR 2026 submissions.]]
+#### Injection and leakage risks
+
+- [[sysrev/dgraph/caveats/CVT - Embedded instructions remain a risk|CVT V-V4 - Documents can still inject instructions into the audit workflow despite structured outputs and evidence anchors.]]
 
 - [[sysrev/dgraph/caveats/CVT - Retrieval may expose source information|CVT V-V8 - Scholarly retrieval in Deep mode may have indirectly exposed detectors to information from the original reports.]]
 
+#### Evaluation validity
+
+- [[sysrev/dgraph/caveats/CVT - Unmatched does not mean wrong|CVT V-V5 - A detector finding that does not match an injected error may still identify a real problem.]]
+
+- [[sysrev/dgraph/caveats/CVT - Human agreement remains limited|CVT V-V7 - AI-generated reviews still align only modestly with human reviews of ICLR 2026 submissions.]]
 
 ## Quality signals
 

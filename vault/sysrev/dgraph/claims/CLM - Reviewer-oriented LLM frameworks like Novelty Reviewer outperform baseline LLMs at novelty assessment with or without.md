@@ -87,14 +87,28 @@ Reviewer-oriented LLM frameworks like Novelty Reviewer outperform baseline LLMs 
 
 > [!info] EVDs from the cited paper (drafted from the paper; verify before citing)
 
+#### Proposed method results
+
 - [[sysrev/dgraph/evidence/EVD - Primary Retrieval led the held-out benchmark|EVD E-F1 · Primary: Retrieval led the held-out benchmark]]: This finding gives a benchmark result for one version of Novelty Reviewer
+
 - [[sysrev/dgraph/evidence/EVD - Primary Fine-tuning alone beat the baselines|EVD E-F2 · Primary: Fine-tuning alone beat the baselines]]: This finding gives a benchmark result for the other version of Novelty Reviewer
-- [[sysrev/dgraph/evidence/EVD - Primary Best baseline for held-out ratings|EVD E-F3 · Primary: Best baseline for held-out ratings]]: This baseline result provides a comparison for the system's benchmark performance
+
 - [[sysrev/dgraph/evidence/EVD - Primary The base model trailed fine-tuning|EVD E-F4 · Primary: The base model trailed fine-tuning]]: This baseline result provides a comparison for the system's benchmark performance
+
+#### General model baselines
+
+- [[sysrev/dgraph/evidence/EVD - Primary Best baseline for held-out ratings|EVD E-F3 · Primary: Best baseline for held-out ratings]]: This baseline result provides a comparison for the system's benchmark performance
+
 - [[sysrev/dgraph/evidence/EVD - Primary Mistral rarely matched held-out ratings|EVD E-F5 · Primary: Mistral rarely matched held-out ratings]]: This baseline result provides a comparison for the system's benchmark performance
+
 - [[sysrev/dgraph/evidence/EVD - Primary Qwen rarely matched held-out ratings|EVD E-F6 · Primary: Qwen rarely matched held-out ratings]]: This baseline result provides a comparison for the system's benchmark performance
+
+#### Review-specific baselines
+
 - [[sysrev/dgraph/evidence/EVD - Primary SciLlama rarely matched held-out ratings|EVD E-F7 · Primary: SciLlama rarely matched held-out ratings]]: This baseline result provides a comparison for the system's benchmark performance
+
 - [[sysrev/dgraph/evidence/EVD - Primary Paper Reviewer trailed on held-out reports|EVD E-F8 · Primary: Paper Reviewer trailed on held-out reports]]: This baseline result provides a comparison for the system's benchmark performance
+
 - [[sysrev/dgraph/evidence/EVD - Primary OpenReviewer rarely matched held-out ratings|EVD E-F9 · Primary: OpenReviewer rarely matched held-out ratings]]: This baseline result provides a comparison for the system's benchmark performance
 
 ### Supports Question(s)

@@ -136,11 +136,22 @@ DeepSeek v3 appraised 100 medical trials from Cochrane reviews with RoB 1 and ha
 
 > [!info] Caveats applying to this evidence
 
+#### Expert rating issues
+
 - [[sysrev/dgraph/caveats/CVT - Published ratings are not error-free|CVT V-V1 - Published expert ratings may contain errors, so disagreement with them does not always mean the model is wrong.]]: The basic-tool agreement estimate depends on the quality of the published reference
-- [[sysrev/dgraph/caveats/CVT - Trials were not randomly selected|CVT V-V2 - Selecting trials alphabetically and chronologically rather than at random may limit how well the results generalize.]]: The model's basic-tool agreement may differ in a randomly selected trial sample
-- [[sysrev/dgraph/caveats/CVT - No specialty or publication-date comparisons|CVT V-V3 - Too few trials per subgroup prevented comparisons by clinical specialty or publication date.]]: The pooled basic-tool result cannot show whether the model's agreement varies by publication date
+
 - [[sysrev/dgraph/caveats/CVT - Ratings may cluster by review|CVT V-V4 - Trials came from few reviews, so expert ratings for trials in the same review may be correlated.]]: This model's basic-tool agreement draws on trials whose expert ratings may share review-specific patterns
+
+#### Trial selection limits
+
+- [[sysrev/dgraph/caveats/CVT - Trials were not randomly selected|CVT V-V2 - Selecting trials alphabetically and chronologically rather than at random may limit how well the results generalize.]]: The model's basic-tool agreement may differ in a randomly selected trial sample
+
+- [[sysrev/dgraph/caveats/CVT - No specialty or publication-date comparisons|CVT V-V3 - Too few trials per subgroup prevented comparisons by clinical specialty or publication date.]]: The pooled basic-tool result cannot show whether the model's agreement varies by publication date
+
+#### Model-related limits
+
 - [[sysrev/dgraph/caveats/CVT - Possible training exposure|CVT V-V6 - The models may have seen the published reference meta-analyses during training, so the benchmark may not test unseen material.]]: The agreement comparison cannot rule out prior exposure to published assessments
+
 - [[sysrev/dgraph/caveats/CVT - Results apply to the tested releases|CVT V-V8 - Rapid model updates limit how long these performance estimates apply.]]: The model's basic-tool agreement may not persist in later builds
 
 ## Supports Claim(s)

@@ -102,16 +102,26 @@ LLMs can reverse expert judgments, casting doubt on standalone appraisal of risk
 
 > [!info] Caveats that apply to the evidence under this claim
 
+#### Checklist application errors
+
 - [[sysrev/dgraph/caveats/CVT - Whole-trial ratings can miss outcome differences|CVT V-V1 - Both models tended to judge risk of bias for whole trials rather than for individual outcomes as the revised checklist required.]]
-- [[sysrev/dgraph/caveats/CVT - The study did not test repeatability|CVT V-V10 - Each model rated each report only once, so the study could not assess run-to-run reproducibility.]]
-- [[sysrev/dgraph/caveats/CVT - Naming the right checklist is not enough|CVT V-V11 - The models' claims that they used the revised checklist did not verify that they applied it correctly.]]
+
 - [[sysrev/dgraph/caveats/CVT - Evidence scattered across reports was harder to use|CVT V-V2 - The models sometimes missed or misread trial methods described indirectly or scattered across the report.]]
+
+- [[sysrev/dgraph/caveats/CVT - Naming the right checklist is not enough|CVT V-V11 - The models' claims that they used the revised checklist did not verify that they applied it correctly.]]
+
+#### Transparency and oversight
+
 - [[sysrev/dgraph/caveats/CVT - Matching ratings can be hard to audit|CVT V-V3 - The models' underlying reasoning was often inaccessible, making individual risk-of-bias judgments hard to audit.]]
+
 - [[sysrev/dgraph/caveats/CVT - Reviewers may accept model ratings without checking|CVT V-V4 - Reviewers may accept AI risk-of-bias judgments without checking them against expert judgment.]]
+
+#### Limited generalizability
+
 - [[sysrev/dgraph/caveats/CVT - The sample was narrow|CVT V-V5 - The small sample of orthopedic randomized trials limits how well the results generalize to other medical fields.]]
+
 - [[sysrev/dgraph/caveats/CVT - The reasoning setup is unclear|CVT V-V6 - The study's deep-reasoning setup may not reflect how the models perform in other configurations.]]
-- [[sysrev/dgraph/caveats/CVT - One expert is not a consensus benchmark|CVT V-V7 - The benchmark used a single expert's judgments rather than a consensus or an adjudicated reference.]]
-- [[sysrev/dgraph/caveats/CVT - The study did not measure workflow effects|CVT V-V8 - The study did not measure workflow outcomes such as appraisal time, resource use or user satisfaction.]]
+
 - [[sysrev/dgraph/caveats/CVT - The results apply to the versions tested|CVT V-V9 - The findings reflect the model versions tested and may not hold as AI systems change.]]
 
 
@@ -134,6 +144,14 @@ LLMs can reverse expert judgments, casting doubt on standalone appraisal of risk
 >
 > **Role:** extracted and drafted this node from the PDF · **Sections:** all · **Checked by:** not yet human-checked
 > Run 2026-12-06_o5b-h2a (`pipeline/runs/<run>/`: `calls.jsonl`, `responses/`) · [[pipeline/provenance/AI-disclosure|full AI disclosure (GAMER)]]
+
+#### Study design gaps
+
+- [[sysrev/dgraph/caveats/CVT - One expert is not a consensus benchmark|CVT V-V7 - The benchmark used a single expert's judgments rather than a consensus or an adjudicated reference.]]
+
+- [[sysrev/dgraph/caveats/CVT - The study did not measure workflow effects|CVT V-V8 - The study did not measure workflow outcomes such as appraisal time, resource use or user satisfaction.]]
+
+- [[sysrev/dgraph/caveats/CVT - The study did not test repeatability|CVT V-V10 - Each model rated each report only once, so the study could not assess run-to-run reproducibility.]]
 
 <!-- properties-table -->
 <details class="provenance-quiet">

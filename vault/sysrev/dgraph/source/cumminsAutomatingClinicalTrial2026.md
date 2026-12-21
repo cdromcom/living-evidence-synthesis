@@ -194,11 +194,15 @@ cvtNodes:
 
 ### 📊 Evidence
 
+#### Extraction and cost
+
 - [[sysrev/dgraph/evidence/EVD - RegCheck found most COMPare trial outcomes|EVD E-F1 · RegCheck found most COMPare trial outcomes]]
 
 - [[sysrev/dgraph/evidence/EVD - Outcome classification was less reliable than extraction|EVD E-F2 · Outcome classification was less reliable than extraction]]
 
-- **Secondary outcomes were hardest to classify.** Primary finding. Against COMPare labels, RegCheck correctly classified 77.6% of secondary outcomes (589 of 759; 95% CI, 64.4% to 92.5%)<span class="cite" data-cite="Table 3, p. 273">1</span>. It correctly classified 93.3% of primary outcomes (83 of 89; 95% CI, 84.3% to 100.0%)<span class="cite" data-cite="Table 3, p. 273">2</span>. It correctly classified 94.2% of non-prespecified outcomes (327 of 347; 95% CI, 89.5% to 97.7%)<span class="cite" data-cite="Table 3, p. 273">3</span>.
+- [[sysrev/dgraph/evidence/EVD - The automated workflow had modest running costs|EVD E-F12 · The automated workflow had modest running costs]]
+
+#### Misreporting agreement
 
 - [[sysrev/dgraph/evidence/EVD - Misreporting checks matched most original judgments|EVD E-F9 · Misreporting checks matched most original judgments]]
 
@@ -213,7 +217,11 @@ cvtNodes:
 
 - [[sysrev/dgraph/evidence/EVD - Revising the benchmark raised misreporting scores|EVD E-F11 · Revising the benchmark raised misreporting scores]]
 
-- [[sysrev/dgraph/evidence/EVD - The automated workflow had modest running costs|EVD E-F12 · The automated workflow had modest running costs]]
+- [[sysrev/dgraph/evidence/EVD - Adjudicators favored RegCheck in most reviewed disagreements|EVD E-F10 · Adjudicators favored RegCheck in most reviewed disagreements]]
+
+#### More findings
+
+- **Secondary outcomes were hardest to classify.** Primary finding. Against COMPare labels, RegCheck correctly classified 77.6% of secondary outcomes (589 of 759; 95% CI, 64.4% to 92.5%)<span class="cite" data-cite="Table 3, p. 273">1</span>. It correctly classified 93.3% of primary outcomes (83 of 89; 95% CI, 84.3% to 100.0%)<span class="cite" data-cite="Table 3, p. 273">2</span>. It correctly classified 94.2% of non-prespecified outcomes (327 of 347; 95% CI, 89.5% to 97.7%)<span class="cite" data-cite="Table 3, p. 273">3</span>.
 
 - **Classification worked better with trial registrations.** Secondary finding. Against COMPare, RegCheck’s classification accuracy was 95.3% for registrations (95% CI, 91.4% to 98.1%) and 69.0% for protocols (95% CI, 54.5% to 86.8%) (RQ2: Outcome Classification Accuracy, p. 259). Accuracy was 37.1% across 197 outcomes from 3 protocols, versus 87.8% across 335 outcomes from the other 16 protocols (RQ2: Outcome Classification Accuracy, p. 259). The most common error was labeling 161 COMPare secondary outcomes as non-prespecified<span class="cite" data-cite="Table 2, p. 259">4</span>.
 
@@ -223,8 +231,6 @@ cvtNodes:
 > **Source:** Cummins et al. 2026, Table 2, p. 259.
 >
 > ![[cumminsAutomatingClinicalTrial2026-src-table2-p15.png]]
-
-- [[sysrev/dgraph/evidence/EVD - Adjudicators favored RegCheck in most reviewed disagreements|EVD E-F10 · Adjudicators favored RegCheck in most reviewed disagreements]]
 
 ### 💡 Claims
 
@@ -238,19 +244,19 @@ cvtNodes:
 
 ### 🛑 Caveats
 
+#### Evaluation design
+
 - [[sysrev/dgraph/caveats/CVT - Provisional results|CVT V-V1 - The results come from an unreviewed working paper and may change.]]
 
 - [[sysrev/dgraph/caveats/CVT - Only disagreements were audited|CVT V-V2 - The authors audited only disagreements, which could inflate the unregistered post-adjudication accuracy estimate.]]
 
 - [[sysrev/dgraph/caveats/CVT - Not an end-to-end accuracy score|CVT V-V3 - Downstream accuracy benchmarks excluded outcomes that had already failed an earlier workflow step.]]
 
+- [[sysrev/dgraph/caveats/CVT - The developer reviewed disagreements first|CVT V-V11 - The developer of the workflow conducted the initial review of misreporting disagreements.]]
+
+#### Workflow performance limits
+
 - [[sysrev/dgraph/caveats/CVT - Document parsing was uneven|CVT V-V4 - The workflow did not reliably read some trial protocols and could not read one Letter-format report.]]
-
-- [[sysrev/dgraph/caveats/CVT - Older trials|CVT V-V5 - The benchmark used decade-old trials that may not reflect current reporting practices.]]
-
-- [[sysrev/dgraph/caveats/CVT - Earlier reporting guidance|CVT V-V6 - The benchmark used CONSORT 2010 rather than the current reporting guidance.]]
-
-- [[sysrev/dgraph/caveats/CVT - Narrow journal sample|CVT V-V7 - Trials from a small set of high-impact general medical journals may not represent the wider trial literature.]]
 
 - [[sysrev/dgraph/caveats/CVT - Specific model setup|CVT V-V8 - The findings apply to the tested GPT-5.1 workflow at high reasoning effort, not to other setups.]]
 
@@ -258,8 +264,13 @@ cvtNodes:
 
 - [[sysrev/dgraph/caveats/CVT - Human review remains necessary|CVT V-V10 - The benchmark does not establish that automated outcome checks can replace human judgment in editorial review.]]
 
-- [[sysrev/dgraph/caveats/CVT - The developer reviewed disagreements first|CVT V-V11 - The developer of the workflow conducted the initial review of misreporting disagreements.]]
+#### Benchmark representativeness
 
+- [[sysrev/dgraph/caveats/CVT - Older trials|CVT V-V5 - The benchmark used decade-old trials that may not reflect current reporting practices.]]
+
+- [[sysrev/dgraph/caveats/CVT - Earlier reporting guidance|CVT V-V6 - The benchmark used CONSORT 2010 rather than the current reporting guidance.]]
+
+- [[sysrev/dgraph/caveats/CVT - Narrow journal sample|CVT V-V7 - Trials from a small set of high-impact general medical journals may not represent the wider trial literature.]]
 
 ## Quality signals
 

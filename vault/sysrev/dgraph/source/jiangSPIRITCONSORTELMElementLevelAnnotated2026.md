@@ -234,15 +234,31 @@ cvtNodes:
 
 ### 📊 Evidence
 
+#### Model comparisons
+
 - [[sysrev/dgraph/evidence/EVD - Default GPT-5 pipeline outscored the baseline|EVD E-F1 · Default GPT-5 pipeline outscored the baseline]]
 
 - [[sysrev/dgraph/evidence/EVD - Local Qwen-2.5 scored close to GPT-5|EVD E-F2 · Local Qwen-2.5 scored close to GPT-5]]
 
-- [[sysrev/dgraph/evidence/EVD - Expert-selected passages improved all reporting scores|EVD E-F4 · Expert-selected passages improved all reporting scores]]
-
 - [[sysrev/dgraph/evidence/EVD - Most frequent answers scored below both models|EVD E-F3 · Most frequent answers scored below both models]]
 
+- [[sysrev/dgraph/evidence/EVD - The open-weight model won some questions|EVD E-F18 · The open-weight model won some questions]]
+
+#### Passage retrieval
+
+- [[sysrev/dgraph/evidence/EVD - Expert-selected passages improved all reporting scores|EVD E-F4 · Expert-selected passages improved all reporting scores]]
+
+- [[sysrev/dgraph/evidence/EVD - Automated retrieval fell short of expert agreement|EVD E-F20 · Automated retrieval fell short of expert agreement]]
+
+- [[sysrev/dgraph/evidence/EVD - Asking the model to find passages helped|EVD E-F23 · Asking the model to find passages helped]]
+
+#### Expert agreement
+
 - [[sysrev/dgraph/evidence/EVD - Experts agreed more with reconciled labels|EVD E-F6 · Experts agreed more with reconciled labels]]
+
+- [[sysrev/dgraph/evidence/EVD - Expert passages narrowed the second-assessor gap|EVD E-F21 · Expert passages narrowed the second-assessor gap]]
+
+#### Prompting strategies
 
 - [[sysrev/dgraph/evidence/EVD - Skipping step-by-step prompting saved time and money|EVD E-F9 · Skipping step-by-step prompting saved time and money]]
 
@@ -257,25 +273,23 @@ cvtNodes:
 >
 > ![[jiangSPIRITCONSORTELMElementLevelAnnotated2026-src-table7-p18.png]]
 
-- [[sysrev/dgraph/evidence/EVD - The open-weight model won some questions|EVD E-F18 · The open-weight model won some questions]]
-
-- [[sysrev/dgraph/evidence/EVD - Automated retrieval fell short of expert agreement|EVD E-F20 · Automated retrieval fell short of expert agreement]]
-
-- [[sysrev/dgraph/evidence/EVD - Expert passages narrowed the second-assessor gap|EVD E-F21 · Expert passages narrowed the second-assessor gap]]
-
 - [[sysrev/dgraph/evidence/EVD - Direct full-text prompting scored lower|EVD E-F22 · Direct full-text prompting scored lower]]
 
-- [[sysrev/dgraph/evidence/EVD - Asking the model to find passages helped|EVD E-F23 · Asking the model to find passages helped]]
-
 ### 💡 Claims
+
+#### Model judging performance
 
 - [[sysrev/dgraph/claims/CLM - LLMs judge individual trial reporting details reasonably well with or without a worked example|CLM C-C2a - LLMs judge individual trial reporting details reasonably well with or without a worked example.]]
 
 - [[sysrev/dgraph/claims/CLM - Smaller open-weight models can approach higher-capacity proprietary models at judging trial reporting|CLM C-C2b - Smaller open-weight models can approach higher-capacity proprietary models at judging trial reporting.]]
 
+#### Retrieval and prompting methods
+
 - [[sysrev/dgraph/claims/CLM - Task-specific retrieval helps assess trial reporting more than asking a general-purpose LLM to find evidence|CLM C-C3 - Task-specific retrieval helps assess trial reporting more than asking a general-purpose LLM to find evidence.]]
 
 - [[sysrev/dgraph/claims/CLM - Chain-of-thought prompts produce only small gains in how accurately LLMs assess trial reporting|CLM C-C4b - Chain-of-thought prompts produce only small gains in how accurately LLMs assess trial reporting.]]
+
+#### Practical use readiness
 
 - [[sysrev/dgraph/claims/CLM - With refinement, LLMs could help human assessors check how completely trials are reported|CLM C-C5 - With refinement, LLMs could help human assessors check how completely trials are reported.]]
 
@@ -283,24 +297,29 @@ cvtNodes:
 
 ### 🛑 Caveats
 
+#### Benchmark scope and validity
+
 - [[sysrev/dgraph/caveats/CVT - Few distinct reports|CVT V-V1 - The corpus drew many judgments from relatively few trial reports, which may limit the variety of reporting patterns it represents.]]
 
 - [[sysrev/dgraph/caveats/CVT - Routine use remains untested|CVT V-V2 - The benchmark does not establish that the automated reporting checks are reliable enough for routine use.]]
 
-- [[sysrev/dgraph/caveats/CVT - Computing demands|CVT V-V3 - Checking each report through many separate questions can make inference computationally demanding.]]
-
 - [[sysrev/dgraph/caveats/CVT - Older checklist versions|CVT V-V4 - The benchmark uses older reporting guidelines and does not fully cover the updated checklists.]]
+
+#### Input and context limits
 
 - [[sysrev/dgraph/caveats/CVT - Snippets sometimes lacked context|CVT V-V5 - Some pre-extracted snippets lacked enough context for expert annotators to judge reporting without reading the full text.]]
 
 - [[sysrev/dgraph/caveats/CVT - Figures and tables were not assessed|CVT V-V6 - The automated assessment does not read figures or tables, where trial results may be reported.]]
 
-- [[sysrev/dgraph/caveats/CVT - Small gains from extra prompting|CVT V-V7 - Chain-of-thought prompting adds time and cost for little improvement in reporting judgments.]]
-
 - [[sysrev/dgraph/caveats/CVT - Humans and the model saw different evidence|CVT V-V8 - In the second-assessor test, humans received expert-selected sentences while the automated model received retrieved snippets.]]
 
-- [[sysrev/dgraph/caveats/CVT - Direct charges omit infrastructure|CVT V-V9 - The reported cost comparison does not include indirect infrastructure expenses such as server hosting.]]
+#### Computational cost
 
+- [[sysrev/dgraph/caveats/CVT - Computing demands|CVT V-V3 - Checking each report through many separate questions can make inference computationally demanding.]]
+
+- [[sysrev/dgraph/caveats/CVT - Small gains from extra prompting|CVT V-V7 - Chain-of-thought prompting adds time and cost for little improvement in reporting judgments.]]
+
+- [[sysrev/dgraph/caveats/CVT - Direct charges omit infrastructure|CVT V-V9 - The reported cost comparison does not include indirect infrastructure expenses such as server hosting.]]
 
 ## Quality signals
 

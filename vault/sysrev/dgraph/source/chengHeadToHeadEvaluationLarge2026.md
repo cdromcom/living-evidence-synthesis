@@ -185,6 +185,8 @@ cvtNodes:
 
 ### 📊 Evidence
 
+#### Domain rating agreement
+
 - [[sysrev/dgraph/evidence/EVD - DeepSeek-R1 matched more binary domain ratings|EVD E-F3 · DeepSeek-R1 matched more binary domain ratings]]
 
 > [!grounding]- Grounding screenshot: Table 2, p. 8
@@ -207,19 +209,25 @@ cvtNodes:
 
 - [[sysrev/dgraph/evidence/EVD - ChatGPT-5 matched more ratings but missed more risks|EVD E-F4 · ChatGPT-5 matched more ratings but missed more risks]]
 
+- [[sysrev/dgraph/evidence/EVD - Models matched human low-risk ratings most often|EVD E-F18 · Models matched human low-risk ratings most often]]
+
+#### Full-scale rating improvement
+
 - [[sysrev/dgraph/evidence/EVD - DeepSeek-R1 improved across the full rating scale|EVD E-F7 · DeepSeek-R1 improved across the full rating scale]]
 
 - [[sysrev/dgraph/evidence/EVD - ChatGPT-5 improved across the full rating scale|EVD E-F8 · ChatGPT-5 improved across the full rating scale]]
 
-- **The models agreed more after prompt revision.** Primary finding. On binary RoB-2 domain ratings, Cohen’s kappa between the models rose from 0.547 to 0.601<span class="cite" data-cite="Table S8, p. 2; Table S8, p. 40">12</span>.
+#### Time savings
 
 - [[sysrev/dgraph/evidence/EVD - Model responses took less time than manual appraisal|EVD E-F10 · Model responses took less time than manual appraisal]]
 
-- **Removing flagged trials did not reverse results.** Primary finding. The authors excluded six trials flagged as persistently high risk across three reviews<span class="cite" data-cite="Section 3.7, p. 9">13</span>. They reported no reversal or substantial change compared with the original pooled findings<span class="cite" data-cite="Section 3.7, p. 10">14</span>.
-
-- [[sysrev/dgraph/evidence/EVD - Models matched human low-risk ratings most often|EVD E-F18 · Models matched human low-risk ratings most often]]
-
 - [[sysrev/dgraph/evidence/EVD - Even the slowest model response was faster|EVD E-F21 · Even the slowest model response was faster]]
+
+#### More findings
+
+- **The models agreed more after prompt revision.** Primary finding. On binary RoB-2 domain ratings, Cohen’s kappa between the models rose from 0.547 to 0.601<span class="cite" data-cite="Table S8, p. 2; Table S8, p. 40">12</span>.
+
+- **Removing flagged trials did not reverse results.** Primary finding. The authors excluded six trials flagged as persistently high risk across three reviews<span class="cite" data-cite="Section 3.7, p. 9">13</span>. They reported no reversal or substantial change compared with the original pooled findings<span class="cite" data-cite="Section 3.7, p. 10">14</span>.
 
 ### 💡 Claims
 
@@ -235,24 +243,31 @@ cvtNodes:
 
 ### 🛑 Caveats
 
+#### Model judgment limits
+
 - [[sysrev/dgraph/caveats/CVT - Overall scores mask missed high-risk judgments|CVT V-V1 - Both models struggled to distinguish some concern from high risk, even with post-hoc prompt refinement.]]
+
+- [[sysrev/dgraph/caveats/CVT - Complex layouts can hide relevant information|CVT V-V5 - Complex trial report layouts can cause models to miss information needed for risk-of-bias judgments.]]
+
+- [[sysrev/dgraph/caveats/CVT - Clinical judgment remains necessary|CVT V-V7 - Models lack the clinical judgment to tell when inadequate controls or protocol deviations matter.]]
+
+#### Generalizability and reproducibility
 
 - [[sysrev/dgraph/caveats/CVT - Other appraisal tools remain untested|CVT V-V2 - The study used only Cochrane RoB-2, so performance with other appraisal tools remains untested.]]
 
 - [[sysrev/dgraph/caveats/CVT - Model updates may change the results|CVT V-V3 - Rapid model updates make it uncertain whether later versions will reproduce the observed ratings.]]
 
-- [[sysrev/dgraph/caveats/CVT - Published human ratings are an imperfect reference|CVT V-V4 - Possible misreporting in trial reports means the human reference ratings may be imperfect.]]
+#### Evaluation validity threats
 
-- [[sysrev/dgraph/caveats/CVT - Complex layouts can hide relevant information|CVT V-V5 - Complex trial report layouts can cause models to miss information needed for risk-of-bias judgments.]]
+- [[sysrev/dgraph/caveats/CVT - Published human ratings are an imperfect reference|CVT V-V4 - Possible misreporting in trial reports means the human reference ratings may be imperfect.]]
 
 - [[sysrev/dgraph/caveats/CVT - Prior exposure may inflate agreement|CVT V-V6 - Training exposure to the published trials or reviews may have inflated agreement with human ratings.]]
 
-- [[sysrev/dgraph/caveats/CVT - Clinical judgment remains necessary|CVT V-V7 - Models lack the clinical judgment to tell when inadequate controls or protocol deviations matter.]]
+#### More findings
 
 - **Prompt gains were not independently tested.** The authors revised the prompts after seeing errors on the same reports and changed both the instructions and the signaling questions. The study cannot isolate which change helped or establish that the gains carry over to new reports.
 
 - **Stable pooled findings do not validate the flags.** The supplement lists different sets of persistently high-risk trials for the two models, despite the discussion’s claim of full agreement<span class="cite" data-cite="Table S11, pp. 64–65; Section 4.2, p. 10">15</span>. Similar results after exclusions show stability under that analysis, not that the remaining evidence is less biased.
-
 
 ## Quality signals
 

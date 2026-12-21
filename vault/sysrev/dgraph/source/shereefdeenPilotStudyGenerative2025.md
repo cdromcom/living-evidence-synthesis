@@ -237,6 +237,8 @@ cvtNodes:
 
 ### 📊 Evidence
 
+#### Overall agreement patterns
+
 - [[sysrev/dgraph/evidence/EVD - CASP agreement varied widely across items|EVD E-F1 · CASP agreement varied widely across items]]
 
 > [!grounding]- Grounding screenshot: Table 4, p. 0
@@ -249,6 +251,10 @@ cvtNodes:
 > ![[shereefdeenPilotStudyGenerative2025-src-table4-p5.png]]
 
 - [[sysrev/dgraph/evidence/EVD - JBI agreement also varied across items|EVD E-F2 · JBI agreement also varied across items]]
+
+- [[sysrev/dgraph/evidence/EVD - Full checklist notes changed ratings little|EVD E-F44 · Full checklist notes changed ratings little]]
+
+#### CASP item agreement
 
 - [[sysrev/dgraph/evidence/EVD - High agreement on aims reflected uniform ratings|EVD E-F3 · High agreement on aims reflected uniform ratings]]
 
@@ -269,6 +275,8 @@ cvtNodes:
 
 - [[sysrev/dgraph/evidence/EVD - Both sides agreed on research value|EVD E-F12 · Both sides agreed on research value]]
 
+#### JBI item agreement
+
 - [[sysrev/dgraph/evidence/EVD - Worldview and methodology fit rarely matched|EVD E-F13 · Worldview and methodology fit rarely matched]]
 
 - [[sysrev/dgraph/evidence/EVD - Design and data collection fit matched closely|EVD E-F15 · Design and data collection fit matched closely]]
@@ -281,6 +289,10 @@ cvtNodes:
 
 - [[sysrev/dgraph/evidence/EVD - Ethical approval matched more often than kappa suggests|EVD E-F21 · Ethical approval matched more often than kappa suggests]]
 
+- [[sysrev/dgraph/evidence/EVD - Conclusion ratings nearly matched without adjusted agreement|EVD E-F43 · Conclusion ratings nearly matched without adjusted agreement]]
+
+#### CASP rating distributions
+
 - [[sysrev/dgraph/evidence/EVD - ChatGPT marked every study aim clear|EVD E-F24 · ChatGPT marked every study aim clear]]
 
 - [[sysrev/dgraph/evidence/EVD - ChatGPT more often endorsed the study design|EVD E-F26 · ChatGPT more often endorsed the study design]]
@@ -290,6 +302,8 @@ cvtNodes:
 - [[sysrev/dgraph/evidence/EVD - Equal ethics totals hid differences in ratings|EVD E-F30 · Equal ethics totals hid differences in ratings]]
 
 - [[sysrev/dgraph/evidence/EVD - Both sides marked every report valuable|EVD E-F33 · Both sides marked every report valuable]]
+
+#### JBI rating distributions
 
 - [[sysrev/dgraph/evidence/EVD - Reviewers and ChatGPT used different worldview ratings|EVD E-F34 · Reviewers and ChatGPT used different worldview ratings]]
 
@@ -309,10 +323,6 @@ cvtNodes:
 - [[sysrev/dgraph/evidence/EVD - Participant voice ratings had equal positive totals|EVD E-F41 · Participant voice ratings had equal positive totals]]
 
 - [[sysrev/dgraph/evidence/EVD - ChatGPT more often marked ethical approval present|EVD E-F42 · ChatGPT more often marked ethical approval present]]
-
-- [[sysrev/dgraph/evidence/EVD - Conclusion ratings nearly matched without adjusted agreement|EVD E-F43 · Conclusion ratings nearly matched without adjusted agreement]]
-
-- [[sysrev/dgraph/evidence/EVD - Full checklist notes changed ratings little|EVD E-F44 · Full checklist notes changed ratings little]]
 
 ### 💡 Claims
 

@@ -255,41 +255,23 @@ cvtNodes:
 
 ### 📊 Evidence
 
+#### Model performance
+
 - [[sysrev/dgraph/evidence/EVD - Direct judgments varied widely across models|EVD E-F1 · Direct judgments varied widely across models]]
 
 - [[sysrev/dgraph/evidence/EVD - Reasoning models tied for the lead|EVD E-F2 · Reasoning models tied for the lead]]
 
+#### Label difficulty
+
 - [[sysrev/dgraph/evidence/EVD - Contradictions were harder to detect than support|EVD E-F3 · Contradictions were harder to detect than support]]
 
-- **Top scores differed across scientific fields.** Primary evidence. The best macro F1 was 0.57 in physics, 0.72 in chemistry, and 0.77 in biology<span class="cite" data-cite="Table 6, p. 16">52</span>. The full extracted comparison is not yet confirmed by a human.
+- [[sysrev/dgraph/evidence/EVD - Merging labels did not eliminate missed cases|EVD E-F16 · Merging labels did not eliminate missed cases]]
 
-> [!grounding]- Grounding screenshot: Table 6, p. 16
-> **Caption:** Model performance on the claim verification task of MUSCICLAIMS by the scientific domain of the claims when prompted to simply generate the decision (D), and when asked to reason and then generating the decision (R→D).
->
-> **Source:** Lal et al. 2025, Table 6, p. 16.
->
-> ![[lalMuSciClaimsMultimodalScientific2025-src-table6-p16.png]]
+#### Panel selection
 
 - [[sysrev/dgraph/evidence/EVD - Picking panels first did not help|EVD E-F7 · Picking panels first did not help]]
 
 - [[sysrev/dgraph/evidence/EVD - Models selected too many irrelevant panels|EVD E-F8 · Models selected too many irrelevant panels]]
-
-- [[sysrev/dgraph/evidence/EVD - Even the best model misread figures|EVD E-F10 · Even the best model misread figures]]
-
-> [!grounding]- Grounding screenshot: Figure 3, p. 8
-> **Caption:** Model performance on BASICVISUALUN- DERSTANDING.
->
-> **Cited by:** E-F10
->
-> **Source:** Lal et al. 2025, Figure 3, p. 8.
->
-> ![[lalMuSciClaimsMultimodalScientific2025-src-figure3-p8.png]]
-
-- [[sysrev/dgraph/evidence/EVD - Captions alone sometimes beat both inputs|EVD E-F11 · Captions alone sometimes beat both inputs]]
-
-- **Models often kept their original judgment.** Primary evidence. When edits changed both the observation and inference, only direct-judgment InternVL3 changed any labels, at 50% versus 0% in the other settings<span class="cite" data-cite="Table 5, p. 8">53</span>. This test counted label changes, not whether the new label was correct. The full extracted comparison is not yet confirmed by a human.
-
-- [[sysrev/dgraph/evidence/EVD - Asking for reasoning helped some models|EVD E-F4 · Asking for reasoning helped some models]]
 
 - [[sysrev/dgraph/evidence/EVD - Correct panel hints improved claim judgments|EVD E-F9 · Correct panel hints improved claim judgments]]
 
@@ -302,17 +284,51 @@ cvtNodes:
 >
 > ![[lalMuSciClaimsMultimodalScientific2025-src-figure2-p7.png]]
 
+#### Error analysis
+
+- [[sysrev/dgraph/evidence/EVD - Even the best model misread figures|EVD E-F10 · Even the best model misread figures]]
+
+> [!grounding]- Grounding screenshot: Figure 3, p. 8
+> **Caption:** Model performance on BASICVISUALUN- DERSTANDING.
+>
+> **Cited by:** E-F10
+>
+> **Source:** Lal et al. 2025, Figure 3, p. 8.
+>
+> ![[lalMuSciClaimsMultimodalScientific2025-src-figure3-p8.png]]
+
 - [[sysrev/dgraph/evidence/EVD - Domain knowledge was the largest error category|EVD E-F14 · Domain knowledge was the largest error category]]
 
-- [[sysrev/dgraph/evidence/EVD - Merging labels did not eliminate missed cases|EVD E-F16 · Merging labels did not eliminate missed cases]]
+#### Input and prompting
+
+- [[sysrev/dgraph/evidence/EVD - Captions alone sometimes beat both inputs|EVD E-F11 · Captions alone sometimes beat both inputs]]
+
+- [[sysrev/dgraph/evidence/EVD - Asking for reasoning helped some models|EVD E-F4 · Asking for reasoning helped some models]]
+
+#### More findings
+
+- **Top scores differed across scientific fields.** Primary evidence. The best macro F1 was 0.57 in physics, 0.72 in chemistry, and 0.77 in biology<span class="cite" data-cite="Table 6, p. 16">52</span>. The full extracted comparison is not yet confirmed by a human.
+
+> [!grounding]- Grounding screenshot: Table 6, p. 16
+> **Caption:** Model performance on the claim verification task of MUSCICLAIMS by the scientific domain of the claims when prompted to simply generate the decision (D), and when asked to reason and then generating the decision (R→D).
+>
+> **Source:** Lal et al. 2025, Table 6, p. 16.
+>
+> ![[lalMuSciClaimsMultimodalScientific2025-src-table6-p16.png]]
+
+- **Models often kept their original judgment.** Primary evidence. When edits changed both the observation and inference, only direct-judgment InternVL3 changed any labels, at 50% versus 0% in the other settings<span class="cite" data-cite="Table 5, p. 8">53</span>. This test counted label changes, not whether the new label was correct. The full extracted comparison is not yet confirmed by a human.
 
 ### 💡 Claims
+
+#### Overall verification performance
 
 - [[sysrev/dgraph/claims/CLM - Most vision-language models struggle to verify scientific claims against figures without task-specific training|CLM C-C1a - Most vision-language models struggle to verify scientific claims against figures without task-specific training.]]
 
 - [[sysrev/dgraph/claims/CLM - Asking vision-language models to reason before verifying scientific claims yields at best modest gains|CLM C-C1b - Asking vision-language models to reason before verifying scientific claims yields at best modest gains.]]
 
 - [[sysrev/dgraph/claims/CLM - Vision-language models recognize supporting figure evidence more easily than contradicting or unrelated evidence|CLM C-C2 - Vision-language models recognize supporting figure evidence more easily than contradicting or unrelated evidence.]]
+
+#### Figure understanding failures
 
 - [[sysrev/dgraph/claims/CLM - Vision-language models often miss the figure panel they need to verify a scientific claim|CLM C-C3 - Vision-language models often miss the figure panel they need to verify a scientific claim.]]
 
@@ -322,20 +338,25 @@ cvtNodes:
 
 ### 🛑 Caveats
 
+#### Model coverage
+
 - [[sysrev/dgraph/caveats/CVT - Limited model coverage|CVT V-V1 - The model comparison covers only 12 vision-language models.]]
 
 - [[sysrev/dgraph/caveats/CVT - No task-specific training|CVT V-V2 - The study did not test models trained specifically for claim verification.]]
 
-- [[sysrev/dgraph/caveats/CVT - Captions only|CVT V-V3 - Models received figure captions but no other text from the research reports.]]
+- [[sysrev/dgraph/caveats/CVT - Narrow diagnostic coverage|CVT V-V6 - High API costs kept o3 and o4-mini out of the full diagnostic suite.]]
 
-- [[sysrev/dgraph/caveats/CVT - Limited review of model reasoning|CVT V-V4 - The study could not review model reasoning at scale because that requires expertise in narrow scientific subfields.]]
+#### Input and data scope
+
+- [[sysrev/dgraph/caveats/CVT - Captions only|CVT V-V3 - Models received figure captions but no other text from the research reports.]]
 
 - [[sysrev/dgraph/caveats/CVT - English only|CVT V-V5 - The benchmark used only English-language research reports.]]
 
-- [[sysrev/dgraph/caveats/CVT - Narrow diagnostic coverage|CVT V-V6 - High API costs kept o3 and o4-mini out of the full diagnostic suite.]]
+#### Annotation and review
+
+- [[sysrev/dgraph/caveats/CVT - Limited review of model reasoning|CVT V-V4 - The study could not review model reasoning at scale because that requires expertise in narrow scientific subfields.]]
 
 - [[sysrev/dgraph/caveats/CVT - Annotation expertise|CVT V-V7 - Graduate students with limited domain knowledge created the contradicted claims used as reference labels.]]
-
 
 ## Quality signals
 

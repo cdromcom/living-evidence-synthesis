@@ -129,11 +129,22 @@ Haiku 4.5 and GPT-6.1 Sol reviewed 58 clinical trial research reports for insert
 
 > [!info] Caveats applying to this evidence
 
+#### Task scope limits
+
 - [[sysrev/dgraph/caveats/CVT - Report text only|CVT V-V1 - Models saw only the trial reports, so they could not check underlying data, analysis code or undisclosed protocol deviations.]]: Performance on the recent subset does not establish that models can audit data or code
+
 - [[sysrev/dgraph/caveats/CVT - A narrow benchmark|CVT V-V3 - The benchmark tested predefined errors in randomized trial reports, not other study designs or other aspects of peer review.]]: The recent subset does not show whether detection carries over to other study designs
+
+#### Scoring validity
+
 - [[sysrev/dgraph/caveats/CVT - Historical comparison, no independent human validation|CVT V-V4 - Human reviews were historical, with no independent human check of the modified reports or model scores.]]: No human reviewers independently assessed the recent modified reports or model scores
-- [[sysrev/dgraph/caveats/CVT - Uneven model coverage|CVT V-V5 - The additional trial reports were prepared and checked by language-model agents, and only a subset of models reviewed them, once each.]]: The additional reports do not independently replicate the subset results for models that reviewed only the subset
+
 - [[sysrev/dgraph/caveats/CVT - Agreement does not rule out shared bias|CVT V-V6 - Model judges can agree while sharing biases, such as favoring reviews that resemble their own.]]: Shared scoring preferences could affect which detections received credit on the recent subset
+
+#### Data and contamination
+
+- [[sysrev/dgraph/caveats/CVT - Uneven model coverage|CVT V-V5 - The additional trial reports were prepared and checked by language-model agents, and only a subset of models reviewed them, once each.]]: The additional reports do not independently replicate the subset results for models that reviewed only the subset
+
 - [[sysrev/dgraph/caveats/CVT - Prior exposure remains possible|CVT V-V7 - Earlier summaries could expose models to trial findings even when the full reports appeared after their stated training cutoffs.]]: Recent publication dates do not guarantee that models had no prior knowledge of the trials
 
 ## Supports Claim(s)

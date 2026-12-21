@@ -257,9 +257,13 @@ cvtNodes:
 
 ### 📊 Evidence
 
+#### Checklist effects
+
 - [[sysrev/dgraph/evidence/EVD - Primary Checklists improved agreement with human ratings|EVD E-F1 · Primary: Checklists improved agreement with human ratings]]
 
 - [[sysrev/dgraph/evidence/EVD - Primary No checklist format clearly outperformed another|EVD E-F2 · Primary: No checklist format clearly outperformed another]]
+
+#### Model differences
 
 - [[sysrev/dgraph/evidence/EVD - Primary Models differed in what they detected|EVD E-F3 · Primary: Models differed in what they detected]]
 
@@ -267,11 +271,15 @@ cvtNodes:
 
 - [[sysrev/dgraph/evidence/EVD - Primary Model differences persisted in rehabilitation reviews|EVD E-F5 · Primary: Model differences persisted in rehabilitation reviews]]
 
+#### Judgment errors
+
 - [[sysrev/dgraph/evidence/EVD - Primary Abstract judgments matched human ratings less often|EVD E-F6 · Primary: Abstract judgments matched human ratings less often]]
 
 - [[sysrev/dgraph/evidence/EVD - Primary The model missed reported protocol amendments|EVD E-F7 · Primary: The model missed reported protocol amendments]]
 
 - [[sysrev/dgraph/evidence/EVD - Primary The model credited unreported methods|EVD E-F8 · Primary: The model credited unreported methods]]
+
+#### More findings
 
 - **Secondary: Prompt order made little difference in setup.** Against human PRISMA ratings, Claude Opus 4.1 scored 80.4% accuracy with the checklist first versus 79.6% with the manuscript first<span class="cite" data-cite="Section Parameter optimization, p. 4">47</span>. Specificity was 50.0% with the checklist first versus 56.9% with the manuscript first<span class="cite" data-cite="Section Parameter optimization, p. 4">48</span>.
 
@@ -285,9 +293,13 @@ cvtNodes:
 
 ### 💡 Claims
 
+#### Checklist format effects
+
 - [[sysrev/dgraph/claims/CLM - LLMs check reporting adherence more accurately with a structured checklist than with the report alone|CLM C-C1a - LLMs check reporting adherence more accurately with a structured checklist than with the report alone.]]
 
 - [[sysrev/dgraph/claims/CLM - LLMs check reporting adherence with similar accuracy across structured checklist formats|CLM C-C1b - LLMs check reporting adherence with similar accuracy across structured checklist formats.]]
+
+#### Errors and reviewer role
 
 - [[sysrev/dgraph/claims/CLM - LLMs differ in how well they detect reported and missing checklist items, even across clinical fields|CLM C-C2 - LLMs differ in how well they detect reported and missing checklist items, even across clinical fields.]]
 
@@ -299,18 +311,21 @@ cvtNodes:
 
 ### 🛑 Caveats
 
+#### Benchmark and workflow limits
+
 - [[sysrev/dgraph/caveats/CVT - Only two specialties|CVT V-V1 - The benchmark covered only emergency medicine and rehabilitation systematic reviews, so results may not generalize to other specialties.]]
 
 - [[sysrev/dgraph/caveats/CVT - Human ratings can be inconsistent|CVT V-V2 - Human reference labels may still contain inconsistencies that affect measured model performance.]]
+
+- [[sysrev/dgraph/caveats/CVT - The full workflow requires technical skills|CVT V-V6 - Running the benchmark workflow can be difficult for users without API or coding experience.]]
+
+#### Need for human oversight
 
 - [[sysrev/dgraph/caveats/CVT - Not reliable as a standalone check|CVT V-V3 - Model performance is not reliable enough to check PRISMA adherence without human oversight.]]
 
 - [[sysrev/dgraph/caveats/CVT - Wrongly credited items can hide omissions|CVT V-V4 - False positives make expert verification necessary before model judgments inform editorial or review decisions.]]
 
 - [[sysrev/dgraph/caveats/CVT - Item labels differ between text and table|CVT V-V5 - Models can miss reported data availability, funding and information sources, so reviewers should check those items carefully.]]
-
-- [[sysrev/dgraph/caveats/CVT - The full workflow requires technical skills|CVT V-V6 - Running the benchmark workflow can be difficult for users without API or coding experience.]]
-
 
 ## Quality signals
 

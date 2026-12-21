@@ -139,13 +139,26 @@ Claude-Sonnet-4.6 and GPT-4o mini appraised 10 pharmacoepidemiology research rep
 
 > [!info] Caveats applying to this evidence
 
+#### Sample and reference standard
+
 - [[sysrev/dgraph/caveats/CVT - Small, selected sample|CVT V-V1 - The 10 handpicked studies may not represent the range of pharmacoepidemiology research.]]: Overall accuracy may differ on a more representative set of reports
+
 - [[sysrev/dgraph/caveats/CVT - Judgment-based reference|CVT V-V2 - The reference ratings still involve expert judgment after independent review and third-party adjudication.]]: Overall accuracy measures agreement with expert ratings, not with an objective truth
+
+#### Model and input constraints
+
 - [[sysrev/dgraph/caveats/CVT - Limited report text|CVT V-V3 - The 50,000-character input limit may have hidden relevant methods from models appraising longer reports.]]: Missing text may have lowered overall accuracy on items that needed later methods details
+
 - [[sysrev/dgraph/caveats/CVT - Model versions change|CVT V-V4 - The benchmark applies to the model versions tested, which developers may update or replace.]]: Overall accuracy may change when developers update the models
+
+#### Evaluation scope and scoring
+
 - [[sysrev/dgraph/caveats/CVT - Explanations were not checked|CVT V-V5 - The benchmark checked final bias ratings, not whether the models' explanations were valid or coherent.]]: A matching rating does not show that the model reached it for the right reason
+
 - [[sysrev/dgraph/caveats/CVT - Repeatability is unknown|CVT V-V6 - The benchmark did not test whether models gave the same answers when run again with identical prompts.]]: Overall accuracy may differ when the same model repeats the appraisal
+
 - [[sysrev/dgraph/caveats/CVT - All mismatches counted equally|CVT V-V7 - Scoring penalized every mismatch equally, even when one rating was closer to the expert judgment than another.]]: Accuracy counts a near miss the same as a directly opposing judgment
+
 - [[sysrev/dgraph/caveats/CVT - Prompt effects were not isolated|CVT V-V8 - The benchmark did not test what changed when parts of the three-layer prompt were altered or removed.]]: Overall accuracy may depend on the prompt structure used in the benchmark
 
 ## Supports Claim(s)

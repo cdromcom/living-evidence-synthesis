@@ -131,13 +131,26 @@ GROK-4 and GROK-4.2 FNR appraised 10 pharmacoepidemiology research reports with 
 
 > [!info] Caveats applying to this evidence
 
+#### Study and reference data
+
 - [[sysrev/dgraph/caveats/CVT - Small, selected sample|CVT V-V1 - The 10 handpicked studies may not represent the range of pharmacoepidemiology research.]]: Other reports may pose appraisal problems not represented in this sample
+
 - [[sysrev/dgraph/caveats/CVT - Judgment-based reference|CVT V-V2 - The reference ratings still involve expert judgment after independent review and third-party adjudication.]]: Some mismatches may reflect judgment calls rather than clear errors
+
 - [[sysrev/dgraph/caveats/CVT - Limited report text|CVT V-V3 - The 50,000-character input limit may have hidden relevant methods from models appraising longer reports.]]: Some items may have been harder to assess because relevant text fell beyond the cutoff
+
+#### Model versions and repeatability
+
 - [[sysrev/dgraph/caveats/CVT - Model versions change|CVT V-V4 - The benchmark applies to the model versions tested, which developers may update or replace.]]: Updated models may handle these appraisal judgments differently
-- [[sysrev/dgraph/caveats/CVT - Explanations were not checked|CVT V-V5 - The benchmark checked final bias ratings, not whether the models' explanations were valid or coherent.]]: The appraisal labels do not establish whether the explanations are coherent
+
 - [[sysrev/dgraph/caveats/CVT - Repeatability is unknown|CVT V-V6 - The benchmark did not test whether models gave the same answers when run again with identical prompts.]]: The model may judge the same appraisal item differently on another run
+
+#### Evaluation design scope
+
+- [[sysrev/dgraph/caveats/CVT - Explanations were not checked|CVT V-V5 - The benchmark checked final bias ratings, not whether the models' explanations were valid or coherent.]]: The appraisal labels do not establish whether the explanations are coherent
+
 - [[sysrev/dgraph/caveats/CVT - All mismatches counted equally|CVT V-V7 - Scoring penalized every mismatch equally, even when one rating was closer to the expert judgment than another.]]: A model can score poorly without making the most consequential kinds of mistakes
+
 - [[sysrev/dgraph/caveats/CVT - Prompt effects were not isolated|CVT V-V8 - The benchmark did not test what changed when parts of the three-layer prompt were altered or removed.]]: Appraisal performance under alternative instructions remains unknown
 
 ## Refutes Claim(s)

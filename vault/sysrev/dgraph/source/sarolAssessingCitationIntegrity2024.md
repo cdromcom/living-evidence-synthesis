@@ -211,6 +211,8 @@ cvtNodes:
 
 ### 📊 Evidence
 
+#### Context selection
+
 - [[sysrev/dgraph/evidence/EVD - The citation sentence beat the trained selector|EVD E-F1 · The citation sentence beat the trained selector]]
 
 > [!grounding]- Grounding screenshot: Table 2, p. 5
@@ -223,6 +225,8 @@ cvtNodes:
 > ![[sarolAssessingCitationIntegrity2024-src-table2-p5.png]]
 
 - [[sysrev/dgraph/evidence/EVD - Prompting did not improve context selection|EVD E-F2 · Prompting did not improve context selection]]
+
+#### Evidence retrieval effects
 
 - [[sysrev/dgraph/evidence/EVD - Longer queries retrieved slightly more evidence|EVD E-F3 · Longer queries retrieved slightly more evidence]]
 
@@ -248,13 +252,17 @@ cvtNodes:
 
 - [[sysrev/dgraph/evidence/EVD - Other evidence setups did not improve MultiVerS|EVD E-F5 · Other evidence setups did not improve MultiVerS]]
 
+- [[sysrev/dgraph/evidence/EVD - Human-selected evidence improved classification more than context|EVD E-F8 · Human-selected evidence improved classification more than context]]
+
+- [[sysrev/dgraph/evidence/EVD - Finding annotated evidence went with more correct predictions|EVD E-F9 · Finding annotated evidence went with more correct predictions]]
+
+#### LLM error detection
+
 - [[sysrev/dgraph/evidence/EVD - GPT-4 scored higher overall but missed errors|EVD E-F6 · GPT-4 scored higher overall but missed errors]]
 
 - [[sysrev/dgraph/evidence/EVD - The smaller prompted model rarely detected errors|EVD E-F7 · The smaller prompted model rarely detected errors]]
 
-- [[sysrev/dgraph/evidence/EVD - Human-selected evidence improved classification more than context|EVD E-F8 · Human-selected evidence improved classification more than context]]
-
-- [[sysrev/dgraph/evidence/EVD - Finding annotated evidence went with more correct predictions|EVD E-F9 · Finding annotated evidence went with more correct predictions]]
+#### Annotation and data
 
 - [[sysrev/dgraph/evidence/EVD - Annotators agreed more on context than accuracy|EVD E-F10 · Annotators agreed more on context than accuracy]]
 
@@ -268,11 +276,15 @@ cvtNodes:
 
 ### 🛑 Caveats
 
+#### Annotation and data scope
+
 - [[sysrev/dgraph/caveats/CVT - Limited agreement on the benchmark|CVT V-V1 - Annotators without topic-specific expertise achieved only fair agreement on which sentences counted as evidence and whether citations were accurate.]]
 
 - [[sysrev/dgraph/caveats/CVT - Citation importance was not assessed|CVT V-V2 - The study did not distinguish citations that mattered to the citing report from those included in passing.]]
 
 - [[sysrev/dgraph/caveats/CVT - Some evidence sources were excluded|CVT V-V3 - The study excluded citations whose relevant evidence appeared in tables, figures, or supplementary material.]]
+
+#### Model evaluation limits
 
 - [[sysrev/dgraph/caveats/CVT - The model labels were broad|CVT V-V4 - The model evaluation used only three broad classes rather than testing whether models could distinguish specific citation errors.]]
 

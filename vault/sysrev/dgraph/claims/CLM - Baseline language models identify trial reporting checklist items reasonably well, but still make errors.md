@@ -86,15 +86,30 @@ Baseline language models identify trial reporting checklist items reasonably wel
 
 > [!info] EVDs from the cited paper (drafted from the paper; verify before citing)
 
+#### Sentence-level classification
+
 - [[sysrev/dgraph/evidence/EVD - Sentence classifier performed better on pooled labels|EVD E-F1 · Sentence classifier performed better on pooled labels]]: The sentence recognition result contributes to the overall assessment of checklist item detection
+
 - [[sysrev/dgraph/evidence/EVD - Protocol sentences showed uneven checklist detection|EVD E-F2 · Protocol sentences showed uneven checklist detection]]: The sentence recognition result contributes to the overall assessment of checklist item detection
+
 - [[sysrev/dgraph/evidence/EVD - Results sentences scored above the prior benchmark|EVD E-F3 · Results sentences scored above the prior benchmark]]: The sentence recognition result contributes to the overall assessment of checklist item detection
+
+#### Article-level classification
+
 - [[sysrev/dgraph/evidence/EVD - Whole articles scored higher than individual sentences|EVD E-F4 · Whole articles scored higher than individual sentences]]: The article recognition result shows how well the baseline detects checklist items in whole reports
+
 - [[sysrev/dgraph/evidence/EVD - Whole protocols showed stronger checklist item detection|EVD E-F5 · Whole protocols showed stronger checklist item detection]]: The article recognition result shows how well the baseline detects checklist items in whole reports
+
 - [[sysrev/dgraph/evidence/EVD - Whole results reports scored above prior work|EVD E-F6 · Whole results reports scored above prior work]]: The article recognition result shows how well the baseline detects checklist items in whole reports
+
+#### Term extraction
+
 - [[sysrev/dgraph/evidence/EVD - Baseline term extraction scored higher with overlap|EVD E-F7 · Baseline term extraction scored higher with overlap]]: The term extraction result shows how well the baseline finds specific mentions of checklist items
+
 - [[sysrev/dgraph/evidence/EVD - Document structure raised term extraction F1|EVD E-F8 · Document structure raised term extraction F1]]: The term extraction result shows how well the baseline finds specific mentions of checklist items
+
 - [[sysrev/dgraph/evidence/EVD - Known positive sentences improved baseline extraction scores|EVD E-F9 · Known positive sentences improved baseline extraction scores]]: The term extraction result shows how well a tested model finds specific mentions of checklist items
+
 - [[sysrev/dgraph/evidence/EVD - Enhanced extraction improved on known positive sentences|EVD E-F10 · Enhanced extraction improved on known positive sentences]]: The term extraction result shows how well a tested model finds specific mentions of checklist items
 
 ### Supports Question(s)
@@ -106,13 +121,18 @@ Baseline language models identify trial reporting checklist items reasonably wel
 
 > [!info] Caveats that apply to the evidence under this claim
 
+#### Corpus coverage
+
 - [[sysrev/dgraph/caveats/CVT - Source coverage|CVT V-V1 - PubMed Central trial publications may not represent all randomized trial publications.]]
-- [[sysrev/dgraph/caveats/CVT - Rare checklist items|CVT V-V2 - Rarely reported checklist items had few examples in the corpus, which can limit model performance on those labels.]]
-- [[sysrev/dgraph/caveats/CVT - Presence, not adherence|CVT V-V3 - The corpus marks text related to reporting checklist items but does not judge whether reports follow the recommendations.]]
+
 - [[sysrev/dgraph/caveats/CVT - Trial design|CVT V-V4 - The corpus covers parallel-group intervention effectiveness trials, not trial designs that need reporting guideline extensions.]]
-- [[sysrev/dgraph/caveats/CVT - No external validation|CVT V-V5 - The authors tested the models only on their own curated test set, without external validation.]]
-- [[sysrev/dgraph/caveats/CVT - Discontinuous terms|CVT V-V6 - The term extraction benchmark excluded annotations whose words did not form a continuous span.]]
+
+#### Annotation scope and process
+
+- [[sysrev/dgraph/caveats/CVT - Presence, not adherence|CVT V-V3 - The corpus marks text related to reporting checklist items but does not judge whether reports follow the recommendations.]]
+
 - [[sysrev/dgraph/caveats/CVT - Single annotation after reconciliation|CVT V-V7 - After the initial double annotation, only one expert labeled each remaining protocol and results pair.]]
+
 - [[sysrev/dgraph/caveats/CVT - Selected checklist items|CVT V-V8 - The annotations omitted some broad, subjective, or rarely reported guideline items.]]
 
 
@@ -135,6 +155,14 @@ Baseline language models identify trial reporting checklist items reasonably wel
 >
 > **Role:** extracted and drafted this node from the PDF · **Sections:** all · **Checked by:** not yet human-checked
 > Run 2026-12-05_o4-h1b (`pipeline/runs/<run>/`: `calls.jsonl`, `responses/`) · [[pipeline/provenance/AI-disclosure|full AI disclosure (GAMER)]]
+
+#### Model evaluation limits
+
+- [[sysrev/dgraph/caveats/CVT - Rare checklist items|CVT V-V2 - Rarely reported checklist items had few examples in the corpus, which can limit model performance on those labels.]]
+
+- [[sysrev/dgraph/caveats/CVT - No external validation|CVT V-V5 - The authors tested the models only on their own curated test set, without external validation.]]
+
+- [[sysrev/dgraph/caveats/CVT - Discontinuous terms|CVT V-V6 - The term extraction benchmark excluded annotations whose words did not form a continuous span.]]
 
 <!-- properties-table -->
 <details class="provenance-quiet">

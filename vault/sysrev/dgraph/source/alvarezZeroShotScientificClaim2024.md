@@ -220,31 +220,41 @@ cvtNodes:
 
 ### 📊 Evidence
 
+#### Zero-shot versus few-shot
+
 - [[sysrev/dgraph/evidence/EVD - Primary Zero-shot leads three-way citation verification|EVD E-F1 · Primary: Zero-shot leads three-way citation verification]]
 
 - [[sysrev/dgraph/evidence/EVD - Primary Citation examples lower citation verification scores|EVD E-F2 · Primary: Citation examples lower citation verification scores]]
-
-- **Primary: The smaller model scores lower.** On three-way SCitance verification, zero-shot GPT-3.5 scored 44.2 micro-F1 and 34.5 macro-F1, below zero-shot GPT-4 on both measures<span class="cite" data-cite="Table 2, p. 271">41</span>. With examples, GPT-3.5 scored 43.7 micro-F1 and 36.5 macro-F1, lowering micro-F1 but raising macro-F1 compared with its zero-shot prompt<span class="cite" data-cite="Table 2, p. 271">42</span>.
 
 - [[sysrev/dgraph/evidence/EVD - Primary Citation examples improve SciFact claim verification|EVD E-F6 · Primary: Citation examples improve SciFact claim verification]]
 
 - [[sysrev/dgraph/evidence/EVD - Primary Expert-written examples score slightly higher|EVD E-F7 · Primary: Expert-written examples score slightly higher]]
 
-- **Primary: Both example types improve smaller-model scores.** On SciFact, GPT-3.5 scored 35.0 F1 without examples, 39.0 with citation examples, and 39.9 with expert-written examples<span class="cite" data-cite="Table 3, p. 272">43</span>.
+#### Supervised baseline comparison
 
 - [[sysrev/dgraph/evidence/EVD - Secondary Supervised baseline trails on micro-F1|EVD E-F5 · Secondary: Supervised baseline trails on micro-F1]]
 
 - [[sysrev/dgraph/evidence/EVD - Secondary Supervised baseline leads on SciFact|EVD E-F12 · Secondary: Supervised baseline leads on SciFact]]
 
+#### Binary task results
+
 - [[sysrev/dgraph/evidence/EVD - Secondary Zero-shot scores rise on the binary task|EVD E-F13 · Secondary: Zero-shot scores rise on the binary task]]
 
 - [[sysrev/dgraph/evidence/EVD - Secondary Few-shot scores also rise without uncertain cases|EVD E-F14 · Secondary: Few-shot scores also rise without uncertain cases]]
+
+#### Ablations and diagnostics
 
 - [[sysrev/dgraph/evidence/EVD - Secondary Withholding abstracts lowers zero-shot scores|EVD E-F15 · Secondary: Withholding abstracts lowers zero-shot scores]]
 
 - [[sysrev/dgraph/evidence/EVD - Secondary Withholding abstracts lowers few-shot scores|EVD E-F16 · Secondary: Withholding abstracts lowers few-shot scores]]
 
 - [[sysrev/dgraph/evidence/EVD - Secondary Perplexity does not distinguish generated negations|EVD E-F17 · Secondary: Perplexity does not distinguish generated negations]]
+
+#### More findings
+
+- **Primary: The smaller model scores lower.** On three-way SCitance verification, zero-shot GPT-3.5 scored 44.2 micro-F1 and 34.5 macro-F1, below zero-shot GPT-4 on both measures<span class="cite" data-cite="Table 2, p. 271">41</span>. With examples, GPT-3.5 scored 43.7 micro-F1 and 36.5 macro-F1, lowering micro-F1 but raising macro-F1 compared with its zero-shot prompt<span class="cite" data-cite="Table 2, p. 271">42</span>.
+
+- **Primary: Both example types improve smaller-model scores.** On SciFact, GPT-3.5 scored 35.0 F1 without examples, 39.0 with citation examples, and 39.9 with expert-written examples<span class="cite" data-cite="Table 3, p. 272">43</span>.
 
 ### 💡 Claims
 
@@ -258,18 +268,23 @@ cvtNodes:
 
 ### 🛑 Caveats
 
+#### Prompt-related errors
+
 - [[sysrev/dgraph/caveats/CVT - Prompt wording matters|CVT V-V1 - Small changes to prompt wording could substantially change verification performance.]]
 
 - [[sysrev/dgraph/caveats/CVT - Complex sentences remain difficult|CVT V-V2 - Even the best prompts did not prevent errors on some naturally occurring citation sentences with complex structure.]]
+
+#### Limited evaluation scope
 
 - [[sysrev/dgraph/caveats/CVT - Explanations went unevaluated|CVT V-V4 - The study did not assess whether models could explain their claim verification decisions.]]
 
 - [[sysrev/dgraph/caveats/CVT - One biomedical data source|CVT V-V5 - The study tested verification only on biomedical material from SciFact and its derived citation dataset.]]
 
+#### Dataset and baseline issues
+
 - [[sysrev/dgraph/caveats/CVT - The negation generator was retired|CVT V-V6 - The retirement of text-davinci-003 makes the SCitance negation generation step harder to reproduce.]]
 
 - [[sysrev/dgraph/caveats/CVT - The supervised baseline saw different inputs at training|CVT V-V7 - MultiVerS was trained on single claims paired with abstracts but tested on citation sentences in SCitance.]]
-
 
 ## Quality signals
 

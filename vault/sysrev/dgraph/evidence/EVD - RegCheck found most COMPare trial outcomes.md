@@ -121,11 +121,20 @@ gpt-5.1-2025-11-13 in bespoke RegCheck extracted outcomes from 59 clinical trial
 
 > [!info] Caveats applying to this evidence
 
-- [[sysrev/dgraph/caveats/CVT - Provisional results|CVT V-V1 - The results come from an unreviewed working paper and may change.]]: The extraction benchmark is provisional
+#### Benchmark sample limits
+
 - [[sysrev/dgraph/caveats/CVT - Older trials|CVT V-V5 - The benchmark used decade-old trials that may not reflect current reporting practices.]]: Current trial documents may present outcomes differently, limiting transfer of the extraction result
+
 - [[sysrev/dgraph/caveats/CVT - Earlier reporting guidance|CVT V-V6 - The benchmark used CONSORT 2010 rather than the current reporting guidance.]]: The extracted outcome set reflects a benchmark built for the older guidance
+
 - [[sysrev/dgraph/caveats/CVT - Narrow journal sample|CVT V-V7 - Trials from a small set of high-impact general medical journals may not represent the wider trial literature.]]: Outcome extraction was not benchmarked across the wider range of trial reports
+
+#### Status and scope
+
+- [[sysrev/dgraph/caveats/CVT - Provisional results|CVT V-V1 - The results come from an unreviewed working paper and may change.]]: The extraction benchmark is provisional
+
 - [[sysrev/dgraph/caveats/CVT - Specific model setup|CVT V-V8 - The findings apply to the tested GPT-5.1 workflow at high reasoning effort, not to other setups.]]: Other models or settings may extract a different share of outcomes
+
 - [[sysrev/dgraph/caveats/CVT - Human review remains necessary|CVT V-V10 - The benchmark does not establish that automated outcome checks can replace human judgment in editorial review.]]: Finding trial outcomes does not establish that editorial judgment can be delegated
 
 ## Supports Claim(s)

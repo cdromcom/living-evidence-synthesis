@@ -222,6 +222,8 @@ cvtNodes:
 
 ### 📊 Evidence
 
+#### Fine-tuned model context
+
 - [[sysrev/dgraph/evidence/EVD - Section headings and nearby sentences helped|EVD E-F7 · Section headings and nearby sentences helped]]
 
 > [!grounding]- Grounding screenshot: Table 2, p. 13
@@ -235,17 +237,23 @@ cvtNodes:
 
 - [[sysrev/dgraph/evidence/EVD - BioGPT trailed PubMedBERT with nearby sentences|EVD E-F8 · BioGPT trailed PubMedBERT with nearby sentences]]
 
+#### GPT-4 prompting effects
+
 - [[sysrev/dgraph/evidence/EVD - GPT-4 scored lower without demonstration examples|EVD E-F9 · GPT-4 scored lower without demonstration examples]]
 
 - [[sysrev/dgraph/evidence/EVD - One-shot prompting reduced GPT-4 sentence scores|EVD E-F10 · One-shot prompting reduced GPT-4 sentence scores]]
 
 - [[sysrev/dgraph/evidence/EVD - Five-shot prompting reduced GPT-4 scores further|EVD E-F11 · Five-shot prompting reduced GPT-4 scores further]]
 
+#### Variation by task level
+
 - [[sysrev/dgraph/evidence/EVD - Sentence detection varied sharply across checklist items|EVD E-F12 · Sentence detection varied sharply across checklist items]]
 
 - [[sysrev/dgraph/evidence/EVD - Whole-report detection scored higher than sentence detection|EVD E-F14 · Whole-report detection scored higher than sentence detection]]
 
 - [[sysrev/dgraph/evidence/EVD - Simple rules matched title and abstract labels|EVD E-F15 · Simple rules matched title and abstract labels]]
+
+#### More findings
 
 - **Synthetic examples did not significantly improve classification.** Primary evidence. Against human sentence labels, UMLS-EDA gave the sentence-only baseline its largest micro-F1 gain, from 0.64 to 0.66<span class="cite" data-cite="Table 3, p. 15">2</span>. With headings and context, micro-F1 stayed at 0.71 with either GPT-4 augmentation method, either rule-based method, or no augmentation<span class="cite" data-cite="Table 3, p. 15">3</span>. UMLS-EDA raised the context model’s macro-F1 from 0.64 to 0.66, but this finding is not yet confirmed by a human<span class="cite" data-cite="Table 3, p. 15">4</span>.
 
@@ -279,18 +287,21 @@ cvtNodes:
 
 ### 🛑 Caveats
 
+#### Data and task scope
+
 - [[sysrev/dgraph/caveats/CVT - Few examples of rare items|CVT V-V1 - The small training set contained few examples of infrequently reported checklist items.]]
 
-- [[sysrev/dgraph/caveats/CVT - Few prompting strategies tested|CVT V-V2 - The study tested few prompting strategies for generative models.]]
-
 - [[sysrev/dgraph/caveats/CVT - Detection is not an adherence check|CVT V-V3 - The models detected whether reports mentioned checklist items, not whether the reporting or methods were adequate.]]
+
+- [[sysrev/dgraph/caveats/CVT - Some human labels were harder to distinguish|CVT V-V7 - Human annotators agreed less on closely related checklist items, making those labels a less certain reference.]]
+
+#### Limited model testing
+
+- [[sysrev/dgraph/caveats/CVT - Few prompting strategies tested|CVT V-V2 - The study tested few prompting strategies for generative models.]]
 
 - [[sysrev/dgraph/caveats/CVT - Different evaluation samples|CVT V-V4 - The study tested GPT-4 in-context learning on only 10 randomly sampled trial reports rather than the full corpus.]]
 
 - [[sysrev/dgraph/caveats/CVT - BioGPT had less sentence context|CVT V-V5 - BioGPT saw only the target sentence during fine-tuning, without the surrounding text that could help it classify the sentence.]]
-
-- [[sysrev/dgraph/caveats/CVT - Some human labels were harder to distinguish|CVT V-V7 - Human annotators agreed less on closely related checklist items, making those labels a less certain reference.]]
-
 
 ## Quality signals
 

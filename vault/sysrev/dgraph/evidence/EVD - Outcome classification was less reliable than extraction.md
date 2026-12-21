@@ -120,14 +120,27 @@ gpt-5.1-2025-11-13 in bespoke RegCheck classified shared clinical trial outcomes
 
 > [!info] Caveats applying to this evidence
 
+#### Publication status
+
 - [[sysrev/dgraph/caveats/CVT - Provisional results|CVT V-V1 - The results come from an unreviewed working paper and may change.]]: The overall classification benchmark is provisional
-- [[sysrev/dgraph/caveats/CVT - Not an end-to-end accuracy score|CVT V-V3 - Downstream accuracy benchmarks excluded outcomes that had already failed an earlier workflow step.]]: Overall classification accuracy excludes outcomes not found by both the workflow and human reviewers
-- [[sysrev/dgraph/caveats/CVT - Document parsing was uneven|CVT V-V4 - The workflow did not reliably read some trial protocols and could not read one Letter-format report.]]: Overall classification accuracy includes the effects of failures to read source documents
-- [[sysrev/dgraph/caveats/CVT - Older trials|CVT V-V5 - The benchmark used decade-old trials that may not reflect current reporting practices.]]: Current reporting practices may affect how easily outcome categories can be assigned
-- [[sysrev/dgraph/caveats/CVT - Earlier reporting guidance|CVT V-V6 - The benchmark used CONSORT 2010 rather than the current reporting guidance.]]: The outcome labels were evaluated in an audit designed around the older guidance
-- [[sysrev/dgraph/caveats/CVT - Narrow journal sample|CVT V-V7 - Trials from a small set of high-impact general medical journals may not represent the wider trial literature.]]: Classification accuracy may not transfer to reports from other journals
-- [[sysrev/dgraph/caveats/CVT - Specific model setup|CVT V-V8 - The findings apply to the tested GPT-5.1 workflow at high reasoning effort, not to other setups.]]: The classification estimate does not establish performance for other models or settings
+
 - [[sysrev/dgraph/caveats/CVT - Human review remains necessary|CVT V-V10 - The benchmark does not establish that automated outcome checks can replace human judgment in editorial review.]]: Correctly classifying outcomes does not establish that human oversight is unnecessary
+
+#### Workflow technical limits
+
+- [[sysrev/dgraph/caveats/CVT - Not an end-to-end accuracy score|CVT V-V3 - Downstream accuracy benchmarks excluded outcomes that had already failed an earlier workflow step.]]: Overall classification accuracy excludes outcomes not found by both the workflow and human reviewers
+
+- [[sysrev/dgraph/caveats/CVT - Document parsing was uneven|CVT V-V4 - The workflow did not reliably read some trial protocols and could not read one Letter-format report.]]: Overall classification accuracy includes the effects of failures to read source documents
+
+- [[sysrev/dgraph/caveats/CVT - Specific model setup|CVT V-V8 - The findings apply to the tested GPT-5.1 workflow at high reasoning effort, not to other setups.]]: The classification estimate does not establish performance for other models or settings
+
+#### Benchmark representativeness
+
+- [[sysrev/dgraph/caveats/CVT - Older trials|CVT V-V5 - The benchmark used decade-old trials that may not reflect current reporting practices.]]: Current reporting practices may affect how easily outcome categories can be assigned
+
+- [[sysrev/dgraph/caveats/CVT - Earlier reporting guidance|CVT V-V6 - The benchmark used CONSORT 2010 rather than the current reporting guidance.]]: The outcome labels were evaluated in an audit designed around the older guidance
+
+- [[sysrev/dgraph/caveats/CVT - Narrow journal sample|CVT V-V7 - Trials from a small set of high-impact general medical journals may not represent the wider trial literature.]]: Classification accuracy may not transfer to reports from other journals
 
 ## Supports Claim(s)
 

@@ -151,17 +151,35 @@ ChatGPT-4 appraised 13 orthopedic trials from KSSTA and the Journal of Experimen
 
 > [!info] Caveats applying to this evidence
 
+#### Model judgment errors
+
 - [[sysrev/dgraph/caveats/CVT - Whole-trial ratings can miss outcome differences|CVT V-V1 - Both models tended to judge risk of bias for whole trials rather than for individual outcomes as the revised checklist required.]]: The deviation rate reflects ratings that did not consistently follow the outcome-level framework
+
 - [[sysrev/dgraph/caveats/CVT - Evidence scattered across reports was harder to use|CVT V-V2 - The models sometimes missed or misread trial methods described indirectly or scattered across the report.]]: The deviation rate depends in part on whether the model recognized scattered or indirect evidence
-- [[sysrev/dgraph/caveats/CVT - Matching ratings can be hard to audit|CVT V-V3 - The models' underlying reasoning was often inaccessible, making individual risk-of-bias judgments hard to audit.]]: A match with the expert does not show whether the model reached its judgment for the right reason
-- [[sysrev/dgraph/caveats/CVT - Reviewers may accept model ratings without checking|CVT V-V4 - Reviewers may accept AI risk-of-bias judgments without checking them against expert judgment.]]: Users may accept model judgments even on criteria where the model differed from the expert
-- [[sysrev/dgraph/caveats/CVT - The sample was narrow|CVT V-V5 - The small sample of orthopedic randomized trials limits how well the results generalize to other medical fields.]]: The model's deviation rate may change with reporting practices in other fields
-- [[sysrev/dgraph/caveats/CVT - The reasoning setup is unclear|CVT V-V6 - The study's deep-reasoning setup may not reflect how the models perform in other configurations.]]: The model's deviation rate applies to the reasoning setup tested
-- [[sysrev/dgraph/caveats/CVT - One expert is not a consensus benchmark|CVT V-V7 - The benchmark used a single expert's judgments rather than a consensus or an adjudicated reference.]]: The deviation rate measures disagreement with one expert, not necessarily error
-- [[sysrev/dgraph/caveats/CVT - The study did not measure workflow effects|CVT V-V8 - The study did not measure workflow outcomes such as appraisal time, resource use or user satisfaction.]]: The deviation rate does not show the time or resources required to use the model
-- [[sysrev/dgraph/caveats/CVT - The results apply to the versions tested|CVT V-V9 - The findings reflect the model versions tested and may not hold as AI systems change.]]: The deviation rate applies to the version tested
-- [[sysrev/dgraph/caveats/CVT - The study did not test repeatability|CVT V-V10 - Each model rated each report only once, so the study could not assess run-to-run reproducibility.]]: The deviation rate does not show whether the same model would give the same ratings again
+
 - [[sysrev/dgraph/caveats/CVT - Naming the right checklist is not enough|CVT V-V11 - The models' claims that they used the revised checklist did not verify that they applied it correctly.]]: The model's self-report does not confirm that it used the checklist as intended
+
+#### Transparency and oversight
+
+- [[sysrev/dgraph/caveats/CVT - Matching ratings can be hard to audit|CVT V-V3 - The models' underlying reasoning was often inaccessible, making individual risk-of-bias judgments hard to audit.]]: A match with the expert does not show whether the model reached its judgment for the right reason
+
+- [[sysrev/dgraph/caveats/CVT - Reviewers may accept model ratings without checking|CVT V-V4 - Reviewers may accept AI risk-of-bias judgments without checking them against expert judgment.]]: Users may accept model judgments even on criteria where the model differed from the expert
+
+#### Limited generalizability
+
+- [[sysrev/dgraph/caveats/CVT - The sample was narrow|CVT V-V5 - The small sample of orthopedic randomized trials limits how well the results generalize to other medical fields.]]: The model's deviation rate may change with reporting practices in other fields
+
+- [[sysrev/dgraph/caveats/CVT - The reasoning setup is unclear|CVT V-V6 - The study's deep-reasoning setup may not reflect how the models perform in other configurations.]]: The model's deviation rate applies to the reasoning setup tested
+
+- [[sysrev/dgraph/caveats/CVT - The results apply to the versions tested|CVT V-V9 - The findings reflect the model versions tested and may not hold as AI systems change.]]: The deviation rate applies to the version tested
+
+#### Study design gaps
+
+- [[sysrev/dgraph/caveats/CVT - One expert is not a consensus benchmark|CVT V-V7 - The benchmark used a single expert's judgments rather than a consensus or an adjudicated reference.]]: The deviation rate measures disagreement with one expert, not necessarily error
+
+- [[sysrev/dgraph/caveats/CVT - The study did not measure workflow effects|CVT V-V8 - The study did not measure workflow outcomes such as appraisal time, resource use or user satisfaction.]]: The deviation rate does not show the time or resources required to use the model
+
+- [[sysrev/dgraph/caveats/CVT - The study did not test repeatability|CVT V-V10 - Each model rated each report only once, so the study could not assess run-to-run reproducibility.]]: The deviation rate does not show whether the same model would give the same ratings again
 
 ## Supports Claim(s)
 

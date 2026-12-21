@@ -136,13 +136,26 @@ Grok 3 rated overall RoB 2 in 100 trials from medical meta-analyses and showed l
 
 > [!info] Caveats applying to this evidence
 
+#### Reference and metric issues
+
 - [[sysrev/dgraph/caveats/CVT - Published ratings are not error-free|CVT V-V1 - Published expert ratings may contain errors, so disagreement with them does not always mean the model is wrong.]]: Disagreement with the published contextual ratings is not conclusive evidence of model error
-- [[sysrev/dgraph/caveats/CVT - Trials were not randomly selected|CVT V-V2 - Selecting trials alphabetically and chronologically rather than at random may limit how well the results generalize.]]: Contextual-tool agreement reflects trials chosen by order rather than by random sampling
-- [[sysrev/dgraph/caveats/CVT - No specialty or publication-date comparisons|CVT V-V3 - Too few trials per subgroup prevented comparisons by clinical specialty or publication date.]]: Contextual-tool agreement was not compared across specialties or dates
-- [[sysrev/dgraph/caveats/CVT - Ratings may cluster by review|CVT V-V4 - Trials came from few reviews, so expert ratings for trials in the same review may be correlated.]]: The precision of the contextual-tool estimate depends on how strongly ratings cluster within meta-analyses
+
 - [[sysrev/dgraph/caveats/CVT - Category imbalance affects kappa|CVT V-V5 - When one rating dominates, kappa can make disagreement on contextual bias assessments look worse than it is.]]: Kappa should be read in light of how unevenly trials were distributed across ratings
+
+#### Trial sampling
+
+- [[sysrev/dgraph/caveats/CVT - Trials were not randomly selected|CVT V-V2 - Selecting trials alphabetically and chronologically rather than at random may limit how well the results generalize.]]: Contextual-tool agreement reflects trials chosen by order rather than by random sampling
+
+- [[sysrev/dgraph/caveats/CVT - No specialty or publication-date comparisons|CVT V-V3 - Too few trials per subgroup prevented comparisons by clinical specialty or publication date.]]: Contextual-tool agreement was not compared across specialties or dates
+
+- [[sysrev/dgraph/caveats/CVT - Ratings may cluster by review|CVT V-V4 - Trials came from few reviews, so expert ratings for trials in the same review may be correlated.]]: The precision of the contextual-tool estimate depends on how strongly ratings cluster within meta-analyses
+
+#### Model-related limits
+
 - [[sysrev/dgraph/caveats/CVT - Possible training exposure|CVT V-V6 - The models may have seen the published reference meta-analyses during training, so the benchmark may not test unseen material.]]: The agreement estimate may not represent performance on unpublished reference material
+
 - [[sysrev/dgraph/caveats/CVT - Models did not retrieve public protocols|CVT V-V7 - The tested models failed to retrieve public trial protocols even when prompted and given the correct registration numbers by their own search.]]: The agreement estimate reflects the model's inability to fetch protocols for itself
+
 - [[sysrev/dgraph/caveats/CVT - Results apply to the tested releases|CVT V-V8 - Rapid model updates limit how long these performance estimates apply.]]: Later builds may differ in how closely they match expert contextual ratings
 
 ## Supports Claim(s)

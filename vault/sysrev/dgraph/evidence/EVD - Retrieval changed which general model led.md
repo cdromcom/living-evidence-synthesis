@@ -131,11 +131,22 @@ Gemini-2.5-flash assessed novelty in 1,684 NovBench NLP research reports with re
 
 > [!info] Caveats applying to this evidence
 
-- [[sysrev/dgraph/caveats/CVT - Introductions omit evidence|CVT V-V1 - Using only research report introductions can leave out methods and results needed to judge novelty.]]: Retrieved material does not replace missing methods and results from the target report
+#### Benchmark data sources
+
 - [[sysrev/dgraph/caveats/CVT - Reviews mostly cover accepted work|CVT V-V2 - The available COLING and EMNLP peer reviews mostly cover accepted research reports, which can skew the benchmark.]]: The retrieval comparison does not show how retrieval performs on a representative mix of submissions
+
 - [[sysrev/dgraph/caveats/CVT - The sample comes from NLP venues|CVT V-V3 - A benchmark drawn from a few NLP conferences may not generalize to venues with different review criteria.]]: Retrieval performance may differ where relevant literature and novelty criteria differ
+
+#### Input and prompting scope
+
+- [[sysrev/dgraph/caveats/CVT - Introductions omit evidence|CVT V-V1 - Using only research report introductions can leave out methods and results needed to judge novelty.]]: Retrieved material does not replace missing methods and results from the target report
+
 - [[sysrev/dgraph/caveats/CVT - The prompts were simple|CVT V-V4 - The benchmark tests simple prompts, not advanced prompting or multi-agent review.]]: Basic retrieval does not establish what more elaborate retrieval workflows could achieve
+
+#### Evaluation granularity
+
 - [[sysrev/dgraph/caveats/CVT - Main scores do not weight reviewer confidence|CVT V-V5 - The benchmark uses human review comments without accounting for how confident reviewers are in their judgments.]]: Retrieval scores do not account for uncertainty in the reviewer judgments used as a reference
+
 - [[sysrev/dgraph/caveats/CVT - Report type is not novelty type|CVT V-V6 - The analysis pools different kinds of novelty, so it cannot show how well models judge methodological novelty on its own.]]: The retrieval results do not show whether retrieval helps with some kinds of novelty more than others
 
 ## Supports Claim(s)

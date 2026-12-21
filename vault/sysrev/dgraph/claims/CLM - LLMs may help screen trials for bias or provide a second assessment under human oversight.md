@@ -84,25 +84,48 @@ LLMs may help screen trials for bias or provide a second assessment under human 
 
 > [!info] EVDs from the cited paper (drafted from the paper; verify before citing)
 
+#### RoB 1 agreement
+
 - [[sysrev/dgraph/evidence/EVD - ChatGPT o3 agreement on RoB 1 (Table 2, p. 4)|EVD E-F1 · ChatGPT o3 agreement on RoB 1 (Table 2, p. 4)]]: Fair agreement on basic checks supports considering an assistive role rather than replacement
+
 - [[sysrev/dgraph/evidence/EVD - Gemini Flash 2.0 agreement on RoB 1 (Table 2, p. 4)|EVD E-F2 · Gemini Flash 2.0 agreement on RoB 1 (Table 2, p. 4)]]: This model's fair agreement suggests its basic ratings could inform, but not replace, expert review
+
 - [[sysrev/dgraph/evidence/EVD - DeepSeek v3 agreement on RoB 1 (Table 2, p. 4)|EVD E-F3 · DeepSeek v3 agreement on RoB 1 (Table 2, p. 4)]]: Even the strongest basic-tool agreement supports keeping a human reviewer in charge
+
 - [[sysrev/dgraph/evidence/EVD - Grok 3 agreement on RoB 1 (Table 2, p. 4)|EVD E-F4 · Grok 3 agreement on RoB 1 (Table 2, p. 4)]]: The model's fair agreement leaves room for assistance but still calls for review
+
+#### Overall RoB 2 classification
+
 - [[sysrev/dgraph/evidence/EVD - ChatGPT o3 trial classification on overall RoB 2 (Table 4, p. 6)|EVD E-F21 · ChatGPT o3 trial classification on overall RoB 2 (Table 4, p. 6)]]: The diagnostic errors show why a reviewer should verify this model's ratings
+
 - [[sysrev/dgraph/evidence/EVD - DeepSeek v3 trial classification on overall RoB 2 (Table 4, p. 6)|EVD E-F23 · DeepSeek v3 trial classification on overall RoB 2 (Table 4, p. 6)]]: This model's classification limits matter when using it to help screen trials
+
 - [[sysrev/dgraph/evidence/EVD - Grok 3 trial classification on overall RoB 2 (Table 4, p. 6)|EVD E-F24 · Grok 3 trial classification on overall RoB 2 (Table 4, p. 6)]]: The diagnostic results support checking model classifications before acting on them
+
+#### Rating patterns and adjustments
+
 - [[sysrev/dgraph/evidence/EVD - Models flagged concerns more often than experts|EVD E-F26 · Models flagged concerns more often than experts]]: A shift toward higher risk ratings gives reviewers a specific pattern to check
+
 - [[sysrev/dgraph/evidence/EVD - Selective-reporting agreement rose after substituting expert ratings|EVD E-F29 · Selective-reporting agreement rose after substituting expert ratings]]: The selective reporting result shows where an expert check can change the model's output
 
 ### Refuting Evidence
 
 > [!info] EVDs from the cited paper that count against this claim (drafted from the paper; verify before citing)
 
+#### Per-model agreement
+
 - [[sysrev/dgraph/evidence/EVD - ChatGPT o3 agreement on overall RoB 2 (Table 2, p. 4)|EVD E-F5 · ChatGPT o3 agreement on overall RoB 2 (Table 2, p. 4)]]: Low agreement on contextual ratings explains why a reviewer should check the model's work
+
 - [[sysrev/dgraph/evidence/EVD - Gemini Flash 2.0 agreement on overall RoB 2 (Table 2, p. 4)|EVD E-F6 · Gemini Flash 2.0 agreement on overall RoB 2 (Table 2, p. 4)]]: Even the best contextual-tool kappa provides little basis for dropping human oversight
+
 - [[sysrev/dgraph/evidence/EVD - DeepSeek v3 agreement on overall RoB 2 (Table 2, p. 4)|EVD E-F7 · DeepSeek v3 agreement on overall RoB 2 (Table 2, p. 4)]]: This model's contextual ratings still need checking by a human reviewer
+
 - [[sysrev/dgraph/evidence/EVD - Grok 3 agreement on overall RoB 2 (Table 2, p. 4)|EVD E-F8 · Grok 3 agreement on overall RoB 2 (Table 2, p. 4)]]: The model's limited agreement on contextual ratings supports a supervised role
+
+#### Classification and sensitivity
+
 - [[sysrev/dgraph/evidence/EVD - Gemini Flash 2.0 trial classification on overall RoB 2 (Table 4, p. 6)|EVD E-F22 · Gemini Flash 2.0 trial classification on overall RoB 2 (Table 4, p. 6)]]: The diagnostic results show limitations that make human checking important
+
 - [[sysrev/dgraph/evidence/EVD - Overall agreement stayed low after substitution|EVD E-F28 · Overall agreement stayed low after substitution]]: Overall agreement stayed low after substitution, so protocol access alone is no basis for removing oversight
 
 ### Supports Question(s)
@@ -113,13 +136,26 @@ LLMs may help screen trials for bias or provide a second assessment under human 
 
 > [!info] Caveats that apply to the evidence under this claim
 
+#### Reference standard and metrics
+
 - [[sysrev/dgraph/caveats/CVT - Published ratings are not error-free|CVT V-V1 - Published expert ratings may contain errors, so disagreement with them does not always mean the model is wrong.]]
-- [[sysrev/dgraph/caveats/CVT - Trials were not randomly selected|CVT V-V2 - Selecting trials alphabetically and chronologically rather than at random may limit how well the results generalize.]]
-- [[sysrev/dgraph/caveats/CVT - No specialty or publication-date comparisons|CVT V-V3 - Too few trials per subgroup prevented comparisons by clinical specialty or publication date.]]
-- [[sysrev/dgraph/caveats/CVT - Ratings may cluster by review|CVT V-V4 - Trials came from few reviews, so expert ratings for trials in the same review may be correlated.]]
+
 - [[sysrev/dgraph/caveats/CVT - Category imbalance affects kappa|CVT V-V5 - When one rating dominates, kappa can make disagreement on contextual bias assessments look worse than it is.]]
+
+#### Trial sampling
+
+- [[sysrev/dgraph/caveats/CVT - Trials were not randomly selected|CVT V-V2 - Selecting trials alphabetically and chronologically rather than at random may limit how well the results generalize.]]
+
+- [[sysrev/dgraph/caveats/CVT - No specialty or publication-date comparisons|CVT V-V3 - Too few trials per subgroup prevented comparisons by clinical specialty or publication date.]]
+
+- [[sysrev/dgraph/caveats/CVT - Ratings may cluster by review|CVT V-V4 - Trials came from few reviews, so expert ratings for trials in the same review may be correlated.]]
+
+#### Model behavior and currency
+
 - [[sysrev/dgraph/caveats/CVT - Possible training exposure|CVT V-V6 - The models may have seen the published reference meta-analyses during training, so the benchmark may not test unseen material.]]
+
 - [[sysrev/dgraph/caveats/CVT - Models did not retrieve public protocols|CVT V-V7 - The tested models failed to retrieve public trial protocols even when prompted and given the correct registration numbers by their own search.]]
+
 - [[sysrev/dgraph/caveats/CVT - Results apply to the tested releases|CVT V-V8 - Rapid model updates limit how long these performance estimates apply.]]
 
 

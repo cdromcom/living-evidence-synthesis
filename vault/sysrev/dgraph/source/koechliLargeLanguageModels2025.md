@@ -220,11 +220,17 @@ cvtNodes:
 
 ### 📊 Evidence
 
+#### Conclusion only
+
 - [[sysrev/dgraph/evidence/EVD - GPT-3.5 Turbo using the conclusion alone|EVD E-F1 · GPT-3.5 Turbo using the conclusion alone]]
 
 - [[sysrev/dgraph/evidence/EVD - GPT-4o using the conclusion alone|EVD E-F2 · GPT-4o using the conclusion alone]]
 
 - [[sysrev/dgraph/evidence/EVD - o1 led with the conclusion alone|EVD E-F3 · o1 led with the conclusion alone]]
+
+- [[sysrev/dgraph/evidence/EVD - Conclusion-only errors had several possible explanations|EVD E-F13 · Conclusion-only errors had several possible explanations]]
+
+#### Methods and conclusion
 
 - [[sysrev/dgraph/evidence/EVD - GPT-3.5 Turbo using methods and conclusion|EVD E-F4 · GPT-3.5 Turbo using methods and conclusion]]
 
@@ -232,11 +238,15 @@ cvtNodes:
 
 - [[sysrev/dgraph/evidence/EVD - o1 using methods and conclusion|EVD E-F6 · o1 using methods and conclusion]]
 
+#### Methods, results, conclusion
+
 - [[sysrev/dgraph/evidence/EVD - GPT-3.5 Turbo using methods, results, and conclusion|EVD E-F7 · GPT-3.5 Turbo using methods, results, and conclusion]]
 
 - [[sysrev/dgraph/evidence/EVD - GPT-4o using methods, results, and conclusion|EVD E-F8 · GPT-4o using methods, results, and conclusion]]
 
 - [[sysrev/dgraph/evidence/EVD - o1 reached its highest F1 with results|EVD E-F9 · o1 reached its highest F1 with results]]
+
+#### Title and abstract
 
 - [[sysrev/dgraph/evidence/EVD - GPT-3.5 Turbo using title and full abstract|EVD E-F10 · GPT-3.5 Turbo using title and full abstract]]
 
@@ -244,7 +254,7 @@ cvtNodes:
 
 - [[sysrev/dgraph/evidence/EVD - o1 using title and full abstract|EVD E-F12 · o1 using title and full abstract]]
 
-- [[sysrev/dgraph/evidence/EVD - Conclusion-only errors had several possible explanations|EVD E-F13 · Conclusion-only errors had several possible explanations]]
+#### More findings
 
 - **Annotators resolved their initial disagreements.** Secondary result: the human annotators initially differed on 7 trial endpoint labels (2.8%) and resolved all disagreements through discussion (Results, p. 9).
 

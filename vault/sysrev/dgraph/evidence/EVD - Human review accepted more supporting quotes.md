@@ -132,12 +132,24 @@ Gemini-2.5-pro quoted 7 medical prediction model research reports for correctly 
 
 > [!info] Caveats applying to this evidence
 
+#### Report sample
+
 - [[sysrev/dgraph/caveats/CVT - Convenience sample|CVT V-V1 - The benchmark used a convenience sample of open-access medical prediction model reports from a prior systematic review.]]: Quote retrieval may work differently outside this convenience sample
+
 - [[sysrev/dgraph/caveats/CVT - Possible prior exposure|CVT V-V2 - The open-access reports may have been in the models' pretraining data.]]: Prior exposure to the reports may have affected quote retrieval
+
+#### Reference and evaluation
+
 - [[sysrev/dgraph/caveats/CVT - Older checklist|CVT V-V3 - The benchmark used the 2015 TRIPOD checklist rather than TRIPOD+AI because reference scores were only available for the older version.]]: The quote check covered items from the older checklist only
+
 - [[sysrev/dgraph/caveats/CVT - Few reference quotes|CVT V-V4 - Reference quotes were available for only 7 reports.]]: The quote correctness results cover only the small subset with reference quotes
-- [[sysrev/dgraph/caveats/CVT - Incomplete access to reporting details|CVT V-V5 - The models could not read tables, figures, or supplementary files that might contain relevant reporting details.]]: The model could not retrieve supporting text from material it could not read
+
 - [[sysrev/dgraph/caveats/CVT - No preset standard for acceptable scores|CVT V-V6 - The study did not set a threshold for acceptable LLM performance before the benchmark.]]: No preset threshold showed whether quote retrieval was good enough for use
+
+#### Model input constraints
+
+- [[sysrev/dgraph/caveats/CVT - Incomplete access to reporting details|CVT V-V5 - The models could not read tables, figures, or supplementary files that might contain relevant reporting details.]]: The model could not retrieve supporting text from material it could not read
+
 - [[sysrev/dgraph/caveats/CVT - Prompt not optimized|CVT V-V7 - The benchmark used an unoptimized prompt with brief TRIPOD item descriptions.]]: Quote retrieval may differ with prompts that explain the items in more detail
 
 ## Supports Claim(s)

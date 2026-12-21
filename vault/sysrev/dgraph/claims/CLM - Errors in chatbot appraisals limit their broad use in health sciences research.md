@@ -85,19 +85,40 @@ Errors in chatbot appraisals limit their broad use in health sciences research.
 
 > [!info] EVDs from the cited paper (drafted from the paper; verify before citing)
 
+#### ROBIS rating accuracy
+
 - [[sysrev/dgraph/evidence/EVD - Gemini led on overall ROBIS accuracy|EVD E-F1 · Gemini led on overall ROBIS accuracy]]: The accuracy comparison measures errors in overall risk-of-bias ratings
+
 - [[sysrev/dgraph/evidence/EVD - ChatGPT ranked second on overall ROBIS accuracy|EVD E-F2 · ChatGPT ranked second on overall ROBIS accuracy]]: The accuracy comparison measures errors in overall risk-of-bias ratings
+
 - [[sysrev/dgraph/evidence/EVD - DeepSeek tied Gemini on two ROBIS domains|EVD E-F3 · DeepSeek tied Gemini on two ROBIS domains]]: The accuracy comparison measures errors in overall risk-of-bias ratings
+
 - [[sysrev/dgraph/evidence/EVD - QWEN matched no overall ROBIS ratings|EVD E-F4 · QWEN matched no overall ROBIS ratings]]: The accuracy comparison measures errors in overall risk-of-bias ratings
+
+#### ROBIS chance-adjusted agreement
+
 - [[sysrev/dgraph/evidence/EVD - Gemini led on chance-adjusted ROBIS agreement|EVD E-F5 · Gemini led on chance-adjusted ROBIS agreement]]: The reliability comparison measures agreement with experts on overall risk of bias
+
 - [[sysrev/dgraph/evidence/EVD - ChatGPT showed low chance-adjusted ROBIS agreement|EVD E-F6 · ChatGPT showed low chance-adjusted ROBIS agreement]]: The reliability comparison measures agreement with experts on overall risk of bias
+
 - [[sysrev/dgraph/evidence/EVD - DeepSeek’s ROBIS agreement was near chance|EVD E-F7 · DeepSeek’s ROBIS agreement was near chance]]: The reliability comparison measures agreement with experts on overall risk of bias
+
 - [[sysrev/dgraph/evidence/EVD - QWEN’s ROBIS agreement fell below chance|EVD E-F8 · QWEN’s ROBIS agreement fell below chance]]: The reliability comparison measures agreement with experts on overall risk of bias
+
+#### Confidence rating performance
+
 - [[sysrev/dgraph/evidence/EVD - ChatGPT trailed both leaders on confidence|EVD E-F11 · ChatGPT trailed both leaders on confidence]]: The accuracy comparison measures errors in overall review confidence ratings
+
 - [[sysrev/dgraph/evidence/EVD - DeepSeek scored better on individual items|EVD E-F12 · DeepSeek scored better on individual items]]: The accuracy comparison measures errors in overall review confidence ratings
+
 - [[sysrev/dgraph/evidence/EVD - ChatGPT showed moderate agreement on confidence|EVD E-F15 · ChatGPT showed moderate agreement on confidence]]: The reliability comparison measures agreement with experts on overall review confidence
+
 - [[sysrev/dgraph/evidence/EVD - DeepSeek showed low agreement on confidence|EVD E-F16 · DeepSeek showed low agreement on confidence]]: The reliability comparison measures agreement with experts on overall review confidence
+
+#### Direction of errors
+
 - [[sysrev/dgraph/evidence/EVD - Some chatbots understated risk of bias|EVD E-F18 · Some chatbots understated risk of bias]]: Underestimated bias and repeated invalid ratings show concrete risks of relying on chatbot appraisals
+
 - [[sysrev/dgraph/evidence/EVD - Some chatbots overstated confidence in results|EVD E-F19 · Some chatbots overstated confidence in results]]: Overstated confidence and nearly fixed ratings show concrete risks of relying on chatbot appraisals
 
 ### Refutes Question(s)

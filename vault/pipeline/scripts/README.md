@@ -107,7 +107,7 @@ Dependencies: `fitz` (PyMuPDF), `pdftoppm` (poppler-utils, optional).
 ## Added 2026-12-21 (grouped lists)
 
 - `group_lists.py`: after `reverse_links.py`, groups every list of 6 or more linked nodes on source, claim and evidence
-  pages under 2 to 6 `#### Label` headings proposed by Claude Sonnet 5.5. `--estimate`, `--propose [--pages N]`,
+  pages under 2 to 6 `#### Label` headings proposed by Claude Opus 5.5 (effort medium, batch API). `--estimate`, `--propose [--pages N]`,
   `--apply proposals.json`. Moves lines only; every item and callout is kept.
 
 ## Setup

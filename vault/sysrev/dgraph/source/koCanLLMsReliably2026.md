@@ -237,6 +237,8 @@ cvtNodes:
 
 ### 📊 Evidence
 
+#### Model comparisons
+
 - [[sysrev/dgraph/evidence/EVD - Gemini led with the basic prompt|EVD E-F1 · Gemini led with the basic prompt]]
 
 > [!grounding]- Grounding screenshot: Table 1, p. 12595
@@ -248,34 +250,7 @@ cvtNodes:
 >
 > ![[koCanLLMsReliably2026-src-table1-p4.png]]
 
-- **More elaborate prompts did not consistently help.** Primary, not yet confirmed by a human. On end-to-end weighted F1 against author labels, Basic was best for three of eight models and tied with chain-of-thought for GPT-4o mini<span class="cite" data-cite="Section 4.1, p. 12595">40</span>. Self-refinement for GPT-4o mini gave the lowest weighted F1 across configurations, 0.711<span class="cite" data-cite="Table 1, p. 12595">41</span>.
-
 - [[sysrev/dgraph/evidence/EVD - Open-weight models kept pace with proprietary models|EVD E-F3 · Open-weight models kept pace with proprietary models]]
-
-- [[sysrev/dgraph/evidence/EVD - Models scored higher on causal conclusions|EVD E-F6 · Models scored higher on causal conclusions]]
-
-> [!grounding]- Grounding screenshot: Table 2, p. 12597
-> **Caption:** Class-level asymmetry and prompting effects on false-positive causal predictions in the end-to-end pipeline.
->
-> **Cited by:** E-F6, E-F7, E-F10
->
-> **Source:** Ko et al. 2026, Table 2, p. 12597.
->
-> ![[koCanLLMsReliably2026-src-table2-p6.png]]
-
-- [[sysrev/dgraph/evidence/EVD - False alarms occurred at higher rates|EVD E-F7 · False alarms occurred at higher rates]]
-
-- [[sysrev/dgraph/evidence/EVD - Few-shot examples reduced false causal labels|EVD E-F8 · Few-shot examples reduced false causal labels]]
-
-- **Step-by-step prompting helped only some models.** Primary, not yet confirmed by a human. Compared with Basic, chain-of-thought raised end-to-end weighted F1 against author labels by 0.017 for GPT-4o<span class="cite" data-cite="Table 2, p. 12597">42</span>. For Claude Opus 4.6, the table gives a gain of 0.001, but the prose says 0.002<span class="cite" data-cite="Table 2, p. 12597; Section 4.3, p. 12596">43</span>. Claude Sonnet 4.5’s missed rate rose from 0.077 to 0.236 with chain-of-thought<span class="cite" data-cite="Section 4.3, p. 12596">44</span>.
-
-- [[sysrev/dgraph/evidence/EVD - Self-refinement changed performance in opposite directions|EVD E-F10 · Self-refinement changed performance in opposite directions]]
-
-- **Most errors followed high-similarity conclusion extractions.** Primary. With Basic, the authors used SBERT cosine similarity of 0.7 as the threshold for high similarity to the human conclusion<span class="cite" data-cite="Section 4.4, p. 12597">45</span>. Across models, 59–74% of wrong labels followed high-similarity extractions, compared with 26–41% following lower-similarity extractions<span class="cite" data-cite="Section 4.4, p. 12597">46</span>. Similar wording does not guarantee that the extraction preserved the causal meaning.
-
-- **Human-written conclusions did not improve classification.** Primary. With Basic, all eight models scored lower when classifying human-written conclusions than when extracting and classifying conclusions from abstracts<span class="cite" data-cite="Table B.2, p. 12604">47</span>. Mean weighted F1 against author labels dropped from 0.823 to 0.801<span class="cite" data-cite="Table B.2, p. 12604">48</span>.
-
-- **LLMs extracted conclusions better than simple rules.** Primary. With Basic, all eight LLMs scored higher than all four rule-based extractors on mean SBERT similarity to human conclusions<span class="cite" data-cite="Table B.6, p. 12605">49</span>. Qwen 3.5 397B scored 0.782, compared with 0.686 for the best rule, which took the last 30% of the abstract<span class="cite" data-cite="Table B.6, p. 12605">50</span>.
 
 - [[sysrev/dgraph/evidence/EVD - SciBERT led when given human-written conclusions|EVD E-F15 · SciBERT led when given human-written conclusions]]
 
@@ -290,9 +265,48 @@ cvtNodes:
 
 - [[sysrev/dgraph/evidence/EVD - SciBERT produced more false causal labels|EVD E-F16 · SciBERT produced more false causal labels]]
 
-- **Biomedical fields generally showed stronger performance.** Primary, not yet confirmed by a human. Median weighted F1 against author labels approached or exceeded 0.9 in several biomedical fields, including cancer biology and immunology<span class="cite" data-cite="Section 5, pp. 12598–12599">51</span>. Materials science, chemistry, and condensed matter physics had lower medians and wider variation across prompts and models<span class="cite" data-cite="Figure 1, p. 12599">52</span>.
+#### Prompting strategies
+
+- [[sysrev/dgraph/evidence/EVD - Few-shot examples reduced false causal labels|EVD E-F8 · Few-shot examples reduced false causal labels]]
+
+- [[sysrev/dgraph/evidence/EVD - Self-refinement changed performance in opposite directions|EVD E-F10 · Self-refinement changed performance in opposite directions]]
+
+- [[sysrev/dgraph/evidence/EVD - Few-shot prompting corrected some persistent false positives|EVD E-F18 · Few-shot prompting corrected some persistent false positives]]
+
+#### Error and agreement patterns
+
+- [[sysrev/dgraph/evidence/EVD - Models scored higher on causal conclusions|EVD E-F6 · Models scored higher on causal conclusions]]
+
+> [!grounding]- Grounding screenshot: Table 2, p. 12597
+> **Caption:** Class-level asymmetry and prompting effects on false-positive causal predictions in the end-to-end pipeline.
+>
+> **Cited by:** E-F6, E-F7, E-F10
+>
+> **Source:** Ko et al. 2026, Table 2, p. 12597.
+>
+> ![[koCanLLMsReliably2026-src-table2-p6.png]]
+
+- [[sysrev/dgraph/evidence/EVD - False alarms occurred at higher rates|EVD E-F7 · False alarms occurred at higher rates]]
 
 - [[sysrev/dgraph/evidence/EVD - Biomedical results showed better rejection of non-causal labels|EVD E-F21 · Biomedical results showed better rejection of non-causal labels]]
+
+- [[sysrev/dgraph/evidence/EVD - Removing extraction did not remove false alarms|EVD E-F19 · Removing extraction did not remove false alarms]]
+
+- [[sysrev/dgraph/evidence/EVD - Human annotators did not always agree|EVD E-F22 · Human annotators did not always agree]]
+
+#### More findings
+
+- **More elaborate prompts did not consistently help.** Primary, not yet confirmed by a human. On end-to-end weighted F1 against author labels, Basic was best for three of eight models and tied with chain-of-thought for GPT-4o mini<span class="cite" data-cite="Section 4.1, p. 12595">40</span>. Self-refinement for GPT-4o mini gave the lowest weighted F1 across configurations, 0.711<span class="cite" data-cite="Table 1, p. 12595">41</span>.
+
+- **Step-by-step prompting helped only some models.** Primary, not yet confirmed by a human. Compared with Basic, chain-of-thought raised end-to-end weighted F1 against author labels by 0.017 for GPT-4o<span class="cite" data-cite="Table 2, p. 12597">42</span>. For Claude Opus 4.6, the table gives a gain of 0.001, but the prose says 0.002<span class="cite" data-cite="Table 2, p. 12597; Section 4.3, p. 12596">43</span>. Claude Sonnet 4.5’s missed rate rose from 0.077 to 0.236 with chain-of-thought<span class="cite" data-cite="Section 4.3, p. 12596">44</span>.
+
+- **Most errors followed high-similarity conclusion extractions.** Primary. With Basic, the authors used SBERT cosine similarity of 0.7 as the threshold for high similarity to the human conclusion<span class="cite" data-cite="Section 4.4, p. 12597">45</span>. Across models, 59–74% of wrong labels followed high-similarity extractions, compared with 26–41% following lower-similarity extractions<span class="cite" data-cite="Section 4.4, p. 12597">46</span>. Similar wording does not guarantee that the extraction preserved the causal meaning.
+
+- **Human-written conclusions did not improve classification.** Primary. With Basic, all eight models scored lower when classifying human-written conclusions than when extracting and classifying conclusions from abstracts<span class="cite" data-cite="Table B.2, p. 12604">47</span>. Mean weighted F1 against author labels dropped from 0.823 to 0.801<span class="cite" data-cite="Table B.2, p. 12604">48</span>.
+
+- **LLMs extracted conclusions better than simple rules.** Primary. With Basic, all eight LLMs scored higher than all four rule-based extractors on mean SBERT similarity to human conclusions<span class="cite" data-cite="Table B.6, p. 12605">49</span>. Qwen 3.5 397B scored 0.782, compared with 0.686 for the best rule, which took the last 30% of the abstract<span class="cite" data-cite="Table B.6, p. 12605">50</span>.
+
+- **Biomedical fields generally showed stronger performance.** Primary, not yet confirmed by a human. Median weighted F1 against author labels approached or exceeded 0.9 in several biomedical fields, including cancer biology and immunology<span class="cite" data-cite="Section 5, pp. 12598–12599">51</span>. Materials science, chemistry, and condensed matter physics had lower medians and wider variation across prompts and models<span class="cite" data-cite="Figure 1, p. 12599">52</span>.
 
 - **Overall accuracy varied across model setups.** Secondary. Accuracy is the share of labels matching author judgments, while macro F1 gives both classes equal weight. Gemini 3.1 Pro Basic reached 0.853 accuracy and 0.808 macro F1 on end-to-end labeling, versus 0.698 and 0.644 for GPT-4o mini self-refinement<span class="cite" data-cite="Table B.1, p. 12604">53</span>.
 
@@ -309,48 +323,53 @@ cvtNodes:
 
 - **Text similarity only partly tracked human ratings.** Secondary, not yet confirmed by a human. On 100 GPT-4o Basic extractions, SBERT similarity to the human conclusion correlated with human ratings of causal meaning, with Spearman correlation 0.397<span class="cite" data-cite="Section B.4, p. 12605">57</span>. The lowest similarity group averaged 4.00 on the human rating scale, compared with 4.88 for the highest group<span class="cite" data-cite="Table B.5, p. 12605">58</span>.
 
-- [[sysrev/dgraph/evidence/EVD - Few-shot prompting corrected some persistent false positives|EVD E-F18 · Few-shot prompting corrected some persistent false positives]]
-
-- [[sysrev/dgraph/evidence/EVD - Removing extraction did not remove false alarms|EVD E-F19 · Removing extraction did not remove false alarms]]
-
-- [[sysrev/dgraph/evidence/EVD - Human annotators did not always agree|EVD E-F22 · Human annotators did not always agree]]
-
 - **Refusals reduced coverage for one model.** Secondary. Claude Opus 4.6 refused approximately 2.6% of biomedical abstracts, which the authors excluded from scoring, while other models’ refusal rates were below 0.5%<span class="cite" data-cite="Section 8, p. 12600">59</span>.
 
 - **Causal labels made up the majority.** Tertiary. The annotators labeled 740 abstracts causal and 260 non-causal, representing 74.0% and 26.0% of the benchmark, respectively<span class="cite" data-cite="Section 3, p. 12594">60</span>.
 
 ### 💡 Claims
 
-- [[sysrev/dgraph/claims/CLM - LLMs more often mistake non-causal conclusions for causal ones than miss causal conclusions|CLM C-C1 - LLMs more often mistake non-causal conclusions for causal ones than miss causal conclusions.]]
+#### Overcalling causation
 
-- [[sysrev/dgraph/claims/CLM - Supervised fine-tuning improves overall performance at classifying scientific conclusions as causal|CLM C-C2a - Supervised fine-tuning improves overall performance at classifying scientific conclusions as causal.]]
+- [[sysrev/dgraph/claims/CLM - LLMs more often mistake non-causal conclusions for causal ones than miss causal conclusions|CLM C-C1 - LLMs more often mistake non-causal conclusions for causal ones than miss causal conclusions.]]
 
 - [[sysrev/dgraph/claims/CLM - Supervised fine-tuning alone does not reliably prevent false causal labels|CLM C-C2b - Supervised fine-tuning alone does not reliably prevent false causal labels.]]
 
-- [[sysrev/dgraph/claims/CLM - A binary causal label misses distinctions between clear causal claims and language that merely suggests causation|CLM C-C3 - A binary causal label misses distinctions between clear causal claims and language that merely suggests causation.]]
-
 - [[sysrev/dgraph/claims/CLM - Better overall performance at detecting causal claims can come with more false causal labels|CLM C-C4 - Better overall performance at detecting causal claims can come with more false causal labels.]]
 
-- [[sysrev/dgraph/claims/CLM - LLMs can screen for causal conclusions, but people still need to verify the results in high-stakes settings|CLM C-C5 - LLMs can screen for causal conclusions, but people still need to verify the results in high-stakes settings.]]
+#### Model performance comparisons
+
+- [[sysrev/dgraph/claims/CLM - Supervised fine-tuning improves overall performance at classifying scientific conclusions as causal|CLM C-C2a - Supervised fine-tuning improves overall performance at classifying scientific conclusions as causal.]]
 
 - [[sysrev/dgraph/claims/CLM - Open-weight LLMs perform about as well as proprietary LLMs at identifying causal conclusions|CLM C-C6 - Open-weight LLMs perform about as well as proprietary LLMs at identifying causal conclusions.]]
+
+#### Practical use and limits
+
+- [[sysrev/dgraph/claims/CLM - A binary causal label misses distinctions between clear causal claims and language that merely suggests causation|CLM C-C3 - A binary causal label misses distinctions between clear causal claims and language that merely suggests causation.]]
+
+- [[sysrev/dgraph/claims/CLM - LLMs can screen for causal conclusions, but people still need to verify the results in high-stakes settings|CLM C-C5 - LLMs can screen for causal conclusions, but people still need to verify the results in high-stakes settings.]]
 
 - [[sysrev/dgraph/claims/CLM - The best LLM setup depends on whether false alarms or missed causal claims matter more|CLM C-C7 - The best LLM setup depends on whether false alarms or missed causal claims matter more.]]
 
 ### 🛑 Caveats
 
+#### Evaluation scope gaps
+
 - [[sysrev/dgraph/caveats/CVT - The study tested abstracts, not full reports|CVT V-V1 - Testing only abstracts left causal reasoning elsewhere in full research reports unevaluated.]]
 
+- [[sysrev/dgraph/caveats/CVT - The study did not test a fully supervised pipeline|CVT V-V7 - The study did not test a supervised pipeline that both extracted conclusions and classified them.]]
+
+#### Labeling and sample limits
+
 - [[sysrev/dgraph/caveats/CVT - Binary labels flatten differences in causal language|CVT V-V2 - Binary reference labels forced graded scientific claims into causal or non-causal categories.]]
+
+- [[sysrev/dgraph/caveats/CVT - Small samples limit field-level comparisons|CVT V-V5 - Few non-causal abstracts per field made discipline-level performance estimates imprecise.]]
+
+#### Hosted model API issues
 
 - [[sysrev/dgraph/caveats/CVT - Hosted models can change|CVT V-V3 - Uncontrolled updates to hosted models limited reproducibility across API versions.]]
 
 - [[sysrev/dgraph/caveats/CVT - Scoring left out refused biomedical abstracts|CVT V-V4 - Excluding biomedical abstracts that Claude Opus 4.6 refused made its scores conditional on API coverage.]]
-
-- [[sysrev/dgraph/caveats/CVT - Small samples limit field-level comparisons|CVT V-V5 - Few non-causal abstracts per field made discipline-level performance estimates imprecise.]]
-
-- [[sysrev/dgraph/caveats/CVT - The study did not test a fully supervised pipeline|CVT V-V7 - The study did not test a supervised pipeline that both extracted conclusions and classified them.]]
-
 
 ## Quality signals
 

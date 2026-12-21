@@ -124,11 +124,22 @@ Claude-Sonnet-4.5, Gemini-2.5-Pro, and GPT-5 found more injected errors in NeurI
 
 > [!info] Caveats applying to this evidence
 
+#### Coverage limits
+
 - [[sysrev/dgraph/caveats/CVT - Narrow field and language scope|CVT V-V1 - The benchmark covers only English-language AI and machine learning research reports.]]: Deep-mode performance does not establish accuracy in other fields or languages
+
 - [[sysrev/dgraph/caveats/CVT - Incomplete error labels|CVT V-V2 - Neither the injected labels nor the PubPeer annotations cover all naturally occurring scientific errors.]]: Deep-mode coverage can miss kinds of real errors absent from the benchmark
+
+#### Experimental design
+
 - [[sysrev/dgraph/caveats/CVT - Fixed experimental settings|CVT V-V3 - The experiments used fixed prompts, model settings, and evaluation protocols.]]: Deep-mode results depend on the evaluation setup used in the benchmark
-- [[sysrev/dgraph/caveats/CVT - Embedded instructions remain a risk|CVT V-V4 - Documents can still inject instructions into the audit workflow despite structured outputs and evidence anchors.]]: A more intensive audit workflow can still encounter document-level prompt injection
+
 - [[sysrev/dgraph/caveats/CVT - Generator effects may influence detection|CVT V-V6 - Error detectability may depend on whether the same model injected and checked the errors.]]: Deep-mode coverage may partly reflect effects of using the same model for injection and detection
+
+#### Leakage and injection
+
+- [[sysrev/dgraph/caveats/CVT - Embedded instructions remain a risk|CVT V-V4 - Documents can still inject instructions into the audit workflow despite structured outputs and evidence anchors.]]: A more intensive audit workflow can still encounter document-level prompt injection
+
 - [[sysrev/dgraph/caveats/CVT - Retrieval may expose source information|CVT V-V8 - Scholarly retrieval in Deep mode may have indirectly exposed detectors to information from the original reports.]]: Deep-mode coverage may partly reflect retrieved information about the original reports
 
 ## Supports Claim(s)

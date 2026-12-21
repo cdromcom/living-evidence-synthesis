@@ -237,6 +237,8 @@ cvtNodes:
 
 ### 📊 Evidence
 
+#### Scoring accuracy
+
 - [[sysrev/dgraph/evidence/EVD - Highest mean F1 for checklist scoring|EVD E-F1 · Highest mean F1 for checklist scoring]]
 
 > [!grounding]- Grounding screenshot: Table 1, p. 6
@@ -252,9 +254,7 @@ cvtNodes:
 
 - [[sysrev/dgraph/evidence/EVD - Best local model for checklist scoring|EVD E-F3 · Best local model for checklist scoring]]
 
-- **Local checklist scoring below random guessing.** Primary evidence, not yet confirmed by a human. Against reviewer ratings, Llama3.2 had a mean TRIPOD F1 of 0.50, below the random baseline of 0.58<span class="cite" data-cite="Table 1, p. 6">39</span>. Its mean sensitivity was 0.46, compared with 0.58 for random guessing<span class="cite" data-cite="Table 1, p. 6">40</span>.
-
-- **Lowest overall F1 for checklist scoring.** Primary evidence, not yet confirmed by a human. Against reviewer ratings, Granite3.3 had a mean TRIPOD F1 of 0.44, below the random baseline of 0.58<span class="cite" data-cite="Table 1, p. 6">41</span>. Its mean sensitivity was 0.35, compared with 0.58 for random guessing<span class="cite" data-cite="Table 1, p. 6">42</span>.
+#### Validation checks
 
 - [[sysrev/dgraph/evidence/EVD - Human review accepted more supporting quotes|EVD E-F7 · Human review accepted more supporting quotes]]
 
@@ -267,9 +267,9 @@ cvtNodes:
 >
 > ![[spieroUsingLargeLanguage2026-src-table2-p7.png]]
 
-- **Hosted models led automatic quote matching.** Primary evidence. On correctly identified TRIPOD subitems, GPT-5 matched reference quotes 31% to 76% of the time and led on 7 of 9 assessments<span class="cite" data-cite="Table 2, p. 7">43</span>. The authors did not review its quotes by hand.
+- [[sysrev/dgraph/evidence/EVD - Random baseline ignored the report text|EVD E-F6 · Random baseline ignored the report text]]
 
-- **Local models matched fewer reference quotes.** Primary evidence. On correctly identified TRIPOD subitems, automatic match rates ranged from 0.06 to 0.32 for Gemma3 and 0.00 to 0.56 for Granite3.3<span class="cite" data-cite="Table 2, p. 7">44</span>. Llama3.2 ranged from 0.00 to 0.46, compared with 0.21 to 0.73 for Gemini-2.5-pro<span class="cite" data-cite="Table 2, p. 7">45</span>.
+#### Runtime and cost
 
 - [[sysrev/dgraph/evidence/EVD - Fastest average time per checklist assessment|EVD E-F15 · Fastest average time per checklist assessment]]
 
@@ -281,7 +281,15 @@ cvtNodes:
 
 - [[sysrev/dgraph/evidence/EVD - Highest average runtime among tested models|EVD E-F19 · Highest average runtime among tested models]]
 
-- [[sysrev/dgraph/evidence/EVD - Random baseline ignored the report text|EVD E-F6 · Random baseline ignored the report text]]
+#### More findings
+
+- **Local checklist scoring below random guessing.** Primary evidence, not yet confirmed by a human. Against reviewer ratings, Llama3.2 had a mean TRIPOD F1 of 0.50, below the random baseline of 0.58<span class="cite" data-cite="Table 1, p. 6">39</span>. Its mean sensitivity was 0.46, compared with 0.58 for random guessing<span class="cite" data-cite="Table 1, p. 6">40</span>.
+
+- **Lowest overall F1 for checklist scoring.** Primary evidence, not yet confirmed by a human. Against reviewer ratings, Granite3.3 had a mean TRIPOD F1 of 0.44, below the random baseline of 0.58<span class="cite" data-cite="Table 1, p. 6">41</span>. Its mean sensitivity was 0.35, compared with 0.58 for random guessing<span class="cite" data-cite="Table 1, p. 6">42</span>.
+
+- **Hosted models led automatic quote matching.** Primary evidence. On correctly identified TRIPOD subitems, GPT-5 matched reference quotes 31% to 76% of the time and led on 7 of 9 assessments<span class="cite" data-cite="Table 2, p. 7">43</span>. The authors did not review its quotes by hand.
+
+- **Local models matched fewer reference quotes.** Primary evidence. On correctly identified TRIPOD subitems, automatic match rates ranged from 0.06 to 0.32 for Gemma3 and 0.00 to 0.56 for Granite3.3<span class="cite" data-cite="Table 2, p. 7">44</span>. Llama3.2 ranged from 0.00 to 0.46, compared with 0.21 to 0.73 for Gemini-2.5-pro<span class="cite" data-cite="Table 2, p. 7">45</span>.
 
 - **Human reviewers checked quotes against reports.** Secondary evidence. The authors found no fabricated quotes in the Gemini-2.5-pro quotes they reviewed, but a real quote did not always support the label<span class="cite" data-cite="Section 3.2, p. 4">46</span>. Automatic matching could reject a shorter quote or a different passage that reviewers accepted.
 
@@ -301,20 +309,25 @@ cvtNodes:
 
 ### 🛑 Caveats
 
+#### Sample and data
+
 - [[sysrev/dgraph/caveats/CVT - Convenience sample|CVT V-V1 - The benchmark used a convenience sample of open-access medical prediction model reports from a prior systematic review.]]
 
 - [[sysrev/dgraph/caveats/CVT - Possible prior exposure|CVT V-V2 - The open-access reports may have been in the models' pretraining data.]]
 
-- [[sysrev/dgraph/caveats/CVT - Older checklist|CVT V-V3 - The benchmark used the 2015 TRIPOD checklist rather than TRIPOD+AI because reference scores were only available for the older version.]]
-
 - [[sysrev/dgraph/caveats/CVT - Few reference quotes|CVT V-V4 - Reference quotes were available for only 7 reports.]]
+
+#### Input limitations
 
 - [[sysrev/dgraph/caveats/CVT - Incomplete access to reporting details|CVT V-V5 - The models could not read tables, figures, or supplementary files that might contain relevant reporting details.]]
 
-- [[sysrev/dgraph/caveats/CVT - No preset standard for acceptable scores|CVT V-V6 - The study did not set a threshold for acceptable LLM performance before the benchmark.]]
-
 - [[sysrev/dgraph/caveats/CVT - Prompt not optimized|CVT V-V7 - The benchmark used an unoptimized prompt with brief TRIPOD item descriptions.]]
 
+#### Benchmark design choices
+
+- [[sysrev/dgraph/caveats/CVT - Older checklist|CVT V-V3 - The benchmark used the 2015 TRIPOD checklist rather than TRIPOD+AI because reference scores were only available for the older version.]]
+
+- [[sysrev/dgraph/caveats/CVT - No preset standard for acceptable scores|CVT V-V6 - The study did not set a threshold for acceptable LLM performance before the benchmark.]]
 
 ## Quality signals
 

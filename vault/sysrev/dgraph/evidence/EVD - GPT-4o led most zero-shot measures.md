@@ -134,11 +134,20 @@ GPT-4o zero-shot assessed novelty in 1,684 NovBench NLP research reports and out
 
 > [!info] Caveats applying to this evidence
 
+#### Data coverage
+
 - [[sysrev/dgraph/caveats/CVT - Introductions omit evidence|CVT V-V1 - Using only research report introductions can leave out methods and results needed to judge novelty.]]: Zero-shot evaluations may miss novelty that is explained only in the methods or results
+
 - [[sysrev/dgraph/caveats/CVT - Reviews mostly cover accepted work|CVT V-V2 - The available COLING and EMNLP peer reviews mostly cover accepted research reports, which can skew the benchmark.]]: Zero-shot performance on mostly accepted reports may not represent performance on rejected submissions
+
 - [[sysrev/dgraph/caveats/CVT - The sample comes from NLP venues|CVT V-V3 - A benchmark drawn from a few NLP conferences may not generalize to venues with different review criteria.]]: Zero-shot results may change in fields that define or judge novelty differently
+
+#### Evaluation design
+
 - [[sysrev/dgraph/caveats/CVT - The prompts were simple|CVT V-V4 - The benchmark tests simple prompts, not advanced prompting or multi-agent review.]]: A simple zero-shot prompt does not show how the models would perform with more structured instructions
+
 - [[sysrev/dgraph/caveats/CVT - Main scores do not weight reviewer confidence|CVT V-V5 - The benchmark uses human review comments without accounting for how confident reviewers are in their judgments.]]: Zero-shot agreement with review comments does not distinguish confident judgments from tentative ones
+
 - [[sysrev/dgraph/caveats/CVT - Report type is not novelty type|CVT V-V6 - The analysis pools different kinds of novelty, so it cannot show how well models judge methodological novelty on its own.]]: Overall zero-shot scores can hide differences in performance across types of novelty
 
 ## Supports Claim(s)

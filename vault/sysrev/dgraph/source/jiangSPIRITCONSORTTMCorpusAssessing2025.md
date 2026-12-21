@@ -246,17 +246,23 @@ cvtNodes:
 
 ### 📊 Evidence
 
+#### Sentence-level classification
+
 - [[sysrev/dgraph/evidence/EVD - Sentence classifier performed better on pooled labels|EVD E-F1 · Sentence classifier performed better on pooled labels]]
 
 - [[sysrev/dgraph/evidence/EVD - Protocol sentences showed uneven checklist detection|EVD E-F2 · Protocol sentences showed uneven checklist detection]]
 
 - [[sysrev/dgraph/evidence/EVD - Results sentences scored above the prior benchmark|EVD E-F3 · Results sentences scored above the prior benchmark]]
 
+#### Article-level classification
+
 - [[sysrev/dgraph/evidence/EVD - Whole articles scored higher than individual sentences|EVD E-F4 · Whole articles scored higher than individual sentences]]
 
 - [[sysrev/dgraph/evidence/EVD - Whole protocols showed stronger checklist item detection|EVD E-F5 · Whole protocols showed stronger checklist item detection]]
 
 - [[sysrev/dgraph/evidence/EVD - Whole results reports scored above prior work|EVD E-F6 · Whole results reports scored above prior work]]
+
+#### Term extraction
 
 - [[sysrev/dgraph/evidence/EVD - Baseline term extraction scored higher with overlap|EVD E-F7 · Baseline term extraction scored higher with overlap]]
 
@@ -265,6 +271,10 @@ cvtNodes:
 - [[sysrev/dgraph/evidence/EVD - Known positive sentences improved baseline extraction scores|EVD E-F9 · Known positive sentences improved baseline extraction scores]]
 
 - [[sysrev/dgraph/evidence/EVD - Enhanced extraction improved on known positive sentences|EVD E-F10 · Enhanced extraction improved on known positive sentences]]
+
+- [[sysrev/dgraph/evidence/EVD - Standard terms were easier to extract|EVD E-F15 · Standard terms were easier to extract]]
+
+#### More findings
 
 - **Experts agreed more on articles than sentences.** Secondary evidence. Expert agreement on article labels rose from 0.682 to 0.773 across annotation stages, using Krippendorff’s alpha, a chance-adjusted measure<span class="cite" data-cite="Table 2, p. 9">3</span>. Agreement on sentence label sets rose from 0.566 to 0.662 using the same measure with a distance that accounts for label overlap<span class="cite" data-cite="Table 2, p. 9">4</span>. In the final stage, expert term agreement was 0.599 F1 for exact spans and 0.760 F1 when overlap counted<span class="cite" data-cite="Table 2, p. 9">5</span>.
 
@@ -275,17 +285,19 @@ cvtNodes:
 >
 > ![[jiangSPIRITCONSORTTMCorpusAssessing2025-src-table2-p9.png]]
 
-- [[sysrev/dgraph/evidence/EVD - Standard terms were easier to extract|EVD E-F15 · Standard terms were easier to extract]]
-
 - **Protocols covered fewer of the items considered.** Tertiary evidence. Experts found 61.8% of the SPIRIT items considered in protocols, compared with 75.6% of the CONSORT items considered in results reports (Article-level dataset, p. 8). These percentages describe different checklists and measure presence, not reporting adequacy.
 
 ### 💡 Claims
+
+#### Checklist item detection
 
 - [[sysrev/dgraph/claims/CLM - Baseline language models identify trial reporting checklist items reasonably well, but still make errors|CLM C-C2 - Baseline language models identify trial reporting checklist items reasonably well, but still make errors.]]
 
 - [[sysrev/dgraph/claims/CLM - Language models may be useful for detecting reporting checklist items in whole trial publications|CLM C-C3a - Language models may be useful for detecting reporting checklist items in whole trial publications.]]
 
 - [[sysrev/dgraph/claims/CLM - Language models still need improvement in finding the sentences that report trial checklist items|CLM C-C3b - Language models still need improvement in finding the sentences that report trial checklist items.]]
+
+#### Term extraction
 
 - [[sysrev/dgraph/claims/CLM - Term extraction models struggle to find the exact boundaries of text that reports checklist items|CLM C-C4a - Term extraction models struggle to find the exact boundaries of text that reports checklist items.]]
 
@@ -295,15 +307,15 @@ cvtNodes:
 
 ### 🛑 Caveats
 
+#### Corpus scope
+
 - [[sysrev/dgraph/caveats/CVT - Source coverage|CVT V-V1 - PubMed Central trial publications may not represent all randomized trial publications.]]
-
-- [[sysrev/dgraph/caveats/CVT - Rare checklist items|CVT V-V2 - Rarely reported checklist items had few examples in the corpus, which can limit model performance on those labels.]]
-
-- [[sysrev/dgraph/caveats/CVT - Presence, not adherence|CVT V-V3 - The corpus marks text related to reporting checklist items but does not judge whether reports follow the recommendations.]]
 
 - [[sysrev/dgraph/caveats/CVT - Trial design|CVT V-V4 - The corpus covers parallel-group intervention effectiveness trials, not trial designs that need reporting guideline extensions.]]
 
-- [[sysrev/dgraph/caveats/CVT - No external validation|CVT V-V5 - The authors tested the models only on their own curated test set, without external validation.]]
+#### Annotation limits
+
+- [[sysrev/dgraph/caveats/CVT - Presence, not adherence|CVT V-V3 - The corpus marks text related to reporting checklist items but does not judge whether reports follow the recommendations.]]
 
 - [[sysrev/dgraph/caveats/CVT - Discontinuous terms|CVT V-V6 - The term extraction benchmark excluded annotations whose words did not form a continuous span.]]
 
@@ -311,6 +323,11 @@ cvtNodes:
 
 - [[sysrev/dgraph/caveats/CVT - Selected checklist items|CVT V-V8 - The annotations omitted some broad, subjective, or rarely reported guideline items.]]
 
+#### Model evaluation
+
+- [[sysrev/dgraph/caveats/CVT - Rare checklist items|CVT V-V2 - Rarely reported checklist items had few examples in the corpus, which can limit model performance on those labels.]]
+
+- [[sysrev/dgraph/caveats/CVT - No external validation|CVT V-V5 - The authors tested the models only on their own curated test set, without external validation.]]
 
 ## Quality signals
 

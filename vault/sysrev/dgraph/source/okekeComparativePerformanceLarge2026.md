@@ -256,25 +256,31 @@ cvtNodes:
 
 ### 📊 Evidence
 
+#### Overall performance and speed
+
 - [[sysrev/dgraph/evidence/EVD - Primary Overall agreement varied widely|EVD E-F1 · Primary: Overall agreement varied widely]]
 
 - [[sysrev/dgraph/evidence/EVD - Primary Balanced scoring changed the leader|EVD E-F2 · Primary: Balanced scoring changed the leader]]
 
 - [[sysrev/dgraph/evidence/EVD - Primary Different models led precision and recall|EVD E-F3 · Primary: Different models led precision and recall]]
 
+- [[sysrev/dgraph/evidence/EVD - Primary Model appraisals took less time|EVD E-F10 · Primary: Model appraisals took less time]]
+
+#### Within-vendor model differences
+
 - [[sysrev/dgraph/evidence/EVD - Primary Anthropic’s models differed substantially|EVD E-F4 · Primary: Anthropic’s models differed substantially]]
 
 - [[sysrev/dgraph/evidence/EVD - Primary OpenAI’s models spanned both extremes|EVD E-F5 · Primary: OpenAI’s models spanned both extremes]]
 
-- **Primary: Google’s Pro preview outscored Flash-Lite.** Against expert APPRAISE ratings, Gemini-3.1-pro-preview scored 65.0% accuracy and 65.4% macro F1, versus 39.6% and 42.2% for Gemini-2.5-flash-lite<span class="cite" data-cite="Figure 1, p. 1067">27</span>. The full provider comparison is not yet confirmed by a human.
-
 - [[sysrev/dgraph/evidence/EVD - Primary xAI’s configurations were not interchangeable|EVD E-F7 · Primary: xAI’s configurations were not interchangeable]]
+
+#### More findings
+
+- **Primary: Google’s Pro preview outscored Flash-Lite.** Against expert APPRAISE ratings, Gemini-3.1-pro-preview scored 65.0% accuracy and 65.4% macro F1, versus 39.6% and 42.2% for Gemini-2.5-flash-lite<span class="cite" data-cite="Figure 1, p. 1067">27</span>. The full provider comparison is not yet confirmed by a human.
 
 - **Primary: Meta’s accuracy and F1 leaders differed.** Against expert APPRAISE ratings, Llama-4 Scout had higher accuracy than Llama-3.1-8B, at 55.7% versus 51.4%<span class="cite" data-cite="Figure 1, p. 1067">28</span>. Llama-3.1-8B had the higher macro F1, at 55.8% versus 54.9% against the same ratings<span class="cite" data-cite="Figure 1, p. 1067">29</span>.
 
 - **Primary: DeepSeek’s chat model scored higher.** Deepseek-chat had 52.1% APPRAISE accuracy versus 51.8% for Deepseek-reasoner against expert ratings<span class="cite" data-cite="Figure 1, p. 1067">30</span>. Their macro F1 scores against those ratings were 51.4% and 47.7%, respectively<span class="cite" data-cite="Figure 1, p. 1067">31</span>.
-
-- [[sysrev/dgraph/evidence/EVD - Primary Model appraisals took less time|EVD E-F10 · Primary: Model appraisals took less time]]
 
 - **Secondary: The fastest models outpaced GROK-4.** GROK-4 took 17.22 minutes per APPRAISE appraisal, the longest model time, versus 61.05 minutes for human reviewers (Assessment Times, p. 1066). Models in the fastest group averaged 0.80 to 1.57 minutes (Assessment Times, p. 1066).
 
@@ -302,22 +308,29 @@ cvtNodes:
 
 ### 🛑 Caveats
 
+#### Study sample and reference
+
 - [[sysrev/dgraph/caveats/CVT - Small, selected sample|CVT V-V1 - The 10 handpicked studies may not represent the range of pharmacoepidemiology research.]]
 
 - [[sysrev/dgraph/caveats/CVT - Judgment-based reference|CVT V-V2 - The reference ratings still involve expert judgment after independent review and third-party adjudication.]]
+
+#### Model and input constraints
 
 - [[sysrev/dgraph/caveats/CVT - Limited report text|CVT V-V3 - The 50,000-character input limit may have hidden relevant methods from models appraising longer reports.]]
 
 - [[sysrev/dgraph/caveats/CVT - Model versions change|CVT V-V4 - The benchmark applies to the model versions tested, which developers may update or replace.]]
 
-- [[sysrev/dgraph/caveats/CVT - Explanations were not checked|CVT V-V5 - The benchmark checked final bias ratings, not whether the models' explanations were valid or coherent.]]
+#### Scoring limitations
 
-- [[sysrev/dgraph/caveats/CVT - Repeatability is unknown|CVT V-V6 - The benchmark did not test whether models gave the same answers when run again with identical prompts.]]
+- [[sysrev/dgraph/caveats/CVT - Explanations were not checked|CVT V-V5 - The benchmark checked final bias ratings, not whether the models' explanations were valid or coherent.]]
 
 - [[sysrev/dgraph/caveats/CVT - All mismatches counted equally|CVT V-V7 - Scoring penalized every mismatch equally, even when one rating was closer to the expert judgment than another.]]
 
-- [[sysrev/dgraph/caveats/CVT - Prompt effects were not isolated|CVT V-V8 - The benchmark did not test what changed when parts of the three-layer prompt were altered or removed.]]
+#### Untested robustness
 
+- [[sysrev/dgraph/caveats/CVT - Repeatability is unknown|CVT V-V6 - The benchmark did not test whether models gave the same answers when run again with identical prompts.]]
+
+- [[sysrev/dgraph/caveats/CVT - Prompt effects were not isolated|CVT V-V8 - The benchmark did not test what changed when parts of the three-layer prompt were altered or removed.]]
 
 ## Quality signals
 

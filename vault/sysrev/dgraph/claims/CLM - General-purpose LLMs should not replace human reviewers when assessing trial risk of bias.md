@@ -80,12 +80,22 @@ General-purpose LLMs should not replace human reviewers when assessing trial ris
 
 > [!info] EVDs from the cited paper (drafted from the paper; verify before citing)
 
+#### Overall bias agreement
+
 - [[sysrev/dgraph/evidence/EVD - Optimized prompt slight agreement on overall bias|EVD E-F1 · Optimized prompt: slight agreement on overall bias]]: Weak overall agreement with the optimized prompt argues against replacing reviewers
+
 - [[sysrev/dgraph/evidence/EVD - Minimal prompt slight agreement on overall bias|EVD E-F2 · Minimal prompt: slight agreement on overall bias]]: Weak overall agreement with the minimal prompt argues against replacing reviewers
+
 - [[sysrev/dgraph/evidence/EVD - Maximal prompt slight agreement on overall bias|EVD E-F3 · Maximal prompt: slight agreement on overall bias]]: Weak overall agreement with the maximal prompt argues against replacing reviewers
+
+#### Rating shifts and errors
+
 - [[sysrev/dgraph/evidence/EVD - Optimized prompt pulled ratings toward the middle|EVD E-F19 · Optimized prompt pulled ratings toward the middle]]: The optimized prompt often moved reviewers' low- and high-risk ratings to the middle category
+
 - [[sysrev/dgraph/evidence/EVD - Minimal prompt also favored the middle|EVD E-F20 · Minimal prompt also favored the middle]]: The minimal prompt often moved reviewers' low- and high-risk ratings to the middle category
+
 - [[sysrev/dgraph/evidence/EVD - Maximal prompt showed the same rating shift|EVD E-F21 · Maximal prompt showed the same rating shift]]: The maximal prompt often moved reviewers' low- and high-risk ratings to the middle category
+
 - [[sysrev/dgraph/evidence/EVD - Model explanations revealed concrete judgment errors|EVD E-F24 · Model explanations revealed concrete judgment errors]]: Misapplied rules and flawed assumptions in the explanations give concrete reasons not to replace reviewers
 
 ### Refutes Question(s)
@@ -96,15 +106,24 @@ General-purpose LLMs should not replace human reviewers when assessing trial ris
 
 > [!info] Caveats that apply to the evidence under this claim
 
+#### Imperfect reference standard
+
 - [[sysrev/dgraph/caveats/CVT - Agreement is not accuracy|CVT V-V1 - Even experienced human reviewers can disagree when applying RoB 2.0, so agreement with the reference is not a pure measure of model accuracy.]]
-- [[sysrev/dgraph/caveats/CVT - Little is known about the model’s internals|CVT V-V10 - Limited information about the model's architecture and training data makes its appraisal performance harder to interpret.]]
-- [[sysrev/dgraph/caveats/CVT - The authors changed the clustering analysis|CVT V-V11 - Too few trials per review prevented the planned meta-analysis of agreement, so the authors instead adjusted the variance for clustering.]]
-- [[sysrev/dgraph/caveats/CVT - The guidance may have exceeded the model’s memory|CVT V-V2 - The model's limited memory may have prevented it from processing the full RoB 2.0 guidance.]]
-- [[sysrev/dgraph/caveats/CVT - Downstream effects remain unknown|CVT V-V3 - The study did not test whether rating disagreements would change systematic review conclusions or judgments about the certainty of evidence.]]
-- [[sysrev/dgraph/caveats/CVT - The sample covered one trial design and language|CVT V-V4 - The study included only English-language parallel randomized trials, so its results may not generalize to other languages or trial designs.]]
+
 - [[sysrev/dgraph/caveats/CVT - The reference ratings can be wrong|CVT V-V5 - Cochrane reviewers can misapply RoB 2.0 guidance, so a disagreement does not necessarily mean the model was wrong.]]
+
+#### Model opacity and reproducibility
+
+- [[sysrev/dgraph/caveats/CVT - Little is known about the model’s internals|CVT V-V10 - Limited information about the model's architecture and training data makes its appraisal performance harder to interpret.]]
+
+- [[sysrev/dgraph/caveats/CVT - The guidance may have exceeded the model’s memory|CVT V-V2 - The model's limited memory may have prevented it from processing the full RoB 2.0 guidance.]]
+
 - [[sysrev/dgraph/caveats/CVT - Model updates and repeated runs may change results|CVT V-V6 - Model updates and variation between responses may make the observed performance hard to reproduce.]]
-- [[sysrev/dgraph/caveats/CVT - Other prompts may behave differently|CVT V-V7 - The study tested only the minimal, maximal, and optimized prompts, so other ways of prompting may produce different agreement.]]
+
+#### Analysis method limits
+
+- [[sysrev/dgraph/caveats/CVT - The authors changed the clustering analysis|CVT V-V11 - Too few trials per review prevented the planned meta-analysis of agreement, so the authors instead adjusted the variance for clustering.]]
+
 - [[sysrev/dgraph/caveats/CVT - The error review was informal|CVT V-V8 - The authors identified error types through an informal review of explanations for disagreements, not a formal qualitative analysis.]]
 
 
@@ -127,6 +146,14 @@ General-purpose LLMs should not replace human reviewers when assessing trial ris
 >
 > **Role:** extracted and drafted this node from the PDF · **Sections:** all · **Checked by:** not yet human-checked
 > Run 2026-12-05_o6-h2b (`pipeline/runs/<run>/`: `calls.jsonl`, `responses/`) · [[pipeline/provenance/AI-disclosure|full AI disclosure (GAMER)]]
+
+#### Limited study scope
+
+- [[sysrev/dgraph/caveats/CVT - Downstream effects remain unknown|CVT V-V3 - The study did not test whether rating disagreements would change systematic review conclusions or judgments about the certainty of evidence.]]
+
+- [[sysrev/dgraph/caveats/CVT - The sample covered one trial design and language|CVT V-V4 - The study included only English-language parallel randomized trials, so its results may not generalize to other languages or trial designs.]]
+
+- [[sysrev/dgraph/caveats/CVT - Other prompts may behave differently|CVT V-V7 - The study tested only the minimal, maximal, and optimized prompts, so other ways of prompting may produce different agreement.]]
 
 <!-- properties-table -->
 <details class="provenance-quiet">

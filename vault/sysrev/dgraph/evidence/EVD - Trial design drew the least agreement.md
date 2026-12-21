@@ -136,12 +136,24 @@ ChatGPT-4 and DeepSeek-R1 appraised 13 orthopedic trials from KSSTA and the Jour
 
 > [!info] Caveats applying to this evidence
 
+#### Model appraisal errors
+
 - [[sysrev/dgraph/caveats/CVT - Whole-trial ratings can miss outcome differences|CVT V-V1 - Both models tended to judge risk of bias for whole trials rather than for individual outcomes as the revised checklist required.]]: Whole-trial judgments can miss distinctions that interpretive criteria require
+
 - [[sysrev/dgraph/caveats/CVT - Evidence scattered across reports was harder to use|CVT V-V2 - The models sometimes missed or misread trial methods described indirectly or scattered across the report.]]: Missed details limit interpretation of performance on criteria that require reading across the report
+
+#### Limited generalizability
+
 - [[sysrev/dgraph/caveats/CVT - The sample was narrow|CVT V-V5 - The small sample of orthopedic randomized trials limits how well the results generalize to other medical fields.]]: Criteria that were difficult in orthopedic reports may not be the same ones that are difficult elsewhere
+
 - [[sysrev/dgraph/caveats/CVT - The reasoning setup is unclear|CVT V-V6 - The study's deep-reasoning setup may not reflect how the models perform in other configurations.]]: Performance on interpretive criteria may differ under another reasoning setup
-- [[sysrev/dgraph/caveats/CVT - The study did not measure workflow effects|CVT V-V8 - The study did not measure workflow outcomes such as appraisal time, resource use or user satisfaction.]]: The study did not measure the work needed to resolve interpretive disagreements
+
 - [[sysrev/dgraph/caveats/CVT - The results apply to the versions tested|CVT V-V9 - The findings reflect the model versions tested and may not hold as AI systems change.]]: Other versions may struggle with different interpretive criteria
+
+#### Unmeasured outcomes
+
+- [[sysrev/dgraph/caveats/CVT - The study did not measure workflow effects|CVT V-V8 - The study did not measure workflow outcomes such as appraisal time, resource use or user satisfaction.]]: The study did not measure the work needed to resolve interpretive disagreements
+
 - [[sysrev/dgraph/caveats/CVT - The study did not test repeatability|CVT V-V10 - Each model rated each report only once, so the study could not assess run-to-run reproducibility.]]: The study cannot establish whether disagreements recur on another run
 
 ## Supports Claim(s)
