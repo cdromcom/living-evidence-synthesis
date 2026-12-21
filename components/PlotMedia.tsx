@@ -10,5 +10,9 @@ import { enhanceMedia } from "./media-tools";
 export default function PlotMedia({ children }: { children: ReactNode }) {
   const ref = useRef<HTMLDivElement>(null);
   useEffect(() => (ref.current ? enhanceMedia(ref.current) : undefined), []);
-  return <div ref={ref}>{children}</div>;
+  return (
+    <div ref={ref} className="plot-media">
+      {children}
+    </div>
+  );
 }

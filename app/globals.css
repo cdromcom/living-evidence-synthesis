@@ -1250,6 +1250,10 @@ details.provenance-quiet table { font-size: var(--fs-caption); }
 /* Table and figure toolbar and full-screen view */
 .media-fig { margin: var(--space-5) 0; }
 .media-scroll { overflow-x: auto; }
+/* Weighted Evidence plots never scroll, in either direction (JP, 2026-12-20: "never ever"). The plot fits its
+   container instead: labels wrap, the plot column shrinks, and phones stack each row (ClaimResultsPlot.tsx). */
+.plot-media .media-scroll { overflow: visible; }
+.plot-media .media-fig { margin: var(--space-2) 0 0; }
 .media-clickable { cursor: zoom-in; }
 .media-toolbar {
   display: flex;

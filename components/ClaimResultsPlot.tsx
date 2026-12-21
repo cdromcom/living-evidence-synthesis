@@ -50,8 +50,9 @@ function Panel({ rows, heading }: { rows: ClaimResultRow[]; heading: string | nu
           {heading} · k = {rows.length}
         </p>
       )}
-      {/* Each statement on one line, in full; the table scrolls sideways on a narrow screen rather than cut it. */}
-      <div className="mt-1 overflow-x-auto pb-6">
+      {/* Never a scroll bar (JP, 2026-12-20): the full statement stays on one line where there is room (lg),
+          wraps where there isn't, and on a phone each row stacks the statement above its dot and interval. */}
+      <div className="mt-1 pb-6">
       <table className="w-full border-collapse text-sm">
         <caption className="sr-only">{metric} for each evidence item, with 95% intervals where reported</caption>
         <thead className="sr-only">
@@ -62,13 +63,13 @@ function Panel({ rows, heading }: { rows: ClaimResultRow[]; heading: string | nu
         </thead>
         <tbody>
           {sorted.map((r) => (
-            <tr key={r.id} className="border-t border-border/60">
-              <th scope="row" className="whitespace-nowrap py-1.5 pr-4 text-left align-middle font-normal">
+            <tr key={r.id} className="border-t border-border/60 max-sm:flex max-sm:flex-col">
+              <th scope="row" className="py-1.5 pr-4 text-left align-middle font-normal leading-snug lg:whitespace-nowrap max-sm:block max-sm:pb-0">
                 <Link href={`/nodes/${r.id}`} className="link-quiet">
                   {labels.get(r.id)}
                 </Link>
               </th>
-              <td className="w-full min-w-[14rem] py-1.5 align-middle">
+              <td className="w-full min-w-[9rem] py-1.5 align-middle max-sm:block">
                 {/* No line across the row (JP, 2026-12-20: no moiré), only the dot and its interval.
                     Hover or focus shows the value, the stance and what the line means. */}
                 <div tabIndex={0} className="group relative h-5 rounded outline-none focus-visible:ring-2 focus-visible:ring-forest">
@@ -104,9 +105,9 @@ function Panel({ rows, heading }: { rows: ClaimResultRow[]; heading: string | nu
               </td>
             </tr>
           ))}
-          <tr aria-hidden>
-            <td />
-            <td className="relative h-5">
+          <tr aria-hidden className="max-sm:flex max-sm:flex-col">
+            <td className="max-sm:hidden" />
+            <td className="relative h-5 max-sm:block">
               {ticks.map((t) => (
                 <span key={t} className="absolute top-1 -translate-x-1/2 text-xs tabular-nums text-muted-ink" style={{ left: x(t) }}>
                   {fmt(t)}
