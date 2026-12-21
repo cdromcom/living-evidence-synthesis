@@ -1220,7 +1220,7 @@ export const SECTION_DISPLAY_NAMES: [RegExp, string][] = [
   [/^Supports Question\(s\)$/i, "Support Questions"],
   [/^Refutes Question\(s\)$/i, "Refute Questions"],
   [/^Answers Question\(s\)$/i, "Answers Questions"],
-  [/^Supports Claim\(s\)$/i, "Support Claims"],
+  [/^Supports Claim\(s\)$/i, "Supports Claims"],
   [/^Refutes Claim\(s\)$/i, "Refute Claims"],
 ];
 

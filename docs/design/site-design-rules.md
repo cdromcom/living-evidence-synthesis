@@ -129,7 +129,7 @@ passes do not undo them. Where a rule and older notes disagree, this file wins; 
 ## Section names
 
 - Readers see "Papers Claiming", "Papers Asking", "Support Questions", "Refute Questions", "Answers Questions",
-  "Support Claims" and "Refute Claims" (JP, 2026-12-21). The vault headings stay as they are.
+  "Supports Claims" and "Refute Claims" (JP, 2026-12-21). The vault headings stay as they are.
 
 ## Citations
 

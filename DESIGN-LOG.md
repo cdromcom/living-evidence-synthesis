@@ -204,3 +204,11 @@ QUE, CLM and SRC pages) stayed in brackets. It also skipped table rows that star
 | Section name | "Answers Questions" (was "Answer Questions"). | `lib/markdown.ts` |
 | Page numbers | 3,106 of 3,122 citations now carry a page, after adding two. Of the other 16, 14 cite another paper and 2 have no clear page in the data. | vault EVD pages |
 | Rules | Skill.md rule 22: no new copy without Jay's approval; page numbers whenever known. | `vault/pipeline/skills/Skill.md`, `docs/design/site-design-rules.md` |
+
+## Follow-up, 2026-12-21: LIVES-DP wiring
+
+| What | Change | Files |
+| --- | --- | --- |
+| Citations in the vault | `cite_hover.py` now converts the same citations as the site (author-year without a page, locators, table cells) and leaves quotations, links, code and HTML alone; it runs last before `build-graph.mjs`. | `vault/pipeline/scripts/cite_hover.py`, `vault/pipeline/skills/Skill.md`, `vault/pipeline/skills/Skill-templates.md` |
+| Papers lists | Skill-templates records that the site shows them as a bulleted list (it said two or three columns). | `vault/pipeline/skills/Skill-templates.md` |
+| Section name | "Supports Claims" (was "Support Claims"). The vault heading stays "Supports Claim(s)". | `lib/markdown.ts` |
