@@ -5,7 +5,7 @@ ignoring only what is deliberately not published (PDFs, skill backups, caches, O
 import re, argparse, hashlib, os, subprocess
 from pathlib import Path
 ap = argparse.ArgumentParser(); ap.add_argument('--vault', default=os.environ.get('LIVES_VAULT') or str(Path.home() / 'Documents/living-synthesis'), help='the working vault (not the checkout)'); ap.add_argument('--repo', default=str(Path.home() / '.cache/lives-bench/wt-align')); ap.add_argument('--ref', default='HEAD'); a = ap.parse_args(); VAULT = Path(a.vault).expanduser().resolve()
-SKIP_DIRS = {'pdfs', 'skill-backups', '__pycache__', '.obsidian', '.claude', '.venv', 'misc'}   # pdfs and backups are deliberately not published; .venv is a local Python environment; top-level misc = stray scratch
+SKIP_DIRS = {'pdfs', 'tables-and-figures', 'skill-backups', '__pycache__', '.obsidian', '.claude', '.venv', 'misc'}   # pdfs and backups are deliberately not published; .venv is a local Python environment; top-level misc = stray scratch
 SKIP_FILES = {'.DS_Store', '.Rhistory'}
 def local():
     d = {}

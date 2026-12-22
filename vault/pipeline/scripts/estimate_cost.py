@@ -12,7 +12,7 @@ THIS IS AN ESTIMATE, NOT A MEASUREMENT. Assumptions that can be wrong (printed a
   4. Verification judge: calls of the old verify_sonnet step are re-priced at roles.verify_judge, with the output set to the mean output of a Sol medium call in the run's checks_vision
      stage (reasoning tokens), because a reasoning model writes more than the old Sonnet low-effort calls. Quality-rating verification calls are scaled by new raters / old raters.
      The verify_methods and verify_quality reruns of the old runs are not counted as a second pass (a fresh run verifies once).
-  5. Mode: everything at batch prices (JP's instruction). The config also lists standard_stages (checks_vision, checks_opus, draft_rework, quote_check, verify_sonnet) that run in
+  5. Mode: everything at batch prices (JP's instruction). Stages listed in the config's standard_stages (none since 2026-12-16) run in
      standard mode at list price even in a batch run; the 'as configured' line shows that.
   6. Not counted: failure analysis (the local classifier, price 0), question grouping (across papers), code-only checks (free), anything after the logged calls.
 """

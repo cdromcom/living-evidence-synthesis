@@ -94,8 +94,6 @@ taskType: # written by node_task.py
 
 ## Supports Claim(s)
 
-<!-- Long lists (6 or more linked nodes) get 2 to 6 group headings, "#### Label", added by group_lists.py after reverse_links.py (JP, 2026-12-21). Write the list flat; do not add the headings by hand. -->
-
 > [!info] Claims this evidence supports (drafted from the paper; verify before citing)
 
 - [[sysrev/dgraph/claims/CLM - <claim>|CLM <draftID> - <claim>]]: <one-line reason>

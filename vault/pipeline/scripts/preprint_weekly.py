@@ -2,7 +2,7 @@
 """Weekly step for the preprint servers (JP approved 2026-12-04: "I want all preprint-server fetches added to the weekly job"; "wire in the psyarxiv ingest weekly").
 
   python3 preprint_weekly.py run [--dry] [--only ROUTE[,ROUTE]] [--since YYYY-MM-DD] [--full]
-        Routes: psyarxiv, osf (the other 21 OSF providers), crossref (8 DOI prefixes), biorxiv, medrxiv, hal, zenodo. For each route: fetch only the records new since the last run minus 28 days (first run: since the end of the one-time backfill,
+        Routes: psyarxiv, osf (the other 21 OSF providers), crossref (8 DOI prefixes), biorxiv, medrxiv, hal, zenodo, openreview, ore (Open Research Europe, added 2026-12-19; first run from 2023-01-01). For each route: fetch only the records new since the last run minus 28 days (first run: since the end of the one-time backfill,
         2026-12-02, minus 14 days; the window is by the date the record appeared on the server, so late-published preprints are caught), drop records already in the backfill files in ~/.cache/lives-bench/screening/<route>/ (by id),
         match the rest with the SAME 11 Boolean version 4 queries as the backfill (route_match.match: title + abstract (+ OSF tags), whole words, endings s/es/ing/ed/er/ers, from 2023-01-01), and queue the hits with
         daily_candidates.ingest(defer=True) (source = the route name, tab "Candidates by source: preprint servers"; the venue column names the server, for example PsyArXiv). `daily_candidates.py screen-pending` then screens them with screen_core
@@ -18,7 +18,7 @@
   Zenodo (JP 2026-12-05): only the subtypes article, preprint, dissertation (thesis) and conferencepaper are kept; versions of a record are grouped by concept id (zenodo_group): a new version of a concept already seen is not a new row.
 State: ~/.cache/lives-bench/screening/preprint_weekly_state.json (last run per route). Log: one line per route in the daily log.txt ('<route> boolean v4: N in result, S seen, M new ...', written by ingest) plus a 'fetch' line with the fetched count, the matches and the backfill skips; a row per route goes to the search log (state boolean.log).
 Politeness (same as the fetchers): OSF 0.25 s between pages, Crossref 0.5 s, bioRxiv/medRxiv 0.3 s, HAL 0.4 s, Zenodo 1.1 s (at most about 4 requests a second); retries come from the fetchers' own get()."""
-import contextlib, io, json, os, sys, time
+import contextlib, io, json, os, re, sys, time
 from datetime import date, datetime, timedelta
 from pathlib import Path
 import urllib.parse
@@ -27,8 +27,9 @@ sys.path.insert(0, str(HERE))
 import daily_candidates as DC, osf_preprints_fetch as OF, preprint_fetchers as PF, route_match as RM, openalex_seed_test as OA
 ROOT = PF.ROOT; STATE = Path(os.environ.get('LIVES_PREPRINT_STATE') or ROOT / 'preprint_weekly_state.json'); BACKFILL_END = '2026-12-02'; BUDGET = 1500; FULL_BUDGET = 4 * 3600; OVERLAP = 28   # seconds per route (weekly run, full re-run); days of overlap
 ZENODO_KEEP = {'article', 'preprint', 'dissertation', 'thesis', 'conferencepaper', 'workingpaper', ''}   # Zenodo resource subtypes the review can use (JP 2026-12-05; working papers and records with no subtype added 2026-12-05); the API calls a thesis 'dissertation'
-ROUTES = ['psyarxiv', 'osf', 'crossref', 'biorxiv', 'medrxiv', 'hal', 'zenodo', 'openreview']
-LABEL = {'psyarxiv': 'PsyArXiv', 'osf': 'OSF Preprints and other OSF servers', 'crossref': 'Crossref preprint prefixes', 'biorxiv': 'bioRxiv', 'medrxiv': 'medRxiv', 'hal': 'HAL', 'zenodo': 'Zenodo', 'openreview': 'OpenReview', 'semanticscholar': 'Semantic Scholar', 'dblp': 'DBLP', 'ieee': 'IEEE Xplore', 'ssrn': 'SSRN'}
+ROUTES = ['psyarxiv', 'osf', 'crossref', 'biorxiv', 'medrxiv', 'hal', 'zenodo', 'openreview', 'ore']
+FIRST_SINCE = {'ore': '2023-01-01'}   # routes added without a one-time backfill: their first weekly run covers 2023-01-01 to today (Open Research Europe, JP 2026-12-19)
+LABEL = {'psyarxiv': 'PsyArXiv', 'osf': 'OSF Preprints and other OSF servers', 'crossref': 'Crossref preprint prefixes', 'biorxiv': 'bioRxiv', 'medrxiv': 'medRxiv', 'hal': 'HAL', 'zenodo': 'Zenodo', 'openreview': 'OpenReview', 'ore': 'Open Research Europe', 'semanticscholar': 'Semantic Scholar', 'dblp': 'DBLP', 'ieee': 'IEEE Xplore', 'ssrn': 'SSRN'}
 NEW = ['semanticscholar', 'dblp', 'ieee', 'ssrn']   # added 2026-12-05, each behind a flag in config/boolean_searches.json key weekly_new_sources (all false until JP approves the first run); never part of --full unless named
 QID = {'dblp': 'boolean v4 (title only)'}   # DBLP returns no abstracts: the Source and search text says so
 REQ = {}; DEAD = {}
@@ -229,8 +230,26 @@ def f_openreview(route, since, end):
     return list(out.values())
 
 
+def f_ore(route, since, end):
+    """Open Research Europe (the European Commission's open publishing platform, run on F1000; articles are posted before peer review) through Crossref, ISSN 2732-5121 (JP 2026-12-19). Each version has its own DOI (10.12688/openreseurope.NNNNN.V):
+    the id is the article without the version, and the matcher keeps the latest version, so a new version of an article already queued is not a new row. Window: the created date (the day the version's DOI was registered). 2,184 of 2,185 records since 2023 have abstracts (checked 2026-12-19)."""
+    out = []; cur = '*'
+    while True:
+        d = PF.get('https://api.crossref.org/works?' + urllib.parse.urlencode({'filter': f'issn:2732-5121,from-created-date:{since}', 'rows': 1000, 'cursor': cur, 'select': 'DOI,title,abstract,author,created,URL,relation'}))['message']; _tick(route, 0.5)
+        for i in d['items']:
+            doi = i['DOI'].lower(); base, _, v = doi.rpartition('.')
+            if not v.isdigit():   # DOIs since 2026-11 (prefix 10.68336) have no version suffix; Crossref names the earlier version in relation is-version-of (8 of 49 on 2026-12-19, for example 10.68336/kpp73h16 is a version of 10.12688/openreseurope.18986.1), and the record takes that article's id so it is not a new row
+                prev = next((x['id'].lower() for x in (i.get('relation') or {}).get('is-version-of', []) if x.get('id-type') == 'doi'), '')
+                pb, _, pv = prev.rpartition('.')
+                base, v = (pb, str(int(pv) + 1)) if prev.startswith('10.12688/') and pv.isdigit() else ((prev, '2') if prev else (doi, '1'))
+            au = ', '.join(' '.join(filter(None, [a.get('given'), a.get('family')])) for a in i.get('author', [])[:30])   # titles: HTML tags removed (three 10.68336 titles carried <b> tags on 2026-12-19)
+            out.append({'id': 'doi:' + base, 'provider': 'Open Research Europe', 'version': v, 'title': ' '.join(re.sub(r'<[^>]+>', '', PF.strip((i.get('title') or [''])[0])).split()), 'abstract': PF.strip(i.get('abstract')), 'doi': doi, 'date': ((i.get('created') or {}).get('date-time') or '')[:10], 'authors': au, 'url': 'https://doi.org/' + doi})
+        cur = d.get('next-cursor') or ''
+        if not cur or len(d['items']) < 1000: break
+    return out
 
-FETCH = {'psyarxiv': f_osf, 'osf': f_osf, 'crossref': f_crossref, 'biorxiv': f_biorxiv, 'medrxiv': f_biorxiv, 'hal': f_hal, 'zenodo': f_zenodo, 'semanticscholar': f_semanticscholar, 'dblp': f_dblp, 'ieee': f_ieee, 'ssrn': f_ssrn, 'openreview': f_openreview}
+
+FETCH = {'psyarxiv': f_osf, 'osf': f_osf, 'crossref': f_crossref, 'biorxiv': f_biorxiv, 'medrxiv': f_biorxiv, 'hal': f_hal, 'zenodo': f_zenodo, 'semanticscholar': f_semanticscholar, 'dblp': f_dblp, 'ieee': f_ieee, 'ssrn': f_ssrn, 'openreview': f_openreview, 'ore': f_ore}
 
 
 # ------------------------------------------------------------------ backfill ids, matching, ingest
@@ -247,6 +266,7 @@ def backfill_ids(route):
 def window(route, st, since, full=False):
     if full: return PF.START   # quarterly full re-run: 2023-01-01 to today
     if since: return since
+    if not st['last_run'].get(route) and route in FIRST_SINCE: return FIRST_SINCE[route]
     last = st['last_run'].get(route) or BACKFILL_END
     return (datetime.strptime(last, '%Y-%m-%d') - timedelta(days=OVERLAP)).strftime('%Y-%m-%d')
 

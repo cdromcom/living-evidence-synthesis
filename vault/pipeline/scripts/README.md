@@ -18,6 +18,7 @@ Dependencies: `fitz` (PyMuPDF), `pdftoppm` (poppler-utils, optional).
 
 
 ## Added 2026-11-24 (Skill v2 backbone)
+- `tables_and_figures.py` saves every captioned table and figure of a paper as a picture in `sysrev/tables-and-figures/` (local only, no model calls; `lives_run.py` calls it after the spans). The run opens the local checking page by itself after it saves unchecked pictures; `serve` opens it at any other time. JP approves or redraws boxes there, and `score` compares JP's boxes with the code's; `pdf_pages.visual_blocks` then uses them.
 - `pdf_pages.py` page map (printed page vs PDF position), quote locator and verbatim check, highlighted crop, embedded links.
 - `signals_common.py`, `audit_signal_quotes.py`, `signals_decision_models.py`, `signals_to_gsheet.py`, `check_quality_signals.py`: traceability audit, decision-model check and human review sheet for the TRIPOD-LLM and Quality appraisal tables.
 - `decision_models.py` client for Perplexity Decider 1.3 (text) and Liquid d1.2-ultra (text and images; d1-ultra until 2026-11-26); Jev was dropped.
@@ -61,7 +62,7 @@ Dependencies: `fitz` (PyMuPDF), `pdftoppm` (poppler-utils, optional).
 - `qs_export.py RUN [--export | --checks-only]`: quality-signals export. `--checks-only` refreshes only the provenance and code checks (keeps exported signals, raters and reader corrections); `--export` only exports. Without a flag it does both and rewrites the signals with the current settings. `PROVENANCE_NO_CACHE=1` forces every provenance request to the network.
 - `citekey_resolver.py RUN_ID [PAPER ...]`: how each paper resolves to a vault citekey (vault DOI, vault pattern, OpenAlex, Crossref, or a new key made with the vault convention; a person only when author, title and year are all missing). Used by `write_src.py` (page citekey and the `doi` property) and `qs_export.py` (store key, and the DOI, arXiv id and first author passed to `provenance/run_provenance.py collect`). The OpenAlex key is also used by every OpenAlex request in `provenance/_http.py`, and never stored.
 - `citekey_benchmark.py CSV --top N --out DIR`: compares the citekey sources (vault, OpenAlex by DOI and by title, Crossref by DOI and by title, arXiv by id and by title, DataCite by DOI) on a list of papers (arXiv methods take about 8 minutes for 140 papers: one request every 3 seconds); writes `results.csv` and `summary.md`. OpenAlex key: `OPENALEX_API_KEY` in `~/.config/lives-ai-raters/.env` (also used by `citekey_resolver.py`).
-- `daily_candidates.py plan | init CSV | ingest RESULT [--source elicit|undermind] | adddois STAMP FILE | package [--title T] | confirm-all | status` and `daily_candidates_run.sh`: the candidate update (Elicit and Undermind searches by a headless Claude session every Tuesday at 14:00 from 2026-12-08 (and once on 2026-11-30 at 14:00); three-model screen; one color-coded tab per update in the screening Google Sheet); searches in `config/screening_queries.json`; launchd templates `config/edu.lives.candidate-update*.plist`.
+- `daily_candidates.py plan | init CSV | ingest RESULT [--source elicit|undermind] | adddois STAMP FILE | package [--title T] | confirm-all | status` and `daily_candidates_run.sh`: the candidate update (Elicit and Undermind searches by a headless Claude session every Tuesday at 15:00 (14:00 from 2026-12-08 to 2026-12-14) (and once on 2026-11-30 at 14:00); screening by Sonnet 5.6 with an Opus 5.6 second opinion since 2026-12-21; one color-coded tab per update in the screening Google Sheet); searches in `config/screening_queries.json`; launchd templates `config/edu.lives.candidate-update*.plist`.
 - `screen_papers.py DATASET [--candidates TAB] [--seeds TAB] [--vault-seeds] [--out DIR] [--pdfs FILE ...]`: screens candidate papers (title, abstract) against seed papers with three local embedding models and a majority vote; writes screening.xlsx. `lives_run.py` asks for the dataset before the first step (`--screen`, `--no-screen`).
 - `caption_match.py PDF | RUN PAPER`: checks that each table and figure crop goes with its own caption (three embedding models, majority vote); flags are shown by `content_verify.py`.
 - `link_reasons.py RUN`: one-line reasons (and doubts) for the links between nodes of runs drafted before `draft-nodes-v6`.
@@ -95,20 +96,6 @@ Dependencies: `fitz` (PyMuPDF), `pdftoppm` (poppler-utils, optional).
 - `numbers_redo.py --run-id ID [--papers ...] [--mode batch|standard] [--stages spans numbers recheck] [--resume] [--reuse-reads RUN] [--recheck-not-reported-from RUN] [--project]`: reruns stage 2, the stage 9 number check and the recheck (GPT-6.2 Sol) of newly flagged findings on the latest extraction run of each paper (earlier redo folders are skipped), into a new run folder; no extraction, old run folders are not written. `--reuse-reads RUN` reuses RUN's Neon transcriptions and Liquid answers at no cost wherever the crop images are byte for byte the same; `--recheck-not-reported-from RUN` also rechecks the findings RUN rechecked while their metrics were 'Not reported'; `--project` stops after stage 2 and prints the cost projection.
 - `lives_run.py` recheck (since 2026-12-12): prompt `prompts/recheck-v4.md`; each finding is sent with Neon's statement, its metrics and its numbers list (`recheck_line`), not the metrics alone. The stage log records `tokens_in`, `tokens_out` and `cached_tokens` (prompt-cache hits the API reports).
 - `run_to_gsheet.py`: tab 'Numbers for JP (EVD)' (2026-12-12): image-checked numbers not confirmed and statement numbers Liquid did not see, with the crop (picture, or an 'open screenshot' link with `--link-images` and `--link-map`), and JP's columns 'JP: number correct?' (dropdown, choices on the Lists tab) and 'JP: note'. Column notes: `config/column_notes.json` by_sheet 'Numbers for JP*'.
-
-## Added 2026-12-21 (prompting tactics)
-
-- `prompt_tactics.py`: codes the 11 prompting tactics for every current source from TRIPOD 9a, 6c, 6d and the Methods.
-  Gemini 4 Neon and Opus 5.5 rate; GPT-6.2 Sol settles disagreements; a "used" needs a quote found in the PDF (or the
-  page's own quotes). `--estimate`, `--pilot` (5 papers, compared with the hand coding), `--all`; `--batch` for half
-  price; `--cap` (default USD 10) stops the run and writes nothing. Output: `lib/promptTactics.generated.json` and
-  `pipeline/runs/prompt-tactics/<run>/spot-check.csv` (three papers per batch for JP).
-
-## Added 2026-12-21 (grouped lists)
-
-- `group_lists.py`: after `reverse_links.py`, groups every list of 6 or more linked nodes on source, claim, evidence and
-  question pages under 2 to 6 `#### Label` headings proposed by Claude Opus 5.5 (effort medium, batch API). `--estimate`, `--propose [--pages N]`,
-  `--apply proposals.json`. Moves lines only; every item and callout is kept.
 
 ## Setup
 Read `pipeline/SETUP.md` first: folder layout, accounts, API keys, browser settings. Scripts fail partway without it.

@@ -1,0 +1,45 @@
+{
+ "model": "yuan",
+ "points": 20121,
+ "seconds": {
+  "anchormap_s": 11,
+  "umap_s": 17,
+  "umap5_hdbscan_s": 17
+ },
+ "data_seed_silhouette_by_task": 0.094,
+ "anchormap": {
+  "knn10_kept": 0.31,
+  "distance_spearman": 0.585,
+  "task_centre_spearman": 0.649,
+  "seed_silhouette_by_task": 0.076
+ },
+ "umap": {
+  "knn10_kept": 0.148,
+  "distance_spearman": 0.346,
+  "task_centre_spearman": 0.613,
+  "seed_silhouette_by_task": 0.058
+ },
+ "clusters": {
+  "umap5_hdbscan": {
+   "clusters": 52,
+   "unclustered_share": 0.352,
+   "nmi_with_tasks": 0.287,
+   "ari_with_tasks": 0.125,
+   "seeds_same_cluster_share": 0.502
+  },
+  "anchormap_hdbscan": {
+   "clusters": 2,
+   "unclustered_share": 0.004,
+   "nmi_with_tasks": 0.008,
+   "ari_with_tasks": 0.001,
+   "seeds_same_cluster_share": 0.967
+  },
+  "anchormap_hdbscan_leaf": {
+   "clusters": 49,
+   "unclustered_share": 0.629,
+   "nmi_with_tasks": 0.332,
+   "ari_with_tasks": 0.119,
+   "seeds_same_cluster_share": 0.48
+  }
+ }
+}

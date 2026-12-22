@@ -1,11 +1,11 @@
 {
- "_about": "2026-12-05 (JP): jobs that launchd runs on a calendar and that are lost when the Mac is off at the time. scripts/missed_jobs.py (launchd job edu.lives.missed-jobs-check: at login and every hour) reminds JP every hour until the job has completed or JP skips it. done_file holds the completion time (YYYY-MM-DD HH:MM:SS) written by the job's script. weekday 1 = Monday ... 7 = Sunday.",
+ "_about": "2026-12-05 (JP): jobs that launchd runs on a calendar and that are lost when the Mac is off at the time. scripts/missed_jobs.py (launchd job edu.lives.missed-jobs-check: at login and every hour) reminds JP every hour until the job has completed or JP skips it. done_file holds the completion time (YYYY-MM-DD HH:MM:SS) written by the job's script. weekday 1 = Monday ... 7 = Sunday. every_weeks (optional, default 1): 2 means every other week, counted from start (citation chasing, JP 2026-12-17).",
  "jobs": [
   {
    "id": "candidate-update",
    "label": "Weekly candidate update (Elicit, Undermind, Boolean searches, preprint servers, OpenReview, MetaROR)",
    "weekday": 2,
-   "hour": 14,
+   "hour": 15,
    "minute": 0,
    "start": "2026-12-08",
    "done_file": "~/.cache/lives-bench/screening/daily/last_completed.txt",
@@ -14,14 +14,15 @@
   },
   {
    "id": "citation-chase",
-   "label": "Weekly citation chasing (backward and forward from JP includes; OpenAlex and Semantic Scholar)",
+   "label": "Citation chasing every other Friday (backward and forward from JP includes; OpenAlex and Semantic Scholar)",
    "weekday": 5,
    "hour": 14,
    "minute": 0,
    "start": "2026-12-11",
    "done_file": "~/.cache/lives-bench/screening/daily/citation_last_completed.txt",
    "running_pattern": "citation_chase_run.sh",
-   "how_to_run": "bash /Users/ppatel/living-synthesis/pipeline/scripts/citation_chase_run.sh"
+   "how_to_run": "bash /Users/ppatel/living-synthesis/pipeline/scripts/citation_chase_run.sh --once",
+   "every_weeks": 2
   }
  ]
 }

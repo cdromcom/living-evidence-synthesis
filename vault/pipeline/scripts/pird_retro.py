@@ -37,7 +37,7 @@ def run(n):
     import screen_core as SC
     items = json.load(open(WD / f'chunk_{n:02d}.json')); out = WD / f'result_{n:02d}.json'
     if out.exists(): print('chunk', n, 'already done'); return
-    res = SC.screen([{'source_id': i['source_id'], 'title': i['title'], 'abstract': i['abstract']} for i in items], str(WD / f'work_{n:02d}'), also_perplexity=False)
+    res = SC.screen([{'source_id': i['source_id'], 'title': i['title'], 'abstract': i['abstract']} for i in items], str(WD / f'work_{n:02d}'), also_perplexity=False, decider='sonnet')   # Sonnet 5.5 explains with PIRD-OT (JP, 2026-12-17)
     json.dump({r['source_id']: {'relevance': r['relevance'], 'keys': r['sonnet'], 'slots': r['pird'], 'decider': r['decider']} for r in res}, open(out, 'w'), ensure_ascii=False)
     print('chunk', n, 'done', sum(1 for r in res if r['sonnet']), 'of', len(res), 'with Sonnet answers')
 

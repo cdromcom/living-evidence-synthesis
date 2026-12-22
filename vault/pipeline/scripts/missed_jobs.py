@@ -3,7 +3,8 @@
 Run at login and every hour by the launchd job edu.lives.missed-jobs-check. For each job in config/scheduled_jobs.json the latest scheduled time is compared with the job's completion file; a job that has not completed since that time, is not running, and was due at least 15 minutes ago gets a macOS notification now, and again at every hourly check until it has completed or JP skips it.
   python3 missed_jobs.py check [--dry-run] [--now 'YYYY-MM-DD HH:MM']   notify (or only print) the jobs that are overdue
   python3 missed_jobs.py skip JOB_ID                                      JP decides not to run the missed occurrence: the reminders stop until the next scheduled time
-  python3 missed_jobs.py status                                           print every job: last scheduled time, last completion, overdue or not"""
+  python3 missed_jobs.py status                                           print every job: last scheduled time, last completion, overdue or not
+  python3 missed_jobs.py on-week JOB_ID                                   exit 0 when today is a scheduled day of the job (every_weeks), else 1: read by the job's own script"""
 import json, subprocess, sys
 from datetime import datetime, timedelta
 from pathlib import Path
@@ -16,6 +17,8 @@ def last_due(j, now):
     d = now.replace(hour=j['hour'], minute=j['minute'], second=0, microsecond=0)
     d -= timedelta(days=(d.weekday() + 1 - j['weekday']) % 7)
     if d > now: d -= timedelta(days=7)
+    start = datetime.strptime(j['start'], '%Y-%m-%d').date(); every = j.get('every_weeks', 1)   # every_weeks 2: only the weeks 0, 2, 4 ... after start (JP, 2026-12-17)
+    while every > 1 and d.date() >= start and ((d.date() - start).days // 7) % every: d -= timedelta(days=7)
     return d if d.date() >= datetime.strptime(j['start'], '%Y-%m-%d').date() else None
 
 
@@ -38,6 +41,8 @@ def state(j, now):
 def main(a):
     cmd = a[0] if a else 'status'; jobs = json.loads(CFG.read_text())['jobs']
     now = datetime.strptime(a[a.index('--now') + 1], '%Y-%m-%d %H:%M') if '--now' in a else datetime.now()
+    if cmd == 'on-week':
+        j = next(x for x in jobs if x['id'] == a[1]); d = last_due(j, now.replace(hour=23, minute=59)); sys.exit(0 if d and (now.date() - d.date()).days < 7 else 1)   # the scheduled Friday, or a late launchd catch-up within the same week
     if cmd == 'skip':
         (SKIP / f'skip_{a[1]}.txt').write_text(now.strftime(FMT)); print('skipped until the next scheduled time:', a[1]); return
     for j in jobs:

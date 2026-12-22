@@ -1,0 +1,115 @@
+{
+ "n_targets": 46,
+ "n_records": 3269967,
+ "n_seed_rows_removed": 51,
+ "results": {
+  "A-dense": {
+   "recall@100": 0.152,
+   "recall@500": 0.261,
+   "recall@2000": 0.522,
+   "recall@10000": 0.717,
+   "recall@20000": 0.783,
+   "median_rank": 1702.5,
+   "mrr": 0.0134
+  },
+  "A-bm25": {
+   "recall@100": 0.326,
+   "recall@500": 0.587,
+   "recall@2000": 0.739,
+   "recall@10000": 0.826,
+   "recall@20000": 0.957,
+   "median_rank": 293.5,
+   "mrr": 0.0715
+  },
+  "A-hybrid": {
+   "recall@100": 0.304,
+   "recall@500": 0.543,
+   "recall@2000": 0.717,
+   "recall@10000": 0.804,
+   "recall@20000": 0.87,
+   "median_rank": 364.5,
+   "mrr": 0.0519
+  },
+  "B-dense": {
+   "recall@100": 0.217,
+   "recall@500": 0.478,
+   "recall@2000": 0.717,
+   "recall@10000": 0.848,
+   "recall@20000": 0.913,
+   "median_rank": 502.5,
+   "mrr": 0.0107
+  },
+  "B-bm25": {
+   "recall@100": 0.304,
+   "recall@500": 0.609,
+   "recall@2000": 0.848,
+   "recall@10000": 0.957,
+   "recall@20000": 0.978,
+   "median_rank": 272.5,
+   "mrr": 0.0333
+  },
+  "B-hybrid": {
+   "recall@100": 0.37,
+   "recall@500": 0.63,
+   "recall@2000": 0.87,
+   "recall@10000": 0.957,
+   "recall@20000": 0.978,
+   "median_rank": 262.5,
+   "mrr": 0.0426
+  },
+  "C-dense": {
+   "recall@100": 0.391,
+   "recall@500": 0.674,
+   "recall@2000": 0.783,
+   "recall@10000": 0.913,
+   "recall@20000": 0.935,
+   "median_rank": 193.5,
+   "mrr": 0.0953
+  },
+  "C-bm25": {
+   "recall@100": 0.37,
+   "recall@500": 0.674,
+   "recall@2000": 0.87,
+   "recall@10000": 0.957,
+   "recall@20000": 0.978,
+   "median_rank": 230.0,
+   "mrr": 0.038
+  },
+  "C-hybrid": {
+   "recall@100": 0.413,
+   "recall@500": 0.739,
+   "recall@2000": 0.87,
+   "recall@10000": 0.957,
+   "recall@20000": 0.957,
+   "median_rank": 153.5,
+   "mrr": 0.0772
+  },
+  "D-dense": {
+   "recall@100": 0.283,
+   "recall@500": 0.522,
+   "recall@2000": 0.696,
+   "recall@10000": 0.848,
+   "recall@20000": 0.935,
+   "median_rank": 467.5,
+   "mrr": 0.0701
+  },
+  "D-bm25": {
+   "recall@100": 0.217,
+   "recall@500": 0.63,
+   "recall@2000": 0.804,
+   "recall@10000": 0.957,
+   "recall@20000": 0.957,
+   "median_rank": 243.0,
+   "mrr": 0.0148
+  },
+  "D-hybrid": {
+   "recall@100": 0.435,
+   "recall@500": 0.674,
+   "recall@2000": 0.848,
+   "recall@10000": 0.978,
+   "recall@20000": 0.978,
+   "median_rank": 205.5,
+   "mrr": 0.0638
+  }
+ }
+}

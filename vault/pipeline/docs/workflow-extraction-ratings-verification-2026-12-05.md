@@ -12,7 +12,7 @@ No model was called and nothing was run to make this document. Anything I worked
 - The run stops and waits five times for a human. If nobody acts, the process exits (exit code 3) and nothing more is spent. Nothing runs "in the background" while it waits.
 - The run does not write the Google Sheet and does not write vault pages. The sheet is built afterwards with `run_to_gsheet.py`. SRC pages and node pages are written afterwards by `write_src.py` and `write_nodes.py`.
 - The batch spending cap is `cap_usd` = 12.0 in config/pipeline.json (the old text at the top of lives_run.py says 5.55; the config wins). The cap does not cover every paid call (section 5).
-- Batch mode is the default and is used for the large stages. Small stages are forced to standard mode.
+- Batch mode is the default and is used for every stage since 2026-12-16. Before that, five small stages were forced to standard mode.
 
 Terms used below:
 - **Batch mode**: the request goes to the provider's batch service. About half price (the exact discount is per model in models.json). Results can take minutes to 24 hours.
@@ -61,6 +61,15 @@ Models and effort below are exactly as in config/models.json. In every row "API"
 - Files: updates `picost.json`; `RUN/<paper>/highlights/*.png`.
 - Stop rule: if more than 25% of a paper's quotes are not found in its PDF, the whole batch stops ("extraction is unreliable").
 
+### Stage 2a: tables and figures (free script, PyMuPDF; added 2026-12-16)
+
+- Script: `tables_and_figures.py`, called by `lives_run.py` after the spans. No model calls, no cost. If it fails, the run prints why and goes on.
+- Saves every captioned table and figure as a picture in `sysrev/tables-and-figures/<surname>-<year>-<short title>/`, for example `tu-2026-paperaudit-bench/table-02_p07_human-detection-rate-neurips-subset.png` (`p07` = PDF page 7, `supp1-p03` = page 3 of the first supplement). `index.csv` has one row per picture and one per caption without a picture. A table that runs over several pages gets one picture per page; the later ones end in `_continued.png`.
+- The pictures stay on this computer (`.gitignore`, `check_repo_sync.py`). QUE, EVD, CLM, CVT, and SRC pages are not read or changed.
+- **Checking page (Human Expert, optional, does not stop the run):** the run opens http://127.0.0.1:8791 in Brave by itself after it saves pictures that nobody has checked (JP, 2026-12-16). It starts with the list "Look at these first", or with the unchecked pictures when that list is empty. To open it at any other time: `python3 pipeline/scripts/tables_and_figures.py serve`. The list holds pictures that overlap, are very small, or cut through a line of text, and captions without a picture, plus the items written to `look-first.json` after a review by eye. Runs do not do that review. JP marks a picture correct, draws a better box, adds a missed item, or marks a caption as having nothing to save.
+- **Learning from JP's boxes:** every mark in `provenance/crop-corrections.json` keeps JP's box beside the box the code found. `tables_and_figures.py score` compares the two for all marks. Run it before and after any change to the crop rules. The rules do not change by themselves: a person or Claude changes the code, then looks at the changed boxes of all papers.
+- JP's marks are kept in `pipeline/provenance/crop-corrections.json`. `pdf_pages.visual_blocks` reads them, so the whole-table crops for EVD quotes and for the number checks use JP's boxes too. A mark follows the content of the page, so it still holds in a later run or when supplements are joined.
+
 ### Stage 2b: question-merge proposals (QUE)
 - Does: finds pairs of similar questions across this batch and all earlier batches, then asks a model whether each cluster is a true duplicate.
 - Done by: script plus model. Candidates: **EmbeddingGemma 2**, runs locally, similarity 0.88 or more. Judgement: **Claude Sonnet 5.5** (`claude-sonnet-5-5`), API Anthropic, effort **medium**, role `question_merge`.
@@ -71,7 +80,7 @@ Models and effort below are exactly as in config/models.json. In every row "API"
 ### Stage 3: quote check (screenshot of each quote)
 - Does: shows each extracted quote (finding quotes, plus the quotes behind QUE, CLM, CVT) as a highlighted screenshot with the model's text (A) and the PDF text layer (B). Says whether each equals the print and whether differences change the meaning. A quote whose differences change the meaning gets the flag `quote_differs_from_print`, which sends its finding to stage 4.
 - Done by: model. **GPT-6.2 Sol** (`gpt-6.2-sol`), API OpenAI, effort **low**, role `quote_check`. (The docstring of the function says Neon; the config says Sol, a model that did not write the quotes.)
-- Mode: standard (the stage is in `standard_stages`).
+- Mode: batch since 2026-12-16 (`standard_stages` is empty); standard before.
 - Files: adds a `vision` entry to each quote in `picost.json`; screenshots in `RUN/<paper>/quote_crops/`.
 
 ### Stage 4: recheck (flagged findings only)
@@ -89,7 +98,7 @@ Models and effort below are exactly as in config/models.json. In every row "API"
 ### Stage 6: checks on every finding (EVD candidates)
 - Does: (a) three decision models score each finding on relevancy, fidelity, numbers in the source and (for tables and figures) table-cell match; (b) a model looks at a screenshot of every finding; (c) only disagreements between the screenshot judgement and the decision-model score go to a third model.
 - Done by: (a) script calling **Perplexity pplx-decider-v1.3**, **Liquid d1.3-ultra** (fallback d1.2-ultra, chosen by the startup probe), **Baseten bison-1**; Perplexity and bison-1 read text only. (b) **GPT-6.2 Sol**, API OpenAI, effort **medium**, role `vision_check`. (c) **Claude Sonnet 5.5**, API Anthropic, effort **medium**, role `vision_dispute`. The docstring of lives_run.py names Opus for (c); the config says Sonnet 5.5.
-- Mode: decision models are plain HTTP calls. (b) and (c) are standard mode (`checks_vision`, `checks_opus` are in `standard_stages`).
+- Mode: decision models are plain HTTP calls. (b) and (c) are batch since 2026-12-16 (`standard_stages` is empty); standard before.
 - Thresholds (config `checks`): score below 0.60 is low; spread between models above 0.35 is "checks disagree". `checks.sample` = 0.10 is in the config, but I did not find it used; every finding gets a vision look **[inferred]**.
 - Files: `RUN/<paper>/checks.json` (final value per finding: pass, fail, cannot verify, needs JP); `RUN/<paper>/crops/`.
 - Skipped with `--skip checks`.
@@ -112,7 +121,7 @@ Models and effort below are exactly as in config/models.json. In every row "API"
   - Node-detail check by **Gemini 4 Neon**, API Google, effort **medium** (role `node_check`), batch (`draft_check`). Neon is not the author, so the check is not marked "own draft".
   - Writing-rules check: script, no model (length, parentheses, all-caps words, quote present, link reasons, no em dash, and so on).
   - Decision-model check of each EVD (fidelity and numbers in source): the three decision models.
-  - EVD rework: an EVD with decision-model score below 0.60, or one corrected from supplementary material, goes to **Gemini 4 Neon**, effort **medium** (role `evd_rework`), standard mode. It may correct errors only; a change is accepted only if the change list reproduces the new text exactly, writing rules pass and the score reaches 0.60.
+  - EVD rework: an EVD with decision-model score below 0.60, or one corrected from supplementary material, goes to **Gemini 4 Neon**, effort **medium** (role `evd_rework`), batch since 2026-12-16 (standard mode before). It may correct errors only; a change is accepted only if the change list reproduces the new text exactly, writing rules pass and the score reaches 0.60.
 - Files: `RUN/<paper>/drafts.json` (every node with a status such as pass, needs JP review). The drafts stay in the run folder; nothing goes to the vault.
 - Skipped with `--skip draft`, which also skips everything after it up to quality signals.
 
@@ -170,7 +179,7 @@ Models and effort below are exactly as in config/models.json. In every row "API"
 ### Stage 9: verification of every extracted item
 - Does: each extracted item gets scores from the three decision models; a model judge is called only when the three do not agree on the same side of 0.5. Item types: the six PIRD-OT slots of each finding (PIRDOT), quotes (QUOTE), QUE rewording against the original, CLM and CVT against their passage, and each quality rating against its quote (QUALITY).
 - Judge: **GPT-6.2 Sol**, API OpenAI, effort **medium** (`verify_judge`) for items Neon produced (extraction items and Neon's or Opus's ratings). **Gemini 4 Neon**, effort **medium** (`verify_judge_alt`) judges what Sol produced (Sol's adjudicated ratings). A model never judges its own output; the code stops if the judge equals the extractor.
-- Mode: standard (`verify_sonnet` is in `standard_stages`; the key name is old, the model is Sol or Neon).
+- Mode: batch since 2026-12-16 (`standard_stages` is empty); standard before. The key name `verify_sonnet` is old; the model is Sol or Neon.
 - Then `add_image_scores`: **Liquid** (the decision model that reads images) scores each item that has a screenshot. Only digit comparisons on quotes vote; other image scores are shown but do not vote.
 - Then `numbers_on_pages.run_numbers_check`: (1) numbers in statements not found in the cited pages' text are looked up on screenshots by Liquid (yes or no per number, with a one-digit control); (2) since 2026-12-12, every numbers entry that stage 2 marked `image_check` is read by **Gemini 4 Neon**, effort **low**, through the **Batch API** (standard calls when the run is in standard mode), `config/pipeline.json` `numbers_check`. Each distinct table or figure (paper, page, label) is cropped once with its caption (`RUN/<paper>/number_crops/`), with the following page(s) added when the table continues there, and sent once. Neon transcribes a table into rows and columns, or lists the numbers printed on a figure with their panel, series, category and measure (no estimates from bar heights). Code then looks each number up by row and column (`numbers_on_pages.table_lookup`, using the row and column names of `table_cells_check`) or by label (figures, `figure_lookup`), and compares strictly: the main number must be the cell's first number (or a percent printed in it) and every other number of two or more digits (SD, CI bounds) must also be in the cell; the same lookup with one digit changed must fail. A value that is one whole bracketed or ± part of the cell, written the same, also counts (the range 0.68–0.96 of '0.85 (0.68–0.96)', the percent 90.5 of '19 (90.5)', the SD 0.14 of '2.76(±0.14)'); a sign difference does not (0.16 is not -0.16). A read that comes back with no rows, or with a third or more of its numbers not located, is read a second time from whole pages (the block page, the cited pages and the page after), because a crop can miss a table whose caption is under it or cut off the spanning header rows; the transcription that confirms more numbers is kept and both rounds are paid (`stage_log.numbers_check.wide_pages_round`). A read cut off at the output budget is sent once more with 65,000 tokens, and batches are split to stay under Gemini's 19 MB inline limit. Result per number: 'confirmed by Neon' or 'not confirmed: JP check', written to `numbers_check.json` (`image_checked`) and onto the numbers entry in `picost.json` (`image_check_result`: reader, read_id, transcribed cell or value, match, control_rejected, why, cost share). Neon's transcriptions are kept in `RUN/<paper>/number_reads/`. Neon's cost counts toward the cap: nothing is submitted when spent plus the worst case passes `cap_usd`. `numbers_check.image_reader: "liquid"` switches back to the earlier Liquid yes or no check (kept for comparison; in the 2026-12-11 test Liquid found 47 of 70 known cells and Neon 66 of 70, 0 wrong). What is not confirmed goes to JP. Numbers that stage 2 found not to be table cells (`statement_check`, see stage 2) are not read by Neon: their values join the statement numbers of (1) and are listed per finding in `numbers_check.json` (`flagged[].statement_check_numbers`). `run_to_gsheet.py` builds a 'Numbers for JP (EVD)' tab from `numbers_check.json`: every image-checked number that is not confirmed and every statement number Liquid did not see, with the crop (picture, or an 'open screenshot' link with `--link-images` and `--link-map`), and two columns for JP: 'JP: number correct?' (dropdown: yes, correct where named; yes, but in another place; no, wrong value; no, not in the paper; cannot tell) and 'JP: note'. `numbers_redo.py` reruns stage 2, this step and the recheck of newly flagged findings on finished runs into a new run folder, without extracting again. Its source runs are the extraction runs (earlier redo folders are skipped). `--reuse-reads RUN` takes an earlier redo's Neon transcriptions and Liquid answers, at no cost, wherever the crop images are byte for byte the same (`numbers_on_pages.reuse_reads`, `same_images`); only changed crops are sent to Neon. `--recheck-not-reported-from RUN` adds the findings RUN rechecked while their metrics were 'Not reported'. `--project` stops after stage 2 and prints the cost projection.
 - Files: `RUN/verification.json` (one score per model, majority, mean, agreement count).
@@ -221,13 +230,13 @@ Quality signals rated by models (18): construct-validity, internal-validity, ext
 
 | Role | Model, API, effort | Mode | How it works |
 | --- | --- | --- | --- |
-| Rater 1 (`raters`, key neon) | Gemini 4 Neon, Google, medium | batch | Reads the whole PDF. Two requests per paper: one for the 18 signals, one for the 40 TRIPOD rows (24,000 output tokens each). Reports rating, quote anchors, locator and confidence. |
-| Rater 2 (`raters`, key opus) | Claude Opus 5.5, Anthropic, medium | batch | Same two requests, blind to Neon. Opus is used nowhere else. |
+| Rater 1 (`raters`, key neon) | Gemini 4 Neon, Google, medium | batch | Reads the whole PDF. One request per paper for the 18 signals and the 40 TRIPOD rows (60,000 output tokens; two requests of 24,000 before 2026-12-16). Reports rating, quote anchors, locator and confidence. |
+| Rater 2 (`raters`, key opus) | Claude Opus 5.5, Anthropic, medium | batch | Same request, blind to Neon. Opus is used nowhere else. |
 | Adjudicator (`qs_adjudicator`) | GPT-6.2 Sol, OpenAI, medium | batch | One request per paper covering only the rows where the raters differ or one gave no valid rating. Sees both answers in random order. Three different ratings give "no majority". |
 | Fallback (`qs_fallback`) | GPT-6.2 Sol, OpenAI, high | not used | Only used when exactly one rater is configured. With two raters the code does not use it. |
 | Max-accuracy mode | three raters | off | `quality_signals.max_accuracy` is false. |
 
-Requests for 5 papers: 20 rater requests (10 to Google, 10 to Anthropic) plus up to 5 adjudication requests.
+Requests for 5 papers: 10 rater requests (5 to Google, 5 to Anthropic) plus up to 5 adjudication requests.
 
 Things to know:
 - In two-rater mode the raters' confidence (high, medium, low) is stored but does not send a row to the adjudicator. Only a difference does. The `needs_human` status exists only in the one-rater mode, which is not active **[inferred]**.
