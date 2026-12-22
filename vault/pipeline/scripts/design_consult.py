@@ -8,7 +8,7 @@ from pathlib import Path
 import call_logger as cl
 
 ap = argparse.ArgumentParser(); ap.add_argument('--run-id', required=True); ap.add_argument('--prompt', required=True); ap.add_argument('--enhance', required=True)
-ap.add_argument('--consult', default='claude-fable-5-2,gpt-6.2-sol'); ap.add_argument('--improve', default='claude-opus-5-5,claude-sonnet-5-5'); a = ap.parse_args()
+ap.add_argument('--consult', default='claude-fable-5-2,gpt-6.2-sol'); ap.add_argument('--improve', default='claude-opus-5-6,claude-sonnet-5-6'); a = ap.parse_args()
 
 
 def find(p):

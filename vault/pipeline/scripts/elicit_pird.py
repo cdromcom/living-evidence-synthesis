@@ -9,7 +9,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import llm_batch as L
 BK = Path.home() / '.cache/lives-bench/wt-pr86/vault/pipeline/screening/2026-12-03_gsheet-backup/Candidates_Elicit_2026-11-24__ranked_.csv'
 OUT = Path.home() / '.cache/lives-bench/screening/elicit_pird'; OUT.mkdir(exist_ok=True)
-MODEL = 'claude-sonnet-5-5'
+MODEL = 'claude-sonnet-5-6'   # JP, 2026-12-21 (Sonnet 5.5 before); effort low because thinking cannot be turned off on 5.6 models
 SYSTEM = """You fill in a PIRD summary for a paper that evaluates AI-assisted research evaluation (for example LLM peer review, error detection, reviewer assignment, review-quality scoring). Use only the title and abstract.
 P (Population): the corpus of manuscripts, proposals or reviews being evaluated, with size, field and year when stated (e.g. 58 open-access phase 3 randomized trials from 2026, paired error-seeded and unmodified).
 I (Index test): the AI system, prompt and decision rule under test. Begin with the task type in a few words (e.g. error detection, review generation, score prediction, reviewer-comment classification), then name the models or tools.
@@ -22,7 +22,7 @@ def rows(): return [r for r in csv.DictReader(open(BK, encoding='utf-8')) if r['
 
 def submit():
     rs = rows(); t0 = time.strftime('%H:%M:%S')
-    job = L.submit_batch([L.Req(str(i), MODEL, f"Title: {r['Title'].strip()}\nAbstract: {r['Abstract'].strip()}", system=SYSTEM, max_tokens=500) for i, r in enumerate(rs)])
+    job = L.submit_batch([L.Req(str(i), MODEL, f"Title: {r['Title'].strip()}\nAbstract: {r['Abstract'].strip()}", system=SYSTEM, effort='low', max_tokens=4000) for i, r in enumerate(rs)])
     (OUT / 'job.json').write_text(json.dumps({**job, 'started': t0}), encoding='utf-8'); print('submitted', job['id'], len(rs), t0)
 
 def fetch():

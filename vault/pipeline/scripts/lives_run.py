@@ -6,11 +6,11 @@
 
 Stages (one request per paper, or per paper with flagged findings, per stage; the whole stage goes out as ONE batch or one parallel standard run):
   0 screening   (RETIRED per JP 2026-12-04: the three-embedding vote, Haiku and Sonnet as the decider are retired; --screen and the prompt for a dataset remain in the code but are not part of a run; screening is screen_core.screen, where Perplexity pplx-decider-v1.3 decides and Sonnet 5.5 is consulted) (JP, 2026-11-30) before the first step the run asks for a dataset (a .xlsx, .csv or Google Sheet with candidate papers and, in a tab named Seeds, example papers; or the vault's own papers as seeds) and screens the candidates and the given PDFs against the seeds with three local embedding models and a majority vote (screen_papers.py); JP reads the result and decides; nothing is dropped. --screen DATASET gives it without the question; --no-screen skips it
-  1 picost      Gemini 4 Neon reads each PDF and returns PIRD-OT records (P, I, R, D, T, context, metrics) with locators and verbatim spans (prompts/pirdot-v1.md; the stage key and picost.json keep their old names)
+  1 picost      roles.extract (Claude Opus 5.6 since 2026-12-21, JP; Gemini 4 Neon before) reads each PDF and returns PIRD-OT records (P, I, R, D, T, context, metrics) with locators and verbatim spans (prompts/pirdot-v1.md; the stage key and picost.json keep their old names)
   2 spans       local, free: PyMuPDF finds every span, returns bounding boxes, saves highlighted pages, checks that each number is on the page; flags low-confidence,
                 multi-page, scanned and not-found items
   3 recheck     GPT-6.2 Sol re-extracts the flagged findings from the PDF; since 2026-12-12 it is given each finding's statement and numbers list to know which finding is meant (prompts/recheck-v4.md)
-  4 adjudicate  roles.adjudicate (Claude Sonnet 5.5 since 2026-11-27) decides, from the PDF, where Neon and Sol disagree (prompts/adjudicate-v2.md)
+  4 adjudicate  roles.adjudicate (Gemini 4 Neon since 2026-12-21, JP; Claude Sonnet 5.5 from 2026-11-27) decides, from the PDF, where the extractor and Sol disagree (prompts/adjudicate-v2.md)
   5 checks      decision models score every finding (relevancy, fidelity, quote and table grounding); Sol vision on flagged, low-confidence and 10% sampled crops; Opus on rare disputes
   2b qmerge     (JP, 2026-11-28) question_merges.py proposes merges (EmbeddingGemma 2 candidates, a cheap model's judgement); STOP FOR REVIEW question_merges: the run stops before draft until JP has decided each proposal
   6 draft       EVD, QUE, CLM, CVT nodes: roles.authors draft, roles.critics revise, roles.voters vote, roles.tiebreak breaks ties (see config/models.json); drafts stay in the run folder

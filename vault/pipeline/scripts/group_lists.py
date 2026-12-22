@@ -24,7 +24,7 @@ import signals_common as sc
 VAULT = sc.VAULT
 DG = VAULT / 'sysrev' / 'dgraph'
 RUNS = VAULT / 'pipeline' / 'runs' / 'group-lists'
-MODEL = 'claude-opus-5-5'
+MODEL = 'claude-opus-5-6'   # JP, 2026-12-21 (Opus 5.5 before)
 MIN_ITEMS = 6
 SECTIONS = {   # folder -> headings whose lists are grouped
     'source': [r'#{2,3} 📊 Evidence', r'#{2,3} 💡 Claims', r'#{2,3} ❓ Questions', r'#{2,3} 🛑 Caveats'],

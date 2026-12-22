@@ -27,7 +27,7 @@ REPO = VAULT.parent
 OUT_JSON = REPO / 'lib' / 'promptTactics.generated.json'
 RUNS = VAULT / 'pipeline' / 'runs' / 'prompt-tactics'
 GRAPH = REPO / 'lib' / 'graph-data.generated.json'
-RATERS = [('gemini-4-neon', 'high'), ('claude-opus-5-5', 'medium')]
+RATERS = [('gemini-4-neon', 'high'), ('claude-opus-5-6', 'medium')]
 JUDGE = ('gpt-6.2-sol', 'medium')
 TACTICS = {
     'zero': 'Zero-shot: the prompt gives no worked example.',
