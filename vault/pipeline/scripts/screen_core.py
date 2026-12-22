@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """The one screening rule for every candidate source (JP, 2026-12-04, evening: new prompt and rating system, for NEW runs only; older records keep the Perplexity-decided Decision they were given).
 
+  NOW (JP, 2026-12-21): DECIDER = 'first': Claude Sonnet 5.6 (FIRST_MODEL, effort low, batch API with prompt caching, one retry batch) decides every run with the approved prompt; relevance 2 or 3 include, 1 maybe, 0 exclude. Its answers are in result['first'] and the FPK tab columns. Then Claude Opus 5.6 (SECOND_MODEL, effort medium) gives the second opinion on every include and maybe (FK columns). Perplexity Decider 1.3 still runs beside the first model on every record and decides the records it gives no answer for. Chosen on JP's 447 labels (evals/screening-2026-12-21-models-5-6): recall 85 of 86, precision 0.64 (Haiku 5.5 then Opus 5.5: 84 of 86, 0.60). decider='haiku' still runs the earlier Haiku 5.5 rule.
+  SECOND OPINION (JP, 2026-12-19; Opus 5.6 since 2026-12-21): after the first model decides, Opus rates every include (Opus 5.6 since 2026-12-21; Opus 5.5 from 2026-12-19, Fable 5.2 earlier that day) and maybe with the same approved prompt (batch API with prompt caching, effort medium; result['second']); it never changes the Decision; a 0 rating marks the row 'likely no' (grey). Skipped above MAX_SECOND_RUN_USD.
   NOW (JP, 2026-12-17): DECIDER = 'haiku': Haiku 5.5 decides every run with the approved prompt, batch mode, one retry batch (title-only wording); relevance 2 or 3 include, 1 maybe, 0 exclude. Its answers are in result['haiku'] and its PIRD-OT slots in result['pird']. Perplexity Decider 1.3 runs beside it on every record (Perplexity column) and decides the records Haiku gives no answer for (decider 'perplexity (fallback)'). The Sonnet columns stay blank. pird_retro.py passes decider='sonnet' (Sonnet 5.5 explains with PIRD-OT). The text below describes the earlier deciders, kept for a switch back.
 
   Decision = Sonnet 5.5 (batch API only): relevance 2 or 3 include, 1 maybe, 0 exclude, ERROR when Sonnet gave no answer after one retry batch.
@@ -28,11 +30,37 @@ HERE = Path(__file__).resolve().parent
 PROMPT_FILE = HERE.parent / 'config' / 'screen_prompt_pirdot_2026-12-04.txt'   # the ONE prompt file for new runs (PIRD-OT prompt, JP 2026-12-04 evening); every screening script reads it through this module
 OLD_PROMPT_FILE = HERE.parent / 'config' / 'screen_prompt_2026-12-04.txt'   # the earlier approved prompt: older runs used it (perplexity_only, which catches up the older tabs, still does)
 COST_PER_PAPER = 0.0045   # USD per paper for the Sonnet batch with the PIRD-OT prompt: MEASURED from batch usage on 2026-12-05 (Zenodo records USD 0.0045, NBER records USD 0.0036, 30 NBER records with the first prompt USD 0.00303); the old prompt measured USD 0.00167. The higher Zenodo value is used so the USD 10 guard errs on the side of Perplexity. Refresh it from sonnet_usage.json after real runs.
-DECIDER = 'haiku'   # JP, 2026-12-17: Haiku 5.5 decides every run with the approved prompt (batch mode; eval of 447 JP labels: recall 86 of 88, Sonnet 85 of 88). Before that, since 2026-12-15: JP, 2026-12-15: Perplexity Decider 1.3 decides every run (recall and cost first; no Sonnet call, no Anthropic credit). Set to 'sonnet' to go back to Sonnet 5.5 with the USD 10 guard below.
+DECIDER = 'first'   # JP, 2026-12-21: Sonnet 5.6 decides (FIRST_MODEL), Opus 5.6 gives the second opinion. Before that, since 2026-12-17: DECIDER = 'haiku'   # JP, 2026-12-17: Haiku 5.5 decides every run with the approved prompt (batch mode; eval of 447 JP labels: recall 86 of 88, Sonnet 85 of 88). Before that, since 2026-12-15: JP, 2026-12-15: Perplexity Decider 1.3 decides every run (recall and cost first; no Sonnet call, no Anthropic credit). Set to 'sonnet' to go back to Sonnet 5.5 with the USD 10 guard below.
 PPX_MAYBE_CUTOFF = 0.3   # JP, 2026-12-15: a record Perplexity rates 0 becomes maybe when its probabilities of relevance 1, 2 and 3 add up to this or more (recall on JP's 84 labels 0.95 instead of 0.92)
 MAX_SONNET_RUN_USD = 10   # USD: if records x COST_PER_PAPER is above this, the Sonnet batch is not submitted and Perplexity decides the run
 APPROVED_FILE = HERE.parent / 'config' / 'screen_prompt_approved.json'
 MODEL = 'claude-sonnet-5-5'; EFFORT = 'between_tools'
+FIRST_MODEL = 'claude-sonnet-5-6'; FIRST_NAME = 'Sonnet 5.6'; FIRST_EFFORT = 'low'; FIRST_MAX_TOKENS = 4000; FIRST_USD_PER_RECORD = 0.0039; MAX_FIRST_RUN_USD = 24   # MAX_FIRST_RUN_USD: JP's cap per batch (USD 24); above it the first-pass batch is not submitted and Perplexity decides the run. JP, 2026-12-21. Effort low: thinking cannot be turned off on the 5.6 models (effort 'none' returns an error). USD per record measured 2026-12-21 (447 records, USD 1.76, batch price)
+SECOND_MODEL = 'claude-opus-5-6'; SECOND_NAME = 'Opus 5.6'; SECOND_EFFORT = 'medium'; SECOND_OPINION = True; SECOND_USD_PER_RECORD = 0.0087; MAX_SECOND_RUN_USD = 24   # JP, 2026-12-21: Opus 5.6 (134 records, USD 1.16 at full input price, about 0.70 with the prompt cache). Before that, JP, 2026-12-19: Opus 5.5 gave the second opinion (Fable 5.2 was chosen first the same day, then replaced for cost). USD per record measured 2026-12-19 at full input price (204 records, USD 1.78; with the prompt cache the cost from the token counts is about USD 1.07); 24 = JP's cap per batch
+FK_55 = ['Opus 5.5 second opinion (0-3)', 'Opus 5.5: likely no?', 'Opus 5.5: reason', 'Opus 5.5 and Perplexity disagree?']   # rows from 2026-12-19 to 2026-12-21; blank on newer rows
+FK = [f'{SECOND_NAME} second opinion (0-3)', f'{SECOND_NAME}: likely no?', f'{SECOND_NAME}: reason', f'{SECOND_NAME} and Perplexity disagree?']   # the second-opinion columns written now
+FPK = [f'{FIRST_NAME} relevance (0-3)', f'{FIRST_NAME}: names an AI system?', f'{FIRST_NAME}: AI evaluates research outputs?', f'{FIRST_NAME}: human or benchmark comparison?', f'{FIRST_NAME}: reason']   # the first-pass columns written now (JP, 2026-12-21)
+NEW_COLS = FK_55 + FPK + FK   # after HKR at the right end of every candidate tab, in this order
+DISAGREE = 'check: models disagree'   # JP, 2026-12-19: Opus rated 0 but Perplexity's probability of relevance 1 to 3 is PPX_MAYBE_CUTOFF (0.3) or more; light orange row   # tab columns, at the end of every candidate tab
+FK_NOTES = {'Haiku 5.5 relevance (0-3)': 'Claude Haiku 5.5 (batch API, approved PIRD-OT prompt) rated the paper 0 to 3. Since 2026-12-17 this sets the Decision: 2 or 3 include, 1 maybe, 0 exclude.',
+    'Haiku: names an AI system?': 'Haiku answer (yes / no / unclear): does the paper study or use an AI system, language model or agent?',
+    'Haiku: AI evaluates research outputs?': 'Haiku answer (yes / no / unclear): does the AI judge the quality of research outputs (not screening, extraction, patient care or student essays)?',
+    'Haiku: human or benchmark comparison?': 'Haiku answer (yes / no / unclear): is the AI compared with human experts or another reference standard?',
+    'Haiku: reason': "Haiku's one-sentence reason for its relevance rating (added 2026-12-19).",
+    'Opus 5.5 second opinion (0-3)': 'Claude Opus 5.5 (batch API, prompt caching, same approved prompt, medium effort) rated the paper 0 to 3. Run only on include and maybe rows, every source, weekly (JP, 2026-12-19). It never changes the Decision. Blank on exclude rows, rows before 2026-12-19, and when Opus gave no answer.',
+    'Opus 5.5: likely no?': 'likely no = Opus rated the paper 0. The row turns grey so you can skim it last; the Decision stays as Haiku set it. Test on your labels (2026-12-19): of the 204 papers Haiku sent you, Opus rated 64 as 0 and none of them was relevant (84 of 84 relevant kept, after you relabeled 2 records as no; before that, Opus had set aside those 2); the share of relevant papers among the rest rose from 0.41 to 0.60.',
+    'Opus 5.5: reason': "Opus's one-sentence reason for its rating.",
+    FPK[0]: f'Claude {FIRST_NAME} (batch API, prompt caching, approved PIRD-OT prompt, effort low) rated the paper 0 to 3. Since 2026-12-21 this sets the Decision: 2 or 3 include, 1 maybe, 0 exclude. Test on your 447 labels (2026-12-21): it sent you 134 records and found 85 of the 86 relevant ones (precision 0.63); Haiku 5.5 sent 204 and found 84. Blank on rows before 2026-12-21.',
+    FPK[1]: f'{FIRST_NAME} answer (yes / no / unclear): does the paper study or use an AI system, language model or agent?',
+    FPK[2]: f'{FIRST_NAME} answer (yes / no / unclear): does the AI judge the quality of research outputs (not screening, extraction, patient care or student essays)?',
+    FPK[3]: f'{FIRST_NAME} answer (yes / no / unclear): is the AI compared with human experts or another reference standard?',
+    FPK[4]: f"{FIRST_NAME}'s one-sentence reason for its relevance rating.",
+    FK[0]: f'Claude {SECOND_NAME} (batch API, prompt caching, same approved prompt, medium effort) rated the paper 0 to 3. Run only on include and maybe rows, every source, weekly (since 2026-12-21; Opus 5.5 before, in its own columns). It never changes the Decision. Blank on exclude rows, older rows, and when Opus gave no answer.',
+    FK[1]: f'likely no = {SECOND_NAME} rated the paper 0. The row turns grey so you can skim it last; the Decision stays as {FIRST_NAME} set it. Test on your 447 labels (2026-12-21): of the 134 papers {FIRST_NAME} sent you, Opus 5.6 rated 2 as 0 and neither was relevant (85 of 85 relevant kept); precision rose from 0.63 to 0.64.',
+    FK[2]: f"{SECOND_NAME}'s one-sentence reason for its rating.",
+    FK[3]: f'check: models disagree = {SECOND_NAME} rated the paper 0 (likely no) but Perplexity Decider 1.3 gave it a probability of relevance 1 to 3 of 0.3 or more. The row turns light orange instead of grey: look at it before the grey rows.',
+    'Opus 5.5 and Perplexity disagree?': 'check: models disagree = Opus rated the paper 0 (likely no) but Perplexity Decider 1.3 gave it a probability of relevance 1 to 3 of 0.3 or more. The row turns light orange instead of grey: look at it before the grey rows. Test on your labels (2026-12-19): 9 of the 64 papers Opus rated 0 got this mark, including both papers Opus set aside while they were still labeled relevant (you later relabeled them no). Costs nothing extra: Perplexity already rates every paper.'}
+HKR = ['Haiku 5.5 relevance (0-3)', 'Haiku: names an AI system?', 'Haiku: AI evaluates research outputs?', 'Haiku: human or benchmark comparison?', 'Haiku: reason']   # the Haiku columns of the candidate tabs (the first four already existed; 'Haiku: reason' added 2026-12-19)
 HAIKU_MODEL = 'claude-haiku-5-5'; HAIKU_EFFORT = 'none'   # as in haiku_parallel.py and the 2026-12-17 eval
 SLOTS = ['P', 'I', 'R', 'D', 'O', 'T']   # the six PIRD-OT slots the prompt returns
 PIRD_HEAD = ['PIRD-OT: Population', 'PIRD-OT: Index test', 'PIRD-OT: Reference test', 'PIRD-OT: Diagnosis of interest', 'PIRD-OT: Outcome', 'PIRD-OT: Timeframe']   # the six tab columns, filled on new tabs only
@@ -126,15 +154,15 @@ def record_usage(wd, tag, res, L, model=MODEL):
     f.write_text(json.dumps(u, indent=1), encoding='utf-8')
 
 
-def sonnet_answers(papers, ids, workdir, L=None, prompt=None, model=MODEL, effort=EFFORT, tag='sonnet'):
+def sonnet_answers(papers, ids, workdir, L=None, prompt=None, model=MODEL, effort=EFFORT, tag='sonnet', max_tokens=1000):
     """Sonnet 5.5 alone in batch mode (llm_batch only). Returns {id: parsed answer}; ids without an answer after the retry batch are missing."""
     if L is None:
         if os.environ.get('LIVES_OFFLINE'): raise RuntimeError('LIVES_OFFLINE is set: a Sonnet batch call was refused (the selftest must stub sonnet_answers or pass L)')
         import llm_batch as L
     wd = Path(workdir); wd.mkdir(parents=True, exist_ok=True); jf = wd / 'jobs.json'; jobs = json.loads(jf.read_text()) if jf.exists() else {}
     Q = {i: (p['title'].strip(), (p.get('abstract') or '').strip()) for i, p in zip(ids, papers)}
-    extra = '\n\nNo more text can be supplied. Judge from what is given and return only the JSON object.' if tag == 'haiku' else ''   # Haiku sometimes asks for a missing abstract instead of rating (haiku_parallel.py retry)
-    mk = lambda xs, x='': [L.Req(i, model, f'Title: {Q[i][0]}\nAbstract: {Q[i][1] or ("(no abstract is available for this record)" if tag == "haiku" else "")}{x}', system=prompt, effort=effort, max_tokens=1000) for i in xs]
+    extra = '\n\nNo more text can be supplied. Judge from what is given and return only the JSON object.' if tag in ('haiku', 'first', 'second') else ''   # Haiku sometimes asks for a missing abstract instead of rating (haiku_parallel.py retry)
+    mk = lambda xs, x='': [L.Req(i, model, f'Title: {Q[i][0]}\nAbstract: {Q[i][1] or ("(no abstract is available for this record)" if tag in ("haiku", "first", "second") else "")}{x}', system=prompt, effort=effort, max_tokens=max_tokens) for i in xs]
     def wait(job, tag):
         while L.poll_batch(job) == 'running': time.sleep(30)
         res = L.fetch_batch(job); record_usage(wd, tag, res, L, model)
@@ -146,6 +174,45 @@ def sonnet_answers(papers, ids, workdir, L=None, prompt=None, model=MODEL, effor
         if rt not in jobs: jobs[rt] = L.submit_batch(mk(miss, extra)); jf.write_text(json.dumps(jobs), encoding='utf-8'); print(tag, 'retry batch', jobs[rt]['id'], len(miss), time.strftime('%H:%M:%S'), flush=True)
         out.update(wait(jobs[rt], rt)); print(tag, 'answers after the second try', len(out), 'of', len(Q), flush=True)
     return out
+
+
+def second_opinion(papers, ids, out, workdir, L, prompt):
+    """JP, 2026-12-19 (Opus 5.6 since 2026-12-21, SECOND_MODEL): Opus rates every include and maybe of the run with the approved prompt (batch API, prompt caching by llm_batch.plan_caching, effort medium). Adds r['second'] = {relevance, reason}
+    (None when not run or no answer). The Decision never changes. A failed batch is logged and leaves the second-opinion columns blank; the run goes on. Skipped above MAX_SECOND_RUN_USD."""
+    for r in out: r['second'] = None
+    sel = [k for k, r in enumerate(out) if r['decision'] in ('include', 'maybe')]
+    if not SECOND_OPINION or not sel: return
+    est = len(sel) * SECOND_USD_PER_RECORD
+    jf = Path(workdir) / 'jobs.json'; started = jf.exists() and 'second' in json.loads(jf.read_text())   # a batch already submitted by a stopped run is waited for, not cost-checked again
+    if est > MAX_SECOND_RUN_USD and not started:
+        log_line(workdir, f'{SECOND_NAME} second opinion skipped: {len(sel)} records, estimate USD {est:.2f} is above the USD {MAX_SECOND_RUN_USD} cap per batch; the second-opinion columns stay blank'); return
+    log_line(workdir, f'{SECOND_NAME} second opinion on {len(sel)} include and maybe records')
+    try: so = sonnet_answers([papers[k] for k in sel], [ids[k] for k in sel], workdir, L=L, prompt=prompt, model=SECOND_MODEL, effort=SECOND_EFFORT, tag='second', max_tokens=4000)
+    except BaseException as e: log_line(workdir, f'{SECOND_NAME} second-opinion batch failed ({str(e)[:200]}); the second-opinion columns stay blank'); return
+    for k in sel:
+        z = so.get(ids[k]); out[k]['second'] = {'relevance': z['relevance'], 'reason': z.get('reason', '')} if z else None
+    n0 = sum(1 for k in sel if out[k]['second'] and out[k]['second']['relevance'] == 0)
+    log_line(workdir, f'{SECOND_NAME} answered {sum(1 for k in sel if out[k]["second"])} of {len(sel)}; {n0} rated 0 (likely no)')
+
+
+def second_columns(r):
+    """The second-opinion tab columns (FK): rating, 'likely no' when the rating is 0, reason, and DISAGREE when the rating is 0 but Perplexity's probability is PPX_MAYBE_CUTOFF or more; blank when the second opinion did not run or gave no answer."""
+    z = (r or {}).get('second')
+    if not z: return [''] * len(FK)
+    dis = DISAGREE if z['relevance'] == 0 and (r.get('perplexity_p') or 0) >= PPX_MAYBE_CUTOFF else ''
+    return [z['relevance'], 'likely no' if z['relevance'] == 0 else '', z['reason'], dis]
+
+
+def first_columns(r):
+    """The five first-pass tab columns (FPK) of one result; blank when the first model (FIRST_MODEL) gave no answer or did not run."""
+    z = (r or {}).get('first')
+    return [z['relevance'], z['ai'], z['research_objects'], z['benchmark'], z['reason']] if z else [''] * len(FPK)
+
+
+def haiku_columns(r):
+    """The five Haiku tab columns (HKR) of one result; blank when Haiku gave no answer."""
+    z = (r or {}).get('haiku')
+    return [z['relevance'], z['ai'], z['research_objects'], z['benchmark'], z['reason']] if z else [''] * len(HKR)
 
 
 def log_line(wd, msg):
@@ -163,27 +230,32 @@ def screen(papers, workdir, L=None, workers=WORKERS, also_perplexity=None, decid
     wd = Path(workdir); wd.mkdir(parents=True, exist_ok=True); jf = wd / 'jobs.json'; est = len(papers) * COST_PER_PAPER
     started = jf.exists() and 'sonnet' in json.loads(jf.read_text())   # a Sonnet batch already submitted by a stopped run is waited for, not cost-checked again
     sonnet_decides = dec == 'sonnet' and (started or est <= MAX_SONNET_RUN_USD)
-    if dec == 'haiku':   # JP, 2026-12-17: Haiku 5.5 decides and Perplexity Decider 1.3 runs beside it on every record (a mixture of models); Perplexity is the fallback when Haiku gives no answer
-        log_line(wd, f'Haiku 5.5 decides this run, Perplexity Decider 1.3 runs beside it and is the fallback ({len(papers)} records; JP, 2026-12-17)')
+    if dec in ('first', 'haiku'):   # JP, 2026-12-21: 'first' = Sonnet 5.6 decides (FIRST_MODEL); 'haiku' = the rule of 2026-12-17 to 2026-12-21. JP, 2026-12-17: Haiku 5.5 decided and Perplexity Decider 1.3 runs beside it on every record (a mixture of models); Perplexity is the fallback when Haiku gives no answer
+        fm, fe, fmt, ft, fname = (HAIKU_MODEL, HAIKU_EFFORT, 1000, 'haiku', 'Haiku 5.5') if dec == 'haiku' else (FIRST_MODEL, FIRST_EFFORT, FIRST_MAX_TOKENS, 'first', FIRST_NAME)
+        fest = len(papers) * (FIRST_USD_PER_RECORD if ft == 'first' else 0.0002); fstarted = jf.exists() and ft in json.loads(jf.read_text())
+        over = ft == 'first' and fest > MAX_FIRST_RUN_USD and not fstarted
+        log_line(wd, f'{fname} cost estimate USD {fest:.2f} is above the USD {MAX_FIRST_RUN_USD} cap per batch; Perplexity Decider 1.3 decides this run ({len(papers)} records)' if over else f'{fname} decides this run, Perplexity Decider 1.3 runs beside it and is the fallback ({len(papers)} records)')
         import threading
         box = {'ha': {}}; err = []
         def run_haiku():
-            try: box['ha'] = sonnet_answers(papers, ids, workdir, L=L, prompt=prompt, model=HAIKU_MODEL, effort=HAIKU_EFFORT, tag='haiku')
+            if over: return
+            try: box['ha'] = sonnet_answers(papers, ids, workdir, L=L, prompt=prompt, model=fm, effort=fe, tag=ft, max_tokens=fmt)
             except BaseException as e: err.append(e)
         th = threading.Thread(target=run_haiku); th.start()
         pprompt = perplexity_prompt(prompt)
         with ThreadPoolExecutor(workers) as ex: pp = list(ex.map(lambda p: ask_perplexity(state(p), pprompt), papers))
         th.join()
-        if err: log_line(wd, f'Haiku batch failed ({str(err[0])[:200]}); Perplexity decides every record of this run')
+        if err: log_line(wd, f'{fname} batch failed ({str(err[0])[:200]}); Perplexity decides every record of this run')
         out = []; nfb = 0
         for i, (prel, e, *q) in zip(ids, pp):
             z = box['ha'].get(i); pq = q[0] if q else None
-            if z: rel, d, who, raised = z['relevance'], decision_of(z['relevance']), 'haiku', False
+            if z: rel, d, who, raised = z['relevance'], decision_of(z['relevance']), ft, False
             else:
                 raised = prel == 0 and pq is not None and pq >= PPX_MAYBE_CUTOFF; rel, who = prel, 'perplexity (fallback)'; d = 'maybe' if raised else decision_of(prel); nfb += 1
-            out.append({'source_id': i, 'decider': who, 'relevance': rel, 'decision': d, 'perplexity_p': pq, 'raised_by_cutoff': raised, 'sonnet': None, 'haiku': ({k: z.get(k) for k in KEYS} if z else None),
+            out.append({'source_id': i, 'decider': who, 'relevance': rel, 'decision': d, 'perplexity_p': pq, 'raised_by_cutoff': raised, 'sonnet': None, 'haiku': ({k: z.get(k) for k in KEYS} if z and ft == 'haiku' else None), 'first': ({k: z.get(k) for k in KEYS} if z and ft == 'first' else None), 'first_model': fm,
                         'pird': (z.get('pird') if z else None) or None, 'perplexity_run': True, 'perplexity_relevance': prel, 'perplexity_error': e or ''})
-        if nfb: log_line(wd, f'{nfb} records had no Haiku answer; Perplexity decided them (fallback)')
+        if nfb: log_line(wd, f'{nfb} records had no {fname} answer; Perplexity decided them (fallback)')
+        second_opinion(papers, ids, out, workdir, L, prompt)
         with open(wd / 'pird.jsonl', 'a', encoding='utf-8') as fh:
             for i, p, r in zip(ids, papers, out): fh.write(json.dumps({'id': i, 'title': p['title'].strip(), 'decider': r['decider'], 'relevance': r['relevance'], 'decision': r['decision'], 'perplexity_relevance': r['perplexity_relevance'], 'perplexity_p': r['perplexity_p'], **{k: (r['pird'] or {}).get(k, '') for k in SLOTS}}, ensure_ascii=False) + '\n')
         return out

@@ -17,6 +17,9 @@ User prompt:
 
 ---
 
+
+> **Replaced (2026-12-19).** Sonnet 5.5 no longer screens. From 2026-12-17 Haiku 5.5 decided, with an Opus 5.5 second opinion from 2026-12-19; since 2026-12-21 Sonnet 5.6 decides and Opus 5.6 gives a second opinion on every include and maybe from every source; see `pipeline/skills/Skill.md`, "Screening candidate papers: current process". This file is kept as the record of the earlier choice.
+
 # Why Sonnet 5.5 screens every candidate paper (and embeddings do not)
 
 Written 2026-12-08 for future reference (JP, OASISlab). Decision: every candidate record in the weekly update is read by Sonnet 5.5 (batch interface). A local embedding score (EmbeddingGemma 2) is stored beside Sonnet's answer for comparison only. It never skips or changes a decision.

@@ -255,6 +255,38 @@
    "price_source": "Google AI Studio pricing page (aistudio.google.com/docs/pricing), read 2026-12-18: $1.50 / $7.50 standard, $0.75 / $3.75 batch",
    "verified": null,
    "notes": "Added 2026-12-18 for the screening comparison with Haiku 5.5 and Sonnet 5.5 (JP). Thinking tokens are billed as output."
+  },
+  "claude-opus-5-6": {
+   "display": "Claude Opus 5.6",
+   "provider": "anthropic",
+   "developer": "Anthropic",
+   "country": "US",
+   "weights": "closed",
+   "runs": "api",
+   "price_in": 4,
+   "price_out": 20,
+   "max_output_tokens": 64000,
+   "batch_discount": 0.5,
+   "pdf_input": true,
+   "price_source": "anthropic.com/claude-opus-5-6-and-sonnet-5-6, 2026-12-21: same price per token as the 5.5 model",
+   "verified": "2026-12-21",
+   "note": "Released 2026-12-21. Thinking is always on: effort none (thinking disabled) returns an error, so use effort low or higher."
+  },
+  "claude-sonnet-5-6": {
+   "display": "Claude Sonnet 5.6",
+   "provider": "anthropic",
+   "developer": "Anthropic",
+   "country": "US",
+   "weights": "closed",
+   "runs": "api",
+   "price_in": 2,
+   "price_out": 10,
+   "max_output_tokens": 64000,
+   "batch_discount": 0.5,
+   "pdf_input": true,
+   "price_source": "anthropic.com/claude-opus-5-6-and-sonnet-5-6, 2026-12-21: same price per token as the 5.5 model",
+   "verified": "2026-12-21",
+   "note": "Released 2026-12-21. Thinking is always on: effort none (thinking disabled) returns an error, so use effort low or higher."
   }
  },
  "roles": {

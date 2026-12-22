@@ -1,5 +1,21 @@
 # Lagging tasks
 
+## TRAILS follow-ups (JP, 2026-12-21)
+
+From mapping LIVES-DP against the 38 TRAILS mechanisms (Lunny et al., 2026; https://trails-taxonomy.org/). The full table is Appendix H of the protocol supplement (`~/Documents/sysrevMA/Graded Work/SysRev Protocol/Systematic Review - Protocol (v5) - Supplementary Material.md`). A daily 17:00 reminder (launchd job `edu.lives.reminder-daily-trails-checks`) runs until JP says these are done; then remove it with `launchctl bootout gui/$(id -u)/edu.lives.reminder-daily-trails-checks` and delete its plist.
+
+1. [ ] **Repeat-run checks (TRAILS C.1, IC1).** Nothing measures run-to-run agreement for the current screening model or for extraction; `screen_decision_ensemble.py --repeats` measured it only for Perplexity, Liquid, and Baseten.
+   - DONE 2026-12-21 (14:27 to 14:33, $0.26): three new Haiku batch runs plus the 2026-12-17 run. Sent-to-JP Fleiss kappa 0.877 (new runs), 0.871 (all four); 52 of 447 records changed sent status across the four runs, 5 of them relevant; recall 83 or 84 of 86 per run, 85 or 86 of 86 for any two runs combined. Results: `~/living-synthesis/pipeline/evals/screening-2026-12-17/repeats_scores.json`.
+   - Screening (original plan): run Claude Haiku 5.5 a second time, batch mode, on the 447 records JP labelled (protocol Table C1); report the decisions that changed, kappa between runs, and any include that became an exclude.
+   - Since 2026-12-21 Sonnet 5.6 decides and Opus 5.6 gives the second opinion (Haiku dropped from screening): their repeat-run agreement is not measured yet.
+   - Extraction: rerun 3 to 5 papers with `lives_run.py --allow-repeat` and compare findings, numbers, and quotes between the two runs.
+   - Estimate the cost first; the $24 per batch cap applies.
+2. [ ] **Hidden-instruction scan (TRAILS D.4, H.8) in text, tables, and figures.** No step looks for instructions hidden in a source paper. Free and local where possible; flags go to JP, nothing is dropped.
+   - Text: white or near-white text, very small fonts, text outside the page box, and phrases aimed at AI readers (for example "ignore previous instructions", "give a positive review").
+   - Tables: the same checks on table cells (PyMuPDF `find_tables`), plus cell text that differs from what is printed.
+   - Figures: text inside images, read by OCR or a vision model, and the PDF text layer compared with the rendered page.
+3. [ ] **Later: blinded recheck test (TRAILS H.6).** GPT-6.2 Sol's recheck is shown Neon's statement and numbers (`lives_run.py` `recheck_line`, since 2026-12-12), which can lead it to agree. Test a version that gives only the page and location on a few papers before changing anything.
+
 ## Batch 03 follow-ups: reproducing the process and the site look (2026-12-06)
 
 Added after the overnight batch set (29 papers, 7 runs). Items 1 to 8 are what a person needs to reproduce the process later; items 9 to 14 are site polish found by reading the live pages.

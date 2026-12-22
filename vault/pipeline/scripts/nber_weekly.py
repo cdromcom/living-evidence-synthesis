@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Weekly NBER step of the candidate update (JP, 2026-12-04): finds NBER working papers from 2023-01-01 on that are not yet in the tab 'Candidates by source: NBER', screens them with screen_core.screen and prepares their rows (JP, 2026-12-04 evening: Claude Sonnet 5.5, batch mode, decides with the PIRD-OT prompt; Perplexity Decider 1.3 only when the run's Sonnet estimate is above USD 10; rows from before keep their Perplexity-decided Decision). Modeled on metaror_weekly.py.
+"""NOW (JP, 2026-12-21): screen_core.screen has Sonnet 5.6 decide, Perplexity Decider 1.3 rate beside it, and Opus 5.6 give a second opinion on includes and maybes (Haiku 5.5 and Opus 5.5 from 2026-12-19 to 2026-12-21); text below that names another decider is older.
+Weekly NBER step of the candidate update (JP, 2026-12-04): finds NBER working papers from 2023-01-01 on that are not yet in the tab 'Candidates by source: NBER', screens them with screen_core.screen and prepares their rows (JP, 2026-12-04 evening: Claude Sonnet 5.5, batch mode, decides with the PIRD-OT prompt; Perplexity Decider 1.3 only when the run's Sonnet estimate is above USD 10; rows from before keep their Perplexity-decided Decision). Modeled on metaror_weekly.py.
 
   python3 nber_weekly.py run [--dry] [--backfill-all [--yes]] [--backfill-rest [--yes]]
   python3 nber_weekly.py rows       JSON for the Sheets append (tab title, values, source ids); the columns are the MetaROR columns with the 8 MetaROR columns replaced by the 3 NBER columns
@@ -39,8 +40,8 @@ FROM_YEAR = 2023
 NX = ['NBER paper number', 'NBER display date (month and year)', 'Appeared in NBER new-this-week list']
 HEAD = MW.HEAD[:MW.HEAD.index(MW.XH[0])] + NX
 TAIL = MW.TAIL
-PPX = SCR.PPX; ROWHEAD = HEAD + [PPX]
-assert DC.HEADS[TAB] == HEAD + TAIL + [PPX]
+PPX = SCR.PPX; XTRA = ['Haiku: reason'] + SCR.NEW_COLS; ROWHEAD = HEAD + [PPX] + XTRA   # XTRA (JP, 2026-12-19): Haiku's reason and the Opus 5.5 second opinion (2026-12-19 to 21), then the Sonnet 5.6 and Opus 5.6 columns (since 2026-12-21), after the Perplexity column
+assert DC.HEADS[TAB] == HEAD + TAIL + [PPX] + XTRA
 W = DC.DIR / 'nber'
 EST_COST_PER_PAPER = SCR.COST_PER_PAPER   # USD per paper, Sonnet batch (screen_core: an estimate until the first real batch is measured; the old prompt measured 0.00167: 40 abstracts, 42,491 input and 4,894 output tokens, USD 0.066961)
 EST_PPLX_PER_PAPER = 0.00002   # USD, Perplexity decider (about)
@@ -190,7 +191,7 @@ def screen_and_write(pend, path, now, L=None):
         p, ex = to_paper(r); papers.append(p); exs.append(ex)
         if any(k in S for k in DC.keys_of(p)): seen_elsewhere += 1
     wd = W / f'work_{stamp}'; wd.mkdir(parents=True, exist_ok=True); res = SCR.screen(papers, wd, L=L)
-    rows, cnt = MW.screened_rows(papers, res, now); sa = [z for z in res if z['sonnet']]
+    rows, cnt = MW.screened_rows(papers, res, now); sa = [z for z in res if z['sonnet'] or z.get('haiku') or z.get('first')]   # Sonnet 5.6 decides since 2026-12-21 (Haiku 5.5 from 2026-12-17)
     for x, p in zip(rows, papers): x[2] = SRC.format({'keywords': f'keyword queries, first run, {day}', 'backfill': f'every working paper from {FROM_YEAR}, {day}', 'rest': f'every working paper from {FROM_YEAR} not screened before, {day}'}.get(pend['mode'], f'weekly listing, {day}')); x[14] = p['urls']
     full = [MW.full_row(x, z, ex) for x, z, ex in zip(rows, res, exs)]; assert all(len(f) == len(ROWHEAD) for f in full), (len(full[0]), len(ROWHEAD))
     out = W / f'nber_rows_{stamp}.json'; listed = len(pend['listed_ids']); summ = {'source': 'nber', 'mode': pend['mode'], 'listed': listed, 'new': len(full), **cnt, 'seen_elsewhere': seen_elsewhere, 'sonnet_answers': len(sa), 'decision_answers': len(res) - cnt['ERROR'], 'decider': res[0]['decider'] if res else ''}
@@ -239,7 +240,7 @@ def run(dry=False, backfill=False, yes=False, rest=False):
 def rows_out():
     st = DC.load_state(); n = nstate(st); vals = []; ids = []
     for fn in n['waiting']:
-        d = json.loads((W / fn).read_text(encoding='utf-8')); assert d['head'] == ROWHEAD; vals += [r[:-1] + ['', f"weekly update {d['stamp'][:4]}-{d['stamp'][4:6]}-{d['stamp'][6:8]}", r[-1]] for r in d['rows']]; ids += [r[HEAD.index('Source id')] for r in d['rows']]
+        d = json.loads((W / fn).read_text(encoding='utf-8')); assert d['head'] in (ROWHEAD, HEAD + [PPX]); n0 = len(HEAD); vals += [r[:n0] + ['', f"weekly update {d['stamp'][:4]}-{d['stamp'][4:6]}-{d['stamp'][6:8]}", r[n0]] + (r[n0 + 1:] or [''] * len(XTRA)) for r in d['rows']]; ids += [r[HEAD.index('Source id')] for r in d['rows']]   # rows files before 2026-12-19 end at the Perplexity value: the Haiku reason and second-opinion columns stay blank
     print(json.dumps({'tab': TAB, 'append_range': f"'{TAB}'!A1", 'decision_col': 'D', 'jp_col': 'W', 'source_id_col': 'V', 'count': len(vals), 'source_ids': ids, 'values': vals}, ensure_ascii=False))
 
 

@@ -1,0 +1,59 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>LIVES - Tables and figures check</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{--ink:#1d2733;--soft:#5b6775;--line:#d9dee5;--bg:#f5f6f8;--blue:#1f5fbf;--green:#1b7a43;--red:#b3261e;--amber:#8a5a00}
+*{box-sizing:border-box}body{margin:0;font:15px/1.45 "Google Sans",system-ui,sans-serif;color:var(--ink);background:var(--bg);height:100vh;display:grid;grid-template:auto 1fr/270px 1fr}
+header{grid-column:1/3;background:#fff;border-bottom:1px solid var(--line);padding:10px 18px;display:flex;gap:18px;align-items:center;flex-wrap:wrap}h1{font:600 19px Spectral,Georgia,serif;margin:0}
+#count{color:var(--soft)}select,input{font:inherit;padding:6px 8px;border:1px solid #aab3bf;border-radius:6px;background:#fff;color:var(--ink)}
+nav{overflow:auto;border-right:1px solid var(--line);background:#fff}nav h2{font:600 13px system-ui;margin:14px 12px 4px;color:var(--soft);overflow-wrap:anywhere}
+nav button{display:flex;justify-content:space-between;gap:6px;width:100%;border:0;background:none;font:inherit;text-align:left;padding:6px 12px;cursor:pointer}nav button:hover{background:#eef2f8}nav button[aria-current=true]{background:#dfe9f8;font-weight:600}
+nav small{color:var(--soft);font-weight:400}.ok{color:var(--green)!important}.first{color:var(--amber)!important}
+main{overflow:auto;padding:14px 18px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;align-content:start}
+#top{grid-column:1/3}#title{font-weight:600;font-size:17px}#cap{color:var(--soft);margin:2px 0 10px;max-width:110ch}
+#acts{display:flex;gap:8px;flex-wrap:wrap;align-items:center}#acts button,#add button{font:600 15px inherit;font-family:inherit;padding:8px 14px;border-radius:7px;border:1px solid #aab3bf;background:#fff;color:var(--ink);cursor:pointer}
+#acts .good{background:var(--green);border-color:var(--green);color:#fff}#acts .save{background:var(--blue);border-color:var(--blue);color:#fff}button:disabled{opacity:.4;cursor:default}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #8db4ee;outline-offset:1px}
+h3{font-size:14px;margin:0 0 6px;color:var(--soft);font-weight:600}#wrap{position:relative;cursor:crosshair;border:1px solid var(--line);background:#fff;user-select:none;touch-action:none}#wrap img{display:block;width:100%;pointer-events:none}
+.box{position:absolute;border:2px solid #7d8896;pointer-events:none}.box.cur{border:3px solid var(--blue)}.box.draw{border:3px dashed var(--red);background:rgba(179,38,30,.07)}
+#pic{max-width:100%;max-height:78vh;border:1px solid var(--line);background:#fff;display:block}#msg{min-height:22px;margin-top:6px;color:var(--soft)}#msg.err{color:var(--red)}#none{padding:26px;border:1px dashed #aab3bf;border-radius:8px;color:var(--soft);background:#fff}
+#add{margin-top:18px;border-top:1px solid var(--line);padding-top:10px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}#add input{width:120px}kbd{font:12px ui-monospace,monospace;border:1px solid currentColor;border-radius:4px;padding:0 4px;opacity:.75}
+@media(max-width:900px){body{grid-template:auto 180px 1fr/1fr}header{grid-column:1}nav{border-right:0;border-bottom:1px solid var(--line)}main{grid-template-columns:1fr}#top{grid-column:1}}
+</style></head><body>
+<header><h1>Tables and figures check</h1><label>Show <select id="show"><option value="first">Look at these first</option><option value="open">Not checked yet</option><option value="all">All</option><option value="done">Checked</option></select></label>
+<label>Paper <select id="paper"><option value="">All papers</option></select></label><span id="count" role="status"></span></header>
+<nav id="list" aria-label="Tables and figures"></nav>
+<main><div id="top"><div id="title"></div><div id="cap"></div><div id="acts">
+<button class="good" id="yes">Correct <kbd>C</kbd></button><button class="save" id="save" disabled>Save the box I drew <kbd>S</kbd></button><button id="no">Nothing to save here <kbd>N</kbd></button><button id="undo">Undo my mark <kbd>U</kbd></button><button id="prev">Previous <kbd>&larr;</kbd></button><button id="next">Next <kbd>&rarr;</kbd></button><label title="To rename this picture, change the name, then press Correct or Save the box I drew">Name <input id="nm" size="11"></label></div><div id="msg" role="status"></div></div>
+<section><h3 id="ph"></h3><div id="wrap"><img id="page" alt="Page of the paper"></div></section>
+<section><h3>Saved picture</h3><img id="pic" alt=""><div id="none">No picture is saved for this caption. Drag a box around the table or figure on the page, or choose "Nothing to save here".</div>
+<div id="add"><strong>Something missing?</strong><label>PDF page <input id="ap" type="number" min="1"></label><button id="go">Show page</button><label>Name <input id="an" placeholder="Table 2"></label><button id="new" disabled>Add the box I drew</button></div></section></main>
+<script>
+const $=i=>document.getElementById(i);let items=[],papers={},view=[],cur=null,size=[1,1],drawn=null,page=0,busy=false;
+const key=r=>r.paper_folder+'|'+r.pdf_page+'|'+r.id,done=r=>r.checked_by_human_expert!=='no',q=o=>new URLSearchParams(o).toString();
+const el=(t,p={},...k)=>{const e=Object.assign(document.createElement(t),p);e.append(...k);return e};
+function say(t,err){$('msg').textContent=t;$('msg').className=err?'err':''}
+function filter(){const s=$('show').value,p=$('paper').value;view=items.filter(r=>(!p||r.paper_folder===p)&&(s==='all'||(s==='first'&&r.look_first)||(s==='open'&&!done(r))||(s==='done'&&done(r))))}
+function list(){const n=$('list');n.replaceChildren();let last='';for(const r of view){if(r.paper_folder!==last)n.append(el('h2',{textContent:last=r.paper_folder}));const b=el('button',{onclick:()=>open_(r)},el('span',{textContent:r.label}),el('small',{textContent:r.look_first?'look first':done(r)?'checked':'p. '+r.pdf_page,className:r.look_first?'first':done(r)?'ok':''}));b.setAttribute('aria-current',cur&&key(r)===key(cur));n.append(b)}
+ $('count').textContent=`${items.filter(done).length} of ${items.length} checked, ${items.filter(r=>r.look_first).length} to look at first`;const c=n.querySelector('[aria-current=true]');if(c)c.scrollIntoView({block:'nearest'})}
+async function show(p,n){page=n;drawn=null;sync();size=await(await fetch('/size?'+q({paper:p,n}))).json();$('page').src='/page?'+q({paper:p,n});$('ap').value=n;$('ph').textContent=`PDF page ${n} of ${papers[p].pages}. Drag on the page to draw a box.`;boxes()}
+function open_(r){cur=r;list();$('nm').value=r?r.label:'';if(!r){$('title').textContent='Nothing left in this list.';$('cap').textContent='Choose another list at the top.';$('page').removeAttribute('src');$('pic').hidden=true;$('none').hidden=true;return boxes()}
+ $('title').textContent=`${r.label}, PDF page ${r.pdf_page}${r.part==='paper'?'':' ('+r.part+', page '+r.page_in_file+')'}: ${papers[r.paper_folder].title}`;$('cap').textContent=r.caption||'';$('pic').hidden=!r.file;$('none').hidden=!!r.file;if(r.file){$('pic').src='/picture?'+q({paper:r.paper_folder,file:r.file,t:Date.now()});$('pic').alt='Saved picture of '+r.label}
+ say(done(r)&&!r.look_first?'Your mark: '+r.checked_by_human_expert.replace('yes, ','')+'.':r.look_first?'Why this is on the first list: '+r.look_first+'.':'');$('yes').disabled=!r.file;$('undo').disabled=!done(r);show(r.paper_folder,+r.pdf_page)}
+function place(d,b){const p=100;d.style.left=b[0]/size[0]*p+'%';d.style.top=b[1]/size[1]*p+'%';d.style.width=(b[2]-b[0])/size[0]*p+'%';d.style.height=(b[3]-b[1])/size[1]*p+'%'}
+function boxes(){document.querySelectorAll('.box').forEach(b=>b.remove());if(!cur)return;for(const r of items)if(r.paper_folder===cur.paper_folder&&+r.pdf_page===page&&r.file){const d=el('div',{className:'box'+(key(r)===key(cur)?' cur':'')});place(d,[+r.x0,+r.y0,+r.x1,+r.y1]);$('wrap').append(d)}if(drawn){const d=el('div',{className:'box draw'});place(d,drawn);$('wrap').append(d)}}
+function sync(){$('save').disabled=!(drawn&&cur&&page===+cur.pdf_page);$('new').disabled=!drawn}
+let from=null;const at=e=>{const b=$('wrap').getBoundingClientRect();return[Math.min(1,Math.max(0,(e.clientX-b.left)/b.width))*size[0],Math.min(1,Math.max(0,(e.clientY-b.top)/b.height))*size[1]]};
+$('wrap').onpointerdown=e=>{if(!cur)return;from=at(e);$('wrap').setPointerCapture(e.pointerId)};
+$('wrap').onpointermove=e=>{if(!from)return;const t=at(e);drawn=[Math.min(from[0],t[0]),Math.min(from[1],t[1]),Math.max(from[0],t[0]),Math.max(from[1],t[1])];boxes()};
+$('wrap').onpointerup=()=>{from=null;if(drawn&&(drawn[2]-drawn[0]<15||drawn[3]-drawn[1]<10)){drawn=null;boxes()}sync();if(drawn)say('Box drawn. Press S to save it, or drag again to replace it.')};
+async function send(status,extra={}){if(busy||!cur)return;busy=true;say('Saving...');const p=cur.paper_folder,pg=status==='new'?page:+cur.pdf_page,i=view.findIndex(r=>key(r)===key(cur)),was=view;
+ try{const r=await fetch('/mark',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({paper:p,page:pg,id:cur.id,label:$('nm').value.trim()||cur.label,status,...extra})}),j=await r.json();if(!r.ok)throw Error(j.error);
+ const at=items.findIndex(x=>x.paper_folder===p);items=items.filter(x=>x.paper_folder!==p);items.splice(at,0,...j.items);const same=items.find(x=>x.paper_folder===p&&+x.pdf_page===pg&&x.id===j.id);filter();
+ if(status==='correct'||status==='nothing'){const left=new Set(view.map(key));const nx=was.slice(i+1).find(x=>left.has(key(x)))||(same&&left.has(key(same))?same:view[0]);open_(nx&&items.find(x=>key(x)===key(nx)))}else{open_(same||view[0]);if(status!=='undo')say('Saved. This is the new picture. Press the right arrow for the next one.')}}
+ catch(e){say('Not saved: '+e.message,true)}busy=false}
+function step(d){const i=view.findIndex(r=>key(r)===key(cur||{}));const r=i<0?view[0]:view[i+d];if(r)open_(r);else if(i<0)open_(null)}
+$('yes').onclick=()=>send('correct',{rect:[+cur.x0,+cur.y0,+cur.x1,+cur.y1]});$('no').onclick=()=>send('nothing');$('undo').onclick=()=>send('undo');$('save').onclick=()=>send('redrawn',{rect:drawn});$('prev').onclick=()=>step(-1);$('next').onclick=()=>step(1);
+$('new').onclick=()=>{const n=$('an').value.trim();n?send('new',{rect:drawn,label:n}):say('Type its name first, for example Table 2.',true)};
+$('go').onclick=()=>{const n=+$('ap').value;if(cur&&n>=1&&n<=papers[cur.paper_folder].pages)show(cur.paper_folder,n);else say('That page is not in this PDF.',true)};
+$('show').onchange=$('paper').onchange=()=>{filter();open_(view[0]||null)};
+addEventListener('keydown',e=>{if(/INPUT|SELECT/.test(e.target.tagName)||e.metaKey||e.ctrlKey||e.altKey)return;const b={c:'yes',s:'save',n:'no',u:'undo',ArrowLeft:'prev',ArrowRight:'next'}[e.key.length===1?e.key.toLowerCase():e.key];if(b&&!$(b).disabled){e.preventDefault();$(b).click()}});
+(async()=>{const j=await(await fetch('/items')).json();items=j.items;papers=j.papers;for(const p of Object.keys(papers).sort())$('paper').append(el('option',{value:p,textContent:p}));filter();if(!view.length){$('show').value='open';filter()}open_(view[0]||null)})();
+</script></body></html>

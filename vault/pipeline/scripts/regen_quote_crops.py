@@ -47,6 +47,8 @@ def main():
                 res = pp.crop_quote(doc, q.strip('"'), str(out), kind=KIND[m['t']], pad=0.5, tight_x=True, pad_x=3, max_aspect=8)   # same call as write_nodes.crop
                 break
         if not res or not res.get('ok'): n_skip += 1; print(f'NOT MADE {f.name}'); continue
+        if m['t'] in ('que', 'clm', 'cvt'):   # highlighted text only (JP, 2026-12-14), as write_nodes.crop does
+            import crop_to_highlight; crop_to_highlight.crop_file(out, KIND[m['t']])
         w2, h2 = Image.open(out).size
         if (w2, h2) == (w, h): n_same += 1; continue
         n_changed += 1; print(f'CHANGED  {f.name}  {w}x{h} -> {w2}x{h2} ({res["context_lines"]} context lines)')

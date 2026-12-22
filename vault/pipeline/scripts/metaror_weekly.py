@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Weekly MetaROR step of the candidate update (JP, 2026-12-03): finds evaluated works on metaror.org that are not yet in the MetaROR tab, screens them like the other sources, and prepares their rows for the tab.
 
+NOW (JP, 2026-12-21): screen_core.screen has Sonnet 5.6 decide, Perplexity Decider 1.3 rate beside it, and Opus 5.6 give a second opinion on includes and maybes (Haiku 5.5 and Opus 5.5 from 2026-12-19 to 2026-12-21); text below that names another decider is older.
   python3 metaror_weekly.py run [--dry]   lists the works through the public WordPress interface (robots.txt allows it), reads the page of each NEW work only (1 second apart), screens it with screen_core.screen (the shared prompt config/screen_prompt_pirdot_2026-12-04.txt; JP, 2026-12-04 evening: the Decision comes from Sonnet 5.5 (batch API) with the PIRD-OT prompt: relevance 2 or 3 include, 1 maybe, 0 exclude, ERROR when Sonnet has no answer after one retry batch; Perplexity Decider 1.3 decides only when the Sonnet estimate for the run is above USD 10; rows from before the evening of 2026-12-04 keep their Perplexity-decided Decision; the Sonnet batch job id is saved at submit time in <state folder>/metaror/work_<stamp>/jobs.json; the six PIRD-OT slots are saved in pird.jsonl there, and this tab has no PIRD-OT columns), and writes metaror_rows_<stamp>.json. --dry only counts.
   python3 metaror_weekly.py rows          prints JSON for the Sheets append: the tab title, the values (columns A to AR: A to AO as in the header, then the empty Decision before duplicate, Merged from tab, and the Perplexity Decider 1.3 relevance in AR; JP columns W and X blank), the source ids and the log rows
   python3 metaror_weekly.py confirm       the rows are in the tab; they count as sent
@@ -26,8 +27,8 @@ SK = SCR.SK
 XH = ['MetaROR DOI', 'MetaROR page', 'MetaROR published', 'Preprint first published', 'Preprint link', 'Peer reviews on MetaROR', 'Author response on MetaROR?', 'Another version with the same title on MetaROR?']
 HEAD = DC.HEAD_OLD[:8] + HK + DC.HEAD_OLD[8:] + SK + XH   # the 20 columns of the embedding era with Haiku and Sonnet columns; the Perplexity column PPX follows the tail in the tab and is the last element of every row of a rows file
 TAIL = ['Decision before duplicate', 'Merged from tab']   # the two far-right columns of every merged tab; the tab header is HEAD + TAIL (config/candidates-by-source-heads.json)
-PPX = SCR.PPX; ROWHEAD = HEAD + [PPX]
-assert DC.HEADS[TAB] == HEAD + TAIL + [PPX]
+PPX = SCR.PPX; XTRA = ['Haiku: reason'] + SCR.NEW_COLS; ROWHEAD = HEAD + [PPX] + XTRA   # XTRA (JP, 2026-12-19): Haiku's reason and the Opus 5.5 second opinion (2026-12-19 to 21), then the Sonnet 5.6 and Opus 5.6 columns (since 2026-12-21), after the Perplexity column
+assert DC.HEADS[TAB] == HEAD + TAIL + [PPX] + XTRA
 W = DC.DIR / 'metaror'; PEND = W / 'pending.json'
 ntitle = lambda t: re.sub(r'\W+', ' ', t.lower()).strip()
 clean = lambda a: re.sub(r'\s+', ' ', re.sub(r'(?<=[^\W\d_])[\d,*†‡]+(?=\W|$)', '', a)).replace(' ,', ',').strip()
@@ -68,8 +69,8 @@ def screened_rows(papers, res, now):
 
 
 def full_row(r, z, ex):
-    """One rows-file row: the 20 base columns with the four Haiku columns (blank) after Margin, the nine Sonnet columns, the extra source columns, and the Perplexity relevance as the LAST element (the tab puts it after Merged from tab)."""
-    return r[:8] + [''] * len(HK) + r[8:] + SCR.sonnet_columns(z['sonnet']) + ex + [SCR.ppx_cell(z)]
+    """One rows-file row: the 20 base columns with the four Haiku columns after Margin, the nine Sonnet columns, the extra source columns, and the Perplexity relevance as the LAST element (the tab puts it after Merged from tab)."""
+    return r[:8] + SCR.haiku_columns(z)[:len(HK)] + r[8:] + SCR.sonnet_columns(z['sonnet']) + ex + [SCR.ppx_cell(z)] + SCR.haiku_columns(z)[len(HK):] + [''] * len(SCR.FK_55) + SCR.first_columns(z) + SCR.second_columns(z)   # Haiku columns filled since 2026-12-19 (Haiku decides since 2026-12-17); Haiku reason and the second opinion after the Perplexity value
 
 
 def run(dry=False):
@@ -92,7 +93,7 @@ def run(dry=False):
         t = ntitle(r['title']); p, ex = to_paper(r, t in titles or [ntitle(x['title']) for x in recs].count(t) > 1); papers.append(p); exs.append(ex)
         if any(k in S for k in DC.keys_of(p) + DC.keys_of({'doi': r['metaror_doi'], 'title': ''})): seen_elsewhere += 1
     wd = W / f'work_{stamp}'; wd.mkdir(parents=True, exist_ok=True); res = screen_answers(papers, wd)
-    rows, cnt = screened_rows(papers, res, now); sa = [z for z in res if z['sonnet']]
+    rows, cnt = screened_rows(papers, res, now); sa = [z for z in res if z['sonnet'] or z.get('haiku') or z.get('first')]   # Sonnet 5.6 decides since 2026-12-21 (Haiku 5.5 from 2026-12-17)
     for x in rows: x[2] = SRC.format(day); x[14] = next(p['urls'] for p in papers if p['source_id'] == x[17])
     full = [full_row(x, z, ex) for x, z, ex in zip(rows, res, exs)]; assert all(len(f) == len(ROWHEAD) for f in full)
     out = W / f'metaror_rows_{stamp}.json'; summ = {'source': 'metaror', 'listed': pend['listed'], 'new': len(full), **cnt, 'seen_elsewhere': seen_elsewhere, 'sonnet_answers': len(sa), 'decision_answers': len(res) - cnt['ERROR'], 'decider': res[0]['decider'] if res else ''}
@@ -115,7 +116,7 @@ def search_row(day, listed, new, in_tab, cnt, note):
 def rows_out():
     st = DC.load_state(); m = mstate(st); vals = []; ids = []
     for fn in m['waiting']:
-        d = json.loads((W / fn).read_text(encoding='utf-8')); assert d['head'] == ROWHEAD; vals += [r[:-1] + ['', f"weekly update {d['stamp'][:4]}-{d['stamp'][4:6]}-{d['stamp'][6:8]}", r[-1]] for r in d['rows']]; ids += [r[HEAD.index('Source id')] for r in d['rows']]
+        d = json.loads((W / fn).read_text(encoding='utf-8')); assert d['head'] in (ROWHEAD, HEAD + [PPX]); n0 = len(HEAD); vals += [r[:n0] + ['', f"weekly update {d['stamp'][:4]}-{d['stamp'][4:6]}-{d['stamp'][6:8]}", r[n0]] + (r[n0 + 1:] or [''] * len(XTRA)) for r in d['rows']]; ids += [r[HEAD.index('Source id')] for r in d['rows']]   # rows files before 2026-12-19 end at the Perplexity value: the Haiku reason and second-opinion columns stay blank
     print(json.dumps({'tab': TAB, 'append_range': f"'{TAB}'!A1", 'decision_col': 'D', 'jp_col': 'W', 'source_id_col': 'V', 'count': len(vals), 'source_ids': ids, 'values': vals}, ensure_ascii=False))
 
 

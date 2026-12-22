@@ -274,28 +274,13 @@ def _tags(paper):
     return out + [t for t in site_tags(paper) if t.rsplit('/', 1)[0] not in have]
 
 
-MISSING_WORDS = {'', 'not reported', 'not available', 'n/a', 'na', 'none', 'unknown'}
-
-
-def _given(v):
-    """A value the extraction actually gave, or None. The model writes "Not reported" for a missing year, venue or DOI, and
-    that string used to land in apaYear, apaContainer, doi and a "https://doi.org/Not reported" link (SRC-058, JP, 2026-12-20)."""
-    return None if v is None or str(v).strip().lower() in MISSING_WORDS else v
-
-
 def properties_rows(citekey, pic_paper, paper, models, date):
-    p = {k: _given(v) for k, v in (pic_paper or {}).items()}; prov = {x['id']: x for x in (paper or {}).get('provenance', [])}
+    p = pic_paper; prov = {x['id']: x for x in (paper or {}).get('provenance', [])}
     def res(i): return (prov.get(i) or {}).get('result', '')
     def m(rx, i, g=1):
         mm = re.search(rx, res(i)); return mm.group(g) if mm else None
     cit = m(r'OpenAlex counts (\d+)', 'citations'); selfc = re.search(r'(\d+) of (\d+) references with author data \((\d+)%\)', res('self-citation')); pub = m(r'PubPeer lists (\d+)', 'pubpeer')
     doaj = res('doaj'); peer = res('peer-review-status'); typ = re.search(r'Published as ([\w-]+)', peer)
-    # When the extraction gives no year or venue, take them from the OpenAlex record ("Published as journal-article in <venue> (<year>)"),
-    # then the year from the citekey, so every source has a year on the home page's chart (design review, 2026-12-20).
-    oa = re.search(r'Published as [\w-]+ in (.+?) \((\d{4})\)', peer or '')
-    if not p.get('venue') and oa: p['venue'] = oa.group(1)
-    if not p.get('year'): p['year'] = (oa.group(2) if oa else None) or (re.search(r'(\d{4})$', citekey or '') or [None, None])[1]
-    if p.get('doi') and not str(p['doi']).startswith('10.'): p['doi'] = None
     auths = [a.strip() for a in str(p.get('authors', '')).split(',') if a.strip()]
     lic = next((re.match(r'(\S+):', x['result']).group(1) for k, x in prov.items() if k.startswith('link-') and 'creativecommons' in x['result']), None)
     rows = {

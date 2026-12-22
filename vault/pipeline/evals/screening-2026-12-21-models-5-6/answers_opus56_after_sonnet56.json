@@ -1,0 +1,2414 @@
+{
+ "k226": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "benchmark dataset",
+  "output_evaluated": "published trial protocols and results articles",
+  "quantitative_agreement": "yes",
+  "reason": "I is a GPT-5 pipeline, P is trial articles, D is reporting guideline adherence, R is human annotation, and O reports F1 and AC1.",
+  "pird": {
+   "P": "200 randomized controlled trial articles (100 protocol-results publication pairs) from the SPIRIT-CONSORT-TM corpus",
+   "I": "Pipeline of PubMedBERT-based sentence retrieval model and GPT-5 with chain-of-thought reasoning and in-context examples",
+   "R": "Human annotations answering 119 element-level questions; 50 articles double-annotated with discrepancies resolved, 150 single-annotated",
+   "D": "Completeness of reporting against SPIRIT 2013 and CONSORT 2010 guideline elements",
+   "O": "accuracy: F1 0.822; consistency: Gwet's AC1 0.796 (pipeline), Gwet's AC1 0.782 (between two annotators)",
+   "T": "Study period not reported; GPT-5; SPIRIT 2013 and CONSORT 2010"
+  }
+ },
+ "k372": {
+  "relevance": 2,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "unclear",
+  "study_type": "tool or method",
+  "output_evaluated": "thesis",
+  "quantitative_agreement": "no",
+  "reason": "I, P and D fit from the title (LLM checks thesis compliance), but R and O are unknown because no abstract is available.",
+  "pird": {
+   "P": "Theses, size, field and year not reported",
+   "I": "THESIS-CHECKER, an LLM-based configurable service; model names not reported",
+   "R": "Not reported",
+   "D": "Compliance of theses with requirements (compliance review)",
+   "O": "none",
+   "T": "Not reported"
+  }
+ },
+ "k236": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "published paper findings",
+  "quantitative_agreement": "yes",
+  "reason": "I and P fit, D is reproducibility assessment of published findings, R is the original results, and O reports 53.2% reproduced; D is slightly borderline.",
+  "pird": {
+   "P": "Five highly cited published Alzheimer's disease studies using the NACC Quick Access dataset, with 35 key findings from their abstracts",
+   "I": "Simulated research team of GPT-4o-based autonomous agents that write and execute code",
+   "R": "Original published findings of the five studies",
+   "D": "Reproducibility of published findings, tested by re-running analyses from Abstracts, Methods sections and data dictionary descriptions",
+   "O": "accuracy: on average 53.2% of findings per study approximately reproduced",
+   "T": "Study period not reported; model GPT-4o, version date not reported"
+  }
+ },
+ "k211": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "published randomized trial reports",
+  "quantitative_agreement": "yes",
+  "reason": "I is ChatGPT-4, P is randomized trials, D is risk of bias, R is Cochrane reviewers, and O reports weighted kappa.",
+  "pird": {
+   "P": "157 unique randomized trials of medical interventions from 34 Cochrane systematic reviews published up to October 2023",
+   "I": "ChatGPT-4 with minimal, maximal and optimized prompts",
+   "R": "Risk of bias assessments by Cochrane systematic review authors",
+   "D": "Risk of bias of randomized trials using the RoB 2.0 tool, overall and by domain",
+   "O": "consistency: weighted kappa overall 0.16 (maximal prompt), 0.17 (optimized), 0.11 (minimal); by domain 0.11 to 0.29 (optimized)",
+   "T": "Cochrane reviews published up to October 2023; ChatGPT-4, exact version date not reported"
+  }
+ },
+ "k271": {
+  "relevance": 1,
+  "ai": "unclear",
+  "research_objects": "unclear",
+  "benchmark": "unclear",
+  "study_type": "other",
+  "output_evaluated": "claims in publications (from title only)",
+  "quantitative_agreement": "no",
+  "reason": "Title suggests claim checking (D), but no AI system (I), reference standard (R) or outcome (O) is reported, and no abstract is available.",
+  "pird": {
+   "P": "Not reported",
+   "I": "Not reported",
+   "R": "Not reported",
+   "D": "Possibly checking of scientific claims from preregistration to publication; the judgement made is not reported",
+   "O": "none",
+   "T": "Not reported"
+  }
+ },
+ "k224": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "benchmark dataset",
+  "output_evaluated": "published paper with reproduction package (code and data)",
+  "quantitative_agreement": "yes",
+  "reason": "I is AI agents, P is social science papers, D is reproducibility assessment, R is reproduction reports, and O reports accuracy.",
+  "pird": {
+   "P": "112 social science papers (original PDF plus reproduction package), each with a publicly available reproduction report",
+   "I": "Three representative AI agents (names not reported) and the newly developed REPRO-Agent",
+   "R": "Publicly available reproduction reports for each paper",
+   "D": "Reproducibility of social science papers, including consistency of results with the paper",
+   "O": "accuracy: best existing agent 21.4%; REPRO-Agent improves the highest accuracy by 71%",
+   "T": "Not reported"
+  }
+ },
+ "k265": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "published randomised controlled trial reports",
+  "quantitative_agreement": "yes",
+  "reason": "I is an LLM system, P is RCTs, D is risk of bias, R is human consensus, and O reports agreement and weighted kappa.",
+  "pird": {
+   "P": "10 randomised controlled trials for evaluation, plus 7 separate RCTs for calibration; field and year not reported",
+   "I": "RoB2-Evaluator, a rule-constrained LLM system built on GPT-5.2 with fixed RoB 2 guidance and locked instructions",
+   "R": "Consensus judgments from two independent human reviewers; the system's own repeat assessment after one week for temporal stability",
+   "D": "Risk of bias of randomised trials using Cochrane RoB 2",
+   "O": "consistency: human agreement 90.0% (weighted kappa 0.93); temporal agreement 90.0% (weighted kappa 0.93); rationale stability 94.3%; full AI-human conceptual alignment 85.7%",
+   "T": "Repeat assessment after one week; GPT-5.2, frozen system version; study dates not reported"
+  }
+ },
+ "k213": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "published randomized clinical trial reports",
+  "quantitative_agreement": "yes",
+  "reason": "I is ChatGPT-o3, P is published trials, D is risk of bias, R is human reviewers, and O reports kappa, AC2 and accuracy.",
+  "pird": {
+   "P": "50 randomized clinical trials sampled from 50 published meta-analyses",
+   "I": "ChatGPT-o3 with structured prompts based on RoB 2.0 guidelines",
+   "R": "Original systematic review authors' ratings and a masked human panel",
+   "D": "Risk of bias of randomized clinical trials using the Cochrane RoB 2.0 tool",
+   "O": "consistency: median kappa 0.33 (panel), 0.14 (OSRAs), Gwet's AC2 0.30; accuracy: high-risk sensitivity 0.46, specificity 0.69, balanced accuracy 0.57; low-risk 0.47, 0.86, 0.66",
+   "T": "Study period not reported; model version ChatGPT-o3"
+  }
+ },
+ "k229": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "published systematic review",
+  "quantitative_agreement": "yes",
+  "reason": "I is four LLMs, P is published systematic reviews, D is risk of bias and quality, R is human experts, O reports accuracy.",
+  "pird": {
+   "P": "20 published systematic reviews; field and years not reported",
+   "I": "Four LLM chatbots: ChatGPT, Gemini, DeepSeek and QWEN; versions not reported",
+   "R": "Assessments by human experts",
+   "D": "Risk of bias (ROBIS) and critical appraisal of methodological quality/confidence in results (AMSTAR 2) of systematic reviews",
+   "O": "accuracy: Gemini agreement with human experts 58% for ROBIS and 70% for AMSTAR 2",
+   "T": "Not reported"
+  }
+ },
+ "k247": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "published paper",
+  "quantitative_agreement": "yes",
+  "reason": "I (frontier models, review tools) detects errors (D) in psychology papers (P) against planted errors (R), with detection rates reported (O).",
+  "pird": {
+   "P": "10 open-access psychology papers modified with 100 planted errors",
+   "I": "Frontier models (names not reported) and two commercial AI review tools, including Refine.ink",
+   "R": "100 known planted errors",
+   "D": "Detection of errors in papers, including inserted mistakes and omissions",
+   "O": "accuracy: best single system caught 71 of 100 errors, worst 30, pooled systems 93; cost: Refine.ink expensive per error, value not reported",
+   "T": "Not reported"
+  }
+ },
+ "k200": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "published paper",
+  "quantitative_agreement": "yes",
+  "reason": "I is six LLMs, P is published articles, D is methodological rigor, R is expert consensus, and O reports accuracy and correlation.",
+  "pird": {
+   "P": "180 full-text mediation analysis articles in psychiatry and psychology, 2013 to 2018, previously reviewed by expert methodologists",
+   "I": "Six LLMs: ChatGPT-4o-mini, 4o, o3 and 5, Claude Sonnet 4, Gemini 2.5 Flash",
+   "R": "Expert consensus labels and individual human reviewers",
+   "D": "Methodological assessment on 14 binary criteria covering causal assumptions and best practices, such as temporal ordering, unmeasured confounding and sensitivity analyses",
+   "O": "accuracy: up to 15% below top reviewers on inference-intensive tasks; consistency: correlation with human reviewers 0.71 (accuracy), 0.95 (F1)",
+   "T": "Articles from 2013 to 2018; model dates not reported beyond version names"
+  }
+ },
+ "k210": {
+  "relevance": 1,
+  "ai": "yes",
+  "research_objects": "unclear",
+  "benchmark": "yes",
+  "study_type": "tool or method",
+  "output_evaluated": "scientific text",
+  "quantitative_agreement": "yes",
+  "reason": "I, P, R and O fit, but D is detecting AI-generated text, not judging quality, validity or correctness.",
+  "pird": {
+   "P": "Cross-disciplinary dataset of 100,000 annotated scholarly text samples generated by multiple LLM families; year not reported",
+   "I": "Sci-SpanDet, a structure-aware detection framework using contrastive learning, BIO-CRF sequence labeling, pointer-based boundary decoding and confidence calibration",
+   "R": "Annotated labels of AI-generated versus human text spans; existing baseline detectors",
+   "D": "Detection of AI-generated text spans in scholarly texts (authorship, not quality, validity or correctness)",
+   "O": "accuracy: F1(AI) 80.17, AUROC 92.63, Span-F1 74.36",
+   "T": "Not reported"
+  }
+ },
+ "k182": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "preprint",
+  "quantitative_agreement": "yes",
+  "reason": "I is LLM reviewers, P is arXiv preprints, D is error detection, R is injected errors, and O reports detection and false-positive rates.",
+  "pird": {
+   "P": "30 recent arXiv preprints (15 astrophysics, 15 machine learning) with 357 injected errors",
+   "I": "Twelve reviewer systems: six single-LLM reviewers, two Claude Code configurations, three publicly available reviewers, and Skepthical multi-agent reviewer",
+   "R": "Injected errors of four types at three severity levels, plus clean copies of the papers",
+   "D": "Detection of general, mathematical, numerical and citation errors in scientific papers",
+   "O": "accuracy: error detection rate (three frontier LLMs differ by about 50 percentage points); false-positive rate below 10% for most systems",
+   "T": "Recent arXiv preprints; exact dates and model versions not reported"
+  }
+ },
+ "k387": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "tool or method",
+  "output_evaluated": "published papers and one LLM-generated paper",
+  "quantitative_agreement": "unclear",
+  "reason": "I, P and D fit; R is a known generated paper, not human experts, and O reports ranking discrimination and run-to-run consistency.",
+  "pird": {
+   "P": "7 papers: 6 author's papers of diverse quality and 1 fully LLM-generated paper; field and year not reported",
+   "I": "Modular calibrating AI reviewer with six independent modules; underlying model not reported",
+   "R": "Known paper status (one deliberately generated absurd paper versus six real papers); no human expert scores reported",
+   "D": "Paper quality scoring and ranking: novelty, methodological rigor, practical value, visualization quality, reproducibility; recognition of semantically absurd text",
+   "O": "accuracy: generated paper ranked last in all runs (21.62 vs best 91.67); consistency: coefficient of variation 2–3% strong papers, 28.2% generated",
+   "T": "10 independent runs per paper; study period and model versions not reported"
+  }
+ },
+ "k436": {
+  "relevance": 2,
+  "ai": "yes",
+  "research_objects": "unclear",
+  "benchmark": "yes",
+  "study_type": "benchmark dataset",
+  "output_evaluated": "full-length paper (claims and evidence)",
+  "quantitative_agreement": "yes",
+  "reason": "I, P and O fit, but D mixes claim-evidence extraction with validation, and the source of R is unclear.",
+  "pird": {
+   "P": "Full-length AI research papers with over 300 claim-evidence pairs across multiple research domains; number of papers and year not reported",
+   "I": "Six diverse LLMs, including GPT-4 and Claude and open-source models, with three divide-and-conquer prompting approaches",
+   "R": "CLAIM-BENCH benchmark claim-evidence pairs; how the reference annotations were made is not reported",
+   "D": "Extraction and validation of claims and their supporting evidence, linking dispersed evidence to claims",
+   "O": "accuracy: precision and recall, values not reported; time or cost: increased computational cost for three-pass and one-by-one prompting, value not reported",
+   "T": "Not reported"
+  }
+ },
+ "k446": {
+  "relevance": 1,
+  "ai": "yes",
+  "research_objects": "unclear",
+  "benchmark": "no",
+  "study_type": "opinion or position",
+  "output_evaluated": "manuscript",
+  "quantitative_agreement": "no",
+  "reason": "I and D concern AI-assisted peer review, but the title suggests a position paper, with no R or O reported.",
+  "pird": {
+   "P": "Not reported",
+   "I": "AI assistance in peer review, models not reported",
+   "R": "Not reported",
+   "D": "Peer review of research outputs, with focus on which judgements must stay human",
+   "O": "none",
+   "T": "Not reported"
+  }
+ },
+ "k225": {
+  "relevance": 2,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "benchmark dataset",
+  "output_evaluated": "research claims in published papers",
+  "quantitative_agreement": "no",
+  "reason": "I, P, D and R fit (agents assess claim replicability against human-verified ground truth), but O gives no quantitative accuracy or agreement measure.",
+  "pird": {
+   "P": "Human-verified replicable and non-replicable research claims from social and behavioral science papers, size not reported",
+   "I": "ReplicatorAgent, an agentic framework with web search and sandboxed environments, run on four underlying LLMs (names not reported)",
+   "R": "Human-verified ground truth on replicable and non-replicable claims",
+   "D": "Replicability of research claims, assessed through data retrieval, computational experiments and interpretation of replication results",
+   "O": "none",
+   "T": "Not reported"
+  }
+ },
+ "k216": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "published randomized controlled trial reports",
+  "quantitative_agreement": "yes",
+  "reason": "I is LLMs, P is published RCTs, D is risk of bias, R is reviewers and Cochrane judgements, and O reports accuracy.",
+  "pird": {
+   "P": "46 randomized controlled trials (6 for prompt development, 40 for validation) sampled from 86 Cochrane Reviews using RoB2",
+   "I": "Large language models guided by structured prompts; model names and versions not reported",
+   "R": "Consensus judgements of 3 experienced reviewers, and Cochrane Reviews judgements as external validation",
+   "D": "Risk of bias in randomized controlled trials using RoB2 (signaling questions, domains and overall)",
+   "O": "accuracy: overall 57.5-70% vs Cochrane, 65-70% vs reviewers, signaling questions 83.2%; consistency: 85.2% between iterations; time: 1.9 vs 31.5 minutes",
+   "T": "Cochrane Library searched through October 2023; model dates or versions not reported"
+  }
+ },
+ "k384": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "manuscript",
+  "quantitative_agreement": "unclear",
+  "reason": "I, P and D fit; R is publication tier, and O reports quality discrimination across 27,090 evaluations, though without numeric values.",
+  "pird": {
+   "P": "9,030 unique economics paper submissions, spanning top-tier, mid-tier, low-tier and AI-generated papers",
+   "I": "A large language model (LLM), name and version not reported",
+   "R": "Publication quality tier (top, mid, low, AI-generated) and experimentally varied author characteristics",
+   "D": "Paper quality evaluation as in peer review, including bias by author affiliation, reputation and gender",
+   "O": "accuracy: LLM distinguishes paper quality tiers but struggles to separate AI-generated from top-tier papers, no values given; time or cost: efficiency gains, no value",
+   "T": "Not reported"
+  }
+ },
+ "k223": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "systematic review",
+  "quantitative_agreement": "yes",
+  "reason": "I is a custom GPT, P is published systematic reviews, D is methodologic quality, R is human graders, and O reports congruence and F1.",
+  "pird": {
+   "P": "114 systematic reviews from five leading urology journals",
+   "I": "Customized GPT \"Urology AMSTAR 2 Quality Assessor\", zero-shot in three iterations and chain-of-thought prompting; underlying model version not reported",
+   "R": "Human reviewers grading in duplicate, with differences adjudicated by a third expert",
+   "D": "Methodologic quality of systematic reviews (AMSTAR 2, critical and non-critical criteria, overall category)",
+   "O": "accuracy: congruence 75% (critical 91% with step-by-step instructions), F1 0.66, overall category 89% (93% with instructions); consistency: 85% among three iterations",
+   "T": "Not reported"
+  }
+ },
+ "k232": {
+  "relevance": 1,
+  "ai": "yes",
+  "research_objects": "no",
+  "benchmark": "yes",
+  "study_type": "benchmark dataset",
+  "output_evaluated": "none",
+  "quantitative_agreement": "yes",
+  "reason": "I, P, R and O fit, but D is off topic: agents reproduce known experiments rather than judge the papers' quality or correctness.",
+  "pird": {
+   "P": "93 expert-constructed paper-reproduction tasks from source papers in 12 research areas, including electromagnetics, photonics, chemistry, materials science, biology and robotics",
+   "I": "10 frontier AI agent configurations, model names not reported",
+   "R": "Expert-validated criteria (rubrics) applied to evidence regenerated by replaying each submission from scratch",
+   "D": "Reproducing key experiments from papers as runnable workflows; not a judgement of the papers' quality, validity or correctness",
+   "O": "accuracy: best configuration fully reproduces 14% of tasks at the 90% threshold; mean rubric scores 27.53% to 59.08%",
+   "T": "Not reported"
+  }
+ },
+ "k227": {
+  "relevance": 2,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "unclear",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "manuscript",
+  "quantitative_agreement": "unclear",
+  "reason": "I, P and D fit from the title, but R and O are missing because no abstract is available.",
+  "pird": {
+   "P": "Manuscripts related to the TMLR journal, size not reported",
+   "I": "AI reviewers, models not reported",
+   "R": "Not reported",
+   "D": "Soundness of manuscripts",
+   "O": "none",
+   "T": "Not reported"
+  }
+ },
+ "k418": {
+  "relevance": 2,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "unclear",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "manuscript",
+  "quantitative_agreement": "no",
+  "reason": "I, P and D fit because ChatGPT reviews papers and suggests acceptance or rejection, but R and O are not reported.",
+  "pird": {
+   "P": "Small sample of research papers, exact size and field not reported",
+   "I": "ChatGPT, version not reported",
+   "R": "Not reported",
+   "D": "Peer review of papers with sentiment analysis of the reviews to indicate potential acceptance or rejection",
+   "O": "none",
+   "T": "Not reported"
+  }
+ },
+ "k197": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "published randomized controlled trial reports",
+  "quantitative_agreement": "yes",
+  "reason": "I is four LLMs, P is RCTs, D is risk of bias, R is human consensus, and O reports Gwet's AC2 agreement.",
+  "pird": {
+   "P": "Randomized controlled trials of drug interventions; 54 assessments per LLM; year not reported",
+   "I": "Four LLMs (names not reported) given a chain-of-thought prompt to apply ROBUST-RCT",
+   "R": "Consensus of human reviewers who independently applied ROBUST-RCT",
+   "D": "Risk of bias in randomized controlled trials, judged on the six core ROBUST-RCT items",
+   "O": "consistency: Gwet's AC2 0.46 to 0.69 for LLMs versus human consensus; Fleiss' Kappa 0.49 between human reviewers before consensus",
+   "T": "Not reported"
+  }
+ },
+ "k178": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "manuscript",
+  "quantitative_agreement": "yes",
+  "reason": "I is GPT-4, P is NLP papers, D is peer review, R is human reviewers, and O reports about 71% overlap.",
+  "pird": {
+   "P": "83 papers in natural language processing, with 2,379 human review comments; year not reported",
+   "I": "GPT-4 generating machine peer reviews, with a section-wise specialized reviewing approach",
+   "R": "Human reviewers' comments (2,379) on the same papers",
+   "D": "Peer review of scientific articles: critique by section, evaluation aspect, reviewer function and comment severity",
+   "O": "consistency: conceptual overlap between human and machine reviews approximately 71% overall, up to 79% in technical sections",
+   "T": "Not reported"
+  }
+ },
+ "k250": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "published clinical trial report",
+  "quantitative_agreement": "yes",
+  "reason": "I is an LLM workflow, P is trial reports, D is outcome misreporting, R is COMPare human assessments, and O reports accuracy.",
+  "pird": {
+   "P": "62 published clinical trial reports with registrations or protocols, from five high impact general medical journals",
+   "I": "RegCheck, an automated LLM-based workflow; underlying model names not reported",
+   "R": "Manual human assessments from the COMPare Trials project, with additional manual adjudication of discrepancies",
+   "D": "Outcome misreporting (outcome switching) in trial reports versus registrations or protocols, including outcome identification and classification",
+   "O": "accuracy: outcome extraction recall 91.2%, classification accuracy 83.6%, misreporting detection accuracy 85.6% (94.8% after adjudication); cost: mean 5.94 USD per paper",
+   "T": "Not reported"
+  }
+ },
+ "k277": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "scientific claims from research papers",
+  "quantitative_agreement": "yes",
+  "reason": "AI systems (I) predict replicability (D) of scientific claims (P), compared with expert judgments and replication outcomes (R), reporting calibration and discrimination (O).",
+  "pird": {
+   "P": "Large dataset of scientific claims with human judgments and limited replication outcomes; size, field and year not reported",
+   "I": "Three AI systems using synthetic prediction markets, interpretable feature-based modeling, knowledge graph reasoning, and semantic parsing with argument structures",
+   "R": "Human expert assessments of replicability and a limited set of replication outcomes",
+   "D": "Replicability of scientific claims",
+   "O": "consistency: modest calibration to human judgment distributions; accuracy: failed to discriminate replicable from non-replicable claims (no values given)",
+   "T": "Not reported"
+  }
+ },
+ "k240": {
+  "relevance": 2,
+  "ai": "yes",
+  "research_objects": "unclear",
+  "benchmark": "yes",
+  "study_type": "benchmark dataset",
+  "output_evaluated": "published papers with code and data",
+  "quantitative_agreement": "yes",
+  "reason": "I, P and O fit, but D is reproducing results rather than explicitly judging validity, and R is only partly described.",
+  "pird": {
+   "P": "90 scientific papers with code and data (270 tasks) from computer science, social science and medicine; years not reported",
+   "I": "AutoGPT and CORE-Agent, each with GPT-4o and GPT-4o-mini",
+   "R": "Benchmark evaluation system scoring agents on reproducing study results; how the correct answers were set is not detailed",
+   "D": "Computational reproducibility: reproducing a study's results using the provided code and data",
+   "O": "accuracy: best agent 21% on the hardest level of tasks; time: evaluation system saves days per run versus sequential implementation",
+   "T": "Study period not reported; models GPT-4o and GPT-4o-mini, version dates not reported"
+  }
+ },
+ "k179": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "benchmark dataset",
+  "output_evaluated": "published paper",
+  "quantitative_agreement": "yes",
+  "reason": "I is five LLMs, P is peer-reviewed papers, D is error detection, R is inserted errors, and O reports identification accuracy.",
+  "pird": {
+   "P": "713 paper-error pairs built from peer-reviewed research papers; field and year not reported",
+   "I": "Claude Sonnet 4.5, DeepSeek Reasoner v3.1, Gemini 2.5 Pro, GPT 5, Grok 4",
+   "R": "Claim-invalidating errors inserted into the papers using LLMs, scored with an automated evaluation metric",
+   "D": "Identification and localization of errors that undermine key claims in research papers",
+   "O": "accuracy: GPT 5 best with 39.1% identification accuracy at k=10",
+   "T": "Study period not reported; model versions Claude Sonnet 4.5, DeepSeek Reasoner v3.1, Gemini 2.5 Pro, GPT 5, Grok 4"
+  }
+ },
+ "k035": {
+  "relevance": 0,
+  "ai": "yes",
+  "research_objects": "no",
+  "benchmark": "yes",
+  "study_type": "tool or method",
+  "output_evaluated": "published medical research articles",
+  "quantitative_agreement": "yes",
+  "reason": "D is extraction of open science practices and study-type classification, not a stated quality or validity judgement, despite fitting P, I, R and O.",
+  "pird": {
+   "P": "303 research articles published 2020-2021 in 10 major general medical journals (RCTs, meta-analyses, other designs)",
+   "I": "Local pipeline (GROBID, BM25 retrieval) with three Llama models: 3-8B, 3-70B, 3.3-70B",
+   "R": "Duplicate manual extraction with expert adjudication",
+   "D": "Extraction of 13 open science practices (e.g. data sharing, pre-registration, conflicts of interest) and study-type classification",
+   "O": "accuracy: F1 ≥ 0.75 for standardized statements, study-type classification > 0.90 on all metrics; cost: larger models 6.6-7.5× computational cost",
+   "T": "Articles published 2020-2021; Llama 3 and 3.3; study dates not reported"
+  }
+ },
+ "k168": {
+  "relevance": 2,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "benchmark dataset",
+  "output_evaluated": "manuscript",
+  "quantitative_agreement": "no",
+  "reason": "I, P, D and R fit (LLMs identifying paper limitations against inserted and human-written ones), but O gives no quantitative measure in the abstract.",
+  "pird": {
+   "P": "AI research papers: high-quality papers with controlled perturbations (LimitGen-Syn) and papers with human-written limitations (LimitGen-Human); size not reported",
+   "I": "LLM systems augmented with literature retrieval; model names not reported",
+   "R": "Limitations inserted through controlled perturbations, and real human-written limitations",
+   "D": "Identifying critical limitations in scientific papers to support peer review",
+   "O": "none",
+   "T": "Not reported"
+  }
+ },
+ "k222": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "published cohort studies",
+  "quantitative_agreement": "yes",
+  "reason": "I is three LLMs, P is published cohort studies, D is risk of bias, R is expert gold standard, and O reports accuracy and kappa.",
+  "pird": {
+   "P": "30 cohort studies randomly selected from reference lists of published Cochrane reviews",
+   "I": "ChatGPT-4o, Moonshot-v1-128k and DeepSeek-V3 with a structured prompt, each cohort assessed twice",
+   "R": "Risk of bias results from three evidence-based medicine experts as gold standard",
+   "D": "Risk of bias in cohort studies, overall and across eight assessment items",
+   "O": "accuracy: 80.8%–83.3% overall, sensitivity 0.92 vs 0.55, F1 0.80 vs 0.67 (population selection); consistency: mean kappa 96.5% (ChatGPT-4o); time: 32.8 seconds vs 20 minutes",
+   "T": "Study period not reported; model versions ChatGPT-4o, Moonshot-v1-128k, DeepSeek-V3"
+  }
+ },
+ "k253": {
+  "relevance": 2,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "clinical trial registration and posted results",
+  "quantitative_agreement": "yes",
+  "reason": "I, D and O fit, but R is not named and P is trial registry records rather than papers, so eligibility is possible.",
+  "pird": {
+   "P": "Prospective clinical trial registrations and posted results on ClinicalTrials.gov, number not reported",
+   "I": "LLM-based approach using o3mini, GPT-4o and o1",
+   "R": "Not reported",
+   "D": "Completeness of registered outcome definitions, and outcome changes (missing, added, priority changed) between registration and posted results",
+   "O": "accuracy: incomplete outcomes sensitivity 0.91, PPV 0.98; any outcome change sensitivity 0.97, PPV 0.95; cost: $0.13 to $1.80 per trial",
+   "T": "Not reported"
+  }
+ },
+ "k217": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "clinical trial report",
+  "quantitative_agreement": "yes",
+  "reason": "I is LLMs, P is trial reports, D is methodological error detection, R is inserted errors and human reviewers, and O reports detection scores.",
+  "pird": {
+   "P": "Reports of randomized clinical trials: three from an earlier experiment and three published in 2026, plus control reports without inserted errors",
+   "I": "15 large language models including four open-weight models; named: Opus 5.5, GPT-6.1 Sol, GPT-6 Luna",
+   "R": "Inserted errors as reference standard; untrained human reviewers from an earlier experiment (mean major-error detection score 27%)",
+   "D": "Detection of major methodological errors in clinical trial reports",
+   "O": "accuracy: major-error detection 53% to 96% (earlier trials), 51% to 99% (2026 trials), 2% to 29% flagged in controls; time: mean 1.4 to 16.3 minutes",
+   "T": "Second test used trials published in 2026; study period and model dates not reported"
+  }
+ },
+ "k188": {
+  "relevance": 2,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "unclear",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "manuscript",
+  "quantitative_agreement": "unclear",
+  "reason": "I, P and D fit, but R is only author survey feedback and O lacks a clear agreement or accuracy measure against a reference.",
+  "pird": {
+   "P": "234 papers voluntarily submitted to the NeurIPS 2024 conference (machine learning)",
+   "I": "LLM-based Checklist Assistant; model name and version not reported",
+   "R": "Paper authors' post-usage survey evaluations of the assistant's feedback; no independent expert reference standard reported",
+   "D": "Adherence of papers to the NeurIPS author checklist (research and manuscript preparation standards)",
+   "O": "accuracy: author-flagged issues, inaccuracy 20/52 and excessive strictness 14/52; over 70% of authors found it useful",
+   "T": "NeurIPS 2024; model dates or versions not reported"
+  }
+ },
+ "k248": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "manuscript",
+  "quantitative_agreement": "yes",
+  "reason": "I is ChatGPT, P is research articles, D is peer review, R is human reviewers, and O reports similarity scores and correlation.",
+  "pird": {
+   "P": "21 anonymised peer-reviewed research articles, field and year not reported",
+   "I": "ChatGPT versions 3.5 and 4.0",
+   "R": "Two human reviewers per article, and the acceptance or rejection of the papers",
+   "D": "Peer review of manuscripts: positive and negative comments and accept or reject recommendation",
+   "O": "consistency: mean review similarity to humans 3.6/5 (ChatGPT 3.5) and 3.76/5 (ChatGPT 4.0); score correlation significant for 3.5, not for 4.0",
+   "T": "Study period not reported; ChatGPT versions 3.5 and 4.0"
+  }
+ },
+ "k383": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "manuscript",
+  "quantitative_agreement": "yes",
+  "reason": "I is LLM reviewers, P a synthetic paper, D error detection, R seeded ground truth, and O reports detection rates.",
+  "pird": {
+   "P": "One synthetic scientific paper with a deliberately seeded sample-size inconsistency between abstract (2068) and methods (1991)",
+   "I": "11 production LLMs from five families (Cohere, Gemini, DeepSeek, Llama, OpenAI) as reviewers under identical prompts; versions not reported",
+   "R": "Seeded ground-truth error (inserted sample-size misreport)",
+   "D": "Detection of a cross-section numerical inconsistency (error) during paper review",
+   "O": "accuracy: 4 of 11 models (36.4%) detected the error; Cohere 2/2, Gemini 2/2, DeepSeek 0/3, Llama 0/3, OpenAI 0/1",
+   "T": "Not reported"
+  }
+ },
+ "k220": {
+  "relevance": 1,
+  "ai": "yes",
+  "research_objects": "no",
+  "benchmark": "yes",
+  "study_type": "benchmark dataset",
+  "output_evaluated": "none",
+  "quantitative_agreement": "yes",
+  "reason": "I, P, R and O fit, but D is off topic: agents replicate papers and are themselves scored, rather than judging the papers' quality.",
+  "pird": {
+   "P": "Astrophysics research papers split into replication tasks co-developed with the original authors; number of papers not reported",
+   "I": "Frontier language model agents; model names and versions not reported",
+   "R": "Original papers' key scientific results, in tasks co-developed with the paper authors",
+   "D": "Replicating papers' core contributions (experimental setup, derivations, data analysis, codebase); the AI does not judge the papers' quality or correctness",
+   "O": "accuracy: best-performing language models score under 20%",
+   "T": "Not reported"
+  }
+ },
+ "k187": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "benchmark dataset",
+  "output_evaluated": "manuscript",
+  "quantitative_agreement": "unclear",
+  "reason": "I is LLMs, P is conference papers, D is novelty assessment, R is expert evaluations, and O scores correctness and coverage, though values are not given.",
+  "pird": {
+   "P": "1,684 paper-review pairs from a leading NLP conference, with novelty descriptions extracted from paper introductions",
+   "I": "General and specialized (fine-tuned) large language models under different prompting strategies; model names not reported",
+   "R": "Expert-written novelty evaluations from peer reviews",
+   "D": "Novelty of academic papers",
+   "O": "accuracy: Correctness, Relevance, Coverage and Clarity of generated novelty evaluations, values not reported",
+   "T": "Not reported"
+  }
+ },
+ "k183": {
+  "relevance": 2,
+  "ai": "yes",
+  "research_objects": "unclear",
+  "benchmark": "unclear",
+  "study_type": "tool or method",
+  "output_evaluated": "not reported",
+  "quantitative_agreement": "no",
+  "reason": "I fits and D suggests identifying research weaknesses, but P, R and O are not reported because only the title is available.",
+  "pird": {
+   "P": "Not reported",
+   "I": "Multi-agent LLMs, model names not reported",
+   "R": "Not reported",
+   "D": "Generating limitations of research (identifying weaknesses)",
+   "O": "none",
+   "T": "Not reported"
+  }
+ },
+ "k389": {
+  "relevance": 2,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "unclear",
+  "study_type": "tool or method",
+  "output_evaluated": "manuscript",
+  "quantitative_agreement": "no",
+  "reason": "I, P and D fit, but R is unclear and O is not reported in the abstract.",
+  "pird": {
+   "P": "Academic papers, domain-agnostic; size, field and year not reported",
+   "I": "Multi-agent AI tool for reviewing and scoring papers, with multi-model comparison and an AI judge; model names not reported",
+   "R": "Not reported",
+   "D": "Reviewing and scoring academic papers against custom criteria",
+   "O": "none",
+   "T": "Not reported"
+  }
+ },
+ "k409": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "manuscript",
+  "quantitative_agreement": "unclear",
+  "reason": "I, P, D and R fit; O gives quantitative LLM versus human review quality scores, though not direct agreement, so the higher level applies.",
+  "pird": {
+   "P": "Research submissions to BMJ journals; preliminary data on 5 BMJ submissions, 200 submissions to 4 BMJ journals planned",
+   "I": "GPT4o, GPTo3, Claude 3.5, Gemini 1.5 Pro and Gemini 2.0 Flash, single-shot prompting with the same prompt",
+   "R": "Two human peer reviews per submission, with all reviews rated by an experienced editor using the Review Quality Instrument",
+   "D": "Writing peer reviews of manuscripts, including identifying strengths and weaknesses",
+   "O": "Review quality (mean RQI, LLM vs human): strengths and weaknesses 4.12 vs 2.70; useful comments 3.72 vs 1.80; constructiveness 4.00 vs 3.00; no accuracy or agreement value",
+   "T": "Submissions between May 2024 and June 2025; model versions GPT4o, GPTo3, Claude 3.5, Gemini 1.5 Pro, Gemini 2.0 Flash"
+  }
+ },
+ "k234": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "published nonrandomised studies",
+  "quantitative_agreement": "yes",
+  "reason": "I is three LLMs, P is nonrandomised studies, D is risk of bias, R is human ratings, and O reports percent agreement and AC1.",
+  "pird": {
+   "P": "171 nonrandomised studies previously assessed with ROBINS-I by two independent human review teams; field and years not reported",
+   "I": "Claude, Gemini and GPT (versions not reported) using agent-based structured implementations of the ROBINS-I tool",
+   "R": "Concordant domain-level ROBINS-I ratings from two independent human review teams; repeat run of the same LLM for reliability",
+   "D": "Risk of bias of nonrandomised studies using ROBINS-I",
+   "O": "accuracy: overall agreement with humans Gemini 40.0% (AC1=0.672), GPT 23.0% (AC1=0.267), Claude domains 14.4–68.5%; consistency: between-run agreement Claude 79.5–98.0%, Gemini 76.7–100%, GPT 70.9–95.6%",
+   "T": "Not reported"
+  }
+ },
+ "k174": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "manuscript",
+  "quantitative_agreement": "yes",
+  "reason": "I is an LLM reviewer, P is journal manuscripts, D is peer review, R is editorial decisions and human reviews, O reports concordance and kappa.",
+  "pird": {
+   "P": "40 manuscripts previously submitted to a cardiology journal (20 ultimately accepted, 20 de novo rejected)",
+   "I": "LLM in deep research mode generating peer reviews; model name and version not reported",
+   "R": "Final editorial decisions and 77 historical human peer reviews; review quality scored by two blinded editors",
+   "D": "Peer review of manuscripts with recommendation for or against publication",
+   "O": "accuracy: concordance with editorial decision 67.5% AI vs 71.9% human; consistency: AI–human kappa 0.73, human–human 0.54; time: 2–6 min vs median 17 days",
+   "T": "Not reported"
+  }
+ },
+ "k184": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "published RCT articles",
+  "quantitative_agreement": "yes",
+  "reason": "I is GPT-4o-mini, P is RCT articles, D is CONSORT adherence, R is experts and CONSORT-TM, and O reports F1 and agreement.",
+  "pird": {
+   "P": "21,041 open-access English RCT articles from PubMed, 30 biomedical disciplines, 1966-2024; validated on 50 CONSORT-TM articles and 70 sampled RCTs",
+   "I": "Zero-shot LLM pipeline using ChatGPT (GPT-4o-mini)",
+   "R": "Expert review of 70 randomly sampled RCTs (2,210 decisions) and the 50-article CONSORT-TM benchmark",
+   "D": "Adherence to the CONSORT reporting guideline (whether each of 21 items was met)",
+   "O": "accuracy: macro F1 0.86 (95% CI 0.84-0.87) on CONSORT-TM; consistency: 91.7% agreement with experts (2,026 of 2,210 decisions)",
+   "T": "RCTs published 1966 to 2024; model version date not reported"
+  }
+ },
+ "k425": {
+  "relevance": 1,
+  "ai": "yes",
+  "research_objects": "unclear",
+  "benchmark": "unclear",
+  "study_type": "survey or review",
+  "output_evaluated": "none",
+  "quantitative_agreement": "no",
+  "reason": "I fits, but P, R and O are not reported, D is unclear detection rather than quality judgement, and the paper is a systematic review.",
+  "pird": {
+   "P": "Not reported",
+   "I": "Large language models, names and versions not reported",
+   "R": "Not reported",
+   "D": "Scientific content detection, exact task not reported",
+   "O": "none",
+   "T": "Not reported"
+  }
+ },
+ "k177": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "manuscript",
+  "quantitative_agreement": "yes",
+  "reason": "I is an LLM system, P is manuscripts, D is reporting guideline adherence, R is human ratings, and O reports accuracy and agreement.",
+  "pird": {
+   "P": "Manuscripts in the SPIRIT-CONSORT-TM corpus and studies included in 10 systematic reviews (BenchReport); number of manuscripts not reported",
+   "I": "AutoReporter, an LLM system using a zero-shot, no-retrieval prompt with a reasoning LLM; model names not reported",
+   "R": "Human ratings in the SPIRIT-CONSORT-TM corpus and in the BenchReport systematic reviews",
+   "D": "Item-wise adherence of manuscripts to reporting guidelines",
+   "O": "accuracy: CONSORT 90.09%, SPIRIT 92.07%, BenchReport weighted 91.8%; consistency: substantial agreement in 9/10 reviews; time: 617.26 s, 544.51 s; cost: 0.68, 0.65 USD",
+   "T": "Not reported"
+  }
+ },
+ "k244": {
+  "relevance": 2,
+  "ai": "yes",
+  "research_objects": "unclear",
+  "benchmark": "yes",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "published randomized controlled trials",
+  "quantitative_agreement": "yes",
+  "reason": "I, P, R and O fit, but D is mainly trial interpretation, with only limitation and confounding recognition resembling a quality judgement.",
+  "pird": {
+   "P": "Twenty landmark randomized controlled trials from the New England Journal of Medicine in neurosurgical and cardiovascular intervention domains",
+   "I": "ChatGPT, Gemini, Grok3 and Claude with a structured prompt; other versions not reported",
+   "R": "Published trial conclusions; two independent raters scored AI outputs on a 0–5 scale per domain",
+   "D": "Interpretation of trial evidence and conclusions, including recognition of study limitations and confounding factors",
+   "O": "accuracy: not reported as a value; consistency: concordance with published conclusions ChatGPT 100.0%, Gemini 84%, Grok3 72%, Claude 68%; interrater Cronbach's α 0.868",
+   "T": "Not reported"
+  }
+ },
+ "k391": {
+  "relevance": 2,
+  "ai": "yes",
+  "research_objects": "unclear",
+  "benchmark": "unclear",
+  "study_type": "tool or method",
+  "output_evaluated": "unclear, possibly manuscripts entering peer review",
+  "quantitative_agreement": "no",
+  "reason": "I fits; title suggests pre-review manuscript screening (D), but P, R and O are not reported because no abstract is available.",
+  "pird": {
+   "P": "Not reported",
+   "I": "EASE, an LLM-enabled evidence-augmented screening engine; model names and versions not reported",
+   "R": "Not reported",
+   "D": "Screening linked to access to peer review; exact judgement not reported",
+   "O": "none",
+   "T": "Not reported"
+  }
+ },
+ "k193": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "manuscript",
+  "quantitative_agreement": "yes",
+  "reason": "I is an LLM, P is submitted manuscripts, D is a review recommendation, R is editorial decisions, and O reports kappa and PPV.",
+  "pird": {
+   "P": "54 manuscripts randomly selected from submissions to the American Journal of Sports Medicine, September–October 2024",
+   "I": "Locally deployed LLM Ministral 3 14B (Mistral AI) with a standardized prompt",
+   "R": "Final editorial decisions; pooled human reviewer recommendations (n = 139 reviews) as comparator",
+   "D": "Manuscript quality judgement: peer review recommendation (reject, cascade, revision, accept) and numerical score 0-100",
+   "O": "consistency: Cohen kappa 0.126, 37.0% agreement (humans 0.181, 42.4%); accuracy: PPV 90.5%, specificity 81.8% for reject/cascade; PPV 88.0% for score <70",
+   "T": "Manuscripts submitted September 2024–October 2024; model version Ministral 3 14B, run date not reported"
+  }
+ },
+ "k251": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "published randomized controlled trial articles",
+  "quantitative_agreement": "yes",
+  "reason": "I (ChatGPT-4.0, DeepSeek-R1) judges D (risk of bias) in P (13 published RCTs) against R (expert rater), with O reporting percent agreement.",
+  "pird": {
+   "P": "13 randomized controlled trials published 2023-2025 in orthopedic journals",
+   "I": "ChatGPT-4.0 and DeepSeek-R1 with deep-reasoning functionalities (e.g., chain-of-thought prompting)",
+   "R": "Expert human rater (reference standard), plus a novice human rater",
+   "D": "Risk of bias of randomized controlled trials using the revised 13-domain JBI critical appraisal checklist",
+   "O": "consistency: agreement with expert 64% (ChatGPT), 68% (DeepSeek), inter-model 91%, human raters 89.3%; accuracy: binary reversals 8.9% and 7.7% vs 2.4% human",
+   "T": "Trials published 2023-2025; ChatGPT-4.0 and DeepSeek-R1; study period not reported"
+  }
+ },
+ "k424": {
+  "relevance": 1,
+  "ai": "yes",
+  "research_objects": "unclear",
+  "benchmark": "unclear",
+  "study_type": "tool or method",
+  "output_evaluated": "LLM-generated scientific text",
+  "quantitative_agreement": "no",
+  "reason": "I fits and D is a correctness judgement, but P is LLM-generated text rather than research outputs, and R and O are not reported.",
+  "pird": {
+   "P": "LLM-generated text in low-resource languages, relating to scientific publications (title); size not reported",
+   "I": "Retrieval-augmented classification model with gradient boosting; attention-based deep learning model fusing statistical features with pre-trained semantic embeddings",
+   "R": "Not reported",
+   "D": "Factual hallucinations and fluency errors in LLM-generated text",
+   "O": "none",
+   "T": "Not reported"
+  }
+ },
+ "k176": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "manuscript",
+  "quantitative_agreement": "yes",
+  "reason": "I (LLMs) reviews and rates P (OpenReview papers), R is human ratings and publication metrics, and O reports correlation of 0.15 and bias.",
+  "pird": {
+   "P": "Papers with reviewer ratings on OpenReview, number and years not reported",
+   "I": "Various frontier open-weight LLMs generating reviews, model names not reported",
+   "R": "Ground-truth human reviewer ratings from OpenReview and post-publication metrics (citations, hit-papers, novelty, disruption)",
+   "D": "Peer review generation and quality rating of papers",
+   "O": "consistency: correlation with human reviewers 0.15; accuracy: overestimation bias of 3-5 points; model confidence 8.0-9.0/10",
+   "T": "Not reported"
+  }
+ },
+ "k385": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "manuscript",
+  "quantitative_agreement": "unclear",
+  "reason": "I, P, D and R fit; O reports rating bias and weakness gaps versus human referees, though without numeric values in the abstract.",
+  "pird": {
+   "P": "Papers under academic peer review across fields including applied ones; venue, size and year not reported",
+   "I": "Generative AI used as reviewer (AI-generated peer reviews); model names not reported",
+   "R": "Human referees' reviews and ratings; editors' acceptance decisions",
+   "D": "Paper quality ratings and identification of weaknesses in peer review",
+   "O": "accuracy: AI overrates low-quality and underrates high-quality papers and identifies fewer weaknesses than human referees; values not reported",
+   "T": "Not reported"
+  }
+ },
+ "k215": {
+  "relevance": 1,
+  "ai": "yes",
+  "research_objects": "unclear",
+  "benchmark": "yes",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "manuscript",
+  "quantitative_agreement": "unclear",
+  "reason": "I, P and R fit, but D is detection of AI-generated text, not a quality, validity or correctness judgement; O lacks values.",
+  "pird": {
+   "P": "Medical articles, including LLM-generated and paraphrased ones; size, field and year not reported",
+   "I": "Advanced AI content detectors; names and versions not reported",
+   "R": "Human reviewers, including experienced reviewers, compared on accuracy in identifying AI-generated articles",
+   "D": "Detection of whether medical writing is LLM-generated, including after paraphrasing (authorship origin, not quality or validity)",
+   "O": "accuracy: detection accuracy of AI detectors and human reviewers compared, values not reported",
+   "T": "Not reported"
+  }
+ },
+ "k192": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "systematic reviews and overviews of reviews",
+  "quantitative_agreement": "yes",
+  "reason": "I is four LLMs, P is published reviews, D is reporting guideline adherence, R is human expert scores, and O reports quantitative differences.",
+  "pird": {
+   "P": "20 systematic reviews and 20 overviews of reviews; health sciences; year not reported",
+   "I": "Free versions of ChatGPT (GPT-4o), DeepSeek (V3), Gemini (2.0 Flash) and Qwen (2.5 Max)",
+   "R": "Adherence scores defined previously by human experts",
+   "D": "Adherence to reporting guidelines PRISMA 2020 and PRIOR",
+   "O": "accuracy: overestimation of adherence versus experts, 23 to 30% for PRISMA 2020; differences of 6 to 14% for PRIOR",
+   "T": "Study period not reported; model versions GPT-4o, DeepSeek V3, Gemini 2.0 Flash, Qwen 2.5 Max"
+  }
+ },
+ "k185": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "manuscript",
+  "quantitative_agreement": "yes",
+  "reason": "I is four LLMs, P is published articles, D is peer review and flaw detection, R is editorial acceptance and planted flaws, O reports detection rates.",
+  "pird": {
+   "P": "200 CC BY 4.0 articles published in 2026 from 20 general-science, life-science and clinical-medicine journals including Nature, Science and Cell",
+   "I": "Four current LLMs (two proprietary, two open-weight) producing independent blinded peer-review reports; model names not reported",
+   "R": "Prior editorial acceptance at the publishing journals, and one deliberately planted methodological or statistical flaw per manuscript",
+   "D": "Peer-review recommendation on manuscripts and detection of planted methodological or statistical flaws",
+   "O": "accuracy: planted flaw detection 17.0% to 60.5% across models; 75.6% of reviews recommended major revision or rejection (17.5% to 100% by model)",
+   "T": "Articles published in 2026; model versions or dates not reported"
+  }
+ },
+ "k406": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "citation",
+  "quantitative_agreement": "yes",
+  "reason": "I is LLMs, P is biomedical citations, D is citation accuracy, R is an annotated corpus, and O reports accuracy of 69%.",
+  "pird": {
+   "P": "Citations in biomedical articles: an annotated citation quotation error dataset, plus 2898 citations from 2000 articles citing 100 most cited PMC-OA articles",
+   "I": "Gemini 1.5 Pro, GPT-4o (gpt-4o-2024-08-06), LLaMA-3.1 (8B and 70B); full-article prompt versus 3-step procedure with MedCPT and MonoT5",
+   "R": "Annotated citation quotation error corpus (interrater Cohen κ 0.31 for accuracy detection)",
+   "D": "Citation quotation errors (whether citations accurately reflect the reference article)",
+   "O": "accuracy: 69% for Gemini 1.5 Pro with both approaches; erroneous citations identified 25% (55/220) versus 51% (113/220)",
+   "T": "Evaluated November 2024 to January 2025; GPT-4o version 2024-08-06"
+  }
+ },
+ "k209": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "manuscript",
+  "quantitative_agreement": "yes",
+  "reason": "I, P and D fit: LLMs review submitted manuscripts; R is human reviewers and O reports weighted kappa agreement.",
+  "pird": {
+   "P": "22 original research manuscripts submitted to the Journal of Oral and Maxillofacial Surgery, January to December 2023",
+   "I": "Four large language models: GPT-4o, GPT-o1 (OpenAI), Claude 3.5 (Anthropic), Gemini 1.5 (Google)",
+   "R": "Human peer reviewers' recommendations",
+   "D": "Peer review recommendation (accept to reject), editor questions, and scores for methodology, statistics, clinical relevance, originality and presentation clarity",
+   "O": "consistency: weighted Cohen's kappa 0.38 to 0.46 with humans, temporal ICC 0.88; rejection rates AI 0 to 9.1% vs human 68.2%",
+   "T": "Manuscripts submitted January to December 2023; AI retested at 24-hour interval; Claude 3.5, Gemini 1.5, GPT-4o, GPT-o1"
+  }
+ },
+ "k249": {
+  "relevance": 1,
+  "ai": "yes",
+  "research_objects": "no",
+  "benchmark": "yes",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "abstract",
+  "quantitative_agreement": "yes",
+  "reason": "I, P, R and O are present, but D is detection of AI-generated text, not a judgement of research quality, validity or correctness.",
+  "pird": {
+   "P": "Research abstracts (\"fifth\" [sic], likely fifty) from five high-impact medical journals, plus ChatGPT-generated abstracts based on their titles and journals",
+   "I": "GPT-2 Output Detector (AI output detector); ChatGPT (version not reported) used to generate the abstracts",
+   "R": "Known origin of abstracts (original or ChatGPT-generated); blinded human reviewers also classified the abstracts",
+   "D": "Whether an abstract is AI-generated or original (authorship detection, not quality, validity or correctness)",
+   "O": "accuracy: detector AUROC 0.94; human reviewers identified 68% of generated abstracts and misclassified 14% of originals as generated",
+   "T": "Not reported"
+  }
+ },
+ "k257": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "benchmark dataset",
+  "output_evaluated": "claims with tables and figures from papers",
+  "quantitative_agreement": "yes",
+  "reason": "I is multimodal LLMs, P is paper claims, D is claim verification, R is contrastive labels, and O reports pair accuracy.",
+  "pird": {
+   "P": "Scientific claims with tables and figures from 180 papers in machine learning, natural language processing and medicine",
+   "I": "177 runs from 14 teams, mostly multimodal large language models with prompting and multi-stage inference; model names not reported",
+   "R": "Dataset labels from contrastive evidence pairs: original supporting tables or figures versus minimally modified non-supporting versions",
+   "D": "Whether a table or figure supports a scientific claim from the paper (claim verification)",
+   "O": "accuracy: best pair accuracy 98.1% on subtask 1; best system judging each pair on its own scored 24.3 points lower",
+   "T": "NTCIR-19; study dates and model versions not reported"
+  }
+ },
+ "k252": {
+  "relevance": 2,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "unclear",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "published randomized controlled trial reports",
+  "quantitative_agreement": "unclear",
+  "reason": "I, P and D fit from the title, but R and O are not reported because no abstract is available.",
+  "pird": {
+   "P": "Randomized controlled trials, number, field and year not reported",
+   "I": "Large language models, names and versions not reported",
+   "R": "Not reported",
+   "D": "Risk of bias in randomized controlled trials",
+   "O": "none",
+   "T": "Not reported"
+  }
+ },
+ "k401": {
+  "relevance": 2,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "unclear",
+  "study_type": "tool or method",
+  "output_evaluated": "paper",
+  "quantitative_agreement": "no",
+  "reason": "I, P and D fit from the title, but R and O are missing because no abstract is available.",
+  "pird": {
+   "P": "Papers, size and field not reported",
+   "I": "PaperEval, a multi-agent system; underlying models not reported",
+   "R": "Not reported",
+   "D": "Quantitative, explainable evaluation of papers",
+   "O": "none",
+   "T": "Not reported"
+  }
+ },
+ "k186": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "published paper",
+  "quantitative_agreement": "yes",
+  "reason": "I is five LLMs, P is 70 papers, D is TRIPOD adherence, R is double-reviewer scoring, and O reports F1-scores.",
+  "pird": {
+   "P": "70 manually scored papers reporting biomedical prediction model studies; publication years not reported",
+   "I": "Five LLMs: Gemini-2.5-pro, Gemma3, GPT-5, Granite3.3 and Llama3.2",
+   "R": "Manual double-reviewer TRIPOD scores of the same papers; manual evaluation of supporting quotes",
+   "D": "Reporting quality and completeness: adherence to the 93 items of the TRIPOD checklist, with supporting quotes",
+   "O": "accuracy: F1 0.74 (Gemini-2.5-pro), 0.73 (GPT-5), correct quotes 80% to 97% (Gemini-2.5-pro); time: 20 to 30 minutes per checklist",
+   "T": "Study period not reported; model versions Gemini-2.5-pro, Gemma3, GPT-5, Granite3.3, Llama3.2"
+  }
+ },
+ "k374": {
+  "relevance": 1,
+  "ai": "yes",
+  "research_objects": "unclear",
+  "benchmark": "unclear",
+  "study_type": "tool or method",
+  "output_evaluated": "research article",
+  "quantitative_agreement": "no",
+  "reason": "P fits and I probably fits, but D is AI-text detection rather than quality, validity or correctness, and R and O are not reported.",
+  "pird": {
+   "P": "Research articles, size, field and year not reported",
+   "I": "DectAI, an AI-generated text detection system; underlying model not reported",
+   "R": "Not reported",
+   "D": "Detection of AI-generated text in research articles",
+   "O": "none",
+   "T": "Not reported"
+  }
+ },
+ "k281": {
+  "relevance": 1,
+  "ai": "unclear",
+  "research_objects": "no",
+  "benchmark": "no",
+  "study_type": "opinion or position",
+  "output_evaluated": "none",
+  "quantitative_agreement": "no",
+  "reason": "Position paper on restructuring papers; P fits and AI-assisted review is only envisioned, with no I tested, no R and no O.",
+  "pird": {
+   "P": "Scientific papers, particularly in the behavioral and social sciences; no sample reported",
+   "I": "Not reported",
+   "R": "Not reported",
+   "D": "Proposed restructuring of papers to enable automated verification and AI-assisted peer review; no AI judgement is tested",
+   "O": "none",
+   "T": "Not reported"
+  }
+ },
+ "k408": {
+  "relevance": 2,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "tool or method",
+  "output_evaluated": "manuscript",
+  "quantitative_agreement": "unclear",
+  "reason": "I, P and D fit, but R is only other models and O gives win rates, without clear agreement or accuracy against a reference standard.",
+  "pird": {
+   "P": "Research papers for automated paper review; DeepReview-13K dataset with structured annotations; field and year not reported",
+   "I": "DeepReviewer-14B, trained with the DeepReview multi-stage framework",
+   "R": "Other models: CycleReviewer-70B, GPT-o1 and DeepSeek-R1; human reference not reported",
+   "D": "Writing peer reviews of papers, with structured analysis, literature retrieval and evidence-based argumentation",
+   "O": "accuracy: win rates of 88.21% against GPT-o1 and 80.20% against DeepSeek-R1; time or cost: fewer tokens than CycleReviewer-70B, value not reported",
+   "T": "Not reported"
+  }
+ },
+ "k208": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "abstract",
+  "quantitative_agreement": "yes",
+  "reason": "I is GPT models, P is RCT abstracts, D is spin detection, R is human annotation, and O reports F1-scores.",
+  "pird": {
+   "P": "250 two-arm, single-primary-end-point oncology RCT abstracts from 7 major medical journals, published 2005-2023",
+   "I": "GPT-3.5 Turbo, GPT-4o and GPT-o1 with different abstract sections as input",
+   "R": "Two authors' independent human annotations of trials as positive or negative by primary end point",
+   "D": "Spin (misleading reporting) in trial conclusions, detected via positive or negative trial classification from conclusions versus full abstract",
+   "O": "accuracy: GPT-o1 F1 0.932 (conclusions only), 0.96 (methods and conclusions), 0.98 (methods, results, conclusions), 0.97 (title and abstract)",
+   "T": "Trials published 2005-2023; model version dates not reported"
+  }
+ },
+ "k204": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "published paper (randomized controlled trial)",
+  "quantitative_agreement": "yes",
+  "reason": "I is LLMs, P is published RCTs, D is CONSORT adherence, R is expert consensus, and O reports F1 and kappa.",
+  "pird": {
+   "P": "150 published randomized controlled trials spanning diverse medical specialties",
+   "I": "16 LLMs in zero-shot setting, including GPT (GPT-4o), Gemini (Gemini-2.5-Flash), Claude, Qwen series and DeepSeek-R1",
+   "R": "Consensus labels from two trained methodologists, with discrepancies resolved by a senior arbitrator",
+   "D": "Adherence to 37 CONSORT 2010 reporting guideline sub-items (Compliant, Non-Compliant, Not Applicable)",
+   "O": "accuracy: macro F1 0.634 (best models), 0.521 (GPT-4o); consistency: Cohen's kappa 0.280 and 0.282",
+   "T": "Study period not reported; model versions include Gemini-2.5-Flash, DeepSeek-R1 and GPT-4o; CONSORT 2010"
+  }
+ },
+ "k376": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "tool or method",
+  "output_evaluated": "manuscript",
+  "quantitative_agreement": "yes",
+  "reason": "I is a multi-agent LLM, P is NeurIPS papers, D is quality scoring, R is human judgments, and O reports MAE.",
+  "pird": {
+   "P": "Research articles of the NeurIPS conference, size and year not reported",
+   "I": "ProComp, a multi-agent LLM framework with RAG, specialized agents and a meta-reviewer; underlying model not reported",
+   "R": "Human judgments (reviewer scores); zero-shot and AgentReview used as baselines",
+   "D": "Manuscript quality scoring and review: problem formulation, methodological validity and research contribution",
+   "O": "accuracy: MAE 0.97 versus 1.08 for baselines; ablation MAE 1.04 to 0.65; RMSE and alignment with human judgments used, values not given",
+   "T": "Not reported"
+  }
+ },
+ "k190": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "systematic review",
+  "quantitative_agreement": "yes",
+  "reason": "I is LLMs, P is published systematic reviews, D is AMSTAR-1 methodological quality, R is expert ratings, and O reports percent agreement.",
+  "pird": {
+   "P": "Ten sports medicine knee systematic reviews (110 decisions), plus external validation set of four reviews published 2022-2025",
+   "I": "GPT-4o, GPT-5, and GPT Consensus",
+   "R": "Expert AMSTAR-1 ratings from a published umbrella review",
+   "D": "Methodological quality of systematic reviews using AMSTAR-1",
+   "O": "consistency: agreement with human reviewers 87% GPT-4o, 89% GPT-5, 90% GPT Consensus; 84% for all models in validation set",
+   "T": "Validation reviews published 2022-2025; model versions GPT-4o and GPT-5; study period not reported"
+  }
+ },
+ "k276": {
+  "relevance": 2,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "unclear",
+  "study_type": "other",
+  "output_evaluated": "abstract",
+  "quantitative_agreement": "no",
+  "reason": "I, P and D fit (LLMs flag overreaching causal claims in articles), but R and O for the LLM judgements are not reported.",
+  "pird": {
+   "P": "194,631 cross-sectional social science articles (titles or abstracts), 1980–2024",
+   "I": "Large language models, names and versions not reported",
+   "R": "Not reported",
+   "D": "Overreaching causal claims in titles or abstracts of cross-sectional studies",
+   "O": "none",
+   "T": "Articles from 1980–2024; model dates or versions not reported"
+  }
+ },
+ "k198": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "published randomized controlled trial papers",
+  "quantitative_agreement": "yes",
+  "reason": "I is ChatGPT, P is published RCTs, D is risk of bias, R is Cochrane authors' assessments, and O reports accuracy and kappa.",
+  "pird": {
+   "P": "29 randomized controlled trials selected from published Cochrane systematic reviews across diverse medical fields",
+   "I": "ChatGPT (version not reported) with structured prompts turning ROB 2 decision trees into logical rules, run twice per trial",
+   "R": "Cochrane review authors' risk-of-bias assessments",
+   "D": "Risk of bias in randomized trials using ROB 2, at domain and trial levels",
+   "O": "accuracy: domain accuracy 73.1% and 75.9%, sensitivity 61.4% and 53.4%, specificity 75.8% and 81.1%; consistency: repeat agreement 89.0%, Cohen kappa 0.39-0.86",
+   "T": "Study conducted December 28, 2024 to February 28, 2025; model version not reported"
+  }
+ },
+ "k264": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "tool or method",
+  "output_evaluated": "scientific claim",
+  "quantitative_agreement": "yes",
+  "reason": "I verifies scientific claims (D) against labelled datasets and clinicians (R) with F1 and precision (O); P is claims rather than whole papers.",
+  "pird": {
+   "P": "Scientific claims checked against clinical trial abstracts: 15 COVID drug claims with 96 abstracts (CoVERt), SciFact, and 19 claims from 6 disease domains using 189,648 PubMed abstracts",
+   "I": "CliVER, a retrieval-augmented claim verification system with an ensemble of three deep learning models (names not reported)",
+   "R": "Manually labelled abstracts in CoVERt, the SciFact dataset labels, and four clinicians",
+   "D": "Verification of scientific claims as supported, refuted or neutral, based on clinical trial abstracts",
+   "O": "accuracy: F1 0.92 on CoVERt; versus clinicians, precision 79.0% for abstract retrieval, 67.4% for sentence selection, 63.2% for label prediction",
+   "T": "PubMed abstracts from January 2010 to October 2021; model dates or versions not reported"
+  }
+ },
+ "k275": {
+  "relevance": 1,
+  "ai": "yes",
+  "research_objects": "unclear",
+  "benchmark": "yes",
+  "study_type": "tool or method",
+  "output_evaluated": "manuscript",
+  "quantitative_agreement": "yes",
+  "reason": "P, R and O fit, but I is a deterministic checker, not an AI judge, and D is style compliance rather than scientific quality.",
+  "pird": {
+   "P": "254 real JSS-format manuscripts (.tex, .Rnw, .Rmd sources), statistical software field; years not reported",
+   "I": "jss-lint, a deterministic rule-based style checker with 62 rules written by large language models under human direction; model names not reported",
+   "R": "Hand-annotated ground-truth corpus and adjudicated violation labels (human and AI labeling)",
+   "D": "Violations of the Journal of Statistical Software style guide in manuscripts",
+   "O": "accuracy: precision 97.2% (human-only subset 93.8%, error-propagated band 85.4%–91.2%); recall 80.7% per instance",
+   "T": "Not reported"
+  }
+ },
+ "k386": {
+  "relevance": 2,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "unclear",
+  "study_type": "tool or method",
+  "output_evaluated": "manuscript",
+  "quantitative_agreement": "unclear",
+  "reason": "I and D fit from the title and P is implied by peer review, but R details and O are missing without an abstract.",
+  "pird": {
+   "P": "Not reported",
+   "I": "Co-Reviewer, an agentic LLM framework; model names and versions not reported",
+   "R": "Human peer reviewers, implied by \"LLM-human alignment\" in the title; details not reported",
+   "D": "Peer review of research outputs",
+   "O": "none",
+   "T": "Not reported"
+  }
+ },
+ "k172": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "manuscript",
+  "quantitative_agreement": "yes",
+  "reason": "I is GPT-4, P is papers, D is peer review feedback, R is human reviewers, and O reports quantitative overlap.",
+  "pird": {
+   "P": "3,096 papers in 15 Nature family journals and 1,709 ICLR machine learning conference papers; also user study participants' own papers",
+   "I": "GPT-4 automated pipeline generating comments on full PDFs of scientific papers",
+   "R": "Human peer reviewer feedback, with human-human reviewer overlap as comparison; ratings by 308 researchers from 110 US institutions",
+   "D": "Peer review feedback on manuscripts, raising points of critique about the papers",
+   "O": "consistency: average overlap with human reviewers 30.85% (Nature journals), 39.23% (ICLR), 43.80% (rejected ICLR); 57.4% of users found feedback helpful/very helpful",
+   "T": "Not reported"
+  }
+ },
+ "k231": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "abstract",
+  "quantitative_agreement": "yes",
+  "reason": "I (three LLMs) scores the quality (D) of conference abstracts (P) against committee scores (R), with Spearman and quartile accuracy reported (O).",
+  "pird": {
+   "P": "378 published accepted abstracts from the 2025 American Society of Breast Surgeons annual meeting",
+   "I": "GPT-4o, Llama-3.1-405b and DeepSeek-V3, each with zero-shot (scoring rubric) and few-shot prompting",
+   "R": "Human committee scores of the same abstracts",
+   "D": "Quality scoring and ranking of conference abstracts using the meeting's scoring rubric",
+   "O": "consistency: Spearman 0.24-0.31 zero shot, 0.27-0.37 few shot; accuracy: first quartile 53.5% (DeepSeek), fourth quartile 42.9% (Llama); mean absolute error, value not given",
+   "T": "2025 annual meeting abstracts; model versions GPT-4o, Llama-3.1-405b, DeepSeek-V3; study dates not reported"
+  }
+ },
+ "k273": {
+  "relevance": 2,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "unclear",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "published paper",
+  "quantitative_agreement": "unclear",
+  "reason": "P and D fit, but I is an unspecified machine learning model, and O gives no accuracy or agreement value against R.",
+  "pird": {
+   "P": "Psychology papers: more than 14,000 papers scored in the original study; training main texts of 388 replicated studies",
+   "I": "Machine learning model of Youyou et al. trained on paper main texts; model name and version not reported",
+   "R": "Replication outcomes of the 388 replicated studies (training data); P value, sample size and language style used as correlates",
+   "D": "Replicability of psychology papers, and validity of the model's replicability predictions",
+   "O": "consistency: correlations of model predictions with P value, sample size and language style, values not reported",
+   "T": "Not reported"
+  }
+ },
+ "k181": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "tool or method",
+  "output_evaluated": "published randomized controlled trial articles",
+  "quantitative_agreement": "yes",
+  "reason": "I is an LLM tool, P is trial articles, D is reporting guideline adherence, R is researchers, and O reports accuracy and consistency.",
+  "pird": {
+   "P": "91 published randomized controlled trial articles in medicine: 50 without AI interventions (CONSORT) and 41 with AI interventions (CONSORT-AI)",
+   "I": "RAPID, a retrieval augmented generation tool using large language models; model names not reported",
+   "R": "Researchers' judgements and retrieved content for each reporting item",
+   "D": "Adherence to reporting guidelines (CONSORT, 37 items; CONSORT-AI, 11 items), judged as reported or not reported",
+   "O": "accuracy: 92.11% (CONSORT), 83.81% (CONSORT-AI); consistency: content consistency score 81.14% (CONSORT), 72.51% (CONSORT-AI)",
+   "T": "Not reported"
+  }
+ },
+ "k259": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "master's thesis",
+  "quantitative_agreement": "yes",
+  "reason": "I (DeepSeek-V3.2) scores P (master's theses) for D (quality), compared with R (human experts), with O reporting ICC and correlation.",
+  "pird": {
+   "P": "International students' master's theses in International Chinese Education; number not reported",
+   "I": "DeepSeek-V3.2",
+   "R": "Human expert scores in International Chinese Education",
+   "D": "Thesis quality scoring across dimensions such as logic, disciplinary knowledge, literature use, academic norms, critical thinking, innovation and academic Chinese",
+   "O": "consistency: ICC = 0.622, r = 0.641 (moderate agreement); significant over- and underrating by dimension, values not reported",
+   "T": "Study period not reported; model version DeepSeek-V3.2"
+  }
+ },
+ "k445": {
+  "relevance": 2,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "unclear",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "published studies (type not reported)",
+  "quantitative_agreement": "no",
+  "reason": "I and D fit and P is implied by risk of bias assessment, but R and O are not reported because no abstract is available.",
+  "pird": {
+   "P": "Not reported",
+   "I": "ChatGPT-4o",
+   "R": "Not reported",
+   "D": "Risk of bias",
+   "O": "none",
+   "T": "Not reported"
+  }
+ },
+ "k417": {
+  "relevance": 2,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "benchmark dataset",
+  "output_evaluated": "peer review",
+  "quantitative_agreement": "unclear",
+  "reason": "Title suggests I, P and D fit through peer review generation, but R is unclear and O is missing without an abstract.",
+  "pird": {
+   "P": "Scientific papers and their peer reviews; field, size and year not reported",
+   "I": "Automatic peer review generation systems; model names not reported",
+   "R": "Meta-reviewer perspective suggested by the title; details not reported",
+   "D": "Peer review generation, and the quality of the generated scientific reviews",
+   "O": "none",
+   "T": "Not reported"
+  }
+ },
+ "k189": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "systematic review",
+  "quantitative_agreement": "yes",
+  "reason": "I is five LLMs, P is systematic reviews, D is methodological quality appraisal, R is human reviewers, and O reports Cohen's kappa.",
+  "pird": {
+   "P": "Four systematic reviews (full texts) on interventions to reduce medication administration errors",
+   "I": "Perplexity Sonar (Pro), Claude 3.7 Sonnet, Gemini 2.0 Flash, GPT-4.5 and Grok-2 with standardized prompts",
+   "R": "Two human reviewers independently appraising the same reviews",
+   "D": "Critical appraisal of methodological quality of systematic reviews using the JBI Critical Appraisal Checklist",
+   "O": "consistency: Cohen's kappa 0.732 (Claude, highest) to 0.394 (Gemini, lowest); full agreement with humans on 5 of 11 JBI items",
+   "T": "Study period not reported; model versions Claude 3.7 Sonnet, Gemini 2.0 Flash, GPT-4.5, Grok-2"
+  }
+ },
+ "k195": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "published paper",
+  "quantitative_agreement": "yes",
+  "reason": "I is a GPT-5 checker, P is published papers, D is objective errors, R is human experts, and O reports precision of 83.2%.",
+  "pird": {
+   "P": "Published AI papers from NeurIPS (2021 to 2025), ICLR (2018 to 2025) and TMLR (2022/23 to 2025); number of papers not reported",
+   "I": "Paper Correctness Checker based on GPT-5",
+   "R": "Human experts who reviewed 316 potential mistakes identified by the AI Checker",
+   "D": "Objective mistakes in papers, such as errors in formulas, derivations, calculations, figures and tables",
+   "O": "accuracy: precision 83.2% (263 of 316 confirmed); correct fixes proposed for 75.8% of identified mistakes",
+   "T": "Papers published 2018 to 2025; GPT-5 version date not reported"
+  }
+ },
+ "k366": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "published journal article",
+  "quantitative_agreement": "yes",
+  "reason": "I is ChatGPT, P is published articles, D is research quality, R is REF expert score proxy, and O reports correlations.",
+  "pird": {
+   "P": "9,872 articles submitted to UK REF 2021 Unit of Assessment 1 Clinical Medicine",
+   "I": "ChatGPT 4o-mini, ChatGPT 4o and ChatGPT 3.5 turbo",
+   "R": "Departmental mean REF scores (expert score proxy); journal REF scores and citation rates also compared",
+   "D": "Research quality scores of published clinical medicine articles",
+   "O": "consistency: correlation r=0.134 (articles, n=9872), r=0.395 (departments, n=31), r=0.495 (100 journals), r=-0.148 with journal citation rate",
+   "T": "REF 2021 articles; ChatGPT 4o-mini, 4o and 3.5 turbo; study dates not reported"
+  }
+ },
+ "k171": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "manuscript",
+  "quantitative_agreement": "yes",
+  "reason": "I (three LLMs) reviews P (ICLR papers) for D (quality scores), compared with R (human reviews, decisions), and O reports decision-agreement accuracy.",
+  "pird": {
+   "P": "ICLR 2025 conference submissions (number not reported) plus a stratified balanced sample of 300 ICLR 2024 papers",
+   "I": "Claude Sonnet 4.5, GPT-5.2 Thinking and Gemini 3 Pro Preview, 7203 reviews from context-isolated API runs, plus human-AI aggregation rules",
+   "R": "ICLR conference decisions and 2401 human reviews",
+   "D": "Peer review scoring of paper quality and accept/reject decision",
+   "O": "accuracy: decision agreement 0.927 (Claude), 0.913 (GPT), 0.930 (Gemini) on ICLR 2024 papers; consistency: inter-model consistency assessed, value not reported",
+   "T": "ICLR 2025 review process, with ICLR 2024 papers for validation; Claude Sonnet 4.5, GPT-5.2 Thinking, Gemini 3 Pro Preview"
+  }
+ },
+ "k115": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "published randomized controlled trial articles",
+  "quantitative_agreement": "yes",
+  "reason": "I is LLMs, P is published RCTs, D is CONSORT-AI adherence, R is human assessments, and O reports consistency scores.",
+  "pird": {
+   "P": "41 randomized controlled trials on AI interventions, sample based on articles published in JAMA Network Open",
+   "I": "6 LLMs via API at temperature 0, including gpt-4-0125-preview, gpt-4-1106-preview and gpt-3.5-turbo-0125",
+   "R": "Assessment results obtained by JAMA Network Open authors and by the study's own researchers",
+   "D": "Adherence of RCT reports to the CONSORT-AI reporting guideline (11 items)",
+   "O": "consistency: average Overall Consistency Score, best 86.5% and 81.6% (gpt-4-0125-preview), worst 61.9% and 63.0% (gpt-3.5-turbo-0125); recall and inter-rater reliability analyzed, values not given",
+   "T": "Study period not reported; model versions gpt-4-0125-preview, gpt-4-1106-preview, gpt-3.5-turbo-0125"
+  }
+ },
+ "k086": {
+  "relevance": 0,
+  "ai": "yes",
+  "research_objects": "no",
+  "benchmark": "yes",
+  "study_type": "tool or method",
+  "output_evaluated": "code",
+  "quantitative_agreement": "no",
+  "reason": "D is code migration and execution on AMD GPUs, not a quality or correctness judgement, and R contains no human or reference judgements of research.",
+  "pird": {
+   "P": "60 code repositories belonging to recent papers from top AI conferences (ResearchBench), plus a curated ten-repository diagnostic set",
+   "I": "Repo2ROCm agentic system with Claude Sonnet 4 backbone",
+   "R": "Out-of-the-box repository runs; other coding agents (Claude Code, Mini-SWE-Agent, Cursor Agent) using the same backbone",
+   "D": "Migrating CUDA-centric ML repositories to ROCm and running them, not judging research quality or validity",
+   "O": "accuracy: verified functional reproduction 59/60 vs 18/60 out of the box; Portability Fidelity Score 77.3 vs 61.4, 58.7 and 40.3",
+   "T": "Study period not reported; model version Claude Sonnet 4"
+  }
+ },
+ "k256": {
+  "relevance": 1,
+  "ai": "yes",
+  "research_objects": "unclear",
+  "benchmark": "unclear",
+  "study_type": "tool or method",
+  "output_evaluated": "scientific text",
+  "quantitative_agreement": "no",
+  "reason": "P is scientific text, but D is detecting AI-generated origin rather than quality or validity, and R and O are not reported.",
+  "pird": {
+   "P": "Machine-generated and human-written scientific text; size, field and year not reported",
+   "I": "Mixed-initiative workflow combining human experts' prior knowledge with machine intelligence, plus a visual analytics system; model names not reported",
+   "R": "Not reported",
+   "D": "Detection of machine-generated versus human-written scientific text (authorship origin, not quality or correctness)",
+   "O": "none",
+   "T": "Not reported"
+  }
+ },
+ "k414": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "scientific claim",
+  "quantitative_agreement": "yes",
+  "reason": "I is GPT-4, P is scientific claims with evidence documents, D is claim verification, R is veracity labels, and O reports comparative F1.",
+  "pird": {
+   "P": "Scientific claims and citation sentences (citances) paired with evidence documents; size, field and year not reported",
+   "I": "GPT-4 prompted with in-context learning examples from the SCitance dataset",
+   "R": "Veracity labels; performance compared with previous models finetuned on manually curated claim-evidence pairs",
+   "D": "Veracity of scientific claims and whether research evidence supports them",
+   "O": "accuracy: F1 within 1 point of previous finetuned models",
+   "T": "Not reported"
+  }
+ },
+ "k412": {
+  "relevance": 2,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "AI-generated experimental protocol",
+  "quantitative_agreement": "yes",
+  "reason": "I, D, R and O fit, but P is AI-generated experimental protocols, which may not count as eligible research outputs.",
+  "pird": {
+   "P": "AI-generated experimental research protocols, mainly machine learning plus biomedical problems; number evaluated not reported (generators fine-tuned using 4,946 peer-reviewed ML papers)",
+   "I": "LLM-as-judge scoring, including dual-judge set-up; judge model names not reported (14 fine-tuned LLMs serve as generators)",
+   "R": "Human-expert scores",
+   "D": "Quality scoring of AI-generated research protocols, including score inflation and self-evaluation bias",
+   "O": "consistency: mean deviation between LLM-judge and human-expert scores 10.3 points, versus 21 to 26 points for other approaches",
+   "T": "Not reported"
+  }
+ },
+ "k272": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "tool or method",
+  "output_evaluated": "manuscript",
+  "quantitative_agreement": "yes",
+  "reason": "I, P, R and O fit (over 85% human agreement); D is guideline compliance, mainly formatting and structure, so borderline but rated higher.",
+  "pird": {
+   "P": "30 IEEE-style research papers from conference and journal formats; manual evaluation on 15 papers; year not reported",
+   "I": "Hybrid automated framework: pretrained PubLayNet layout model, YAML-based rule engine, and SciBERT cosine similarity analysis",
+   "R": "Human judgments from a manual evaluation of 15 papers",
+   "D": "Compliance with IEEE formatting and structural guidelines, including section semantic consistency and reference integrity",
+   "O": "consistency: over 85% agreement between human judgments and system outputs; accuracy: reference integrity checking moderate, value not given",
+   "T": "Not reported"
+  }
+ },
+ "k367": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "tool or method",
+  "output_evaluated": "citation",
+  "quantitative_agreement": "yes",
+  "reason": "I is an LLM agent, P and D cover citation and claim verification in papers, R is benchmark labels and humans, O reports accuracy.",
+  "pird": {
+   "P": "Citation-claim pairs from multimodal scientific papers in the CiteME and SciVer benchmarks; size, field and year not reported",
+   "I": "FalsiCite, an LLM-driven agent with adaptive falsification verifier, modality balancing and weak-to-strong distillation; underlying model names not reported",
+   "R": "CiteME and SciVer benchmark labels, human experts, human evaluation of traces, and prior systems (BibAgent, LLM-as-a-Judge)",
+   "D": "Miscitation detection: whether citations and scientific claims are supported by text, tables and figures of papers",
+   "O": "accuracy: 74.6% on CiteME, 73.8% average on SciVer; hallucination rate 3.1%; 91.7% of traces grounded; cost: annotation reduced by an order of magnitude",
+   "T": "Not reported"
+  }
+ },
+ "k267": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "tool or method",
+  "output_evaluated": "published clinical trial reports",
+  "quantitative_agreement": "yes",
+  "reason": "I includes LLM re-review, P is trial publications, D is outcome reporting integrity, R is manual review, and O reports kappa, though the main screen is term-matching.",
+  "pird": {
+   "P": "Published clinical trial reports paired with ClinicalTrials.gov registrations: 13,595 confirmed pairs from 46,365 trials (2015–2025); 123 pairs in the validation sample",
+   "I": "Automated term-matching screening pipeline; independent large language model re-review as second rater (model name not reported)",
+   "R": "Manual expert review of 123 trial-publication pairs",
+   "D": "Discrepancies between registered and published primary outcomes (outcome reporting integrity)",
+   "O": "accuracy: pipeline specificity 100%, sensitivity 16.7%; consistency: LLM re-review agreement 99.2%, Cohen's kappa 0.91; time: 46,365 trials in under 48 h",
+   "T": "Trials with posted results 2015–2025; model version and dates not reported"
+  }
+ },
+ "k238": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "benchmark dataset",
+  "output_evaluated": "claims and figures from scientific articles",
+  "quantitative_agreement": "yes",
+  "reason": "I is vision-language models, P is claims from articles, D is claim verification, R is perturbed-claim labels, and O reports F1.",
+  "pird": {
+   "P": "Claims extracted from scientific articles with their figures, supported or manually perturbed to be contradicted; size, field and year not reported",
+   "I": "Vision-language models, names and versions not reported",
+   "R": "Supported claims extracted from articles versus manually perturbed contradicted claims (inserted errors)",
+   "D": "Verification of whether scientific claims are supported or contradicted by figures in the articles",
+   "O": "accuracy: most models about 0.3-0.5 F1, best model 0.72 F1",
+   "T": "Not reported"
+  }
+ },
+ "k167": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "manuscript",
+  "quantitative_agreement": "yes",
+  "reason": "I is GPT-4, P is short papers, D is error detection, R is inserted errors, and O reports 7 of 13 found.",
+  "pird": {
+   "P": "13 short constructed computer science papers, each with a deliberately inserted error",
+   "I": "GPT-4; pilot comparison with Bard, Vicuna, Koala, Alpaca, LLaMa, Dolly, OpenAssistant, StableLM",
+   "R": "Deliberately inserted errors",
+   "D": "Correctness of papers: identifying mathematical and conceptual errors",
+   "O": "accuracy: errors found in 7 of 13 papers",
+   "T": "Not reported"
+  }
+ },
+ "k230": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "published randomized controlled trial papers",
+  "quantitative_agreement": "yes",
+  "reason": "I is LLMs, P is published RCTs, D is risk of bias, R is human RoB 2 ratings, and O reports agreement and kappa.",
+  "pird": {
+   "P": "180 randomized controlled trials (full-text PDFs) from systematic reviews in the American Journal of Obstetrics and Gynecology, 2021–2023",
+   "I": "ChatGPT-4o, ChatGPT-5 and Claude 3.5 Sonnet with a standardized prompt incorporating the complete RoB 2 algorithm",
+   "R": "Human reviewers' complete RoB 2 ratings from the published systematic reviews",
+   "D": "Risk of bias in randomized controlled trials (Cochrane RoB 2, domain-level and overall)",
+   "O": "consistency: overall agreement ChatGPT-5 60–62% (κ 0.36–0.40), ChatGPT-4o 45%, Claude 3.5 Sonnet 43%; ChatGPT-5 intramodel consistency substantial to near-perfect",
+   "T": "Systematic reviews published 2021–2023; model run dates not reported"
+  }
+ },
+ "k413": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "tool or method",
+  "output_evaluated": "manuscript",
+  "quantitative_agreement": "yes",
+  "reason": "I, P and D fit AI peer review; R is repeated human assessments and O reports estimated sensitivity against human review, though without values.",
+  "pird": {
+   "P": "Papers in the Gen-Review corpus with human and AI reviews; size, field and year not reported",
+   "I": "AI-generated peer reviews and recommendations from the Gen-Review corpus; model names not reported",
+   "R": "Repeated human peer-review assessments, treated as noisy rather than an error-free gold standard",
+   "D": "Peer-review recommendation (favourability) of papers and its sensitivity to a latent scholarly-evaluation construct",
+   "O": "consistency: human-AI association and probability-scale sensitivity, materially smaller for AI than human review; values not given",
+   "T": "Not reported"
+  }
+ },
+ "k233": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "published paper",
+  "quantitative_agreement": "yes",
+  "reason": "I is an LLM, P is published studies, D is risk of bias, R is human-adjudicated ratings, and O reports concordance, kappa and F1.",
+  "pird": {
+   "P": "128 observational studies of per- and polyfluoroalkyl substances and health outcomes, from a National Academies of Sciences systematic review",
+   "I": "GPT-5-mini given NavGuide questions, guidance and human-identified text passages",
+   "R": "Human-adjudicated risk of bias ratings; individual human reviewers' concordance also compared",
+   "D": "Risk of bias across Navigation Guide domains",
+   "O": "accuracy: exact match 64.5%, F1 0.311; partial match 91.9%, F1 0.614; consistency: exact κ 0.199, AC2 0.882; partial κ 0.241, AC2 0.910",
+   "T": "Study period not reported; model version GPT-5-mini"
+  }
+ },
+ "k214": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "published qualitative research article",
+  "quantitative_agreement": "yes",
+  "reason": "I is ChatGPT, P is published studies, D is quality appraisal, R is human reviewers, and O reports kappa and crude agreement.",
+  "pird": {
+   "P": "21 published qualitative research studies identified through a previously published review",
+   "I": "ChatGPT (GPT-5) with iteratively developed prompts",
+   "R": "Two human reviewers applying the CASP and JBI checklists",
+   "D": "Methodological quality appraisal of qualitative studies using CASP and JBI checklists",
+   "O": "consistency: kappa <.00-.46 and crude agreement 23.8%-100% (CASP); kappa <.00-.83 and crude agreement 4.8%-95.2% (JBI)",
+   "T": "Study period not reported; model version GPT-5"
+  }
+ },
+ "k169": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "published papers (systematic reviews and randomized controlled trials)",
+  "quantitative_agreement": "yes",
+  "reason": "I is five LLMs, P is published reviews and trials, D is reporting and rigor appraisal, R is human consensus, O reports accuracy.",
+  "pird": {
+   "P": "112 systematic reviews and 56 randomized controlled trials; field and year not reported",
+   "I": "Claude-3-Opus, Claude-2, GPT-4, GPT-3.5, Mixtral-8x22B, individually, combined, and in human-AI collaboration",
+   "R": "Human consensus ratings; individual human raters also compared with the consensus",
+   "D": "Reporting adherence (PRISMA) and methodological rigor (AMSTAR) of systematic reviews, and trial design (PRECIS-2)",
+   "O": "accuracy: individual LLMs 63-70% PRISMA, 53-74% AMSTAR, 38-55% PRECIS-2; human-AI 89-96%, 91-95%, 80-86%",
+   "T": "Study period not reported; model versions Claude-3-Opus, Claude-2, GPT-4, GPT-3.5, Mixtral-8x22B"
+  }
+ },
+ "k212": {
+  "relevance": 1,
+  "ai": "yes",
+  "research_objects": "unclear",
+  "benchmark": "yes",
+  "study_type": "benchmark dataset",
+  "output_evaluated": "code",
+  "quantitative_agreement": "unclear",
+  "reason": "D is off topic: agents replicate papers rather than judge them, and the LLM judge grades replication attempts, not the papers in P.",
+  "pird": {
+   "P": "20 ICML 2024 Spotlight and Oral papers to replicate (8,316 gradable tasks); the LLM judge grades the replication attempts",
+   "I": "Frontier AI agents, including Claude 3.5 Sonnet (New) with open-source scaffolding; LLM-based judge, model not reported",
+   "R": "Rubrics co-developed with paper authors; human baseline of top ML PhDs on a subset; separate benchmark for the judge",
+   "D": "Agents' ability to replicate papers from scratch; LLM judge grades correctness of replication attempts, not the quality of the papers",
+   "O": "accuracy: average replication score 21.0% for best agent; judge performance assessed but value not reported",
+   "T": "ICML 2024 papers; Claude 3.5 Sonnet (New); study period not reported"
+  }
+ },
+ "k206": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "published randomised clinical trial articles",
+  "quantitative_agreement": "yes",
+  "reason": "I (four LLMs), P (trial articles), D (risk of bias), R (human judgements) and O (kappa, sensitivity, specificity) all fit.",
+  "pird": {
+   "P": "200 randomised clinical trial articles with protocols: 100 from recent Cochrane reviews (RoB 1), 100 from meta-analyses in high-impact journals (RoB 2)",
+   "I": "ChatGPT o3, DeepSeek v3, Google Gemini Flash 2.0 and Grok 3, prompted with full-text articles and protocols",
+   "R": "Published human risk-of-bias judgements from Cochrane reviews and meta-analyses in high-impact journals",
+   "D": "Risk of bias of randomised clinical trials (RoB 1 and RoB 2)",
+   "O": "consistency: Cohen κ 0.27–0.39 (RoB 1), 0.06–0.13 (RoB 2); accuracy: sensitivity 0.05–0.55, specificity 0.78–0.99, PPV 0.31–0.50, NPV 0.48–0.61",
+   "T": "March 11–May 19, 2025; ChatGPT o3, DeepSeek v3, Gemini Flash 2.0, Grok 3"
+  }
+ },
+ "k239": {
+  "relevance": 2,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "unclear",
+  "study_type": "tool or method",
+  "output_evaluated": "scientific papers (contribution sentences)",
+  "quantitative_agreement": "no",
+  "reason": "I, P and D fit from the title (deep learning, scientific literature, novelty), but R and O are missing because no abstract is available.",
+  "pird": {
+   "P": "Scientific literature, type, field and size not reported",
+   "I": "Deep learning and cloud model analysing contribution sentences, model names not reported",
+   "R": "Not reported",
+   "D": "Novelty of scientific literature",
+   "O": "none",
+   "T": "Not reported"
+  }
+ },
+ "k410": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "tool or method",
+  "output_evaluated": "manuscript",
+  "quantitative_agreement": "unclear",
+  "reason": "I, P and D fit (LLM peer reviews of papers), R is expert reviews, and O gives quantitative comparisons, though no explicit agreement value.",
+  "pird": {
+   "P": "Academic research papers submitted to conferences and journals; size, field and year not reported",
+   "I": "ReviewAgent, an LLM-based review generation agent with conference alignment, self-refinement and external improvement loops; underlying model not reported",
+   "R": "Expert reviews and existing AI baselines, scored with the ReviewEval framework",
+   "D": "Writing peer reviews of research papers, with review quality judged on human alignment, factual accuracy, analytical depth, constructiveness and guideline adherence",
+   "O": "Versus AI baselines and expert reviews: actionable insights +6.78% and +47.62%, analytical depth +3.97% and +12.73%, guideline adherence +10.11% and +47.26%; no agreement value given",
+   "T": "Not reported"
+  }
+ },
+ "k388": {
+  "relevance": 2,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "unclear",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "published paper",
+  "quantitative_agreement": "no",
+  "reason": "I, P and D appear to fit from the title, but R and O are not reported because no abstract is available.",
+  "pird": {
+   "P": "Published papers in post-publication peer review; size, field and year not reported",
+   "I": "Generative AI (LLM); model names and versions not reported",
+   "R": "Not reported",
+   "D": "LLM-assisted triage for post-publication peer review; exact judgement criteria not reported",
+   "O": "none",
+   "T": "Not reported"
+  }
+ },
+ "k378": {
+  "relevance": 2,
+  "ai": "yes",
+  "research_objects": "unclear",
+  "benchmark": "unclear",
+  "study_type": "opinion or position",
+  "output_evaluated": "peer review",
+  "quantitative_agreement": "no",
+  "reason": "Title suggests I and D fit AI-assisted peer review, but P, R and O are not reported and no abstract is available.",
+  "pird": {
+   "P": "Not reported",
+   "I": "AI for peer review, models not reported",
+   "R": "Not reported",
+   "D": "Peer review evaluation of research, with a focus on fairness",
+   "O": "none",
+   "T": "Not reported"
+  }
+ },
+ "k266": {
+  "relevance": 2,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "unclear",
+  "study_type": "other",
+  "output_evaluated": "completed data analysis",
+  "quantitative_agreement": "no",
+  "reason": "I and D fit and P is plausibly a research output, but R is informal and O gives no accuracy or agreement measure for the LLM.",
+  "pird": {
+   "P": "Two completed computational biology analyses: single-cell transcriptomics of 22,048 human striatum cells, and HRV-based stress classification",
+   "I": "LLM-assisted analytical review; model names and versions not reported",
+   "R": "Human researchers who had not detected the errors; no formal reference standard reported",
+   "D": "Statistical and methodological errors in completed analyses (confounds, subject leakage, statistical artifacts)",
+   "O": "none",
+   "T": "Not reported"
+  }
+ },
+ "k381": {
+  "relevance": 2,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "unclear",
+  "study_type": "tool or method",
+  "output_evaluated": "citation",
+  "quantitative_agreement": "no",
+  "reason": "I and D fit from the title (LLMs judging anomalous self-citations), but P details, R and O are missing because no abstract is available.",
+  "pird": {
+   "P": "Not reported",
+   "I": "LLMs combined with citation network analysis, model names not reported",
+   "R": "Not reported",
+   "D": "Detection of anomalous self-citations",
+   "O": "none",
+   "T": "Not reported"
+  }
+ },
+ "k133": {
+  "relevance": 2,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "tool or method",
+  "output_evaluated": "manuscript",
+  "quantitative_agreement": "no",
+  "reason": "I, P and D (checklist adherence) fit, but R is unclear and O gives no quantitative measure in the abstract.",
+  "pird": {
+   "P": "Conference papers with 1,975 ACL checklist responses; evaluation subset size not reported",
+   "I": "ConfReady, a retrieval-augmented generation application, and other RAG and large language model based systems; model names not reported",
+   "R": "Human (author) ACL checklist responses, apparently; exact reference for the evaluation subset not stated",
+   "D": "Answering responsible NLP research checklist questions about papers (ethics, societal impact, reproducibility), i.e. adherence to a reporting checklist",
+   "O": "none",
+   "T": "Not reported"
+  }
+ },
+ "k207": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "benchmark dataset",
+  "output_evaluated": "paper pairs and multi-paper sets",
+  "quantitative_agreement": "yes",
+  "reason": "I is 18 LLMs, P is research papers, D is novelty assessment, R is human-anchored labels, and O reports F1 and hallucination rates.",
+  "pird": {
+   "P": "619 paper pairs and 50 multi-paper sets from ICLR reviewer overlap claims and survey co-citations",
+   "I": "18 LLMs, including GPT-5.5",
+   "R": "Human-anchored labels along task, problem and method dimensions, drawn from ICLR reviewer overlap claims and survey co-citations",
+   "D": "Paper novelty assessment by task, problem and method, including evidence grounding and logical support",
+   "O": "accuracy: best model Verified F1 43-72% across dimensions; hallucination rates 0% to 39%; over 70% of non-hallucinated correct-positive judgments cite non-supporting evidence",
+   "T": "Study period not reported; model version GPT-5.5"
+  }
+ },
+ "k170": {
+  "relevance": 2,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "unclear",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "manuscript",
+  "quantitative_agreement": "no",
+  "reason": "I, P and D fit from the title, but R and O are not reported because no abstract is available.",
+  "pird": {
+   "P": "Scientific papers, size, field and year not reported",
+   "I": "Reasoning LLMs, model names and versions not reported",
+   "R": "Not reported",
+   "D": "Critical problems in scientific papers",
+   "O": "none",
+   "T": "Not reported"
+  }
+ },
+ "k191": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "manuscript",
+  "quantitative_agreement": "yes",
+  "reason": "I is ChatGPT, P is submitted papers, D is quality scoring, R is peer review outcomes, and O reports Spearman correlations.",
+  "pird": {
+   "P": "Papers submitted to F1000Research, SciPost Physics and ICLR (titles and abstracts, or full texts); size not reported",
+   "I": "ChatGPT (version not reported), averaging 30 predictions based on reviewer guidelines, with and without chain-of-thought system prompts",
+   "R": "Peer review outcomes and reviewer quality ratings from F1000Research, SciPost Physics and ICLR",
+   "D": "Predicting peer review outcomes and scoring paper quality (validity, originality, significance, clarity)",
+   "O": "consistency: Spearman with titles/abstracts 0.00 F1000Research, 0.38 ICLR, 0.08-0.25 SciPost Physics; with full text 0.09 F1000Research, 0.46 ICLR",
+   "T": "Not reported"
+  }
+ },
+ "k221": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "published paper",
+  "quantitative_agreement": "yes",
+  "reason": "I is 40 LLMs, P is published studies, D is bias appraisal, R is adjudicated human experts, and O reports accuracy and F1.",
+  "pird": {
+   "P": "Ten published real-world evidence studies with diverse pharmacoepidemiological designs and data sources; publication years not reported",
+   "I": "40 LLMs from OpenAI, Anthropic, Google, xAI, Meta and DeepSeek, including Claude-Sonnet-4.6, o3, Gemini-3.1-pro-preview and GROK-4, with structured chain-of-thought prompt",
+   "R": "Two independent human reviewers with pharmacoepidemiology training, with a third adjudicator resolving disagreements",
+   "D": "Risk of bias in real-world evidence studies, using the Appraisal of Potential Bias in Real-World Evidence Studies framework",
+   "O": "accuracy: overall 12.9% to 66.1%, macro F1 30.9% to 66.9%; time: LLMs 0.80 to 17.22 versus humans 61.05 minutes per study",
+   "T": "Study period not reported; model versions include Claude-Sonnet-4.6, o3, Gemini-3.1-pro-preview and GROK-4"
+  }
+ },
+ "k363": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "tool or method",
+  "output_evaluated": "manuscript",
+  "quantitative_agreement": "unclear",
+  "reason": "I, P, D and R fit: fine-tuned LLM scores manuscript novelty against reviewer judgements; O claims better consistency and less overestimation, without values.",
+  "pird": {
+   "P": "37,899 ICLR and NeurIPS submissions (AI research), 2022-2025, with 102,021 official reviews",
+   "I": "Novelty Reviewer, a fine-tuned large language model with literature retrieval and knowledge graph; other LLMs also analysed, names not reported",
+   "R": "Reviewers' novelty statements, paper-level novelty assessments and four-point novelty scores from official reviews",
+   "D": "Novelty of manuscripts, including originality and potential conceptual plagiarism",
+   "O": "consistency: improved relative to existing approaches, value not reported; accuracy: reduced novelty overestimation, value not reported",
+   "T": "Submissions from 2022-2025; model dates or versions not reported"
+  }
+ },
+ "k196": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "published randomised controlled trial reports",
+  "quantitative_agreement": "yes",
+  "reason": "I (LLMs) judges D (risk of bias) on P (published trials) against R (revised expert assessments), with O reporting accuracy and agreement.",
+  "pird": {
+   "P": "158 randomised controlled trials from 10 dental systematic reviews",
+   "I": "DeepSeek-V3 and GPT-5 under four prompting strategies (direct command, command with reference, constrained output, formula-constrained output)",
+   "R": "Risk of bias assessments from the systematic reviews, reviewed and revised to serve as the reference standard",
+   "D": "Risk of bias across the seven RoB-1 domains",
+   "O": "accuracy: 0.72 (DeepSeek-V3) and 0.65 (GPT-5) at baseline, 0.85 both with formula-constrained prompting; consistency: agreement higher, values not given; reasoning similarity: MMD² 0.0765 and 0.0548",
+   "T": "Study period not reported; model versions DeepSeek-V3 and GPT-5"
+  }
+ },
+ "k243": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "benchmark dataset",
+  "output_evaluated": "published clinical trial protocols and results articles",
+  "quantitative_agreement": "yes",
+  "reason": "I, P and D (reporting guideline adherence) fit, R is human annotation and O reports micro-F1; model type and date are not stated.",
+  "pird": {
+   "P": "200 randomized controlled trial publications (protocols and results articles), 26,613 annotated sentences",
+   "I": "Trained natural language processing models for sentence classification and term extraction; model names not reported",
+   "R": "Human annotations of SPIRIT and CONSORT checklist items; inter-annotator agreement calculated for 30 pairs",
+   "D": "Reporting transparency: whether publications report SPIRIT and CONSORT checklist items (reporting guideline adherence)",
+   "O": "accuracy: sentence classification micro-F1 0.742 (0.865 at article level); term extraction micro-F1 0.545 strict, 0.663 lenient",
+   "T": "Not reported"
+  }
+ },
+ "k245": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "abstract",
+  "quantitative_agreement": "yes",
+  "reason": "I is fine-tuned ChatGPT, P is conference abstracts, D is quality scoring, R is human reviewers, and O reports Spearman correlations.",
+  "pird": {
+   "P": "367 medical abstracts submitted to 2023 meetings: 167 American Hernia Society, 200 American Society of Plastic Surgery",
+   "I": "Two fine-tuned ChatGPT-3.5-turbo models, trained on 2021 (hernia) and 2021 to 2022 (plastic surgery) abstracts",
+   "R": "Human reviewer scores and ranks for the same conference abstracts",
+   "D": "Grading and ranking the quality of conference abstracts",
+   "O": "consistency: Spearman 0.143 (hernia), 0.137 (plastic surgery); average score distance 0.701 and 0.718; accuracy: average correct quartile ranking 1.146 and 1.083",
+   "T": "Fine-tuning abstracts from 2021 to 2022, test abstracts from 2023; ChatGPT-3.5-turbo, version date not reported"
+  }
+ },
+ "k173": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "abstract",
+  "quantitative_agreement": "yes",
+  "reason": "I (three LLMs), P (conference abstracts), D (quality scoring), R (human reviewers) and O (ICC, Bland-Altman) all fit the eligibility criteria.",
+  "pird": {
+   "P": "160 abstracts from a regional conference; field and year not reported",
+   "I": "ChatGPT-5, Gemini-3-Pro and Claude-Sonnet-4.5 grading abstracts with an eight-criterion rubric",
+   "R": "14 human reviewers each scoring a subset with the identical rubric; also the LLMs compared with one another",
+   "D": "Quality scoring of conference abstracts on eight criteria (1–5 scale), including overall impression, clarity, objective, results, impact, engagement and applicability",
+   "O": "consistency: ICC LLM-human 0.45–0.60 (ChatGPT, Claude; composite, content criteria), 0.23–0.38 (subjective criteria); inter-LLM ICC 0.59–0.87; Bland-Altman mean differences 0.24, 0.42, −0.02",
+   "T": "Study period not reported; model versions ChatGPT-5, Gemini-3-Pro, Claude-Sonnet-4.5"
+  }
+ },
+ "k180": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "manuscript",
+  "quantitative_agreement": "yes",
+  "reason": "I (five LLMs) reviews P (conference papers), D is peer review, R is expert reviews, and O reports quantitative comparison with humans.",
+  "pird": {
+   "P": "1,683 papers from ICLR and NeurIPS, multiple years including ICLR 2025",
+   "I": "Five LLMs generating reviews, including GPT-4o; other models not named",
+   "R": "6,495 human expert reviews from ICLR and NeurIPS",
+   "D": "Peer review generation: strengths, weaknesses, questions, and sensitivity to paper quality",
+   "O": "consistency: semantic similarity and knowledge graph metrics versus human reviews; GPT-4o 15.74% more entities in strengths, 59.42% fewer in weaknesses",
+   "T": "Multiple conference years including ICLR 2025; model versions not reported"
+  }
+ },
+ "k242": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "published study findings",
+  "quantitative_agreement": "yes",
+  "reason": "I is LLMs, P is published studies, D is replicability, R is human replication results, and O reports F1 values.",
+  "pird": {
+   "P": "14 previously replicated behavioural social science studies (9 successful, 5 unsuccessful replications)",
+   "I": "Llama 3 8B, Qwen 2 7B, Mistral 7B and GPT-4o, instruction-tuned, generating synthetic participant responses",
+   "R": "Human replication results for the same studies",
+   "D": "Replicability of study findings (replicable versus non-replicable)",
+   "O": "accuracy: F1 up to 77% (Mistral 7B), 67% (GPT-4o and Llama 3 8B), 55% (Qwen 2 7B)",
+   "T": "Study period not reported; model versions Llama 3 8B, Qwen 2 7B, Mistral 7B, GPT-4o"
+  }
+ },
+ "k407": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "benchmark dataset",
+  "output_evaluated": "manuscript and peer review",
+  "quantitative_agreement": "unclear",
+  "reason": "I, P, D and R fit: LLM reviews and deficiency detection are compared with human reviews and expert labels, though O gives no values.",
+  "pird": {
+   "P": "NLP papers (initial submissions) with human-written and LLM-generated reviews, ReviewCritique dataset; size not reported",
+   "I": "Large language models as reviewers and metareviewers; model names not reported",
+   "R": "Human-written reviews and expert-annotated segment-level deficiency labels with explanations",
+   "D": "Writing peer reviews of papers and identifying deficient or unprofessional segments within individual paper reviews",
+   "O": "none",
+   "T": "Not reported"
+  }
+ },
+ "k382": {
+  "relevance": 1,
+  "ai": "yes",
+  "research_objects": "unclear",
+  "benchmark": "unclear",
+  "study_type": "other",
+  "output_evaluated": "none",
+  "quantitative_agreement": "no",
+  "reason": "I is an LLM, but P, D, R and O are not reported; the title suggests knowledge production rather than quality judgement.",
+  "pird": {
+   "P": "Not reported",
+   "I": "Current LLMs, model names and versions not reported",
+   "R": "Not reported",
+   "D": "Not reported; title mentions only capabilities and limitations in academic knowledge production",
+   "O": "none",
+   "T": "Not reported"
+  }
+ },
+ "k175": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "benchmark dataset",
+  "output_evaluated": "manuscript",
+  "quantitative_agreement": "unclear",
+  "reason": "I, P and D fit; R is an error dataset, and O reports error detection performance across models, though without values.",
+  "pird": {
+   "P": "Research papers in PaperAuditDataset, containing section-level and cross-section errors; size, field and year not reported",
+   "I": "Large language models (names not reported), PaperAudit-Review framework, and lightweight LLM detectors trained via SFT and RL",
+   "R": "Error dataset labels (controlled errors within and across sections); representative automated reviewing baselines",
+   "D": "Errors in research papers and critical peer review assessment",
+   "O": "accuracy: error detectability varies widely across models, no values given; cost: reduced computational cost, no value given",
+   "T": "Not reported"
+  }
+ },
+ "k219": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "published randomized controlled trial articles",
+  "quantitative_agreement": "yes",
+  "reason": "I is language models, P is trial publications, D is CONSORT adherence, R is an annotated corpus, and O reports F1.",
+  "pird": {
+   "P": "Randomized controlled trial publications in a corpus annotated at sentence level with 37 fine-grained CONSORT items; size not reported",
+   "I": "Fine-tuned PubMedBERT, fine-tuned BioGPT, and GPT-4 in-context learning sentence classification models",
+   "R": "Sentence-level corpus annotations of CONSORT items; annotators not described",
+   "D": "Adherence to the CONSORT reporting guideline (whether checklist items are reported in trial publications)",
+   "O": "accuracy: best PubMedBERT model 0.71 micro-F1, 0.64 macro-F1; precision, recall and AUC also reported without values",
+   "T": "Not reported"
+  }
+ },
+ "k377": {
+  "relevance": 2,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "benchmark dataset",
+  "output_evaluated": "citation",
+  "quantitative_agreement": "no",
+  "reason": "I, P, D and R fit (BERT-based citation verification against labelled citations), but O gives no specific accuracy or agreement measure.",
+  "pird": {
+   "P": "Reliable and erroneous citations from published open-access scientific papers (balanced proof-of-concept dataset); size, field and year not reported",
+   "I": "Two NLP methods using BERT embeddings: cosine similarity metric and a paraphrase classifier; BERT version not reported",
+   "R": "Dataset labels of citations as reliable or erroneous; labelling procedure not reported",
+   "D": "Citation correctness: whether citation contexts accurately reflect the content of the cited papers (miscitation detection)",
+   "O": "none (best performance with cosine similarity, but no measure or value given)",
+   "T": "Not reported"
+  }
+ },
+ "k400": {
+  "relevance": 2,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "unclear",
+  "study_type": "tool or method",
+  "output_evaluated": "manuscript",
+  "quantitative_agreement": "unclear",
+  "reason": "Title suggests I, P and D fit through LLM peer review simulation, but R and O are missing because no abstract is available.",
+  "pird": {
+   "P": "Clinical research papers implied by the title, size, field details and year not reported",
+   "I": "LLMs, model names and versions not reported",
+   "R": "Not reported",
+   "D": "Simulated peer review of clinical research, with revision planning",
+   "O": "none",
+   "T": "Not reported"
+  }
+ },
+ "k102": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "benchmark dataset",
+  "output_evaluated": "manuscript and code",
+  "quantitative_agreement": "yes",
+  "reason": "I is LLMs, P is papers with code, D is discrepancy detection, R is known discrepancies, and O reports a detection rate.",
+  "pird": {
+   "P": "Scientific papers and their code, 635 paper-code discrepancies (92 real, 543 synthetic), from AI, Physics, Quantitative Biology and other computational sciences",
+   "I": "22 LLMs, including Gemini 3.1 Pro and GPT-5 Mini",
+   "R": "Known real discrepancies from GitHub issues and reproducibility papers, and synthetically generated discrepancies",
+   "D": "Discrepancies between scientific papers and their code (paper-code alignment)",
+   "O": "accuracy: best models detect 46.7% of real-world discrepancies",
+   "T": "Study period not reported; model versions Gemini 3.1 Pro and GPT-5 Mini"
+  }
+ },
+ "k411": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "abstract",
+  "quantitative_agreement": "yes",
+  "reason": "I is LLMs, P is clinical trial abstracts, D is CONSORT adherence, R is a corpus from prior studies, and O reports 85% accuracy.",
+  "pird": {
+   "P": "Clinical trial article abstracts, in a corpus built from two studies on abstract reporting quality; size not reported",
+   "I": "Large generative language models, general-domain or biomedical-adapted, with different prompting methods; model names not reported",
+   "R": "Evaluation corpus created from two prior studies on abstract reporting quality with CONSORT-abstract standards",
+   "D": "Reporting quality, as adherence to CONSORT-abstract criteria",
+   "O": "accuracy: 85% for the best combination of model and prompting method",
+   "T": "Not reported"
+  }
+ },
+ "k258": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "systematic review",
+  "quantitative_agreement": "yes",
+  "reason": "I, P and D fit (LLMs checking PRISMA adherence of systematic reviews) and O reports accuracy, implying a benchmark reference though R is not described.",
+  "pird": {
+   "P": "108 Creative Commons-licensed systematic reviews (benchmark); full dataset reported as n=120",
+   "I": "Ten large language models across five input formats; Qwen3-Max selected for extended evaluation",
+   "R": "Not reported",
+   "D": "Adherence of systematic reviews to the PRISMA 2020 reporting guideline",
+   "O": "accuracy: 78.7-79.7% with structured checklists vs 45.21% manuscript-only; 70.6-82.8% across models; Qwen3-Max sensitivity 95.1%, specificity 49.3%",
+   "T": "Not reported"
+  }
+ },
+ "k402": {
+  "relevance": 2,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "unclear",
+  "study_type": "tool or method",
+  "output_evaluated": "peer review",
+  "quantitative_agreement": "no",
+  "reason": "I and P fit and D (meta-review generation) plausibly is a quality judgement, but R and O are missing because no abstract is available.",
+  "pird": {
+   "P": "Scientific articles and their peer reviews; size, field and year not reported",
+   "I": "Deep transfer learning models; names and versions not reported",
+   "R": "Not reported",
+   "D": "Peer review aggregation and meta-review generation for scientific articles",
+   "O": "none",
+   "T": "Not reported"
+  }
+ },
+ "k260": {
+  "relevance": 3,
+  "ai": "yes",
+  "research_objects": "yes",
+  "benchmark": "yes",
+  "study_type": "evaluation experiment",
+  "output_evaluated": "randomized trial report",
+  "quantitative_agreement": "yes",
+  "reason": "I is LLM tools, P is a trial report, D is risk of bias, R is an expert reviewer, and O reports quantitative agreement.",
+  "pird": {
+   "P": "One randomized controlled trial report, assessed repeatedly in a conference workshop",
+   "I": "Three configurations of LLM-based RoB 2.0 tools, including Gemini; versions not reported",
+   "R": "One experienced reviewer's RoB 2.0 assessment; also the RoB 2.0 algorithm applied to each run's own signalling answers",
+   "D": "Risk of bias (RoB 2.0) of a randomized trial",
+   "O": "accuracy: skip-logic violations 69%, 80%, 100% of runs; consistency: expert agreement mean 5–60%, Gemini pairwise agreement 0.34 (domain 2), domain 2 algorithm divergence mean 42%",
+   "T": "Not reported"
+  }
+ },
+ "k360": {
+  "relevance": 2,
+  "ai": "unclear",
+  "research_objects": "yes",
+  "benchmark": "unclear",
+  "study_type": "tool or method",
+  "output_evaluated": "scholarly publication",
+  "quantitative_agreement": "no",
+  "reason": "P and D fit (novelty of publications), but I is not clearly an AI system, and R and O are missing without an abstract.",
+  "pird": {
+   "P": "Scholarly publications; size, field and year not reported",
+   "I": "Content-based novelty measure; underlying model not reported",
+   "R": "Not reported",
+   "D": "Novelty of scholarly publications",
+   "O": "none",
+   "T": "Not reported"
+  }
+ }
+}

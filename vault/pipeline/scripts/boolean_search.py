@@ -66,7 +66,7 @@ def s_arxiv(start, end):
 def s_openalex(start, end):
     ex = lambda L: ' OR '.join(q(x) for t in L for x in expand(t))
     c2 = [t for t in CFG['c2'] if t not in CFG['openalex_drop_c2']]
-    return f"title_and_abstract.search:({ex(CFG['c1'])}) AND ({ex(c2)}) AND ({ex(CFG['c4'])}),from_publication_date:{start},to_publication_date:{end},language:en"
+    return f"title_and_abstract.search:({ex(CFG['c1'])}) AND ({ex(c2)}) AND ({ex(CFG['c4'])}),from_publication_date:{start},to_publication_date:{end},language:en,primary_location.source.id:!S4306400562"   # JP, 2026-12-15: Zenodo (OpenAlex source S4306400562) is left out; the weekly Zenodo route in preprint_weekly.py searches it directly
 
 
 # ------------------------------------------------------------------ fetchers: return (total hits of the whole search, records)

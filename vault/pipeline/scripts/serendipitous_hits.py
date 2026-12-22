@@ -5,7 +5,7 @@ backward (the works a seed cites) and forward (the works that cite it), screened
   python3 serendipitous_hits.py run --doi 10.x/abc [--doi ...] [--openalex W123] [--pdf PATH --label "Smith 2027" [--doi DOI_OF_THAT_PDF]]
                                     [--direction both|backward|forward] [--direct W456 ...] [--no-push]
         registers the seeds, chases them, adds OpenAlex and Crossref metadata, marks records already in the workbook, screens only the new records
-        (Haiku 5.5 decides, Perplexity Decider 1.3 beside it, the approved PIRD-OT prompt), then rebuilds the tab with JP's labels carried over.
+        (Sonnet 5.6 decides since 2026-12-21, Haiku 5.5 before; Perplexity Decider 1.3 beside it; Opus 5.6 second opinion; the approved PIRD-OT prompt), then rebuilds the tab with JP's labels carried over.
   python3 serendipitous_hits.py table --source "Smith 2027, Table 2" --file names.tsv   adds study names to look for (one "label<TAB>title regex" per line)
   python3 serendipitous_hits.py screen | push                                            the last two steps alone
 
@@ -253,11 +253,12 @@ def screen():
     papers = [{'title': r['title'], 'abstract': r['abstract'], 'source_id': r['openalex']} for r in recs if r['openalex'] not in done]
     if not papers: print('nothing new to screen'); return
     wd = WD / ('screen' if not old else f'screen_{len(old)}')
-    t0 = time.time(); out = S.screen(papers, wd); save('screen.json', old + out)
+    t0 = time.time(); out = S.screen(papers, wd);   # JP, 2026-12-21: Haiku dropped from screening; the first-pass columns hold Haiku 5.5 answers for records screened before 2026-12-21 and Sonnet 5.6 answers after
+    save('screen.json', old + out)
     print(len(out), 'screened in', round((time.time() - t0) / 60, 1), 'min;', {d: sum(o['decision'] == d for o in out) for d in ('include', 'maybe', 'exclude', 'ERROR')}, flush=True)
 
 
-PIRD_NOTES = ['PIRD-OT Population (P): the research outputs the AI evaluated, as Haiku 5.5 read them from the title and abstract; "Not reported" when the abstract does not say.',
+PIRD_NOTES = ['PIRD-OT Population (P): the research outputs the AI evaluated, as the first-pass model read them from the title and abstract; "Not reported" when the abstract does not say.',
               'PIRD-OT Index test (I): the AI system under test.', 'PIRD-OT Reference test (R): what the AI was compared with (human experts, ground truth).',
               'PIRD-OT Diagnosis of interest (D): the judgement the AI makes (for example, error detection, peer review).', 'PIRD-OT Outcome (O): the reported accuracy or agreement measures; "none" when none.',
               'PIRD-OT Timeframe (T): study period or publication date as stated.']
@@ -281,19 +282,19 @@ COLS = [('Row type', 120, 'Input = a seed paper that was chased (or the direct s
         ('Other tabs: JP label', 120, "JP's relevant? label for the record in those tabs; blank = not labeled there."),
         ('Unique?', 190, 'unique = in no other tab of the workbook and not one of the 27 seed papers (bold, blue cell; the row text stays black). not unique: one of the 27 seed papers = already in the review from the start. not unique: kept in other tab = another tab has it as include or maybe, or JP labeled it yes there, so JP need not judge it again here. not unique: excluded in other tab = another tab excluded it. Rows that are not unique have gray italic text (JP 2026-12-18).'),
         ('Note', 240, 'Anything to know about the row, for example a changed title.'),
-        ('Decision', 100, 'include, maybe or exclude, from the deciding model: Haiku 5.5 relevance 2 or 3 = include, 1 = maybe, 0 = exclude; Perplexity decides only when Haiku gave no answer. Same rule and prompt as the other tabs.'),
-        ('Decider', 120, 'haiku, or perplexity (fallback) when Haiku gave no answer.'),
-        ('Haiku 5.5 relevance (0-3)', 110, 'Claude Haiku 5.5 with the approved PIRD-OT screening prompt (config/screen_prompt_pirdot_2026-12-04.txt, sha8 5c92a023), reading the title and abstract: 0 = not eligible, 1 = maybe, 2 = probably eligible, 3 = eligible.'),
-        ('Haiku: names an AI system?', 110, 'Haiku answer (yes / no / unclear).'), ('Haiku: AI evaluates research outputs?', 120, 'Haiku answer (yes / no / unclear).'),
-        ('Haiku: human or benchmark comparison?', 120, 'Haiku answer (yes / no / unclear).'), ('Haiku: study type', 140, 'Haiku: evaluation experiment, tool or method, benchmark dataset, survey or review, opinion or position, other.'),
-        ('Haiku: research output evaluated', 180, 'Haiku: what kind of research output the AI evaluates.'), ('Haiku: quantitative agreement reported?', 120, 'Haiku answer (yes / no / unclear): does the abstract report agreement or accuracy against humans or a reference standard?'),
-        ('Haiku 5.5 reason', 340, "Haiku's one-sentence reason."),
+        ('Decision', 100, 'include, maybe or exclude, from the deciding model: the first-pass model relevance 2 or 3 = include, 1 = maybe, 0 = exclude; Perplexity decides only when the first-pass model gave no answer. Same rule and prompt as the other tabs.'),
+        ('Decider', 120, 'first (Sonnet 5.6, since 2026-12-21), haiku (Haiku 5.5, before), or perplexity (fallback) when the first-pass model gave no answer.'),
+        ('First-pass relevance (0-3)', 110, 'The first-pass model (Claude Sonnet 5.6 since 2026-12-21, Claude Haiku 5.5 before; see Decider) with the approved PIRD-OT screening prompt (config/screen_prompt_pirdot_2026-12-04.txt, sha8 5c92a023), reading the title and abstract: 0 = not eligible, 1 = maybe, 2 = probably eligible, 3 = eligible.'),
+        ('First pass: names an AI system?', 110, 'First-pass answer (yes / no / unclear).'), ('First pass: AI evaluates research outputs?', 120, 'First-pass answer (yes / no / unclear).'),
+        ('First pass: human or benchmark comparison?', 120, 'First-pass answer (yes / no / unclear).'), ('First pass: study type', 140, 'First pass: evaluation experiment, tool or method, benchmark dataset, survey or review, opinion or position, other.'),
+        ('First pass: research output evaluated', 180, 'First pass: what kind of research output the AI evaluates.'), ('First pass: quantitative agreement reported?', 120, 'First-pass answer (yes / no / unclear): does the abstract report agreement or accuracy against humans or a reference standard?'),
+        ('First-pass reason', 340, "The first-pass model's one-sentence reason."),
         ('PIRD-OT: Population', 220, PIRD_NOTES[0]), ('PIRD-OT: Index test', 220, PIRD_NOTES[1]), ('PIRD-OT: Reference test', 220, PIRD_NOTES[2]), ('PIRD-OT: Diagnosis of interest', 220, PIRD_NOTES[3]),
         ('PIRD-OT: Outcome', 220, PIRD_NOTES[4]), ('PIRD-OT: Timeframe', 160, PIRD_NOTES[5]),
         ('Decision (PIRD-based)', 120, 'include, maybe or exclude from the PIRD rule (pird_decision.py, JP 2026-12-09): include needs an AI system judging scholarly research reports in a benchmark with a quantitative outcome. Same as the other tabs.'),
         ('PIRD decision basis', 320, 'The criterion that passed or failed for the PIRD-based decision.'),
-        ('Perplexity Decider 1.3 relevance (0-3)', 130, 'Perplexity Decider 1.3, run beside Haiku on the same title and abstract, 0 to 3. It sets the Decision only when Haiku gave no answer. ERROR = no answer.'),
-        ('Models agree?', 100, 'yes when Haiku and Perplexity give the same send-or-exclude answer (both 1 to 3, or both 0); no otherwise; blank when one gave no answer.'),
+        ('Perplexity Decider 1.3 relevance (0-3)', 130, 'Perplexity Decider 1.3, run beside the first-pass model on the same title and abstract, 0 to 3. It sets the Decision only when the first-pass model gave no answer. ERROR = no answer.'),
+        ('Models agree?', 100, 'yes when the first-pass model and Perplexity give the same send-or-exclude answer (both 1 to 3, or both 0); no otherwise; blank when one gave no answer.'),
         ('JP: relevant? (yes/no)', 120, 'For JP: yes or no.'), ('JP: decision (include/maybe/exclude)', 150, 'For JP: the screening decision.'), ('JP: note', 300, 'For JP: a reason or note.')]
 DECISION_COLORS = {'include': 'D9EAD3', 'maybe': 'D9D9D9', 'exclude': 'F4CCCC'}   # light green, light gray, light red (JP 2026-12-18)
 
@@ -391,7 +392,7 @@ def push():
     rows = [inrow(x) for x in seeds]
     out = []
     for r in recs:
-        o = scr.get(r['openalex'], {}); h = o.get('haiku') or {}; hr, pr = h.get('relevance'), o.get('perplexity_relevance')
+        o = scr.get(r['openalex'], {}); h = o.get('first') or o.get('haiku') or {}; hr, pr = h.get('relevance'), o.get('perplexity_relevance')
         agree = '' if hr is None or pr is None else ('yes' if (hr >= 1) == (pr >= 1) else 'no')
         au = r['authors'][:8]; au = ', '.join(au) + (f' (+{len(r["authors"]) - 8} more)' if len(r['authors']) > 8 else '')
         seed = '; '.join(lab.get(s_, s_) for s_, _ in r['links']); direc = '; '.join(d_ for _, d_ in r['links']); found = r.get('resolved_by') or "seed's OpenAlex reference list"
