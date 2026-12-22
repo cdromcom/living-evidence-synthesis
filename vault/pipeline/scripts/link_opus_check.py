@@ -5,7 +5,7 @@ import json, re, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import config as C, call_logger as cl, llm_batch as L, write_src as WS, link_stance as LSK
-STAGE = 'link_check_opus'; PROMPT_FILE = 'pipeline/prompts/link-check-v1.md'; MODEL = 'claude-opus-5-5'; EFFORT = 'high'; MAX_TOKENS = 12000
+STAGE = 'link_check_opus'; PROMPT_FILE = 'pipeline/prompts/link-check-v1.md'; MODEL = 'claude-opus-5-6'; EFFORT = 'high'; MAX_TOKENS = 12000
 FIELDS = {'EVD': 'statement', 'CLM': 'statement', 'QUE': 'title', 'CVT': 'limitation'}
 
 

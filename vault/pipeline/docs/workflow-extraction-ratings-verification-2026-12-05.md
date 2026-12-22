@@ -4,6 +4,8 @@ Written 2026-12-05 from the code and config, not from older documents. Source fi
 
 Change 2026-12-12 (Claude Opus 5.5, Claude Code, on JP's approval of 2026-12-12): stage 2 now checks table numbers by cell and marks figure values; stage 9 reads whole tables and figures with Gemini 4 Neon through the Batch API instead of Liquid (sections Stage 2 and Stage 9). The rest of the document is as written on 2026-12-05.
 
+Change 2026-12-21 (JP; `config/models.json`): Claude Opus 5.6 extracts (role `extract`, stage picost), GPT-6.2 Sol still rechecks, and Gemini 4 Neon adjudicates where the extractor and Sol disagree (role `adjudicate`) and settles disputed quote screenshots (role `vision_dispute`); the quality-signal raters are Neon and Opus 5.6 (both medium), with Sol adjudicating; Claude Sonnet 5.6 replaces Sonnet 5.5 in src_tools, question_tier, link_reasons, caption_verify, and question_merge. Where this document names Neon as the extractor, Sonnet 5.5 as the adjudicator or dispute model, or Opus 5.5 as a rater, read the 2026-12-21 models instead. Opus 5.6 extraction has not been run on a real paper yet.
+
 No model was called and nothing was run to make this document. Anything I worked out by reading code, without seeing it happen, is marked **[inferred]**. Nothing here was measured on a real run.
 
 ## 0. Summary

@@ -15,7 +15,7 @@ def body(typ, name):
     return f"Title: {m.group(1) if m else name}\nPapers: {', '.join(sorted(set(re.findall(r'(@[A-Za-z0-9-]+)', p.group(1))))) if p else 'n/a'}\nQuote: {re.sub(r'^> ?', '', q.group(1), flags=re.M).strip()[:700] if q else 'n/a'}"
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument('--type', action='append', required=True); ap.add_argument('--top', type=int, action='append', required=True)
-    ap.add_argument('--run-id', required=True); ap.add_argument('--model', default='claude-sonnet-5-5'); ap.add_argument('--second', action='store_true', help='also ask GPT-6.2 Sol, blinded to the first judge'); a = ap.parse_args()
+    ap.add_argument('--run-id', required=True); ap.add_argument('--model', default='claude-sonnet-5-6'); ap.add_argument('--second', action='store_true', help='also ask GPT-6.2 Sol, blinded to the first judge'); a = ap.parse_args()
     cdir = VAULT / 'pipeline/misc/evd-validation/embedding-candidates'; rows = list(csv.DictReader(open(cdir / 'candidates.tsv'), delimiter='\t'))
     prompt_file = 'pipeline/prompts/merge-judge-v1.md'; tpl = (VAULT / prompt_file).read_text(encoding='utf-8').split('\n', 2)[2]
     jobs = []

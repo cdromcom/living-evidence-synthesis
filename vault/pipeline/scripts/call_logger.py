@@ -5,7 +5,7 @@ Each record: UTC time, step, node and citekey, provider, exact model id and disp
 last changed the prompt and a GitHub permalink to it, tokens, estimated cost, latency, output hash, run id, harness. Records go to
 <run-dir>/calls.jsonl (default pipeline/runs/<run-id>/). Prompts live in pipeline/prompts/ and must be committed before a run (an uncommitted prompt is logged as such).
 
-  python3 call_logger.py log --run-id R --step write-nodes --model claude-opus-5-5 --prompt pipeline/prompts/x.md --citekey @key [--node "EVD - ..."] \\
+  python3 call_logger.py log --run-id R --step write-nodes --model claude-opus-5-6 --prompt pipeline/prompts/x.md --citekey @key [--node "EVD - ..."] \\
          [--effort high] [--tokens-in N --tokens-out N] [--harness "Claude Code"] [--output-file out.md]    (for calls made inside Claude Code)
   python3 call_logger.py summary --run-id R           tokens and dollars per step and model
   python3 call_logger.py footer  --run-id R [--node N | --citekey K]     the "How this page was made" block for a page

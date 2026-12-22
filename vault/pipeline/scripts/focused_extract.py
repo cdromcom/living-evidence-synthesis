@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Focused extraction from supplementary material (JP, 2026-11-26). For the findings of one paper that are wrong or incomplete in a finished run, a model (Claude Sonnet 5.5, batch API) reads the supplementary Word files and returns the missing numbers and the exact supplement text that holds them. The code checks that each returned span really is in the supplement text, then adds the numbers and spans to the run's picost.json (marked source = supplement) and re-runs the numbers-list check.
-  python3 focused_extract.py RUN PAPER_PREFIX SUPPLEMENT_DIR --findings F1 F9 F10 ... [--model claude-sonnet-5-5] [--cap-usd 1.0] [--apply-only]
+  python3 focused_extract.py RUN PAPER_PREFIX SUPPLEMENT_DIR --findings F1 F9 F10 ... [--model claude-sonnet-5-6] [--cap-usd 1.0] [--apply-only]
 Supplement text comes from every .docx in SUPPLEMENT_DIR (paragraphs and table rows; pictures are not read, only their captions)."""
 import argparse, json, re, sys, time, zipfile
 from pathlib import Path
@@ -32,7 +32,7 @@ Use only the supplement text. Return one JSON object and nothing else:
 SUPPLEMENTARY MATERIAL:
 """
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument('run'); ap.add_argument('paper'); ap.add_argument('supp_dir'); ap.add_argument('--findings', nargs='+', required=True); ap.add_argument('--model', default='claude-sonnet-5-5'); ap.add_argument('--cap-usd', type=float, default=1.0); a = ap.parse_args()
+    ap = argparse.ArgumentParser(); ap.add_argument('run'); ap.add_argument('paper'); ap.add_argument('supp_dir'); ap.add_argument('--findings', nargs='+', required=True); ap.add_argument('--model', default='claude-sonnet-5-6'); ap.add_argument('--cap-usd', type=float, default=1.0); a = ap.parse_args()
     cl.load_env(); run = cl.RUNS / a.run; M = json.load(open(run / 'manifest.json')); ck = next(k for k in M['papers'] if k.startswith(a.paper))
     files = sorted(Path(a.supp_dir).expanduser().glob('*.docx')); supp = ''; texts = {}
     for f in files: texts[f.name] = docx_text(f); supp += f"\n\n=== FILE {f.name} ===\n" + texts[f.name]

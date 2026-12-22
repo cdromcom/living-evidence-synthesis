@@ -266,8 +266,11 @@ Every EVD's frontmatter carries 8 inherited **paper-level rigor tags**. They sum
 > [!info] Updated 2026-11-25 (pipeline v2)
 > Papers go through the steps below in **batches of up to five** (`max_papers` in `pipeline/config/pipeline.json`), with human checks along the way. The steps are in `pipeline/skills/Skill.md` and the run controls, drafting, checks and optional modules in `pipeline/skills/Skill-controls.md`; models, prices and tools are in `pipeline/skills/Tools-and-Models.md`. Quality signals are a separate, optional stage (Module Q) that runs only when asked.
 
+> [!info] Updated 2026-12-21 (models)
+> Claude Opus 5.6 now extracts the findings from each PDF, GPT-6.2 Sol rechecks the flagged ones, and Gemini 4 Neon decides where the two disagree and settles disputed screenshots, so each check uses models from three developers (Anthropic, OpenAI, and Google) and no model checks its own work. Neon and Opus 5.6 rate the quality signals. Claude Sonnet 5.6 replaces Sonnet 5.5 for question tiers, link doubts, caption checks, and merge judgments (JP, 2026-12-21; `pipeline/config/models.json`). Opus 5.6 extraction has not been tested on a real paper yet.
+
 > [!info] Updated 2026-11-30 (MVP flow, six stops for a person)
-> The run now starts by **screening candidate papers** against seed papers (EmbeddingGemma 2, harrier-oss-v1-0.6b and DNA-VL-STEER-2B, majority vote; `screen_papers.py`), and JP chooses the papers. After the drafting stage: Sonnet 5.5 (high effort) proposes the **question tiers** and a person confirms them (only **primary questions** and the evidence, claims and caveats that connect to them go on); the drafter writes a **one-line reason for every link between nodes** and Sonnet 5.5 flags doubtful links; a person reviews the **node names**; a **human expert reviews the links**, doubts first, in the sheet tab *Links (review)*; JP then **verifies the content of every kept node against the paper** (source crops, link reasons and a table and figure caption check beside each node) before the quality-signal run and before any SRC page is drafted. The other stops are the question merges (early) and JP's validation in the review sheets. Details: `pipeline/skills/Skill.md` (MVP scope, link review, content verification, screening, caption check) and the LIVES-DP Explorer.
+> The run now starts by **screening candidate papers** against seed papers (EmbeddingGemma 2, harrier-oss-v1-0.6b and DNA-VL-STEER-2B, majority vote; `screen_papers.py`), and JP chooses the papers. After the drafting stage: Sonnet 5.6 (high effort; Sonnet 5.5 before 2026-12-21) proposes the **question tiers** and a person confirms them (only **primary questions** and the evidence, claims and caveats that connect to them go on); the drafter writes a **one-line reason for every link between nodes** and Sonnet 5.6 flags doubtful links; a person reviews the **node names**; a **human expert reviews the links**, doubts first, in the sheet tab *Links (review)*; JP then **verifies the content of every kept node against the paper** (source crops, link reasons and a table and figure caption check beside each node) before the quality-signal run and before any SRC page is drafted. The other stops are the question merges (early) and JP's validation in the review sheets. Details: `pipeline/skills/Skill.md` (MVP scope, link review, content verification, screening, caption check) and the LIVES-DP Explorer.
 
 ```mermaid
 flowchart TB
@@ -275,32 +278,32 @@ flowchart TB
         Z0["Screen candidate papers<br/>3 local embedding models, majority vote<br/>against seed papers; JP chooses"]
         A["Choose up to 5 papers<br/>PDFs, most recent version<br/>older versions go to the Archive folder"]
         B["Preflight check (PyMuPDF)<br/>born-digital or scanned? columns?<br/>tables as images? page labels"]
-        C1["Read 1: Gemini 4 Neon, High thinking<br/>PICOST findings in three tiers (primary, secondary, tertiary)<br/>with printed page numbers and verbatim spans"]
+        C1["Read 1: Claude Opus 5.6<br/>PICOST findings in three tiers (primary, secondary, tertiary)<br/>with printed page numbers and verbatim spans"]
         C2["Read 2: PDF text layer<br/>PyMuPDF"]
         D{"Do the two reads<br/>agree?"}
-        E["Page image decides:<br/>Gemini 4 Neon first, then Sol<br/>re-reads; Sonnet 5.5 settles disagreements"]
+        E["Page image decides:<br/>Claude Opus 5.6 first, then Sol<br/>re-reads; Gemini 4 Neon settles disagreements"]
     end
 
     subgraph EX["2. Extract (PICOST first)"]
         F["PICOST record per finding, saved as JSON<br/>every number has page, table, row, column<br/>Not reported if the paper does not say<br/>Results give EVDs, Discussion gives CVTs and CLMs,<br/>Introduction gives QUEs"]
-        G["Spotlight: Neon returns the exact quote,<br/>PyMuPDF finds it, boxes it and highlights the page<br/>a quote not found is a flag"]
-        H["Checks: decision models (Liquid d1.2-ultra, Perplexity Decider 1.3)<br/>relevancy, fidelity, quote and table grounding<br/>every finding: Sol looks at the crop (pass, fail or cannot verify)<br/>Sonnet 5.5 only on rare disputes"]
+        G["Spotlight: Opus 5.6 returns the exact quote,<br/>PyMuPDF finds it, boxes it and highlights the page<br/>a quote not found is a flag"]
+        H["Checks: decision models (Liquid d1.2-ultra, Perplexity Decider 1.3)<br/>relevancy, fidelity, quote and table grounding<br/>every finding: Sol looks at the crop (pass, fail or cannot verify)<br/>Gemini 4 Neon only on rare disputes"]
         I["JP spot check A<br/>3 PICOST cards per paper<br/>an error stops the batch"]
     end
 
     subgraph WR["3. Write and crop"]
         J["Write the nodes from PICOST<br/>Sol drafts alone (no critique, vote or tiebreak),<br/>Neon checks node details and fixes low-score EVDs,<br/>a model never checks its own work<br/>nodes: EVD, QUE, CLM, CVT"]
         K["Crop screenshots<br/>PyMuPDF + pdftoppm<br/>whole quote, table or figure with caption<br/>pastel highlight by node type"]
-        L{"Crop QA<br/>Sol checks every crop<br/>Sonnet 5.5 settles disputes"}
+        L{"Crop QA<br/>Sol checks every crop<br/>Gemini 4 Neon settles disputes"}
         M["Automatic audits<br/>quotes verbatim, numbers on the PICOST card,<br/>printed page map, links"]
     end
 
     subgraph FT["4. Fit into the graph"]
-        T1["Question tiers: Sonnet 5.5 (high) proposes,<br/>a person confirms; only primary questions go on"]
+        T1["Question tiers: Sonnet 5.6 (high) proposes,<br/>a person confirms; only primary questions go on"]
         T2["Link review: one-line reason for every link,<br/>models flag doubts, a human expert reviews (doubts first)"]
         T3["Content verification: JP checks every kept node<br/>against the paper, with source crops and caption flags"]
         N1["EmbeddingGemma 2 (local)<br/>proposes matches to existing questions and claims<br/>and near-duplicates, same type only"]
-        N2["GPT-6.2 Sol and Claude Sonnet 5.5<br/>judge each pair separately"]
+        N2["GPT-6.2 Sol and Claude Sonnet 5.6<br/>judge each pair separately"]
         N3["A person verifies every merge or split<br/>subtle differences: do not merge"]
         N4["AI-use footer on every page<br/>model, version, time, prompt link, response<br/>GAMER checklist"]
     end
@@ -364,26 +367,26 @@ flowchart TB
     class F,R,S,MQ out;
 ```
 
-**Legend.** Blue boxes are model steps (Gemini 4 Neon, GPT-6.2 Sol, Claude Sonnet 5.5 for settling disagreements, Claude Opus 5.5 as the second quality-signal rater only, the decision models). Green boxes are tools and scripts (PyMuPDF, `pdftoppm`, EmbeddingGemma 2, the audit and build scripts). Yellow boxes are human or approval steps. Pink boxes are outputs and the optional quality stage. Dotted arrows are loops or optional paths.
+**Legend.** Blue boxes are model steps (Claude Opus 5.6 for extraction and as the second quality-signal rater, GPT-6.2 Sol, Gemini 4 Neon for settling disagreements and node checks, Claude Sonnet 5.6 for question tiers, link doubts, caption checks, and merge judgments, the decision models). Green boxes are tools and scripts (PyMuPDF, `pdftoppm`, EmbeddingGemma 2, the audit and build scripts). Yellow boxes are human or approval steps. Pink boxes are outputs and the optional quality stage. Dotted arrows are loops or optional paths.
 
 | Step | Model or tool | Output | Human check |
 |---|---|---|---|
 | Preflight | PyMuPDF | PDF health report | none |
-| Read | Gemini 4 Neon (High) + PDF text layer | page-by-page text and tables | Sol re-read; Sonnet 5.5 settles disagreements |
-| Extract | Gemini 4 Neon (High); Sol re-reads low-confidence and multi-page items | PICOST JSON with locators, bounding boxes and highlighted spans | spot check A |
-| Check | decision models (relevancy, fidelity, quote and table grounding); Sol and Sonnet 5.5 on flagged records | pass or flag per record | threshold set in the pilot |
+| Read | Claude Opus 5.6 + PDF text layer | page-by-page text and tables | Sol re-read; Gemini 4 Neon settles disagreements |
+| Extract | Claude Opus 5.6 (Gemini 4 Neon before 2026-12-21); Sol re-reads low-confidence and multi-page items | PICOST JSON with locators, bounding boxes and highlighted spans | spot check A |
+| Check | decision models (relevancy, fidelity, quote and table grounding); Sol and Gemini 4 Neon on flagged records | pass or flag per record | threshold set in the pilot |
 | Write | Sol (Medium) drafts every node alone (EVD, QUE, CLM, CVT); Neon (Medium) checks node details and fixes EVDs with low decision-model scores | vault markdown nodes | none until review |
-| Crop | PyMuPDF, `pdftoppm`; Sol QA, Sonnet 5.5 on disputes | verified screenshots | spot check B |
+| Crop | PyMuPDF, `pdftoppm`; Sol QA, Gemini 4 Neon on disputes | verified screenshots | spot check B |
 | Audit | scripts (`verbatim_audit.py`, `check_links.py`, `pdf_pages.py`) | verbatim, numbers, page and link checks | none |
 | Screen (before step 1) | EmbeddingGemma 2, harrier-oss-v1-0.6b, DNA-VL-STEER-2B (local, majority vote) | ranked candidates in a sheet (include, maybe, exclude) with an Analysis tab | JP chooses the papers |
-| Question tiers | Sonnet 5.5 (high effort) | a tier and a reason per question | a person confirms; only primary questions go on |
-| Link review | Sol writes a reason per link; Sonnet 5.5 (high) flags doubts | tab Links (review) | a human expert reviews the links, doubts first; corrections are applied |
-| Content verification | scripts; 3 embedding models and Sonnet 5.5 (medium) check table and figure captions | a page with each kept node beside its source crops | JP verifies every kept node against the paper |
-| Fit into the graph | EmbeddingGemma 2, GPT-6.2 Sol, Sonnet 5.5 | proposed links, merges and splits with reasons, all logged | a person verifies every merge or split |
+| Question tiers | Sonnet 5.6 (high effort) | a tier and a reason per question | a person confirms; only primary questions go on |
+| Link review | Sol writes a reason per link; Sonnet 5.6 (high) flags doubts | tab Links (review) | a human expert reviews the links, doubts first; corrections are applied |
+| Content verification | scripts; 3 embedding models and Sonnet 5.6 (medium) check table and figure captions | a page with each kept node beside its source crops | JP verifies every kept node against the paper |
+| Fit into the graph | EmbeddingGemma 2, GPT-6.2 Sol, Sonnet 5.6 | proposed links, merges and splits with reasons, all logged | a person verifies every merge or split |
 | Footer | `call_logger.py` | AI-use footer from the call log | none |
 | Review | `vault_to_gsheet.py` | the mirror Google Sheet | JP judges accuracy there |
 | Publish | GitHub PR, `build-graph.mjs`, Vercel | the live LIVES web app | JP approves merges |
-| Quality signals (optional) | Neon and Opus 5.5 rate every row (both medium effort); Sol (medium) adjudicates rows where they differ; decision models and scripts check; all ratings logged to a benchmark sheet | TRIPOD-LLM and appraisal tables, Statistical Accuracy findings | JP reviews the sheet |
+| Quality signals (optional) | Neon and Opus 5.6 rate every row (both medium effort); Sol (medium) adjudicates rows where they differ; decision models and scripts check; all ratings logged to a benchmark sheet | TRIPOD-LLM and appraisal tables, Statistical Accuracy findings | JP reviews the sheet |
 
 ---
 
@@ -393,10 +396,10 @@ flowchart TB
 > This section is for someone *extending* the vault, not for someone *browsing* it. If you are here to read evidence, jump back to **[How to navigate](#how-to-navigate)**.
 
 1. **Put the PDF in** `sysrev/dgraph/source/pdfs/` (the PDFs stay on your computer; they are not on GitHub). Use the most recent version of a paper; move older versions to the Archive folder. Put its supplementary materials and appendices there too, named `<paper file name> - supplement 1.pdf`; the Skill asks whether they are present and searches for missing ones if you say no.
-2. **Run the pipeline in `pipeline/skills/Skill.md`** (Setup, Inputs, Steps 1 to 10). For up to four PDFs at a time (`limits.max_papers` in `config/pipeline.json`) run `python3 pipeline/scripts/lives_run.py <pdfs> --question "<research question>" --mode standard|batch`: Gemini 4 Neon extracts findings in three tiers (primary answers the question, secondary is meta or contextual, tertiary is other context), PyMuPDF checks every quote, GPT-6.2 Sol rechecks flagged findings and Claude Sonnet 5.5 adjudicates disagreements, and the batch stops under the `cap_usd` in `config/pipeline.json` with a run manifest. Then build the review sheet with `run_to_gsheet.py` and review it. Nodes are then drafted by Sol alone, crops are checked, and the audits run.
-3. **Fit the new nodes into the graph** (Skill section "Matching, linking, merging and splitting"): EmbeddingGemma 2 proposes, GPT-6.2 Sol and Claude Sonnet 5.5 judge, a person verifies every merge or split. Then run `python3 pipeline/scripts/check_links.py` and `python3 pipeline/scripts/reverse_links.py`.
+2. **Run the pipeline in `pipeline/skills/Skill.md`** (Setup, Inputs, Steps 1 to 10). For up to four PDFs at a time (`limits.max_papers` in `config/pipeline.json`) run `python3 pipeline/scripts/lives_run.py <pdfs> --question "<research question>" --mode standard|batch`: Claude Opus 5.6 extracts findings in three tiers (primary answers the question, secondary is meta or contextual, tertiary is other context), PyMuPDF checks every quote, GPT-6.2 Sol rechecks flagged findings and Gemini 4 Neon adjudicates disagreements, and the batch stops under the `cap_usd` in `config/pipeline.json` with a run manifest. Then build the review sheet with `run_to_gsheet.py` and review it. Nodes are then drafted by Sol alone, crops are checked, and the audits run.
+3. **Fit the new nodes into the graph** (Skill section "Matching, linking, merging and splitting"): EmbeddingGemma 2 proposes, GPT-6.2 Sol and Claude Sonnet 5.6 judge, a person verifies every merge or split. Then run `python3 pipeline/scripts/check_links.py` and `python3 pipeline/scripts/reverse_links.py`.
 4. **Add the AI-use footer** to every page written or changed (Skill Step 4c); log every model call with `pipeline/scripts/call_logger.py`, and commit each prompt in `pipeline/prompts/` before using it.
-5. **Quality signals run after every batch:** Module Q (67 rows rated by Neon and Opus 5.5 at medium effort, Sol adjudicating differences, each rating verified against its quote; provenance, links, code and data repositories and statistics checked by scripts; results in the review sheet and in the side panel of the web app). Pangram only on JP's command.
+5. **Quality signals run after every batch:** Module Q (67 rows rated by Neon and Opus 5.6 at medium effort, Sol adjudicating differences, each rating verified against its quote; provenance, links, code and data repositories and statistics checked by scripts; results in the review sheet and in the side panel of the web app). Pangram only on JP's command.
 6. **Record what you did:** add an entry at the top of `pipeline/logs/History.md` and, for a working session, a section in `pipeline/misc/evd-validation/LOG.md`; save the prompts to `pipeline/misc/prompts/`.
 7. **Cross-paper synthesis** (Review-Arena, MkDocs render, ESS Bases; EvidencePatterns are retired) follows in `pipeline/skills/Skill-synthesis.md`, after a batch. Do **not** auto-fill Review-Arena cells: cell-level synthesis is reserved for humans (governance decision of 2026-05-04, in `History.md`).
 8. **Publish:** run `python3 pipeline/scripts/check_repo_sync.py` against a checkout of the GitHub repository, copy the vault into the repository's `vault/` folder, open a pull request, and merge it after review. The website rebuilds from `vault/`.

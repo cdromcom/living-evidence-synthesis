@@ -23,7 +23,7 @@ Last updated 2026-12-08 (JP and Claude). Read `../SETUP.md` first for folders, k
 
 ## 1. What the weekly update does
 
-Every Tuesday at 14:00 the Mac finds new papers about AI evaluating research outputs, screens each new record with Sonnet 5.5, and puts the new rows into the screening Google Sheet. At the end it sends a report email.
+Every Tuesday at 14:00 the Mac finds new papers about AI evaluating research outputs, screens each new record with Sonnet 5.6 (since 2026-12-21; Opus 5.6 gives a second opinion on every include and maybe), and puts the new rows into the screening Google Sheet. At the end it sends a report email.
 
 Sheet: "lives-search-screening-2026-11-30-candidates-vs-seed-papers" (id in `config/candidate_sheet_tabs.json`, tab ids included). One tab per source, named "Candidates by source: <source>".
 
