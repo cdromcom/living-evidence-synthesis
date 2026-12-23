@@ -75,6 +75,8 @@ def seeds():
 
 def plan():
     q = json.loads((C.CFG / 'screening_queries.json').read_text(encoding='utf-8')); st = load_state(); since = st.get('last_update') or (datetime.now() - timedelta(days=7)).strftime('%Y-%m-%d')
+    deep = q['undermind'].get('follow_deep_searches', []); ck = st.get('deep_checked', {})   # JP, 2026-12-23: monitored searches start one day before their own last successful check, not from last_update, which every push to the sheet (citation chasing, re-runs) moves forward
+    if deep: since = (datetime.strptime(min(ck.get(n, since) for n in deep), '%Y-%m-%d') - timedelta(days=1)).strftime('%Y-%m-%d')
     par = datetime.now().isocalendar()[1] % 2   # JP, 2026-12-08: Elicit and Undermind searches alternate weeks (every other slot each week) because 98 percent of their results were already seen; LIVES_PLAN_ALL=1 runs all
     every = bool(os.environ.get('LIVES_PLAN_ALL')); mine = lambda i: every or i % 2 == par
     el = [{'id': s['id'], 'label': s['label'], 'query': s['query'], 'filters': s.get('filters') or {}, 'maxResults': q.get('max_results', 100)} for i, s in enumerate(q['slots']) if mine(i)]
@@ -379,6 +381,14 @@ def package(title=None, since=None):
     print(json.dumps({'xlsx': str(out) if out else '', 'sha256': sha or '', 'update_label': title, 'appends': appends, 'rows': rows_n, 'duplicates': dup_n, 'counts': c, 'log_row': logrow, 'search_rows': search_rows, 'stamps': stamps, 'seed_rows': seed_rows, 'before_2023': before_2023}, ensure_ascii=False))
 
 
+def deep_done(name):
+    """The Claude session calls this after a monitored Undermind search has answered, with or without papers; without it the search counts as failed and is run again (rerun_failed.py)."""
+    names = json.loads((C.CFG / 'screening_queries.json').read_text(encoding='utf-8'))['undermind'].get('follow_deep_searches', [])
+    if name not in names: raise SystemExit(f'unknown monitored search: {name}. Known: {names}')
+    with locked(): st = load_state(); st.setdefault('deep_checked', {})[name] = datetime.now().strftime('%Y-%m-%d'); save_state(st)
+    print(f'checked: {name}')
+
+
 def confirm_all():
     st = load_state(); n = len(st['waiting_for_tab']); st['waiting_for_tab'] = []
     B = st.get('boolean'); 
@@ -390,7 +400,7 @@ def confirm_all():
 
 
 def main(a):
-    cmds = ('plan', 'init', 'ingest', 'screen-pending', 'rescore', 'adddois', 'package', 'confirm-all', 'waiting-for-tab', 'status')
+    cmds = ('plan', 'init', 'ingest', 'screen-pending', 'rescore', 'adddois', 'package', 'confirm-all', 'waiting-for-tab', 'status', 'deep-done')
     if not a or a[0] not in cmds: print(__doc__); return
     opt = lambda k: (a[a.index(k) + 1] if k in a else None)
     if a[0] == 'plan': print(json.dumps(plan(), ensure_ascii=False))
@@ -401,6 +411,7 @@ def main(a):
     elif a[0] == 'adddois': adddois(a[1], a[2])
     elif a[0] == 'package': package(opt('--title'), opt('--since'))
     elif a[0] == 'confirm-all': confirm_all()
+    elif a[0] == 'deep-done': deep_done(a[1])
     elif a[0] == 'waiting-for-tab': print(json.dumps([str(DIR / f'rows_{s}.json') for s in load_state()['waiting_for_tab']]))
     else: st = load_state(); print(json.dumps({'seen': len(st['seen']), 'waiting_for_tab': st['waiting_for_tab'], 'last_update': st.get('last_update'), 'runs': st['runs'][-8:]}, indent=1))
 

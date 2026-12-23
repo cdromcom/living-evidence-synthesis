@@ -1003,6 +1003,30 @@ finally: SC.sonnet_answers = _sa0
 import inspect as _ins, metaror_weekly as _MWc, nber_weekly as _NBc
 _code = lambda f: '\n'.join(l.split('   #')[0] for l in _ins.getsource(f).splitlines())   # the code of a function without its end-of-line comments
 check('MetaROR and NBER rows_out: the source ids of the rows are collected in code, not inside a comment (sheets_push uses them to skip rows already in the tab)', all('ids += [r[HEAD.index' in _code(f) for f in (_MWc.rows_out, _NBc.rows_out)))
+print('re-runs of failed sources (JP, 2026-12-22)')
+import rerun_failed as RFX, weekly_email as _WEx
+with tempfile.TemporaryDirectory() as _rd:
+    _ro = (DC.DIR, DC.STATE); DC.DIR = Path(_rd); DC.STATE = DC.DIR / 'state.json'
+    try:
+        _row = lambda n, note='': ['2026-12-22', n, 'Boolean v4', '', '', 0, '', 0, 0, 0, 0, 0, note]; _pl = DC.plan()
+        _um = [{'source': 'undermind', 'query': f"{s['id']}-p{p}", 'stamp': '20261222_210000'} for s in _pl['undermind']['searches'] for p in _pl['undermind']['pages']]
+        _log = [_row(n, 'failed: HTTP Error 500' if c == 'osf' else 'failed after 3 attempts: HTTP Error 503' if c == 'epmc' else '') for _, n, c in _WEx.CATALOG if c not in ('elicit', 'undermind', 'metaror', 'citations')]
+        _sv = lambda log: DC.save_state({'seen': {}, 'waiting_for_tab': [], 'runs': _um, 'last_update': '2026-12-25', 'deep_checked': {n: '2026-12-22' for n in _pl['undermind']['follow_deep_searches']}, 'boolean': {'last_run': {}, 'log': log}, 'metaror': {'log': [['2026-12-22']]}}); _sv(_log)
+        _ln = ['2026-12-22 21:19:28 attempt 1 (claude-sonnet-5-6)', 'both Elicit searches failed', 'Problems: Elicit is out of credits until 2027-01-03; Undermind worked']
+        _F = {f['code']: f for f in RFX.failures('2026-12-22', _ln)}
+        check('rerun_failed: exactly the failed sources are listed; Elicit without credits is marked to be skipped, HTTP 500 and 503 are not', set(_F) == {'osf', 'epmc', 'elicit'} and _F['elicit']['credits'] and not _F['osf']['credits'] and not _F['epmc']['credits'], str(_F))
+        check('monitored Undermind searches start one day before their own last check, also after a later push moved last_update', DC.plan()['undermind']['since'] == '2026-12-21')
+        _nm = _pl['undermind']['follow_deep_searches']; _s0 = DC.load_state(); _s0['deep_checked'][_nm[0]] = '2026-12-15'; DC.save_state(_s0); _fd = [f for f in RFX.failures('2026-12-22', _ln) if f['code'] == 'undermind']; _sd = DC.plan()['undermind']['since']; DC.deep_done(_nm[0])
+        check('rerun_failed: one monitored search that was not checked is listed alone, searched from its own old date, and gone after deep-done', [f['searches'] for f in _fd] == [['deep:' + _nm[0]]] and _sd == '2026-12-14' and 'undermind' not in {f['code'] for f in RFX.failures('2026-12-22', _ln)})
+        _c = RFX.rerun_cmds([f for f in _F.values() if not f['credits']], False)
+        check('rerun_failed: a re-run names only the failed sources', [(x[0], x[1][3:]) for x in _c] == [(['epmc'], ['--sources', 'epmc']), (['osf'], ['--only', 'osf'])], str(_c))
+        _sv(_log + [['2026-12-23'] + _row('OSF Preprints and other OSF servers')[1:]])
+        check('rerun_failed: a source that succeeded on Wednesday is not run again on Thursday', 'osf' not in {f['code'] for f in RFX.failures('2026-12-22', _ln)})
+        check('rerun_failed: the FAILED line of the session is read first; an ordinary Elicit error is re-run; a Claude usage limit counts as credits', RFX.session_reason('elicit', 'x\nFAILED elicit: insufficient_quota') == 'insufficient_quota' and not RFX.CREDITS.search(RFX.session_reason('elicit', 'Elicit returned an error 500')) and bool(RFX.CREDITS.search(RFX.session_reason('undermind', "You've hit your weekly limit"))))
+        _two = 'Undermind searches failed (HTTP 500), Elicit is out of credits'
+        check('rerun_failed: one sentence about both sources marks only Elicit as out of credits; SSRN is not a failure in the quarterly run', bool(RFX.CREDITS.search(RFX.session_reason('elicit', _two))) and RFX.session_reason('undermind', _two).startswith('Undermind searches failed') and not RFX.CREDITS.search(RFX.session_reason('undermind', _two))
+              and [('ssrn' in {f['code'] for f in RFX.failures('2026-12-23', l)}) for l in ([], ['x quarterly full re-run (--full)'])] == [True, False])
+    finally: DC.DIR, DC.STATE = _ro
 print('packages')
 for pkg in ('pymupdf', 'anthropic', 'openai', 'openpyxl', 'pillow', 'requests'):
     try: print(f'  {pkg} {md.version(pkg)}'); ok += 1
