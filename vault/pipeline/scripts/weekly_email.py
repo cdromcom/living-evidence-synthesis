@@ -263,7 +263,7 @@ def failures_and_fixes(date, lines, D, post):
         why = 'HTTP 503, the service was temporarily unavailable' if '503' in why else why[:140]
         pe = [s for s in (post or {}).get('steps', []) if s['name'].startswith('Europe PMC')] if n == 'Europe PMC' else []
         fix = 'Re-ran the search after the weekly run ended. boolean_search.py now retries a failing source up to 3 times (waits 60 s, then 120 s).' if n == 'Europe PMC' else 'Retried automatically (up to 3 attempts).'
-        res = f'Recovered: {D["boolean"][n][5]} records fetched, {D["boolean"][n][8]} new.' if fixed else 'Not recovered. It stays unfinished and is searched again from its last completed date next Tuesday.'
+        res = f'Recovered: {D["boolean"][n][5]} records fetched, {D["boolean"][n][8]} new.' if fixed else 'Not recovered. It is re-run on Wednesday and Thursday at 15:00 (rerun_failed.py).'
         if pe and pe[0].get('attempts') and not fixed: res += ' Attempt log: ' + '; '.join(f'attempt {a}: {m[:60]}' for a, m in pe[0]['attempts'])
         F.append((n, 'The search returned 0 records', why, fix, res))
     pend = []
@@ -358,12 +358,14 @@ def build(kind, date, start, lines, D, post, checks):
     numbers right-aligned in a table with rules only above and below, no colored boxes, no logo, no bold except the headings."""
     fails = failures_and_fixes(date, lines, D, post) if D else []; nfail = [c for c in (checks or []) if c['status'] == 'fail']
     S = D['screen'] if D else {}; rows = []; tot_new = tot_inc = tot_may = 0; cday, crow, cinc = citation_friday(date, D) if D else (None, None, []); mlog = {r[0] for r in (D['state'].get('metaror') or {}).get('log', [])} if D else set()
+    import rerun_failed as RF; miss = {f['code']: f for f in RF.failures(date, lines)} if D else {}   # JP, 2026-12-22: failed sources and what happens next
     for typ, name, code in CATALOG:
         r = D['boolean'].get(name) if D else None; sc = S.get(code, {}); tab = TAB[code]
         if r: new = r[8] if isinstance(r[8], int) else 0; note = 'failed' if str(r[12]).startswith('failed') else ''
         elif code in ('elicit', 'undermind', 'metaror'): new = sc.get('new', 0); note = '' if sc or (code == 'metaror' and date in mlog) else 'not run'
         elif code == 'citations': new = 0; note = 'runs on Fridays at 14:00'
         else: new = 0; note = 'not run'
+        if code in miss: note = 'out of credits' if miss[code]['credits'] else 'failed'
         inc, may = sc.get('include', 0), sc.get('maybe', 0)
         if code == 'citations': rows.append((name, tab, crow[8] if crow else 0, crow[9] if crow else 0, crow[10] if crow else 0, 'runs on Fridays at 14:00' + (f'; last finished {cday}' if cday else '; the last run did not finish'))); continue   # not part of the Tuesday totals
         tot_new += new; tot_inc += inc; tot_may += may; rows.append((name, tab, new, inc, may, note))
@@ -377,7 +379,8 @@ def build(kind, date, start, lines, D, post, checks):
     tr = ''.join(f'<tr><td style="{cell}"><a href="{tab_url(tab)}" style="color:#000">{e(name)}</a></td><td style="{cell}text-align:right">{new:,}</td><td style="{cell}text-align:right">{inc}</td><td style="{cell}text-align:right">{may}</td><td style="{cell}">{note}</td></tr>' for name, tab, new, inc, may, note in rows)
     tbl = f'<table cellspacing="0" cellpadding="0" style="border-collapse:collapse;font-size:16px;font-variant-numeric:tabular-nums;border-bottom:1px solid #000;margin:10px 0 18px"><tr>{th}</tr>{tr}</table>'
     inct = include_table([r for r in D['rows'] if r['Decision'] == 'include'] + cinc) if D and kind != 'notrun' else ''
-    fl = ''.join(f'<p style="margin:0 0 6px">{e(f[0])}: {e(f[1])}. {e(f[4])}</p>' for f in fails)
+    fl = ''.join(f'<p style="margin:0 0 6px">{e(f[0])}: {e(f[1])}. {e(f[4])}</p>' for f in fails if f[0] not in {x['name'] for x in miss.values()})
+    fl += ''.join(f'<p style="margin:0 0 6px">{e(f["name"])}: {e(f["reason"])}. {e(RF.what_next(f)[0].upper() + RF.what_next(f)[1:])}.</p>' for f in miss.values())
     ck = f'<p style="margin:0 0 6px">Data check failed: {e("; ".join(c["check"] for c in nfail))}.</p>' if nfail else ''
     more = f'<p style="margin:14px 0 0"><a href="https://docs.google.com/spreadsheets/d/{SHEET["sheet_id"]}/edit" style="color:#000">Screening Google Sheet</a>, <a href="{tab_url("Weekly model comparison")}" style="color:#000">Weekly model comparison</a>, <a href="{tab_url("Update log")}" style="color:#000">Update log</a>, and <a href="{tab_url("Search log")}" style="color:#000">Search log</a></p>'
     body = f"""<div style="font-family:{F};font-size:17px;line-height:1.4;color:#000;max-width:46em;margin:0 auto;padding:20px 16px">

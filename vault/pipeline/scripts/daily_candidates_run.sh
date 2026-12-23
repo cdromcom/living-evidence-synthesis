@@ -36,7 +36,7 @@ cd "$SCRIPTS" && timeout 7200 python3 metaror_weekly.py run >> "$LOG" 2>&1
 PUSH=0; ENVF=/Users/ppatel/.config/lives-ai-raters/.env
 KEYF=$(grep -E '^GOOGLE_SERVICE_ACCOUNT_FILE=' "$ENVF" 2>/dev/null | head -1 | cut -d= -f2- | tr -d "\"'"); [[ -n "$KEYF" && -f "$KEYF" ]] && PUSH=1
 EXTRA=""; [[ $PUSH == 1 ]] && EXTRA="
-SEARCH-ONLY MODE (JP, 2026-12-08): do steps 1 to 6 only (waiting-for-tab, plan, the Elicit and Undermind searches, ingest, DOIs), then stop. Do NOT run package, do NOT write to the Google Sheet and do NOT run confirm-all: the script sheets_push.py does that after you."
+SEARCH-ONLY MODE (JP, 2026-12-08): do steps 1 to 6 only (waiting-for-tab, plan, the Elicit and Undermind searches, ingest, DOIs), then stop. Do NOT run package, do NOT write to the Google Sheet and do NOT run confirm-all: the script sheets_push.py does that after you. After each monitored search has answered and its papers (if any) are ingested, run the script command deep-done \"<name>\", also when it returned no papers; do not run it for a search that failed. For every source with a failed search (Elicit or Undermind), add one line to your last message in exactly this form: FAILED elicit: <the error text> or FAILED undermind: <the error text>. Keep words such as credits or quota; rerun_failed.py reads the line."
 for ATTEMPT in 1 2 3; do
   MODEL="claude-sonnet-5-6"; [[ $ATTEMPT == 3 ]] && MODEL="claude-opus-5-6"   # JP, 2026-12-21: the newest models (5.5 before)
   echo "$(date '+%F %T') attempt $ATTEMPT ($MODEL)" >> "$LOG"
@@ -61,6 +61,8 @@ fi
 # cd "$SCRIPTS" && timeout 7200 python3 haiku_parallel.py 2>&1 | tail -n 1 >> "$LOG"   # turned off: JP 2026-12-21 dropped Haiku from screening; screening_evidence.py needs the Haiku file, so the tabs "Screening evidence (PIRD-OT)" and "Weekly model comparison" get no new rows
 # Haiku's PIRD-OT answers and reasons, and the Perplexity and GLiDE ratings of the same records, go to the tab 'Screening evidence (PIRD-OT)' (JP, 2026-12-15)
 # cd "$SCRIPTS" && timeout 3600 python3 screening_evidence.py 2>&1 | tail -n 6 >> "$LOG"   # turned off: JP 2026-12-21 dropped Haiku from screening; screening_evidence.py needs the Haiku file, so the tabs "Screening evidence (PIRD-OT)" and "Weekly model comparison" get no new rows
+# JP, 2026-12-22: note the sources that failed; edu.lives.rerun-failed runs them again on Wednesday and Thursday at 15:00 (not the ones that ran out of usage credits)
+cd "$SCRIPTS" && python3 rerun_failed.py note >> "$LOG" 2>&1
 echo "$(date '+%F %T') end (exit $?)" >> "$LOG"
 date '+%F %T' > "$DIR/last_completed.txt"   # completion marker read by missed_jobs.py (JP, 2026-12-05: remind every hour until a missed job has run)
 # Weekly reminder (JP, 2026-12-05), after every Tuesday routine has finished: ProQuest Dissertations & Theses has no free API, so a Human Expert checks it by hand through TDM Studio (if UMD has it) for new dissertations on AI-assisted research evaluation.

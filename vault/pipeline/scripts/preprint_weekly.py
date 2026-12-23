@@ -333,6 +333,7 @@ def run(only=None, dry=False, since=None, full=False):
     else: out = [job(r) for r in routes]
     for route, c, err in out:
         res[route] = c or err
+        if err and not dry: rows.append([end, LABEL[route], 'Boolean v4 (local matching of new records)', '', '', 0, '', 0, 0, 0, 0, 0, err])   # JP, 2026-12-22: a failed route is in the Search log and the email too, and rerun_failed.py runs it again
         if dry or err: continue
         st['last_run'][route] = end
         rows.append([end, LABEL[route], 'Boolean v4 (local matching of new records)' + (' (full re-run 2023-01-01 to today)' if full else ''), f"new since {c['since']}", c['fetched'], c['matched'], '', c['in_backfill'] + c['seen'], c['new'], 0, 0, 0, ''])
